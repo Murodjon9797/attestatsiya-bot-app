@@ -1,0 +1,3199 @@
+{
+ "kod": "",
+ "nomi": "Tarmoq dasturlash va internetga ulangan buyumlar (IoT)",
+ "turi": "maxsus",
+ "manba": "Attestatsiya test sinovlariga jalb etiladigan pedagoglar ro'yxatidagi fan; savollar DTS, o'quv dasturlari va darsliklar asosida tuzilgan",
+ "savollar": [
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "Tarmoq dasturlash nimani o'rganadi?",
+   "a": [
+    "Tarmoqli dasturlar yaratish",
+    "Faqat kompyuterlarni kabel bilan jismonan ulashni",
+    "Faqat matn muharriri dasturlarini",
+    "Faqat o'yin grafikasini"
+   ],
+   "e": "Tarmoq dasturlash."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "Mijoz-server arxitekturasi nima?",
+   "a": [
+    "Mijoz so'rov yuboradi, server javob beradi",
+    "Barcha kompyuterlar bir-biridan mustaqil, aloqasiz",
+    "Faqat bitta kompyuter ishlaydi",
+    "Hech narsa"
+   ],
+   "e": "Client-server."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "Peer-to-peer (P2P) tarmoq nima?",
+   "a": [
+    "Teng tugunli tarmoq",
+    "Bitta markaziy serverli tarmoq",
+    "Faqat simsiz tarmoq",
+    "Hech narsa"
+   ],
+   "e": "P2P."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "Soket (socket) nima?",
+   "a": [
+    "IP va port juftligi",
+    "Elektr rozetkasi",
+    "Kompyuter korpusi",
+    "Fayl turi"
+   ],
+   "e": "Socket."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "Port raqami nima uchun kerak?",
+   "a": [
+    "Xizmatni aniqlash",
+    "Kompyuterni yoqish uchun",
+    "Ekran ruxsati",
+    "Hech narsa"
+   ],
+   "e": "Port."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "HTTP protokolining standart porti qaysi?",
+   "a": [
+    "80",
+    "443",
+    "21",
+    "25"
+   ],
+   "e": "HTTP."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "HTTPS protokolining standart porti qaysi?",
+   "a": [
+    "443",
+    "8080, ishlab chiqish serverlari uchun",
+    "22",
+    "53"
+   ],
+   "e": "HTTPS."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "SSH protokolining standart porti qaysi?",
+   "a": [
+    "22",
+    "80",
+    "443",
+    "3306"
+   ],
+   "e": "SSH."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "FTP protokoli nima uchun ishlatiladi?",
+   "a": [
+    "Fayl uzatish",
+    "Veb-sahifa shifrlash",
+    "Elektron pochta qabul qilish",
+    "Domen nomini aniqlash"
+   ],
+   "e": "FTP."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "DNS nima qiladi?",
+   "a": [
+    "Domenni IP ga aylantiradi",
+    "Fayllarni siqadi",
+    "Elektron xat yuboradi",
+    "Videoni ijro etadi"
+   ],
+   "e": "DNS."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "TCP protokolining xususiyati nima?",
+   "a": [
+    "Ishonchli, ulanishli uzatish",
+    "Ulanishsiz va kafolatsiz uzatish",
+    "Faqat video uchun",
+    "Hech narsa"
+   ],
+   "e": "TCP."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "UDP protokolining xususiyati nima?",
+   "a": [
+    "Tez, ulanishsiz, kafolatsiz uzatish",
+    "Ishonchli, tartibni kafolatlaydigan",
+    "Faqat fayl uchun",
+    "Hech narsa"
+   ],
+   "e": "UDP."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "UDP qayerda ko'proq ishlatiladi?",
+   "a": [
+    "Video oqim, onlayn o'yinlar, VoIP",
+    "Bank tranzaksiyalari, faqat ishonchli uzatishda",
+    "Fayl yuklashda faqat",
+    "Hech qayerda"
+   ],
+   "e": "UDP."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "\"Uch tomonlama qo'l siqish\" (three-way handshake) qaysi protokolga xos?",
+   "a": [
+    "TCP",
+    "UDP",
+    "ICMP",
+    "ARP"
+   ],
+   "e": "SYN, SYN-ACK, ACK."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "IP manzil nima?",
+   "a": [
+    "Qurilma manzili",
+    "Kompyuter nomi faqat",
+    "Fayl nomi",
+    "Parol"
+   ],
+   "e": "IP."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "IPv4 manzili necha bitdan iborat?",
+   "a": [
+    "32 bit",
+    "128 bit",
+    "64 bit",
+    "16 bit"
+   ],
+   "e": "IPv4."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "IPv6 manzili necha bitdan iborat?",
+   "a": [
+    "128 bit",
+    "32 bit",
+    "64 bit",
+    "256 bit"
+   ],
+   "e": "IPv6."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "localhost qaysi IP manzilga mos keladi?",
+   "a": [
+    "127.0.0.1",
+    "192.168.0.1",
+    "8.8.8.8",
+    "0.0.0.0 faqat"
+   ],
+   "e": "Loopback."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "Xususiy IP manzil diapazoniga misol qaysi?",
+   "a": [
+    "192.168.x.x",
+    "8.8.8.8",
+    "1.1.1.1",
+    "200.100.50.25"
+   ],
+   "e": "Private."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "NAT nima uchun ishlatiladi?",
+   "a": [
+    "Umumiy manzil orqali chiqarish",
+    "Faylni siqish",
+    "Domen ro'yxatdan o'tkazish",
+    "Hech narsa"
+   ],
+   "e": "NAT."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "HTTP so'rov metodlaridan ma'lumot olish uchun qaysi biri ishlatiladi?",
+   "a": [
+    "GET",
+    "POST",
+    "DELETE",
+    "PUT"
+   ],
+   "e": "GET."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "Serverga yangi ma'lumot yuborish uchun odatda qaysi metod ishlatiladi?",
+   "a": [
+    "POST",
+    "GET",
+    "HEAD",
+    "OPTIONS"
+   ],
+   "e": "POST."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "HTTP 404 status kodi nimani bildiradi?",
+   "a": [
+    "Resurs topilmadi",
+    "So'rov muvaffaqiyatli",
+    "Server ichki xatosi",
+    "Ruxsat yo'q"
+   ],
+   "e": "404."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "HTTP 200 status kodi nimani bildiradi?",
+   "a": [
+    "Muvaffaqiyatli",
+    "Topilmadi",
+    "Server xatosi",
+    "Qayta yo'naltirish"
+   ],
+   "e": "200."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "HTTP 500 status kodi nimani bildiradi?",
+   "a": [
+    "Server ichki xatosi",
+    "Muvaffaqiyatli bajarildi, xato yo'q",
+    "Muvaffaqiyatli",
+    "Ruxsat yo'q"
+   ],
+   "e": "500."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "REST arxitekturasining asosiy tamoyili qaysi?",
+   "a": [
+    "HTTP orqali holatsiz murojaat",
+    "Faqat bitta faylda saqlash",
+    "Doimiy ulanishni saqlash shart",
+    "Hech narsa"
+   ],
+   "e": "REST."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "JSON formatiga misol qaysi?",
+   "a": [
+    "{\"ism\": \"Ali\", \"yosh\": 20}",
+    "<ism>Ali</ism> faqat XML",
+    "ism=Ali; yosh=20",
+    "<ism>Ali</ism><yosh>20</yosh> ko'rinishida"
+   ],
+   "e": "JSON."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "WebSocket nima?",
+   "a": [
+    "Ikki tomonlama ulanish",
+    "Faqat bir tomonlama so'rov",
+    "Fayl formati",
+    "Hech narsa"
+   ],
+   "e": "WebSocket."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "WebSocket qayerda qulay?",
+   "a": [
+    "Real vaqt chatda",
+    "Statik sahifalarda faqat",
+    "Faqat rasm saqlashda",
+    "Hech qayerda"
+   ],
+   "e": "WebSocket."
+  },
+  {
+   "b": "Tarmoq dasturlash asoslari",
+   "q": "API kaliti (API key) nima uchun kerak?",
+   "a": [
+    "Autentifikatsiya",
+    "Kompyuterni yoqish",
+    "Fayl siqish",
+    "Hech narsa"
+   ],
+   "e": "API key."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Python da soket bilan ishlash uchun qaysi modul ishlatiladi?",
+   "a": [
+    "socket",
+    "os, operatsion tizim bilan ishlash moduli",
+    "math",
+    "random"
+   ],
+   "e": "socket."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "TCP server soketida mijozni kutish uchun qaysi metod chaqiriladi?",
+   "a": [
+    "listen() va accept()",
+    "connect() faqat, mijoz tomonidagi",
+    "print()",
+    "open()"
+   ],
+   "e": "Server."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Mijoz soketi serverga ulanish uchun qaysi metodni chaqiradi?",
+   "a": [
+    "connect()",
+    "accept()",
+    "listen()",
+    "bind()"
+   ],
+   "e": "connect."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "bind() metodi nima qiladi?",
+   "a": [
+    "IP va portga bog'laydi",
+    "Soketni yopadi",
+    "Ma'lumot yuboradi",
+    "Ma'lumot qabul qiladi"
+   ],
+   "e": "bind."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Soket orqali ma'lumot yuborish metodi qaysi?",
+   "a": [
+    "send()",
+    "recv()",
+    "accept()",
+    "listen()"
+   ],
+   "e": "send."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Soket orqali ma'lumot qabul qilish metodi qaysi?",
+   "a": [
+    "recv()",
+    "send()",
+    "bind()",
+    "connect()"
+   ],
+   "e": "recv."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "AF_INET nimani bildiradi?",
+   "a": [
+    "IPv4 manzillar oilasi",
+    "IPv6 manzillar oilasi",
+    "Fayl tizimi",
+    "UDP protokoli"
+   ],
+   "e": "AF_INET."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "SOCK_STREAM qaysi protokolga mos?",
+   "a": [
+    "TCP",
+    "UDP",
+    "ICMP",
+    "ARP"
+   ],
+   "e": "SOCK_STREAM."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "SOCK_DGRAM qaysi protokolga mos?",
+   "a": [
+    "UDP",
+    "TCP",
+    "HTTP",
+    "FTP"
+   ],
+   "e": "SOCK_DGRAM."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Ko'p mijozli serverni qanday tashkil qilish mumkin?",
+   "a": [
+    "Ko'p oqimli yoki asinxron",
+    "Faqat bitta mijozga xizmat qilib",
+    "Serverni o'chirib",
+    "Hech qanday"
+   ],
+   "e": "Multiclient."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Asinxron dasturlash nima beradi?",
+   "a": [
+    "Bloklanmasdan ishlash",
+    "Dasturni har doim sekinlashtiradi",
+    "Hech narsa",
+    "Faqat xatolar"
+   ],
+   "e": "Async."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Ma'lumotni tarmoqda uzatishdan oldin baytlarga aylantirish qanday ataladi?",
+   "a": [
+    "Serializatsiya",
+    "Formatlash",
+    "Defragmentatsiya",
+    "Arxivlash"
+   ],
+   "e": "Serialization."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "SMTP protokoli nima uchun ishlatiladi?",
+   "a": [
+    "Elektron pochta yuborish",
+    "Elektron pochta o'qish faqat",
+    "Fayl uzatish",
+    "Veb-sahifa"
+   ],
+   "e": "SMTP."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "POP3 va IMAP protokollari nima uchun ishlatiladi?",
+   "a": [
+    "Elektron pochtani qabul qilish",
+    "Pochta yuborish faqat",
+    "Fayl uzatish",
+    "Video"
+   ],
+   "e": "POP3/IMAP."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "DHCP nima qiladi?",
+   "a": [
+    "Avtomatik IP beradi",
+    "Domen nomini aniqlaydi",
+    "Fayl uzatadi",
+    "Pochta yuboradi"
+   ],
+   "e": "DHCP."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "ICMP protokoli qaysi buyruqda ishlatiladi?",
+   "a": [
+    "ping",
+    "ftp",
+    "ssh",
+    "http"
+   ],
+   "e": "ICMP."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "TLS/SSL nima uchun ishlatiladi?",
+   "a": [
+    "Shifrlash",
+    "Faylni siqish",
+    "Domen ro'yxatga olish",
+    "Hech narsa"
+   ],
+   "e": "TLS."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Sertifikat (SSL) nima uchun kerak?",
+   "a": [
+    "Haqiqiylikni tasdiqlash",
+    "Saytni bezash",
+    "Kerak emas",
+    "Faqat reklama"
+   ],
+   "e": "Sertifikat."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Cookie nima?",
+   "a": [
+    "Brauzerdagi kichik ma'lumot",
+    "Server dasturi",
+    "Virus",
+    "Protokol"
+   ],
+   "e": "Cookie."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "CORS nima?",
+   "a": [
+    "Domenlararo kirish qoidalari",
+    "Fayl formati",
+    "Dasturlash tili",
+    "Hech narsa"
+   ],
+   "e": "CORS."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Proksi-server nima?",
+   "a": [
+    "Vositachi server",
+    "Asosiy veb-server",
+    "Ma'lumotlar bazasi",
+    "Brauzer"
+   ],
+   "e": "Proxy."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Yuklama muvozanatlagich (load balancer) nima qiladi?",
+   "a": [
+    "So'rovlarni taqsimlaydi",
+    "Serverni o'chiradi",
+    "Faylni siqadi",
+    "Hech narsa"
+   ],
+   "e": "Load balancer."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Kesh-server (CDN) nima beradi?",
+   "a": [
+    "Tez yetkazadi",
+    "Kontentni sekinlashtiradi",
+    "Hech narsa",
+    "Faqat xavfsizlik"
+   ],
+   "e": "CDN."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Ping vaqti (latency) nima?",
+   "a": [
+    "Borib-kelish kechikishi",
+    "Internet tezligi Mbit/s da",
+    "Fayl hajmi",
+    "Hech narsa"
+   ],
+   "e": "Latency."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "O'tkazish qobiliyati (bandwidth) nima?",
+   "a": [
+    "Uzatish hajmi",
+    "Kechikish vaqti",
+    "Fayl nomi",
+    "Hech narsa"
+   ],
+   "e": "Bandwidth."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Paket nima (tarmoqda)?",
+   "a": [
+    "Ma'lumot bo'lagi",
+    "Pochta qutisi",
+    "Dastur nomi",
+    "Kompyuter qismi"
+   ],
+   "e": "Paket."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "Wireshark dasturi nima uchun ishlatiladi?",
+   "a": [
+    "Trafikni tahlil qilish",
+    "Matn yozish",
+    "Rasm chizish",
+    "O'yin"
+   ],
+   "e": "Wireshark."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "curl buyrug'i nima uchun ishlatiladi?",
+   "a": [
+    "HTTP so'rov yuborish",
+    "Fayl o'chirish",
+    "Papka yaratish",
+    "Kompyuterni o'chirish"
+   ],
+   "e": "curl."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "netstat buyrug'i nima ko'rsatadi?",
+   "a": [
+    "Ulanishlar va portlarni",
+    "Fayllar ro'yxatini",
+    "Diskdagi joyni",
+    "Protsessor yuklamasini"
+   ],
+   "e": "netstat."
+  },
+  {
+   "b": "Soket dasturlash va protokollar",
+   "q": "traceroute (tracert) nima qiladi?",
+   "a": [
+    "Marshrutni ko'rsatadi",
+    "Faylni nusxalaydi",
+    "Papkani o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "Traceroute."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Internet of Things (IoT) nima?",
+   "a": [
+    "Ulangan buyumlar tarmog'i",
+    "Faqat kompyuter o'yinlari to'plami va ularning serverlari",
+    "Faqat ijtimoiy tarmoq",
+    "Bitta kompyuter"
+   ],
+   "e": "IoT."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "IoT tizimining asosiy qatlamlari qaysi?",
+   "a": [
+    "Sensor, tarmoq, bulut",
+    "Faqat monitor va klaviatura",
+    "Faqat printer",
+    "Qatlami yo'q"
+   ],
+   "e": "Arxitektura."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Sensor (datchik) nima qiladi?",
+   "a": [
+    "Fizik kattalikni o'lchab signalga aylantiradi",
+    "Mexanik harakatni bajaradi, masalan motorni aylantiradi",
+    "Faqat ekranni yoritadi",
+    "Hech narsa"
+   ],
+   "e": "Sensor."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Aktuator nima?",
+   "a": [
+    "Harakat bajaruvchi qurilma",
+    "O'lchov datchigi",
+    "Protsessor",
+    "Tarmoq kabeli"
+   ],
+   "e": "Aktuator."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Aktuatorga misol qaysi?",
+   "a": [
+    "Rele, servo, motor",
+    "Harorat datchigi",
+    "Yorug'lik datchigi",
+    "Mikrofon"
+   ],
+   "e": "Aktuator."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "IoT shlyuzi (gateway) nima qiladi?",
+   "a": [
+    "Qurilmalarni bulutga bog'laydi",
+    "Qurilmalarni elektr bilan ta'minlaydi faqat",
+    "Hech narsa",
+    "Ekranni boshqaradi"
+   ],
+   "e": "Gateway."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Aqlli uy (smart home) tizimiga misol qaysi?",
+   "a": [
+    "Telefondan boshqariladigan chiroq",
+    "Oddiy qo'l bilan yoqiladigan lampochka",
+    "Qog'oz kitob",
+    "Oddiy eshik"
+   ],
+   "e": "Smart home."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Edge computing nima?",
+   "a": [
+    "Manbaga yaqin qayta ishlash",
+    "Barcha ma'lumotni faqat uzoq bulutda qayta ishlash",
+    "Kompyuterni o'chirish",
+    "Hech narsa"
+   ],
+   "e": "Edge."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "IoT ning qishloq xo'jaligidagi qo'llanishiga misol qaysi?",
+   "a": [
+    "Avtomatik sug'orish",
+    "Faqat qo'lda ketmon bilan ishlash",
+    "Hech qanday",
+    "Faqat traktor bo'yash"
+   ],
+   "e": "Agro-IoT."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "IoT ning tibbiyotdagi qo'llanishiga misol qaysi?",
+   "a": [
+    "Masofaviy kuzatuv qurilmasi",
+    "Qog'oz kasallik tarixi",
+    "Oddiy termometr simobli",
+    "Hech qanday"
+   ],
+   "e": "Med-IoT."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "IoT qurilmalarining asosiy xavfsizlik muammosi qaysi?",
+   "a": [
+    "Zaif parol",
+    "Juda kuchli shifrlash",
+    "Xavfsizlik muammosi yo'q",
+    "Juda ko'p yangilanish"
+   ],
+   "e": "Xavfsizlik."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "IoT qurilmasining standart parolini almashtirish nima uchun muhim?",
+   "a": [
+    "Ruxsatsiz kirishga qarshi",
+    "Qurilmani sekinlashtirish uchun",
+    "Muhim emas",
+    "Faqat bezak"
+   ],
+   "e": "Parol."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Sanoat IoT (IIoT) nima?",
+   "a": [
+    "Uskunalar monitoringi",
+    "Faqat uy o'yinchoqlari",
+    "Hech narsa",
+    "Faqat telefonlar"
+   ],
+   "e": "IIoT."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Raqamli egizak (digital twin) nima?",
+   "a": [
+    "Virtual model",
+    "Ikki bir xil kompyuter",
+    "Fayl nusxasi",
+    "Hech narsa"
+   ],
+   "e": "Digital twin."
+  },
+  {
+   "b": "IoT asoslari",
+   "q": "Big Data IoT bilan qanday bog'liq?",
+   "a": [
+    "Katta ma'lumot hosil qiladi",
+    "Bog'liq emas",
+    "IoT ma'lumot hosil qilmaydi",
+    "Faqat rasm"
+   ],
+   "e": "Big Data."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "MQTT protokoli qanday modelda ishlaydi?",
+   "a": [
+    "Publish/Subscribe (nashr/obuna)",
+    "So'rov-javob, faqat HTTP kabi",
+    "Faqat fayl uzatish",
+    "Hech qanday"
+   ],
+   "e": "MQTT."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "MQTT brokeri nima?",
+   "a": [
+    "Xabar yetkazuvchi server",
+    "MQTT qurilmasining datchigi",
+    "Kabel",
+    "Brauzer"
+   ],
+   "e": "Broker."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "MQTT da \"topic\" nima?",
+   "a": [
+    "Xabar mavzusi",
+    "Qurilma paroli",
+    "IP manzil",
+    "Port"
+   ],
+   "e": "Topic."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "MQTT ning standart porti qaysi?",
+   "a": [
+    "1883",
+    "80",
+    "443",
+    "22"
+   ],
+   "e": "MQTT port."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "MQTT ning IoT uchun afzalligi nima?",
+   "a": [
+    "Yengil protokol",
+    "Juda og'ir va ko'p trafikli",
+    "Afzalligi yo'q",
+    "Faqat video uchun"
+   ],
+   "e": "Lightweight."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "CoAP protokoli nima?",
+   "a": [
+    "Yengil veb-protokol",
+    "Elektron pochta protokoli",
+    "Fayl tizimi",
+    "Video formati"
+   ],
+   "e": "CoAP."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "Zigbee qanday texnologiya?",
+   "a": [
+    "Kam quvvatli mesh-tarmoq",
+    "Uzoq masofali sun'iy yo'ldosh aloqasi",
+    "Kabel turi",
+    "Dasturlash tili"
+   ],
+   "e": "Zigbee."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "LoRaWAN texnologiyasining asosiy xususiyati nima?",
+   "a": [
+    "Uzoq masofa, kam energiya",
+    "Juda qisqa masofa, yuqori tezlik",
+    "Faqat kabel orqali",
+    "Hech narsa"
+   ],
+   "e": "LoRa."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "BLE (Bluetooth Low Energy) qayerda ishlatiladi?",
+   "a": [
+    "Fitnes qurilmalarda",
+    "Faqat katta serverlarda",
+    "Hech qayerda",
+    "Faqat televizorlarda"
+   ],
+   "e": "BLE."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "NB-IoT qanday tarmoqqa asoslangan?",
+   "a": [
+    "Mobil tarmoqqa",
+    "Faqat Wi-Fi ga",
+    "Kabelga",
+    "Bluetooth ga"
+   ],
+   "e": "NB-IoT."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "Mesh tarmoq nima?",
+   "a": [
+    "Tugunlararo uzatish",
+    "Faqat bitta markaziy tugunli tarmoq",
+    "Kabelsiz yagona aloqa",
+    "Hech narsa"
+   ],
+   "e": "Mesh."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "QoS (MQTT da) nima?",
+   "a": [
+    "Yetkazish kafolati",
+    "Qurilma nomi",
+    "Port raqami",
+    "Hech narsa"
+   ],
+   "e": "QoS."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "Wi-Fi IoT da qachon qulay?",
+   "a": [
+    "Uy sharoitida",
+    "Uzoq dalada, elektr manbasiz joyda",
+    "Hech qachon",
+    "Faqat suv ostida"
+   ],
+   "e": "Wi-Fi."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "IoT qurilmalar ma'lumotni qayerda saqlashi mumkin?",
+   "a": [
+    "Bulutda",
+    "Faqat qog'ozda",
+    "Saqlamaydi",
+    "Faqat SIM-kartada"
+   ],
+   "e": "Bulut."
+  },
+  {
+   "b": "IoT protokollari",
+   "q": "IoT bulut platformasiga misol qaysi?",
+   "a": [
+    "AWS IoT",
+    "Microsoft Word",
+    "Paint",
+    "WinRAR"
+   ],
+   "e": "Platforma."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Mikrokontroller nima?",
+   "a": [
+    "Bitta chipli kompyuter",
+    "Kompyuter monitori va klaviaturasi to'plami",
+    "Faqat xotira kartasi",
+    "Kabel"
+   ],
+   "e": "MK."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Arduino nima?",
+   "a": [
+    "Mikrokontroller platformasi",
+    "Faqat mobil telefon modeli",
+    "Operatsion tizim",
+    "Brauzer"
+   ],
+   "e": "Arduino."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Arduino dasturlari qaysi tilda yoziladi?",
+   "a": [
+    "C/C++ asosidagi til",
+    "Faqat Python",
+    "HTML",
+    "SQL"
+   ],
+   "e": "Arduino."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Arduino dasturidagi asosiy funksiyalar qaysilar?",
+   "a": [
+    "setup() va loop()",
+    "main() va exit()",
+    "start() va stop()",
+    "begin() va end() faqat"
+   ],
+   "e": "Struktura."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "setup() funksiyasi qachon bajariladi?",
+   "a": [
+    "Bir marta, ishga tushganda",
+    "Cheksiz takrorlanib",
+    "Hech qachon",
+    "Faqat xatolikda"
+   ],
+   "e": "setup."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "loop() funksiyasi qanday bajariladi?",
+   "a": [
+    "Cheksiz takrorlanadi",
+    "Faqat bir marta",
+    "Hech qachon",
+    "Faqat o'chirishda"
+   ],
+   "e": "loop."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Pinni chiqish rejimiga sozlovchi buyruq qaysi?",
+   "a": [
+    "pinMode(pin, OUTPUT)",
+    "digitalRead(pin)",
+    "analogRead(pin)",
+    "delay(1000)"
+   ],
+   "e": "pinMode."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Raqamli pinga yuqori signal beruvchi buyruq qaysi?",
+   "a": [
+    "digitalWrite(pin, HIGH)",
+    "digitalRead(pin)",
+    "analogRead(pin)",
+    "Serial.begin()"
+   ],
+   "e": "digitalWrite."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "delay(1000) nima qiladi?",
+   "a": [
+    "1 soniya kutadi",
+    "1000 soniya kutadi",
+    "1 daqiqa kutadi",
+    "Hech narsa"
+   ],
+   "e": "delay ms."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "analogRead() qanday qiymatlar oralig'ini qaytaradi (Arduino Uno)?",
+   "a": [
+    "0–1023",
+    "0–255",
+    "0–1",
+    "0–100"
+   ],
+   "e": "10-bit ADC."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "analogWrite() (PWM) qanday qiymatlar oralig'ini qabul qiladi?",
+   "a": [
+    "0–255",
+    "0–1023",
+    "0–1",
+    "0–10000"
+   ],
+   "e": "PWM."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "PWM (kenglik-impuls modulyatsiyasi) nima uchun ishlatiladi?",
+   "a": [
+    "Yorqinlikni boshqarish",
+    "Faqat ma'lumot saqlash",
+    "Internetga ulanish",
+    "Hech narsa"
+   ],
+   "e": "PWM."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Serial.begin(9600) nima qiladi?",
+   "a": [
+    "Portni ishga tushiradi",
+    "9600 soniya kutadi",
+    "Pinni yoqadi",
+    "Internetga ulaydi"
+   ],
+   "e": "Serial."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Serial Monitor nima uchun ishlatiladi?",
+   "a": [
+    "Ma'lumotni ko'rish",
+    "Rasm chizish",
+    "Musiqa tinglash",
+    "Ishlatilmaydi"
+   ],
+   "e": "Serial Monitor."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "LED ga ketma-ket rezistor nima uchun ulanadi?",
+   "a": [
+    "Tokni cheklash",
+    "Yorqinlikni oshirish uchun cheksiz",
+    "Kerak emas",
+    "Rang o'zgartirish uchun"
+   ],
+   "e": "Rezistor."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Arduino Uno qaysi mikrokontrollerga asoslangan?",
+   "a": [
+    "ATmega328P",
+    "Intel Core i7",
+    "Snapdragon",
+    "Apple M1"
+   ],
+   "e": "Uno."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Arduino Uno ish kuchlanishi qancha?",
+   "a": [
+    "5 V",
+    "220 V",
+    "12 V faqat",
+    "1 V"
+   ],
+   "e": "5V."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Breadboard (maket plata) nima uchun kerak?",
+   "a": [
+    "Kavsharsiz yig'ish",
+    "Kompyuter korpusi",
+    "Dastur yozish",
+    "Kerak emas"
+   ],
+   "e": "Breadboard."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Kutubxona (library) Arduino da nima beradi?",
+   "a": [
+    "Tayyor funksiyalar",
+    "Kitoblar ro'yxati",
+    "Hech narsa",
+    "Faqat rasm"
+   ],
+   "e": "Library."
+  },
+  {
+   "b": "Arduino va mikrokontrollerlar",
+   "q": "Arduino IDE da dasturni platga yuklash nima deb ataladi?",
+   "a": [
+    "Upload (yuklash)",
+    "Download",
+    "Delete",
+    "Format"
+   ],
+   "e": "Upload."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "ESP8266/ESP32 ning asosiy afzalligi nima?",
+   "a": [
+    "O'rnatilgan Wi-Fi",
+    "Faqat simli ulanish",
+    "Juda katta o'lcham",
+    "Afzalligi yo'q"
+   ],
+   "e": "ESP."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "ESP32 da qaysi simsiz interfeyslar bor?",
+   "a": [
+    "Wi-Fi va Bluetooth",
+    "Faqat infraqizil",
+    "Faqat radio FM",
+    "Hech qaysi"
+   ],
+   "e": "ESP32."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "Raspberry Pi nima?",
+   "a": [
+    "Kichik kompyuter",
+    "Faqat mikrokontroller, OT siz",
+    "Telefon",
+    "Printer"
+   ],
+   "e": "Raspberry Pi."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "Raspberry Pi da odatda qaysi OT ishlatiladi?",
+   "a": [
+    "Raspberry Pi OS (Linux)",
+    "Windows 95",
+    "iOS",
+    "MS-DOS"
+   ],
+   "e": "Raspbian."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "Raspberry Pi da GPIO nima?",
+   "a": [
+    "Kirish-chiqish pinlari",
+    "Grafik protsessor",
+    "Ovoz kartasi",
+    "Xotira kartasi"
+   ],
+   "e": "GPIO."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "Raspberry Pi da sensorlar bilan ishlash uchun ko'p ishlatiladigan til qaysi?",
+   "a": [
+    "Python",
+    "Pascal",
+    "COBOL",
+    "Fortran"
+   ],
+   "e": "Python."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "Arduino va Raspberry Pi farqi nima?",
+   "a": [
+    "Biri kompyuter, biri MK",
+    "Ular mutlaqo bir xil",
+    "Arduino kuchliroq kompyuter",
+    "Farqi yo'q"
+   ],
+   "e": "Farq."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "I2C interfeysi nima?",
+   "a": [
+    "Ikki simli shina",
+    "Video interfeys",
+    "Elektr kabel",
+    "Hech narsa"
+   ],
+   "e": "I2C."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "SPI interfeysi nima?",
+   "a": [
+    "Tez ketma-ket interfeys",
+    "Simsiz aloqa",
+    "Fayl tizimi",
+    "Brauzer"
+   ],
+   "e": "SPI."
+  },
+  {
+   "b": "ESP va Raspberry Pi",
+   "q": "UART nima?",
+   "a": [
+    "Asinxron ketma-ket aloqa",
+    "Grafik karta",
+    "Xotira turi",
+    "Antenna"
+   ],
+   "e": "UART."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "DHT11 sensori nimani o'lchaydi?",
+   "a": [
+    "Harorat va namlikni",
+    "Masofani ultratovush yordamida va harakatni",
+    "Yorug'likni faqat",
+    "Ovozni"
+   ],
+   "e": "DHT11."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "HC-SR04 sensori nimani o'lchaydi?",
+   "a": [
+    "Masofani (ultratovush)",
+    "Haroratni va namlikni birgalikda",
+    "Gaz konsentratsiyasini",
+    "Yorug'likni"
+   ],
+   "e": "HC-SR04."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "PIR sensori nimani aniqlaydi?",
+   "a": [
+    "Harakatni (infraqizil)",
+    "Haroratni aniq raqamda",
+    "Masofani",
+    "Namlikni"
+   ],
+   "e": "PIR."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Fotorezistor (LDR) nimaga sezgir?",
+   "a": [
+    "Yorug'likka",
+    "Tovushga",
+    "Namlikka",
+    "Gazga"
+   ],
+   "e": "LDR."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "MQ seriyali sensorlar nimani aniqlaydi?",
+   "a": [
+    "Gazlarni",
+    "Yorug'likni",
+    "Harakatni",
+    "Masofani"
+   ],
+   "e": "MQ."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Tuproq namligi sensori qayerda qo'llaniladi?",
+   "a": [
+    "Sug'orish tizimlarida",
+    "Faqat oshxonada",
+    "Avtomobilda",
+    "Hech qayerda"
+   ],
+   "e": "Soil."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Rele modulining vazifasi nima?",
+   "a": [
+    "Katta tokni boshqarish",
+    "Haroratni o'lchash",
+    "Ovoz yozish",
+    "Rasm olish"
+   ],
+   "e": "Rele."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Servo motor qanday xususiyatga ega?",
+   "a": [
+    "Aniq burchak",
+    "Faqat to'xtovsiz aylanadi",
+    "Harakatlanmaydi",
+    "Faqat yorug'lik beradi"
+   ],
+   "e": "Servo."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Qadamli (step) motor qayerda ishlatiladi?",
+   "a": [
+    "3D printerlarda",
+    "Faqat qo'l soatida",
+    "Hech qayerda",
+    "Faqat telefon ekranida"
+   ],
+   "e": "Stepper."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Buzzer nima?",
+   "a": [
+    "Tovush chiqaruvchi element",
+    "Yorug'lik datchigi",
+    "Harorat datchigi",
+    "Motor"
+   ],
+   "e": "Buzzer."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "LCD displey Arduino loyihalarida nima uchun ishlatiladi?",
+   "a": [
+    "Ma'lumot ko'rsatish",
+    "Ovoz yozish uchun",
+    "Elektr berish uchun",
+    "Ishlatilmaydi"
+   ],
+   "e": "LCD."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "RFID modul nima uchun ishlatiladi?",
+   "a": [
+    "Kartani o'qish",
+    "Ovoz kuchaytirish",
+    "Harorat o'lchash",
+    "Hech narsa"
+   ],
+   "e": "RFID."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "GPS moduli nima beradi?",
+   "a": [
+    "Koordinatalarni",
+    "Haroratni",
+    "Yorug'likni",
+    "Ovozni"
+   ],
+   "e": "GPS."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Akselerometr va giroskop moduli (MPU6050) nimani o'lchaydi?",
+   "a": [
+    "Tezlanish va burilish",
+    "Haroratni faqat",
+    "Namlikni",
+    "Gazni"
+   ],
+   "e": "MPU6050."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Analog sensor va raqamli sensor farqi nima?",
+   "a": [
+    "Uzluksiz va diskret signal",
+    "Ular mutlaqo bir xil",
+    "Raqamli uzluksiz signal beradi",
+    "Farqi yo'q"
+   ],
+   "e": "Farq."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "ADC (analog-raqamli o'zgartirgich) nima qiladi?",
+   "a": [
+    "Analogni raqamga",
+    "Raqamni analogga aylantiradi",
+    "Hech narsa",
+    "Signalni o'chiradi"
+   ],
+   "e": "ADC."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Pull-up rezistor nima uchun ishlatiladi?",
+   "a": [
+    "Pinni aniq holatda ushlash",
+    "Tokni oshirish",
+    "Ovoz chiqarish",
+    "Hech narsa"
+   ],
+   "e": "Pull-up."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Tugma (button) ulashda \"dribezg\" (bounce) muammosi nima?",
+   "a": [
+    "Signal sakrashi",
+    "Tugmaning sinishi",
+    "Tugma rangining o'zgarishi",
+    "Hech narsa"
+   ],
+   "e": "Debounce."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Batareya bilan ishlaydigan IoT qurilmasida energiya qanday tejaladi?",
+   "a": [
+    "Uyqu rejimlari",
+    "Doimiy maksimal quvvatda ishlash bilan",
+    "Hech qanday",
+    "Faqat katta batareya bilan"
+   ],
+   "e": "Deep sleep."
+  },
+  {
+   "b": "Sensorlar va qurilmalar",
+   "q": "Quyosh paneli IoT da nima uchun ishlatiladi?",
+   "a": [
+    "Avtonom energiya",
+    "Ma'lumot uzatish uchun",
+    "Ishlatilmaydi",
+    "Faqat bezak"
+   ],
+   "e": "Solar."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "IoT loyihasini ishlab chiqish bosqichlari qaysi?",
+   "a": [
+    "Muammodan joriy etishgacha",
+    "Faqat qurilma sotib olish",
+    "Faqat reklama",
+    "Bosqichi yo'q"
+   ],
+   "e": "Bosqichlar."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "Aqlli issiqxona loyihasida qaysi sensorlar kerak?",
+   "a": [
+    "Harorat va namlik",
+    "Faqat mikrofon",
+    "Faqat kamera",
+    "Hech qaysi"
+   ],
+   "e": "Teplitsa."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "Aqlli to'xtash joyi tizimida qaysi sensor ishlatiladi?",
+   "a": [
+    "Masofa sensori",
+    "Gaz sensori",
+    "Tuproq namligi sensori",
+    "Mikrofon"
+   ],
+   "e": "Parking."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "IoT ma'lumotlarini vizualizatsiya qilish nima uchun kerak?",
+   "a": [
+    "Tez tushunish",
+    "Kerak emas",
+    "Faqat bezak",
+    "Ma'lumotni yashirish"
+   ],
+   "e": "Dashboard."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "Telemetriya nima?",
+   "a": [
+    "Masofaviy o'lchov uzatish",
+    "Televizor ko'rish",
+    "Telefon qo'ng'irog'i",
+    "Hech narsa"
+   ],
+   "e": "Telemetriya."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "Vaqt qatori (time series) ma'lumotlar bazasi IoT da nima uchun qulay?",
+   "a": [
+    "Vaqtli o'lchovlar saqlash",
+    "Faqat rasm saqlash",
+    "Hech narsa",
+    "Faqat matn"
+   ],
+   "e": "TSDB."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "Node-RED nima?",
+   "a": [
+    "Vizual dasturlash",
+    "Matn muharriri",
+    "Antivirus",
+    "O'yin"
+   ],
+   "e": "Node-RED."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "IoT qurilmasiga dasturni masofadan yangilash qanday ataladi?",
+   "a": [
+    "OTA yangilanish",
+    "Formatlash",
+    "Defragmentatsiya",
+    "Arxivlash"
+   ],
+   "e": "OTA."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "IoT tizimida ma'lumot maxfiyligini ta'minlash usuli qaysi?",
+   "a": [
+    "Shifrlash",
+    "Parolsiz ochiq ulanish",
+    "Hech qanday",
+    "Faqat qurilmani yashirish"
+   ],
+   "e": "Maxfiylik."
+  },
+  {
+   "b": "IoT loyihalari va ma'lumotlar",
+   "q": "IoT sohasining kelajakdagi rivojlanishiga nima ta'sir qiladi?",
+   "a": [
+    "5G va SI",
+    "Faqat eski kabellar",
+    "Hech narsa",
+    "Faqat qog'oz"
+   ],
+   "e": "Kelajak."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "OSI modeli nechta sathdan iborat?",
+   "a": [
+    "7",
+    "4, TCP/IP modelidagi kabi",
+    "5",
+    "10"
+   ],
+   "e": "OSI."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "TCP/IP modeli nechta sathdan iborat?",
+   "a": [
+    "4",
+    "7, OSI modelidagi kabi",
+    "2",
+    "10"
+   ],
+   "e": "TCP/IP."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "OSI modelining transport sathida qaysi protokollar ishlaydi?",
+   "a": [
+    "TCP va UDP",
+    "HTTP va FTP",
+    "IP va ICMP",
+    "Ethernet"
+   ],
+   "e": "Transport."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "OSI modelining tarmoq sathida qaysi protokol ishlaydi?",
+   "a": [
+    "IP",
+    "TCP",
+    "HTTP",
+    "Ethernet faqat"
+   ],
+   "e": "Network."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "OSI ning amaliy (application) sathiga qaysi protokollar kiradi?",
+   "a": [
+    "HTTP, FTP, SMTP, DNS",
+    "TCP, UDP",
+    "IP, ICMP",
+    "Ethernet, Wi-Fi"
+   ],
+   "e": "Application."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "MAC manzil nima?",
+   "a": [
+    "Tarmoq qurilmasining apparat manzili",
+    "Dasturiy IP manzil",
+    "Domen nomi",
+    "Port raqami"
+   ],
+   "e": "MAC."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "MAC manzil necha bitdan iborat?",
+   "a": [
+    "48 bit",
+    "32 bit",
+    "128 bit",
+    "16 bit"
+   ],
+   "e": "MAC."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "ARP protokoli nima qiladi?",
+   "a": [
+    "IP dan MAC ni aniqlaydi",
+    "Domen nomini IP ga aylantiradi",
+    "Fayl uzatadi",
+    "Pochta yuboradi"
+   ],
+   "e": "ARP."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "Subnet maska nima uchun kerak?",
+   "a": [
+    "Tarmoq va xostni ajratish",
+    "Parolni yashirish",
+    "Saytni bezash",
+    "Hech narsa"
+   ],
+   "e": "Mask."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "255.255.255.0 maskasi qaysi CIDR yozuviga mos?",
+   "a": [
+    "/24",
+    "/16",
+    "/8",
+    "/32"
+   ],
+   "e": "CIDR."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "/24 tarmoqda nechta foydalanish mumkin bo'lgan xost manzili bor?",
+   "a": [
+    "254",
+    "256",
+    "255",
+    "128"
+   ],
+   "e": "Hosts."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "Shlyuz (default gateway) nima?",
+   "a": [
+    "Marshrutizator manzili",
+    "Kompyuterning o'z manzili",
+    "DNS server faqat",
+    "Hech narsa"
+   ],
+   "e": "Gateway."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "Marshrutizator (router) nima qiladi?",
+   "a": [
+    "Paketlarni yo'naltiradi",
+    "Faqat bitta tarmoq ichida kabellarni ulaydi",
+    "Elektr beradi",
+    "Hech narsa"
+   ],
+   "e": "Router."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "Kommutator (switch) nima qiladi?",
+   "a": [
+    "Kadrlarni uzatadi",
+    "Internetga chiqaradi faqat",
+    "IP manzil beradi",
+    "Hech narsa"
+   ],
+   "e": "Switch."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "LAN nima?",
+   "a": [
+    "Lokal tarmoq",
+    "Global tarmoq",
+    "Shahar tarmog'i",
+    "Shaxsiy tarmoq faqat"
+   ],
+   "e": "LAN."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "WAN nima?",
+   "a": [
+    "Keng hududli (global) tarmoq",
+    "Lokal tarmoq",
+    "Shaxsiy tarmoq",
+    "Hech narsa"
+   ],
+   "e": "WAN."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "Port yo'naltirish (port forwarding) nima?",
+   "a": [
+    "Ichki qurilmaga yo'naltirish",
+    "Kabelni boshqa portga ulash",
+    "Hech narsa",
+    "Fayl nusxalash"
+   ],
+   "e": "Port forwarding."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "Statik IP manzil nima?",
+   "a": [
+    "O'zgarmas manzil",
+    "Har safar avtomatik o'zgaruvchi manzil",
+    "Hech narsa",
+    "Faqat IPv6"
+   ],
+   "e": "Static IP."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "Dinamik IP manzil kim tomonidan beriladi?",
+   "a": [
+    "DHCP server",
+    "DNS server",
+    "FTP server",
+    "Foydalanuvchi qo'lda"
+   ],
+   "e": "Dynamic."
+  },
+  {
+   "b": "Tarmoq modellari va manzillash",
+   "q": "IoT qurilmalari uchun statik IP nima uchun qulay?",
+   "a": [
+    "Doimiy murojaat",
+    "Kerak emas",
+    "Faqat bezak",
+    "Qurilmani sekinlashtiradi"
+   ],
+   "e": "Static."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Veb-server dasturiga misol qaysi?",
+   "a": [
+    "Nginx, Apache",
+    "Excel, Word",
+    "Paint",
+    "WinRAR"
+   ],
+   "e": "Web server."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Node.js nima?",
+   "a": [
+    "Server JavaScript muhiti",
+    "Brauzerning o'zi",
+    "Ma'lumotlar bazasi",
+    "OT"
+   ],
+   "e": "Node.js."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Python da HTTP so'rovlar yuborish uchun mashhur kutubxona qaysi?",
+   "a": [
+    "requests",
+    "numpy",
+    "pandas",
+    "matplotlib"
+   ],
+   "e": "requests."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Flask nima?",
+   "a": [
+    "Python veb-freymvorki",
+    "JavaScript kutubxonasi",
+    "Ma'lumotlar bazasi",
+    "OT"
+   ],
+   "e": "Flask."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Endpoint (API da) nima?",
+   "a": [
+    "Aniq URL manzil",
+    "Server kompyuterning o'zi",
+    "Ma'lumotlar bazasi",
+    "Hech narsa"
+   ],
+   "e": "Endpoint."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "JSON va XML farqi nima?",
+   "a": [
+    "JSON yengilroq va qisqaroq",
+    "XML har doim yengilroq",
+    "Farqi yo'q",
+    "JSON faqat rasm uchun"
+   ],
+   "e": "Format."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Webhook nima?",
+   "a": [
+    "Avtomatik HTTP xabar",
+    "Qo'lda yozilgan xat",
+    "Fayl turi",
+    "Hech narsa"
+   ],
+   "e": "Webhook."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Rate limiting (so'rov cheklovi) nima uchun kerak?",
+   "a": [
+    "Ortiqcha yuklamadan himoya",
+    "Serverni sekinlashtirish",
+    "Kerak emas",
+    "Faqat bezak"
+   ],
+   "e": "Rate limit."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Token asosidagi autentifikatsiyaga misol qaysi?",
+   "a": [
+    "JWT",
+    "HTML",
+    "CSS",
+    "FTP"
+   ],
+   "e": "JWT."
+  },
+  {
+   "b": "Veb-servislar va dasturlash",
+   "q": "Tarmoq dasturida xatolikni (timeout) qayta ishlash nima uchun muhim?",
+   "a": [
+    "Qotib qolmaslik uchun",
+    "Muhim emas",
+    "Dasturni tezlashtirish uchun",
+    "Faqat bezak"
+   ],
+   "e": "Timeout."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "DDoS hujumi nima?",
+   "a": [
+    "Xizmatni ishdan chiqarish",
+    "Bitta parolni taxmin qilish uchun urinish",
+    "Virus yuborish faqat elektron pochta orqali",
+    "Hech narsa"
+   ],
+   "e": "DDoS."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "IoT botnet (masalan, Mirai) nima?",
+   "a": [
+    "Zaif qurilmalar tarmog'i",
+    "Foydali IoT xizmati",
+    "IoT qurilma ishlab chiqaruvchi",
+    "Hech narsa"
+   ],
+   "e": "Botnet."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "\"Man-in-the-middle\" hujumi nima?",
+   "a": [
+    "Aloqani ushlab olish",
+    "Serverni jismonan o'g'irlash",
+    "Faylni o'chirish",
+    "Hech narsa"
+   ],
+   "e": "MITM."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Brute-force hujumi nima?",
+   "a": [
+    "Parolni taxmin qilish",
+    "Serverni suvga tashlash",
+    "Kabelni uzish",
+    "Hech narsa"
+   ],
+   "e": "Brute force."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "SQL in'eksiya nima?",
+   "a": [
+    "Zararli SQL kiritish",
+    "Ma'lumotlar bazasini zaxiralash",
+    "Kompyuterni o'chirish",
+    "Hech narsa"
+   ],
+   "e": "SQLi."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Tarmoq segmentatsiyasi IoT xavfsizligida nima beradi?",
+   "a": [
+    "IoT ni ajratadi",
+    "Barcha qurilmalarni bitta ochiq tarmoqqa ulaydi",
+    "Hech narsa",
+    "Tezlikni kamaytiradi faqat"
+   ],
+   "e": "Segmentatsiya."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "IoT qurilma proshivkasini yangilash nima uchun muhim?",
+   "a": [
+    "Zaifliklarni yopish",
+    "Qurilmani sekinlashtirish",
+    "Muhim emas",
+    "Faqat rang o'zgartirish"
+   ],
+   "e": "Firmware."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Shifrlangan MQTT ulanish qaysi portda ishlaydi odatda?",
+   "a": [
+    "8883",
+    "1883",
+    "80",
+    "21"
+   ],
+   "e": "MQTTS."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "IDS (hujumni aniqlash tizimi) nima qiladi?",
+   "a": [
+    "Shubhali faollikni aniqlaydi",
+    "Fayllarni siqadi",
+    "Domen beradi",
+    "Hech narsa"
+   ],
+   "e": "IDS."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Ochiq portlarni skanerlash vositasiga misol qaysi?",
+   "a": [
+    "Nmap",
+    "Paint",
+    "Excel",
+    "Word"
+   ],
+   "e": "Nmap."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Kriptografik xesh nima uchun ishlatiladi?",
+   "a": [
+    "Butunlikni tekshirish",
+    "Ma'lumotni siqish faqat",
+    "Rasm chizish",
+    "Hech narsa"
+   ],
+   "e": "Hash."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Simmetrik shifrlashda nechta kalit ishlatiladi?",
+   "a": [
+    "Bitta umumiy kalit",
+    "Ikki: ochiq va yopiq",
+    "Kalit ishlatilmaydi",
+    "Uchta"
+   ],
+   "e": "Simmetrik."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Asimmetrik shifrlashda qanday kalitlar bor?",
+   "a": [
+    "Ochiq va yopiq kalit",
+    "Faqat bitta umumiy kalit",
+    "Kalitsiz",
+    "Hech narsa"
+   ],
+   "e": "Asimmetrik."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "AES qanday algoritm?",
+   "a": [
+    "Simmetrik shifrlash algoritmi",
+    "Asimmetrik imzo algoritmi",
+    "Siqish algoritmi",
+    "Saralash algoritmi"
+   ],
+   "e": "AES."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "RSA qanday algoritm?",
+   "a": [
+    "Asimmetrik algoritm",
+    "Simmetrik shifrlash",
+    "Siqish",
+    "Saralash"
+   ],
+   "e": "RSA."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Wi-Fi tarmog'ini himoya qilishning zamonaviy standarti qaysi?",
+   "a": [
+    "WPA2/WPA3",
+    "WEP",
+    "Ochiq tarmoq",
+    "Hech qaysi"
+   ],
+   "e": "WPA."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "WEP protokoli nima uchun tavsiya etilmaydi?",
+   "a": [
+    "Zaif va oson buziladi",
+    "Juda kuchli va sekin",
+    "Tavsiya etiladi",
+    "Faqat simli"
+   ],
+   "e": "WEP."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Kuchli tarmoq paroli qanday bo'lishi kerak?",
+   "a": [
+    "Uzun va murakkab",
+    "Qisqa va oddiy (12345678)",
+    "Bo'sh",
+    "Faqat ism"
+   ],
+   "e": "Parol."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "Mehmonlar uchun alohida Wi-Fi tarmog'i nima beradi?",
+   "a": [
+    "Asosiy tarmoqni himoya qiladi",
+    "Tezlikni oshiradi doimo",
+    "Hech narsa",
+    "Xavfni oshiradi"
+   ],
+   "e": "Guest network."
+  },
+  {
+   "b": "Tarmoq xavfsizligi va IoT xavfsizligi",
+   "q": "IoT qurilmalarini xavfsiz loyihalash tamoyili qaysi?",
+   "a": [
+    "Boshidanoq xavfsizlik",
+    "Xavfsizlikni oxirida qo'shish yoki umuman qo'shmaslik",
+    "Hech qanday",
+    "Faqat parolsiz ishlash"
+   ],
+   "e": "Security by design."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "HTTP protokoli qaysi transport protokol ustida ishlaydi?",
+   "a": [
+    "TCP",
+    "UDP",
+    "ICMP",
+    "ARP"
+   ],
+   "e": "HTTP/TCP."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "DNS so'rovlari asosan qaysi portda ishlaydi?",
+   "a": [
+    "53",
+    "80",
+    "443",
+    "22"
+   ],
+   "e": "DNS."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "HTTP so'rovi qanday qismlardan iborat?",
+   "a": [
+    "Metod, URL, sarlavha",
+    "Faqat URL",
+    "Faqat parol",
+    "Hech narsa"
+   ],
+   "e": "Request."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "HTTP sarlavhasi (header) Content-Type nimani bildiradi?",
+   "a": [
+    "Ma'lumot turini",
+    "Server nomini",
+    "Foydalanuvchi parolini",
+    "Hech narsani"
+   ],
+   "e": "Content-Type."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "Holatsiz (stateless) protokol nima?",
+   "a": [
+    "So'rovlar mustaqil",
+    "Barcha so'rovlar bir-biriga bog'liq",
+    "Hech narsa",
+    "Faqat shifrlangan"
+   ],
+   "e": "Stateless."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "Sessiya (session) veb-ilovada nima uchun kerak?",
+   "a": [
+    "Holatni saqlash",
+    "Kerak emas",
+    "Faqat bezak",
+    "Serverni o'chirish"
+   ],
+   "e": "Session."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "Polling va push farqi nima?",
+   "a": [
+    "Kim boshlashida",
+    "Ular bir xil",
+    "Push — mijoz so'raydi",
+    "Farqi yo'q"
+   ],
+   "e": "Farq."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "IoT qurilmasi ma'lumotni bulutga qaysi protokol bilan yuborishi mumkin?",
+   "a": [
+    "MQTT yoki HTTP",
+    "Faqat FTP",
+    "Faqat SMTP",
+    "Faqat Telnet"
+   ],
+   "e": "Protokol."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "Telnet nima uchun xavfli?",
+   "a": [
+    "Ma'lumot shifrlanmay uzatiladi",
+    "Juda kuchli shifrlangan",
+    "Xavfli emas",
+    "Faqat sekin"
+   ],
+   "e": "Telnet."
+  },
+  {
+   "b": "Takrorlash",
+   "q": "SSH Telnetdan nimasi bilan afzal?",
+   "a": [
+    "Shifrlangan ulanish",
+    "Shifrlanmagan",
+    "Sekinroq faqat",
+    "Farqi yo'q"
+   ],
+   "e": "SSH."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Arduino da quyidagi kod nima qiladi: digitalWrite(13, HIGH); delay(500); digitalWrite(13, LOW); delay(500);",
+   "a": [
+    "LED ni miltillatadi",
+    "13-pinga ulangan LED ni doimiy yoqib qo'yadi",
+    "Hech narsa qilmaydi",
+    "Kompyuterni o'chiradi"
+   ],
+   "e": "Blink."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Arduino da int qiymat = analogRead(A0); qatori nima qiladi?",
+   "a": [
+    "Analog qiymatni o'qiydi",
+    "A0 pinga qiymat yozadi",
+    "LED ni yoqadi",
+    "Hech narsa"
+   ],
+   "e": "analogRead."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Arduino da if (qiymat > 500) { digitalWrite(8, HIGH); } nima qiladi?",
+   "a": [
+    "Shartli yoqadi",
+    "8-pinni har doim yoqadi",
+    "8-pinni o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "Shart."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Python da socket.socket(socket.AF_INET, socket.SOCK_STREAM) nima yaratadi?",
+   "a": [
+    "TCP IPv4 soketini",
+    "UDP IPv6 soketini",
+    "Fayl",
+    "Papka"
+   ],
+   "e": "Socket."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Python da requests.get(\"https://api.example.com\").status_code nimani qaytaradi?",
+   "a": [
+    "Status kodini",
+    "Sahifa matnini",
+    "Server IP manzilini",
+    "Hech narsani"
+   ],
+   "e": "status_code."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Python da response.json() nima qiladi?",
+   "a": [
+    "JSON ga o'giradi",
+    "Faylni o'chiradi",
+    "Serverni o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "json()."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "MQTT da client.subscribe(\"uy/harorat\") nima qiladi?",
+   "a": [
+    "Mavzuga obuna bo'ladi",
+    "\"uy/harorat\" ga xabar yuboradi",
+    "Brokerni o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "Subscribe."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "MQTT da client.publish(\"uy/chiroq\", \"ON\") nima qiladi?",
+   "a": [
+    "Xabar yuboradi",
+    "Mavzuga obuna bo'ladi",
+    "Brokerga ulanadi faqat",
+    "Hech narsa"
+   ],
+   "e": "Publish."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "MQTT da \"uy/+/harorat\" mavzusidagi \"+\" belgisi nimani bildiradi?",
+   "a": [
+    "Bir darajali joker",
+    "Ko'p darajali joker belgi",
+    "Qo'shish amali",
+    "Hech narsani"
+   ],
+   "e": "Wildcard +."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "MQTT da \"uy/#\" mavzusidagi \"#\" nimani bildiradi?",
+   "a": [
+    "Ko'p darajali joker",
+    "Bitta darajali joker",
+    "Izoh",
+    "Hech narsa"
+   ],
+   "e": "Wildcard #."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "ESP32 da WiFi.begin(ssid, parol) nima qiladi?",
+   "a": [
+    "Wi-Fi ga ulanadi",
+    "Bluetooth ni yoqadi",
+    "Qurilmani o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "WiFi."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Raspberry Pi da GPIO.output(18, GPIO.HIGH) nima qiladi?",
+   "a": [
+    "Pinga signal beradi",
+    "18-pindan o'qiydi",
+    "Qurilmani o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "GPIO."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "Quyidagi HTTP javobida \"Content-Type: application/json\" nimani bildiradi?",
+   "a": [
+    "Javob JSON formatda",
+    "Javob rasm formatda",
+    "Javob yo'q",
+    "Server o'chgan"
+   ],
+   "e": "Content-Type."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "curl -X POST -d '{\"t\":25}' URL buyrug'i nima qiladi?",
+   "a": [
+    "POST so'rov yuboradi",
+    "URL dan ma'lumot oladi GET bilan",
+    "URL ni o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "curl POST."
+  },
+  {
+   "b": "Amaliy dasturlash (kod natijasi)",
+   "q": "ping 8.8.8.8 buyrug'i javob bermasa nimani bildirishi mumkin?",
+   "a": [
+    "Ulanish muammosi",
+    "Kompyuter juda tez ishlayapti",
+    "Hech narsani",
+    "Monitor buzilgan"
+   ],
+   "e": "Ping."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT qurilmasi uchun mikrokontroller tanlashda nimaga e'tibor beriladi?",
+   "a": [
+    "Quvvat va interfeyslar",
+    "Faqat qurilma rangiga",
+    "Hech narsaga",
+    "Faqat brend nomiga"
+   ],
+   "e": "Tanlash."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "Sensordan olingan ma'lumotdagi shovqinni kamaytirish usuli qaysi?",
+   "a": [
+    "Filtrlash",
+    "Ma'lumotni o'chirish",
+    "Sensorni sindirish",
+    "Hech qanday"
+   ],
+   "e": "Filtr."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "Kalibrlash sensorlarda nima uchun kerak?",
+   "a": [
+    "Aniqlikni ta'minlash",
+    "Sensorni bezash",
+    "Kerak emas",
+    "Sensorni sekinlashtirish"
+   ],
+   "e": "Kalibrovka."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT qurilma ma'lumotni qancha tez-tez yuborishi kerak?",
+   "a": [
+    "Vazifaga qarab",
+    "Har doim soniyasiga ming marta",
+    "Hech qachon",
+    "Faqat yilda bir marta"
+   ],
+   "e": "Interval."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT tizimida \"ostona\" (threshold) qiymati nima uchun ishlatiladi?",
+   "a": [
+    "Qiymatdan oshsa harakat",
+    "Qurilmani o'chirish uchun",
+    "Kerak emas",
+    "Faqat bezak"
+   ],
+   "e": "Threshold."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "Aqlli chiroq loyihasida yorug'lik sensori va rele qanday ishlaydi?",
+   "a": [
+    "Qorong'ida yoqiladi",
+    "Yorug' bo'lsa doimo yoqiladi",
+    "Hech qachon yoqilmaydi",
+    "Faqat qo'lda yoqiladi"
+   ],
+   "e": "Avtomatika."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT qurilmaning noto'g'ri ishlashi xavfli bo'lgan sohaga misol qaysi?",
+   "a": [
+    "Tibbiy tizimlar",
+    "O'yinchoq mashinalar faqat",
+    "Hech qaysi",
+    "Faqat bezak chiroqlar"
+   ],
+   "e": "Kritik."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "Watchdog timer nima?",
+   "a": [
+    "Avtomatik qayta yuklovchi",
+    "Soat ilovasi",
+    "It kuzatuvchi kamera",
+    "Hech narsa"
+   ],
+   "e": "Watchdog."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT loyihada prototip nima uchun yaratiladi?",
+   "a": [
+    "G'oyani sinash",
+    "Kerak emas",
+    "Faqat sotish uchun",
+    "Faqat bezak"
+   ],
+   "e": "Prototip."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "Sensorlar tarmog'i (WSN) nima?",
+   "a": [
+    "Simsiz sensorlar tarmog'i",
+    "Kabelli kompyuter tarmog'i",
+    "Faqat bitta sensor",
+    "Hech narsa"
+   ],
+   "e": "WSN."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT da interoperabellik nima?",
+   "a": [
+    "Birgalikda ishlash",
+    "Qurilmalarning bir-birini bloklashi",
+    "Hech narsa",
+    "Faqat bitta ishlab chiqaruvchi"
+   ],
+   "e": "Interoperability."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT standartlarining ahamiyati nima?",
+   "a": [
+    "Moslikni ta'minlaydi",
+    "Ahamiyati yo'q",
+    "Faqat narxni oshiradi",
+    "Qurilmalarni bloklaydi"
+   ],
+   "e": "Standart."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "IoT ning ekologiyaga ijobiy ta'siriga misol qaysi?",
+   "a": [
+    "Aqlli tejash",
+    "Energiya sarfini cheksiz oshirish",
+    "Hech qanday",
+    "Faqat zarar"
+   ],
+   "e": "Ekologiya."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "Elektron chiqindilar (e-waste) muammosi IoT bilan qanday bog'liq?",
+   "a": [
+    "Eskirgan qurilmalar",
+    "Bog'liq emas",
+    "IoT chiqindi hosil qilmaydi",
+    "Faqat qog'oz chiqindi"
+   ],
+   "e": "E-waste."
+  },
+  {
+   "b": "IoT dizayni",
+   "q": "Shaxsiy ma'lumotlar maxfiyligi IoT da nima uchun muhim?",
+   "a": [
+    "Ko'p ma'lumot yig'iladi",
+    "Muhim emas",
+    "Qurilmalar ma'lumot yig'maydi",
+    "Faqat bezak"
+   ],
+   "e": "Privacy."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Gigabit Ethernet tezligi qancha?",
+   "a": [
+    "1 Gbit/s",
+    "10 Mbit/s, eski Ethernet standarti kabi",
+    "1 Kbit/s",
+    "100 Gbit/s doimo"
+   ],
+   "e": "Gigabit."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Tarmoq kabeli turi \"o'ralgan juftlik\" qanday belgilanadi?",
+   "a": [
+    "UTP (Cat5e, Cat6)",
+    "Koaksial kabel, televizordagi kabi",
+    "Optik tola faqat",
+    "USB kabel"
+   ],
+   "e": "UTP."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Optik tolali kabelning afzalligi nima?",
+   "a": [
+    "Tezlik va masofa",
+    "Juda arzon va sekin",
+    "Faqat qisqa masofa",
+    "Afzalligi yo'q"
+   ],
+   "e": "Optika."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "RJ-45 nima?",
+   "a": [
+    "Ethernet kabeli ulagichi",
+    "Elektr vilka",
+    "USB port",
+    "Audio ulagich"
+   ],
+   "e": "RJ-45."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Wi-Fi standartiga misol qaysi?",
+   "a": [
+    "IEEE 802.11",
+    "IEEE 802.3",
+    "USB 3.0",
+    "HDMI"
+   ],
+   "e": "802.11."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Ethernet standarti qaysi?",
+   "a": [
+    "IEEE 802.3",
+    "IEEE 802.11",
+    "Bluetooth 5",
+    "Zigbee"
+   ],
+   "e": "802.3."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "2,4 GHz va 5 GHz Wi-Fi farqi nima?",
+   "a": [
+    "5 GHz tezroq",
+    "2,4 GHz har doim tezroq va uzoqroq",
+    "Farqi yo'q",
+    "5 GHz faqat telefon uchun"
+   ],
+   "e": "Diapazon."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Wi-Fi signalini zaiflashtiruvchi omillar qaysi?",
+   "a": [
+    "Devorlar va masofa",
+    "Faqat xona rangi",
+    "Hech narsa",
+    "Faqat stol"
+   ],
+   "e": "Signal."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Repeater (takrorlagich) nima uchun ishlatiladi?",
+   "a": [
+    "Qamrovni kengaytirish",
+    "Internetni o'chirish",
+    "Fayl siqish",
+    "Hech narsa"
+   ],
+   "e": "Repeater."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "5G tarmog'ining IoT uchun afzalligi nima?",
+   "a": [
+    "Past kechikish",
+    "Yuqori kechikish va kam qurilma",
+    "Afzalligi yo'q",
+    "Faqat ovozli qo'ng'iroq"
+   ],
+   "e": "5G."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "IoT da \"M2M\" nima?",
+   "a": [
+    "Mashinadan mashinaga aloqa",
+    "Odamdan odamga aloqa",
+    "Hech narsa",
+    "Fayl formati"
+   ],
+   "e": "M2M."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Aqlli shahar (smart city) tizimiga misol qaysi?",
+   "a": [
+    "Aqlli svetoforlar",
+    "Oddiy yog'och skameyka",
+    "Qog'oz xarita",
+    "Hech qanday"
+   ],
+   "e": "Smart city."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Aqlli hisoblagichlar (smart meter) nima qiladi?",
+   "a": [
+    "Sarfni o'lchab uzatadi",
+    "Faqat qo'lda yoziladi",
+    "Hech narsa",
+    "Faqat bezak"
+   ],
+   "e": "Smart meter."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Nosimmetrik (asinxron) kommunikatsiyaga misol qaysi IoT da?",
+   "a": [
+    "Xabar navbatlari",
+    "Telefon suhbati real vaqtda",
+    "Hech qanday",
+    "Faqat televizor"
+   ],
+   "e": "Queue."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "IoT ma'lumotlarini tahlil qilishda sun'iy intellektning roli nima?",
+   "a": [
+    "Bashorat qilish",
+    "Roli yo'q",
+    "Ma'lumotni o'chirish",
+    "Faqat bezak"
+   ],
+   "e": "AI."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Prediktiv texnik xizmat (predictive maintenance) nima?",
+   "a": [
+    "Nosozlikni bashorat qilish",
+    "Faqat buzilgandan keyin ta'mirlash",
+    "Hech qachon ta'mirlamaslik",
+    "Hech narsa"
+   ],
+   "e": "PdM."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Geofencing nima?",
+   "a": [
+    "Virtual chegara",
+    "Haqiqiy devor qurish",
+    "Hech narsa",
+    "Fayl turi"
+   ],
+   "e": "Geofencing."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "RFID va NFC farqi nima?",
+   "a": [
+    "NFC qisqa masofali",
+    "Ular mutlaqo bog'liq emas",
+    "RFID faqat telefonlarda",
+    "Farqi yo'q"
+   ],
+   "e": "Farq."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Beacon (mayoq) qurilmalar nima uchun ishlatiladi?",
+   "a": [
+    "Joylashuvni aniqlash",
+    "Dengizda kemalarni yoritish faqat",
+    "Hech narsa",
+    "Musiqa ijro etish"
+   ],
+   "e": "Beacon."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "IoT loyihasini taqdim etishda nima ko'rsatiladi?",
+   "a": [
+    "Muammo va yechim",
+    "Faqat qurilma rangi",
+    "Hech narsa",
+    "Faqat narx"
+   ],
+   "e": "Taqdimot."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Tarmoq dasturchisi qanday bilimlarga ega bo'lishi kerak?",
+   "a": [
+    "Protokollar va xavfsizlik",
+    "Faqat chizmachilik",
+    "Hech qanday",
+    "Faqat buxgalteriya"
+   ],
+   "e": "Kompetensiya."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "IoT mutaxassisi uchun qaysi ko'nikmalar muhim?",
+   "a": [
+    "Elektronika va dasturlash",
+    "Faqat musiqa",
+    "Faqat tarix",
+    "Hech qanday"
+   ],
+   "e": "Kompetensiya."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Tarmoq ilovalarini test qilishda Postman nima uchun ishlatiladi?",
+   "a": [
+    "API ni sinash",
+    "Rasm chizish",
+    "Matn yozish",
+    "O'yin"
+   ],
+   "e": "Postman."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Docker IoT da qanday yordam beradi?",
+   "a": [
+    "Bir xil muhit",
+    "Qurilmani jismonan ta'mirlash",
+    "Hech narsa",
+    "Faqat bezak"
+   ],
+   "e": "Docker."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Mikroservis arxitekturasi nima?",
+   "a": [
+    "Kichik xizmatlarga bo'lish",
+    "Bitta katta monolit dastur",
+    "Hech narsa",
+    "Faqat ma'lumotlar bazasi"
+   ],
+   "e": "Microservices."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Tarmoq dasturida xabar formati kelishilishi nima uchun muhim?",
+   "a": [
+    "Tushunish uchun",
+    "Muhim emas",
+    "Faqat bezak",
+    "Tezlikni kamaytirish uchun"
+   ],
+   "e": "Protokol."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Big-endian va little-endian nima?",
+   "a": [
+    "Baytlar tartibi",
+    "Kabel turlari",
+    "Dasturlash tillari",
+    "Hech narsa"
+   ],
+   "e": "Endianness."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Tarmoq baytlar tartibi (network byte order) qaysi?",
+   "a": [
+    "Big-endian",
+    "Little-endian",
+    "Tasodifiy",
+    "Mavjud emas"
+   ],
+   "e": "Network order."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Tarmoq dasturlashda buffer nima?",
+   "a": [
+    "Vaqtincha xotira",
+    "Kabel himoyasi",
+    "Server nomi",
+    "Hech narsa"
+   ],
+   "e": "Buffer."
+  },
+  {
+   "b": "Qo'shimcha savollar",
+   "q": "Tarmoq dasturlash va IoT fanining o'quvchilar uchun ahamiyati nima?",
+   "a": [
+    "Tizim yaratish ko'nikmasi",
+    "Ahamiyati yo'q",
+    "Faqat nazariy",
+    "Faqat o'yin"
+   ],
+   "e": "Ahamiyat."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "Domen nomi tizimida \"A\" yozuvi nimani bildiradi?",
+   "a": [
+    "Domenni IPv4 manzilga bog'laydi",
+    "Domenni pochta serveriga bog'laydi, MX kabi",
+    "Domenni o'chiradi",
+    "Hech narsa"
+   ],
+   "e": "A record."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "\"MX\" DNS yozuvi nimani bildiradi?",
+   "a": [
+    "Pochta serverini",
+    "IPv4 manzilni faqat",
+    "Sayt sarlavhasini",
+    "Hech narsa"
+   ],
+   "e": "MX."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "HTTP/2 ning HTTP/1.1 dan afzalligi nima?",
+   "a": [
+    "Bitta ulanishda parallel so'rovlar",
+    "Faqat matn uzatish va sekinroq ishlash",
+    "Afzalligi yo'q",
+    "Shifrlashni o'chiradi"
+   ],
+   "e": "HTTP/2."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "Keep-alive (HTTP) nima beradi?",
+   "a": [
+    "Ulanishni qayta ishlatib tezlikni oshiradi",
+    "Har so'rovda yangi ulanish ochib sekinlashtiradi",
+    "Hech narsa",
+    "Ulanishni uzadi"
+   ],
+   "e": "Keep-alive."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "gRPC nima?",
+   "a": [
+    "Yuqori unumdor masofaviy protsedura chaqiruvi freymvorki",
+    "Rasm formati, faqat grafik uchun",
+    "Ma'lumotlar bazasi",
+    "OT"
+   ],
+   "e": "gRPC."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "IoT qurilmalarda vaqtni sinxronlash uchun qaysi protokol ishlatiladi?",
+   "a": [
+    "NTP",
+    "FTP",
+    "SMTP",
+    "ARP"
+   ],
+   "e": "NTP."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "Modbus protokoli qayerda ko'p ishlatiladi?",
+   "a": [
+    "Sanoat avtomatlashtirish tizimlarida",
+    "Ijtimoiy tarmoqlarda",
+    "O'yinlarda",
+    "Hech qayerda"
+   ],
+   "e": "Modbus."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "OPC UA qanday standart?",
+   "a": [
+    "Sanoat ma'lumot almashinuvi standarti",
+    "Video kodek",
+    "Rasm formati",
+    "Brauzer"
+   ],
+   "e": "OPC UA."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "SCADA tizimi nima?",
+   "a": [
+    "Texnologik jarayonlarni masofadan nazorat va boshqarish tizimi",
+    "Matn muharriri",
+    "O'yin",
+    "Antivirus"
+   ],
+   "e": "SCADA."
+  },
+  {
+   "b": "Yakuniy",
+   "q": "PLC (dasturlanadigan mantiqiy kontroller) qayerda ishlatiladi?",
+   "a": [
+    "Sanoat uskunalarini boshqarishda",
+    "Uy kompyuterida o'yin uchun",
+    "Hech qayerda",
+    "Faqat telefonlarda"
+   ],
+   "e": "PLC."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "Tarmoq topologiyasi \"yulduz\" qanday?",
+   "a": [
+    "Barcha qurilmalar markaziy tugunga ulangan",
+    "Qurilmalar bitta umumiy kabelga ketma-ket ulangan",
+    "Qurilmalar halqa bo'ylab ulangan",
+    "Ulanmagan"
+   ],
+   "e": "Star."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "\"Shina\" topologiyasining kamchiligi nima?",
+   "a": [
+    "Asosiy kabel uzilsa butun tarmoq ishlamaydi",
+    "Juda qimmat va murakkab markaziy qurilma talab qiladi",
+    "Kamchiligi yo'q",
+    "Faqat simsiz"
+   ],
+   "e": "Bus."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "Halqa topologiyasida ma'lumot qanday uzatiladi?",
+   "a": [
+    "Tugundan tugunga aylana bo'ylab",
+    "Markaziy server orqali faqat",
+    "Tasodifiy",
+    "Uzatilmaydi"
+   ],
+   "e": "Ring."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "Tarmoq protokoli nima?",
+   "a": [
+    "Ma'lumot almashish qoidalari to'plami",
+    "Tarmoq kabeli",
+    "Kompyuter nomi",
+    "Dastur interfeysi rangi"
+   ],
+   "e": "Protokol."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "Bod (baud) tezligi nimani bildiradi?",
+   "a": [
+    "Ketma-ket aloqada sekundiga signal o'zgarishlari soni",
+    "Internet tarifi narxi",
+    "Kabel uzunligi",
+    "Hech narsa"
+   ],
+   "e": "Baud."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "Half-duplex va full-duplex farqi nima?",
+   "a": [
+    "Full-duplexda bir vaqtda ikki tomonga uzatiladi",
+    "Half-duplexda bir vaqtda ikki tomonga",
+    "Farqi yo'q",
+    "Full-duplex faqat bir tomonga"
+   ],
+   "e": "Duplex."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "IoT qurilmasi \"uyqu\"dan qanday uyg'onadi?",
+   "a": [
+    "Taymer yoki tashqi uzilish signali bilan",
+    "Faqat qo'lda tok berib",
+    "Hech qachon uyg'onmaydi",
+    "Faqat internet orqali"
+   ],
+   "e": "Wake up."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "Arduino da \"millis()\" funksiyasi nima qaytaradi?",
+   "a": [
+    "Dastur boshlanganidan beri o'tgan millisekundlar",
+    "Joriy sana va vaqtni",
+    "Harorat qiymatini",
+    "Hech narsa"
+   ],
+   "e": "millis."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "delay() o'rniga millis() ishlatishning afzalligi nima?",
+   "a": [
+    "Dastur bloklanmay boshqa ishlarni bajaradi",
+    "Dastur to'liq to'xtaydi",
+    "Afzalligi yo'q",
+    "Faqat sekinlashadi"
+   ],
+   "e": "Non-blocking."
+  },
+  {
+   "b": "Qo'shimcha (2)",
+   "q": "IoT va tarmoq texnologiyalari bo'yicha bilim qaysi kasbga yo'l ochadi?",
+   "a": [
+    "IoT muhandisi va tarmoq administratori",
+    "Faqat oshpaz",
+    "Faqat sartarosh",
+    "Hech qaysi"
+   ],
+   "e": "Kasb."
+  }
+ ],
+ "kalit": "tarmoq dasturlash IoT internetga ulangan buyumlar Arduino MQTT soket"
+}

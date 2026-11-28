@@ -117,7 +117,7 @@ CATEGORIES: list[tuple[str, str, list[str]]] = [
         "shaxsiy_kompyuter_arxitekturasi", "dasturlash", "algoritmlar", "malumotlar_bazasi", "kompyuter_tarmoqlari", "kiberxavfsizlik",
         "dasturiy_taminotni_testlash", "iqtisodiyotda_axborot_kommunikatsiya_tex",
         "qishloq_xojaligida_axborot_kommunikatsio", "qurilishda_axborot_texnologiyalari",
-        "texnik_tizimlarda_at", "tibbiyotda_axborot_texnologiyalari", "muhandislik_grafikasi", "raqamli_axborot", "web_dasturlash", "operatsion_tizimlar"]),
+        "texnik_tizimlarda_at", "tibbiyotda_axborot_texnologiyalari", "muhandislik_grafikasi", "raqamli_axborot", "web_dasturlash", "operatsion_tizimlar", "tarmoq_iot"]),
     ("muh", "⚙️ Muhandislik va texnika", [
         "amaliy_matematika", "hisob", "mexanika", "texnik_mexanika", "elektrotexnika", "elektr_jihozlari", "qurilish", "payvandlash",
         "konstruksion_materiallar", "metrologiya", "chizma_geometriya", "issiqlik_texnikasi_va_gidroenergetika",
