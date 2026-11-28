@@ -135,7 +135,7 @@ CATEGORIES: list[tuple[str, str, list[str]]] = [
     ("iqt", "📈 Iqtisodiyot va boshqaruv", ["iqtisodiyot_nazariyasi", "menejment_asoslari", "buxgalteriya_hisobi", "moliya_bank"]),
     ("xiz", "✂️ Yengil sanoat, dizayn va xizmat", ["tikuvchilik", "kompyuter_grafikasi", "pazandachilik", "mehmonxona_turizm"]),
     ("ped", "🎵 San'at va pedagogika", ["maktabgacha_pedagogika", "musiqiy_talim", "pedagogik_mahorat", "psixologiya", "mtt_metodika", "kutubxonashunoslik"]),
-    ("um", "📘 Umumta'lim fanlari", ["matematika", "fizika", "kimyo", "informatika", "jismoniy_tarbiya"]),
+    ("um", "📘 Umumta'lim fanlari", ["matematika", "fizika", "kimyo", "informatika", "jismoniy_tarbiya", "geografiya"]),
 ]
 
 # Qidiruvda qo'shimcha kalit so'zlar (foydalanuvchi boshqacha yozishi mumkin)
