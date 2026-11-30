@@ -111,7 +111,7 @@ class QuestionBank:
 
 # ---------------- yo'nalishlar bo'yicha guruhlash va qidiruv ----------------
 CATEGORIES: list[tuple[str, str, list[str]]] = [
-    ("til", "🗣 Tillar", ["ingliz_tili", "rus_tili", "nemis_tili", "fransuz_tili", "ona_tili_adabiyot"]),
+    ("til", "🗣 Tillar", ["ingliz_tili", "rus_tili", "nemis_tili", "fransuz_tili", "xitoy_tili", "koreys_tili", "fors_tili", "turk_tili", "ona_tili_adabiyot"]),
     ("ijt", "🏛 Ijtimoiy fanlar", ["tarix", "davlat_va_huquq_asoslari", "tarbiya", "chaqiruvga_qadar_tayyorgarlik", "biznes_asoslari", "falsafa", "jinoyat_protsessual"]),
     ("it", "💻 Axborot texnologiyalari", [
         "shaxsiy_kompyuter_arxitekturasi", "dasturlash", "algoritmlar", "malumotlar_bazasi", "kompyuter_tarmoqlari", "kiberxavfsizlik",
@@ -121,7 +121,7 @@ CATEGORIES: list[tuple[str, str, list[str]]] = [
     ("muh", "⚙️ Muhandislik va texnika", [
         "amaliy_matematika", "hisob", "mexanika", "texnik_mexanika", "elektrotexnika", "elektr_jihozlari", "qurilish", "payvandlash",
         "konstruksion_materiallar", "metrologiya", "chizma_geometriya", "issiqlik_texnikasi_va_gidroenergetika",
-        "radiotexnika_antenna", "geodeziya", "mehnat_muhofazasi", "kon_ishi", "neft_gaz", "gaz_chang_tozalash"]),
+        "radiotexnika_antenna", "geodeziya", "mehnat_muhofazasi", "kon_ishi", "neft_gaz", "gaz_chang_tozalash", "suv_kip", "texnologik_loyihalash"]),
     ("tib", "🩺 Tibbiyot", [
         "hamshiralik_ishi", "terapiyada_hamshiralik_ishi", "xirurgiya_hamshiralik", "akusherlik_ginekologiya", "pediatriya_hamshiralik", "farmakologiya", "anatomiya_fiziologiya_patologiya",
         "lotin_tili_va_tibbiy_terminologiya", "mikrobiologiya_virusologiya_va_immunolog", "yuqumli_kasalliklar", "klinik_laboratoriya", "reabilitatsiya", "tor_klinik", "stomatologiya", "farmatsiya", "favqulodda", "dezinfeksiya", "biofizika", "bioetika", "oziq_mikrobiologiya",
@@ -149,7 +149,7 @@ ALIASES: dict[str, str] = {
     "xiz": "tikuv tikuvchi kiyim dizayn yengil sanoat xizmat",
     "ped": "musiqa pedagogika pedagogik",
     "um": "umumtalim",
-    "til": "til tillar language english ingliz rus nemis",
+    "til": "til tillar language english ingliz rus nemis xitoy koreys fors turk",
     "ijt": "ijtimoiy tarix huquq",
 }
 

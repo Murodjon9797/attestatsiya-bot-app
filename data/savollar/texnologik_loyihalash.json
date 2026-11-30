@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Texnologik jarayonlarni loyihalash",
+ "turi": "maxsus",
+ "manba": "Attestatsiya test sinovlariga jalb etiladigan pedagoglar ro'yxatidagi fan; savollar DTS, o'quv dasturlari va darsliklar asosida tuzilgan",
+ "kalit": "texnologik jarayonlarni loyihalash texnologik jarayon mexanik ishlov zagotovka bazalash",
+ "savollar": [
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Mashinasozlikda ishlab chiqarish turini aniqlovchi asosiy ko'rsatkich qaysi?",
+   "a": [
+    "Operatsiyalarni biriktirish koeffitsienti",
+    "Material ishlatish koeffitsienti",
+    "Dastgohlarning yuklanish koeffitsienti",
+    "Texnologiklik koeffitsienti"
+   ],
+   "e": "Ishlab chiqarish turi bir ish joyiga biriktirilgan turli operatsiyalar soni, ya'ni operatsiyalarni biriktirish koeffitsienti bilan aniqlanadi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Operatsiyalarni biriktirish koeffitsienti qanday hisoblanadi?",
+   "a": [
+    "Bir oyda bajariladigan turli operatsiyalar sonining ish joylari soniga nisbati",
+    "Ish joylari sonining bir oyda chiqarilgan detallar nomlari soniga bo'lgan nisbati",
+    "Detal massasining zagotovka massasiga nisbati",
+    "Hisobiy dastgohlar sonining qabul qilingan dastgohlar soniga nisbati"
+   ],
+   "e": "K_b.o = O/R, bu yerda O – bir oyda bajariladigan turli operatsiyalar soni, R – ish joylari soni."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Operatsiyalarni biriktirish koeffitsienti 1 ga teng bo'lsa, ishlab chiqarish turi qaysi?",
+   "a": [
+    "Ommaviy",
+    "Yirik seriyali",
+    "O'rta seriyali",
+    "Mayda seriyali"
+   ],
+   "e": "Ommaviy ishlab chiqarishda har bir ish joyida doimo bitta operatsiya bajariladi, shuning uchun koeffitsient 1 ga teng."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Operatsiyalarni biriktirish koeffitsienti 15 ga teng bo'lsa, ishlab chiqarish turi qaysi hisoblanadi?",
+   "a": [
+    "O'rta seriyali",
+    "Yirik seriyali",
+    "Mayda seriyali",
+    "Ommaviy"
+   ],
+   "e": "Standart bo'yicha koeffitsient 10 dan katta va 20 gacha bo'lsa, o'rta seriyali ishlab chiqarish hisoblanadi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Operatsiyalarni biriktirish koeffitsienti 1 dan katta va 10 gacha bo'lgan oraliq qaysi ishlab chiqarish turiga mos keladi?",
+   "a": [
+    "Yirik seriyali",
+    "O'rta seriyali",
+    "Ommaviy",
+    "Mayda seriyali"
+   ],
+   "e": "Yirik seriyali ishlab chiqarishda bir ish joyiga 10 tagacha operatsiya biriktiriladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Mayda seriyali ishlab chiqarish uchun operatsiyalarni biriktirish koeffitsientining oralig'i qaysi?",
+   "a": [
+    "20 < K ≤ 40",
+    "10 < K ≤ 20",
+    "1 < K ≤ 10",
+    "40 < K ≤ 60"
+   ],
+   "e": "Mayda seriyali ishlab chiqarishda koeffitsient 20 dan 40 gacha bo'ladi, undan yuqorisi yakka ishlab chiqarishga xos."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Yakka ishlab chiqarishga xos xususiyat qaysi?",
+   "a": [
+    "Universal dastgohlar va yuqori malakali ishchilardan foydalanish",
+    "Maxsus agregat dastgohlar va avtomat liniyalardan foydalanish",
+    "Har bir ish joyida faqat bitta operatsiyani doimiy bajarish",
+    "Ish joylarini operatsiyalar ketma-ketligida qat'iy joylashtirish"
+   ],
+   "e": "Yakka ishlab chiqarishda nomenklatura keng, mahsulot kam takrorlanadi, shuning uchun universal jihoz va yuqori malakali ishchilar ishlatiladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Ommaviy ishlab chiqarishning asosiy belgisi qaysi?",
+   "a": [
+    "Bir xil buyumlarning uzoq vaqt uzluksiz chiqarilishi",
+    "Buyumlarning takrorlanuvchi partiyalar bilan chiqarilishi",
+    "Buyumlarning bir yoki bir necha nusxada tayyorlanishi",
+    "Nomenklaturaning keng bo'lib, tez-tez o'zgarib turishi"
+   ],
+   "e": "Ommaviy ishlab chiqarishda tor nomenklaturadagi buyumlar katta hajmda, uzoq vaqt davomida uzluksiz ishlab chiqariladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Seriyali ishlab chiqarishda buyumlar qanday chiqariladi?",
+   "a": [
+    "Davriy takrorlanuvchi partiyalar (seriyalar) bilan",
+    "Faqat bitta nusxada, takrorlanmasdan",
+    "Uzluksiz oqimda, bitta turdagi buyum sifatida",
+    "Faqat buyurtmachi chizmasi bo'yicha bir marta"
+   ],
+   "e": "Seriyali ishlab chiqarishda buyumlar davriy takrorlanuvchi partiyalar ko'rinishida tayyorlanadi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Chiqarish takti deganda nima tushuniladi?",
+   "a": [
+    "Ketma-ket chiqariladigan ikki buyum orasidagi vaqt oralig'i",
+    "Vaqt birligida (smena yoki soat davomida) chiqariladigan buyumlar soni",
+    "Bitta operatsiyani bajarish uchun sarflangan dona vaqt",
+    "Dastgohni partiyaga tayyorlash uchun ketgan vaqt"
+   ],
+   "e": "Takt – oqim liniyasidan ketma-ket chiqadigan ikki buyum orasidagi vaqt oralig'i."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Chiqarish ritmi nimani bildiradi?",
+   "a": [
+    "Vaqt birligida chiqariladigan buyumlar sonini",
+    "Ikki buyum chiqishi orasidagi vaqt oralig'ini",
+    "Bitta buyumga sarflanadigan asosiy vaqtni",
+    "Partiyadagi buyumlarning umumiy sonini"
+   ],
+   "e": "Ritm – vaqt birligida chiqariladigan buyumlar soni bo'lib, taktga teskari kattalikdir."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Chiqarish takti qaysi formula bilan hisoblanadi (F_h – yillik haqiqiy vaqt fondi, soat; N – yillik dastur, dona)?",
+   "a": [
+    "t = 60·F_h / N, min/dona",
+    "t = N / (60·F_h), min/dona",
+    "t = 60·N / F_h, min/dona",
+    "t = F_h·N / 60, min/dona"
+   ],
+   "e": "Takt yillik vaqt fondini daqiqalarda ifodalab, yillik dasturga bo'lish orqali topiladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Dastgohning yillik haqiqiy vaqt fondi 4000 soat, yillik dastur 48 000 dona. Chiqarish takti qancha?",
+   "a": [
+    "5 min/dona",
+    "12 min/dona",
+    "0,5 min/dona",
+    "8 min/dona"
+   ],
+   "e": "t = 60·4000/48000 = 5 min/dona."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Yillik haqiqiy vaqt fondi 3600 soat, takt 2,4 min/dona bo'lsa, yillik dastur qancha?",
+   "a": [
+    "90 000 dona",
+    "86 400 dona",
+    "150 000 dona",
+    "60 000 dona"
+   ],
+   "e": "N = 60·F_h / t = 60·3600/2,4 = 90 000 dona."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Detallar partiyasi hajmi qaysi formula bilan aniqlanadi (N – yillik dastur, a – zaxira kunlari soni, F – yillik ish kunlari soni)?",
+   "a": [
+    "n = N·a / F",
+    "n = N·F / a",
+    "n = F·a / N",
+    "n = N / (a·F)"
+   ],
+   "e": "Partiya hajmi detallarning zaxira kunlari davomidagi ehtiyojini qoplaydigan miqdor sifatida topiladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Yillik dastur 25 000 dona, yillik ish kunlari 250, zaxira 4 kun bo'lsa, partiya hajmi qancha?",
+   "a": [
+    "400 dona",
+    "100 dona",
+    "625 dona",
+    "1000 dona"
+   ],
+   "e": "n = 25000·4/250 = 400 dona."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Oqimli ishlab chiqarishda operatsiyalarni sinxronlash nimani anglatadi?",
+   "a": [
+    "Operatsiyalar davomiyligini taktga teng yoki karrali qilib tenglashtirishni",
+    "Barcha operatsiyalarni bitta universal dastgohda bajarishni",
+    "Detallar partiyasi hajmini zaxira kunlari soniga mos ravishda moslashtirishni",
+    "Asosiy vaqtni yordamchi vaqtga teng qilib tanlashni"
+   ],
+   "e": "Uzluksiz oqim uchun har bir operatsiya davomiyligi taktga teng yoki unga karrali bo'lishi kerak."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Ishlab chiqarish dasturi deganda nima tushuniladi?",
+   "a": [
+    "Belgilangan muddatda chiqariladigan buyumlar nomenklaturasi va miqdori",
+    "Detalga CNC dastgohida ishlov berish uchun tuzilgan boshqaruv dasturi matni",
+    "Texnologik operatsiyalarning ketma-ketlik ro'yxati",
+    "Dastgohlarning yillik ta'mirlash jadvali"
+   ],
+   "e": "Ishlab chiqarish dasturi – rejalashtirilgan davrda chiqariladigan buyumlar turi va soni."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Detallar bo'yicha yillik dasturni hisoblashda ehtiyot qismlar uchun nima hisobga olinadi?",
+   "a": [
+    "Ehtiyot qismlar va yo'qotishlar uchun qo'shimcha foiz",
+    "Dastgohlarning ta'mirlash davri",
+    "Ishchilarning malaka darajasi",
+    "Operatsiyalarni biriktirish koeffitsienti"
+   ],
+   "e": "N_d = N·m·(1 + β/100), bu yerda m – buyumdagi detallar soni, β – ehtiyot qismlar va yo'qotishlar foizi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Buyumning yillik dasturi 10 000 dona, har bir buyumda 2 ta shu detal bor, ehtiyot qismlar uchun 5% qo'shiladi. Detallar bo'yicha yillik dastur qancha?",
+   "a": [
+    "21 000 dona",
+    "20 500 dona",
+    "10 500 dona",
+    "20 000 dona"
+   ],
+   "e": "N_d = 10000·2·1,05 = 21 000 dona."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Uzluksiz oqim liniyasida dona vaqt 6 min, takt 2 min bo'lsa, operatsiyada nechta parallel ish joyi kerak?",
+   "a": [
+    "3 ta",
+    "2 ta",
+    "4 ta",
+    "6 ta"
+   ],
+   "e": "Ish joylari soni = dona vaqt/takt = 6/2 = 3."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Ishlab chiqarish turini dastlabki bosqichda taxminan aniqlashda qaysi ma'lumotlardan foydalaniladi?",
+   "a": [
+    "Yillik dastur va detalning massasi",
+    "Detal materiali va termik ishlov turi",
+    "Sex maydoni va ishchilar soni",
+    "Dastgohlar modeli va ularning narxi"
+   ],
+   "e": "Loyihalashning boshida ishlab chiqarish turi jadvallar bo'yicha yillik dastur va detal massasiga qarab taxminan belgilanadi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Qaysi ishlab chiqarish turida texnologik jarayon eng batafsil – operatsion tavsif shaklida ishlab chiqiladi?",
+   "a": [
+    "Ommaviy va yirik seriyali",
+    "Yakka va tajriba",
+    "Mayda seriyali va yakka",
+    "Ta'mirlash ustaxonalarida"
+   ],
+   "e": "Ommaviy va yirik seriyali ishlab chiqarishda har bir operatsiya batafsil, operatsion kartalar bilan ishlab chiqiladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Yakka ishlab chiqarishda texnologik jarayon odatda qanday shaklda tavsiflanadi?",
+   "a": [
+    "Marshrut tavsifi shaklida",
+    "Har bir o'tish batafsil operatsion tavsifda",
+    "Faqat boshqaruv dasturi shaklida",
+    "Faqat texnik nazorat kartasi shaklida"
+   ],
+   "e": "Yakka ishlab chiqarishda operatsiyalar ketma-ketligi marshrut kartada qisqacha ko'rsatiladi, tafsilotlarni ishchi malakasi hal qiladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Oqimli ishlab chiqarishning oqimsiz ishlab chiqarishdan asosiy afzalligi qaysi?",
+   "a": [
+    "Detallarning operatsiyalar orasida yotib qolish vaqti keskin qisqaradi",
+    "Bir liniyada istalgan nomenklaturani tayyorlash imkoniyati paydo bo'ladi",
+    "Ishchilarning yuqori malakasiga bo'lgan talab ortadi",
+    "Universal jihozlardan foydalanish darajasi oshadi"
+   ],
+   "e": "Oqimli ishlab chiqarishda ishlab chiqarish sikli qisqaradi, oraliq zaxiralar kamayadi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Ko'p nomenklaturali (o'zgaruvchan) oqim liniyasi qaysi ishlab chiqarish turida keng qo'llaniladi?",
+   "a": [
+    "Seriyali ishlab chiqarishda",
+    "Yakka ishlab chiqarishda",
+    "Tajriba ishlab chiqarishida",
+    "Faqat ta'mirlash ishlab chiqarishida"
+   ],
+   "e": "Seriyali ishlab chiqarishda konstruktiv va texnologik o'xshash detallar galma-galdan o'zgaruvchan oqim liniyasida ishlanadi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Ishlab chiqarish turi ommaviydan yakkaga o'tgan sari dona vaqtdagi qaysi tashkil etuvchining ulushi odatda ortadi?",
+   "a": [
+    "Tayyorlov-yakunlash va yordamchi vaqtlarning ulushi",
+    "Faqat asosiy (texnologik) vaqtning ulushi",
+    "Faqat dam olish uchun berilgan vaqt ulushi",
+    "Asosiy vaqtning yordamchi vaqtga nisbati"
+   ],
+   "e": "Yakka ishlab chiqarishda sozlash, o'lchash va o'rnatishga ko'p vaqt ketadi, mexanizatsiyalash darajasi past bo'ladi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Yillik dastur 120 000 dona, ish rejimi ikki smenali, yillik haqiqiy vaqt fondi 4000 soat. Hisobiy dona vaqt 4 min bo'lgan operatsiyaga nechta dastgoh kerak?",
+   "a": [
+    "2 ta",
+    "1 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "e": "Takt t = 60·4000/120000 = 2 min; dastgohlar soni = 4/2 = 2."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Takt 1,5 min, operatsiyaning dona vaqti 4 min. Hisobiy va qabul qilingan dastgohlar soniga ko'ra yuklanish koeffitsienti taxminan qancha?",
+   "a": [
+    "0,89",
+    "0,75",
+    "0,67",
+    "0,95"
+   ],
+   "e": "C_h = 4/1,5 = 2,67, qabul qilingan 3 ta; yuklanish koeffitsienti 2,67/3 ≈ 0,89."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Ommaviy ishlab chiqarishda qanday texnologik jihozlar ustun bo'ladi?",
+   "a": [
+    "Maxsus va agregat dastgohlar, avtomat liniyalar",
+    "Universal tokarlik va frezalash dastgohlari",
+    "Faqat qo'l asboblari va slesarlik dastgohi",
+    "Universal-yig'ma moslamali universal dastgohlar"
+   ],
+   "e": "Katta dastur maxsus, yuqori unumli jihozlarga sarflangan xarajatlarni oqlaydi."
+  },
+  {
+   "b": "Ishlab chiqarish turlari va takt",
+   "q": "Mahsulot nomenklaturasi keng, dastur kichik va sex tez-tez yangi detallarga o'tadi. Qaysi texnologik yechim maqsadga muvofiq?",
+   "a": [
+    "CNC dastgohlari va qayta sozlanadigan moslamalardan foydalanish",
+    "Har bir detal uchun alohida avtomat liniya qurish",
+    "Faqat maxsus agregat dastgohlarni sotib olish",
+    "Har bir detal uchun maxsus shtamp va kondukter tayyorlash"
+   ],
+   "e": "Keng nomenklatura va kichik dasturda tez qayta sozlanadigan CNC jihozlari va moslamalar iqtisodiy jihatdan samarali."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Texnologik jarayon deganda nima tushuniladi?",
+   "a": [
+    "Mehnat predmetining shakli, o'lchami yoki xossalarini o'zgartirishga qaratilgan harakatlar majmui",
+    "Korxonada mahsulot tayyorlash bilan bog'liq barcha ishlab chiqarish va xizmat jarayonlari",
+    "Detalni bir ish joyidan boshqasiga tashish, omborga joylash va saqlash tartibi bilan bog'liq ishlar",
+    "Dastgohga xizmat ko'rsatish va uni ta'mirlash harakatlari yig'indisi"
+   ],
+   "e": "Texnologik jarayon ishlab chiqarish jarayonining mehnat predmeti holatini maqsadli o'zgartiradigan qismidir."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Texnologik operatsiya qanday ta'riflanadi?",
+   "a": [
+    "Bitta ish joyida bajariladigan jarayonning tugallangan qismi",
+    "Bir xil asbob bilan bitta sirtga ishlov berishning tugallangan qismi",
+    "Asbobning sirt bo'ylab bir marta o'tishi natijasida bajariladigan ish",
+    "Zagotovkaning moslamada egallagan har bir qayd etilgan holati"
+   ],
+   "e": "Operatsiya – bir ish joyida, bir yoki bir necha zagotovka ustida uzluksiz bajariladigan texnologik jarayon qismi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Texnologik o'tish qanday ta'riflanadi?",
+   "a": [
+    "Bir asbob va o'zgarmas rejimda bitta sirtga ishlov berish qismi",
+    "Zagotovkani bir marta mahkamlash bilan bajariladigan operatsiya qismi",
+    "Bitta ish joyida bajariladigan texnologik jarayonning tugallangan qismi",
+    "Asbob almashtirish va zagotovkani o'rnatishdan iborat harakatlar"
+   ],
+   "e": "O'tishda ishlov beriladigan sirt, asbob va kesish rejimi o'zgarmaydi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Ishchi yurish (yurish) nima?",
+   "a": [
+    "Asbobning bir marta siljishida bitta qatlam olinadigan qism",
+    "Zagotovkani bir marta mahkamlab bajariladigan operatsiya qismi",
+    "Asbobni ishlov boshlanadigan nuqtaga tez olib kelish harakati",
+    "Moslamaning burilishi natijasida zagotovka holatining keyingi pozitsiyaga o'zgarishi"
+   ],
+   "e": "Bir o'tish bir yoki bir necha ishchi yurishdan iborat bo'lishi mumkin."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "O'rnatish (ustanovka) nima?",
+   "a": [
+    "Zagotovkani bir marta mahkamlash bilan bajariladigan operatsiya qismi",
+    "Zagotovkaning asbobga nisbatan egallagan har bir qayd etilgan holati",
+    "Bir xil asbob bilan bitta sirtga ishlov beriladigan qism",
+    "Dastgohni partiyaga moslab sozlash uchun bajariladigan ishlar"
+   ],
+   "e": "Zagotovka qayta mahkamlansa, yangi o'rnatish boshlanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Pozitsiya deganda nima tushuniladi?",
+   "a": [
+    "Mahkamlangan zagotovkaning asbobga nisbatan har bir qayd etilgan holati",
+    "Zagotovkani qayta mahkamlash bilan bajariladigan operatsiya qismi",
+    "Bir ish joyida bir necha zagotovka ustida bajariladigan texnologik jarayonning tugallangan qismi",
+    "Asbobning bir marta o'tishida olinadigan qatlam qalinligi"
+   ],
+   "e": "Burilish stoli yoki ko'p pozitsiyali moslamada zagotovka qayta mahkamlanmasdan bir necha pozitsiyani egallaydi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Yordamchi o'tishga qaysi misol bo'ladi?",
+   "a": [
+    "Zagotovkani patronga o'rnatish va mahkamlash",
+    "Valning tashqi silindrik sirtini toza yo'nish",
+    "Teshikni razvertka bilan ishlash",
+    "Tekislikni torets freza bilan frezalash"
+   ],
+   "e": "Yordamchi o'tish shakl va o'lchamni o'zgartirmaydi, lekin asosiy o'tishni bajarish uchun zarur."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Val tokarlik dastgohida markazlarda ishlanmoqda: avval bir uchi yo'niladi, so'ng val aylantirilib qayta mahkamlanadi va ikkinchi uchi yo'niladi. Bu operatsiya nechta o'rnatishdan iborat?",
+   "a": [
+    "2 ta",
+    "1 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "e": "Har bir qayta mahkamlash yangi o'rnatish hisoblanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "To'rt pozitsiyali burilish stolida zagotovka bir marta mahkamlanib, ketma-ket parmalash, zenkerlash va razvertkalash bajariladi, to'rtinchi pozitsiyada yuklab-tushiriladi. Bu holatda nechta o'rnatish bor?",
+   "a": [
+    "1 ta",
+    "3 ta",
+    "4 ta",
+    "2 ta"
+   ],
+   "e": "Zagotovka bir marta mahkamlanib bir necha pozitsiyadan o'tgani uchun o'rnatish bitta."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Bir operatsiyada diametri 60 mm bo'lgan sirt avval xomaki, so'ng toza yo'nildi (asbob va surish almashtirildi). Bu necha o'tish?",
+   "a": [
+    "2 ta",
+    "1 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "e": "Asbob yoki rejim o'zgarganda yangi o'tish boshlanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Qo'yim katta bo'lgani uchun bitta sirt bir xil keskich va o'zgarmas rejimda uch marta yo'nildi. Bu qanday ifodalanadi?",
+   "a": [
+    "Bitta o'tish, uchta ishchi yurish",
+    "Uchta o'tish, bitta ishchi yurish",
+    "Uchta operatsiya, uchta o'rnatish",
+    "Bitta operatsiya, uchta pozitsiya"
+   ],
+   "e": "Asbob va rejim o'zgarmagani uchun bu bitta o'tishning uchta ishchi yurishi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Bir vaqtning o'zida bir necha asbob bilan bir necha sirtga ishlov berish qanday o'tish deyiladi?",
+   "a": [
+    "Murakkab (birlashtirilgan) o'tish",
+    "Yordamchi o'tish",
+    "Elementar o'tish",
+    "Ketma-ket o'tish"
+   ],
+   "e": "Ko'p keskichli sozlamalarda bir necha sirtni parallel ishlash murakkab o'tishga misol."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Usul (priyom) nima?",
+   "a": [
+    "Bitta maqsadga yo'naltirilgan ishchining tugallangan harakatlari to'plami",
+    "Asbobning sirt bo'ylab bir marta o'tishida olinadigan metall qatlami",
+    "Zagotovkaning moslamadagi qayd etilgan holati",
+    "Ishlov berish rejimini dastgoh pasporti bo'yicha tanlash qoidasi"
+   ],
+   "e": "Masalan, \"zagotovkani patronga o'rnatish\" yordamchi o'tishi bir necha usuldan iborat bo'ladi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Operatsiyalarni konsentratsiyalash deganda nima tushuniladi?",
+   "a": [
+    "Ko'plab o'tishlarni kam sonli operatsiyalarga birlashtirish",
+    "Jarayonni ko'p sonli oddiy operatsiyalarga bo'lish",
+    "Har bir operatsiyani alohida sexda bajarish",
+    "Operatsiyalar davomiyligini taktga tenglashtirish"
+   ],
+   "e": "Konsentratsiya o'rnatishlar sonini kamaytiradi va sirtlarning o'zaro joylashuv aniqligini oshiradi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Operatsiyalarni differensiatsiyalash qachon maqsadga muvofiq?",
+   "a": [
+    "Oddiy dastgohlardan iborat oqim liniyasini taktga sinxronlashda",
+    "CNC ishlov markazida murakkab korpusni bir o'rnatishda ishlashda",
+    "Yakka ishlab chiqarishda o'rnatishlar sonini kamaytirishda",
+    "Sirtlarning o'zaro joylashuv aniqligini oshirish zarur bo'lganda"
+   ],
+   "e": "Differensiatsiya jarayonni oddiy operatsiyalarga bo'lib, ularni taktga moslash imkonini beradi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Operatsiyalarni konsentratsiyalashning texnologik afzalligi qaysi?",
+   "a": [
+    "Bir o'rnatishda ishlangan sirtlarning o'zaro joylashuv aniqligi yuqori bo'ladi",
+    "Jihoz oddiy va arzon bo'lib, ishchi malakasiga talab sezilarli kamayadi va sozlash osonlashadi",
+    "Har bir operatsiya davomiyligi taktga oson tenglashadi",
+    "Detallarni operatsiyalar orasida tashish hajmi ortadi"
+   ],
+   "e": "Qayta o'rnatish xatoligi bo'lmagani uchun sirtlar orasidagi joylashuv aniqligi oshadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Texnologik jarayonni loyihalashda dastlabki ma'lumotlarga nima kiradi?",
+   "a": [
+    "Detal chizmasi, texnik talablar va yillik ishlab chiqarish dasturi",
+    "Faqat zagotovka chizmasi va dastgohlar ro'yxati",
+    "Faqat operatsion kartalar va eskizlar to'plami",
+    "Ishchilar ro'yxati va ularning ish haqi stavkalari"
+   ],
+   "e": "Loyihalash detal chizmasi, texnik shartlar va dastur asosida boshlanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Texnologik jarayonni loyihalashda zagotovka turini tanlash qaysi bosqichdan keyin bajariladi?",
+   "a": [
+    "Ishlab chiqarish turini aniqlagandan keyin",
+    "Operatsion kartalarni rasmiylashtirgandan so'ng",
+    "Kesish rejimlarini hisoblab chiqqach",
+    "Vaqt normalari belgilanib bo'lingach"
+   ],
+   "e": "Zagotovka turi ishlab chiqarish turi (dastur) ga bog'liq, rejimlar va normalar esa zagotovka tanlangandan keyin hisoblanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Marshrut texnologiyasini tuzishda birinchi navbatda qaysi operatsiyalar bajariladi?",
+   "a": [
+    "Keyingi operatsiyalar uchun texnologik bazalarni tayyorlovchi operatsiyalar",
+    "Eng yuqori aniqlikdagi sirtlarga pardozlash ishlovi",
+    "Rezbalarni kesish, tishlarga ishlov berish va boshqa murakkab shaklli sirtlarni ishlash",
+    "Yakuniy texnik nazorat va yuvish operatsiyalari"
+   ],
+   "e": "Avval bazalar tayyorlanadi, chunki keyingi ishlovlar ularga tayanib bajariladi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Nima uchun eng aniq sirtlarga yakuniy ishlov texnologik jarayon oxirida bajariladi?",
+   "a": [
+    "Keyingi operatsiyalarda shikastlanish va deformatsiya ta'sirini istisno qilish uchun",
+    "Oxirgi operatsiyalarda dastgohlar aniqligi har doim pastroq bo'lgani uchun",
+    "Bu sirtlar uchun qo'yim jadvalda faqat oxirgi operatsiyaga berilgani uchun",
+    "Bunda xomaki ishlov uchun qo'yim talab qilinmay qolgani uchun"
+   ],
+   "e": "Pardozlangan sirtni keyingi xomaki ishlovlarda tashish, mahkamlash va qoldiq kuchlanishlar buzishi mumkin."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Xomaki va toza ishlovni alohida operatsiyalarga ajratishning asosiy sababi nima?",
+   "a": [
+    "Xomaki ishlovdagi katta kuch va qizish deformatsiyalari toza sirtga ta'sir qilmasligi uchun",
+    "Toza ishlovni har doim boshqa sexda bajarish talab qilinishi",
+    "Xomaki ishlovda moylovchi-sovutuvchi suyuqlik ishlatilmasligi",
+    "Toza ishlov uchun zagotovkani qayta bazalash va mahkamlash umuman talab qilinmasligi uchun"
+   ],
+   "e": "Xomaki ishlovdan keyin qoldiq kuchlanishlar qayta taqsimlanadi, shuning uchun toza ishlov keyin bajariladi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Toblashni talab qiladigan po'lat valning marshrutida toblash odatda qayerga joylashtiriladi?",
+   "a": [
+    "Tokarlik ishlovidan keyin, jilvirlashdan oldin",
+    "Zagotovka olingandan so'ng, barcha mexanik ishlovdan oldin",
+    "Jilvirlashdan keyin, eng oxirgi operatsiya sifatida",
+    "Xomaki tokarlikdan oldin, markaz teshiklarini ochishdan avval"
+   ],
+   "e": "Toblangan po'latni tig'li asbob bilan yo'nish qiyin, toblashdagi deformatsiya esa jilvirlashda bartaraf etiladi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Zagotovkadagi ichki kuchlanishlarni kamaytirish uchun quyma korpus uchun qanday termik ishlov xomaki ishlovdan keyin qo'llanishi mumkin?",
+   "a": [
+    "Sun'iy eskirtirish (past haroratli bo'shatish)",
+    "Yuqori chastotali toklar bilan sirtni toblash",
+    "Sementatsiya va undan keyingi toblash",
+    "Azotlash bilan sirtni qattiqlashtirish"
+   ],
+   "e": "Quyma korpuslarda qoldiq kuchlanishlarni kamaytirish va keyingi shakl buzilishining oldini olish uchun eskirtirish qo'llanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Texnologik jarayonning qaysi turi bitta nomdagi detal uchun ishlab chiqiladi?",
+   "a": [
+    "Yakka texnologik jarayon",
+    "Tipaviy texnologik jarayon",
+    "Guruhli texnologik jarayon",
+    "Istiqbolli texnologik jarayon"
+   ],
+   "e": "Yakka texnologik jarayon bir nomdagi, bir xil turdagi o'lchamli mahsulot uchun mo'ljallanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Tipaviy texnologik jarayon nimaga asoslanadi?",
+   "a": [
+    "Umumiy konstruktiv-texnologik belgili detallar sinfi uchun yagona jarayonga",
+    "Har bir detal uchun alohida jihozni ishlab chiqishga",
+    "Faqat bitta operatsiyada bajariladigan ishlarga",
+    "Ishchining shaxsiy tajribasi asosida jarayonni yo'l-yo'lakay, hujjatlarsiz tuzishga"
+   ],
+   "e": "Tipaviy jarayon detallarni sinflarga bo'lib, har bir sinf uchun umumiy marshrut ishlab chiqishga tayanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Texnologik jarayonlarni tipizatsiyalash g'oyasi qaysi olim nomi bilan bog'liq?",
+   "a": [
+    "A. P. Sokolovskiy",
+    "S. P. Mitrofanov",
+    "B. S. Balakshin",
+    "F. Teylor"
+   ],
+   "e": "Tipizatsiya g'oyasini A. P. Sokolovskiy ilgari surgan."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Guruhli ishlov berish usulini ishlab chiqqan olim kim?",
+   "a": [
+    "S. P. Mitrofanov",
+    "A. P. Sokolovskiy",
+    "V. M. Kovan",
+    "F. Teylor"
+   ],
+   "e": "Guruhli texnologiya S. P. Mitrofanov tomonidan ishlab chiqilgan."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Guruhli texnologiyada kompleks detal deganda nima tushuniladi?",
+   "a": [
+    "Guruhdagi barcha detallarning ishlanadigan sirtlarini jamlagan detal",
+    "Guruhdagi eng og'ir, eng murakkab va eng katta o'lchamli haqiqiy detal namunasi",
+    "Faqat bitta operatsiyada to'liq tayyorlanadigan detal",
+    "Yig'ish birligi tarkibiga kiruvchi detallar to'plami"
+   ],
+   "e": "Guruhli moslama va sozlama kompleks detal bo'yicha loyihalanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Guruhli ishlov berishning asosiy afzalligi qaysi?",
+   "a": [
+    "Mayda seriyali ishlab chiqarishda yirik seriyali usullarni qo'llash imkoni",
+    "Har bir detal uchun alohida maxsus dastgoh va maxsus moslama yaratish zaruriyati paydo bo'lishi",
+    "Ishchi malakasiga bo'lgan talabning keskin ortishi",
+    "Moslamalar sonining detallar soniga teng bo'lishi"
+   ],
+   "e": "Detallar guruhlanib umumiy sozlamada ishlanganda partiya kattalashadi va unumli usullar qo'llanadi."
+  },
+  {
+   "b": "Texnologik jarayon tuzilmasi",
+   "q": "Operatsiyalar raqamlanishida qanday tartib keng qo'llaniladi?",
+   "a": [
+    "005, 010, 015 kabi 5 ga karrali raqamlar",
+    "1, 2, 3 kabi ketma-ket butun sonlar",
+    "A, B, C kabi lotin alifbosi harflari ketma-ketligi",
+    "I, II, III kabi rim raqamlari"
+   ],
+   "e": "5 qadamli raqamlash keyinchalik oraga yangi operatsiya kiritish imkonini beradi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "YeSTD qisqartmasi nimani anglatadi?",
+   "a": [
+    "Texnologik hujjatlarning yagona tizimi",
+    "Konstruktorlik hujjatlarining yagona tizimi",
+    "Texnologik tayyorgarlikning yagona tizimi",
+    "Dopusk va o'tqazishlarning yagona tizimi"
+   ],
+   "e": "YeSTD – texnologik hujjatlarni ishlab chiqish, rasmiylashtirish va muomalasi qoidalarini belgilovchi standartlar majmui."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "YeSTD standartlari belgilanishida qaysi sinf raqami ishlatiladi?",
+   "a": [
+    "3",
+    "2",
+    "7",
+    "8"
+   ],
+   "e": "YeSTD standartlari 3-sinfga kiradi (masalan, GOST 3.1118), YeSKD esa 2-sinfga kiradi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "YeSKD standartlari qaysi sinf raqami bilan boshlanadi?",
+   "a": [
+    "2",
+    "3",
+    "14",
+    "25"
+   ],
+   "e": "Konstruktorlik hujjatlarining yagona tizimi standartlari 2-sinf bilan belgilanadi (GOST 2.xxx)."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Marshrut karta (MK) qanday ma'lumotni o'z ichiga oladi?",
+   "a": [
+    "Barcha operatsiyalar ketma-ketligi, jihozlar va mehnat sarfi",
+    "Bitta operatsiyaning o'tishlari, kesish rejimlari va asbob o'lchamlari batafsil",
+    "Faqat zagotovka eskizi va undagi qo'yimlar",
+    "Faqat nazorat qilinadigan parametrlar va o'lchov vositalari"
+   ],
+   "e": "Marshrut karta texnologik jarayonning barcha operatsiyalarini sex, jihoz, osnastka va vaqt normalari bilan qisqa tavsiflaydi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Operatsion karta (OK) nimani tavsiflaydi?",
+   "a": [
+    "Bitta operatsiyani o'tishlar, rejimlar va osnastka bilan",
+    "Detal tayyorlash marshrutini barcha sexlar bo'yicha qisqacha",
+    "Yig'ish birligiga kiruvchi detallar va materiallar ro'yxatini",
+    "Detalni texnik nazoratdan o'tkazish tartibi, nazorat vositalari va natijalarini"
+   ],
+   "e": "Operatsion kartada operatsiya o'tishlarga bo'linib, rejim, asbob va vaqt ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Eskizlar kartasi (KE) qanday vazifani bajaradi?",
+   "a": [
+    "Operatsiya bajarilishi uchun zarur grafik tasvirlarni beradi",
+    "Operatsiyalar ketma-ketligini matn ko'rinishida beradi",
+    "Materiallar sarfi me'yorlarini operatsiyalar bo'yicha jadval ko'rinishida beradi",
+    "Ishchilarning malaka razryadlarini belgilab beradi"
+   ],
+   "e": "Eskizda ishlanadigan sirtlar, bazalar, o'lchamlar va g'adir-budurlik ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Operatsion eskizda ishlov beriladigan sirtlar qanday ajratib ko'rsatiladi?",
+   "a": [
+    "Asosiy chiziqdan 2–3 marta qalinroq chiziq bilan",
+    "Shtrix-punktir o'q chizig'i bilan",
+    "Qizil rangdagi ingichka chiziq",
+    "Uzuq-uzuq ingichka chiziq bilan"
+   ],
+   "e": "Operatsiyada ishlanadigan sirtlar eskizda yo'g'on chiziq bilan belgilanadi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Marshrut kartada \"A\" xizmat belgisi bilan boshlanadigan qatorda nima yoziladi?",
+   "a": [
+    "Sex, uchastka, ish joyi, operatsiya raqami va nomi",
+    "Jihoz (dastgoh) kodi va nomi",
+    "Material kodi va sarf me'yori",
+    "Texnologik osnastka: kesish asboblari, moslamalar va o'lchov vositalari"
+   ],
+   "e": "\"A\" qatorida operatsiya haqidagi asosiy ma'lumotlar, \"B\" qatorida jihoz ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Marshrut kartada \"B\" xizmat belgili qator qaysi ma'lumot uchun mo'ljallangan?",
+   "a": [
+    "Jihoz kodi, nomi va mehnat sarfi ma'lumotlari",
+    "Operatsiya yoki o'tish mazmuni",
+    "Kesish asboblari va moslamalar",
+    "Material va zagotovka ma'lumotlari"
+   ],
+   "e": "\"B\" qatorida dastgoh modeli, ishchi razryadi, vaqt normalari kabi ma'lumotlar yoziladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik hujjatlarda \"T\" xizmat belgisi nimani bildiradi?",
+   "a": [
+    "Texnologik osnastka (asbob, moslama, o'lchov vositasi)",
+    "Texnik nazorat natijalari va nazorat qilinadigan parametrlar",
+    "Termik ishlov rejimi",
+    "Tayyorlov-yakunlash vaqti"
+   ],
+   "e": "\"T\" qatorida operatsiyada ishlatiladigan asbob va moslamalar ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik hujjatlarda \"O\" xizmat belgili qatorda nima yoziladi?",
+   "a": [
+    "Operatsiya yoki o'tishning mazmuni",
+    "Jihozning kodi va nomi",
+    "Ish joyining tartib raqami",
+    "Osnastkaning inventar raqami"
+   ],
+   "e": "\"O\" qatori operatsiya yoki o'tish mazmunini matn ko'rinishida beradi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Operatsion kartada \"R\" xizmat belgisi qaysi ma'lumotga tegishli?",
+   "a": [
+    "Ishlov berish rejimlari",
+    "Ishchi razryadi",
+    "Ta'mirlash davri",
+    "Zagotovka eskizi"
+   ],
+   "e": "\"R\" qatorida kesish chuqurligi, surish, tezlik va aylanishlar soni kabi rejimlar ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik hujjatlar majmuining birinchi varag'i sifatida qaysi hujjat rasmiylashtiriladi?",
+   "a": [
+    "Titul varaq (TL)",
+    "Operatsion karta (OK)",
+    "Eskizlar kartasi (KE)",
+    "Komplektlovchi karta (KK)"
+   ],
+   "e": "Titul varaq hujjatlar to'plamini rasmiylashtirish va imzolar uchun xizmat qiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Komplektlovchi karta (KK) nima uchun mo'ljallangan?",
+   "a": [
+    "Yig'iladigan buyum tarkibidagi detallar va materiallar uchun",
+    "Bitta operatsiyadagi kesish rejimlarini ko'rsatish uchun",
+    "Detal tayyorlash marshrutini ko'rsatish uchun",
+    "Texnik nazorat operatsiyalarini, nazorat vositalari va hajmini tavsiflash uchun"
+   ],
+   "e": "Komplektlovchi karta yig'ish jarayonini komplektlashda ishlatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik yo'riqnoma (TI) qanday hujjat?",
+   "a": [
+    "Ish usullari, xavfsizlik va jarayon xususiyatlarining matnli tavsifi",
+    "Barcha operatsiyalar ketma-ketligining jadvalli tavsifi",
+    "Zagotovka va detal massalarini taqqoslovchi jadval",
+    "Faqat grafik tasvirlardan iborat hujjat"
+   ],
+   "e": "Texnologik yo'riqnoma boshqa hujjatlarda to'liq berib bo'lmaydigan ish usullarini tavsiflaydi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnik nazorat kartasi qaysi ma'lumotni o'z ichiga oladi?",
+   "a": [
+    "Nazorat qilinadigan parametrlar, nazorat vositalari va usullari",
+    "Faqat ishlov berish rejimlari, asosiy va yordamchi vaqt normalari",
+    "Faqat zagotovka turi va material markasi",
+    "Operatsiyalar bo'yicha ish haqi stavkalari"
+   ],
+   "e": "Nazorat kartasida nima, qanday vosita bilan va qay hajmda tekshirilishi ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Marshrut tavsifi bilan operatsion tavsifning asosiy farqi nimada?",
+   "a": [
+    "Operatsion tavsifda o'tishlar va rejimlar batafsil beriladi",
+    "Marshrut tavsifida rejimlar va o'tishlar batafsilroq beriladi",
+    "Operatsion tavsif faqat yakka ishlab chiqarishda tuziladi",
+    "Marshrut tavsifi faqat ommaviy ishlab chiqarishda tuziladi"
+   ],
+   "e": "Marshrut tavsifida operatsiyalar qisqa, operatsion tavsifda esa har bir o'tish bilan to'liq beriladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Marshrut-operatsion tavsif qanday tavsif?",
+   "a": [
+    "Ayrim operatsiyalar qisqa, ayrimlari batafsil berilgan tavsif",
+    "Barcha operatsiyalar matnsiz, faqat operatsion eskizlar orqali berilgan tavsif",
+    "Faqat termik operatsiyalar batafsil yozilgan tavsif",
+    "Faqat nazorat operatsiyalari batafsil yozilgan tavsif"
+   ],
+   "e": "Seriyali ishlab chiqarishda muhim operatsiyalar batafsil, qolganlari marshrut tarzida beriladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Operatsiya nomi texnologik hujjatda qanday yoziladi?",
+   "a": [
+    "Jihoz turiga mos so'z bilan, masalan \"Tokarlik\"",
+    "Ishchining familiyasi va razryadi bilan",
+    "Faqat operatsiyaning tartib raqami bilan, nomsiz va qisqartmasiz",
+    "Detalning nomi va chizma raqami bilan"
+   ],
+   "e": "Operatsiya nomlari jihoz turidan kelib chiqadi: tokarlik, frezalash, jilvirlash va h.k."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik jarayonni loyihalashda qaysi o'lchamlar va talablar bajarilishi shart bo'lgan asos hisoblanadi?",
+   "a": [
+    "Detal chizmasida ko'rsatilgan barcha o'lchamlar va texnik talablar",
+    "Faqat ishchi tomonidan tanlangan va sexda qabul qilingan o'lchamlar",
+    "Faqat zagotovka chizmasidagi gabarit o'lchamlar",
+    "Faqat oldingi zavoddagi hujjatlardagi o'lchamlar"
+   ],
+   "e": "Texnologik jarayon chizmadagi barcha o'lcham, aniqlik va texnik talablarning bajarilishini kafolatlashi kerak."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik hujjatlarni loyihalashda chizmaning texnologik nazoratidan maqsad nima?",
+   "a": [
+    "Konstruksiyaning tayyorlash va nazorat qilish uchun qulayligini baholash",
+    "Chizmadagi yozuvlarning shrift standarti va masshtabga mosligini tekshirish",
+    "Chizma formatini va ramkasini tekshirish",
+    "Chizma nusxalari sonini aniqlash"
+   ],
+   "e": "Texnologik nazorat konstruksiyaning texnologikligini va talablarning bajarilishini tekshiradi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Detal chizmasining normokontroli nimani tekshiradi?",
+   "a": [
+    "Hujjatlarning standartlar talablariga rasmiy mosligini",
+    "Detal tayyorlash variantlarining iqtisodiy samaradorligini taqqoslash",
+    "Detal materialining mustahkamlik hisobini",
+    "Dastgohlarning yuklanish koeffitsientini"
+   ],
+   "e": "Normokontrol hujjatlar standartlar va me'yorlarga muvofiq rasmiylashtirilganini tekshiradi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Operatsion eskizda bazalar va mahkamlash joylari qanday ko'rsatiladi?",
+   "a": [
+    "Tayanch va mahkamlash elementlarining shartli belgilari bilan",
+    "Detal chizmasidagi kesim va qirqimlar bilan",
+    "Faqat matnli izoh bilan, grafik belgisiz",
+    "Rangli shtrixlash bilan"
+   ],
+   "e": "Tayanch, mahkamlash va o'rnatish qurilmalari uchun standart shartli belgilar mavjud."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Operatsion eskizda o'lchamlar qanday beriladi?",
+   "a": [
+    "Shu operatsiyada olinadigan o'lchamlar chetlanishlari bilan",
+    "Detalning barcha yakuniy o'lchamlari chetlanishlarsiz",
+    "Faqat zagotovkaning gabarit o'lchamlari va uning massasi ko'rsatilgan holda",
+    "Faqat keyingi operatsiyada olinadigan o'lchamlar"
+   ],
+   "e": "Eskizda shu operatsiyada bajariladigan operatsion o'lchamlar, chetlanishlar va g'adir-budurlik ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Operatsion eskizda bitta nuqtali tayanch shartli belgisi qaysi bazalash elementini ifodalaydi?",
+   "a": [
+    "Bitta erkinlik darajasini cheklovchi tayanch nuqtasini",
+    "Uchta erkinlik darajasini cheklovchi o'rnatuvchi bazani",
+    "Ikki erkinlik darajasini olib tashlovchi yo'naltiruvchi bazani",
+    "Qo'sh yo'naltiruvchi baza sifatida to'rt harakatni"
+   ],
+   "e": "Har bir tayanch nuqtasi bitta erkinlik darajasini cheklaydi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik hujjatlarda ishchi kasbining kodi va razryadi qaysi qatorda ko'rsatiladi?",
+   "a": [
+    "Jihoz ma'lumotlari yoziladigan \"B\" qatorda",
+    "Operatsiya mazmuni yoziladigan \"O\" qatorda",
+    "Osnastka yoziladigan \"T\" qatorda",
+    "Rejimlar yoziladigan \"R\" qatorda"
+   ],
+   "e": "Marshrut kartaning \"B\" qatorida kasb kodi, razryad va mehnat sarfi ham ko'rsatiladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Mayda seriyali ishlab chiqarishda texnologik jarayon odatda qanday hujjatlar bilan rasmiylashtiriladi?",
+   "a": [
+    "Marshrut karta va zarur hollarda eskizlar kartasi",
+    "Har bir operatsiya uchun operatsion karta va nazorat kartasi",
+    "Faqat CNC uchun boshqaruv dasturi",
+    "Faqat texnologik yo'riqnoma"
+   ],
+   "e": "Mayda seriyada asosiy hujjat marshrut karta bo'lib, murakkab operatsiyalar eskiz bilan to'ldiriladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik hujjatlarda mehnat sarfi uchun ko'rsatiladigan \"T_dona\" nima?",
+   "a": [
+    "Bitta detalga sarflanadigan me'yoriy dona vaqt",
+    "Tayyorlov-yakunlash vaqtining partiyadagi jami",
+    "Dastgohning yillik haqiqiy vaqt fondi",
+    "Detalning sex bo'ylab harakatlanish vaqti"
+   ],
+   "e": "Dona vaqt bitta operatsiyani bir detal uchun bajarishga sarflanadigan me'yoriy vaqt."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "CNC dastgohlari uchun texnologik hujjatlar majmuiga qo'shimcha ravishda nima kiritiladi?",
+   "a": [
+    "Boshqaruv dasturi va sozlash kartasi",
+    "Faqat titul varaq va komplektlovchi karta",
+    "Faqat qo'yimlar jadvali",
+    "Ishchining malaka sertifikati"
+   ],
+   "e": "CNC operatsiyalari uchun boshqaruv dasturi, sozlash xaritasi va asbob kartalari tuziladi."
+  },
+  {
+   "b": "Texnologik hujjatlar (YeSTD)",
+   "q": "Texnologik hujjatlarga o'zgartirish kiritilganda nima rasmiylashtiriladi?",
+   "a": [
+    "O'zgartirish to'g'risidagi xabarnoma",
+    "Yangi titul varaq va hujjatlar to'plamining yangi raqami",
+    "Ishchilar uchun ko'rsatma xati",
+    "Chizmaning yangi nusxasi"
+   ],
+   "e": "Amaldagi hujjatlarga o'zgartirishlar belgilangan tartibda xabarnoma bilan kiritiladi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Zagotovka tanlashda asosiy mezon qaysi?",
+   "a": [
+    "Detal tannarxining minimal bo'lishi",
+    "Zagotovkaning eng yengil bo'lishi",
+    "Zagotovka tayyorlashning eng tez usuli",
+    "Zagotovkaning eng aniq usulda olinishi"
+   ],
+   "e": "Zagotovka va mexanik ishlov xarajatlari yig'indisi eng kam bo'lgan variant tanlanadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Material ishlatish koeffitsienti qanday aniqlanadi?",
+   "a": [
+    "Detal massasining zagotovka massasiga nisbati",
+    "Zagotovka massasining detal massasiga nisbati",
+    "Olinadigan qo'yim hajmining zagotovka hajmiga nisbati",
+    "Mexanik ishlovdagi chiqindining umumiy sarfdagi ulushi"
+   ],
+   "e": "K_m = m_d / m_z; u birga qanchalik yaqin bo'lsa, material shunchalik tejamli ishlatiladi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Detal massasi 3,2 kg, zagotovka massasi 4,0 kg. Material ishlatish koeffitsienti qancha?",
+   "a": [
+    "0,80",
+    "1,25",
+    "0,20",
+    "0,75"
+   ],
+   "e": "K_m = 3,2/4,0 = 0,80."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Ommaviy ishlab chiqarishda murakkab shakldagi po'lat tirsakli val uchun eng maqbul zagotovka qaysi?",
+   "a": [
+    "Hajmiy shtampovkalangan zagotovka",
+    "Erkin bolg'alangan zagotovka",
+    "Prokatdan kesilgan zagotovka",
+    "Qum qolipda quyilgan zagotovka"
+   ],
+   "e": "Shtampovka katta dasturda shaklni detalga yaqinlashtiradi va tolalar yo'nalishini saqlaydi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Yakka ishlab chiqarishda yirik po'lat val uchun qaysi zagotovka maqsadga muvofiq?",
+   "a": [
+    "Erkin bolg'alash bilan olingan zagotovka",
+    "Hajmiy shtampovkalangan zagotovka",
+    "Bosim ostida quyilgan zagotovka",
+    "Eritiladigan model bo'yicha quyilgan zagotovka"
+   ],
+   "e": "Erkin bolg'alash maxsus shtamp talab qilmagani uchun yakka ishlab chiqarishda tejamli."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Pog'onali valning diametrlari bir-biridan kam farq qilsa, odatda qanday zagotovka tanlanadi?",
+   "a": [
+    "Dumaloq prokat",
+    "Hajmiy shtampovka",
+    "Qum qolipga quyma",
+    "Erkin bolg'alash"
+   ],
+   "e": "Diametrlar farqi kichik bo'lsa, prokatdan olingan zagotovkada chiqindi ham kam bo'ladi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Cho'yandan tayyorlanadigan murakkab korpus detallari uchun qaysi zagotovka xos?",
+   "a": [
+    "Quyma",
+    "Prokat",
+    "Shtampovka",
+    "Bolg'alangan"
+   ],
+   "e": "Cho'yan bosim bilan ishlashga yaroqsiz, shuning uchun korpuslar quyish yo'li bilan olinadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Qaysi quyish usuli eng kichik qo'yim va yuqori aniqlik beradi?",
+   "a": [
+    "Eritiladigan model bo'yicha quyish",
+    "Qo'lda tayyorlangan qum qolipga quyish",
+    "Mashinada qoliplangan qum qolipga quyish",
+    "Ochiq qolipga quyish"
+   ],
+   "e": "Eritiladigan model bo'yicha quyishda aniq va toza sirtli quymalar olinadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Alyuminiy qotishmasidan katta seriyada yupqa devorli detallar quyish uchun qaysi usul samarali?",
+   "a": [
+    "Bosim ostida quyish",
+    "Qum qolipga qo'lda quyish",
+    "Erkin bolg'alash",
+    "Markazdan qochma quyish"
+   ],
+   "e": "Bosim ostida quyish rangli qotishmalardan aniq, yupqa devorli quymalarni yuqori unumda beradi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Quvursimon (vtulka) zagotovkalarni quyishda qaysi usul qo'llaniladi?",
+   "a": [
+    "Markazdan qochma quyish",
+    "Eritiladigan model bo'yicha quyish",
+    "Bosim ostida quyish",
+    "Kokilga quyish"
+   ],
+   "e": "Markazdan qochma quyishda suyuq metall aylanayotgan qolip devorlariga siqilib, zich quvursimon quyma hosil qiladi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Qo'yim deganda nima tushuniladi?",
+   "a": [
+    "Ishlov berishda zagotovkadan olib tashlanadigan material qatlami",
+    "Detal o'lchamining ruxsat etilgan eng katta va eng kichik chetlanishi farqi",
+    "Zagotovka va detal massalari nisbati",
+    "Detal o'lchamlari orasidagi bo'shliq"
+   ],
+   "e": "Qo'yim talab etilgan aniqlik va sifatni olish uchun kesib olinadigan qatlam."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Umumiy qo'yim qanday aniqlanadi?",
+   "a": [
+    "Barcha o'tishlar bo'yicha oraliq qo'yimlar yig'indisi sifatida",
+    "Faqat oxirgi pardozlash o'tishidagi qo'yim sifatida",
+    "Zagotovka va detal massalarining farqi sifatida",
+    "Detal dopuski va zagotovka dopuskining o'zaro yig'indisiga teng qiymat sifatida"
+   ],
+   "e": "Umumiy qo'yim zagotovka va tayyor detal o'lchamlari farqiga teng va oraliq qo'yimlardan tarkib topadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Zagotovka diametri 52 mm, tayyor val diametri 46 mm. Bir tomonga to'g'ri keladigan umumiy qo'yim qancha?",
+   "a": [
+    "3 mm",
+    "6 mm",
+    "1,5 mm",
+    "12 mm"
+   ],
+   "e": "Diametr bo'yicha qo'yim 6 mm, bir tomonga 6/2 = 3 mm."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "V. M. Kovan usulida aylanish jismi uchun minimal oraliq qo'yim qanday ifodalanadi?",
+   "a": [
+    "2Z_min = 2(Rz + h + √(Δ² + ε²))",
+    "2Z_min = Rz + h + Δ + ε",
+    "2Z_min = 2(Rz + h) − (Δ + ε)",
+    "2Z_min = 2(Rz·h) + Δ·ε"
+   ],
+   "e": "Formulada oldingi o'tishdagi g'adir-budurlik, defekt qatlam, fazoviy chetlanish va o'rnatish xatoligi hisobga olinadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Minimal qo'yim formulasida \"h\" nimani bildiradi?",
+   "a": [
+    "Oldingi o'tishdan qolgan defekt qatlam chuqurligini",
+    "Joriy o'tishdagi kesish chuqurligini",
+    "Oldingi o'tishdagi g'adir-budurlik balandligini",
+    "Zagotovkaning fazoviy chetlanishini"
+   ],
+   "e": "h – oldingi ishlovdan keyin qolgan buzilgan (defekt) qatlam chuqurligi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Minimal qo'yim formulasida \"ε\" nimani ifodalaydi?",
+   "a": [
+    "Joriy o'tishdagi o'rnatish xatoligini",
+    "Oldingi o'tishdagi defekt qatlamni",
+    "Zagotovkaning egriligini",
+    "Asbobning yeyilishini"
+   ],
+   "e": "ε – bajarilayotgan o'tishda zagotovkani o'rnatishdagi xatolik."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Minimal qo'yim formulasidagi \"Δ\" qaysi xatolik turini ifodalaydi?",
+   "a": [
+    "Oldingi ishlovdan qolgan fazoviy chetlanishlar (egrilik, siljish)",
+    "Joriy o'tishdagi zagotovkani o'rnatish va moslamada mahkamlash xatoligi",
+    "Kesish asbobining o'lchamli yeyilishi",
+    "O'lchov asbobining ko'rsatish xatoligi"
+   ],
+   "e": "Δ – egrilik, o'qdoshsizlik, siljish kabi oldingi o'tishdan qolgan fazoviy chetlanishlar yig'indisi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Qo'yimlarni aniqlashning qaysi usuli ishlov berish sharoitlarini eng to'liq hisobga oladi?",
+   "a": [
+    "Hisob-tahliliy usul",
+    "Tajriba-statistik (jadval) usul",
+    "Ishchining tajribasiga asoslangan usul",
+    "Analog detalga qarab tanlash usuli"
+   ],
+   "e": "Hisob-tahliliy usul oraliq qo'yim tashkil etuvchilarini har bir o'tish bo'yicha hisoblaydi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Qo'yim haddan tashqari katta belgilansa, qanday oqibat yuz beradi?",
+   "a": [
+    "Material, energiya va ishlov vaqti sarfi ortadi",
+    "Defekt qatlam to'liq olib tashlanmay qoladi",
+    "Detal o'lchami dopuskdan kichik bo'lib qoladi",
+    "Kesish kuchi kamayib, aniqlik ortadi"
+   ],
+   "e": "Ortiqcha qo'yim qo'shimcha ishchi yurishlar, material va vaqt isrofiga olib keladi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Qo'yim yetarli bo'lmasa, qanday nuqson paydo bo'lishi mumkin?",
+   "a": [
+    "Sirtda qora dog'lar va defekt qatlam qolishi",
+    "Ishlov vaqtining ortiqcha uzayishi",
+    "Material isrofining ko'payishi",
+    "Asbobning ortiqcha qizib ketishi"
+   ],
+   "e": "Kam qo'yimda zagotovkaning qobig'i va nuqsonli qatlami to'liq olinmaydi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Val yakuniy diametri 40 mm (jilvirlashdan keyin). Jilvirlash uchun diametrga 0,4 mm, toza tokarlik uchun 1,6 mm qo'yim berilgan. Toza tokarlikdan oldingi nominal diametr qancha?",
+   "a": [
+    "42,0 mm",
+    "41,6 mm",
+    "40,4 mm",
+    "42,4 mm"
+   ],
+   "e": "40 + 0,4 = 40,4 mm (jilvirlashdan oldin), 40,4 + 1,6 = 42,0 mm (toza tokarlikdan oldin)."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Teshik yakuniy diametri 30 mm, razvertkalash uchun diametrga 0,2 mm qo'yim berilgan. Razvertkalashdan oldingi zenkerlash diametri nominal qancha bo'ladi?",
+   "a": [
+    "29,8 mm",
+    "30,2 mm",
+    "29,6 mm",
+    "30,0 mm"
+   ],
+   "e": "Teshikda ishlov diametrni oshiradi, shuning uchun oldingi o'lcham 30 − 0,2 = 29,8 mm."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Tashqi sirtlar uchun oraliq o'lchamlarni hisoblashda qanday qoida amal qiladi?",
+   "a": [
+    "Oldingi o'lcham = keyingi o'lcham + qo'yim",
+    "Oldingi o'lcham = keyingi o'lcham − qo'yim",
+    "Oldingi o'lcham qo'yimga bog'liq emas, chizmadan olinadi",
+    "Qo'yim faqat oxirgi o'tish o'lchamiga qo'shiladi"
+   ],
+   "e": "Tashqi sirtda har bir ishlov o'lchamni kichraytiradi, shuning uchun oldingi o'lcham kattaroq."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Zagotovka shaklini detal shakliga yaqinlashtirish nimaga olib keladi?",
+   "a": [
+    "Mexanik ishlov hajmi kamayib, zagotovka narxi ortishi mumkin",
+    "Mexanik ishlov hajmi ortib, zagotovka narxi kamayadi",
+    "Qo'yim ortib, material ishlatish koeffitsienti pasayadi",
+    "Zagotovkaning aniqligi pasayib, qo'yimlar kattalashadi"
+   ],
+   "e": "Aniq zagotovka qimmatroq, ammo mexanik ishlov va material sarfini kamaytiradi; tanlov iqtisodiy taqqoslash bilan hal qilinadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Zagotovka chizmasida qo'yimlar qanday ko'rsatiladi?",
+   "a": [
+    "Detal konturi ingichka, zagotovka konturi asosiy chiziqda",
+    "Faqat matnli texnik talablarda, grafik tasvirsiz",
+    "Zagotovka konturi shtrix-punktir chiziqda, detal ko'rsatilmaydi",
+    "Qo'yim faqat foiz ko'rinishida jadvalda, kontur tasvirlanmaydi"
+   ],
+   "e": "Zagotovka chizmasida tayyor detal konturi ingichka chiziq bilan ham ko'rsatiladi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Shtampovkalangan zagotovkada shtamp qoliplaridan oson chiqishi uchun nima nazarda tutiladi?",
+   "a": [
+    "Shtamp qiyaliklari",
+    "Faqat markaz teshiklari",
+    "Texnologik bo'shliqlar",
+    "Rezbali teshiklar"
+   ],
+   "e": "Shtamp qiyaliklari zagotovkani qolipdan chiqarishni osonlashtiradi va qo'shimcha qo'yim hosil qiladi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Qaysi zagotovka turida metall tolalari detal konturi bo'ylab yo'nalib, mustahkamlikni oshiradi?",
+   "a": [
+    "Hajmiy shtampovkada",
+    "Prokatdan kesib olishda",
+    "Qum qolipga quyishda",
+    "Bosim ostida quyishda"
+   ],
+   "e": "Plastik deformatsiyada tolalar shakl bo'ylab joylashib, mustahkamlik va zarbaga chidamlilik ortadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Oraliq qo'yimning maksimal qiymati minimal qiymatdan nima hisobiga farq qiladi?",
+   "a": [
+    "Oldingi va joriy o'tishlardagi o'lcham dopusklari hisobiga",
+    "Faqat asbob yeyilishi hisobiga",
+    "Faqat termik ishlov deformatsiyasi hisobiga",
+    "Faqat dastgoh quvvati cheklanishi hisobiga"
+   ],
+   "e": "Qo'yim tebranishi o'tishlardagi o'lcham dopusklari bilan aniqlanadi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Payvandlangan zagotovkalar qachon samarali hisoblanadi?",
+   "a": [
+    "Yirik va murakkab detallarni yakka yoki mayda seriyada tayyorlashda",
+    "Kichik detallarni ommaviy ishlab chiqarishda",
+    "Faqat cho'yan korpuslar uchun",
+    "Prokat ko'rinishida chiqarilmaydigan rangli metall va qotishmalardan detallar uchun"
+   ],
+   "e": "Payvandlash murakkab yirik konstruksiyani oddiy elementlardan yig'ish imkonini beradi."
+  },
+  {
+   "b": "Zagotovka tanlash va qo'yimlar",
+   "q": "Ikki variant taqqoslanmoqda: prokatdan zagotovka arzon, lekin mexanik ishlov ko'p; shtampovka qimmat, lekin ishlov kam. Variantni tanlash qanday hal qilinadi?",
+   "a": [
+    "Yillik dastur bo'yicha detal tannarxini taqqoslab",
+    "Har doim prokat tanlanadi, chunki u arzon",
+    "Har doim shtampovka tanlanadi, chunki u aniq",
+    "Zagotovka massasi kichik bo'lgani tanlanadi"
+   ],
+   "e": "Dastur kattalashgan sari shtamp xarajatlari ko'p detalga taqsimlanib, shtampovka foydaliroq bo'ladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Baza deganda nima tushuniladi?",
+   "a": [
+    "Zagotovka holatini belgilovchi sirt, chiziq yoki nuqta",
+    "Dastgohning zagotovka o'rnatiladigan stoli yoki uning tayanch asosi",
+    "Moslamaning zagotovkani siqib turuvchi mahkamlash elementi",
+    "Detal chizmasida o'lchamlar qo'yiladigan ramka chizig'i"
+   ],
+   "e": "Baza – detal yoki zagotovkaga tegishli, uning holatini aniqlash uchun ishlatiladigan sirt, chiziq, nuqta yoki ularning majmui."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Erkin qattiq jism fazoda nechta erkinlik darajasiga ega?",
+   "a": [
+    "6 ta",
+    "3 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "e": "Jism uchta o'q bo'ylab siljishi va shu o'qlar atrofida aylanishi mumkin."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Oltita nuqta qoidasining mohiyati nimada?",
+   "a": [
+    "Zagotovka holatini to'liq aniqlash uchun oltita tayanch nuqta zarur",
+    "Har bir zagotovka oltita moslama yordamida mahkamlanadi",
+    "Zagotovkaning kamida oltita sirtiga mexanik ishlov berilishi shart ekanligi",
+    "Bir operatsiyada oltitadan ko'p o'tish bajarilmaydi"
+   ],
+   "e": "Har bir tayanch nuqta bitta erkinlik darajasini olib tashlaydi, oltitasi jismni to'liq qo'zg'almas qiladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Prizmatik detal bazalashda o'rnatuvchi baza nechta erkinlik darajasidan mahrum qiladi?",
+   "a": [
+    "3 ta",
+    "2 ta",
+    "1 ta",
+    "4 ta"
+   ],
+   "e": "O'rnatuvchi baza bitta o'q bo'ylab siljish va ikki o'q atrofida aylanishni cheklaydi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Yo'naltiruvchi baza zagotovkani nechta erkinlik darajasidan mahrum qiladi?",
+   "a": [
+    "2 ta",
+    "3 ta",
+    "1 ta",
+    "4 ta"
+   ],
+   "e": "Yo'naltiruvchi baza bitta siljish va bitta aylanishni cheklaydi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Tayanch baza nechta erkinlik darajasini cheklaydi?",
+   "a": [
+    "1 ta",
+    "2 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "e": "Tayanch baza bitta siljish yoki bitta aylanishni cheklaydi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Uzun valni prizmaga o'rnatganda prizma qanday baza vazifasini bajaradi?",
+   "a": [
+    "Qo'sh yo'naltiruvchi baza",
+    "O'rnatuvchi baza",
+    "Qo'sh tayanch baza",
+    "Bitta nuqtali tayanch"
+   ],
+   "e": "Uzun silindrik sirt to'rt erkinlik darajasini cheklaydi, bu qo'sh yo'naltiruvchi baza."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Qo'sh yo'naltiruvchi baza nechta erkinlik darajasini cheklaydi?",
+   "a": [
+    "4 ta",
+    "2 ta",
+    "3 ta",
+    "5 ta"
+   ],
+   "e": "U ikki o'q bo'ylab siljish va shu o'qlar atrofida aylanishni cheklaydi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Qisqa silindrik sirt (disk teshigi qisqa barmoqda) qanday baza hisoblanadi?",
+   "a": [
+    "Qo'sh tayanch baza",
+    "Qo'sh yo'naltiruvchi baza",
+    "O'rnatuvchi baza",
+    "Yo'naltiruvchi (ikki nuqtali) baza"
+   ],
+   "e": "Qisqa silindrik sirt faqat ikki siljishni cheklaydi, ya'ni ikkita erkinlik darajasini."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Bazalar vazifasiga ko'ra qanday turlarga bo'linadi?",
+   "a": [
+    "Konstruktorlik, texnologik va o'lchov bazalari",
+    "O'rnatuvchi, yo'naltiruvchi va tayanch bazalar",
+    "Aniq (yaqqol) va yashirin bazalar",
+    "Asosiy, yordamchi va qora bazalar"
+   ],
+   "e": "Vazifasiga ko'ra bazalar konstruktorlik, texnologik va o'lchov bazalariga ajratiladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Texnologik baza qanday baza?",
+   "a": [
+    "Ishlov berishda zagotovka holatini aniqlovchi baza",
+    "Detalning buyumdagi holatini aniqlash uchun ishlatiladigan baza",
+    "Detal o'lchamlari o'lchanadigan boshlang'ich baza",
+    "Faqat chizmada ko'rsatiladigan shartli o'q chizig'i"
+   ],
+   "e": "Texnologik baza ishlov berishda zagotovkani asbobga nisbatan joylashtirish uchun xizmat qiladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "O'lchov bazasi nima?",
+   "a": [
+    "Zagotovka yoki asbob holatini aniqlashda o'lchash boshlanadigan baza",
+    "Detalning yig'ilgan buyumdagi holatini aniqlovchi baza",
+    "Zagotovkani moslamaga o'rnatishda tayanch bo'luvchi sirt",
+    "Dastgoh stolida asbob o'rnatiladigan sirt"
+   ],
+   "e": "O'lchov bazasidan bajarilgan o'lchamlar hisoblab boriladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Konstruktorlik bazalari qanday turlarga bo'linadi?",
+   "a": [
+    "Asosiy va yordamchi bazalar",
+    "Qora va toza bazalar",
+    "O'rnatuvchi va tayanch bazalar",
+    "Yaqqol va yashirin bazalar"
+   ],
+   "e": "Asosiy baza detalning o'z holatini, yordamchi baza esa unga biriktiriladigan detallar holatini belgilaydi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Yashirin baza deganda nima tushuniladi?",
+   "a": [
+    "Tasavvurdagi tekislik, o'q yoki nuqta ko'rinishidagi baza",
+    "Detal ichida joylashgan va ko'rinmaydigan teshik sirti",
+    "Ishlov berishdan keyin kesib olib tashlanadigan yordamchi texnologik sirt",
+    "Moslama korpusida yashiringan tayanch elementi"
+   ],
+   "e": "Masalan, simmetriya tekisligi yoki o'q yashirin baza bo'lishi mumkin."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Bazalar birligi prinsipi nimani talab qiladi?",
+   "a": [
+    "Texnologik va o'lchov (konstruktorlik) bazalarining mos tushishini",
+    "Barcha operatsiyalarda bitta moslama va bitta mahkamlash sxemasidan foydalanishni",
+    "Barcha sirtlarga bitta asbob bilan ishlov berishni",
+    "Bazaviy sirtlarni eng oxirgi operatsiyada ishlashni"
+   ],
+   "e": "Bazalar mos tushganda bazalash xatoligi nolga teng bo'ladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Bazalar doimiyligi prinsipi nimani anglatadi?",
+   "a": [
+    "Ko'p operatsiyalarda bir xil bazalardan foydalanishni",
+    "Bazalarni har bir operatsiyada yangisiga almashtirishni",
+    "Bazalarni faqat birinchi operatsiyada ishlatishni",
+    "Faqat qora bazalardan foydalanishni"
+   ],
+   "e": "Bazalar almashtirilmasa, qayta bazalash xatoliklari to'planmaydi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Qora (xomaki) baza qanday baza?",
+   "a": [
+    "Hali ishlov berilmagan sirtdan iborat texnologik baza",
+    "Termik ishlovdan keyin qoraygan sirt",
+    "Faqat cho'yan detallarda uchraydigan baza",
+    "Eng oxirgi operatsiyada ishlatiladigan baza"
+   ],
+   "e": "Qora baza birinchi operatsiyada ishlatiladi, chunki boshqa ishlangan sirt hali yo'q."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Qora bazani tanlashda qaysi tavsiya to'g'ri?",
+   "a": [
+    "Ishlov berilmaydigan yoki eng kichik qo'yimli tekis sirtni tanlash",
+    "Eng g'adir-budur, quyma chok va qolip ajralish chizig'i joylashgan sirtni tanlash",
+    "Qora bazani bir necha operatsiyada qayta-qayta ishlatish",
+    "Eng katta qo'yimli sirtni bazaga olish"
+   ],
+   "e": "Qora baza ishlanmaydigan sirtlarning to'g'ri joylashuvini va qo'yimning bir tekis taqsimlanishini ta'minlashi kerak."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Nima uchun qora bazadan faqat bir marta foydalanish tavsiya etiladi?",
+   "a": [
+    "Uning noaniq shakli qayta o'rnatishda katta joylashuv xatoligi beradi",
+    "Qora baza birinchi operatsiyadan keyin sirt sifatida butunlay yo'qolib ketishi sababli",
+    "Qora bazada mahkamlash kuchi umuman qo'llanmaydi",
+    "Standartlar qora bazani ikki marta ko'rsatishni taqiqlaydi"
+   ],
+   "e": "Ishlanmagan sirtning g'adir-budurligi va shakl xatolari qayta o'rnatishda takrorlanmas xato beradi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Bazalash xatoligi qachon nolga teng bo'ladi?",
+   "a": [
+    "Texnologik va o'lchov bazalari mos tushganda",
+    "Zagotovka kuchli mahkamlanganda",
+    "Moslama aniq tayyorlanganda",
+    "Kesish tezligi kamaytirilganda"
+   ],
+   "e": "Bazalash xatoligi o'lchov bazasining texnologik bazaga nisbatan holati tebranishidan kelib chiqadi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "O'rnatish xatoligi qaysi tashkil etuvchilardan iborat?",
+   "a": [
+    "Bazalash, mahkamlash va moslama holati xatoliklaridan",
+    "Faqat asbob yeyilishi va termik deformatsiyadan",
+    "Faqat dastgoh shpindelining urishidan",
+    "O'lchov vositasi va o'lchovchi xatoligidan"
+   ],
+   "e": "ε_o = ε_b + ε_m + ε_moslama (vektor yig'indisi)."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Diametri d (dopuski Td) bo'lgan val 90° li prizmaga o'rnatilgan. Val o'qidan o'lchanadigan o'lcham uchun bazalash xatoligi qancha?",
+   "a": [
+    "ε_b ≈ 0,707·Td",
+    "ε_b ≈ 0,207·Td",
+    "ε_b ≈ 1,207·Td",
+    "ε_b = 0"
+   ],
+   "e": "ε_b = Td/(2·sin(α/2)) = Td/(2·sin45°) ≈ 0,707·Td."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "90° li prizmada val pastki yasovchisidan o'lchanadigan o'lcham uchun bazalash xatoligi qancha?",
+   "a": [
+    "ε_b ≈ 0,207·Td",
+    "ε_b ≈ 0,707·Td",
+    "ε_b ≈ 1,207·Td",
+    "ε_b = 0,5·Td"
+   ],
+   "e": "ε_b = (Td/2)·(1/sin(α/2) − 1) ≈ 0,207·Td."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "90° li prizmada val yuqori yasovchisidan o'lchanadigan o'lcham uchun bazalash xatoligi qancha?",
+   "a": [
+    "ε_b ≈ 1,207·Td",
+    "ε_b ≈ 0,207·Td",
+    "ε_b ≈ 0,707·Td",
+    "ε_b = Td"
+   ],
+   "e": "ε_b = (Td/2)·(1/sin(α/2) + 1) ≈ 1,207·Td."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Val dopuski 0,1 mm, 90° li prizmaga o'rnatilib, o'qidan o'lcham bilan shponka ariqchasi frezalanmoqda. Bazalash xatoligi taxminan qancha?",
+   "a": [
+    "0,071 mm",
+    "0,021 mm",
+    "0,121 mm",
+    "0,050 mm"
+   ],
+   "e": "ε_b = 0,707·0,1 ≈ 0,071 mm."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Korpus detalni tekislik va ikki teshik bo'yicha bazalashda nima uchun barmoqlardan biri qirqilgan (romb) shaklda bo'ladi?",
+   "a": [
+    "Ortiqcha bazalash tufayli teshiklar barmoqlarga tiqilib qolmasligi uchun",
+    "Zagotovkani barmoqlarga tezroq kiydirish uchun, bunda bazalash aniqligi ahamiyatsiz",
+    "Barmoqni tayyorlashni arzonlashtirish uchun",
+    "Mahkamlash kuchini kamaytirish uchun"
+   ],
+   "e": "Qirqilgan barmoq faqat bitta yo'nalishda cheklaydi va teshiklararo masofa dopuskini kompensatsiya qiladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Tekislik va ikki teshik sxemasida silindrik barmoq nechta erkinlik darajasini cheklaydi?",
+   "a": [
+    "2 ta",
+    "1 ta",
+    "3 ta",
+    "4 ta"
+   ],
+   "e": "Qisqa silindrik barmoq qo'sh tayanch baza vazifasini bajarib, ikki siljishni cheklaydi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Valga markazlarda ishlov berishda qaysi baza ishlatiladi?",
+   "a": [
+    "Markaz teshiklari orqali hosil bo'lgan yashirin o'q",
+    "Valning tashqi xomaki silindrik sirti",
+    "Valning torets sirti va shponka ariqchasi",
+    "Patron kulachoklari tegib turgan sirt"
+   ],
+   "e": "Markaz teshiklari valning o'qini qayta-qayta bir xil tiklash imkonini beradi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Chizmadagi o'lcham konstruktorlik bazasidan berilgan, ammo ishlov boshqa texnologik bazadan bajariladi. Bunda texnolog nima qilishi kerak?",
+   "a": [
+    "O'lcham zanjirini hisoblab, texnologik o'lcham va dopuskni qayta aniqlash",
+    "Chizmadagi o'lcham va dopuskni o'zgarishsiz qoldirish",
+    "Detal dopuskini texnologik qulaylik uchun o'zboshimchalik bilan kengaytirib yuborish",
+    "Bazani tanlamasdan ishlovni boshlash"
+   ],
+   "e": "Bazalar mos kelmaganda texnologik o'lchamlar o'lcham zanjirini yechish orqali topiladi."
+  },
+  {
+   "b": "Bazalash va bazalar",
+   "q": "Disk shaklidagi detal uch kulachokli o'z-o'zidan markazlashuvchi patronda qisqa uzunlik bo'yicha mahkamlangan. Kulachoklar qanday baza vazifasini bajaradi?",
+   "a": [
+    "Qo'sh tayanch baza",
+    "Qo'sh yo'naltiruvchi baza",
+    "O'rnatuvchi baza",
+    "Tayanch baza"
+   ],
+   "e": "Qisqa qamrovli mahkamlashda kulachoklar faqat ikki radial siljishni cheklaydi, torets esa o'rnatuvchi baza bo'ladi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Dopusk va o'tqazishlar yagona tizimida (ISO) nechta kvalitet mavjud?",
+   "a": [
+    "20 ta",
+    "18 ta",
+    "12 ta",
+    "22 ta"
+   ],
+   "e": "Kvalitetlar 01, 0, 1, 2, ..., 18 bo'lib, jami 20 ta."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Kvalitet raqami ortgan sari dopusk qanday o'zgaradi?",
+   "a": [
+    "Kattalashadi, aniqlik pasayadi",
+    "Kichrayadi, aniqlik ortadi",
+    "O'zgarmaydi, faqat chetlanish belgisi o'zgaradi",
+    "Faqat nominal o'lchamga bog'liq ravishda kichrayadi"
+   ],
+   "e": "Kvalitet raqami kattalashsa, dopusk kengayib, aniqlik pasayadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "1–500 mm oralig'idagi o'lchamlar uchun dopusk birligi qaysi formula bilan aniqlanadi (D – o'rtacha geometrik o'lcham, mm)?",
+   "a": [
+    "i = 0,45·∛D + 0,001·D, mkm",
+    "i = 0,45·D + 0,001·∛D, mkm",
+    "i = 0,001·∛D + 0,45, mkm",
+    "i = 0,45·√D + 0,1·D, mkm"
+   ],
+   "e": "Dopusk birligi o'lchamga bog'liq ravishda kub ildiz va chiziqli qo'shiluvchi orqali hisoblanadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "IT7 kvaliteti dopuski nechta dopusk birligiga teng?",
+   "a": [
+    "16·i",
+    "10·i",
+    "25·i",
+    "40·i"
+   ],
+   "e": "IT6 = 10i, IT7 = 16i, IT8 = 25i, IT9 = 40i."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "IT11 kvaliteti dopuski nechta dopusk birligiga teng?",
+   "a": [
+    "100·i",
+    "64·i",
+    "160·i",
+    "40·i"
+   ],
+   "e": "IT10 = 64i, IT11 = 100i, IT12 = 160i."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Kvalitet bir pog'ona oshganda (IT6 dan boshlab) dopusk taxminan necha marta ortadi?",
+   "a": [
+    "≈ 1,6 marta",
+    "≈ 2 marta",
+    "≈ 1,1 marta",
+    "≈ 3 marta"
+   ],
+   "e": "IT6 dan boshlab dopusklar maxraji ≈ 1,6 bo'lgan geometrik progressiya bo'yicha o'sadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Ishlov berishning o'rtacha iqtisodiy aniqligi deganda nima tushuniladi?",
+   "a": [
+    "Normal sharoitda me'yoriy vaqtdan oshmagan holda erishiladigan aniqlik",
+    "Eng yuqori malakali ishchi erishishi mumkin bo'lgan chegaraviy aniqlik",
+    "Dastgoh pasportida ko'rsatilgan geometrik aniqlik",
+    "Detal chizmasida ko'rsatilgan eng qat'iy dopusk"
+   ],
+   "e": "Iqtisodiy aniqlik soz jihozda, normal malakali ishchi tomonidan me'yoriy vaqt sarflab olinadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Toza tokarlik ishlovida odatda qaysi kvalitet iqtisodiy jihatdan erishiladi?",
+   "a": [
+    "IT8–IT9",
+    "IT5–IT6",
+    "IT12–IT14",
+    "IT14–IT16"
+   ],
+   "e": "Toza tokarlik o'rtacha IT8–IT9 aniqlik, jilvirlash esa IT6–IT7 aniqlik beradi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "IT6–IT7 aniqlikdagi tashqi silindrik sirt qaysi yakuniy ishlov bilan iqtisodiy jihatdan olinadi?",
+   "a": [
+    "Toza jilvirlash",
+    "Xomaki tokarlik",
+    "Xomaki frezalash",
+    "Parmalash"
+   ],
+   "e": "Jilvirlash IT6–IT7 aniqlik va Ra 0,4–0,8 mkm g'adir-budurlikni ta'minlaydi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Ra parametri nimani ifodalaydi?",
+   "a": [
+    "Profilning o'rtacha arifmetik og'ishini",
+    "Profil notekisliklarining eng katta balandligini",
+    "Notekisliklarning o'rtacha qadamini",
+    "Profilning tayanch uzunligini"
+   ],
+   "e": "Ra – baza uzunlik doirasida profil og'ishlari absolyut qiymatlarining o'rtacha arifmetigi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Rz parametri qanday aniqlanadi?",
+   "a": [
+    "Profil notekisliklarining o'n nuqta bo'yicha balandligi sifatida",
+    "Baza uzunlikdagi profil og'ishlarining o'rtacha arifmetik qiymati sifatida",
+    "Notekisliklar qadamining o'rtacha qiymati sifatida",
+    "Profilning nisbiy tayanch uzunligi sifatida"
+   ],
+   "e": "Rz – beshta eng baland cho'qqi va beshta eng chuqur botiqning o'rtacha absolyut qiymatlari yig'indisi (an'anaviy ta'rif)."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "G'adir-budurlik nima sababdan paydo bo'ladi?",
+   "a": [
+    "Asbob kesuvchi qismi izi, tebranish va plastik deformatsiya tufayli",
+    "Detal materialining kimyoviy tarkibi va undagi legirlovchi elementlar tufayli",
+    "Faqat o'lchov asbobining noaniqligi tufayli",
+    "Faqat zagotovka massasining kattaligi tufayli"
+   ],
+   "e": "Mikronotekisliklar surish izi, tebranish, qurilish o'simtasi va deformatsiyadan hosil bo'ladi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Tokarlik ishlovida surishni kamaytirish g'adir-budurlikka qanday ta'sir qiladi?",
+   "a": [
+    "G'adir-budurlik kamayadi, sirt silliqroq bo'ladi",
+    "G'adir-budurlik ortadi, sirt qo'polroq bo'ladi",
+    "G'adir-budurlik o'zgarmaydi",
+    "Faqat sirt qattiqligi ortadi"
+   ],
+   "e": "Surish kamayganda asbob izlari orasidagi qadam va notekislik balandligi kamayadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Keskich uchi radiusi r = 1 mm, surish s = 0,4 mm/ayl. Nazariy notekislik balandligi (Rmax ≈ s²/8r) qancha?",
+   "a": [
+    "20 mkm",
+    "50 mkm",
+    "2 mkm",
+    "160 mkm"
+   ],
+   "e": "Rmax = 0,16/8 = 0,02 mm = 20 mkm."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Keskich uchi radiusini oshirish (boshqa shartlar o'zgarmasa) g'adir-budurlikka qanday ta'sir qiladi?",
+   "a": [
+    "Nazariy g'adir-budurlik kamayadi",
+    "Nazariy g'adir-budurlik ortadi",
+    "G'adir-budurlikka ta'sir qilmaydi",
+    "Faqat to'lqinsimonlik ortadi"
+   ],
+   "e": "Rmax ≈ s²/8r formulasiga ko'ra radius ortsa, notekislik balandligi kamayadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Qaysi ishlov odatda eng kichik g'adir-budurlik (Ra 0,1 mkm va undan kam) beradi?",
+   "a": [
+    "Xoninglash va superfinishlash",
+    "Toza tokarlik",
+    "Zenkerlash",
+    "Toza frezalash"
+   ],
+   "e": "Abraziv pardozlash usullari juda silliq sirt beradi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Texnologik tizim (DMAD) deganda nima tushuniladi?",
+   "a": [
+    "Dastgoh – moslama – asbob – detal tizimi",
+    "Dastur – moslama – avtomat – dastgoh tizimi",
+    "Detal – material – aniqlik – dopusk tizimi",
+    "Dastgoh – mexanizm – agregat – dvigatel tizimi"
+   ],
+   "e": "Ishlov aniqligi butun texnologik tizim elementlarining aniqligi va bikrligiga bog'liq."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Texnologik tizim bikrligi qanday aniqlanadi?",
+   "a": [
+    "Radial kesish kuchining shu yo'nalishdagi siljishga nisbati",
+    "Kesish kuchining kesish tezligiga nisbati",
+    "Siljishning kesish kuchiga ko'paytmasi",
+    "Dastgoh massasining detal massasiga nisbati"
+   ],
+   "e": "j = P_y / y, N/mm."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Radial kuch P_y = 1200 N, tizim bikrligi j = 20 000 N/mm. Elastik siljish qancha?",
+   "a": [
+    "0,06 mm",
+    "0,6 mm",
+    "0,006 mm",
+    "16,7 mm"
+   ],
+   "e": "y = P_y/j = 1200/20000 = 0,06 mm."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Uzun nozik valni markazlarda yo'nishda valning o'rtasida diametr kattaroq chiqadi. Sababi nima?",
+   "a": [
+    "Val o'rtasida bikrlik kichik bo'lib, radial kuchdan ko'proq egiladi",
+    "Val o'rtasida kesish tezligi eng katta bo'ladi",
+    "Asbob val o'rtasida tezroq yeyiladi",
+    "Val o'rtasida material qattiqligi uchlariga nisbatan doimo kamroq bo'lgani sababli"
+   ],
+   "e": "Egilish tufayli asbob val o'rtasida kamroq metall oladi va bochkasimon shakl hosil bo'ladi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Uzun nozik valga ishlov berishda egilishni kamaytirish uchun qaysi moslama qo'llaniladi?",
+   "a": [
+    "Luneta",
+    "Kondukter",
+    "Bo'luvchi kallak",
+    "Magnitli plita"
+   ],
+   "e": "Qo'zg'almas yoki harakatlanuvchi luneta valni qo'shimcha tayanch bilan ta'minlaydi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Ishlov berish xatoliklari xarakteriga ko'ra qanday turlarga bo'linadi?",
+   "a": [
+    "Sistematik (doimiy va o'zgaruvchan) va tasodifiy",
+    "Faqat dastgoh va faqat asbob xatoliklari",
+    "Faqat o'lchov va faqat bazalash xatoliklari",
+    "Ichki va tashqi xatoliklar"
+   ],
+   "e": "Sistematik xatoliklar qonuniyatga bo'ysunadi, tasodifiylari esa statistik usullar bilan baholanadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Asbobning o'lchamli yeyilishi qanday xatolik turiga kiradi?",
+   "a": [
+    "Qonuniy o'zgaruvchan sistematik xatolik",
+    "Doimiy sistematik xatolik",
+    "Tasodifiy xatolik",
+    "Qo'pol xatolik (brak)"
+   ],
+   "e": "Yeyilish vaqt o'tishi bilan qonuniy ravishda ortib boradi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Tasodifiy xatoliklar taqsimoti ko'pincha qaysi qonunga bo'ysunadi?",
+   "a": [
+    "Normal taqsimot (Gauss) qonuniga",
+    "Tekis taqsimot qonuniga",
+    "Eksponensial taqsimot qonuniga",
+    "Puasson taqsimot qonuniga"
+   ],
+   "e": "Ko'p mustaqil omillar ta'sirida o'lchamlar tarqoqligi normal qonunga yaqin bo'ladi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Normal taqsimotda o'lchamlarning amaliy tarqoqlik maydoni qanchaga teng deb olinadi?",
+   "a": [
+    "6σ",
+    "3σ",
+    "2σ",
+    "σ"
+   ],
+   "e": "±3σ oralig'ida qiymatlarning taxminan 99,73% i joylashadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Tarqoqlik maydoni 6σ = 0,08 mm, o'lcham dopuski 0,10 mm, tarqoqlik markazi dopusk o'rtasiga to'g'ri keladi. Brak bo'ladimi?",
+   "a": [
+    "Amalda yo'q, chunki 6σ dopuskdan kichik",
+    "Ha, chunki 6σ dopuskdan katta",
+    "Ha, detallarning yarmi brak bo'ladi",
+    "Aniqlab bo'lmaydi, σ ma'lum emas"
+   ],
+   "e": "Tarqoqlik dopusk ichida to'liq sig'adi, demak brak ehtimoli juda kichik."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Seriyali va ommaviy ishlab chiqarishda o'lcham aniqligini ta'minlashning asosiy usuli qaysi?",
+   "a": [
+    "Oldindan o'lchamga sozlangan dastgohda avtomatik olish",
+    "Sinov yurishlari va har bir detalni alohida o'lchash usuli",
+    "Har bir detalni alohida belgilash (razmetka) usuli",
+    "Har bir detalni slesar tomonidan moslash usuli"
+   ],
+   "e": "Avtomatik olish usulida asbob bir marta sozlanadi va partiya shu sozlamada ishlanadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Yakka ishlab chiqarishda o'lcham aniqligi ko'pincha qanday ta'minlanadi?",
+   "a": [
+    "Sinov yurishlari va o'lchashlar usuli bilan",
+    "Avtomatik o'lchamga sozlangan dastgoh bilan",
+    "Faqat maxsus agregat dastgoh bilan",
+    "Avtomat liniyada faol nazorat bilan"
+   ],
+   "e": "Yakka ishlab chiqarishda ishchi sinov qirindi olib, o'lchab, asbobni ketma-ket tuzatadi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Toza tokarlik bilan Ra 3,2 mkm olinadi, chizmada Ra 0,4 mkm talab qilingan. Texnolog nima qilishi kerak?",
+   "a": [
+    "Marshrutga keyingi jilvirlash operatsiyasini qo'shish",
+    "Tokarlikda kesish tezligini nolga yaqinlashtirish",
+    "Chizmadagi talabni Ra 3,2 ga o'zgartirib qo'yish",
+    "Faqat sirtni qo'lda jilvir qog'oz bilan ishqalash bilan cheklanish"
+   ],
+   "e": "Talab qilingan g'adir-budurlikka faqat ketma-ket aniqroq ishlov usullari bilan erishiladi."
+  },
+  {
+   "b": "Aniqlik, kvalitetlar va g'adir-budurlik",
+   "q": "Ishlov berishda aniqlikning ortib borishi (aniqlashtirish koeffitsienti) qanday aniqlanadi?",
+   "a": [
+    "Zagotovka dopuskining detal dopuskiga nisbati",
+    "Detal dopuskining zagotovka dopuskiga nisbati",
+    "Qo'yimning dopuskka nisbati",
+    "Kesish chuqurligining surishga nisbati"
+   ],
+   "e": "ε = T_zag / T_det; u qanchalik katta bo'lsa, shuncha ko'p ishlov bosqichi kerak."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Kesish rejimi elementlariga nimalar kiradi?",
+   "a": [
+    "Kesish chuqurligi, surish va kesish tezligi",
+    "Kesish kuchi, quvvat va asbob chidamliligi",
+    "Asbob materiali, geometriyasi va o'lchami",
+    "Qo'yim, dopusk va g'adir-budurlik"
+   ],
+   "e": "Kesish rejimi t, s va v (yoki n) bilan belgilanadi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Kesish rejimi elementlarini (t – kesish chuqurligi, s – surish, v – kesish tezligi, n – aylanishlar soni) tayinlashning to'g'ri tartibi qaysi?",
+   "a": [
+    "t → s → v",
+    "v → s → t",
+    "s → v → t",
+    "n → t → s"
+   ],
+   "e": "Chidamlilikka eng kam ta'sir qiluvchi t eng katta, so'ng s, oxirida v tanlanadi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Tokarlikda kesish tezligi qaysi formula bilan hisoblanadi (D – mm, n – ayl/min)?",
+   "a": [
+    "v = π·D·n / 1000, m/min",
+    "v = 1000·D·n / π, m/min",
+    "v = π·D / (1000·n), m/min",
+    "v = D·n / (π·1000), m/min"
+   ],
+   "e": "Tezlik zagotovka sirtidagi nuqtaning chiziqli tezligi sifatida topiladi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Zagotovka diametri 100 mm, shpindel aylanishlar soni 500 ayl/min. Kesish tezligi taxminan qancha?",
+   "a": [
+    "157 m/min",
+    "50 m/min",
+    "314 m/min",
+    "1570 m/min"
+   ],
+   "e": "v = 3,14·100·500/1000 ≈ 157 m/min."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Kesish tezligi 120 m/min, zagotovka diametri 80 mm. Shpindelning hisobiy aylanishlar soni taxminan qancha?",
+   "a": [
+    "477 ayl/min",
+    "150 ayl/min",
+    "955 ayl/min",
+    "301 ayl/min"
+   ],
+   "e": "n = 1000·120/(3,14·80) ≈ 477 ayl/min."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Tashqi yo'nishda kesish chuqurligi qanday aniqlanadi?",
+   "a": [
+    "t = (D − d) / 2",
+    "t = D − d",
+    "t = (D + d) / 2",
+    "t = D / d"
+   ],
+   "e": "Kesish chuqurligi bir yurishda bir tomondan olinadigan qatlam qalinligi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Diametri 60 mm bo'lgan zagotovka bir yurishda 54 mm gacha yo'nildi. Kesish chuqurligi qancha?",
+   "a": [
+    "3 mm",
+    "6 mm",
+    "1,5 mm",
+    "57 mm"
+   ],
+   "e": "t = (60 − 54)/2 = 3 mm."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Yaxlit materialda diametri 20 mm teshik parmalanganda kesish chuqurligi qancha?",
+   "a": [
+    "10 mm",
+    "20 mm",
+    "5 mm",
+    "40 mm"
+   ],
+   "e": "Parmalashda t = D/2 = 10 mm."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Shpindel 400 ayl/min aylanadi, surish 0,25 mm/ayl. Minutlik surish qancha?",
+   "a": [
+    "100 mm/min",
+    "1600 mm/min",
+    "160 mm/min",
+    "0,625 mm/min"
+   ],
+   "e": "S_m = s·n = 0,25·400 = 100 mm/min."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Frezalashda minutlik surish qanday aniqlanadi (S_z – tishga surish, z – tishlar soni, n – aylanishlar soni)?",
+   "a": [
+    "S_m = S_z·z·n",
+    "S_m = S_z·n / z",
+    "S_m = S_z·z / n",
+    "S_m = z·n / S_z"
+   ],
+   "e": "Minutlik surish bir tishga surish, tishlar soni va aylanishlar soni ko'paytmasiga teng."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Freza tishlari soni 10, tishga surish 0,08 mm, aylanishlar soni 250 ayl/min. Minutlik surish qancha?",
+   "a": [
+    "200 mm/min",
+    "25 mm/min",
+    "2000 mm/min",
+    "80 mm/min"
+   ],
+   "e": "S_m = 0,08·10·250 = 200 mm/min."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Xomaki ishlovda surish qiymati asosan nima bilan cheklanadi?",
+   "a": [
+    "Tizim bikrligi, asbob mustahkamligi va dastgoh quvvati bilan",
+    "Faqat talab qilingan sirt g'adir-budurligi va aniqlik kvaliteti bilan",
+    "Faqat moylovchi-sovutuvchi suyuqlik turi bilan",
+    "Faqat ishchining malaka razryadi bilan"
+   ],
+   "e": "Xomaki ishlovda katta kesim olinadi, cheklov kuch va quvvat bo'yicha bo'ladi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Toza (pardozlash) ishlovida surish asosan nima bo'yicha tanlanadi?",
+   "a": [
+    "Talab qilingan sirt g'adir-budurligi bo'yicha",
+    "Dastgoh elektr dvigateli quvvati bo'yicha",
+    "Zagotovka massasi bo'yicha",
+    "Kesish chuqurligi bo'yicha"
+   ],
+   "e": "Pardozlashda surish g'adir-budurlikni ta'minlaydigan qiymatga cheklanadi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Asbob chidamliligi (T) deganda nima tushuniladi?",
+   "a": [
+    "Asbobning ikki o'tkirlash orasidagi uzluksiz kesish vaqti",
+    "Asbobning to'liq ishdan chiqqunga qadar umumiy xizmat muddati",
+    "Asbobning sinmasdan ko'tara oladigan maksimal kuchi",
+    "Asbob materialining issiqqa bardoshlilik harorati"
+   ],
+   "e": "Chidamlilik – belgilangan yeyilish mezoniga yetguncha asbobning kesishdagi ish vaqti."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Teylor bog'lanishiga ko'ra kesish tezligi ortsa, asbob chidamliligi qanday o'zgaradi?",
+   "a": [
+    "Keskin kamayadi",
+    "Chiziqli ortadi",
+    "O'zgarmaydi",
+    "Avval ortadi, keyin o'zgarmaydi"
+   ],
+   "e": "v·T^m = C bog'lanishida m kichik bo'lgani uchun tezlikning ozgina ortishi chidamlilikni keskin kamaytiradi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Kesish rejimi elementlaridan qaysi biri asbob chidamliligiga eng kuchli ta'sir qiladi?",
+   "a": [
+    "Kesish tezligi",
+    "Kesish chuqurligi",
+    "Surish",
+    "Zagotovka uzunligi"
+   ],
+   "e": "Kesish tezligi harorat va yeyilishni eng ko'p oshiradi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Samarali kesish quvvati qanday hisoblanadi (P_z – N, v – m/min)?",
+   "a": [
+    "N = P_z·v / 60 000, kVt",
+    "N = P_z·v·60 000, kVt",
+    "N = P_z / (v·60 000), kVt",
+    "N = 60 000·v / P_z, kVt"
+   ],
+   "e": "Quvvat kuch va tezlik ko'paytmasiga teng; birliklar kVt ga o'tkaziladi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Tangensial kesish kuchi 3000 N, kesish tezligi 120 m/min. Kesish quvvati qancha?",
+   "a": [
+    "6 kVt",
+    "60 kVt",
+    "0,6 kVt",
+    "36 kVt"
+   ],
+   "e": "N = 3000·120/60000 = 6 kVt."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Hisobiy kesish quvvati 9 kVt, dastgoh dvigateli 10 kVt, foydali ish koeffitsienti 0,75. Rejimni qanday baholash kerak?",
+   "a": [
+    "Rejim bajarib bo'lmaydi, chunki shpindeldagi quvvat 7,5 kVt",
+    "Rejim to'g'ri, chunki 9 kVt dvigatel quvvatidan kichik",
+    "Rejim to'g'ri, faqat aylanishlar sonini oshirish kerak",
+    "Quvvat tekshiruvi kesish rejimiga aloqador emas"
+   ],
+   "e": "Shpindeldagi quvvat 10·0,75 = 7,5 kVt < 9 kVt, shuning uchun t yoki v kamaytiriladi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Hisobiy aylanishlar soni 477 ayl/min, dastgohda 400 va 500 ayl/min pog'onalar bor. Odatda qaysi biri qabul qilinadi?",
+   "a": [
+    "400 ayl/min (yaqin kichik qiymat)",
+    "500 ayl/min (yaqin katta qiymat)",
+    "477 ayl/min, dastgoh pog'onasidan qat'i nazar",
+    "900 ayl/min (pog'onalar yig'indisi)"
+   ],
+   "e": "Asbob chidamliligini saqlash uchun pasportdagi eng yaqin kichik qiymat olinadi (5% dan ortiq oshmasa kattasi ham olinishi mumkin)."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Po'latni tezkor ishlov berish uchun qattiq qotishmaning qaysi guruhi mo'ljallangan?",
+   "a": [
+    "Titan-volframli (TK), masalan T15K6",
+    "Volframli (VK), masalan VK8",
+    "Tezkesar po'lat, masalan R6M5",
+    "Uglerodli asbobsozlik po'lati, masalan U10A"
+   ],
+   "e": "TK guruhi uzun qirindi hosil qiluvchi po'latlarni kesish uchun mo'ljallangan."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Cho'yanga ishlov berish uchun qaysi qattiq qotishma guruhi tavsiya etiladi?",
+   "a": [
+    "Volframli (VK), masalan VK8",
+    "Titan-volframli (TK), masalan T15K6",
+    "Uglerodli po'lat, masalan U12A",
+    "Legirlangan po'lat, masalan 9XS"
+   ],
+   "e": "VK guruhi mo'rt materiallar va uzuq qirindi uchun mos."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Toblangan po'latni tig'li asbob bilan pardozlashda qaysi asbob materiali samarali?",
+   "a": [
+    "Kubik bor nitridi (KNB)",
+    "Tezkesar po'lat R6M5",
+    "Uglerodli po'lat U10A",
+    "Volframli qotishma VK8"
+   ],
+   "e": "KNB yuqori qattiqlik va issiqbardoshlikka ega bo'lib, toblangan po'latni kesa oladi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Nima uchun olmos asbob bilan po'lat detallarga ishlov berish tavsiya etilmaydi?",
+   "a": [
+    "Yuqori haroratda olmos uglerodi temirga diffuziyalanib, asbob tez yeyiladi",
+    "Olmosning qattiqligi toblanmagan po'lat qattiqligidan ham kichik bo'lgani uchun",
+    "Olmos asbob faqat cho'yan uchun ishlab chiqariladi",
+    "Olmos asbob elektr tokini o'tkazgani uchun"
+   ],
+   "e": "Olmos rangli metallar va nometall materiallar uchun ishlatiladi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Moylovchi-sovutuvchi suyuqlikning asosiy vazifasi qaysi?",
+   "a": [
+    "Kesish zonasini sovutish va ishqalanishni kamaytirish",
+    "Zagotovkani zanglashdan butunlay himoyalash",
+    "Kesish kuchini oshirish",
+    "Qirindini qizdirib yumshatish"
+   ],
+   "e": "Suyuqlik haroratni pasaytirib, asbob chidamliligini oshiradi va sirt sifatini yaxshilaydi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Tezkesar po'lat (masalan, R6M5) taxminan qaysi haroratgacha kesish xossasini saqlaydi?",
+   "a": [
+    "600–650 °C",
+    "200–250 °C",
+    "1000–1100 °C",
+    "1500 °C dan yuqori"
+   ],
+   "e": "Tezkesar po'latlar issiqbardoshligi taxminan 600–650 °C, qattiq qotishmalarniki ancha yuqori."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Rezba kesishda surish qanday tanlanadi?",
+   "a": [
+    "Rezba qadamiga teng qilib",
+    "Rezba diametriga teng qilib",
+    "Ixtiyoriy, kesish tezligiga qarab",
+    "Profil chuqurligining yarmiga"
+   ],
+   "e": "Bir aylanishda asbob bir qadamga siljishi kerak."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Diametri 40 mm bo'lgan valni yo'nishda qurilish o'simtasi hosil bo'lib, sirt g'adir-budur chiqmoqda. Qaysi chora samarali?",
+   "a": [
+    "Kesish tezligini o'simta hosil bo'lmaydigan zonaga oshirish",
+    "Surishni ikki baravar oshirish",
+    "Moylovchi-sovutuvchi suyuqlikni butunlay to'xtatish",
+    "Keskichning old burchagini manfiy qilib kamaytirish va surishni oshirish"
+   ],
+   "e": "Qurilish o'simtasi o'rtacha tezliklarda hosil bo'ladi, yuqori tezliklarda yo'qoladi."
+  },
+  {
+   "b": "Kesish rejimlari",
+   "q": "Kesish rejimlarini me'yoriy jadvallar bo'yicha tanlashda tuzatish koeffitsientlari nimani hisobga oladi?",
+   "a": [
+    "Ishlov berish sharoitining jadvaldagi standart sharoitdan farqini",
+    "Faqat ishchining malakasini",
+    "Faqat yillik dasturni",
+    "Faqat detal narxini"
+   ],
+   "e": "Material, asbob materiali, chidamlilik, sirt holati kabi farqlar koeffitsientlar bilan inobatga olinadi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Asosiy (texnologik) vaqt deganda nima tushuniladi?",
+   "a": [
+    "Zagotovka shakli, o'lchami yoki xossasi o'zgaradigan vaqt",
+    "Zagotovkani o'rnatish, mahkamlash va yechishga ketadigan vaqt",
+    "Ish joyiga xizmat ko'rsatish va asbob almashtirish vaqti",
+    "Partiyaga ishni boshlash va tugatishga ketadigan vaqt"
+   ],
+   "e": "Asosiy vaqtda bevosita kesish jarayoni sodir bo'ladi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Yordamchi vaqtga qaysi harakat kiradi?",
+   "a": [
+    "Zagotovkani o'rnatish, mahkamlash va o'lchash",
+    "Metall qatlamini kesib olish",
+    "Charchoqni bartaraf etish uchun tanaffus",
+    "Smena boshida chizma bilan tanishish"
+   ],
+   "e": "Yordamchi vaqt asosiy ishni bajarishni ta'minlovchi harakatlarga sarflanadi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Operativ vaqt qanday aniqlanadi?",
+   "a": [
+    "Asosiy va yordamchi vaqtlar yig'indisi",
+    "Asosiy va tayyorlov-yakunlash vaqtlar yig'indisi",
+    "Yordamchi va xizmat ko'rsatish vaqtlar yig'indisi",
+    "Dona vaqt va dam olish vaqti ayirmasi"
+   ],
+   "e": "T_op = T_a + T_yo."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Dona vaqt tarkibiga qaysilar kiradi?",
+   "a": [
+    "Asosiy, yordamchi, ish joyiga xizmat ko'rsatish va dam olish vaqtlari",
+    "Faqat asosiy va yordamchi vaqtlar",
+    "Asosiy vaqt, yordamchi vaqt va butun partiyaga sarflangan tayyorlov-yakunlash vaqti",
+    "Faqat xizmat ko'rsatish va dam olish vaqtlari"
+   ],
+   "e": "T_dona = T_a + T_yo + T_xiz + T_dam."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Tayyorlov-yakunlash vaqti nimaga sarflanadi?",
+   "a": [
+    "Partiyaga ishni boshlash uchun tayyorlanish va uni yakunlashga",
+    "Har bir detalni o'rnatish va yechishga",
+    "Asbobni smena davomida o'tkirlashga",
+    "Ishchining shaxsiy ehtiyojlariga"
+   ],
+   "e": "Chizma bilan tanishish, dastgohni sozlash va osnastkani topshirish partiyaga bir marta sarflanadi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Dona-hisob vaqt qaysi formula bilan topiladi (n – partiya hajmi)?",
+   "a": [
+    "T_d.h = T_dona + T_t.ya / n",
+    "T_d.h = T_dona · T_t.ya · n",
+    "T_d.h = T_dona − T_t.ya / n",
+    "T_d.h = T_t.ya + T_dona / n"
+   ],
+   "e": "Tayyorlov-yakunlash vaqti partiyadagi har bir detalga teng taqsimlanadi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "T_dona = 6,6 min, tayyorlov-yakunlash vaqti 30 min, partiya 50 dona. Dona-hisob vaqt qancha?",
+   "a": [
+    "7,2 min",
+    "6,0 min",
+    "36,6 min",
+    "7,6 min"
+   ],
+   "e": "6,6 + 30/50 = 7,2 min."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Asosiy vaqt 4 min, yordamchi vaqt 2 min, xizmat ko'rsatish va dam olish operativ vaqtning 10% ini tashkil etadi. Dona vaqt qancha?",
+   "a": [
+    "6,6 min",
+    "6,0 min",
+    "6,4 min",
+    "7,0 min"
+   ],
+   "e": "T_op = 6 min, T_dona = 6·1,1 = 6,6 min."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Bo'ylama yo'nishda asosiy vaqt qaysi formula bilan topiladi (L – hisobiy uzunlik, i – yurishlar soni)?",
+   "a": [
+    "T_a = L·i / (n·s)",
+    "T_a = n·s / (L·i)",
+    "T_a = L·n / (s·i)",
+    "T_a = L·s·i / n"
+   ],
+   "e": "Asosiy vaqt yo'l uzunligini minutlik surishga bo'lish orqali topiladi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Asosiy vaqt formulasidagi hisobiy uzunlik L nimalardan tashkil topadi?",
+   "a": [
+    "Ishlanadigan uzunlik, asbobning kirib borishi va chiqishi",
+    "Faqat detalning umumiy uzunligi",
+    "Zagotovka uzunligi va diametri yig'indisi",
+    "Ishlanadigan uzunlik va kesish chuqurligi ayirmasi"
+   ],
+   "e": "L = l + l1 + l2, bunda l1 – kirib borish, l2 – chiqish uzunligi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Ishlanadigan uzunlik 100 mm, kirib borish va chiqish 5 mm, n = 500 ayl/min, s = 0,2 mm/ayl, bitta yurish. Asosiy vaqt qancha?",
+   "a": [
+    "1,05 min",
+    "1,00 min",
+    "0,21 min",
+    "10,5 min"
+   ],
+   "e": "T_a = 105/(500·0,2) = 1,05 min."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Uzunligi 200 mm sirt ikki yurishda yo'niladi, kirib borish va chiqish 4 mm, n = 400 ayl/min, s = 0,3 mm/ayl. Asosiy vaqt qancha?",
+   "a": [
+    "3,4 min",
+    "1,7 min",
+    "3,3 min",
+    "6,8 min"
+   ],
+   "e": "T_a = 204·2/(400·0,3) = 408/120 = 3,4 min."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Frezalashda asosiy vaqt qanday aniqlanadi?",
+   "a": [
+    "Hisobiy uzunlikni minutlik surishga bo'lib, yurishlar soniga ko'paytirib",
+    "Freza diametrini tishlar soniga bo'lib",
+    "Kesish tezligini minutlik surishga ko'paytirib",
+    "Detal uzunligini shpindel aylanishlar soniga ko'paytirib, natijani yaxlitlab olib"
+   ],
+   "e": "T_a = L·i / S_m."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Texnik normalashning qaysi usuli me'yoriy jadvallar va hisob-kitobga asoslanadi?",
+   "a": [
+    "Tahliliy-hisob usuli",
+    "Tajriba-statistik usuli",
+    "Xronometraj usuli",
+    "Ish kunini fotografiyalash usuli"
+   ],
+   "e": "Tahliliy-hisob usulida vaqt elementlari me'yoriy jadvallar va formulalar bo'yicha aniqlanadi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Xronometraj nima?",
+   "a": [
+    "Operatsiyaning takrorlanuvchi elementlarini bajarish vaqtini o'lchash",
+    "Butun ish kuni davomidagi barcha vaqt sarflari va yo'qotishlarni ketma-ket kuzatib qayd etish",
+    "O'tgan davr statistikasi bo'yicha normani belgilash",
+    "Dastgoh soatlarini yillik rejalashtirish"
+   ],
+   "e": "Xronometraj qo'l bilan bajariladigan takrorlanuvchi elementlar uchun vaqtni o'rganishda ishlatiladi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Tajriba-statistik normalash usulining kamchiligi nimada?",
+   "a": [
+    "Norma ilmiy asoslanmagan, mavjud kamchiliklarni saqlab qoladi",
+    "Juda ko'p hisob-kitob, me'yoriy jadvallar va yuqori malakali normachilar talab qiladi",
+    "Faqat ommaviy ishlab chiqarishda qo'llaniladi",
+    "Faqat CNC dastgohlarida qo'llaniladi"
+   ],
+   "e": "Bu usul o'tgan tajribaga tayanadi va ishni tashkil etishdagi isrofni hisobga olmaydi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Ish joyiga xizmat ko'rsatish vaqti qanday qismlarga bo'linadi?",
+   "a": [
+    "Texnik va tashkiliy xizmat ko'rsatish vaqtiga",
+    "Asosiy va yordamchi vaqtga",
+    "Tayyorlov va yakunlash vaqtiga",
+    "Mashina va qo'l vaqtiga"
+   ],
+   "e": "Texnik xizmat asbob almashtirish va sozlash, tashkiliy xizmat esa ish joyini tartibga keltirishni o'z ichiga oladi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Ko'p dastgohli xizmatda bir ishchi bir nechta dastgohni boshqara olishi uchun qanday shart zarur?",
+   "a": [
+    "Avtomatik ishlash vaqti boshqa dastgohlardagi qo'l ishi vaqtidan kam bo'lmasligi",
+    "Barcha dastgohlarning bir xil modelda bo'lishi, yonma-yon turishi va bir xil detal ishlashi",
+    "Dona vaqtning tayyorlov-yakunlash vaqtidan katta bo'lishi",
+    "Detallarning faqat bitta operatsiyada to'liq tayyorlanishi"
+   ],
+   "e": "Ishchi bir dastgoh avtomatik ishlayotganda boshqalarga xizmat ko'rsatishga ulgurishi kerak."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Asosiy vaqtni qisqartirishning texnologik yo'li qaysi?",
+   "a": [
+    "Ko'p asbobli ishlov va unumli kesish rejimlarini qo'llash",
+    "Zagotovkani o'rnatish uchun tez ta'sirli moslamalar qo'llash",
+    "Ishchining dam olish vaqtini qisqartirish",
+    "Partiya hajmini kamaytirish"
+   ],
+   "e": "Bir vaqtda bir necha sirtni ishlash va yuqori rejimlar asosiy vaqtni kamaytiradi."
+  },
+  {
+   "b": "Vaqt normasi",
+   "q": "Yordamchi vaqtni qisqartirishga qaysi chora yo'naltirilgan?",
+   "a": [
+    "Pnevmatik yoki gidravlik mahkamlash moslamalarini joriy etish",
+    "Kesish tezligini oshirish",
+    "Qo'yimni kamaytirish",
+    "Ko'p keskichli sozlamani qo'llab, bir necha sirtni bir vaqtda ishlash"
+   ],
+   "e": "Mexanizatsiyalashgan mahkamlash o'rnatish va yechish vaqtini qisqartiradi."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Texnologik tannarx deganda nima tushuniladi?",
+   "a": [
+    "Variantlarga qarab o'zgaradigan xarajatlar yig'indisi",
+    "Korxonaning barcha xarajatlari yig'indisi",
+    "Mahsulotning sotish narxi",
+    "Faqat materialga sarflangan xarajat"
+   ],
+   "e": "Texnologik variantlarni taqqoslashda faqat variantga bog'liq xarajatlar hisobga olinadi."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Yillik texnologik tannarx qanday ifodalanadi (a – bir detalga o'zgaruvchan xarajat, b – yillik doimiy xarajat, N – dastur)?",
+   "a": [
+    "C = a·N + b",
+    "C = a + b·N",
+    "C = (a + b)·N",
+    "C = a·b / N"
+   ],
+   "e": "O'zgaruvchan xarajatlar dasturga proporsional, doimiy xarajatlar dasturga bog'liq emas."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Ikki variantning texnologik tannarxi teng bo'ladigan dastur qanday ataladi?",
+   "a": [
+    "Kritik (chegaraviy) dastur",
+    "Optimal partiya hajmi",
+    "Yillik vaqt fondi",
+    "Ishlab chiqarish takti"
+   ],
+   "e": "Kritik dasturdan katta va kichik dasturlarda turli variantlar foydali bo'ladi."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "1-variant: doimiy xarajat 2 mln so'm/yil, o'zgaruvchan 5000 so'm/dona; 2-variant: doimiy 8 mln so'm/yil, o'zgaruvchan 2000 so'm/dona. Kritik dastur qancha?",
+   "a": [
+    "2000 dona",
+    "1000 dona",
+    "1600 dona",
+    "4000 dona"
+   ],
+   "e": "N_kr = (8 − 2)·10⁶/(5000 − 2000) = 2000 dona."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Avvalgi masalada yillik dastur 5000 dona bo'lsa, qaysi variant tejamliroq?",
+   "a": [
+    "2-variant (doimiy xarajati katta, o'zgaruvchani kichik)",
+    "1-variant (doimiy xarajati kichik)",
+    "Ikkala variant teng",
+    "Faqat dona vaqt ma'lum bo'lganda aniqlash mumkin"
+   ],
+   "e": "Dastur kritik qiymatdan katta bo'lganda o'zgaruvchan xarajati kam variant foydali."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Kapital qo'yilmalarning qoplanish (o'zini oqlash) muddati qanday aniqlanadi?",
+   "a": [
+    "Qo'shimcha kapital qo'yilmani yillik tejamga bo'lib",
+    "Yillik tejamni kapital qo'yilmaga bo'lib",
+    "Kapital qo'yilmani yillik dasturga ko'paytirib",
+    "Tannarxni sotish narxiga bo'lib"
+   ],
+   "e": "T_q = ΔK / E; muddat qancha qisqa bo'lsa, variant shuncha samarali."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Yangi moslama 12 mln so'm turadi va yiliga 4 mln so'm tejash beradi. Qoplanish muddati qancha?",
+   "a": [
+    "3 yil",
+    "0,33 yil",
+    "4 yil",
+    "48 yil"
+   ],
+   "e": "T_q = 12/4 = 3 yil."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Maxsus moslamani joriy etish qachon iqtisodiy jihatdan o'zini oqlaydi?",
+   "a": [
+    "Detal tannarxidagi tejam moslama xarajatlarini qoplaganda",
+    "Moslama universal moslamadan og'irroq bo'lganda",
+    "Yillik dastur juda kichik bo'lganda",
+    "Moslama faqat bitta detal uchun ishlatilganda"
+   ],
+   "e": "Moslama xarajatlari dastur hisobiga qoplanishi kerak, aks holda universal moslama afzal."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Dastgohlarning yuklanish koeffitsienti qanday aniqlanadi?",
+   "a": [
+    "Hisobiy dastgohlar sonining qabul qilingan dastgohlar soniga nisbati",
+    "Qabul qilingan dastgohlar sonining hisobiy dastgohlar soniga bo'lgan nisbati",
+    "Asosiy vaqtning dona vaqtga nisbati",
+    "Dastgoh quvvatining kesish quvvatiga nisbati"
+   ],
+   "e": "η_y = C_h / C_q; u 1 ga qanchalik yaqin bo'lsa, jihoz shuncha to'liq yuklangan."
+  },
+  {
+   "b": "Iqtisodiy samaradorlik",
+   "q": "Asosiy vaqt koeffitsienti (asosiy vaqtning dona vaqtga nisbati) nimani ko'rsatadi?",
+   "a": [
+    "Dastgohdan foydalanishda kesishga sarflangan vaqt ulushini",
+    "Detal tannarxidagi material ulushini",
+    "Dastgoh quvvatidan foydalanish darajasini",
+    "Ishchining malaka darajasini"
+   ],
+   "e": "Bu koeffitsient qanchalik yuqori bo'lsa, yordamchi isroflar shuncha kam."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Dastgohlarni klassifikatsiyalashda (sanoat belgilanishi) birinchi raqam nimani bildiradi?",
+   "a": [
+    "Dastgoh guruhini",
+    "Dastgoh tipini",
+    "Asosiy o'lchamini",
+    "Modernizatsiya raqamini"
+   ],
+   "e": "Birinchi raqam guruhni (1 – tokarlik, 2 – parmalash va yo'nish, 6 – frezalash va h.k.) bildiradi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "16K20 dastgohi modelidagi \"20\" nimani anglatadi?",
+   "a": [
+    "Markazlar balandligi 200 mm ekanini",
+    "Eng katta ishlov diametri 20 mm ekanini",
+    "Dvigatel quvvati 20 kVt ekanini",
+    "Shpindel tezliklari soni 20 ta ekanini"
+   ],
+   "e": "Tokarlik-vint qirqar dastgohlarda oxirgi raqamlar markazlar balandligini (sm) ifodalaydi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "2H135 vertikal parmalash dastgohi modelidagi \"35\" nimani anglatadi?",
+   "a": [
+    "Parmalashning eng katta shartli diametri 35 mm",
+    "Shpindel tezliklari soni 35 ta",
+    "Stol uzunligi 350 mm",
+    "Dvigatel quvvati 3,5 kVt"
+   ],
+   "e": "Parmalash dastgohlarida asosiy o'lcham sifatida po'latda parmalanadigan eng katta diametr ko'rsatiladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Sanoat belgilanishi bo'yicha 6-guruhga qaysi dastgohlar kiradi?",
+   "a": [
+    "Frezalash dastgohlari",
+    "Jilvirlash dastgohlari",
+    "Tish ishlovchi dastgohlar",
+    "Randalash dastgohlari"
+   ],
+   "e": "6-guruh frezalash, 3-guruh jilvirlash, 5-guruh tish va rezba ishlovchi dastgohlar."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Sanoat belgilanishi bo'yicha 3-guruh dastgohlari qaysi?",
+   "a": [
+    "Jilvirlash, silliqlash va pardozlash dastgohlari",
+    "Parmalash va yo'nish dastgohlari",
+    "Tokarlik dastgohlari",
+    "Kesib ajratish dastgohlari"
+   ],
+   "e": "3-guruhga doiraviy, ichki, yassi jilvirlash va pardozlash dastgohlari kiradi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Dastgoh modelidagi \"F3\" indeksi nimani bildiradi?",
+   "a": [
+    "Konturli raqamli dasturiy boshqaruv (CNC) tizimini",
+    "Uchta shpindelli dastgohni",
+    "Dastgohning uchinchi modernizatsiyasini",
+    "Uchinchi aniqlik sinfini"
+   ],
+   "e": "F1 – raqamli indikatsiya, F2 – pozitsion, F3 – konturli raqamli dasturiy boshqaruv."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Dastgoh tanlashda birinchi navbatda qaysi omil hisobga olinadi?",
+   "a": [
+    "Ishlanadigan sirt turi, detal gabaritlari va talab qilingan aniqlik",
+    "Dastgohning rangi va tashqi dizayni",
+    "Dastgoh ishlab chiqaruvchisining joylashgan mamlakati va kafolat muddati davomiyligi",
+    "Faqat dastgohning eng arzon narxi"
+   ],
+   "e": "Dastgoh ish zonasi, aniqlik va unumdorlik detal talablariga mos kelishi kerak."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Ommaviy ishlab chiqarishda val diametrlarini bir vaqtda yo'nish uchun qaysi dastgoh samarali?",
+   "a": [
+    "Ko'p keskichli yarim avtomat",
+    "Universal tokarlik-vint qirqar dastgoh",
+    "Vertikal parmalash dastgohi",
+    "Universal frezalash dastgohi"
+   ],
+   "e": "Ko'p keskichli yarim avtomatda bir necha sirt bir vaqtda ishlanadi va asosiy vaqt qisqaradi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Diametri katta va uzunligi qisqa disk detallarga ishlov berish uchun qaysi dastgoh qulay?",
+   "a": [
+    "Karusel-tokarlik dastgohi",
+    "Ko'ndalang-randalash dastgohi",
+    "Gorizontal-protyajka dastgohi",
+    "Radial-parmalash dastgohi"
+   ],
+   "e": "Karusel dastgohida og'ir disklar gorizontal planshaybaga o'rnatiladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Og'ir korpusda turli joylardagi ko'plab teshiklarni detalni siljitmasdan parmalash uchun qaysi dastgoh mos?",
+   "a": [
+    "Radial-parmalash dastgohi",
+    "Vertikal-parmalash dastgohi",
+    "Stol usti parmalash dastgohi",
+    "Tokarlik-revolver dastgohi"
+   ],
+   "e": "Radial-parmalash dastgohida shpindel konsol bo'ylab siljib, detalni ko'chirmasdan turli nuqtalarga keladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Seriyali ishlab chiqarishda shponka ariqchasini yuqori unumda ochish uchun qaysi usul qo'llanadi?",
+   "a": [
+    "Shponka frezasi bilan frezalash",
+    "Tokarlik keskichi bilan yo'nish",
+    "Parma bilan ketma-ket parmalash",
+    "Qo'lda egov bilan ishlash"
+   ],
+   "e": "Yopiq shponka ariqchalari maxsus shponka frezasi bilan ochiladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Ommaviy ishlab chiqarishda shlitsli teshik va murakkab shaklli ichki sirtlarni ishlashning eng unumli usuli qaysi?",
+   "a": [
+    "Protyajkalash",
+    "Ichki yo'nish",
+    "Zenkerlash",
+    "Parmalash"
+   ],
+   "e": "Protyajka bir yurishda murakkab profilli teshikni yuqori aniqlik va unumda hosil qiladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Diametri 20 mm, IT7 aniqlikdagi teshikni yaxlit materialda olish uchun qaysi marshrut to'g'ri?",
+   "a": [
+    "Parmalash – zenkerlash – razvertkalash",
+    "Razvertkalash – zenkerlash – parmalash",
+    "Zenkerlash – parmalash – jilvirlash",
+    "Faqat bir marta parmalash"
+   ],
+   "e": "Parmalash IT11–IT12, zenkerlash IT9–IT10, razvertkalash IT7–IT8 aniqlik beradi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Zenkerlashning asosiy vazifasi qaysi?",
+   "a": [
+    "Parmalangan yoki quyilgan teshikni kengaytirib, aniqligini oshirish",
+    "Yaxlit materialda yangi teshik hosil qilish",
+    "Teshikda ichki rezba kesish",
+    "Teshik sirtini oynadek pardozlash"
+   ],
+   "e": "Zenker teshik o'qi xatosini va shaklini tuzatib, razvertkalash uchun tayyorlaydi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Moslamalar ishlatilish sohasiga ko'ra qanday guruhlarga bo'linadi?",
+   "a": [
+    "Universal, maxsus, universal-yig'ma va qayta sozlanadigan",
+    "Faqat qo'lda va faqat pnevmatik",
+    "Faqat tokarlik va faqat frezalash",
+    "Yengil, o'rta va og'ir"
+   ],
+   "e": "Ishlab chiqarish turi va dasturga qarab moslama turi tanlanadi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Universal-yig'ma moslamalar (USP) qaysi ishlab chiqarish sharoitida samarali?",
+   "a": [
+    "Yakka va mayda seriyali ishlab chiqarishda",
+    "Faqat ommaviy ishlab chiqarishda",
+    "Faqat avtomat liniyalarda",
+    "Faqat yig'uv konveyerlarida"
+   ],
+   "e": "USP standart elementlardan tez yig'ilib, ish tugagach qismlarga ajratiladi va qayta ishlatiladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Kondukter qanday vazifani bajaradi?",
+   "a": [
+    "Parmalashda asbobni vtulkalar orqali yo'naltiradi",
+    "Uzun valni yo'nishda egilishdan saqlaydi",
+    "Detalni teng bo'laklarga burish imkonini beradi",
+    "Detalni magnit kuchi bilan ushlab turadi"
+   ],
+   "e": "Kondukter vtulkalari teshiklar o'zaro joylashuvini belgilashsiz (razmetkasiz) ta'minlaydi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Uch kulachokli patronning asosiy xususiyati qaysi?",
+   "a": [
+    "Silindrik zagotovkani o'z-o'zidan markazlashtiradi",
+    "Har bir kulachok mustaqil ravishda siljiydi",
+    "Faqat to'rtburchak zagotovkalarni ushlaydi",
+    "Zagotovkani magnit kuchi bilan ushlaydi"
+   ],
+   "e": "Kulachoklar bir vaqtda siljib, zagotovka o'qini shpindel o'qiga keltiradi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Nosimmetrik yoki to'g'ri burchakli zagotovkani tokarlikda mahkamlash uchun qaysi patron qulay?",
+   "a": [
+    "To'rt kulachokli, kulachoklari mustaqil siljiydigan patron",
+    "Uch kulachokli o'z-o'zidan markazlashuvchi patron",
+    "Tsangali patron",
+    "Parma patroni"
+   ],
+   "e": "To'rt kulachokli patronda har bir kulachok alohida sozlanadi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Mahkamlash mexanizmi sifatida eksentrikning afzalligi qaysi?",
+   "a": [
+    "Tez ta'sirli va o'z-o'zini tormozlaydi",
+    "Juda katta yo'l (siljish) bilan mahkamlaydi",
+    "Mahkamlash kuchi zagotovka o'lchamiga bog'liq emas",
+    "Tebranishli sharoitda ham bo'shamasligi kafolatlanadi"
+   ],
+   "e": "Eksentrik dastani burish bilan tez mahkamlaydi, lekin yo'li kichik va tebranishda bo'shashi mumkin."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Pnevmatik mahkamlash yuritmasining gidravlik yuritmaga nisbatan kamchiligi qaysi?",
+   "a": [
+    "Ishchi bosim past bo'lgani uchun katta o'lchamli silindr talab qiladi",
+    "Siqilgan havo tarmog'ini sexda o'tkazish gidravlik stansiyadan ancha qimmatga tushishi",
+    "Ishlash tezligi gidravlikanikidan bir necha barobar sekin",
+    "Moy oqishi tufayli sexni ifloslantiradi"
+   ],
+   "e": "Havo bosimi taxminan 0,4–0,6 MPa bo'lgani uchun katta kuchga katta diametrli silindr kerak."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Mahkamlash kuchi qanday tanlanishi kerak?",
+   "a": [
+    "Kesish kuchlari ta'sirida zagotovka siljimasligi va deformatsiyalanmasligi",
+    "Imkon qadar maksimal, zagotovkaning elastik va qoldiq deformatsiyasidan qat'i nazar",
+    "Kesish kuchidan doimo 10 marta kichik",
+    "Faqat zagotovka massasiga teng"
+   ],
+   "e": "Mahkamlash kuchi xavfsizlik koeffitsienti bilan hisoblanadi, lekin ortiqcha deformatsiya bermasligi kerak."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Mahkamlash kuchini qo'yishda qanday qoida to'g'ri?",
+   "a": [
+    "Kuch tayanch elementlari ustiga yoki ularga yaqin yo'naltiriladi",
+    "Kuch tayanchlar orasidagi eng yupqa joyga qo'yiladi",
+    "Kuch kesish kuchiga qarshi tomondan, tayanchlardan uzoqda qo'yiladi",
+    "Kuch ishlanadigan sirtning o'ziga qo'yiladi"
+   ],
+   "e": "Bunda zagotovka egilmaydi va tayanchlardan ajralib chiqmaydi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Tsangali patron qachon qo'llanadi?",
+   "a": [
+    "Kalibrlangan prokat yoki ishlangan sirt bo'yicha aniq markazlashda",
+    "Og'ir quyma zagotovkalarni xomaki ishlashda",
+    "Nosimmetrik korpuslarni mahkamlashda",
+    "Katta diametrli disklarni ishlashda"
+   ],
+   "e": "Tsanga kichik diametrli aniq sirtlarni yuqori o'qdoshlik bilan mahkamlaydi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Bo'luvchi kallak qanday vazifada ishlatiladi?",
+   "a": [
+    "Zagotovkani berilgan burchakka yoki teng bo'laklarga burish uchun",
+    "Uzun valni egilishdan saqlash uchun",
+    "Parmani yo'naltirish uchun",
+    "Detalni tezkor mahkamlash uchun"
+   ],
+   "e": "Bo'luvchi kallak frezalashda tishlar, shlitslar va qirralarni teng bo'lishga imkon beradi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Aylanuvchi orqa markaz qachon zarur?",
+   "a": [
+    "Yuqori kesish tezligida markaz qizishi va yeyilishining oldini olish uchun",
+    "Faqat kichik aylanishlar sonida ishlashda va zagotovka juda yengil bo'lganda",
+    "Faqat qo'lda surishda",
+    "Faqat zagotovkani magnitda ushlashda"
+   ],
+   "e": "Qo'zg'almas markaz yuqori tezlikda qizib ketadi, aylanuvchi markaz podshipnikda ishlaydi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Ish joyini jihozlashda o'lchov vositasini tanlashda qaysi qoida asosiy?",
+   "a": [
+    "O'lchash xatoligi dopuskning kichik qismini tashkil etishi",
+    "Eng arzon o'lchov vositasini tanlash",
+    "Har doim mikrometrdan foydalanish",
+    "Dastgoh bilan bitta zavodda tayyorlangan o'lchov vositasini olish"
+   ],
+   "e": "Odatda o'lchash xatoligi dopuskning taxminan 20–35% idan oshmasligi tavsiya etiladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Ommaviy ishlab chiqarishda teshik diametrini tez nazorat qilish uchun qaysi vosita qulay?",
+   "a": [
+    "Chegaraviy kalibr-probka (o'tadi – o'tmaydi)",
+    "Shtangensirkul",
+    "Chizg'ich",
+    "Transportir"
+   ],
+   "e": "Kalibr o'lchamning dopusk ichida ekanini tez aniqlaydi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Agregat dastgohlar qanday tuzilishga ega?",
+   "a": [
+    "Unifikatsiyalangan uzellar va maxsus elementlardan yig'iladi",
+    "Faqat bitta shpindelli universal tuzilishga ega va tez qayta sozlanadi",
+    "Faqat qo'lda boshqariladi",
+    "Faqat yakka ishlab chiqarish uchun mo'ljallangan"
+   ],
+   "e": "Agregat dastgohlar standart kuch kallaklari, stollar va maxsus moslamalardan tuziladi."
+  },
+  {
+   "b": "Dastgoh va moslamalarni tanlash",
+   "q": "Moslamani loyihalashda zagotovka o'rnatilishini osonlashtirish va xatoni oldini olish uchun nima qo'llanadi?",
+   "a": [
+    "Noto'g'ri o'rnatishga imkon bermaydigan tayanch va cheklagichlar",
+    "Tayanch nuqtalari sonini oltidan ko'proq qilib, barchasini qo'zg'almas qilish",
+    "Mahkamlash kuchini maksimal oshirish",
+    "Moslamaning massasini oshirish"
+   ],
+   "e": "Cheklovchi elementlar zagotovkani faqat bir to'g'ri holatda o'rnatish imkonini beradi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "CNC dastgohlarida koordinata tizimida Z o'qi qanday yo'naltiriladi?",
+   "a": [
+    "Shpindel o'qiga parallel",
+    "Stolning bo'ylama harakatiga parallel",
+    "Har doim vertikal, shpindeldan qat'i nazar",
+    "Ishchiga qarab gorizontal ko'ndalang"
+   ],
+   "e": "Standart bo'yicha Z o'qi asosiy shpindel o'qi bilan mos keladi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "Boshqaruv dasturida G00 buyrug'i nimani bildiradi?",
+   "a": [
+    "Tez (salt) siljish",
+    "Chiziqli interpolyatsiya ishchi surishda",
+    "Soat strelkasi bo'yicha aylana interpolyatsiya",
+    "Dastur oxiri"
+   ],
+   "e": "G00 asbobni kesishsiz maksimal tezlikda ko'chiradi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "G01 buyrug'i qanday harakatni beradi?",
+   "a": [
+    "Berilgan surish bilan chiziqli interpolyatsiyani",
+    "Kesishsiz tez siljishni",
+    "Soat strelkasiga teskari aylana interpolyatsiyani",
+    "Asbob radiusi korreksiyasini bekor qilishni"
+   ],
+   "e": "G01 da asbob F manzili bilan berilgan surishda to'g'ri chiziq bo'yicha harakatlanadi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "G02 va G03 buyruqlarining farqi nimada?",
+   "a": [
+    "G02 – soat strelkasi bo'yicha, G03 – teskari aylana interpolyatsiya",
+    "G02 – chiziqli interpolyatsiya ishchi surishda, G03 – aylana interpolyatsiya",
+    "G02 – absolyut, G03 – nisbiy koordinatalar",
+    "G02 – metrik, G03 – dyuym birliklar"
+   ],
+   "e": "Ikkala buyruq yoy bo'ylab harakatni beradi, yo'nalishi bilan farq qiladi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "G90 va G91 buyruqlari nimani belgilaydi?",
+   "a": [
+    "G90 – absolyut, G91 – nisbiy (inkremental) koordinatalarni",
+    "G90 – nisbiy, G91 – absolyut koordinatalarni",
+    "G90 – shpindelni yoqish, G91 – o'chirishni",
+    "G90 – sovutishni yoqish, G91 – o'chirishni"
+   ],
+   "e": "Absolyut tizimda koordinata nol nuqtadan, nisbiy tizimda oldingi nuqtadan hisoblanadi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "Asbob radiusi korreksiyasini chapdan beruvchi buyruq qaysi?",
+   "a": [
+    "G41",
+    "G42",
+    "G40",
+    "G43"
+   ],
+   "e": "G41 – chap, G42 – o'ng korreksiya, G40 – korreksiyani bekor qilish."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "M03 buyrug'i nimani bildiradi?",
+   "a": [
+    "Shpindelni soat strelkasi bo'yicha aylantirish",
+    "Shpindelni soat strelkasiga teskari aylantirish",
+    "Shpindelni to'xtatish",
+    "Asbobni almashtirish"
+   ],
+   "e": "M03 – shpindel soat strelkasi bo'yicha, M04 – teskari, M05 – to'xtatish."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "M06 buyrug'i qaysi amalni bajaradi?",
+   "a": [
+    "Asbobni avtomatik almashtirish",
+    "Sovutish suyuqligini yoqish",
+    "Dasturni to'xtatish",
+    "Shpindelni to'xtatish"
+   ],
+   "e": "Ishlov markazlarida M06 bilan asbob magazinidan yangi asbob o'rnatiladi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "Sovutish suyuqligini yoqish va o'chirish qaysi buyruqlar bilan bajariladi?",
+   "a": [
+    "M08 va M09",
+    "M03 va M05",
+    "M00 va M01",
+    "M06 va M30"
+   ],
+   "e": "M08 sovutishni yoqadi, M09 o'chiradi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "Tokarlik CNC dasturida G96 buyrug'i nimani ta'minlaydi?",
+   "a": [
+    "Diametr o'zgarganda ham doimiy kesish tezligini",
+    "Shpindelning doimiy aylanishlar sonini",
+    "Millimetr/minut birligidagi surishni",
+    "Asbobni dastgoh nol nuqtasiga qaytarishni"
+   ],
+   "e": "G96 da torets yo'nishda diametr kamaygan sari aylanishlar soni avtomatik oshadi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "Boshqaruv dasturidagi F, S va T manzillari nimani bildiradi?",
+   "a": [
+    "F – surish, S – shpindel aylanishlari, T – asbob raqami",
+    "F – asbob raqami, S – surish, T – vaqt",
+    "F – chastota, S – sirt, T – harorat",
+    "F – freza, S – shpindel, T – tokarlik"
+   ],
+   "e": "Bu manzillar texnologik buyruqlarni beradi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "Detalning nol nuqtasi (W) qanday tanlanadi?",
+   "a": [
+    "Chizma o'lchamlari va dasturlash qulayligiga ko'ra texnolog tomonidan",
+    "Har doim dastgoh ishlab chiqaruvchisi tomonidan qat'iy belgilanadi va o'zgarmaydi",
+    "Har doim shpindel torsida, o'zgartirib bo'lmaydi",
+    "Har doim asbob uchida"
+   ],
+   "e": "Detal nol nuqtasi odatda konstruktorlik bazalariga moslab tanlanadi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "CAM tizimining asosiy vazifasi nima?",
+   "a": [
+    "Asbob trayektoriyasini va boshqaruv dasturlarini tayyorlash",
+    "Detalning uch o'lchamli geometrik modelini yaratish",
+    "Konstruksiyani mustahkamlikka chekli elementlar usulida hisoblash",
+    "Mahsulot hayotiy sikli ma'lumotlarini boshqarish"
+   ],
+   "e": "CAM – ishlab chiqarishni avtomatlashtirilgan tayyorlash tizimi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "CAPP tizimlari nima uchun mo'ljallangan?",
+   "a": [
+    "Texnologik jarayonlarni avtomatlashtirilgan loyihalash uchun",
+    "Faqat detal chizmalarini chizish uchun",
+    "Faqat mustahkamlik hisoblari uchun",
+    "Faqat ombor hisobini yuritish uchun"
+   ],
+   "e": "CAPP marshrut, operatsiya, rejim va normalarni avtomatlashtirilgan tarzda ishlab chiqadi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "CAE tizimi qanday masalalarni hal qiladi?",
+   "a": [
+    "Muhandislik tahlili: mustahkamlik, issiqlik, dinamika hisoblari",
+    "Faqat boshqaruv dasturini dastgohga uzatish",
+    "Faqat texnologik hujjatlarni chop etish",
+    "Faqat xodimlar ish vaqtini hisoblash"
+   ],
+   "e": "CAE ko'pincha chekli elementlar usuliga asoslanadi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "CAM tizimidagi postprotsessor qanday vazifani bajaradi?",
+   "a": [
+    "Asbob trayektoriyasini aniq dastgoh va CNC tizimi kodiga o'giradi",
+    "Detalning uch o'lchamli modelini ikki o'lchamli chizma ko'rinishiga o'tkazadi",
+    "Kesish kuchlarini chekli elementlar usulida hisoblaydi",
+    "Dastgoh ishini kuzatib, nosozliklarni aniqlaydi"
+   ],
+   "e": "Postprotsessor universal trayektoriya ma'lumotlarini konkret boshqaruv tizimi formatiga moslaydi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "Ishlov markazining universal CNC frezalash dastgohidan asosiy farqi nimada?",
+   "a": [
+    "Asbob magazini va asboblarni avtomatik almashtirish tizimi mavjudligi",
+    "Faqat qo'lda boshqarilishi va boshqaruv dasturini saqlay olmasligi bilan farqlanadi",
+    "Faqat bitta asbob bilan ishlay olishi",
+    "Faqat tokarlik ishlovini bajarishi"
+   ],
+   "e": "Ishlov markazi bir o'rnatishda frezalash, parmalash, rezba kesish kabi ko'p operatsiyalarni bajaradi."
+  },
+  {
+   "b": "CNC, CAD/CAM tizimlari",
+   "q": "CNC dastgohlarini qo'llashning texnologik jarayon tuzilmasiga ta'siri qanday?",
+   "a": [
+    "Operatsiyalar konsentratsiyasi ortadi, o'rnatishlar soni kamayadi",
+    "Operatsiyalar differensiatsiyasi ortadi, o'rnatishlar soni ko'payadi",
+    "Texnologik jarayonni hujjatlash butunlay talab qilinmaydi",
+    "Qo'yimlar va dopusklarni hisoblash zarurati yo'qoladi"
+   ],
+   "e": "Ko'p asbobli, ko'p o'qli CNC dastgohlarida murakkab detal kam o'rnatishda tayyorlanadi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Konstruksiyaning texnologikligi deganda nima tushuniladi?",
+   "a": [
+    "Tayyorlash va ekspluatatsiyada resurslarni tejashga imkon beruvchi xossalar majmui",
+    "Detalning mustahkamlik, bikrlik va ishonchlilik ko'rsatkichlarining hisobiy qiymatlari majmui",
+    "Detal chizmasining standartga mos rasmiylashtirilishi",
+    "Detalning tashqi ko'rinishi va dizayni"
+   ],
+   "e": "Texnologik konstruksiya berilgan sharoitda minimal xarajat bilan tayyorlanadi va ishlatiladi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Texnologiklik qanday baholanadi?",
+   "a": [
+    "Sifat (ekspert) va miqdoriy ko'rsatkichlar bo'yicha",
+    "Faqat ishchining fikri bo'yicha",
+    "Faqat detal massasi bo'yicha",
+    "Faqat chizma formati bo'yicha"
+   ],
+   "e": "Sifat bahosi ekspert xulosasi, miqdoriy bahosi koeffitsientlar orqali beriladi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Unifikatsiya koeffitsienti qanday aniqlanadi?",
+   "a": [
+    "Unifikatsiyalangan elementlar sonining umumiy elementlar soniga nisbati",
+    "Umumiy elementlar sonining unifikatsiyalangan elementlar soniga nisbati",
+    "Detal massasining zagotovka massasiga nisbati",
+    "Standart dopusklar sonining nostandart dopusklar soniga nisbati"
+   ],
+   "e": "K_u = Q_u / Q; u qanchalik yuqori bo'lsa, texnologiklik shuncha yaxshi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Aniqlik koeffitsienti K_a = 1 − 1/A_o'r formulasida o'rtacha kvalitet A_o'r = 10 bo'lsa, K_a qancha?",
+   "a": [
+    "0,90",
+    "0,10",
+    "1,10",
+    "0,50"
+   ],
+   "e": "K_a = 1 − 1/10 = 0,90."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Detal sirtlarida talab qilingan aniqlik va g'adir-budurlik asossiz yuqori belgilangan. Bu texnologiklikka qanday ta'sir qiladi?",
+   "a": [
+    "Pasayadi, chunki qo'shimcha pardozlash operatsiyalari kerak bo'ladi",
+    "Ortadi, chunki detal sifati va uzoq muddat ishlashi har qanday holatda ham oshadi",
+    "Texnologiklik o'zgarmaydi, faqat nazorat hajmi ortadi",
+    "Faqat zagotovka tanlashni osonlashtiradi"
+   ],
+   "e": "Funksional zarurat bo'lmagan qat'iy talablar tannarxni asossiz oshiradi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Teshiklar texnologikligi nuqtai nazaridan qaysi yechim afzal?",
+   "a": [
+    "Teshik o'qi kirish sirtiga perpendikulyar bo'lishi",
+    "Teshik og'ma sirtga burchak ostida kirishi",
+    "Ko'r teshik tubida rezbaga chiqish ariqchasi bo'lmasligi",
+    "Teshikning parma bilan o'tib bo'lmaydigan shaklda bo'lishi"
+   ],
+   "e": "Og'ma sirtga kirganda parma tortilib ketadi va sinishi mumkin."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Valni texnologik qilish uchun qaysi konstruktiv yechim tavsiya etiladi?",
+   "a": [
+    "Diametrlarning o'rtadan uchlarga qarab kamayib borishi",
+    "Diametrlarning tartibsiz almashib kelishi",
+    "O'rtadagi diametrning eng kichik bo'lishi",
+    "Pog'onalar orasida jilvir toshining chiqish ariqchasi bo'lmasligi"
+   ],
+   "e": "Bunday val markazlarda qulay ishlanadi va yig'ishda detallarni kiydirish oson."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Jilvirlanadigan pog'onali valda sirt va torets tutashgan joyda nima nazarda tutilishi kerak?",
+   "a": [
+    "Jilvir toshi chiqishi uchun ariqcha",
+    "O'tkir ichki burchak radiusisiz",
+    "Rezbali teshik",
+    "Shponka ariqchasi"
+   ],
+   "e": "Ariqcha jilvir toshining burchakka kirib to'liq ishlov berishini ta'minlaydi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Frezalanadigan sirtlar texnologikligi uchun qaysi talab to'g'ri?",
+   "a": [
+    "Bir sozlamada ishlash uchun sirtlar bir tekislikda joylashishi",
+    "Har bir sirt turli balandlikda va burchakda joylashishi",
+    "Sirtlar qiya joylashib, maxsus moslama talab qilishi",
+    "Ishlanadigan sirtlar ishlanmaydigan sirtlar bilan bir tekis bo'lishi shart"
+   ],
+   "e": "Bir tekislikdagi sirtlar bir yurishda yoki bir sozlamada frezalanadi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Detallar va ularning elementlarini standartlashtirish texnologiklikka qanday ta'sir qiladi?",
+   "a": [
+    "Standart asboblar va o'lchov vositalaridan foydalanish imkonini beradi",
+    "Maxsus asboblar sonini oshiradi",
+    "Texnologik tayyorgarlik muddatini va loyihalash xarajatlarini sezilarli uzaytiradi",
+    "Har bir detal uchun alohida jihoz talab qiladi"
+   ],
+   "e": "Standart rezba, teshik va faskalar standart asbob bilan ishlanadi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Konstruksiyada bazaviy sirtlar bo'lishi nima uchun muhim?",
+   "a": [
+    "Ishlov berishda zagotovkani ishonchli va aniq bazalash uchun",
+    "Detal massasini oshirib, bikrlikni pasaytirish uchun",
+    "Detal tashqi ko'rinishini yaxshilash uchun",
+    "Faqat yig'ishda belgilash uchun"
+   ],
+   "e": "Qulay bazaviy sirt bo'lmasa, texnologik tayanchlar (prilivlar) qo'shishga to'g'ri keladi."
+  },
+  {
+   "b": "Konstruksiya texnologikligi",
+   "q": "Konstruksiyaning texnologikligini oshirish uchun quyma korpusda qaysi o'zgartirish samarali?",
+   "a": [
+    "Devor qalinliklarini tekislash va keskin o'tishlarni silliqlash",
+    "Devor qalinliklarini keskin farqli qilish",
+    "Qolipdan chiqarish qiyaliklarini olib tashlash",
+    "Ishlanadigan sirtlarni turli balandliklarda joylashtirish"
+   ],
+   "e": "Bir xil devor qalinligi quyma nuqsonlari (g'ovak, darz) ehtimolini kamaytiradi."
+  }
+ ]
+}

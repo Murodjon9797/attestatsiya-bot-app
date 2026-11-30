@@ -6,3303 +6,3303 @@
  "savollar": [
   {
    "b": "3D modellashtirish asoslari",
-   "q": "3D modellashtirish nima?",
+   "q": "Poligonal modelning eng kichik geometrik elementi qaysi?",
    "a": [
-    "3D raqamli model yaratish",
-    "Faqat tekis ikki o'lchovli rasm chizish",
-    "Matn yozish",
-    "Jadval tuzish"
+    "Uch (vertex)",
+    "Qirra (edge)",
+    "Yuz (face)",
+    "Poligon halqasi (loop)"
    ],
-   "e": "3D."
+   "e": "Qirra ikki uchni, yuz esa bir necha qirrani birlashtiradi; eng kichik element uchdir."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "3D fazoda koordinata o'qlari qaysilar?",
+   "q": "Poligonal modelda \"edge\" (qirra) qanday hosil bo'ladi?",
    "a": [
-    "X, Y, Z",
-    "Faqat X va Y",
-    "A, B, C",
-    "Faqat Z"
+    "Ikki uchni tutashtiruvchi kesma sifatida",
+    "Uch va undan ortiq uchlar orasidagi sirt sifatida",
+    "Obyekt markazidan chiqqan normal vektor sifatida",
+    "Ikki yuz orasidagi burchak qiymati sifatida"
    ],
-   "e": "O'qlar."
+   "e": "Qirra ikki vertexni bog'lovchi to'g'ri chiziq kesmasidir."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Poligonal modelda \"vertex\" nima?",
+   "q": "Kub primitividagi uchlar, qirralar va yuzlar soni mos ravishda nechta?",
    "a": [
-    "Uch (nuqta)",
-    "Qirra (chiziq)",
-    "Yuz (sirt)",
-    "Tekstura"
+    "8, 12, 6",
+    "6, 12, 8",
+    "8, 6, 12",
+    "12, 8, 6"
    ],
-   "e": "Vertex."
+   "e": "Kubda 8 ta uch, 12 ta qirra va 6 ta yuz bor (8 - 12 + 6 = 2)."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Poligonal modelda \"edge\" nima?",
+   "q": "Yopiq, teshiksiz ko'pyoqli uchun Eyler formulasi qanday yoziladi?",
    "a": [
-    "Uchlarni tutashtiruvchi qirra",
-    "Bitta nuqta",
-    "Yopiq sirt",
-    "Material"
+    "V - E + F = 2",
+    "V + E - F = 2",
+    "V - E - F = 0",
+    "V + E + F = 2"
    ],
-   "e": "Edge."
+   "e": "Uchlar soni minus qirralar plyus yuzlar soni teshiksiz yopiq sirt uchun 2 ga teng."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Poligonal modelda \"face\" nima?",
+   "q": "Nima uchun animatsiya qilinadigan personaj modellarida to'rtburchak (quad) topologiya afzal ko'riladi?",
    "a": [
-    "Qirralar bilan chegaralangan sirt",
-    "Bitta uch",
-    "Bitta qirra",
-    "Kamera"
+    "Halqa qirralar to'g'ri hosil bo'lib, deformatsiya va subdivision silliq chiqadi",
+    "To'rtburchaklar render vaqtida uchburchaklarga ajratilmaydi va xotira tejaladi",
+    "Uchburchakli to'r Blenderda umuman tahrirlanmaydi va saqlanmaydi",
+    "To'rtburchaklarda normal vektorlar bo'lmaydi, shuning uchun soya to'g'ri tushadi"
    ],
-   "e": "Face."
+   "e": "Quad topologiya edge loop'larni saqlaydi, bu bo'g'imlarda egilish va silliqlashni sifatli qiladi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Mesh (to'r) nima?",
+   "q": "Beshdan ortiq tomonli poligon (n-gon) haqida qaysi fikr to'g'ri?",
    "a": [
-    "Uch, qirra va yuzlar",
-    "Faqat rasm teksturasi",
-    "Kamera",
-    "Yorug'lik manbai"
+    "Tekis sirtlarda qabul qilinadi, lekin egiladigan joyda artefakt beradi",
+    "Har qanday holatda eng sifatli silliqlashni ta'minlaydi",
+    "O'yin dvigatellari uni uchburchaklarga ajratmasdan to'g'ridan-to'g'ri chizadi",
+    "N-gon faqat NURBS modellashtirishda hosil bo'ladi"
    ],
-   "e": "Mesh."
+   "e": "N-gon tekis yuzalarda zararsiz, ammo deformatsiya va subdivisionda notekis natija beradi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Poligon modellashtirishda eng ko'p ishlatiladigan poligon turlari qaysi?",
+   "q": "5000 ta to'rtburchakli yuzdan iborat model triangulyatsiya qilinsa, nechta uchburchak hosil bo'ladi?",
    "a": [
-    "Uchburchak va to'rtburchak",
-    "Faqat doira",
-    "Faqat yulduz",
-    "Faqat beshburchak"
+    "10 000",
+    "5 000",
+    "15 000",
+    "20 000"
    ],
-   "e": "Tri/Quad."
+   "e": "Har bir to'rtburchak ikki uchburchakka bo'linadi: 5000 x 2 = 10 000."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "NURBS modellashtirish qanday sirtlarga asoslangan?",
+   "q": "Oltiburchakli (6 tomonli) bitta tekis poligon triangulyatsiyada nechta uchburchakka ajraladi?",
    "a": [
-    "Silliq sirtlarga",
-    "Faqat uchburchak poligonlarga",
-    "Piksellarga",
-    "Vokselar emas, faqat nuqtalarga"
+    "4",
+    "6",
+    "3",
+    "5"
    ],
-   "e": "NURBS."
+   "e": "n tomonli qavariq poligon n - 2 ta uchburchakka bo'linadi: 6 - 2 = 4."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Low-poly model nima?",
+   "q": "Subdivision Surface (Catmull-Clark) kubga 1-darajada qo'llanilsa, nechta to'rtburchak yuz hosil bo'ladi?",
    "a": [
-    "Kam poligonli model",
-    "Juda ko'p poligonli batafsil model",
-    "Rangsiz model",
-    "2D rasm"
+    "24",
+    "12",
+    "36",
+    "48"
    ],
-   "e": "Low-poly."
+   "e": "Har bir darajada har bir quad 4 ga bo'linadi: 6 x 4 = 24."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "High-poly model qayerda ishlatiladi?",
+   "q": "Subdivision darajasi 2 dan 3 ga oshirilsa, to'rtburchak yuzlar soni qanday o'zgaradi?",
    "a": [
-    "Batafsil render uchun",
-    "Faqat mobil o'yinlarda yengillik uchun",
-    "Hech qayerda",
-    "Faqat matnda"
+    "Taxminan 4 marta ko'payadi",
+    "Ikki barobar ko'payadi",
+    "Sakkiz baravarga oshadi",
+    "O'zgarmaydi, faqat silliqlik oshadi"
    ],
-   "e": "High-poly."
+   "e": "Catmull-Clark har darajada har bir quad'ni 4 ta quad'ga bo'ladi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Primitiv (boshlang'ich) obyektlarga misol qaysi?",
+   "q": "NURBS modellashtirish poligonal modellashtirishdan asosan nimasi bilan farq qiladi?",
    "a": [
-    "Kub, sfera, silindr",
-    "Faqat odam modeli",
-    "Faqat mashina modeli",
-    "Matn"
+    "Sirt egri chiziqlar va nazorat nuqtalari bilan aniqlanadi",
+    "Sirt faqat uchburchaklardan tashkil topadi va silliqlanmaydi",
+    "Sirt vokselar, ya'ni hajmiy kublar yordamida quriladi",
+    "Sirt faqat tekstura rasmlari asosida avtomatik yaratiladi"
    ],
-   "e": "Primitives."
+   "e": "NURBS parametrik egri va sirtlarga asoslangan, poligonlar esa yassi yuzlar to'plamidir."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Ekstruziya (extrude) amali nima qiladi?",
+   "q": "Vokselli modellashtirishda asosiy element nima?",
    "a": [
-    "Geometriyani cho'zadi",
-    "Obyektni butunlay o'chiradi",
-    "Obyektni bo'yaydi",
-    "Kamerani suradi"
+    "Hajmiy kubik element (hajm pikseli)",
+    "Yassi uchburchakli yuz",
+    "Bezye egri chizig'ining nazorat nuqtasi",
+    "Tekstura pikseli (texel)"
    ],
-   "e": "Extrude."
+   "e": "Voksel uch o'lchovli piksel bo'lib, hajmni kubchalar bilan ifodalaydi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Bevel (faska) amali nima qiladi?",
+   "q": "Extrude amali tanlangan yuzga qo'llanilganda nima sodir bo'ladi?",
    "a": [
-    "Qirralarni yumaloqlaydi",
-    "Obyektni kattalashtiradi faqat",
-    "Obyektni o'chiradi",
-    "Rang beradi"
+    "Yuz suriladi va yon devorlar avtomatik hosil bo'ladi",
+    "Yuz o'chiriladi va o'rnida teshik qoladi",
+    "Yuz ichiga kichikroq yuz kiritiladi, lekin u surilmaydi",
+    "Yuzning normali teskari tomonga buriladi"
    ],
-   "e": "Bevel."
+   "e": "Extrude yangi geometriya yaratib, uni asl yuz bilan yon yuzalar orqali bog'laydi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Subdivision surface nima qiladi?",
+   "q": "Inset amali Extrude'dan nimasi bilan farq qiladi?",
    "a": [
-    "Modelni silliqlaydi",
-    "Poligonlarni kamaytiradi",
-    "Modelni o'chiradi",
-    "Rang beradi"
+    "Yuz tekisligida ichki kichik yuz hosil qiladi",
+    "Yuzni normal bo'ylab tashqariga chiqaradi",
+    "Ikki obyektni bitta mesh'ga birlashtiradi",
+    "Qirrani ikkiga bo'lib, yangi uch qo'shadi"
    ],
-   "e": "Subdivision."
+   "e": "Inset yuzni o'z tekisligida ichkariga \"ramka\" qilib bo'ladi, balandlik qo'shmaydi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Boolean amallari nima?",
+   "q": "Bevel amali qirraga qo'llanilganda qanday natija beradi?",
    "a": [
-    "Birlashtirish va ayirish",
-    "Faqat rang berish",
-    "Kamera sozlash",
-    "Animatsiya"
+    "O'tkir qirra o'rnida qiya yuza (fask) paydo bo'ladi",
+    "Qirra o'chirilib, ikki qo'shni yuz birlashadi",
+    "Qirra bo'ylab model ikki alohida qismga ajraladi",
+    "Qirra belgilangan chok (seam) sifatida UV uchun ajratiladi"
    ],
-   "e": "Boolean."
+   "e": "Bevel o'tkir burchakni kesib, yorug'likni real ushlaydigan fask hosil qiladi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Modifikator (modifier) nima?",
+   "q": "Boolean \"Difference\" amali nima qiladi?",
    "a": [
-    "Buzmasdan o'zgartirish",
-    "Obyektni butunlay o'chiruvchi amal",
-    "Kamera turi",
-    "Fayl formati"
+    "Bir obyektdan ikkinchisi egallagan hajmni ayiradi",
+    "Ikki obyektning faqat umumiy (kesishgan) qismini qoldiradi",
+    "Ikki obyektni bitta yaxlit tanaga qo'shadi",
+    "Ikki obyektni bir-biridan teng masofaga suradi"
    ],
-   "e": "Modifier."
+   "e": "Difference ayirish amali; Intersect umumiy qismni, Union esa birlashmani beradi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Mirror modifikatori nima uchun ishlatiladi?",
+   "q": "Boolean amallaridan keyin modelda ko'pincha qanday muammo yuzaga keladi?",
    "a": [
-    "Simmetrik akslantirish",
-    "Obyektni bo'yash",
-    "Kamerani yoqish",
-    "Hech narsa"
+    "Ingichka uchburchak va n-gonlar paydo bo'ladi",
+    "Modeldagi barcha materiallar o'chib, qora rangga aylanadi",
+    "Model avtomatik ravishda quad topologiyaga aylanadi",
+    "Obyekt sahna koordinata boshiga ko'chib ketadi"
    ],
-   "e": "Mirror."
+   "e": "Boolean natijasi tartibsiz to'r beradi, shuning uchun keyin tozalash talab etiladi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Array modifikatori nima qiladi?",
+   "q": "Modifikatorli (non-destructive) ishlashning asosiy afzalligi nima?",
    "a": [
-    "Takrorlab qator hosil qiladi",
-    "Obyektni o'chiradi",
-    "Rang beradi",
-    "Hech narsa"
+    "Asl to'r saqlanib, parametrni keyin ham o'zgartirsa bo'ladi",
+    "Model fayl hajmi har doim ikki baravar kamayadi",
+    "Modifikatorlar render vaqtida hisoblanmaydi, shuning uchun tezlik oshadi",
+    "Barcha modifikatorlar avtomatik ravishda qo'llanib (apply) bo'ladi"
    ],
-   "e": "Array."
+   "e": "Modifikator stack'i asl to'rni o'zgartirmay, natijani ustidan hisoblaydi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Sculpting (haykaltaroshlik) rejimi nima?",
+   "q": "Mirror modifikatorida \"Clipping\" parametri nima uchun yoqiladi?",
    "a": [
-    "Loydek shakllantirish",
-    "Faqat to'g'ri chiziqlar chizish",
-    "Matn yozish",
-    "Hech narsa"
+    "Markaziy uchlar simmetriya tekisligidan o'tib ketmasligi uchun",
+    "Model yarmini render paytida yashirish uchun",
+    "Ikki yarim orasida avtomatik ravishda bo'shliq qoldirish uchun",
+    "Akslantirilgan yarmiga alohida material berish uchun"
    ],
-   "e": "Sculpt."
+   "e": "Clipping o'rta chiziqdagi uchlarni ko'zgu tekisligiga \"yopishtirib\" ushlab turadi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Topologiya (3D modelda) nima?",
+   "q": "Array modifikatorida \"Relative Offset\" X = 1 bo'lsa, nusxalar qanday joylashadi?",
    "a": [
-    "Poligonlar oqimi",
-    "Modelning rangi",
-    "Kamera burchagi",
-    "Fayl hajmi"
+    "Nusxalar obyekt eni qadar surilib, tegib turadi",
+    "Barcha nusxalar bir joyda ustma-ust turadi",
+    "Nusxalar orasida obyekt enining ikki barobari bo'shliq qoladi",
+    "Nusxalar X o'qi atrofida aylana bo'ylab joylashadi"
    ],
-   "e": "Topology."
+   "e": "Relative offset obyekt o'lchamiga nisbatan; 1 qiymati nusxalarni yonma-yon tegib turgan holda qo'yadi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Retopologiya nima uchun qilinadi?",
+   "q": "Normal vektorlari teskari (ichkariga) qaragan modelda odatda qanday muammo kuzatiladi?",
    "a": [
-    "Toza to'rga o'tkazish",
-    "Modelni o'chirish",
-    "Rang berish",
-    "Hech narsa"
+    "Yoritish noto'g'ri, culling'da yuzlar ko'rinmaydi",
+    "Model fayli ochilmaydi va xato xabari chiqadi",
+    "Modelning poligonlar soni avtomatik ikki baravar oshadi",
+    "Animatsiya kalitlari o'chib ketadi"
    ],
-   "e": "Retopo."
+   "e": "Normal yo'nalishi yorug'lik hisobi va yuzning ko'rinishini belgilaydi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Normal (normal vektor) nimani ko'rsatadi?",
+   "q": "Non-manifold geometriyaga misol qaysi?",
    "a": [
-    "Yuz yo'nalishini",
-    "Obyekt rangini",
-    "Kamera holatini",
-    "Fayl nomini"
+    "Bitta qirrani uchta yuz bo'lishadi",
+    "Barcha yuzlar to'rtburchak va normal tashqariga qaragan",
+    "Model yopiq va hajmni to'liq o'rab turadi",
+    "Har bir qirra aynan ikki yuz bilan bog'langan"
    ],
-   "e": "Normal."
+   "e": "Manifold to'rda har bir qirra aniq ikki yuzga tegishli bo'ladi; bundan chetlanish non-manifold."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Pivot (markaz nuqta) nima?",
+   "q": "Retopologiya odatda qaysi bosqichdan keyin bajariladi?",
    "a": [
-    "Aylanish nuqtasi",
-    "Obyekt rangi",
-    "Kamera",
-    "Yorug'lik"
+    "Yuqori poligonli sculpt'dan so'ng",
+    "Render tugagandan so'ng, kadrlarni siqish uchun",
+    "UV razvyortka qilinishidan oldin, teksturalarni bo'yash uchun",
+    "Kamera harakati sozlangandan keyin, kompozitsiya uchun"
    ],
-   "e": "Pivot."
+   "e": "Sculpt millionlab poligon beradi; retopologiya undan yengil va toza to'r yaratadi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Transformatsiyaning uch asosiy turi qaysi?",
+   "q": "Pivot (origin) nuqtasi obyektning qayerida bo'lishi aylantirishga qanday ta'sir qiladi?",
    "a": [
-    "Ko'chirish va aylantirish",
-    "Bo'yash, o'chirish, saqlash",
-    "Faqat ko'chirish",
-    "Hech qanday"
+    "Obyekt shu nuqta atrofida aylanadi",
+    "Pivot faqat render paytida kamera fokusini belgilaydi, aylanishga ta'siri yo'q",
+    "Pivot joylashuvi faqat material rangini belgilaydi",
+    "Pivot o'zgarsa, obyektning poligonlar soni o'zgaradi"
    ],
-   "e": "Transform."
+   "e": "Transformatsiyalar markazi pivot hisoblanadi, eshik uchun u ilmoq (petlya) joyida bo'lishi kerak."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Local va global koordinatalar farqi nima?",
+   "q": "Local va Global koordinata tizimlari farqi nimada?",
    "a": [
-    "Obyektga va sahnaga nisbatan",
-    "Ular mutlaqo bir xil",
-    "Global — obyektga nisbatan",
-    "Farqi yo'q"
+    "Local obyekt o'qlariga, Global sahna o'qlariga nisbatan",
+    "Local sahna o'qlariga, Global esa kamera o'qlariga nisbatan o'lchanadi",
+    "Ikkalasi bir xil, faqat Blender va Maya'da nomlanishi farq qiladi",
+    "Local faqat 2D, Global faqat 3D obyektlarda ishlatiladi"
    ],
-   "e": "Koordinata."
+   "e": "Aylantirilgan obyektda local o'qlar u bilan birga buriladi, global o'qlar esa qo'zg'almaydi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Sahna (scene) nima?",
+   "q": "Instance (bog'langan nusxa) ning oddiy nusxadan asosiy farqi nima?",
    "a": [
-    "Obyektlar to'plami",
-    "Faqat bitta kub",
-    "Fayl formati",
-    "Hech narsa"
+    "Asl obyekt to'ri o'zgarsa, barcha instance'lar ham o'zgaradi",
+    "Instance alohida, mustaqil to'rga ega va xotirani ko'proq egallaydi",
+    "Instance faqat renderda ko'rinadi, viewport'da ko'rinmaydi",
+    "Instance asl obyektdan doim ikki baravar katta yaratiladi"
    ],
-   "e": "Scene."
+   "e": "Instance bitta mesh ma'lumotini bo'lishadi, shuning uchun xotira tejaladi va tahrir sinxron bo'ladi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Ierarxiya (parent-child) nima beradi?",
+   "q": "Ierarxiyada (parent-child) ota obyekt aylantirilsa, bola obyektga nima bo'ladi?",
    "a": [
-    "Bog'liq harakat",
-    "Obyektlarni o'chirish",
-    "Rang berish",
-    "Hech narsa"
+    "Bola ota bilan birga aylanadi",
+    "Bola obyekt joyida qoladi, chunki u faqat ko'chirishga ergashadi",
+    "Bola obyekt avtomatik ravishda iyerarxiyadan chiqariladi",
+    "Bola obyekt teskari yo'nalishda aylanadi"
    ],
-   "e": "Parent."
+   "e": "Bola transformatsiyasi otaga nisbatan hisoblanadi, shuning uchun u otaga ergashadi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Instance (nusxa-havola) oddiy nusxadan nimasi bilan farq qiladi?",
+   "q": "Low-poly model o'yinlar uchun qaysi sababga ko'ra afzal?",
    "a": [
-    "Asl bilan bog'liq",
-    "Hech qanday bog'liqlik yo'q",
-    "Farqi yo'q",
-    "Nusxa o'chadi"
+    "Real vaqt renderida kadrlar tezligini saqlash oson bo'ladi",
+    "Low-poly modellarda tekstura va material ishlatib bo'lmaydi",
+    "Low-poly model har doim fotorealistik ko'rinadi",
+    "Low-poly modellar faqat Cycles'da render qilinadi"
    ],
-   "e": "Instance."
+   "e": "Poligonlar kam bo'lsa, GPU yuklamasi kamayib, FPS barqaror bo'ladi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "Snapping (yopishish) nima uchun kerak?",
+   "q": "Sculpting rejimida \"Dyntopo\" (dinamik topologiya) nima qiladi?",
    "a": [
-    "Aniq moslashtirish",
-    "Obyektni o'chirish",
-    "Rang berish",
-    "Hech narsa"
+    "Mo'yqalam ostida to'rni avtomatik zichlashtiradi",
+    "Modelni avtomatik ravishda quad topologiyaga retopologiya qiladi",
+    "Sculpt qilingan detallarni normal map'ga pishiradi",
+    "Model simmetriyasini butunlay o'chirib qo'yadi"
    ],
-   "e": "Snap."
+   "e": "Dyntopo detal kerak joyda poligon qo'shib, oldindan zich to'r talab qilmaydi."
   },
   {
    "b": "3D modellashtirish asoslari",
-   "q": "3D modellashtirish qaysi sohalarda qo'llaniladi?",
+   "q": "Edge loop (halqa qirra) nima?",
    "a": [
-    "Kino va o'yinlar",
-    "Faqat buxgalteriya",
-    "Faqat qishloq xo'jaligi",
-    "Hech qayerda"
+    "Quad'lar orqali o'tuvchi uzluksiz qirralar zanjiri",
+    "Faqat model chegarasidagi ochiq qirralar to'plami",
+    "Bitta yuzni o'rab turgan to'rtta qirra",
+    "UV razvyortkada kesib ochiladigan chok"
    ],
-   "e": "Sohalar."
+   "e": "Edge loop quad'lar orqali o'tadigan uzluksiz qirralar qatoridir, Ctrl+R bilan qo'shiladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Bepul ochiq kodli 3D dastur qaysi?",
-   "a": [
-    "Blender",
-    "Autodesk 3ds Max, pullik professional paket",
-    "Adobe Photoshop",
-    "Microsoft Excel"
-   ],
-   "e": "Blender."
-  },
-  {
-   "b": "Dasturlar va interfeys",
-   "q": "Autodesk kompaniyasining 3D dasturlari qaysilar?",
-   "a": [
-    "3ds Max va Maya",
-    "Blender va GIMP, ochiq kodli dasturlar",
-    "Word va Excel",
-    "Chrome va Firefox"
-   ],
-   "e": "Autodesk."
-  },
-  {
-   "b": "Dasturlar va interfeys",
-   "q": "Arxitektura vizualizatsiyasida ko'p ishlatiladigan dastur qaysi?",
-   "a": [
-    "SketchUp, 3ds Max",
-    "Paint va Bloknot, oddiy tizim dasturlari",
-    "Excel",
-    "Telegram"
-   ],
-   "e": "Arxitektura."
-  },
-  {
-   "b": "Dasturlar va interfeys",
-   "q": "Muhandislik (CAD) 3D modellashtirish dasturiga misol qaysi?",
-   "a": [
-    "SolidWorks, Fusion 360",
-    "Photoshop va Illustrator, grafik muharrirlar",
-    "PowerPoint",
-    "Skype"
-   ],
-   "e": "CAD."
-  },
-  {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda obyektni ko'chirish tugmasi qaysi?",
-   "a": [
-    "G",
-    "R, ya'ni aylantirish tugmasi",
-    "S",
-    "E"
-   ],
-   "e": "Grab."
-  },
-  {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda obyektni aylantirish tugmasi qaysi?",
-   "a": [
-    "R",
-    "G, ya'ni ko'chirish tugmasi",
-    "S",
-    "Tab"
-   ],
-   "e": "Rotate."
-  },
-  {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda obyektni masshtablash tugmasi qaysi?",
-   "a": [
-    "S",
-    "G, ko'chirish tugmasi",
-    "R",
-    "X"
-   ],
-   "e": "Scale."
-  },
-  {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda tahrirlash rejimiga o'tish tugmasi qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blenderda Object Mode va Edit Mode o'rtasida o'tish tugmasi qaysi?",
    "a": [
     "Tab",
-    "F12, render tugmasi",
-    "Ctrl+S",
-    "Shift+A"
+    "Ctrl+Tab",
+    "Shift+Tab",
+    "Alt+E"
    ],
-   "e": "Edit mode."
+   "e": "Tab tanlangan obyekt uchun obyekt va tahrirlash rejimlarini almashtiradi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda yangi obyekt qo'shish menyusi qanday ochiladi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blenderda G, R, S tugmalari mos ravishda qaysi amallarni bajaradi?",
    "a": [
-    "Shift+A",
-    "Ctrl+Z, bekor qilish tugmasi",
-    "Alt+F4",
-    "Tab"
+    "Ko'chirish, aylantirish, masshtablash",
+    "Aylantirish, ko'chirish, masshtablash",
+    "Guruhlash, render, saqlash",
+    "Grid, Render, Save buyruqlari"
    ],
-   "e": "Add."
+   "e": "G - Grab (ko'chirish), R - Rotate, S - Scale."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda render qilish tugmasi qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Obyektni faqat Z o'qi bo'ylab 2 birlikka ko'chirish uchun qaysi tugmalar ketma-ketligi to'g'ri?",
    "a": [
-    "F12",
-    "F1, yordam tugmasi",
-    "Tab",
-    "G"
+    "G, Z, 2, Enter",
+    "Z, G, 2, Enter",
+    "G, 2, Z, Space",
+    "S, Z, 2, Enter"
    ],
-   "e": "Render."
+   "e": "Avval amal (G), so'ng o'q cheklovi (Z), keyin qiymat kiritiladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda ekstruziya tugmasi qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "G tugmasidan keyin Shift+Z bosilsa, obyekt qanday harakatlanadi?",
    "a": [
-    "E",
-    "R, aylantirish tugmasi",
-    "S",
-    "G"
+    "Z o'qidan tashqari X va Y tekisligida harakatlanadi",
+    "Faqat Z o'qi bo'ylab harakatlanadi",
+    "Faqat lokal Z o'qi atrofida aylanadi",
+    "Harakat bekor qilinadi"
    ],
-   "e": "Extrude."
+   "e": "Shift + o'q shu o'qni istisno qiladi, ya'ni qolgan ikki o'q tekisligida harakat."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda halqa kesimi (loop cut) tugmalari qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blenderda halqa kesimi (Loop Cut) qo'shish tugmalari qaysi?",
    "a": [
     "Ctrl+R",
-    "Ctrl+C, nusxa olish tugmalari",
-    "Alt+F4",
-    "Shift+D"
+    "Ctrl+L",
+    "Shift+R",
+    "Alt+R"
    ],
-   "e": "Loop cut."
+   "e": "Ctrl+R kursor ostidagi quad halqasi bo'ylab yangi edge loop qo'shadi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Blenderda obyektni nusxalash tugmalari qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blenderda pichoq (Knife) asbobi qaysi tugma bilan chaqiriladi?",
    "a": [
-    "Shift+D",
-    "Ctrl+R, halqa kesimi",
-    "Tab",
-    "F12"
+    "K",
+    "J",
+    "C",
+    "V"
    ],
-   "e": "Duplicate."
+   "e": "K - Knife, qo'lda istalgan joyda yangi qirralar kesish uchun."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Viewport nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Alt+D bilan nusxa olish Shift+D'dan nimasi bilan farq qiladi?",
    "a": [
-    "Sahnani ko'rish oynasi",
-    "Yakuniy render qilingan rasm fayli, diskda saqlangan",
-    "Fayl formati",
-    "Material turi"
+    "Alt+D umumiy mesh'li bog'langan nusxa yaratadi",
+    "Alt+D nusxani avtomatik ravishda boshqa kolleksiyaga ko'chiradi",
+    "Alt+D faqat obyekt materialini nusxalaydi, geometriyani emas",
+    "Alt+D nusxani darhol o'chiradi va asl obyektni qoldiradi"
    ],
-   "e": "Viewport."
+   "e": "Shift+D mustaqil nusxa, Alt+D esa umumiy mesh'li bog'langan nusxa hosil qiladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Ortografik ko'rinish nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Bir nechta obyektni bitta obyektga birlashtirish (Join) tugmalari qaysi?",
    "a": [
-    "Perspektivasiz ko'rinish",
-    "Ko'zga o'xshash, uzoqlashgan sari kichrayuvchi ko'rinish",
-    "Rangli ko'rinish",
-    "Hech narsa"
+    "Ctrl+J",
+    "Ctrl+P",
+    "Ctrl+G",
+    "Shift+J"
    ],
-   "e": "Ortho."
+   "e": "Ctrl+J tanlangan obyektlarni faol obyekt mesh'iga qo'shadi; Ctrl+P esa ota-bola bog'laydi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Perspektiv ko'rinish qanday?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Edit Mode'da tanlangan qismni alohida obyektga ajratish uchun qaysi tugma ishlatiladi?",
    "a": [
-    "Uzoq obyektlar kichikroq",
-    "Barcha obyektlar masofadan qat'i nazar bir xil o'lchamda",
-    "Faqat oq-qora",
-    "Hech narsa"
+    "P (Separate)",
+    "J (Join)",
+    "M (Merge)",
+    "H (Hide)"
    ],
-   "e": "Perspective."
+   "e": "P bosilib \"Selection\" tanlansa, tanlangan qism yangi obyektga ajraladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Wireframe (karkas) rejimi nimani ko'rsatadi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Ctrl+A orqali \"Apply Scale\" nima uchun bajariladi?",
    "a": [
-    "Faqat qirralar to'rini",
-    "To'liq teksturali va yoritilgan render qilingan rasmni",
-    "Faqat rangni",
-    "Hech narsani"
+    "Masshtab 1 ga keltirilib, modifikatorlar to'g'ri ishlaydi",
+    "Obyekt o'lchami avtomatik ravishda ikki baravar kattalashadi",
+    "Obyekt sahna markaziga ko'chiriladi",
+    "Barcha modifikatorlar o'chirib tashlanadi"
    ],
-   "e": "Wireframe."
+   "e": "Masshtab qo'llanmasa, Bevel, Array, fizika kabi amallar noto'g'ri natija beradi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Solid (qattiq) rejim nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Numpad'dagi 0 tugmasi viewport'da nima qiladi?",
    "a": [
-    "Sodda soyali ko'rinish",
-    "Faqat qirralar to'ri, sirtlarsiz ko'rinish",
-    "Yakuniy render",
-    "Hech narsa"
+    "Faol kamera ko'rinishiga o'tadi",
+    "Ortografik va perspektiv ko'rinishni almashtiradi",
+    "Yuqoridan (Top) ko'rinishni ochadi",
+    "Barcha obyektlarni ekranga sig'diradi"
    ],
-   "e": "Solid."
+   "e": "Numpad 0 - kamera ko'rinishi; Numpad 5 - perspektiv/ortografik almashtirish."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "3D fayl formatlaridan universal almashinuv formati qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Numpad 1, 3 va 7 tugmalari qaysi standart ko'rinishlarni ochadi?",
    "a": [
-    "FBX, OBJ",
-    "DOCX va XLSX, ofis hujjatlari formatlari",
-    "MP3",
-    "TXT"
+    "Old, o'ng va yuqori ko'rinish",
+    "Yuqori, old va o'ng ko'rinish",
+    "Chap, orqa va pastki ko'rinish",
+    "Kamera, perspektiv va ortografik ko'rinish"
    ],
-   "e": "Formatlar."
+   "e": "1 - Front, 3 - Right, 7 - Top; Ctrl bilan teskari tomonlar ochiladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "3D printer uchun eng ko'p ishlatiladigan format qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Proportional Editing (O tugmasi) yoqilganda bitta uch surilsa nima bo'ladi?",
    "a": [
-    "STL",
-    "MP4, video fayllar formati",
-    "PDF",
-    "JPG"
+    "Atrofdagi uchlar radius bo'yicha susayib ergashadi",
+    "Faqat tanlangan uch suriladi, qolganlar butunlay qotib qoladi",
+    "Butun obyekt bir xil masofaga suriladi",
+    "Tanlangan uch o'chiriladi va teshik qoladi"
    ],
-   "e": "STL."
+   "e": "Proportional editing silliq, organik o'zgartirishlar uchun qo'llaniladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Blender fayllari qaysi kengaytmaga ega?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blenderda 3D kursor nima vazifani bajaradi?",
    "a": [
-    ".blend",
-    ".max, 3ds Max fayllari kengaytmasi",
-    ".psd",
-    ".docx"
+    "Yangi obyekt qo'shiladigan joy va pivot vazifasini",
+    "Render qilinadigan hududni belgilaydi",
+    "Sahnadagi asosiy yorug'lik manbai hisoblanadi",
+    "Faqat sichqoncha ko'rsatkichining nusxasi, vazifasi yo'q"
    ],
-   "e": ".blend."
+   "e": "Shift+A bilan qo'shilgan obyekt 3D kursor joyida paydo bo'ladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "glTF formati nima uchun mo'ljallangan?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Shift+S menyusi qaysi amallar uchun ishlatiladi?",
    "a": [
-    "Veb va real vaqt uchun 3D",
-    "Faqat matnli hujjatlarni chop etish uchun",
-    "Musiqa",
-    "Arxiv"
+    "Kursor va tanlovni snap qilish (joylashtirish)",
+    "Faylni boshqa nom bilan saqlash",
+    "Sculpt mo'yqalamlarini tanlash",
+    "Render sozlamalarini ochish"
    ],
-   "e": "glTF."
+   "e": "Shift+S pie menyusi kursorni tanlovga yoki tanlovni kursorga yopishtiradi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Outliner (Blender) nima ko'rsatadi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Modifikator stack'ida Mirror va Subdivision Surface tartibi qanday bo'lishi kerak?",
    "a": [
-    "Sahna obyektlari ro'yxatini",
-    "Faqat yakuniy render natijasini va uning sozlamalarini",
-    "Faqat ranglar palitrasini",
-    "Hech narsani"
+    "Avval Mirror, so'ng Subdivision, aks holda o'rtada chok paydo bo'ladi",
+    "Avval Subdivision, so'ng Mirror, chunki silliqlash oldin bajarilishi shart",
+    "Tartib ahamiyatsiz, natija har doim bir xil chiqadi",
+    "Ikkalasini bitta stack'da ishlatib bo'lmaydi"
    ],
-   "e": "Outliner."
+   "e": "Stack yuqoridan pastga hisoblanadi; Mirror avval kelsa, silliqlash yaxlit to'rga qo'llanadi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Properties paneli nima uchun kerak?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Outliner oynasi asosan nima uchun xizmat qiladi?",
    "a": [
-    "Obyekt sozlamalari uchun",
-    "Faqat fayllarni internetga yuklash va ulashish uchun",
-    "O'yin o'ynash",
-    "Kerak emas"
+    "Sahna obyektlari va ierarxiyasini boshqarish",
+    "Obyekt materiallarini tugunlar bilan tahrirlash",
+    "Animatsiya kalit kadrlarini vaqt chizig'ida siljitish",
+    "Render natijasini kompozitsiya qilish"
    ],
-   "e": "Properties."
+   "e": "Outliner sahna daraxtini ko'rsatadi, ko'rinish va tanlashni boshqaradi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Undo (bekor qilish) tugmalari qaysi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blenderda N tugmasi viewport'da qaysi panelni ochadi?",
    "a": [
-    "Ctrl+Z",
-    "Ctrl+S, ya'ni faylni saqlash tugmalari",
-    "F12",
-    "Tab"
+    "Sidebar - aniq koordinata va o'lchamlar paneli",
+    "Toolbar - chap tomondagi asboblar paneli",
+    "Properties - o'ng tomondagi xususiyatlar oynasi",
+    "Preferences - dastur sozlamalari oynasi"
    ],
-   "e": "Undo."
+   "e": "N - Sidebar (Item, Tool, View yorliqlari), T - Toolbar."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Snap to grid nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Edit Mode'da ikki yoki undan ortiq uchni bitta uchga birlashtirish tugmasi qaysi?",
    "a": [
-    "Panjara nuqtalariga yopishish",
-    "Sahnani butunlay o'chirib, yangi sahna yaratish",
-    "Rang berish",
-    "Kamera"
+    "M (Merge)",
+    "F (Fill)",
+    "J (Join)",
+    "X (Delete)"
    ],
-   "e": "Grid."
+   "e": "M bosilib \"At Center\", \"At Cursor\" yoki \"By Distance\" tanlanadi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Gizmo (transformatsiya ko'rsatgichi) nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Edit Mode'da ikkita tanlangan uch orasida qirra yoki 3-4 uch orasida yuz yaratish tugmasi qaysi?",
    "a": [
-    "Interaktiv strelkalar",
-    "Faqat yorug'lik manbai turi",
-    "Fayl formati",
-    "Hech narsa"
+    "F",
+    "E",
+    "I",
+    "V"
    ],
-   "e": "Gizmo."
+   "e": "F (Fill/Make Edge-Face) tanlangan elementlardan yangi qirra yoki yuz hosil qiladi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Collection (kolleksiya) Blenderda nima uchun ishlatiladi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Import qilingan modelda ustma-ust turgan takroriy uchlarni tozalash uchun qaysi buyruq ishlatiladi?",
    "a": [
-    "Obyektlarni guruhlash",
-    "Obyektlarni internetda sotish va narxlash uchun",
-    "Rang berish",
-    "Ishlatilmaydi"
+    "Merge by Distance",
+    "Recalculate Normals",
+    "Dissolve Edges",
+    "Shade Smooth"
    ],
-   "e": "Collection."
+   "e": "Merge by Distance belgilangan masofadan yaqin uchlarni bitta uchga birlashtiradi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Add-on (qo'shimcha modul) nima beradi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Edit Mode'da normal yo'nalishlarini tashqariga qayta hisoblash tugmalari qaysi?",
    "a": [
-    "Yangi funksiyalar",
-    "Dasturni butunlay o'chiradi va qayta o'rnatadi",
-    "Hech narsa",
-    "Faqat xatolar"
+    "Shift+N",
+    "Ctrl+N",
+    "Alt+N",
+    "Shift+R"
    ],
-   "e": "Add-on."
+   "e": "Shift+N normal vektorlarni yopiq hajmga nisbatan tashqariga qaratib qayta hisoblaydi."
   },
   {
-   "b": "Dasturlar va interfeys",
-   "q": "Sahna birliklari (units) nima uchun sozlanadi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Obyekt \"Shade Smooth\" qilinganda tekis yuzalar egilib qoladigan bo'lsa, qaysi sozlama yordam beradi?",
    "a": [
-    "Real o'lchamlarda ishlash",
-    "Faqat interfeys rangini o'zgartirish uchun",
-    "Kerak emas",
-    "Faqat bezak"
+    "Auto Smooth (Smooth by Angle) burchak chegarasini belgilash",
+    "Poligonlar sonini kamaytiruvchi Decimate modifikatori",
+    "Render namunalari (samples) sonini oshirish",
+    "Obyekt masshtabini qo'llash (Apply Scale)"
    ],
-   "e": "Units."
+   "e": "Smooth by Angle o'tkir burchakli qirralarni qattiq, qolganlarini silliq ko'rsatadi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Material nima (3D grafikada)?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blender fayliga tashqi teksturalarni ham ichiga joylash uchun qaysi buyruq ishlatiladi?",
    "a": [
-    "Sirtning yorug'lik xususiyatlari",
-    "Obyektning geometrik shakli",
-    "Kamera turi",
-    "Fayl nomi"
+    "File > External Data > Pack Resources",
+    "File > Export > FBX",
+    "File > Append",
+    "File > Save Copy"
    ],
-   "e": "Material."
+   "e": "Pack Resources teksturalarni .blend fayl ichiga joylaydi, fayl boshqa kompyuterda ham to'liq ochiladi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Tekstura nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Append va Link buyruqlari farqi nimada?",
    "a": [
-    "Sirtga tushiriladigan tasvir",
-    "Obyektning ichki tuzilishi va uning poligonlar soni",
-    "Yorug'lik manbai",
-    "Kamera"
+    "Append mustaqil nusxa, Link esa havola qoldiradi",
+    "Append faqat materiallarni, Link faqat obyektlarni olib keladi",
+    "Link nusxani tahrirlashga ruxsat beradi, Append bermaydi",
+    "Ikkalasi bir xil, faqat menyudagi joyi farq qiladi"
    ],
-   "e": "Texture."
+   "e": "Link qilingan ma'lumot manba faylda o'zgarsa, joriy faylda ham yangilanadi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "UV razvyortka (UV unwrap) nima uchun kerak?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blender interfeysida \"Workspace\" (ish maydoni) yorliqlari nimani ifodalaydi?",
    "a": [
-    "Teksturani joylashtirish uchun",
-    "Modelni o'chirish",
-    "Kamerani yoqish",
-    "Hech narsa"
+    "Vazifaga moslangan oynalar joylashuvini",
+    "Kompyuterdagi ochiq Blender fayllari ro'yxatini",
+    "Sahnadagi kolleksiyalar ro'yxatini",
+    "Render qilinadigan kadrlar oralig'ini"
    ],
-   "e": "UV."
+   "e": "Modeling, Sculpting, UV Editing kabi workspace'lar mos oynalarni tayyor joylaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "UV koordinatalarida U va V nimani bildiradi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Ko'p qirrani tanlash uchun Alt+sichqoncha chap tugmasi qirraga bosilsa nima tanlanadi?",
    "a": [
-    "Teksturaning ikki o'lchovli o'qlarini",
-    "Uch o'lchovli fazoning X va Y o'qlari bilan bir xil narsani",
-    "Ranglarni",
-    "Hech narsani"
+    "Shu qirradan o'tuvchi butun edge loop",
+    "Faqat bosilgan bitta qirra",
+    "Shu qirraga tutash barcha yuzlar",
+    "Obyektning barcha qirralari"
    ],
-   "e": "UV."
+   "e": "Alt+klik halqani, Ctrl+Alt+klik esa halqa halqasini (edge ring) tanlaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Normal map nima beradi?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Ctrl+L tugmalari Edit Mode'da nima qiladi?",
    "a": [
-    "Poligon qo'shmasdan relyef ko'rinishi",
-    "Modelga haqiqiy yangi poligonlar qo'shadi",
-    "Rangni o'chiradi",
-    "Hech narsa"
+    "Elementga ulangan butun bo'lakni tanlaydi",
+    "Tanlangan qirralar bo'ylab halqa kesimi qo'shadi",
+    "Tanlangan obyektlarga bir xil material bog'laydi",
+    "Tanlovni teskarisiga almashtiradi"
    ],
-   "e": "Normal map."
+   "e": "Select Linked bir-biriga bog'langan geometriya bo'lagini to'liq tanlaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Bump map va displacement map farqi nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Edit Mode'da tanlovni teskari qilish (Invert) tugmalari qaysi?",
    "a": [
-    "Displacement geometriyani haqiqatan o'zgartiradi",
-    "Bump geometriyani haqiqatan o'zgartiradi, displacement esa yo'q",
-    "Farqi yo'q",
-    "Ikkalasi ham rang"
+    "Ctrl+I",
+    "Ctrl+A",
+    "Alt+A",
+    "Shift+I"
    ],
-   "e": "Displacement."
+   "e": "Ctrl+I tanlanganlarni bo'shatib, tanlanmaganlarni tanlaydi; Alt+A esa tanlovni tozalaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "PBR materiallar nima?",
+   "b": "Blender interfeysi va asboblari",
+   "q": "Blenderda sahna birliklari metrik va masshtab 1.0 qilib sozlanganda bitta \"Blender unit\" nimaga teng?",
    "a": [
-    "Fizik asoslangan materiallar",
-    "Faqat piksel art uslubidagi materiallar",
-    "Matn formati",
-    "Hech narsa"
+    "1 metrga",
+    "1 santimetrga",
+    "1 millimetrga",
+    "1 dyuymga"
    ],
-   "e": "PBR."
+   "e": "Standart metrik tizimda 1 BU = 1 m; 3D bosma va eksportda bu muhim."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Roughness (g'adir-budurlik) parametri nimani boshqaradi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Material va tekstura tushunchalarining to'g'ri farqi qaysi?",
    "a": [
-    "Yaltiroqlikni",
-    "Obyektning og'irligini fizika simulyatsiyasida",
-    "Rangini",
-    "Hajmini"
+    "Material sirt xossalari, tekstura esa ularga beriladigan tasvir",
+    "Material obyekt geometriyasi, tekstura esa uning ichki hajmiy tuzilishi",
+    "Tekstura shader dasturi, material esa unga ulanadigan yorug'lik manbai",
+    "Ikkalasi sinonim, faqat turli dasturlarda turlicha ataladi"
    ],
-   "e": "Roughness."
+   "e": "Tekstura materialning rang, g'adir-budurlik kabi kanallarini boshqaruvchi xarita bo'lib xizmat qiladi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Metallic parametri nimani bildiradi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Blenderda PBR materiallar uchun asosiy universal shader qaysi?",
    "a": [
-    "Metall ekanini",
-    "Obyekt qanchalik tez harakatlanishini",
-    "Hajmini",
-    "Hech narsani"
+    "Principled BSDF",
+    "Diffuse BSDF (barcha PBR kanallari shu tugunda)",
+    "Emission",
+    "Holdout"
    ],
-   "e": "Metallic."
+   "e": "Principled BSDF rang, metallik, roughness, shaffoflik kabi parametrlarni bir tugunda jamlaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Shaffoflik (transparency) uchun qaysi parametr ishlatiladi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Roughness qiymati 0 bo'lgan sirt qanday ko'rinadi?",
    "a": [
-    "Alpha yoki Transmission",
-    "Roughness",
-    "Metallic",
-    "Bevel"
+    "Ko'zgudek aniq aks ettiradi",
+    "Butunlay xira, aks ettirmaydi",
+    "To'liq shaffof bo'lib qoladi",
+    "O'zidan yorug'lik chiqaradi"
    ],
-   "e": "Alpha."
+   "e": "Roughness 0 - silliq yaltiroq sirt, 1 - to'liq xira (diffuz) sirt."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Procedural tekstura nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Metallic = 1 bo'lgan PBR materialda Base Color nimani belgilaydi?",
    "a": [
-    "Algoritm bilan yaratilgan tekstura",
-    "Kamerada olingan fotosurat",
-    "Qo'lda chizilgan rasm faqat",
-    "Hech narsa"
+    "Aks etish (blik) rangini",
+    "Faqat diffuz soyaning rangini",
+    "Sirtning shaffoflik darajasini",
+    "Sirt chiqaradigan nur rangini"
    ],
-   "e": "Procedural."
+   "e": "Metallarda diffuz qism yo'q, asosiy rang aks etish (specular) rangini bo'yaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Shader nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Fresnel effekti nimani ifodalaydi?",
    "a": [
-    "Sirtning ko'rinishini hisoblovchi dastur",
-    "Kamera turi",
-    "Fayl formati",
-    "Obyekt nomi"
+    "Sirtga qiya qaraganda aks ettirish kuchayishini",
+    "Shaffof jism ichida yorug'likning yutilishini",
+    "Yorug'lik manbaidan uzoqlashgan sari yoritilganlik kamayishini",
+    "Kamera ob'ektivida rang ajralishini"
    ],
-   "e": "Shader."
+   "e": "Suv yuzasi tik qaralganda shaffof, qiya qaralganda ko'zgudek ko'rinishi Fresnel tufayli."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Node (tugun) muharriri materiallarda nima uchun ishlatiladi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Shisha materiali uchun IOR (sindirish ko'rsatkichi) qiymati taxminan qancha olinadi?",
    "a": [
-    "Tugunlar bilan qurish",
-    "Matn yozish",
-    "Animatsiya kalitlarini o'chirish",
-    "Hech narsa"
+    "1.5",
+    "1.0",
+    "2.4",
+    "0.5"
    ],
-   "e": "Nodes."
+   "e": "Oddiy shisha IOR ~1.45-1.52; 1.0 havo, 1.33 suv, 2.42 olmos."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Yorug'lik manbalari turlariga nima kiradi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Teri, mum, marmar kabi materiallarda real ko'rinish uchun qaysi effekt muhim?",
    "a": [
-    "Point, Sun, Spot, Area",
-    "Faqat bitta tur",
-    "Kub va sfera",
-    "Hech qaysi"
+    "Subsurface Scattering",
+    "Anizotropik aks ettirish (cho'zilgan bliklar)",
+    "Emission (nur sochish)",
+    "Displacement (siljish)"
    ],
-   "e": "Lights."
+   "e": "SSS yorug'likning sirt ostiga kirib, sochilib qaytishini modellashtiradi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Point (nuqtali) yorug'lik qanday tarqaladi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "UV razvyortkaning (unwrap) asosiy maqsadi nima?",
    "a": [
-    "Barcha yo'nalishlarga bir nuqtadan",
-    "Faqat bir yo'nalishda parallel nurlar",
-    "Konus shaklida",
-    "Tarqalmaydi"
+    "3D sirtni 2D tekislikka yoyish",
+    "Modelning poligonlar sonini avtomatik kamaytirish",
+    "Model normal vektorlarini tashqariga qaratish",
+    "Modelni 3D printer uchun bo'laklarga ajratish"
    ],
-   "e": "Point."
+   "e": "UV har bir uchga tekstura tasviridagi (U, V) koordinatani beradi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Sun (quyosh) yorug'ligi qanday xususiyatga ega?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "UV razvyortkada \"seam\" (chok) nima uchun belgilanadi?",
    "a": [
-    "Parallel nurlar",
-    "Bir nuqtadan barcha tomonga",
-    "Konus shaklida",
-    "Hech qanday"
+    "Shu qirralar bo'ylab sirt kesib ochiladi",
+    "Shu qirralar render paytida yashiriladi",
+    "Shu qirralarda subdivision silliqlash o'chadi",
+    "Shu qirralarga avtomatik bevel qo'llanadi"
    ],
-   "e": "Sun."
+   "e": "Choklar 3D sirtni \"qog'oz andaza\"dek kesish joylarini belgilaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Spot (prozhektor) yorug'lik qanday shaklda?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Teksturada cho'zilish (stretching) borligini tekshirish uchun eng qulay usul qaysi?",
    "a": [
-    "Konus shaklida",
-    "Barcha tomonga",
-    "Parallel",
-    "Tekislik"
+    "Checker teksturada kataklar shaklini kuzatish",
+    "Modelni wireframe rejimida ko'rish",
+    "Render namunalari sonini oshirish",
+    "Normal map'ni o'chirib qo'yish"
    ],
-   "e": "Spot."
+   "e": "Kataklar kvadrat bo'lmay qolsa, UV'da cho'zilish yoki siqilish bor."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Uch nuqtali yoritish sxemasi qaysi manbalardan iborat?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Texel density (tekstura zichligi) bir xil bo'lishi nima uchun muhim?",
    "a": [
-    "Asosiy, to'ldiruvchi, orqa",
-    "Faqat bitta kuchli yorug'lik",
-    "Faqat quyosh",
-    "Yorug'liksiz"
+    "Tafsilot aniqligi bir xil ko'rinishi uchun",
+    "Tekstura fayllari soni kamayishi uchun",
+    "Model normal vektorlari to'g'rilanishi uchun",
+    "UV orollar bir-biriga ustma-ust tushishi uchun"
    ],
-   "e": "Three-point."
+   "e": "Zichlik farq qilsa, bir qism tiniq, boshqasi xira (pikselli) ko'rinadi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "HDRI xaritasi nima uchun ishlatiladi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Normal map tekstura tuguni (Image Texture) qaysi Color Space'da bo'lishi kerak?",
    "a": [
-    "Atrof-muhit yoritishi",
-    "Faqat obyekt geometriyasini yaratish uchun",
-    "Matn",
-    "Hech narsa"
+    "Non-Color",
+    "sRGB",
+    "Filmic",
+    "Display P3"
    ],
-   "e": "HDRI."
+   "e": "Normal, roughness kabi ma'lumot xaritalari rang emas, ularga gamma tuzatish qo'llanmasligi kerak."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Global yoritish (GI) nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Albedo (Base Color) teksturasi qaysi Color Space'da o'qilishi kerak?",
    "a": [
-    "Qaytgan yorug'lik hisobi",
-    "Faqat to'g'ridan-to'g'ri yorug'lik",
-    "Yorug'liksiz render",
-    "Hech narsa"
+    "sRGB",
+    "Non-Color",
+    "Linear Rec.709 Raw",
+    "XYZ"
    ],
-   "e": "GI."
+   "e": "Rang xaritalari sRGB'da saqlanadi va renderda chiziqli fazoga o'tkaziladi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Ambient occlusion nima beradi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Tangent-space normal map odatda qaysi rangda ko'rinadi va nima uchun?",
    "a": [
-    "Yoriqlarda yumshoq soya",
-    "Obyektni yorqinroq porlatadi",
-    "Rangni o'chiradi",
-    "Hech narsa"
+    "Och ko'k-binafsha: (0,0,1) yo'nalish RGB(128,128,255)",
+    "Kulrang, chunki u faqat balandlik ma'lumotini bir kanalda saqlaydi",
+    "Qizil-sariq, chunki X o'qi ustun komponent hisoblanadi",
+    "Oq-qora, chunki u maska vazifasini bajaradi"
    ],
-   "e": "AO."
+   "e": "Ko'k kanal Z yo'nalishini bildiradi va tekis sirtlarda u maksimal bo'ladi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Soya (shadow) nima uchun muhim?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Bump map va Displacement map farqi nimada?",
    "a": [
-    "Hajmni tushunish uchun",
-    "Muhim emas",
-    "Faqat bezak",
-    "Renderni tezlashtiradi doimo"
+    "Displacement geometriyani siljitadi, bump faqat yoritishni",
+    "Bump geometriyani siljitadi, displacement faqat rangni o'zgartiradi",
+    "Displacement faqat Eevee'da, bump faqat Cycles'da ishlaydi",
+    "Bump rangli, displacement esa faqat qora-oq rasmdan foydalanadi"
    ],
-   "e": "Shadow."
+   "e": "Bump/normal siluetni o'zgartirmaydi; displacement real relyef va siluet beradi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Emission (nur sochish) materiali nima qiladi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Displacement map past poligonli tekis tekislikda kutilgan relyefni bermasa, asosiy sabab nima?",
    "a": [
-    "Sirt nur chiqaradi",
-    "Sirtni qora qiladi",
-    "Sirtni shaffof qiladi",
-    "Hech narsa"
+    "Siljitiladigan uchlar yetarli emas",
+    "Displacement faqat metall materiallarda ishlaydi",
+    "Tekstura sRGB rang fazosida bo'lishi shart",
+    "Yorug'lik manbai sahnada bitta bo'lgani uchun"
    ],
-   "e": "Emission."
+   "e": "Displacement uchlarni siljitadi; uchlar kam bo'lsa, relyef ham chiqmaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Teksturani \"bake\" qilish nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "2048x2048 o'lchamli, 8 bitli RGBA siqilmagan tekstura xotirada qancha joy egallaydi?",
    "a": [
-    "Teksturaga yozib olish",
-    "Teksturani o'chirish",
-    "Kamerani suratga olish",
-    "Hech narsa"
+    "16 MB",
+    "4 MB",
+    "8 MB",
+    "32 MB"
    ],
-   "e": "Bake."
+   "e": "2048 x 2048 x 4 bayt = 16 777 216 bayt, ya'ni 16 MB."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Tekstura ruxsati (resolution) nima uchun muhim?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Teksturaga mipmap darajalari qo'shilganda xotira hajmi taxminan qancha oshadi?",
    "a": [
-    "Tafsilotga ta'sir qiladi",
-    "Ahamiyati yo'q",
-    "Faqat rangga ta'sir qiladi",
-    "Faqat fayl nomiga"
+    "Taxminan 33 foizga",
+    "Taxminan 2 baravar",
+    "Taxminan 10 foizga",
+    "4 baravar"
    ],
-   "e": "Resolution."
+   "e": "Har bir mip daraja oldingisidan 4 marta kichik: 1/4 + 1/16 + ... ~ 1/3."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Texel nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "O'yin dvigatellarida tekstura o'lchamlari ko'pincha 512, 1024, 2048 qilib tanlanadi. Sababi nima?",
    "a": [
-    "Tekstura pikseli",
-    "Ekran pikseli",
-    "Poligon",
-    "Uch"
+    "Ikkining darajasi mipmap va siqish uchun qulay",
+    "Bunday o'lchamlar faqat kvadrat monitorlarda to'g'ri ko'rinadi va kesilmaydi",
+    "Boshqa o'lchamdagi rasmni dvigatel umuman ochmaydi",
+    "Bu o'lchamlar fayl nomini qisqartiradi"
    ],
-   "e": "Texel."
+   "e": "Power-of-two o'lchamlar mipmap qurish va GPU siqish formatlarida samarali."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Seamless (choksiz) tekstura nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Seamless (choksiz) tekstura qaysi holatda ayniqsa kerak bo'ladi?",
    "a": [
-    "Chegarasi ko'rinmay takrorlanadi",
-    "Faqat bir marta ishlatiladigan tekstura",
-    "Rangsiz tekstura",
-    "Hech narsa"
+    "Katta yuzani takrorlab qoplashda",
+    "Personaj yuzi uchun yagona tekstura chizishda",
+    "Normal map'ni pishirishda (bake)",
+    "HDRI yoritishni sozlashda"
    ],
-   "e": "Seamless."
+   "e": "Choksiz tekstura chegaralari ko'rinmay, plitka singari takrorlanadi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Substance Painter dasturi nima uchun ishlatiladi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Procedural teksturaning rasmli teksturadan asosiy afzalligi nima?",
    "a": [
-    "Teksturalash uchun",
-    "Matn yozish uchun",
-    "Musiqa yozish uchun",
-    "Jadval tuzish uchun"
+    "Ruxsatga bog'liq emas, parametr bilan o'zgaradi",
+    "Har doim fotosuratdan ko'ra realroq ko'rinadi va xotirani band qilmaydi",
+    "UV razvyortkasiz hech qachon ishlamaydi",
+    "Faqat o'yin dvigatellarida ishlatiladi"
    ],
-   "e": "Substance."
+   "e": "Procedural tekstura matematik hisoblanadi, yaqinlashganda piksellashmaydi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Albedo (diffuse) xaritasi nimani beradi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Yuqori poligonli modeldan past poligonli modelga normal map \"bake\" qilishda nima amalga oshiriladi?",
    "a": [
-    "Sirtning asosiy rangini",
-    "Sirtning relyefini",
-    "Yaltiroqlikni",
-    "Shaffoflikni"
+    "Yuqori model tafsilotlari past model teksturasiga yoziladi",
+    "Past model avtomatik ravishda yuqori modelga aylantiriladi",
+    "Ikki model bitta mesh'ga birlashtiriladi",
+    "Yuqori model UV'si past modelga ko'chiriladi"
    ],
-   "e": "Albedo."
+   "e": "Bake natijasida past poligonli model yuqori modelga o'xshab yoritiladi."
   },
   {
-   "b": "Materiallar, teksturalar va yoritish",
-   "q": "Yoritishda rang harorati qaysi birlikda o'lchanadi?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "glTF formatidagi ORM teksturasida qaysi xaritalar bitta rasmda saqlanadi?",
    "a": [
-    "Kelvin (K)",
-    "Lyumen faqat",
-    "Vatt",
-    "Gers"
+    "AO, Roughness, Metallic - R, G, B kanallarda",
+    "Albedo, Normal, Height - R, G, B kanallarda",
+    "Emission, Alpha, Specular - R, G, B kanallarda",
+    "Normal xaritaning uch komponenti"
    ],
-   "e": "Kelvin."
+   "e": "Kanal qadoqlash (channel packing) tekstura sonini va xotirani kamaytiradi."
   },
   {
-   "b": "Render",
-   "q": "Render nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Barg yoki panjara kabi kesilgan shakllarni teksturada shaffoflik bilan ko'rsatish uchun qaysi usul qo'llanadi?",
    "a": [
-    "Yakuniy tasvir hosil qilish",
-    "Modelning poligonlarini qo'lda tahrirlash",
-    "Fayl arxivlash",
-    "Kamera sotib olish"
+    "Alpha kanali (clip yoki blend)",
+    "Normal map'ni teskari qilish",
+    "Metallic qiymatini 1 ga qo'yish",
+    "Displacement'ni maksimal qilish"
    ],
-   "e": "Render."
+   "e": "Alpha teksturasi poligonni geometriyasiz \"kesib\" ko'rsatadi."
   },
   {
-   "b": "Render",
-   "q": "Blenderdagi render dvigatellari qaysilar?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "UDIM tizimida birinchi tekstura plitkasining raqami qaysi?",
    "a": [
-    "Cycles va Eevee",
-    "V-Ray va Arnold faqat",
-    "Photoshop va GIMP",
-    "Chrome va Edge"
+    "1001",
+    "0001",
+    "1000",
+    "0101"
    ],
-   "e": "Render engine."
+   "e": "UDIM plitalar 1001 dan boshlanib, qator bo'ylab 1002, 1003 ... davom etadi."
   },
   {
-   "b": "Render",
-   "q": "Cycles render dvigateli qanday usulga asoslangan?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Emission (nur sochish) parametri bo'lgan material haqida qaysi fikr to'g'ri?",
    "a": [
-    "Nur izlash (path tracing)",
-    "Faqat oddiy rasterizatsiya",
-    "Matn tahlili",
-    "Hech qanday"
+    "Sirt o'zi nur chiqaradi va atrofni yoritishi mumkin",
+    "Sirt yorug'likni to'liq yutib, qora ko'rinadi",
+    "Sirt shaffof bo'lib, orqasidagi obyektlar ko'rinadi",
+    "Faqat soyalarni yumshatadi, rangga ta'sir qilmaydi"
    ],
-   "e": "Cycles."
+   "e": "Emission ekran, lampa, neon kabi o'zi nur chiqaradigan sirtlar uchun."
   },
   {
-   "b": "Render",
-   "q": "Eevee render dvigatelining afzalligi nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Box (triplanar) proyeksiya qaysi holatda UV razvyortkasiz qo'l keladi?",
    "a": [
-    "Real vaqtga yaqin tezlik",
-    "Eng aniq fotorealistik natija, lekin juda sekin",
-    "Afzalligi yo'q",
-    "Faqat oq-qora"
+    "Tosh, beton teksturasini murakkab shaklga tez qoplashda",
+    "Personaj yuziga aniq ko'z, qosh va lab teksturasini joylashtirishda",
+    "Logotipni bitta aniq nuqtaga yopishtirishda",
+    "Normal map'ni yuqori modeldan pishirishda"
    ],
-   "e": "Eevee."
+   "e": "Triplanar uch o'q bo'yicha proyeksiyalab, choklarni aralashtirib yuboradi."
   },
   {
-   "b": "Render",
-   "q": "Ray tracing (nur izlash) nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Spec/Gloss va Metal/Rough PBR ish oqimlari farqi to'g'ri ko'rsatilgan javob qaysi?",
    "a": [
-    "Nur yo'lini hisoblash",
-    "Faqat sahnani qirralarini chizish",
-    "Fayl siqish",
-    "Hech narsa"
+    "Spec/Gloss aks rangini alohida xaritada, Metal/Rough maskada beradi",
+    "Metal/Rough faqat 2D o'yinlar uchun, Spec/Gloss faqat kino uchun",
+    "Ikkalasi bir xil xaritalardan foydalanadi, faqat dastur nomi farq qiladi",
+    "Spec/Gloss fizikaga asoslanmagan, uni PBR deb bo'lmaydi"
    ],
-   "e": "Ray tracing."
+   "e": "Ikkala oqim ham PBR; ular aks ettirish ma'lumotini turlicha kodlaydi."
   },
   {
-   "b": "Render",
-   "q": "Rasterizatsiya nima?",
+   "b": "Materiallar, teksturalar va UV",
+   "q": "Substance Painter kabi dasturlarda \"smart material\" ning afzalligi nima?",
    "a": [
-    "Piksellarga aylantirish",
-    "Yorug'lik nurlarini fizik izlash",
-    "Fayl o'chirish",
-    "Hech narsa"
+    "Egrilik va AO'ga qarab eskirish effektini avtomatik joylaydi",
+    "Modelning UV'sini avtomatik qayta yoyib, choklarni o'zi belgilab chiqadi",
+    "Model topologiyasini quad to'rga aylantiradi",
+    "Teksturani faqat bitta rang kanaliga siqadi"
    ],
-   "e": "Raster."
+   "e": "Smart material'lar pishirilgan xaritalar (curvature, AO) asosida maskalar hosil qiladi."
   },
   {
-   "b": "Render",
-   "q": "Render sample (namunalar) soni oshsa nima bo'ladi?",
+   "b": "Yoritish va render",
+   "q": "Nuqtali yorug'lik manbaidan masofa 2 baravar oshsa, yoritilganlik qanday o'zgaradi?",
    "a": [
-    "Shovqin kamayadi, vaqt oshadi",
-    "Shovqin oshadi, vaqt kamayadi",
-    "Hech narsa",
-    "Rasm o'chadi"
+    "4 baravar kamayadi",
+    "Ikki marta susayadi",
+    "8 baravar kamayadi",
+    "O'zgarmaydi"
    ],
-   "e": "Samples."
+   "e": "Teskari kvadrat qonuni: E ~ 1/r^2, (1/2)^2 = 1/4."
   },
   {
-   "b": "Render",
-   "q": "Denoiser nima qiladi?",
+   "b": "Yoritish va render",
+   "q": "Blenderdagi Sun (quyosh) yorug'ligining o'ziga xosligi nimada?",
    "a": [
-    "Render shovqinini tozalaydi",
-    "Renderga shovqin qo'shadi",
-    "Ovozni o'chiradi",
-    "Hech narsa"
+    "Nurlar parallel, masofa ta'sir qilmaydi",
+    "Nurlar bir nuqtadan barcha tomonga tarqaladi",
+    "Nurlar konus shaklida tarqaladi, chekkasi esa xiralashib boradi",
+    "Nur to'rtburchak yuzadan bir tomonga chiqadi"
    ],
-   "e": "Denoise."
+   "e": "Sun cheksiz uzoq manba sifatida modellashtiriladi, faqat yo'nalishi muhim."
   },
   {
-   "b": "Render",
-   "q": "Render ruxsati 1920×1080 qanday ataladi?",
+   "b": "Yoritish va render",
+   "q": "Yorug'lik manbaining o'lchami (radius yoki Area o'lchami) oshirilsa soyalar qanday o'zgaradi?",
    "a": [
-    "Full HD",
-    "4K UHD",
-    "HD Ready 720p",
-    "SD"
+    "Soya chegarasi yumshoqlashadi",
+    "Soya chegarasi keskinroq bo'ladi",
+    "Soya butunlay yo'qoladi",
+    "Soya manbadan uzoqlashib, rangli tus oladi"
    ],
-   "e": "1080p."
+   "e": "Katta manba yarim soya (penumbra) hududini kengaytiradi."
   },
   {
-   "b": "Render",
-   "q": "GPU render CPU renderdan nimasi bilan farq qiladi?",
+   "b": "Yoritish va render",
+   "q": "Uch nuqtali yoritishda \"key light\" vazifasi nima?",
    "a": [
-    "Ko'pincha tezroq",
-    "GPU har doim sekinroq",
-    "Farqi yo'q",
-    "GPU render qila olmaydi"
+    "Shakl va soyani beruvchi eng kuchli manba",
+    "Soyalarni yumshatuvchi, kuchsizroq qo'shimcha manba",
+    "Obyektni orqadan yoritib, fondan ajratuvchi manba",
+    "Faqat fonni yorituvchi manba"
    ],
-   "e": "GPU."
+   "e": "Key - asosiy, fill - to'ldiruvchi, back (rim) - kontur manbai."
   },
   {
-   "b": "Render",
-   "q": "Render ferma (render farm) nima?",
+   "b": "Yoritish va render",
+   "q": "Uch nuqtali yoritishda \"rim\" (back) yorug'lik nimaga xizmat qiladi?",
    "a": [
-    "Parallel render",
-    "Bitta eski kompyuter",
-    "Qishloq xo'jalik fermasi",
-    "Hech narsa"
+    "Konturni yoritib, fondan ajratadi",
+    "Asosiy soyalarni butunlay yo'qotadi",
+    "Sahnaga atrof-muhit aks ettirishini beradi",
+    "Kamera ichidagi shovqinni kamaytiradi"
    ],
-   "e": "Render farm."
+   "e": "Orqa yorug'lik siluet bo'ylab yorqin chiziq hosil qiladi."
   },
   {
-   "b": "Render",
-   "q": "Kamera fokus masofasi (focal length) nimaga ta'sir qiladi?",
+   "b": "Yoritish va render",
+   "q": "Rang harorati 2700 K bo'lgan yorug'lik qanday tusga ega?",
    "a": [
-    "Ko'rish burchagiga",
-    "Obyekt rangiga",
-    "Fayl hajmiga",
-    "Hech narsaga"
+    "Iliq sarg'ish",
+    "Sovuq ko'kimtir",
+    "Neytral oq, kunduzgi yorug'likka teng",
+    "Yashil-moviy"
    ],
-   "e": "Focal."
+   "e": "Kelvin qiymati past bo'lsa iliq (sariq), yuqori bo'lsa (6500 K+) sovuq ko'k tus."
   },
   {
-   "b": "Render",
-   "q": "Depth of Field (maydon chuqurligi) nima?",
+   "b": "Yoritish va render",
+   "q": "HDRI xaritasi sahnaga nima beradi?",
    "a": [
-    "Fokusdan tashqarini xiralashtirish",
-    "Sahnani butunlay qora qilish",
-    "Kamera o'chirish",
-    "Hech narsa"
+    "Atrof-muhit yoritishi va aks ettirishlarini",
+    "Obyektlar uchun normal va displacement xaritalarni",
+    "Kamera harakati uchun tayyor traektoriya va kalitlarni",
+    "Personaj uchun tayyor skelet (rig)ni"
    ],
-   "e": "DoF."
+   "e": "HDRI keng dinamik diapazonli panorama bo'lib, real yoritish beradi."
   },
   {
-   "b": "Render",
-   "q": "Motion blur nima?",
+   "b": "Yoritish va render",
+   "q": "Cycles va Eevee render dvigatellarining asosiy farqi nimada?",
    "a": [
-    "Harakat xiralashuvi",
-    "Statik obyekt rangining o'zgarishi",
-    "Kamera o'chishi",
-    "Hech narsa"
+    "Cycles path tracing, Eevee asosan rasterizatsiya",
+    "Eevee yo'l izlash, Cycles esa rasterizatsiyaga asoslangan",
+    "Cycles faqat CPU'da, Eevee faqat 2D grafikada ishlaydi",
+    "Ikkalasi bir xil algoritm, faqat interfeysi farq qiladi"
    ],
-   "e": "Motion blur."
+   "e": "Cycles fizik aniqroq lekin sekin, Eevee real vaqtga yaqin tez natija beradi."
   },
   {
-   "b": "Render",
-   "q": "Render qatlamlari (passes) nima uchun kerak?",
+   "b": "Yoritish va render",
+   "q": "Path tracing renderda shovqinni 2 baravar kamaytirish uchun namunalar (samples) sonini taxminan necha marta oshirish kerak?",
    "a": [
-    "Alohida ishlov uchun",
-    "Renderni o'chirish",
-    "Kamera qo'shish",
-    "Kerak emas"
+    "4 marta",
+    "2 marta",
+    "8 marta",
+    "16 marta"
    ],
-   "e": "Passes."
+   "e": "Monte-Karlo shovqini 1/sqrt(N) ga proporsional; yarmiga tushirish uchun N x 4."
   },
   {
-   "b": "Render",
-   "q": "Kompozitsiya (compositing) nima?",
+   "b": "Yoritish va render",
+   "q": "Renderda \"firefly\" (yakka yorqin piksellar) paydo bo'lsa, qaysi chora samarali?",
    "a": [
-    "Qatlamlarni birlashtirish",
-    "Modelni o'chirish",
-    "Material yaratish",
-    "Hech narsa"
+    "Indirect Clamp va denoiser ishlatish",
+    "Kamera fokus masofasini qisqartirish",
+    "Barcha materiallarni metall qilish",
+    "Render ruxsatini kamaytirish"
    ],
-   "e": "Compositing."
+   "e": "Firefly kam ehtimolli, juda yorqin yo'llardan chiqadi; clamp ularni so'ndiradi."
   },
   {
-   "b": "Render",
-   "q": "Alpha kanali nima?",
+   "b": "Yoritish va render",
+   "q": "Shisha orqali ko'rinadigan obyektlar renderda qora chiqsa, avval qaysi parametr tekshiriladi?",
    "a": [
-    "Shaffoflik kanali",
-    "Qizil rang kanali",
-    "Ovoz kanali",
-    "Hech narsa"
+    "Transmission bounces soni",
+    "Kameraning Focal Length va Clip Start qiymatlari",
+    "Viewport'dagi Wireframe rejimi",
+    "Obyektning Pivot nuqtasi"
    ],
-   "e": "Alpha."
+   "e": "Nur shishadan bir necha marta o'tadi; transmission qaytishlari kam bo'lsa, qora chiqadi."
   },
   {
-   "b": "Render",
-   "q": "PNG formatining render uchun afzalligi nima?",
+   "b": "Yoritish va render",
+   "q": "Ambient Occlusion (AO) qanday effekt beradi?",
    "a": [
-    "Shaffoflikni saqlaydi",
-    "Har doim eng kichik fayl va sifat yo'qotadi",
-    "Shaffoflikni qo'llamaydi",
-    "Afzalligi yo'q"
+    "Burchak va yoriqlarda yumshoq qorong'ilik",
+    "Yorqin yuzalardan yorug'likni atrofga sochib, porlash effekti",
+    "Uzoq obyektlarni tumanga burkab, havo perspektivasi",
+    "Harakatdagi obyektlarni xiralashtirish"
    ],
-   "e": "PNG."
+   "e": "AO yaqin geometriya to'sgan joylarni qorong'ilashtiradi."
   },
   {
-   "b": "Render",
-   "q": "EXR formati nima uchun ishlatiladi?",
+   "b": "Yoritish va render",
+   "q": "Global yoritish (GI) da \"color bleeding\" deganda nima tushuniladi?",
    "a": [
-    "Yuqori diapazonli render",
-    "Matn hujjatlari",
-    "Musiqa",
-    "Arxiv"
+    "Rangli sirtdan qaytgan nur qo'shni sirtni bo'yashi",
+    "Tekstura ranglari UV chegarasidan chiqib ketishi",
+    "Render jarayonida ranglar kanallari almashib qolishi",
+    "Monitor rang profili noto'g'ri bo'lishi"
    ],
-   "e": "EXR."
+   "e": "Qizil devor yonidagi oq polda qizg'ish tus paydo bo'lishi GI natijasidir."
   },
   {
-   "b": "Render",
-   "q": "Fotorealizm nima?",
+   "b": "Yoritish va render",
+   "q": "1920x1080 sahnani 50 foizli ruxsatda render qilsangiz, piksellar soni qanday o'zgaradi?",
    "a": [
-    "Fotosuratga yaqin tasvir",
-    "Multfilm uslubidagi sodda tasvir",
-    "Oq-qora chizma",
-    "Hech narsa"
+    "4 baravar kamayadi (960x540)",
+    "2 baravar kamayadi (1920x540)",
+    "O'zgarmaydi, faqat sifat pasayadi",
+    "8 baravar kamayadi (480x270)"
    ],
-   "e": "Fotorealizm."
+   "e": "Har ikki o'lcham yarmiga tushadi, maydon esa chorakka."
   },
   {
-   "b": "Render",
-   "q": "NPR (non-photorealistic rendering) nima?",
+   "b": "Yoritish va render",
+   "q": "Bitta kadr 3 daqiqada render bo'lsa, 24 fps tezlikdagi 10 soniyali animatsiya qancha vaqtda tayyor bo'ladi?",
    "a": [
-    "Stilizatsiyalangan render",
-    "Fotosuratga to'liq o'xshash render",
-    "Hech narsa",
-    "Faqat matn"
+    "12 soat",
+    "6 soat",
+    "30 daqiqa",
+    "24 soat"
    ],
-   "e": "NPR."
+   "e": "24 x 10 = 240 kadr; 240 x 3 = 720 daqiqa = 12 soat."
   },
   {
-   "b": "Render",
-   "q": "Toon shading qanday uslub?",
+   "b": "Yoritish va render",
+   "q": "Animatsiyani video fayl o'rniga rasm ketma-ketligi (PNG/EXR) sifatida render qilishning asosiy afzalligi nima?",
    "a": [
-    "Tekis soyalar",
-    "Fotorealistik yumshoq soyalar",
-    "Rangsiz",
-    "Hech qanday"
+    "Uzilsa, oxirgi kadrdan davom ettirish mumkin",
+    "Rasmlar video fayldan doimo kam joy egallaydi",
+    "Rasm ketma-ketligida ovoz yo'lagi avtomatik saqlanadi",
+    "Rasm ketma-ketligini render qilish ikki baravar tez"
    ],
-   "e": "Toon."
+   "e": "Video fayl uzilsa buziladi, kadrlar esa alohida saqlanib qoladi."
   },
   {
-   "b": "Render",
-   "q": "Render vaqtini kamaytirish usullari qaysi?",
+   "b": "Yoritish va render",
+   "q": "Kompozitsiyada keyingi ishlov uchun yuqori dinamik diapazonli, ko'p qatlamli renderni saqlashga qaysi format mos?",
    "a": [
-    "Sample va ruxsatni optimallash",
-    "Sahnaga yanada ko'proq murakkab obyektlar qo'shish",
-    "Hech qanday",
-    "Kompyuterni o'chirish"
+    "OpenEXR",
+    "JPEG (maksimal sifat)",
+    "GIF",
+    "BMP"
    ],
-   "e": "Optimizatsiya."
+   "e": "EXR 16/32 bitli suzuvchi nuqtali qiymatlar va ko'p render qatlamini saqlaydi."
   },
   {
-   "b": "Render",
-   "q": "Render natijasini ketma-ket kadrlar sifatida saqlash nima uchun yaxshi?",
+   "b": "Yoritish va render",
+   "q": "Render natijasini fon ustiga qo'yish uchun shaffof fon kerak. Qaysi format va sozlama mos?",
    "a": [
-    "Davom ettirish mumkin",
-    "Hech qanday foyda yo'q",
-    "Fayl buziladi",
-    "Faqat bitta video fayl yaxshiroq doimo"
+    "PNG, RGBA va Film > Transparent",
+    "JPEG, RGB rejimi va fon qora rangda",
+    "PNG, BW rejimi va kompressiya 100%",
+    "MP4, H.264 kodek va RGB rejimi"
    ],
-   "e": "Image sequence."
+   "e": "JPEG va H.264 alfa kanalni saqlamaydi; PNG RGBA uni saqlaydi."
   },
   {
-   "b": "Render",
-   "q": "Video formatda render qilishda keng tarqalgan kodek qaysi?",
+   "b": "Yoritish va render",
+   "q": "Render passes (qatlamlar) dan \"Mist\" yoki \"Z (Depth)\" pass nima uchun ishlatiladi?",
    "a": [
-    "H.264",
-    "ZIP",
-    "DOCX",
-    "WAV"
+    "Masofaga bog'liq tumanni keyin qo'shish uchun",
+    "Obyektlarning materiallarini alohida qayta bo'yash uchun",
+    "Animatsiya kadrlari sonini kamaytirish uchun",
+    "Render shovqinini avtomatik tozalash uchun"
    ],
-   "e": "H.264."
+   "e": "Chuqurlik ma'lumoti tuman, DoF kabi effektlarni post-protsessda berishga imkon beradi."
   },
   {
-   "b": "Render",
-   "q": "Kadrlar chastotasi (FPS) nima?",
+   "b": "Yoritish va render",
+   "q": "Cryptomatte pass qanday vazifani bajaradi?",
    "a": [
-    "Sekunddagi kadrlar",
-    "Bitta kadr ruxsati",
-    "Fayl hajmi",
-    "Ovoz balandligi"
+    "Obyekt yoki material bo'yicha avtomatik maskalar hosil qiladi",
+    "Renderni avtomatik shifrlab, ruxsatsiz ochilishdan himoya qiladi",
+    "Sahnadagi barcha yorug'liklarni bitta qatlamga yig'adi",
+    "Kadrni past ruxsatda tezkor ko'rib chiqishga imkon beradi"
    ],
-   "e": "FPS."
+   "e": "Cryptomatte kompozitsiyada istalgan obyektni bir klik bilan ajratish imkonini beradi."
   },
   {
-   "b": "Render",
-   "q": "Kino uchun standart kadrlar chastotasi qancha?",
+   "b": "Yoritish va render",
+   "q": "Blenderdagi AgX (yoki Filmic) \"View Transform\" ning asosiy vazifasi nima?",
    "a": [
-    "24 kadr/s",
-    "1 kadr/s",
-    "1000 kadr/s",
-    "5 kadr/s"
+    "Yorqin joylarni kuydirmay, diapazonni siqish",
+    "Render tezligini GPU hisobiga oshirish",
+    "Sahna birliklarini metrdan dyuymga aylantirish",
+    "Teksturalarni avtomatik siqish"
    ],
-   "e": "24 fps."
+   "e": "Standart sRGB transform yorqin joylarni oq \"kuyish\"ga olib keladi, AgX/Filmic buni yumshatadi."
   },
   {
-   "b": "Render",
-   "q": "Aspect ratio (tomonlar nisbati) 16:9 qayerda ishlatiladi?",
+   "b": "Yoritish va render",
+   "q": "Render vaqtini kamaytirishning to'g'ri yo'lini ko'rsating.",
    "a": [
-    "Televizorlarda",
-    "Faqat eski kvadrat ekranlarda",
-    "Faqat telefon tik holatda",
-    "Hech qayerda"
+    "Adaptiv sampling va denoiser bilan namunani kamaytirish",
+    "Light Paths qaytishlar sonini maksimal qilib qo'yish",
+    "Barcha teksturalarni 8K ruxsatga almashtirish",
+    "Har bir obyektga Subdivision 6-darajasini qo'shish"
    ],
-   "e": "16:9."
+   "e": "Adaptiv sampling kerakli joylarda ko'proq namuna oladi, denoiser qolgan shovqinni tozalaydi."
   },
   {
-   "b": "Render",
-   "q": "Render sozlamalarida \"bounces\" nimani bildiradi?",
+   "b": "Yoritish va render",
+   "q": "GPU render CPU renderga nisbatan qachon muammoga uchrashi mumkin?",
    "a": [
-    "Qaytish soni",
-    "Kamera soni",
-    "Obyektlar soni",
-    "Kadrlar soni"
+    "Sahna video xotira (VRAM) hajmiga sig'masa",
+    "Sahnada bittadan ortiq kamera bo'lsa",
+    "Render 24 fps'da emas, 25 fps'da qilinsa",
+    "Materiallarda procedural tekstura ishlatilsa"
    ],
-   "e": "Bounces."
+   "e": "GPU tez, lekin sahna VRAM'ga sig'masligi uning asosiy cheklovidir."
   },
   {
-   "b": "Render",
-   "q": "Volumetrik effekt (tuman, tutun) nima?",
+   "b": "Yoritish va render",
+   "q": "Volumetrik tuman yoki tutun effekti uchun Blenderda qaysi shader ishlatiladi?",
    "a": [
-    "Hajmli yorug'lik effekti",
-    "Faqat sirt rangi",
-    "Kamera turi",
-    "Hech narsa"
+    "Principled Volume",
+    "Glossy BSDF",
+    "Toon BSDF",
+    "Hair BSDF"
    ],
-   "e": "Volumetrics."
+   "e": "Volume shader'lari yorug'likning hajm ichida sochilishi va yutilishini hisoblaydi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Animatsiya nima?",
+   "b": "Yoritish va render",
+   "q": "Toon (cel) shading qanday vizual natija beradi?",
    "a": [
-    "Harakat illyuziyasi",
-    "Bitta harakatsiz rasm",
-    "Matn hujjati",
-    "Jadval"
+    "Soyalar keskin chegarali tekis tonlarda",
+    "Yumshoq, fotorealistik yorug'lik o'tishlari hosil bo'ladi",
+    "Sirtlar ko'zgudek atrofni aks ettiradi",
+    "Faqat simli karkas (wireframe) render qilinadi"
    ],
-   "e": "Animatsiya."
+   "e": "Toon shading multfilmga o'xshash stilizatsiyalangan (NPR) uslub beradi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Multiplikatsiya nima?",
+   "b": "Yoritish va render",
+   "q": "Render farm (render fermasi) qanday printsipda ishlaydi?",
    "a": [
-    "Kadrma-kadr harakat yaratish",
-    "Faqat jonli aktyorlar bilan film suratga olish",
-    "Matematik ko'paytirish amali faqat",
-    "Hech narsa"
+    "Kadrlar ko'plab kompyuterlarga taqsimlanib, parallel render qilinadi",
+    "Bitta kadr bitta kompyuterda ketma-ket bir necha marta render qilinadi",
+    "Render bulutda emas, faqat mahalliy disk tezligi hisobiga tezlashadi",
+    "Sahnani avtomatik low-poly holatga keltirib render qiladi"
    ],
-   "e": "Multiplikatsiya."
+   "e": "Animatsiya kadrlari mustaqil bo'lgani uchun ular turli tugunlarda bir vaqtda hisoblanadi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
+   "b": "Yoritish va render",
+   "q": "Light Linking (yoki light groups) nima uchun ishlatiladi?",
+   "a": [
+    "Yorug'lik faqat tanlangan obyektlarni yoritishi uchun",
+    "Barcha yorug'liklarni bitta manbaga birlashtirish uchun",
+    "Yorug'lik rangini teksturadan olish uchun",
+    "Yorug'likni kamera harakatiga bog'lab, u bilan birga yurgizish uchun"
+   ],
+   "e": "Light linking yoritishni obyektlar bo'yicha tanlab boshqarish imkonini beradi."
+  },
+  {
+   "b": "Yoritish va render",
+   "q": "Denoiser (masalan, OpenImageDenoise) ishlatishning asosiy xavfi nima?",
+   "a": [
+    "Mayda tafsilotlar yuvilib, \"plastik\" ko'rinish",
+    "Renderga qo'shimcha shovqin va firefly qo'shadi",
+    "Rasm ruxsatini ikki baravar kamaytiradi",
+    "Alfa kanalni butunlay o'chiradi"
+   ],
+   "e": "Denoiser shovqin bilan birga nozik detallarni ham silliqlab yuborishi mumkin."
+  },
+  {
+   "b": "Yoritish va render",
+   "q": "Kaustika (caustics) deganda nima tushuniladi?",
+   "a": [
+    "Shisha yoki suvdan o'tib to'plangan yorug'lik naqshlari",
+    "Kamera ob'ektivida hosil bo'ladigan rangli halqalar",
+    "Harakatdagi obyekt ortida qoladigan xira iz",
+    "Uzoq obyektlarning ko'kimtir tusga kirishi"
+   ],
+   "e": "Stakan tagidagi yorqin dog'lar va hovuz tubidagi to'r naqsh kaustikadir."
+  },
+  {
+   "b": "Animatsiya asoslari",
    "q": "Kalit kadr (keyframe) nima?",
    "a": [
-    "Muhim holat kadri",
-    "Videoning eng oxirgi kadri faqat",
-    "Fayl nomi",
-    "Hech narsa"
+    "Obyekt parametrining muayyan kadrdagi belgilangan qiymati",
+    "Ikki kalit orasida avtomatik hisoblangan oraliq kadr",
+    "Animatsiyaning birinchi va oxirgi kadri juftligi",
+    "Render qilingan kadrning eng sifatli nusxasi"
    ],
-   "e": "Keyframe."
+   "e": "Dastur kalit kadrlar orasidagi qiymatlarni interpolyatsiya bilan to'ldiradi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Blenderda kalit kadr qo'yish tugmasi qaysi?",
+   "b": "Animatsiya asoslari",
+   "q": "Blenderda tanlangan obyekt uchun kalit kadr qo'yish tugmasi qaysi?",
    "a": [
     "I",
     "K",
-    "G",
-    "Tab"
+    "Alt+I",
+    "Shift+K"
    ],
-   "e": "Insert keyframe."
+   "e": "I - Insert Keyframe; Alt+I kalitni o'chiradi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Interpolyatsiya animatsiyada nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Kalit kadrlar oralig'idagi qiymatlarni dastur avtomatik hisoblashi qanday ataladi?",
    "a": [
-    "Oraliq qiymatlarni hisoblash",
-    "Kalit kadrlarni o'chirish",
-    "Rang berish",
-    "Hech narsa"
+    "Interpolyatsiya",
+    "Ekstrapolyatsiya",
+    "Triangulyatsiya",
+    "Kvantlash"
    ],
-   "e": "Interpolation."
+   "e": "Interpolyatsiya kalitlar orasini to'ldiradi; ekstrapolyatsiya esa oxirgi kalitdan keyingi davomni belgilaydi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Grafik muharrir (Graph Editor) nima uchun ishlatiladi?",
+   "b": "Animatsiya asoslari",
+   "q": "Blenderdagi interpolyatsiya turlaridan \"Constant\" qanday harakat beradi?",
    "a": [
-    "Egri chiziqlarni tahrirlash",
-    "Modelning poligonlarini tahrirlash",
-    "Teksturani chizish",
-    "Hech narsa"
+    "Qiymat keyingi kalitgacha o'zgarmay turadi, so'ng sakraydi",
+    "Qiymat ikki kalit orasida bir tekis tezlikda o'zgaradi",
+    "Qiymat sekin boshlanib, sekin tugaydi",
+    "Qiymat kalitdan o'tib ketib, orqaga qaytadi"
    ],
-   "e": "Graph Editor."
+   "e": "Constant (stepped) interpolyatsiya blocking bosqichida pozalarni ko'rish uchun qulay."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Timeline (vaqt shkalasi) nima ko'rsatadi?",
+   "b": "Animatsiya asoslari",
+   "q": "Bezier interpolyatsiyada harakat odatda qanday xarakterga ega bo'ladi?",
    "a": [
-    "Kadrlar ketma-ketligini",
-    "Kompyuter soatini",
-    "Fayl ro'yxatini",
-    "Hech narsa"
+    "Kalitlar yonida sekinlashib, o'rtada tezlashadi",
+    "Butun oraliq bo'ylab bir xil tezlikda",
+    "Kalitlar yonida tezlashib, o'rtada to'xtaydi",
+    "Faqat sakrab-sakrab, oraliq kadrlarsiz"
    ],
-   "e": "Timeline."
+   "e": "Bezier standart holatda \"ease in / ease out\" beradi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "\"Ease in / ease out\" nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Graph Editor'dagi F-curve'ning qiyaligi (tikligi) nimani bildiradi?",
    "a": [
-    "Sekin boshlanib, sekin tugash",
-    "Harakatning keskin boshlanishi va to'xtashi",
-    "Rang o'zgarishi",
-    "Hech narsa"
+    "Parametrning o'zgarish tezligini",
+    "Parametrning maksimal qiymatini",
+    "Animatsiyadagi kalitlar sonini",
+    "Render vaqtini"
    ],
-   "e": "Easing."
+   "e": "Egri tik bo'lsa - tez harakat, gorizontal bo'lsa - harakat to'xtagan."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Rigging nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Dope Sheet oynasining asosiy vazifasi nima?",
    "a": [
-    "Skelet qurish",
-    "Modelni bo'yash",
-    "Modelni o'chirish",
-    "Render qilish"
+    "Kalit kadrlarni vaqt bo'yicha ko'rish va siljitish",
+    "F-curve egriliklarini tangentlar bilan tahrirlash",
+    "Bir nechta aksiyalarni qatlam qilib aralashtirish",
+    "Render natijasini kompozitsiya qilish"
    ],
-   "e": "Rigging."
+   "e": "Dope Sheet timing bilan ishlaydi; egri shakli esa Graph Editor'da tahrirlanadi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Armatura (skelet) nimadan iborat?",
+   "b": "Animatsiya asoslari",
+   "q": "NLA (Non-Linear Animation) muharriri nima uchun ishlatiladi?",
    "a": [
-    "Suyaklar tizimidan",
-    "Faqat poligonlardan",
-    "Teksturalardan",
-    "Kameralardan"
+    "Tayyor aksiyalarni joylab, aralashtirish uchun",
+    "Kalit kadrlarning interpolyatsiya turini o'zgartirish uchun",
+    "Personaj suyaklariga vazn bo'yash uchun",
+    "Kamera ko'rinishlarini montaj qilish uchun"
    ],
-   "e": "Armature."
+   "e": "NLA'da yurish, sakrash kabi aksiyalar strip sifatida ketma-ket yoki ustma-ust qo'yiladi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Skinning (weight painting) nima?",
+   "b": "Animatsiya asoslari",
+   "q": "24 fps tezlikda 3,5 soniyali sahna nechta kadrdan iborat?",
    "a": [
-    "Suyak ta'sirini belgilash",
-    "Modelga tekstura chizish",
-    "Kamerani joylashtirish",
-    "Hech narsa"
+    "84",
+    "72",
+    "96",
+    "35"
    ],
-   "e": "Skinning."
+   "e": "24 x 3,5 = 84 kadr."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Forward kinematika (FK) nima?",
+   "b": "Animatsiya asoslari",
+   "q": "25 fps tezlikdagi 120 kadrli animatsiya qancha davom etadi?",
    "a": [
-    "Otadan bolaga boshqarish",
-    "Oxirgi suyakdan avtomatik hisoblash",
-    "Hech narsa",
-    "Kamera harakati"
+    "4,8 soniya",
+    "5 soniya",
+    "4 soniya",
+    "6 soniya"
    ],
-   "e": "FK."
+   "e": "120 / 25 = 4,8 s."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Inverse kinematika (IK) nima?",
+   "b": "Animatsiya asoslari",
+   "q": "\"Ikkilikda\" (on twos) animatsiya 24 fps'da qilinganda soniyasiga nechta turli rasm (poza) bo'ladi?",
    "a": [
-    "Oxirgi nuqtadan hisoblash",
-    "Ota suyakdan qo'lda ketma-ket boshqarish",
-    "Rang berish",
-    "Hech narsa"
+    "12",
+    "24",
+    "8",
+    "48"
    ],
-   "e": "IK."
+   "e": "Har bir rasm 2 kadr ushlab turiladi: 24 / 2 = 12."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Shape keys (morf) nima uchun ishlatiladi?",
+   "b": "Animatsiya asoslari",
+   "q": "Disney animatsiyasining 12 tamoyili qaysi kitobda tizimli bayon etilgan?",
    "a": [
-    "Mimika uchun",
-    "Kamera harakati uchun",
-    "Tekstura uchun",
-    "Hech narsa"
+    "\"The Illusion of Life\" (F. Tomas va O. Jonston)",
+    "\"The Animator's Survival Kit\" (R. Uilyams)",
+    "\"Timing for Animation\" (H. Uitaker va J. Halas)",
+    "\"Cartoon Animation\" (P. Bleyr)"
    ],
-   "e": "Shape keys."
+   "e": "Frank Tomas va Olli Jonston 1981-yilda \"The Illusion of Life\" kitobida 12 tamoyilni bayon qilgan."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Motion capture (harakatni yozib olish) nima?",
+   "b": "Animatsiya asoslari",
+   "q": "\"Squash and stretch\" tamoyilida qaysi qoida saqlanishi kerak?",
    "a": [
-    "Aktyor harakatini ko'chirish",
-    "Faqat qo'lda kadrma-kadr animatsiya",
-    "Rasm chizish",
-    "Hech narsa"
+    "Shakl o'zgarsa ham obyekt hajmi taxminan saqlanadi",
+    "Obyekt siqilganda hajmi kamayib, cho'zilganda ortadi",
+    "Faqat qattiq jismlarga qo'llanadi",
+    "Siqilish faqat harakat boshlanishidan oldin bo'ladi"
    ],
-   "e": "Mocap."
+   "e": "Koptok yerga urilganda yassilanadi va kengayadi, hajmi deyarli o'zgarmaydi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Lip sync nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Personaj sakrashdan oldin cho'kib olishi qaysi animatsiya tamoyiliga misol?",
    "a": [
-    "Labni ovozga moslash",
-    "Ovozni o'chirish",
-    "Rangni moslashtirish",
-    "Hech narsa"
+    "Anticipation (tayyorlanish)",
+    "Follow through (davom etish)",
+    "Secondary action (ikkilamchi harakat)",
+    "Staging (sahnalashtirish)"
    ],
-   "e": "Lip sync."
+   "e": "Anticipation tomoshabinni asosiy harakatga tayyorlaydi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Storyboard (raskadrovka) nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Personaj to'xtagandan keyin sochi va kiyimi bir oz oldinga ketib, keyin to'xtashi qaysi tamoyil?",
    "a": [
-    "Rasmli reja",
-    "Yakuniy render qilingan video",
-    "Ovoz yozuvi",
-    "Hech narsa"
+    "Follow through and overlapping action",
+    "Anticipation",
+    "Slow in and slow out",
+    "Straight ahead"
    ],
-   "e": "Storyboard."
+   "e": "Asosiy tanadan keyin yumshoq qismlar kechikib harakatlanadi va to'xtaydi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Animatik nima?",
+   "b": "Animatsiya asoslari",
+   "q": "\"Slow in and slow out\" tamoyiliga ko'ra kalit pozalar yonida oraliq kadrlar qanday joylashadi?",
    "a": [
-    "Harakatli qoralama",
-    "Yakuniy yuqori sifatli film",
-    "Kamera turi",
-    "Hech narsa"
+    "Kalitlar yonida zichroq, o'rtada siyrakroq",
+    "Kalitlar yonida siyrak, o'rtada zich",
+    "Butun oraliq bo'ylab teng masofada",
+    "Faqat birinchi kalit yonida zich"
    ],
-   "e": "Animatic."
+   "e": "Kadrlar zich joyda harakat sekin, siyrak joyda tez ko'rinadi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Animatsiyaning 12 tamoyili kimlar tomonidan ta'riflangan?",
+   "b": "Animatsiya asoslari",
+   "q": "Tirik mavjudotlar harakati odatda to'g'ri chiziq emas, qaysi tamoyil bo'yicha egri yo'l bo'ylab boradi?",
    "a": [
-    "Disney animatorlari",
-    "Isaak Nyuton va Leybnits",
-    "Pavlov va Sechenov",
-    "Hech kim"
+    "Arcs (yoylar)",
+    "Timing (vaqt)",
+    "Staging (sahnalashtirish)",
+    "Appeal (jozibadorlik)"
    ],
-   "e": "12 principles."
+   "e": "Qo'l, bosh, oyoq harakatlari yoy bo'ylab bo'lsa tabiiy ko'rinadi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "\"Squash and stretch\" tamoyili nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Yurayotgan personaj qo'lini cho'ntagiga solishi yoki hushtak chalishi qaysi tamoyilga misol?",
    "a": [
-    "Siqilish va cho'zilish",
-    "Obyektning doimo bir xil shakli",
-    "Rang o'zgarishi",
-    "Hech narsa"
+    "Secondary action (ikkilamchi harakat)",
+    "Exaggeration (bo'rttirish)",
+    "Solid drawing (hajmli chizish)",
+    "Pose to pose"
    ],
-   "e": "Squash."
+   "e": "Ikkilamchi harakat asosiy harakatni boyitadi, lekin undan chalg'itmaydi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "\"Anticipation\" (tayyorgarlik) tamoyili nima?",
+   "b": "Animatsiya asoslari",
+   "q": "\"Pose to pose\" usuli \"straight ahead\" usulidan nimasi bilan farq qiladi?",
    "a": [
-    "Tayyorgarlik harakati",
-    "Harakatdan keyingi to'xtash",
-    "Rang berish",
-    "Hech narsa"
+    "Avval kalit pozalar chiziladi, keyin oraliqlar to'ldiriladi",
+    "Kadrlar birinchidan oxirigacha ketma-ket chiziladi",
+    "Faqat fizik simulyatsiyada ishlatiladi",
+    "Kalit pozalarsiz faqat oraliq kadrlar chiziladi"
    ],
-   "e": "Anticipation."
+   "e": "Pose to pose nazoratli, straight ahead esa erkin va jo'shqin harakat beradi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "\"Follow through\" tamoyili nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Koptok sakrash animatsiyasida koptok qayerda eng sekin harakatlanadi va kadrlar zich joylashadi?",
    "a": [
-    "Qismlarning davom etishi",
-    "Harakatdan oldingi tayyorlov",
-    "Kamera harakati",
-    "Hech narsa"
+    "Eng yuqori nuqtada (apeksda)",
+    "Yerga tegish nuqtasida",
+    "Pastga tushishning o'rtasida",
+    "Yerdan ko'tarilish boshida"
    ],
-   "e": "Follow through."
+   "e": "Apeksda vertikal tezlik nolga yaqin, shuning uchun oraliqlar zich."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "2D animatsiya turlariga misol qaysi?",
+   "b": "Animatsiya asoslari",
+   "q": "Koptok qaysi kadrda eng ko'p siqiladi (squash)?",
    "a": [
-    "Qo'lda va vektorli",
-    "Faqat 3D modellar",
-    "Faqat jonli video",
-    "Hech qaysi"
+    "Yerga tegib turgan kontakt kadrida",
+    "Eng yuqori nuqtada",
+    "Yerdan ko'tarilishning o'rtasida",
+    "Tushishning o'rtasida"
    ],
-   "e": "2D."
+   "e": "Kontaktda koptok yassilanadi, tushish va ko'tarilishda esa cho'ziladi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Stop-motion animatsiya qanday yaratiladi?",
+   "b": "Animatsiya asoslari",
+   "q": "Yengil plyaj koptogi va og'ir bouling shari bir xil balandlikdan tashlansa, animatsiyada qanday farq bo'ladi?",
    "a": [
-    "Kadrma-kadr suratga olib",
-    "Kompyuterda faqat 3D model bilan",
-    "Faqat rasm chizib",
-    "Hech qanday"
+    "Yengil koptok ko'proq sakraydi va ko'proq deformatsiyalanadi",
+    "Og'ir shar yuqoriroq sakraydi va kontaktda ko'proq siqiladi",
+    "Ikkalasi bir xil sakraydi, chunki erkin tushish tezlanishi bir xil",
+    "Og'ir shar sekinroq tushadi"
    ],
-   "e": "Stop-motion."
+   "e": "Vazn hissi timing, sakrash balandligi va squash darajasi orqali beriladi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Plastilin animatsiyaga misol qaysi?",
+   "b": "Animatsiya asoslari",
+   "q": "Yurish siklining (walk cycle) asosiy pozalari qaysi?",
    "a": [
-    "Plastilin multfilmlar",
-    "3D kompyuter o'yinlari",
-    "Jonli kino",
-    "Hech qaysi"
+    "Contact, Down, Passing, Up",
+    "Anticipation, Action, Reaction, Hold",
+    "Key, Breakdown, Inbetween, Hold",
+    "Squash, Stretch, Arc, Overlap"
    ],
-   "e": "Claymation."
+   "e": "Bir qadam kontakt, cho'kish, o'tish va ko'tarilish pozalaridan iborat."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "2D animatsiya dasturiga misol qaysi?",
+   "b": "Animatsiya asoslari",
+   "q": "24 fps'da bir qadam 12 kadr bo'lsa, ikki qadamdan iborat to'liq yurish sikli necha kadr?",
    "a": [
-    "Adobe Animate",
-    "Excel va Word",
-    "Paint 3D faqat",
-    "WinRAR"
+    "24",
+    "12",
+    "36",
+    "48"
    ],
-   "e": "2D software."
+   "e": "To'liq sikl chap va o'ng qadamni o'z ichiga oladi: 12 x 2 = 24."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Sekundiga 12 kadr bilan chizilgan animatsiya qanday ataladi?",
+   "b": "Animatsiya asoslari",
+   "q": "Takrorlanuvchi siklni (masalan, aylanayotgan g'ildirak) cheksiz davom ettirish uchun F-curve'ga nima qo'shiladi?",
    "a": [
-    "\"Ikkitadan\" animatsiya",
-    "\"Birdan\" (on ones)",
-    "Real vaqt",
-    "Hech narsa"
+    "Cycles modifikatori",
+    "Noise modifikatori",
+    "Limits modifikatori",
+    "Stepped Interpolation modifikatori"
    ],
-   "e": "On twos."
+   "e": "Cycles modifikatori kalitlar ketma-ketligini vaqt bo'yicha takrorlaydi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Fizik simulyatsiyalar (qattiq jism, mato, suyuqlik) nima beradi?",
+   "b": "Animatsiya asoslari",
+   "q": "Kamera titrashi yoki barglarning tasodifiy tebranishini qo'lda kalitsiz yaratish uchun qaysi F-curve modifikatori qulay?",
    "a": [
-    "Realistik harakat",
-    "Faqat statik rasm",
-    "Hech narsa",
-    "Rangni o'zgartiradi"
+    "Noise",
+    "Cycles",
+    "Envelope",
+    "Generator"
    ],
-   "e": "Simulation."
+   "e": "Noise modifikatori egri chiziqqa tasodifiy tebranish qo'shadi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Zarrachalar tizimi (particles) nima uchun ishlatiladi?",
+   "b": "Animatsiya asoslari",
+   "q": "Motion Path (harakat yo'li) ko'rsatkichi animatorga nima beradi?",
    "a": [
-    "Olov va tutun effektlari",
-    "Modelni o'chirish",
-    "Matn yozish",
-    "Hech narsa"
+    "Traektoriyani ko'rib, yoylarni tekshirish imkonini",
+    "Animatsiyani avtomatik ravishda silliqlash imkonini",
+    "Kalit kadrlarni boshqa obyekt yoki suyakka avtomatik nusxalash imkonini",
+    "Render vaqtini oldindan hisoblash imkonini"
    ],
-   "e": "Particles."
+   "e": "Motion path harakat yoyi bo'yicha xatolarni ko'rsatadi."
   },
   {
-   "b": "Animatsiya va multiplikatsiya",
-   "q": "Mato (cloth) simulyatsiyasi qayerda ishlatiladi?",
+   "b": "Animatsiya asoslari",
+   "q": "\"Timing\" va \"Spacing\" tushunchalarining farqi nimada?",
    "a": [
-    "Kiyim harakatida",
-    "Faqat qattiq metall obyektlarda",
-    "Hech qayerda",
-    "Faqat kamera"
+    "Timing - davomiylik, spacing - kadrlar orasidagi masofa",
+    "Timing kadrlar orasidagi masofa, spacing harakat davomiyligi",
+    "Ikkalasi bir xil, faqat 2D va 3D'da turlicha ataladi",
+    "Timing faqat ovozga, spacing faqat tasvirga taalluqli"
    ],
-   "e": "Cloth."
+   "e": "Bir xil timing'da spacing'ni o'zgartirib, ease in/out hosil qilinadi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "3D sahnada kamera nima uchun kerak?",
+   "b": "Animatsiya asoslari",
+   "q": "Animatsiyada \"hold\" (ushlab turish) pozasi haddan tashqari qotib qolmasligi uchun nima qilinadi?",
    "a": [
-    "Ko'rinish nuqtasini belgilash",
-    "Modelga avtomatik tekstura qo'shish va bo'yash",
-    "Fayllarni saqlash",
-    "Hech narsa"
+    "\"Moving hold\" - poza ozgina harakat bilan saqlanadi",
+    "Kadr tezligi 60 fps ga oshiriladi",
+    "Pozaga Constant interpolyatsiya beriladi",
+    "Personaj vaqtincha kadrdan olib tashlanadi"
    ],
-   "e": "Camera."
+   "e": "To'liq harakatsiz 3D personaj \"o'lik\" ko'rinadi, moving hold jonlilikni saqlaydi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "Kamera harakatining \"panorama\" (pan) turi nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Fizik simulyatsiya (mato, suyuqlik) natijasini \"bake\" qilishning ma'nosi nima?",
    "a": [
-    "Gorizontal burilish",
-    "Kameraning obyektga yaqinlashishi va zoom qilishi",
-    "Kameraning yuqoriga ko'tarilishi",
-    "Hech narsa"
+    "Natijani keshga yozib, qayta hisoblamaslik",
+    "Simulyatsiyani teksturaga aylantirib, geometriyani o'chirish",
+    "Simulyatsiyani faqat birinchi kadrda to'xtatish",
+    "Simulyatsiya parametrlarini standart holatga qaytarish"
    ],
-   "e": "Pan."
+   "e": "Bake qilingan simulyatsiya tez ijro etiladi va render paytida barqaror bo'ladi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "Dolly harakati nima?",
+   "b": "Animatsiya asoslari",
+   "q": "Qattiq jismlar to'qnashuvi (masalan, qulayotgan g'ishtlar) uchun Blenderda qaysi simulyatsiya ishlatiladi?",
    "a": [
-    "Oldinga-orqaga siljish",
-    "Kameraning joyida aylanishi",
-    "Kamera o'chishi",
-    "Hech narsa"
+    "Rigid Body",
+    "Cloth",
+    "Soft Body",
+    "Fluid"
    ],
-   "e": "Dolly."
+   "e": "Rigid Body deformatsiyalanmaydigan jismlar dinamikasini hisoblaydi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "\"Uchdan bir qoidasi\" (rule of thirds) nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Riglash (rigging) jarayonining mohiyati nima?",
    "a": [
-    "Kadrni 3×3 ga bo'lish",
-    "Har doim obyektni aynan kadr markaziga qo'yish",
-    "Hech narsa",
-    "Faqat rang qoidasi"
+    "Model uchun skelet va boshqaruv tizimi yaratish",
+    "Modelga tekstura va material berish",
+    "Modelning poligonlar sonini kamaytirish",
+    "Sahna yoritishini sozlash"
    ],
-   "e": "Rule of thirds."
+   "e": "Rig animatorga personajni qulay va oldindan aytib bo'ladigan tarzda harakatlantirish imkonini beradi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "Kompozitsiyada \"fokus nuqtasi\" nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Blenderda skelet (suyaklar tizimi) qanday obyekt turi bilan yaratiladi?",
    "a": [
-    "Asosiy element",
-    "Kadrdagi eng qorong'i burchak",
-    "Fayl nomi",
-    "Hech narsa"
+    "Armature",
+    "Empty",
+    "Lattice",
+    "Curve"
    ],
-   "e": "Focal point."
+   "e": "Armature obyekti ichida bone'lar yaratiladi va ierarxiyaga bog'lanadi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "Kamera \"track to\" (kuzatish) cheklovi nima qiladi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Skinning (yoki vertex weight painting) nimani belgilaydi?",
    "a": [
-    "Obyektga qaratib turadi",
-    "Kamerani o'chiradi",
-    "Obyektni yashiradi",
-    "Hech narsa"
+    "Har bir uch qaysi suyakka qanchalik bog'liqligini",
+    "Suyaklar uzunligi va har bir bo'g'imning aylanish chegaralarini",
+    "Personaj terisining UV joylashuvi va teksturasini",
+    "Kalit kadrlar orasidagi interpolyatsiyani"
    ],
-   "e": "Track to."
+   "e": "Vazn 1 - uch suyakka to'liq ergashadi, 0 - umuman ergashmaydi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "3D bosib chiqarish (printing) nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Personajni armaturaga \"With Automatic Weights\" bilan bog'laganda nima sodir bo'ladi?",
    "a": [
-    "Qatlamma-qatlam yasash",
-    "Qog'ozga rangli rasm chop etish",
-    "Video yozish",
-    "Hech narsa"
+    "Dastur uchlarga suyaklargacha masofaga qarab vazn beradi",
+    "Barcha uchlar faqat ildiz suyakka bog'lanadi",
+    "Vaznlar nolga teng bo'lib, qo'lda bo'yash shart bo'ladi",
+    "Suyaklar avtomatik ravishda model ichiga joylashtiriladi"
    ],
-   "e": "3D print."
+   "e": "Avtomatik vaznlar boshlang'ich natija beradi, keyin qo'lda tuzatiladi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "FDM texnologiyasi qanday ishlaydi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Forward Kinematics (FK) usulida qo'lni harakatlantirish qanday amalga oshiriladi?",
    "a": [
-    "Plastik ipni qatlamlaydi",
-    "Lazer bilan suyuq smolani qotiradi",
-    "Qog'ozga siyoh sepadi",
-    "Hech qanday"
+    "Yelka, tirsak, bilak ketma-ket aylantiriladi",
+    "Faqat panja suriladi, qolgan bo'g'imlar o'zi hisoblanadi",
+    "Qo'l fizik simulyatsiya bilan avtomatik harakatlanadi",
+    "Barcha bo'g'imlar bir vaqtda bitta slayder bilan buriladi"
    ],
-   "e": "FDM."
+   "e": "FK'da ota suyakdan bola suyakka qarab har bir bo'g'im alohida buriladi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "SLA texnologiyasi qanday ishlaydi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Inverse Kinematics (IK) qaysi vaziyatda ayniqsa qulay?",
    "a": [
-    "Smolani nur bilan qotiradi",
-    "Plastik ipni eritib yotqizadi",
-    "Metallni quyadi",
-    "Hech qanday"
+    "Oyoqni yerga mahkam qo'yib, tanani cho'kkalatishda",
+    "Qo'lning erkin silkinishini yoy bo'ylab animatsiya qilishda",
+    "Yuz ifodalarini shape key'lar bilan berishda",
+    "Kamerani obyekt atrofida aylantirishda"
    ],
-   "e": "SLA."
+   "e": "IK'da oxirgi nuqta (oyoq panjasi) joyida qoladi, bo'g'imlar avtomatik hisoblanadi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "3D printerda keng tarqalgan plastik turlari qaysilar?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "IK zanjirida \"Pole Target\" nima uchun kerak?",
    "a": [
-    "PLA va ABS",
-    "Qog'oz va karton",
-    "Shisha",
-    "Temir"
+    "Tizza yoki tirsak qaysi tomonga bukilishini boshqarish uchun",
+    "IK zanjiridagi suyaklar sonini va ularning uzunligini belgilash uchun",
+    "IK'ni FK'ga avtomatik aylantirish uchun",
+    "Suyak vaznini bo'yash uchun"
    ],
-   "e": "Filament."
+   "e": "Pole target o'rta bo'g'imning yo'nalishini barqaror ushlab turadi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "Slayser (slicer) dasturi nima qiladi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "IK constraint'dagi \"Chain Length\" = 2 parametri nimani anglatadi?",
    "a": [
-    "Qatlamlarga bo'ladi",
-    "Modelni render qiladi",
-    "Matn yozadi",
-    "Hech narsa"
+    "IK ta'siri ikkita suyakka tarqaladi",
+    "IK zanjiri ikki baravar uzaytiriladi",
+    "IK faqat ikkinchi kadrdan boshlab ishlaydi",
+    "Zanjirda ikkita pole target bo'ladi"
    ],
-   "e": "Slicer."
+   "e": "Chain Length IK hisobiga qancha ota suyak qo'shilishini belgilaydi; 0 - ildizgacha."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "G-code nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Blenderda armatura tanlanganda Pose Mode'ga o'tish uchun qaysi tugmalar ishlatiladi?",
    "a": [
-    "Boshqaruv buyruqlari",
-    "Rasm formati",
-    "Video kodek",
-    "Hech narsa"
+    "Ctrl+Tab",
+    "Shift+Tab",
+    "Alt+P",
+    "Ctrl+P"
    ],
-   "e": "G-code."
+   "e": "Armature uchun Ctrl+Tab Object va Pose rejimlarini almashtiradi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "3D chop etiladigan model qanday bo'lishi kerak?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Yuz ifodalari (tabassum, qosh ko'tarish) ko'pincha qaysi vosita bilan yaratiladi?",
    "a": [
-    "Yopiq, teshiksiz",
-    "Ochiq, teshikli va qalinliksiz",
-    "Faqat tekis",
-    "Hech qanday talab yo'q"
+    "Shape keys (blend shapes)",
+    "Rigid Body simulyatsiyasi",
+    "Array modifikatori",
+    "Particle System"
    ],
-   "e": "Watertight."
+   "e": "Shape key'lar bir xil to'rning saqlangan deformatsiya holatlari bo'lib, slayder bilan aralashtiriladi."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "Tayanchlar (supports) 3D bosishda nima uchun kerak?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Lip-sync (lab sinxronizatsiyasi) da \"visema\" nima?",
    "a": [
-    "Osilgan qismlarni ushlash",
-    "Modelni bo'yash",
-    "Kerak emas",
-    "Faqat bezak"
+    "Muayyan tovushga mos keladigan og'iz shakli",
+    "Ovoz yozuvining to'lqin grafigi",
+    "Personaj ko'zining pirpirash harakati",
+    "Kadrlar tezligini ovozga moslash funksiyasi"
    ],
-   "e": "Supports."
+   "e": "Bir necha fonema bitta visemaga to'g'ri keladi (masalan, M, B, P - yopiq lablar)."
   },
   {
-   "b": "Kamera, kompozitsiya va 3D bosib chiqarish",
-   "q": "Infill (to'ldirish) foizi nimaga ta'sir qiladi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Driver (drayver) Blenderda nima vazifani bajaradi?",
    "a": [
-    "Mustahkamlikka",
-    "Faqat rangga",
-    "Hech narsaga",
-    "Faqat nomga"
+    "Parametrni boshqa parametr yoki ifodaga bog'laydi",
+    "Animatsiyani video fayl sifatida saqlaydi",
+    "Suyaklarni avtomatik ravishda model ichiga joylab, vazn beradi",
+    "Kalit kadrlarni avtomatik o'chiradi"
    ],
-   "e": "Infill."
+   "e": "Masalan, suyak burilishi shape key qiymatini boshqarishi drayver orqali bo'ladi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "Virtual reallik (VR) nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Rig'da deform suyaklar va boshqaruv (control) suyaklar farqi nimada?",
    "a": [
-    "To'liq sun'iy muhit",
-    "Real dunyo ustiga ma'lumot qo'shish faqat",
-    "Oddiy 2D video",
-    "Hech narsa"
+    "Deform suyaklar to'rni egadi, boshqaruvchilar - tutqichlar",
+    "Boshqaruv suyaklari to'rni egadi, deform suyaklar renderda ko'rinadi",
+    "Deform suyaklar faqat yuzda, boshqaruv suyaklari faqat oyoqda bo'ladi",
+    "Farqi yo'q, ular faqat nomlanishi bilan ajratiladi"
    ],
-   "e": "VR."
+   "e": "Toza rig'da animator faqat kontrollerlar bilan ishlaydi, ular esa deform suyaklarni boshqaradi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "To'ldirilgan reallik (AR) nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Personaj modeli riglash uchun odatda qaysi boshlang'ich pozada modellashtiriladi?",
    "a": [
-    "Real dunyoga qo'shish",
-    "To'liq sun'iy muhit",
-    "Faqat audio",
-    "Hech narsa"
+    "T-poza yoki A-poza",
+    "Yugurish pozasi",
+    "O'tirgan holat",
+    "Qo'llari ko'krakda chalishtirilgan holat"
    ],
-   "e": "AR."
+   "e": "Neytral ochiq poza vazn bo'yash va bo'g'im deformatsiyasini osonlashtiradi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "Real vaqt 3D grafikasi uchun mashhur o'yin dvigatellari qaysilar?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Motion capture (mocap) ma'lumotini boshqa personajga ko'chirish jarayoni qanday ataladi?",
    "a": [
-    "Unity, Unreal Engine",
-    "Word, Excel",
-    "Photoshop faqat",
-    "WinRAR"
+    "Retargeting",
+    "Retopology",
+    "Rendering",
+    "Rigging"
    ],
-   "e": "Game engines."
+   "e": "Retargeting bir skelet harakatini boshqa proporsiyali skeletga moslashtiradi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "Unity dvigatelida skriptlar qaysi tilda yoziladi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Tirsak bukilganda bo'g'im \"ezilib\" hajmi yo'qolsa, qaysi chora ko'riladi?",
    "a": [
-    "C#",
-    "PHP",
-    "Pascal",
-    "COBOL"
+    "Corrective shape key, vaznlarni tuzatish va qo'shimcha halqa",
+    "Render namunalari sonini ko'paytirish",
+    "Modelga Subdivision darajasini olib tashlash",
+    "Armaturani masshtablab kattalashtirish"
    ],
-   "e": "Unity."
+   "e": "Bo'g'imda yetarli edge loop va to'g'ri vaznlar deformatsiya sifatini belgilaydi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "O'yinlar uchun modellarda LOD nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "\"Child Of\" constraint qanday holatda ishlatiladi?",
    "a": [
-    "Detalni masofaga moslash",
-    "Doimo eng yuqori detalni saqlash",
-    "Hech narsa",
-    "Rang o'zgarishi"
+    "Qo'lga stakanni vaqtincha bog'lashda",
+    "Suyaklar uzunligini avtomatik moslashda",
+    "Ko'zni nishonga qaratishda",
+    "Mato simulyatsiyasini boshlashda"
    ],
-   "e": "LOD."
+   "e": "Child Of ta'sirini yoqib-o'chirib, obyektni qo'lga olib-qo'yish mumkin."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "Poligonlar sonini kamaytirish o'yinlarda nima uchun muhim?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Ko'zlar doim ma'lum nuqtaga qarab turishi uchun qaysi constraint qulay?",
    "a": [
-    "Tezlikni oshirish",
-    "Muhim emas",
-    "Grafikani buzish uchun",
-    "Faqat bezak"
+    "Damped Track yoki Track To",
+    "Copy Scale",
+    "Limit Distance",
+    "Shrinkwrap"
    ],
-   "e": "Optimization."
+   "e": "Track constraint'lar suyakni nishon (target) tomon yo'naltiradi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "Normal map o'yinlarda nima uchun keng ishlatiladi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Rigify qo'shimchasining afzalligi nima?",
    "a": [
-    "Batafsil ko'rinish",
-    "Poligonlarni ko'paytirish uchun",
-    "Rangni o'chirish",
-    "Hech narsa"
+    "Metarig asosida to'liq rig'ni avtomatik yaratadi",
+    "Har qanday modelni avtomatik ravishda teksturalaydi",
+    "Mocap ma'lumotini kameradan to'g'ridan-to'g'ri yozib oladi",
+    "Animatsiyani real vaqtda fizik simulyatsiya qiladi"
    ],
-   "e": "Normal map."
+   "e": "Rigify IK/FK almashtirgichlari va kontrollerlari bor professional rig hosil qiladi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "Fotogrammetriya nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Vertex group va weight paint o'rtasidagi bog'liqlik qanday?",
    "a": [
-    "Fotolardan model yaratish",
-    "3D modeldan fotosurat chiqarish",
-    "Video montaj",
-    "Hech narsa"
+    "Weight paint aslida suyak nomli vertex group'dagi vaznlarni bo'yaydi",
+    "Vertex group faqat material berish uchun, weight paint bilan aloqasi yo'q",
+    "Weight paint shape key'larni yaratadi, vertex group esa ularni o'chiradi",
+    "Ular bir-birini istisno qiladi, bitta modelda birga ishlamaydi"
    ],
-   "e": "Photogrammetry."
+   "e": "Har bir deform suyakka mos nomli vertex group bo'ladi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "3D skaner nima qiladi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Animatsiya qilingan rig'da personaj joyidan siljiydigan umumiy harakat qaysi suyak orqali beriladi?",
    "a": [
-    "Obyektni modelga aylantiradi",
-    "Qog'oz hujjatni skanerlaydi faqat",
-    "Video yozadi",
-    "Hech narsa"
+    "Root (ildiz) suyak",
+    "Bosh suyak",
+    "Barmoq suyagi",
+    "Pole target"
    ],
-   "e": "3D scanner."
+   "e": "Root suyak butun rig'ni sahna bo'ylab ko'chiradi va o'yin dvigatellarida root motion uchun ishlatiladi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "3D modellashtirishning tibbiyotdagi qo'llanishiga misol qaysi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Personaj gapirayotganda ko'zini pirpiratishi va qoshini qimirlatishi animatsiyaga nima beradi?",
    "a": [
-    "Protez loyihalash",
-    "Hech qanday",
-    "Faqat reklama",
-    "Faqat kino"
+    "Jonlilik va ishonchlilik",
+    "Render vaqtining qisqarishi",
+    "Fayl hajmining kamayishi",
+    "Rig tuzilishining soddalashuvi"
    ],
-   "e": "Med."
+   "e": "Mayda yuz harakatlari personajni \"tirik\" ko'rsatadi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "3D modellashtirishning arxitekturadagi qo'llanishi qanday?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Animatsiya ish jarayonida \"blocking\" bosqichining mazmuni nima?",
    "a": [
-    "Vizualizatsiya",
-    "Faqat g'isht ishlab chiqarish",
-    "Hech qanday",
-    "Faqat buxgalteriya"
+    "Kalit pozalar va timing'ni stepped rejimda belgilash",
+    "Barcha egri chiziqlarni yakuniy silliqlash",
+    "Personaj terisiga tekstura chizish",
+    "Renderdan keyin rang tuzatish"
    ],
-   "e": "Arxitektura."
+   "e": "Blocking -> splining -> polishing - klassik 3D animatsiya bosqichlari."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "BIM (Building Information Modeling) nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "\"Breakdown\" poza nima?",
    "a": [
-    "Ma'lumotli bino modeli",
-    "Oddiy 2D chizma",
-    "Video formati",
-    "Hech narsa"
+    "Kalitlar orasidagi harakat xarakterini belgilovchi poza",
+    "Animatsiyaning eng birinchi pozasi",
+    "Rig'ni buzilgan holatda saqlash pozasi",
+    "Render paytida yashiriladigan poza"
    ],
-   "e": "BIM."
+   "e": "Breakdown harakat yoyini va vaqt taqsimotini aniqlashtiradi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "3D animatsiyaning reklamadagi afzalligi nima?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Mato (Cloth) simulyatsiyasida kiyim personaj tanasidan o'tib ketmasligi uchun tanaga nima qo'shiladi?",
    "a": [
-    "Jozibali ko'rsatish",
-    "Afzalligi yo'q",
-    "Faqat qimmat",
-    "Faqat zerikarli"
+    "Collision (to'qnashuv) xususiyati",
+    "Rigid Body (Passive) xususiyati",
+    "Smooth Corrective modifikatori",
+    "Wireframe modifikatori"
    ],
-   "e": "Reklama."
+   "e": "Collision obyekti simulyatsiyada to'siq sifatida qatnashadi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "Infografika va 3D animatsiya ta'limda nima beradi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Soch va mo'yna (hair) yaratish uchun Blenderda tarixan qaysi tizim ishlatilgan?",
    "a": [
-    "Ko'rgazmali tushuntirish",
-    "Darsni chalg'itadi",
-    "Hech narsa",
-    "Faqat vaqt o'tkazish"
+    "Particle System (Hair turi) yoki Curves obyekti",
+    "Rigid Body tizimi",
+    "Lattice deformatori",
+    "Grease Pencil qatlamlari"
    ],
-   "e": "Ta'lim."
+   "e": "Hair zarrachalari yoki yangi Curves obyekti sochni tolalar bilan ifodalaydi."
   },
   {
-   "b": "Virtual va to'ldirilgan reallik",
-   "q": "3D dizayner portfoliosiga nima kiradi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Lattice deformatori animatsiyada qanday maqsadda qo'llanadi?",
    "a": [
-    "Ish namunalari",
-    "Faqat diplom nusxasi",
-    "Hech narsa",
-    "Faqat rezyume"
+    "To'rni kam nuqtali panjara bilan silliq egish",
+    "Modelga panjara shaklidagi tekstura berish",
+    "Sahnani teng kataklarga bo'lib render qilish",
+    "Suyaklarni avtomatik joylashtirish"
    ],
-   "e": "Portfolio."
+   "e": "Lattice, masalan, multfilmona squash-stretch uchun butun personajni egishga qulay."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Birinchi to'liq metrajli rangli multfilm qaysi?",
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Geometry Nodes tizimining asosiy afzalligi nima?",
+   "a": [
+    "Geometriyani tugunlar orqali protsedural boshqarish",
+    "Personaj yuz animatsiyasini avtomatik yaratish",
+    "Render natijasini fotorealistik qilish",
+    "Fayllarni boshqa formatga o'tkazish"
+   ],
+   "e": "Geometry Nodes bilan sochiladigan obyektlar, parametrik modellar yaratiladi."
+  },
+  {
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Animatsiyada personaj og'irligini ko'rsatish uchun eng muhim omil qaysi?",
+   "a": [
+    "Timing va cho'kish (og'irlik markazining siljishi)",
+    "Tekstura ruxsatining yuqoriligi",
+    "Sahnadagi yorug'lik manbalari soni",
+    "Render dvigatelining turi"
+   ],
+   "e": "Og'ir yuk ko'targan personaj sekin, cho'kib va tayyorlanish bilan harakatlanadi."
+  },
+  {
+   "b": "Personaj animatsiyasi va riglash",
+   "q": "Personajning muvozanati to'g'ri ko'rinishi uchun og'irlik markazi qayerda bo'lishi kerak?",
+   "a": [
+    "Tayanch oyoq(lar) ustida yoki ular orasida",
+    "Doim bosh ustida",
+    "Tananing orqa tomonida, tayanchdan tashqarida",
+    "Har doim ko'krak qafasining old qismida"
+   ],
+   "e": "Og'irlik markazi tayanch maydonidan chiqsa, personaj yiqilayotgandek ko'rinadi."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Harakat illyuziyasi qaysi idrok hodisasiga asoslanadi?",
+   "a": [
+    "Miya ketma-ket tasvirlarni harakat deb qabul qilishiga",
+    "Ko'z to'r pardasida tasvir bir necha soniya saqlanib qolishiga",
+    "Ikki ko'z orasidagi masofa tufayli chuqurlik sezilishiga",
+    "Yorug'lik tezligi tovush tezligidan katta bo'lishiga"
+   ],
+   "e": "Tez almashinuvchi kadrlarni ko'z va miya bir butun harakat deb idrok etadi."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Aylanuvchi disk va tirqishlar orqali harakat ko'rsatuvchi fenakistiskop qurilmasini kim ixtiro qilgan?",
+   "a": [
+    "Jozef Plato",
+    "Emil Reyno",
+    "Uilyam Horner",
+    "Tomas Edison"
+   ],
+   "e": "Belgiyalik fizik J. Plato 1832-yilda fenakistiskopni yaratgan."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Tirqishli aylanuvchi silindr ichiga tasmali rasmlar qo'yiladigan optik o'yinchoq qanday ataladi?",
+   "a": [
+    "Zoetrop",
+    "Taumatrop",
+    "Kinetoskop",
+    "Kamera-obskura"
+   ],
+   "e": "Zoetrop (U. Horner, 1834) silindr tirqishlari orqali kuzatiladi."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Emil Reyno ixtiro qilgan, ko'zgular yordamida tasvir beruvchi qurilma qaysi?",
+   "a": [
+    "Praksinoskop",
+    "Fenakistiskop",
+    "Zoetrop",
+    "Rotoskop"
+   ],
+   "e": "Praksinoskop (1877) tirqishlar o'rniga markaziy ko'zgular prizmasidan foydalangan."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Ko'pchilik tarixchilar to'liq qo'lda chizilgan ilk animatsion filmlardan biri deb qaysi asarni ko'rsatadi?",
+   "a": [
+    "\"Fantasmagorie\" (Emil Kol, 1908)",
+    "\"Gertie the Dinosaur\" (Uinzor Makkey, 1914)",
+    "\"Steamboat Willie\" (Uolt Disney, 1928)",
+    "\"Flowers and Trees\" (Uolt Disney, 1932)"
+   ],
+   "e": "Emil Kolning 1908-yilgi \"Fantasmagorie\" filmi ilk chizma multfilmlardan hisoblanadi."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Jonli tasvirga olingan aktyor harakatini kadrma-kadr chizib ko'chirish usuli qanday ataladi va kim bilan bog'liq?",
+   "a": [
+    "Rotoskopiya, Maks Flaysher",
+    "Pikselyatsiya, Norman Makleren",
+    "Stop-motion, Uillis O'Brayen",
+    "Multiplan, Uolt Disney"
+   ],
+   "e": "Maks Flaysher rotoskopni 1910-yillarda ixtiro qilib, patentlagan."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Sinxron ovozli ilk mashhur multfilmlardan biri, Mikki Maus ishtirok etgan \"Steamboat Willie\" qachon chiqqan?",
+   "a": [
+    "1928-yilda",
+    "1914-yilda",
+    "1937-yilda",
+    "1950-yilda"
+   ],
+   "e": "\"Steamboat Willie\" 1928-yilda chiqib, ovozli animatsiya davrini boshlab bergan."
+  },
+  {
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Disney studiyasining birinchi to'liq metrajli rangli chizma filmi qaysi?",
    "a": [
     "\"Qorqiz va yetti gnom\" (1937)",
-    "\"Toy Story\", birinchi to'liq 3D kompyuter multfilmi",
-    "\"Shrek\"",
-    "\"Muz davri\""
+    "\"Pinokkio\" (1940)",
+    "\"Bembi\" (1942)",
+    "\"Zolushka\" (1950)"
    ],
-   "e": "Snow White."
+   "e": "\"Snow White and the Seven Dwarfs\" 1937-yilda chiqqan."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Birinchi to'liq 3D kompyuter multfilmi qaysi?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Disney ishlatgan \"multiplan kamera\" ning vazifasi nima edi?",
    "a": [
-    "\"Toy Story\" (1995)",
-    "\"Qorqiz va yetti gnom\", 1937 yilgi qo'lda chizilgan",
-    "\"Bambi\"",
-    "\"Pinokkio\""
+    "Shisha qatlamlar orqali chuqurlik illyuziyasi berish",
+    "Bir vaqtda bir nechta burchakdan sahnani tasvirga olib, montaj qilish",
+    "Kadrlarni avtomatik ravishda ikki baravar tezroq suratga olish",
+    "Ovozni tasvir bilan sinxronlash"
    ],
-   "e": "Toy Story."
+   "e": "Qatlamlar turlicha siljib, parallaks va hajm hissini yaratgan."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Toy Story qaysi studiya tomonidan yaratilgan?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "To'liq kompyuter grafikasida yaratilgan birinchi to'liq metrajli animatsion film qaysi?",
    "a": [
-    "Pixar",
-    "DreamWorks",
-    "Soyuzmultfilm",
-    "Warner Bros faqat"
+    "\"O'yinchoqlar tarixi\" (Pixar, 1995)",
+    "\"Tron\" (Disney, 1982)",
+    "\"Shrek\" (DreamWorks, 2001)",
+    "\"Muzlik davri\" (Blue Sky, 2002)"
    ],
-   "e": "Pixar."
+   "e": "\"Toy Story\" 1995-yilda chiqqan; \"Tron\" esa jonli kino bilan aralash edi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "O'zbekistonda multiplikatsiya studiyasi qaysi kinostudiya qoshida rivojlangan?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Moskvada 1936-yilda tashkil etilgan, sovet multiplikatsiyasining yetakchi studiyasi qaysi?",
    "a": [
-    "\"O'zbekfilm\"",
-    "Hollywood",
-    "Pixar",
-    "Disney"
+    "\"Soyuzmultfilm\"",
+    "\"Mosfilm\"",
+    "\"Lenfilm\"",
+    "\"Ekran\""
    ],
-   "e": "O'zbekfilm."
+   "e": "\"Soyuzmultfilm\" ko'plab mashhur chizma va qo'g'irchoq multfilmlarni yaratgan."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Kadr fazasi (faza) nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Plastilin qo'g'irchoqlar bilan kadrma-kadr suratga olish usuli qanday ataladi?",
    "a": [
-    "Harakat holati kadri",
-    "Butun film",
-    "Ovoz yo'lagi",
-    "Hech narsa"
+    "Kleymeyshn (plastilin animatsiyasi)",
+    "Rotoskopiya",
+    "Sel animatsiya",
+    "Motion graphics"
    ],
-   "e": "Phase."
+   "e": "Kleymeyshn stop-motionning turi; Aardman studiyasi (\"Uolles va Gromit\") mashhur."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Oraliq fazalarni chizuvchi rassom qanday ataladi?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Jonli aktyorlarni kadrma-kadr suratga olib, \"jonlantirilgan\" harakat hosil qilish usuli qaysi?",
    "a": [
-    "Fazovchi (in-betweener)",
-    "Rejissyor",
-    "Ovoz rejissyori",
-    "Prodyuser"
+    "Pikselyatsiya",
+    "Rotoskopiya",
+    "Perekladka",
+    "Kleymeyshn"
    ],
-   "e": "In-between."
+   "e": "Pikselyatsiyada odamlar qo'g'irchoq kabi har kadrda biroz siljitiladi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Ip-animatsiya (cutout) nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Qog'ozdan kesilgan, bo'g'imli personajlarni stol ustida siljitib suratga olish usuli qanday ataladi?",
    "a": [
-    "Qismlarni harakatlantirish",
-    "Faqat 3D modelli animatsiya",
-    "Jonli video",
-    "Hech narsa"
+    "Perekladka (cut-out animatsiya)",
+    "Sel animatsiya",
+    "Qum animatsiyasi",
+    "Rotoskopiya"
    ],
-   "e": "Cutout."
+   "e": "Perekladka usulida tayyor bo'laklar har kadrda biroz suriladi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Rotoskopiya nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "\"Sel\" (cel) animatsiyasining texnologik mohiyati nima?",
    "a": [
-    "Video ustidan chizish",
-    "3D modelni avtomatik render qilish",
-    "Ovoz yozish",
-    "Hech narsa"
+    "Personaj shaffof plyonkada, fon ustiga qo'yiladi",
+    "Har kadrda fon ham, personaj ham qog'ozga qaytadan to'liq chiziladi",
+    "Tasvir qum yoki bo'yoq bilan shisha ustida chiziladi",
+    "Qo'g'irchoqlar kadrma-kadr suratga olinadi"
    ],
-   "e": "Rotoscope."
+   "e": "Shaffof sel tufayli bitta fondan ko'p kadrda foydalanish mumkin bo'lgan."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Vektorli animatsiyaning afzalligi nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "An'anaviy 2D animatsiyada asosiy (key) animator va fazachi (inbetweener) vazifalari qanday taqsimlanadi?",
    "a": [
-    "Sifat yo'qotmasdan masshtablash",
-    "Faqat piksellarga bog'liq bo'lib, kattalashtirganda xiralashadi",
-    "Afzalligi yo'q",
-    "Faqat oq-qora"
+    "Key animator kalitlarni, fazachi oraliqlarni chizadi",
+    "Fazachi kalit pozalarni, key animator esa fon va dekoratsiyalarni chizadi",
+    "Key animator faqat bo'yaydi, fazachi esa ovoz yozadi",
+    "Ikkalasi ham faqat ssenariy bilan shug'ullanadi"
    ],
-   "e": "Vector."
+   "e": "Kalit pozalar harakat mazmunini, oraliqlar esa silliqligini beradi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Rastrli tasvir nimadan iborat?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "2D animatsiyada \"onion skin\" funksiyasi nima beradi?",
    "a": [
-    "Piksellardan",
-    "Matematik egri chiziqlardan",
-    "Poligonlardan faqat",
-    "Hech narsadan"
+    "Qo'shni kadrlarni xira ko'rsatib turish",
+    "Chizilgan konturlarni avtomatik ranglab, soyalarini qo'yib berish",
+    "Kadrlarni piyoz po'stidek qatlamlarga ajratib saqlash",
+    "Vektor chiziqlarni rastr tasvirga aylantirish"
    ],
-   "e": "Raster."
+   "e": "Onion skin oraliq kadr chizishda qo'shni kadrlarni ko'rib turish imkonini beradi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Onion skinning (piyoz po'sti) nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Ekspozitsiya varag'i (X-sheet, dope sheet) nimani qayd etadi?",
    "a": [
-    "Kadrlarni shaffof ko'rsatish",
-    "Kadrlarni o'chirish",
-    "Rangni o'zgartirish",
-    "Hech narsa"
+    "Har bir kadrda qaysi rasm, qatlam va dialog ishlatilishini",
+    "Studiya xodimlarining ish vaqti jadvalini",
+    "Film byudjeti va xarajatlarini",
+    "Faqat musiqa notalarini"
    ],
-   "e": "Onion skin."
+   "e": "X-sheet animator, kamera operatori va ovoz bo'limi o'rtasidagi asosiy hujjat."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Personaj dizayni (character design) nimani o'z ichiga oladi?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Storibord (storyboard) ishlab chiqarishning qaysi bosqichiga tegishli va nima uchun kerak?",
    "a": [
-    "Ko'rinish va xarakter",
-    "Faqat ovoz yozish",
-    "Faqat fon chizish",
-    "Hech narsa"
+    "Pre-prodakshn; kadrlar ketma-ketligini rasmlarda rejalash uchun",
+    "Post-prodakshn; tayyor kadrlarga rang tuzatish uchun",
+    "Prodakshn; personajlarni riglash uchun",
+    "Post-prodakshn; titrlarni joylashtirish uchun"
    ],
-   "e": "Character design."
+   "e": "Storibord ssenariyni vizual rejaga aylantiradi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Model list (character sheet) nima uchun kerak?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Animatika (animatic) nima?",
    "a": [
-    "Bir xil chizish uchun",
-    "Kerak emas",
-    "Faqat sotish",
-    "Faqat bezak"
+    "Storibordning ovoz bilan montajlangan videosi",
+    "Tayyor animatsiyaning yuqori sifatli yakuniy renderi va titrlari",
+    "Personaj dizayni uchun aylanma (turnaround) varaq",
+    "Kompyuter avtomatik yaratgan oraliq kadrlar"
    ],
-   "e": "Model sheet."
+   "e": "Animatika timing va hikoya ritmini erta bosqichda tekshirishga imkon beradi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Fon (background) rassomi nima qiladi?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Model-shit (model sheet) qanday vazifani bajaradi?",
    "a": [
-    "Fonlarni chizadi",
-    "Personajlarni ovozlashtiradi",
-    "Musiqa yozadi",
-    "Hech narsa"
+    "Personajni bir xil chizish uchun namuna beradi",
+    "Sahnadagi 3D modellar ro'yxatini saqlaydi",
+    "Kamera harakatlarining texnik xaritasi hisoblanadi",
+    "Ovoz aktyorlari bilan tuzilgan shartnoma"
    ],
-   "e": "Background."
+   "e": "Ko'p rassom ishlaganda personaj ko'rinishi model-shit orqali bir xil saqlanadi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Ovozlashtirish (dubbing) multiplikatsiyada qachon yoziladi?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "\"Cheklangan animatsiya\" (limited animation) qanday xususiyatga ega?",
    "a": [
-    "Ko'pincha animatsiyadan oldin",
-    "Har doim film tugab bo'lgandan keyin faqat",
-    "Hech qachon",
-    "Faqat afishada"
+    "Kadrlar kam, sikl va qimirlamas qismlar ko'p",
+    "Faqat 60 fps'da to'liq chizilgan har bir kadrdan iborat",
+    "Faqat kompyuterda 3D usulda yaratiladi",
+    "Faqat qo'g'irchoqlar bilan suratga olinadi"
    ],
-   "e": "Voice."
+   "e": "Teleseriallar uchun arzon va tez usul sifatida UPA va Hanna-Barbera rivojlantirgan."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Animatsiyada \"pozadan pozaga\" (pose to pose) usuli nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Vektor 2D animatsiyaning rastr animatsiyadan asosiy afzalligi nima?",
    "a": [
-    "Avval asosiy pozalar",
-    "Kadrlar birin-ketin boshidan oxirigacha chiziladi",
-    "Hech narsa",
-    "Faqat rang"
+    "Kattalashtirilganda sifat yo'qolmaydi va fayl hajmi kichik",
+    "Har doim ko'proq ranglar va fotorealistik teksturani qo'llaydi",
+    "Rastr tasvirni avtomatik ravishda 3D modelga aylantiradi",
+    "Chiziqlar faqat qo'lda chizilgani uchun tabiiyroq"
    ],
-   "e": "Pose to pose."
+   "e": "Vektor shakllar matematik formula bilan ifodalanadi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "\"To'g'ri oldinga\" (straight ahead) usuli nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Blenderda 2D chizma animatsiyasini 3D muhitda yaratish uchun qaysi vosita mavjud?",
    "a": [
-    "Ketma-ket chizish",
-    "Avval asosiy pozalar chiziladi",
-    "Hech narsa",
-    "Faqat 3D"
+    "Grease Pencil",
+    "Geometry Nodes",
+    "Video Sequencer",
+    "Compositor"
    ],
-   "e": "Straight ahead."
+   "e": "Grease Pencil chizgilarni 3D fazoda obyekt sifatida chizish va animatsiya qilish imkonini beradi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Animatsiyada timing (vaqtlash) nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Professional 2D animatsiya studiyalarida keng qo'llaniladigan dastur qaysi?",
    "a": [
-    "Davomiylikni belgilash",
-    "Rang tanlash",
-    "Fayl nomlash",
-    "Hech narsa"
+    "Toon Boom Harmony",
+    "AutoCAD",
+    "SolidWorks",
+    "Substance Designer"
    ],
-   "e": "Timing."
+   "e": "Toon Boom Harmony teleseriallar va filmlarda keng ishlatiladi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Animatsiyada \"arc\" (yoy) tamoyili nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "2D personajlarni suyaklar (bone) bilan riglash imkonini beruvchi dastur qaysi?",
    "a": [
-    "Yoy bo'ylab harakat",
-    "Barcha harakatlar faqat to'g'ri chiziqda",
-    "Hech narsa",
-    "Rang tamoyili"
+    "Moho",
+    "Audacity",
+    "Lightroom",
+    "Unity Hub"
    ],
-   "e": "Arcs."
+   "e": "Moho (sobiq Anime Studio) 2D suyak riglash bilan tanilgan."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "\"Staging\" (sahnalashtirish) tamoyili nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Yaponiyada 1963-yilda chiqib, TV-anime sanoati shakllanishiga katta ta'sir ko'rsatgan \"Astro Boy\" seriali muallifi kim?",
    "a": [
-    "Aniq ko'rsatish",
-    "Sahnani tartibsiz to'ldirish",
-    "Hech narsa",
-    "Faqat ovoz"
+    "Osamu Tedzuka",
+    "Hayao Miyadzaki",
+    "Isao Takaxata",
+    "Katsuhiro Otomo"
    ],
-   "e": "Staging."
+   "e": "Osamu Tedzuka \"manga xudosi\" deb ataladi; \"Tetsuwan Atom\" seriali 1963-yilda chiqqan."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "\"Exaggeration\" (bo'rttirish) tamoyili nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Motion graphics (harakatli grafika) bilan shug'ullanishda keng qo'llanadigan dastur qaysi?",
    "a": [
-    "Kuchaytirib ko'rsatish",
-    "Harakatni minimal qilish",
-    "Hech narsa",
-    "Rangni o'chirish"
+    "Adobe After Effects",
+    "Adobe Lightroom",
+    "Microsoft Access",
+    "Autodesk Revit"
    ],
-   "e": "Exaggeration."
+   "e": "After Effects matn, logotip va infografikani animatsiya qilishda standart vosita."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "\"Secondary action\" tamoyili nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Ishlab chiqarish quvurida (pipeline) to'g'ri ketma-ketlik qaysi?",
    "a": [
-    "Boyituvchi harakat",
-    "Asosiy harakatni almashtiruvchi harakat",
-    "Hech narsa",
-    "Kamera harakati"
+    "Ssenariy - storibord - animatika - animatsiya - kompozitsiya",
+    "Storibord - kompozitsiya - ssenariy - animatsiya - animatika",
+    "Animatsiya - ssenariy - render - storibord - montaj",
+    "Render - animatika - ssenariy - modellashtirish - storibord"
    ],
-   "e": "Secondary."
+   "e": "Pre-prodakshn (ssenariy, storibord, animatika), prodakshn va post-prodakshn ketma-ket boradi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "\"Solid drawing\" tamoyili nima?",
+   "b": "Multiplikatsiya tarixi va 2D animatsiya",
+   "q": "Qum animatsiyasi qanday texnologiya asosida yaratiladi?",
    "a": [
-    "Hajmni chizish",
-    "Faqat tekis chiziqlar",
-    "Hech narsa",
-    "Rang"
+    "Yoritilgan shishada qum tasvir har kadrda o'zgartiriladi",
+    "Qumdan haykallar yasalib, ular 3D skanerlanadi",
+    "Fon sifatida cho'l fotosuratlari ishlatiladi",
+    "Kompyuterda qum zarrachalari simulyatsiya qilinadi"
    ],
-   "e": "Solid drawing."
+   "e": "Rassom qumni barmoq bilan surib, kadrlar orasida tasvirni o'zgartiradi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "\"Appeal\" (jozibadorlik) tamoyili nima?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "\"Uchdan bir qoidasi\" (rule of thirds) nimani tavsiya qiladi?",
    "a": [
-    "Yoqimli bo'lishi",
-    "Personajning qo'rqinchli bo'lishi shart",
-    "Hech narsa",
-    "Faqat rang"
+    "Obyektni 3x3 to'r chiziqlari kesishmasiga qo'yishni",
+    "Kadrning uchdan bir qismini doim bo'sh, osmon yoki fon uchun qoldirishni",
+    "Har bir sahnani uchta kamera bilan olishni",
+    "Sahnani uch soniyadan oshirmaslikni"
    ],
-   "e": "Appeal."
+   "e": "Kesishma nuqtalariga qo'yilgan obyekt kompozitsiyani jonli qiladi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "\"Slow in and slow out\" tamoyili nima?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Montajda \"180 graduslik qoida\" buzilsa, tomoshabinda qanday muammo yuzaga keladi?",
    "a": [
-    "Boshi va oxirida sekinlashuv",
-    "Doimiy bir xil tezlik",
-    "Hech narsa",
-    "Faqat tez harakat"
+    "Personajlar yo'nalishi almashib, makonda adashish",
+    "Kadrlar orasidagi vaqt uzilishi sezilib qoladi",
+    "Ovoz va tasvir sinxronligi buziladi",
+    "Kadr tezligi ikki baravar oshadi"
    ],
-   "e": "Slow in/out."
+   "e": "Kamera ikki personaj orasidagi xayoliy chiziqni kesib o'tsa, ular joy almashgandek ko'rinadi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Multfilm ssenariysi nimadan boshlanadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Fokus masofasi katta (telefoto, masalan 135 mm) ob'ektiv kadrga qanday ta'sir qiladi?",
    "a": [
-    "G'oya va syujetdan",
-    "Darhol render qilishdan",
-    "Faqat musiqadan",
-    "Hech narsadan"
+    "Ko'rish burchagi tor bo'ladi va perspektiva siqiladi",
+    "Ko'rish burchagi keng bo'lib, perspektiva bo'rtiriladi",
+    "Kadr qora-oq bo'lib qoladi",
+    "Maydon chuqurligi doimo cheksiz bo'ladi"
    ],
-   "e": "Ssenariy."
+   "e": "Telefotoda fon obyektga yaqinlashgandek, keng burchakda esa uzoqlashgandek ko'rinadi."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Pre-production bosqichiga nima kiradi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Blender kamerasining standart sensor eni 36 mm va fokus masofasi 50 mm bo'lsa, gorizontal ko'rish burchagi taxminan qancha?",
    "a": [
-    "Ssenariy va storyboard",
-    "Yakuniy render va montaj",
-    "Kinoteatrda namoyish",
-    "Hech narsa"
+    "40 gradus",
+    "60 gradus",
+    "90 gradus",
+    "25 gradus"
    ],
-   "e": "Pre-production."
+   "e": "FOV = 2 x arctg(36 / (2 x 50)) ~ 39,6 gradus."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Post-production bosqichiga nima kiradi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Kamerada diafragma raqami (f-stop) f/1.8 dan f/16 ga o'zgartirilsa, maydon chuqurligi (DoF) qanday o'zgaradi?",
    "a": [
-    "Montaj va ovoz",
-    "Ssenariy yozish",
-    "Personaj dizayni",
-    "Hech narsa"
+    "Chuqurlik ortadi, fon tiniqroq bo'ladi",
+    "Chuqurlik kamayadi, fon xiralashadi",
+    "O'zgarmaydi, faqat ruxsat o'zgaradi",
+    "Fokus nuqtasi avtomatik kameraga yaqinlashadi"
    ],
-   "e": "Post-production."
+   "e": "f-raqam katta - teshik kichik - keskinlik zonasi keng."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Video montaj dasturiga misol qaysi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "\"Dolly zoom\" (Vertigo effekti) qanday hosil qilinadi?",
    "a": [
-    "Adobe Premiere, DaVinci Resolve",
-    "Excel",
-    "Word",
-    "Paint"
+    "Kamera yaqinlashadi, fokus masofasi esa kamayadi",
+    "Kamera bir joyda turib faqat fokus masofasini o'zgartiradi",
+    "Kamera obyekt atrofida 360 gradus aylanadi",
+    "Kamera vertikal ravishda yuqoriga ko'tariladi"
    ],
-   "e": "Montaj."
+   "e": "Obyekt o'lchami saqlanib, fon perspektivasi keskin o'zgaradi (Hitchcock, \"Vertigo\")."
   },
   {
-   "b": "Multiplikatsiya tarixi va 2D asoslari",
-   "q": "Maxsus effektlar (VFX) dasturiga misol qaysi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Kamera joyida turib gorizontal buriladigan harakat qanday ataladi?",
    "a": [
-    "Adobe After Effects, Nuke",
-    "Bloknot",
-    "Kalkulyator",
-    "Excel"
+    "Panorama (pan)",
+    "Tilt",
+    "Dolly",
+    "Truck"
    ],
-   "e": "VFX."
+   "e": "Pan - gorizontal burilish, tilt - vertikal burilish, dolly - oldinga-orqaga siljish."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Stol modelini yaratish uchun eng oddiy usul qaysi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Personajni pastdan yuqoriga qarab (past rakurs) olish tomoshabinda qanday taassurot uyg'otadi?",
    "a": [
-    "Kubdan masshtablab",
-    "Har bir uchni alohida bo'sh joyda qo'lda yaratib",
-    "Sferadan sculpt qilib",
-    "Hech qanday"
+    "Personaj kuchli, qudratli ko'rinadi",
+    "Personaj kichik va himoyasiz ko'rinadi",
+    "Personaj uzoqda turgandek ko'rinadi",
+    "Personaj uzoqlashayotgandek ko'rinadi"
    ],
-   "e": "Box modeling."
+   "e": "Past rakurs ustunlikni, yuqori rakurs esa zaiflikni ta'kidlaydi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Stakan modeli uchun qaysi usul qulay?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Gorizont chizig'i ataylab qiya qilingan \"Dutch angle\" kadri nimani ifodalaydi?",
    "a": [
-    "Profilni aylantirish",
-    "Kubni ko'p marta bo'lish",
-    "Faqat sculpt",
-    "Hech qanday"
+    "Beqarorlik, xavotir yoki taranglikni",
+    "Osoyishtalik va muvozanatni",
+    "Sahnaning boshlanishini",
+    "Personajning ichki monologini"
    ],
-   "e": "Lathe."
+   "e": "Qiyshiq kadr tomoshabinda noqulaylik hissini yaratadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Simmetrik yuz modelini yaratishda qaysi modifikator foydali?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Sahna boshida joy va vaziyatni tanishtiruvchi keng kadr qanday ataladi?",
    "a": [
-    "Mirror",
-    "Array",
-    "Boolean",
-    "Hech qaysi"
+    "Establishing shot (umumiy tanishtiruvchi kadr)",
+    "Close-up (yirik plan)",
+    "Insert shot (detal kadr)",
+    "Reaction shot (munosabat kadri)"
    ],
-   "e": "Mirror."
+   "e": "Establishing shot tomoshabinga voqea qayerda bo'layotganini ko'rsatadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Zinapoya modelini tez yaratish uchun qaysi modifikator qulay?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Personaj kadrda o'ng tomonga qarab tursa, kompozitsiyada qayerda ko'proq bo'sh joy qoldiriladi?",
    "a": [
-    "Array",
-    "Mirror",
-    "Subdivision",
-    "Bevel"
+    "O'ng tomonda (nigoh yo'nalishida)",
+    "Chap tomonda (orqa tomonida)",
+    "Faqat tepada",
+    "Bo'sh joy qoldirilmaydi, personaj markazda bo'ladi"
    ],
-   "e": "Array."
+   "e": "\"Lead room\" nigoh yoki harakat yo'nalishida bo'sh joy qoldirishni talab qiladi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Teshikli devor yaratish uchun qaysi amal ishlatiladi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Ikki kadr o'rtasida tasvir asta-sekin biridan ikkinchisiga aralashib o'tishi qanday ataladi?",
    "a": [
-    "Boolean (ayirish)",
-    "Mirror",
-    "Array",
-    "Bevel"
+    "Dissolve (qorishma o'tish)",
+    "Jump cut",
+    "Match cut",
+    "Smash cut"
    ],
-   "e": "Boolean."
+   "e": "Dissolve vaqt o'tishi yoki fikr bog'lanishini ifodalaydi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Model juda burchakli ko'rinsa nima qilinadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Montajda ovoz keyingi kadrdan oldinroq boshlanadigan o'tish qanday ataladi?",
    "a": [
-    "Subdivision qo'llash",
-    "Poligonlar kamaytiriladi",
-    "Model o'chiriladi",
-    "Hech narsa"
+    "J-cut",
+    "L-cut",
+    "Jump cut",
+    "Fade out"
    ],
-   "e": "Smooth."
+   "e": "J-cut'da ovoz tasvirdan oldin keladi; L-cut'da esa oldingi kadr ovozi davom etadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Render juda shovqinli chiqsa nima qilinadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Blenderda tayyor kadrlar va ovozni montaj qilish uchun qaysi muharrir ishlatiladi?",
    "a": [
-    "Samples oshirish",
-    "Kamera o'chiriladi",
-    "Yorug'lik olib tashlanadi",
-    "Hech narsa"
+    "Video Sequencer",
+    "Shader Editor",
+    "Graph Editor",
+    "UV Editor"
    ],
-   "e": "Noise."
+   "e": "Video Sequencer (VSE) kesish, o'tishlar va ovoz bilan ishlash imkonini beradi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Render juda qorong'i chiqsa nima qilinadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "24 fps'da 180 graduslik \"shutter angle\" qanday ekspozitsiya vaqtiga mos keladi?",
    "a": [
-    "Yorug'likni oshirish",
-    "Barcha yorug'likni o'chirish",
-    "Kamerani o'chirish",
-    "Hech narsa"
+    "1/48 soniya",
+    "1/24 soniya",
+    "1/96 soniya",
+    "1/180 soniya"
    ],
-   "e": "Exposure."
+   "e": "180 gradus kadr vaqtining yarmi: (1/24) / 2 = 1/48 s."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Tekstura modelda cho'zilib ko'rinsa nima qilinadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Blenderda motion blur \"Shutter\" qiymati 0,5 qilib qo'yilsa, bu nimani bildiradi?",
    "a": [
-    "UV ni qayta qilish",
-    "Modelni o'chirish",
-    "Kamerani surish",
-    "Hech narsa"
+    "Ekspozitsiya kadr vaqtining yarmi (180 gradus)",
+    "Har ikkinchi kadr render qilinmaydi",
+    "Harakat ikki baravar sekinlashtiriladi",
+    "Faqat tasvirning yarmi xiralashtiriladi"
    ],
-   "e": "UV."
+   "e": "Shutter 0,5 kino uchun an'anaviy tabiiy harakat xiraligini beradi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Animatsiya juda \"robotga o'xshash\" bo'lsa nima qilinadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Kinoteatrlarda keng qo'llaniladigan \"skop\" format tomonlar nisbati taxminan qancha?",
    "a": [
-    "Easing qo'shish",
-    "Kalit kadrlarni ko'paytirib bir xil tezlik saqlanadi",
-    "Hech narsa",
-    "Rang o'zgartiriladi"
+    "2,39:1",
+    "4:3",
+    "1:1",
+    "9:16"
    ],
-   "e": "Easing."
+   "e": "Anamorf kino formati 2,35-2,39:1 nisbatga ega."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Personaj qo'lini harakatlantirganda mesh noto'g'ri cho'zilsa nima tekshiriladi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "PAL standartida (Yevropa va O'zbekistonda televideniye) kadr tezligi qancha?",
    "a": [
-    "Weight painting",
-    "Material rangi",
-    "Kamera",
-    "Hech narsa"
+    "25 fps",
+    "24 fps",
+    "30 fps",
+    "60 fps"
    ],
-   "e": "Weights."
+   "e": "PAL tizimi 25 kadr/s (50 maydon), NTSC esa ~29,97 kadr/s."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Sahna juda sekin ishlasa nima qilinadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Ijtimoiy tarmoqlar uchun vertikal video (Reels, Shorts) qaysi tomonlar nisbatida tayyorlanadi?",
    "a": [
-    "Poligonlarni kamaytirish",
-    "Yana ko'proq obyekt qo'shish",
-    "Hech narsa",
-    "Kompyuterni o'chirish"
+    "9:16",
+    "16:9",
+    "4:3",
+    "21:9"
    ],
-   "e": "Performance."
+   "e": "Telefon ekrani tik holatda 9:16 nisbatga mos keladi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Modelni o'yin dvigateliga eksport qilishda qaysi format qulay?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "\"Over-the-shoulder\" (yelka ortidan) kadri qayerda ko'p ishlatiladi?",
    "a": [
-    "FBX yoki glTF",
-    "DOCX",
-    "MP3",
-    "TXT"
+    "Ikki personaj suhbatida",
+    "Sahnani tanishtiruvchi umumiy planda",
+    "Titrlar ko'rsatilishida",
+    "Tabiat manzarasini olishda"
    ],
-   "e": "Export."
+   "e": "Bir personaj yelkasi ortidan ikkinchisi ko'rsatilib, makon bog'liqligi saqlanadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Model normalari teskari bo'lsa qanday muammo chiqadi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Ko'rish nuqtasi (POV) kadri nimani ko'rsatadi?",
    "a": [
-    "Sirtlar qorong'i bo'ladi",
-    "Model tezroq render bo'ladi",
-    "Hech narsa",
-    "Model rangli bo'ladi"
+    "Personaj ko'zi bilan ko'rayotgan manzarani",
+    "Sahnani tepadan, xarita kabi",
+    "Personajning yuzini yirik planda",
+    "Ikki personajni yonma-yon profilda"
    ],
-   "e": "Flipped normals."
+   "e": "POV tomoshabinni personaj o'rniga qo'yadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Normalarni to'g'rilash Blenderda qanday bajariladi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Yetaklovchi chiziqlar (leading lines) kompozitsiyada qanday vazifani bajaradi?",
    "a": [
-    "Recalculate Outside",
-    "Ctrl+Z",
-    "F12",
-    "Tab"
+    "Tomoshabin nigohini asosiy obyektga yo'naltiradi",
+    "Kadrni teng to'rt qismga bo'ladi",
+    "Ranglarni bir-biridan ajratadi",
+    "Harakat xiraligini kamaytiradi"
    ],
-   "e": "Shift+N."
+   "e": "Yo'l, devor, panjara chiziqlari ko'zni markaziy obyekt tomon olib boradi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Masshtab qo'llanmasa (Apply Scale) qanday muammo bo'lishi mumkin?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Kamera relsda yon tomonga siljib, obyekt bilan parallel harakatlanishi qanday ataladi?",
    "a": [
-    "Modifikatorlar buziladi",
-    "Hech qanday muammo",
-    "Model tezlashadi",
-    "Rang o'zgaradi"
+    "Truck (yonlama siljish)",
+    "Tilt",
+    "Zoom",
+    "Pan"
    ],
-   "e": "Apply scale."
+   "e": "Truck kameraning gorizontal yonlama ko'chishi; pan esa joyida burilishdir."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Ortiqcha uchlarni birlashtirish (Merge by Distance) nima uchun kerak?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Kamera ob'ektivining fokus masofasi o'zgartirilib, kameraning o'zi siljimasa bu qanday ataladi?",
    "a": [
-    "Takroriy uchlarni olish",
-    "Modelga yangi uchlar qo'shish",
-    "Rang berish",
-    "Hech narsa"
+    "Zoom",
+    "Dolly",
+    "Crane",
+    "Truck"
    ],
-   "e": "Merge."
+   "e": "Zoom optik kattalashtirish, perspektivani o'zgartirmaydi; dolly esa kamerani suradi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Animatsiyani video sifatida chiqarishda nimani sozlash kerak?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Personajni yirik planda (close-up) olishning asosiy maqsadi nima?",
    "a": [
-    "FPS va kodek",
-    "Faqat fayl nomi",
-    "Hech narsa",
-    "Faqat kamera rangi"
+    "Yuz ifodasi va hissiyotni ta'kidlash",
+    "Sahna makonini to'liq ko'rsatish",
+    "Ikki personaj orasidagi masofani ko'rsatish",
+    "Render vaqtini qisqartirish"
    ],
-   "e": "Output."
+   "e": "Yirik plan tomoshabinni personaj kechinmalariga yaqinlashtiradi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Render qilingan kadrlarni videoga yig'ish qayerda bajariladi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Blenderda kamerani obyektga doim qaratib turish uchun kameraga qanday constraint qo'yiladi?",
    "a": [
-    "Video muharrirda",
-    "Matn muharririda",
-    "Kalkulyatorda",
-    "Hech qayerda"
+    "Track To (yoki Damped Track)",
+    "Copy Scale",
+    "Limit Rotation",
+    "Shrinkwrap"
    ],
-   "e": "VSE."
+   "e": "Track To kamerani nishon obyektga avtomatik yo'naltiradi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Loyihani tartibli saqlash uchun nima tavsiya etiladi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Kamerani egri chiziq bo'ylab silliq harakatlantirish uchun qaysi constraint ishlatiladi?",
    "a": [
-    "Papkalarda tartiblash",
-    "Barcha fayllarni ish stolida aralash saqlash",
-    "Hech narsa",
-    "Faqat bitta fayl"
+    "Follow Path",
+    "Child Of",
+    "Copy Location",
+    "Transform Cache"
    ],
-   "e": "Organizatsiya."
+   "e": "Follow Path obyekt yoki kamerani Bezier egrisi bo'ylab yurgizadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Teksturalarni .blend fayliga qadoqlash (Pack Resources) nima beradi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Montajda \"match cut\" qanday o'tish?",
    "a": [
-    "Teksturasiz qolmaydi",
-    "Fayl hajmini kamaytiradi doimo",
-    "Hech narsa",
-    "Teksturalarni o'chiradi"
+    "Ikki kadr shakl yoki harakat o'xshashligi orqali bog'lanadi",
+    "Kadrlar tasodifiy tartibda almashtiriladi",
+    "Bir kadr ichida vaqt sakrab o'tadi",
+    "Ekran asta-sekin qorong'ilashadi"
    ],
-   "e": "Pack."
+   "e": "Match cut vizual uyg'unlik orqali ikki sahnani mantiqan bog'laydi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "3D modelni veb-saytga joylash uchun qaysi texnologiya ishlatiladi?",
+   "b": "Kamera, kompozitsiya va montaj",
+   "q": "Kadrda personaj boshi ustida qoldiriladigan bo'sh joy qanday ataladi va u haddan ortiq katta bo'lsa nima bo'ladi?",
    "a": [
-    "WebGL",
-    "MS-DOS",
-    "Excel",
-    "Bloknot"
+    "Headroom; personaj kadr pastiga \"cho'kib\" qolgandek ko'rinadi",
+    "Lead room; personaj nigohi kadrdan chiqib ketadi",
+    "Safe area; titrlar ekrandan chiqib ketadi",
+    "Letterbox; tasvir tepasi va pasti qora bo'ladi"
    ],
-   "e": "WebGL."
+   "e": "Bosh ustidagi bo'shliq me'yorida bo'lishi kompozitsiya muvozanatini saqlaydi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Three.js nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "3D printer uchun eng keng tarqalgan, sirtni faqat uchburchaklar bilan ifodalovchi format qaysi?",
    "a": [
-    "Brauzer 3D kutubxonasi",
-    "Ma'lumotlar bazasi",
-    "OT",
-    "Antivirus"
+    "STL",
+    "FBX",
+    "ABC (Alembic)",
+    "BLEND"
    ],
-   "e": "Three.js."
+   "e": "STL faqat geometriyani (uchburchaklarni) saqlaydi, rang va UV'siz."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Modelni sotish yoki ulashish uchun platformaga misol qaysi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "3D bosma uchun model \"watertight\" (suv o'tkazmaydigan) bo'lishi nimani anglatadi?",
    "a": [
-    "Sketchfab, TurboSquid",
-    "Telegram faqat",
-    "Excel",
-    "Bloknot"
+    "Model yopiq, teshiksiz va manifold bo'lishi kerak",
+    "Model suvga chidamli plastikdan bosilishi kerak",
+    "Modelda faqat to'rtburchak yuzlar bo'lishi kerak",
+    "Modelning ichi to'liq bo'sh bo'lishi taqiqlanadi"
    ],
-   "e": "Marketplace."
+   "e": "Slayser ichki va tashqi hajmni aniqlay olishi uchun sirt yopiq bo'lishi shart."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Boshqa muallif modelidan foydalanishda nima tekshiriladi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Slayser (masalan, Cura, PrusaSlicer) dasturi nima ishlab chiqaradi?",
    "a": [
-    "Litsenziya shartlari",
-    "Hech narsa",
-    "Faqat rangi",
-    "Faqat hajmi"
+    "Printer bajaradigan G-code buyruqlarini",
+    "Modelning UV razvyortkasini",
+    "Modelning normal map'ini",
+    "STL faylining rangli nusxasini"
    ],
-   "e": "License."
+   "e": "Slayser modelni qatlamlarga bo'lib, nozzle harakatlari uchun G-code yaratadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Creative Commons litsenziyasi nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "FDM printerda gorizontga nisbatan taxminan qanday burchakdan katta osilib turgan qismlar odatda tayanch (support) talab qiladi?",
    "a": [
-    "Ochiq litsenziyalar",
-    "Faqat pullik litsenziya",
-    "Hech narsa",
-    "Virus"
+    "45 gradusdan",
+    "5 gradusdan",
+    "80 gradusdan",
+    "90 gradus bo'lsa ham kerak emas"
    ],
-   "e": "CC."
+   "e": "45 gradusgacha qatlamlar bir-birini ushlaydi, undan ko'p osilsa, tayanch kerak."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Modelni o'quv maqsadida baholashda nimaga qaraladi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "0,4 mm nozzli FDM printerda model devori qalinligi 0,2 mm qilib loyihalansa nima bo'ladi?",
    "a": [
-    "Topologiya va render",
-    "Faqat fayl nomiga",
-    "Hech narsaga",
-    "Faqat hajmga"
+    "Devor bosilmay qolishi yoki juda mo'rt chiqishi mumkin",
+    "Devor ikki baravar mustahkam bo'ladi",
+    "Printer avtomatik ravishda nozzlni almashtiradi",
+    "Bosish tezligi ikki marta oshadi"
    ],
-   "e": "Baholash."
+   "e": "Devor nozzl diametridan yupqa bo'lsa, slayser uni o'tkazib yuborishi mumkin."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Jamoaviy 3D loyihada vazifalar qanday taqsimlanadi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "FDM bosmada qatlam balandligi 0,3 mm dan 0,1 mm ga kamaytirilsa nima o'zgaradi?",
    "a": [
-    "Bosqichlar bo'yicha",
-    "Hamma bitta vazifani bir vaqtda qiladi",
-    "Taqsimlanmaydi",
-    "Faqat bitta odam ishlaydi"
+    "Sirt silliqroq bo'ladi, bosish vaqti taxminan 3 baravar oshadi",
+    "Sirt dag'alroq bo'ladi, vaqt qisqaradi",
+    "Faqat infill zichligi avtomatik oshadi",
+    "Bosma sifati o'zgarmaydi, faqat filament ko'proq sarflanadi"
    ],
-   "e": "Pipeline."
+   "e": "Qatlamlar soni 3 baravar ko'payadi, shuning uchun vaqt ham deyarli shuncha oshadi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "Production pipeline nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Infill (ichki to'ldirish) foizini 100 dan 20 ga tushirishning asosiy natijasi nima?",
    "a": [
-    "Bosqichlar zanjiri",
-    "Suv quvuri",
-    "Fayl turi",
-    "Hech narsa"
+    "Material va vaqt tejaladi, lekin mustahkamlik pasayadi",
+    "Model tashqi ko'rinishi butunlay o'zgaradi",
+    "Model suvda cho'kmaydigan bo'lib qoladi",
+    "Bosma aniqligi 5 baravar ortadi"
    ],
-   "e": "Pipeline."
+   "e": "Infill ichki tuzilmani belgilaydi; tashqi devorlar o'zgarmaydi."
   },
   {
-   "b": "Amaliy topshiriqlar va vaziyatlar",
-   "q": "3D modellashtirish o'qituvchisi darsda nimaga e'tibor qaratadi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Fotopolimer smola nur ta'sirida qotishiga asoslangan 3D bosma texnologiyasi qaysi?",
    "a": [
-    "Amaliy mashq",
-    "Faqat nazariy ma'ruza, amaliyotsiz",
-    "Hech narsaga",
-    "Faqat test"
+    "SLA (stereolitografiya)",
+    "FDM (eritib qatlamlash)",
+    "SLS (kukunni lazer bilan pishirish)",
+    "CNC frezerlash"
    ],
-   "e": "Metodika."
+   "e": "SLA yuqori aniqlik beradi, zargarlik va stomatologiyada keng ishlatiladi."
   },
   {
-   "b": "Takrorlash",
-   "q": "3D grafikaning 2D grafikadan asosiy farqi nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Ko'p rangli va ko'p materialli 3D bosma uchun STL'ga zamonaviy muqobil sifatida ishlab chiqilgan format qaysi?",
    "a": [
-    "Chuqurlik mavjud",
-    "Faqat rang soni ko'p, chuqurlik yo'q",
-    "Farqi yo'q",
-    "Faqat piksel o'lchami katta"
+    "3MF",
+    "PLY",
+    "DXF",
+    "SVG"
    ],
-   "e": "3D vs 2D."
+   "e": "3MF rang, material va birlik ma'lumotlarini ham saqlaydi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Vokseli nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Modelni Blenderdan 3D bosmaga tayyorlashda o'lcham xatosining oldini olish uchun nima qilinadi?",
    "a": [
-    "Hajmiy piksel",
-    "Ekran pikseli, ya'ni ikki o'lchovli nuqta",
-    "Poligon",
-    "Kamera"
+    "Sahna birliklari mm ga moslanadi va masshtab qo'llanadi (Apply Scale)",
+    "Model Subdivision bilan maksimal silliqlanadi",
+    "Barcha materiallar olib tashlanadi va normal map qo'shiladi",
+    "Model FBX formatida 0,01 masshtab bilan saqlanadi"
    ],
-   "e": "Voxel."
+   "e": "STL birliksiz saqlanadi, shuning uchun slayser raqamlarni to'g'ri talqin qilishi kerak."
   },
   {
-   "b": "Takrorlash",
-   "q": "Edge loop nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Virtual reallik (VR) va to'ldirilgan reallik (AR) farqi nimada?",
    "a": [
-    "Yopiq qirralar halqasi",
-    "Bitta alohida uch",
-    "Kamera harakati",
-    "Hech narsa"
+    "VR sun'iy muhitga olib kiradi, AR realga obyekt qo'shadi",
+    "AR to'liq sun'iy muhit yaratadi, VR esa telefon kamerasida ishlaydi",
+    "VR faqat 2D, AR faqat 3D tasvir ko'rsatadi",
+    "Ular bir xil, faqat ishlab chiqaruvchi nomi bilan farq qiladi"
    ],
-   "e": "Edge loop."
+   "e": "AR kamera tasviriga virtual obyektlar qo'shadi; VR foydalanuvchini to'liq o'rab oladi."
   },
   {
-   "b": "Takrorlash",
-   "q": "N-gon nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "VR'da 6DoF (olti erkinlik darajasi) nimani anglatadi?",
    "a": [
-    "Ko'p tomonli poligon",
-    "Uchburchak poligon faqat",
-    "Kvadrat faqat",
-    "Hech narsa"
+    "Uch o'qda aylanish va uch o'qda siljish kuzatiladi",
+    "Faqat boshning uch o'q atrofida aylanishi kuzatiladi, siljish hisobga olinmaydi",
+    "Oltita kamera bir vaqtda tasvirga oladi",
+    "Ekran 6K ruxsatga ega"
    ],
-   "e": "N-gon."
+   "e": "3DoF faqat burilishni, 6DoF esa makonda harakatni ham kuzatadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Nima uchun animatsiya qilinadigan modellarda to'rtburchak poligonlar afzal?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "VR ilovalarida ko'ngil aynishi (motion sickness) ni kamaytirish uchun nima muhim?",
    "a": [
-    "Silliq egiladi",
-    "To'rtburchaklar render qilinmaydi",
-    "Afzalligi yo'q",
-    "Faqat rang uchun"
+    "Yuqori va barqaror kadr tezligi (taxminan 90 fps) va kam kechikish",
+    "Iloji boricha past kadr tezligi (taxminan 15 fps)",
+    "Kamerani foydalanuvchi irodasidan tashqari tez harakatlantirish",
+    "Tasvirni faqat bitta ko'zga ko'rsatish"
    ],
-   "e": "Quads."
+   "e": "Kadr tezligi tushib ketsa yoki kechikish katta bo'lsa, vestibulyar nomuvofiqlik kuchayadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Pole (qutb) topologiyada nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Stereoskopik tasvirda chuqurlik hissi qanday hosil qilinadi?",
    "a": [
-    "Ko'p qirrali uch",
-    "Kamera turi",
-    "Yorug'lik",
-    "Hech narsa"
+    "Har bir ko'zga biroz farqli burchakdan olingan tasvir beriladi",
+    "Tasvir yorqinligi ikki baravar oshiriladi",
+    "Tasvir tez-tez qora kadr bilan almashtiriladi",
+    "Har bir ko'zga turli rangdagi bir xil tasvir beriladi"
    ],
-   "e": "Pole."
+   "e": "Ikki tasvir orasidagi paralaks miyada hajm tuyg'usini yaratadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Hard surface modellashtirish nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Mobil AR ilovalari yaratish uchun Apple va Google taqdim etgan platformalar qaysi?",
    "a": [
-    "Texnik obyektlar",
-    "Faqat tirik organik shakllar",
-    "Hech narsa",
-    "Faqat matn"
+    "ARKit va ARCore",
+    "DirectX va Vulkan",
+    "OpenCV va TensorFlow",
+    "Unity va Godot"
    ],
-   "e": "Hard surface."
+   "e": "ARKit (iOS) va ARCore (Android) yuzalarni aniqlash va kuzatish imkonini beradi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Organik modellashtirish nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Marker asosidagi AR qanday ishlaydi?",
    "a": [
-    "Tabiiy shakllar",
-    "Faqat mashina va binolar",
-    "Hech narsa",
-    "Faqat matn"
+    "Kamera markerni tanib, obyektni unga bog'laydi",
+    "Faqat GPS koordinatalari asosida obyekt ekranda ko'rsatiladi",
+    "Foydalanuvchi ko'zining harakati bo'yicha obyekt chiziladi",
+    "Faqat to'liq qorong'i xonada ishlaydi"
    ],
-   "e": "Organic."
+   "e": "QR-ga o'xshash markerlar kuzatish uchun tayanch nuqta beradi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Kitbashing nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Eng mashhur o'yin dvigatellari juftligini ko'rsating.",
    "a": [
-    "Tayyor detallardan yig'ish",
-    "Modelni o'chirish",
-    "Rang berish",
-    "Hech narsa"
+    "Unity va Unreal Engine",
+    "Maya va 3ds Max",
+    "Photoshop va Krita",
+    "Cycles va Eevee"
    ],
-   "e": "Kitbash."
+   "e": "Maya, 3ds Max - modellashtirish dasturlari; Cycles, Eevee - render dvigatellari."
   },
   {
-   "b": "Takrorlash",
-   "q": "Matcap nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "O'yinlarda LOD (Level of Detail) texnologiyasining maqsadi nima?",
    "a": [
-    "Material ko'rsatish usuli",
-    "Kamera turi",
-    "Fayl formati",
-    "Hech narsa"
+    "Uzoqdagi obyektlarni kamroq poligonli versiyalar bilan almashtirish",
+    "Kameraga yaqin obyektlarni avtomatik ravishda o'chirib qo'yish",
+    "Teksturalarni yuqoriroq ruxsatga ko'tarish",
+    "Barcha obyektlarni bir xil poligonda ushlash"
    ],
-   "e": "Matcap."
+   "e": "LOD ko'rinish sifatini saqlab, GPU yuklamasini kamaytiradi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Viewport shading turlari qaysilar?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "O'yin dvigatellarida \"draw call\" sonini kamaytirish uchun qaysi usul samarali?",
    "a": [
-    "To'rt rejim",
-    "Faqat bitta tur",
-    "Faqat rangli",
-    "Hech qanday"
+    "Teksturalarni atlasga yig'ib, bitta material ishlatish",
+    "Har bir obyektga alohida material va tekstura berish",
+    "Barcha obyektlarni alohida yorug'lik manbai bilan yoritish",
+    "Soyalarni har bir kadrda qayta pishirish"
    ],
-   "e": "Shading."
+   "e": "Draw call GPU'ga yuboriladigan chizish buyrug'i; umumiy material ularni kamaytiradi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Material Preview rejimi nima beradi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Statik sahnada yorug'likni oldindan teksturaga pishirish (lightmap baking) nima beradi?",
    "a": [
-    "Tez oldindan ko'rish",
-    "Yakuniy yuqori sifatli render",
-    "Faqat karkas",
-    "Hech narsa"
+    "Real vaqtda yoritish hisobi kamayib, unumdorlik oshadi",
+    "Yorug'lik dinamik ravishda harakatlana boshlaydi",
+    "Sahnadagi barcha soyalar o'chib ketadi",
+    "Modellar poligonlar soni ikki baravar oshadi"
    ],
-   "e": "Preview."
+   "e": "Lightmap murakkab GI natijasini teksturada saqlaydi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Animatsiya uchun keyframe interpolyatsiya turlari qaysilar?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Veb va real vaqt ilovalari uchun \"3D tasvirning JPEG'i\" deb ataladigan ochiq format qaysi?",
    "a": [
-    "Constant, Linear, Bezier",
-    "Faqat tasodifiy",
-    "Hech qanday",
-    "Faqat rang"
+    "glTF / GLB",
+    "STEP",
+    "IGES",
+    "DWG"
    ],
-   "e": "Interpolation."
+   "e": "glTF Khronos Group tomonidan ishlab chiqilgan va PBR materiallarni qo'llab-quvvatlaydi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Constant interpolyatsiya qanday natija beradi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Personaj animatsiyasini o'yin dvigateliga uzatishda eng keng qo'llaniladigan format qaysi?",
    "a": [
-    "Sakrab o'zgaradi",
-    "Silliq egri chiziqli o'zgarish",
-    "Hech narsa",
-    "Rang o'zgarishi"
+    "FBX",
+    "STL",
+    "OBJ",
+    "PLY"
    ],
-   "e": "Constant."
+   "e": "FBX skelet, vaznlar va animatsiyani saqlaydi; OBJ va STL animatsiyani saqlamaydi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Drivers (haydovchilar) Blenderda nima uchun ishlatiladi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "OBJ formati haqida qaysi fikr to'g'ri?",
    "a": [
-    "Parametrlarni bog'lash",
-    "Avtomobil haydash",
-    "Fayl o'chirish",
-    "Hech narsa"
+    "Geometriya va UV'ni saqlaydi, materiallar alohida .mtl faylda bo'ladi",
+    "Skelet va animatsiyani to'liq saqlaydi",
+    "Faqat uchburchaklarni, UV'siz saqlaydi",
+    "Faqat Blender ochadigan yopiq format"
    ],
-   "e": "Drivers."
+   "e": "OBJ oddiy matnli format, animatsiyani qo'llamaydi."
   },
   {
-   "b": "Takrorlash",
-   "q": "NLA muharriri nima uchun kerak?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Fotogrammetriya nima?",
    "a": [
-    "Kliplarni birlashtirish",
-    "Matn yozish",
-    "Rang berish",
-    "Hech narsa"
+    "Ko'plab fotosuratlar asosida obyektning 3D modelini tiklash",
+    "3D modeldan avtomatik fotosurat yaratish",
+    "Rasmni vektor chiziqlarga aylantirish",
+    "Fotoapparat optikasini 3D'da modellashtirish"
    ],
-   "e": "NLA."
+   "e": "Turli burchakdan olingan suratlardan nuqtalar buluti va to'r tiklanadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Fizik simulyatsiyada \"kesh\" (bake) nima uchun qilinadi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Unreal Engine'dagi Nanite texnologiyasining asosiy afzalligi nima?",
    "a": [
-    "Natijani saqlash",
-    "Simulyatsiyani o'chirish",
-    "Hech narsa",
-    "Rang berish"
+    "Juda ko'p poligonli modellarni real vaqtda chizish",
+    "Personajlarni avtomatik riglash",
+    "Ovozni fazoviy tarzda qayta ishlash",
+    "Teksturalarni avtomatik chizish"
    ],
-   "e": "Bake."
+   "e": "Nanite virtual geometriya tizimi bo'lib, qo'lda LOD tayyorlash ehtiyojini kamaytiradi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Rigid body simulyatsiyasi nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Normal map o'yinlarda nima uchun keng qo'llaniladi?",
    "a": [
-    "Qattiq jismlar to'qnashuvi",
-    "Mato harakati",
-    "Suyuqlik",
-    "Tutun"
+    "Poligon qo'shmasdan mayda sirt tafsilotlarini ko'rsatish uchun",
+    "Obyektning siluetini haqiqatan o'zgartirish uchun",
+    "Obyektga fizik og'irlik berish uchun",
+    "Teksturani shaffof qilish uchun"
    ],
-   "e": "Rigid body."
+   "e": "Normal map yoritishni aldab, past poligonli modelni batafsil ko'rsatadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Soft body simulyatsiyasi nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Raqamli egizak (digital twin) tushunchasi nimani bildiradi?",
    "a": [
-    "Yumshoq jismlar",
-    "Qattiq jismlar",
-    "Faqat kamera",
-    "Hech narsa"
+    "Real obyektning ma'lumotlarga bog'langan virtual nusxasi",
+    "Bitta modelning ikki baravar kattalashtirilgan nusxasi",
+    "Ikki kamera bilan olingan stereo tasvir va uning chuqurlik xaritasi",
+    "Faylning zaxira nusxasi"
    ],
-   "e": "Soft body."
+   "e": "Raqamli egizak sensor ma'lumotlari asosida real obyekt holatini aks ettiradi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Suyuqlik simulyatsiyasi qayerda ishlatiladi?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "Ta'limda 3D va AR texnologiyalaridan foydalanishning asosiy afzalligi nima?",
    "a": [
-    "Suv effektlarida",
-    "Faqat matn effektlarida",
-    "Hech qayerda",
-    "Faqat yoritish"
+    "Murakkab ob'ekt va jarayonlarni ko'rgazmali, interaktiv tushuntirish",
+    "O'qituvchi ishtirokini butunlay keraksiz qilish",
+    "Darslik va dasturlardan voz kechish",
+    "Talabalarni baholash ehtiyojini yo'qotish"
    ],
-   "e": "Fluid."
+   "e": "Masalan, dvigatel ichki tuzilishini AR'da aylantirib ko'rish mumkin."
   },
   {
-   "b": "Takrorlash",
-   "q": "Grease Pencil (Blender) nima?",
+   "b": "3D bosib chiqarish, VR/AR va o'yin dvigatellari",
+   "q": "360 graduslik video (panorama) qaysi proyeksiyada saqlanadi?",
    "a": [
-    "2D chizish vositasi",
-    "Haqiqiy qalam",
-    "Fayl formati",
-    "Hech narsa"
+    "Ekvirektangulyar (2:1 nisbatda)",
+    "Ortografik (1:1 nisbatda)",
+    "Izometrik (4:3 nisbatda)",
+    "Perspektiv (16:9 nisbatda)"
    ],
-   "e": "Grease Pencil."
+   "e": "Sfera ekvirektangulyar proyeksiyada 2:1 tekis tasvirga yoyiladi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Geometry Nodes nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Talaba telefonda ishlaydigan o'yin uchun 2 million poligonli sculpt modelni to'g'ridan-to'g'ri ishlatmoqchi. Qaysi yo'l to'g'ri?",
    "a": [
-    "Protsedural yaratish",
-    "Faqat material tugunlari",
-    "Hech narsa",
-    "Kamera"
+    "Retopologiya va detallarni normal map'ga pishirish",
+    "Modelni o'zgarishsiz qoldirib, telefon ekran ruxsatini pasaytirish",
+    "Modelga yana Subdivision qo'shib, silliqroq qilish",
+    "Modelni faqat qora-oq materialda ko'rsatish"
    ],
-   "e": "GN."
+   "e": "Mobil platforma uchun past poligon + normal map standart yechim."
   },
   {
-   "b": "Takrorlash",
-   "q": "Protsedural modellashtirishning afzalligi nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Eshik modeli aylantirilganda u o'z markazi atrofida aylanib, ilmoqdan ajralib ketmoqda. Muammoni qanday hal qilish kerak?",
    "a": [
-    "Tez variantlar",
-    "Har safar qo'lda boshidan yasash kerak",
-    "Afzalligi yo'q",
-    "Faqat sekin"
+    "Origin'ni ilmoq qirrasiga ko'chirish",
+    "Eshikka Subdivision Surface modifikatorini qo'shish",
+    "Eshik materialini metallga almashtirish",
+    "Render dvigatelini Cycles'dan Eevee'ga o'zgartirish"
    ],
-   "e": "Procedural."
+   "e": "Aylanish origin atrofida bo'ladi, u ilmoq o'qida turishi kerak."
   },
   {
-   "b": "Takrorlash",
-   "q": "Hair (soch) tizimi qayerda ishlatiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Modelga Bevel modifikatori qo'shildi, lekin fask bir tomonda keng, boshqa tomonda tor chiqmoqda. Ehtimoliy sabab nima?",
    "a": [
-    "Soch va mo'yna",
-    "Faqat metall yuzalar",
-    "Hech qayerda",
-    "Matn"
+    "Obyekt masshtabi qo'llanmagan (notekis Scale)",
+    "Sahnada yorug'lik manbai yo'q",
+    "Kamera fokus masofasi juda katta",
+    "Render namunalari kam"
    ],
-   "e": "Hair."
+   "e": "Notekis masshtab modifikator hisobini buzadi; Ctrl+A > Scale bilan tuzatiladi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Real vaqt va oflayn render farqi nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Personaj yuzida subdivision qo'llanganda o'rta chiziq bo'ylab chok va burma paydo bo'ldi. Mirror ishlatilgan. Nimani tekshirish kerak?",
    "a": [
-    "Tezlik va sifat",
-    "Ular bir xil",
-    "Oflayn har doim tezroq",
-    "Farqi yo'q"
+    "Mirror'ning Clipping/Merge sozlamasini",
+    "Kameraning sensor o'lchamini",
+    "HDRI xaritasi yorqinligini",
+    "Animatsiya kadrlar tezligini"
    ],
-   "e": "Farq."
+   "e": "O'rtadagi uchlar ulanmagan bo'lsa, ikki yarim alohida silliqlanadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Pixar qaysi render dvigatelini yaratgan?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Render qilinganda modelning ba'zi yuzlari qora yoki teskari yoritilgan. Birinchi navbatda nima qilinadi?",
    "a": [
-    "RenderMan",
-    "Cycles",
-    "Eevee",
-    "Unity"
+    "Normallarni tekshirib, Shift+N bilan tuzatish",
+    "Barcha yorug'lik manbalarini o'chirish",
+    "Modelni FBX formatida qayta saqlash",
+    "Kadr tezligini oshirish"
    ],
-   "e": "RenderMan."
+   "e": "Face Orientation rejimida teskari yuzalar qizil rangda ko'rinadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "3D modellashtirishda yaxshi topologiya nima beradi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Animatsiyada koptok \"suzib\" yurgandek, og'irliksiz ko'rinmoqda. Eng ehtimoliy sabab nima?",
    "a": [
-    "Silliq deformatsiya",
-    "Hech narsa",
-    "Faqat fayl hajmini oshiradi",
-    "Render sekinlashadi doimo"
+    "Spacing bir xil, tushishda tezlanish yo'q",
+    "Koptok materiali juda yaltiroq",
+    "Sahnada HDRI ishlatilmagan",
+    "Koptok poligonlari juda ko'p"
    ],
-   "e": "Topology."
+   "e": "Erkin tushishda tezlik ortadi; teng spacing og'irlik hissini yo'qotadi."
   },
   {
-   "b": "Takrorlash",
-   "q": "3D modellashtirish mutaxassisining asosiy ko'nikmalari qaysi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Teksturali modelda yuzning bir qismi aniq, boshqa qismi pikselli ko'rinmoqda. Sababi nimada?",
    "a": [
-    "Fazoviy tasavvur",
-    "Faqat tez yozish",
-    "Hech qanday",
-    "Faqat buxgalteriya"
+    "UV orollarining texel zichligi turlicha",
+    "Sahnada kamera ikkita",
+    "Render dvigateli noto'g'ri tanlangan",
+    "Modelda bevel yo'q"
    ],
-   "e": "Kompetensiya."
+   "e": "UV'da kichik joy olgan qism teksturadan kam piksel oladi."
   },
   {
-   "b": "Takrorlash",
-   "q": "Multiplikator kasbining asosiy talablari qaysi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Cycles renderda xona interyeri juda shovqinli, deraza orqali faqat quyosh yoritmoqda. Qaysi yechim samaraliroq?",
    "a": [
-    "Rasm chizish",
-    "Faqat kompyuter yoqish",
-    "Hech qanday",
-    "Faqat kuch"
+    "Derazaga Light Portal yoki Area light qo'yib, denoiser yoqish",
+    "Barcha devorlarga Emission material berish",
+    "Kamerani xonadan tashqariga chiqarib, deraza orqali tasvirga olish",
+    "Kadr tezligini 60 fps ga oshirish"
    ],
-   "e": "Kasb."
+   "e": "Yorug'lik kichik teshikdan kirganda nurlar yo'lini topish qiyin; portal yordam beradi."
   },
   {
-   "b": "Takrorlash",
-   "q": "3D modellashtirish va multiplikatsiya fanining o'quvchilar uchun ahamiyati nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "1 daqiqalik, 25 fps animatsiyada har kadr 40 soniyada render bo'ladi. Umumiy render vaqti qancha?",
    "a": [
-    "Ijodiy va texnik ko'nikma",
-    "Ahamiyati yo'q",
-    "Faqat o'yin",
-    "Faqat nazariya"
+    "16 soat 40 daqiqa",
+    "10 soat",
+    "25 soat",
+    "6 soat 40 daqiqa"
    ],
-   "e": "Ahamiyat."
+   "e": "60 x 25 = 1500 kadr; 1500 x 40 s = 60 000 s = 16 soat 40 daqiqa."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "3D modelning poligonlar soni ko'payishi nimaga ta'sir qiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Render fermasida 10 ta bir xil kompyuter bor. 1500 kadrli animatsiya, har kadr 40 s. Taxminan qancha vaqt ketadi?",
    "a": [
-    "Tafsilot oshadi",
-    "Tafsilot kamayadi va tizim tezroq ishlaydi",
-    "Hech narsaga",
-    "Faqat rangga"
+    "1 soat 40 daqiqa",
+    "16 soat 40 daqiqa",
+    "10 daqiqa",
+    "4 soat"
    ],
-   "e": "Polycount."
+   "e": "60 000 s / 10 = 6000 s = 1 soat 40 daqiqa."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Smoothing groups (silliqlash guruhlari) nima uchun kerak?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Har biri 4096x4096, RGBA 8 bitli 5 ta siqilmagan tekstura video xotirada qancha joy oladi (mipmap'siz)?",
    "a": [
-    "Silliq ko'rinishni boshqarish",
-    "Modelni o'chirish",
-    "Kamera qo'shish",
-    "Hech narsa"
+    "320 MB",
+    "80 MB",
+    "160 MB",
+    "640 MB"
    ],
-   "e": "Smoothing."
+   "e": "4096 x 4096 x 4 = 64 MB; 5 x 64 = 320 MB."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Auto Smooth funksiyasi nima qiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Kub ustiga ikki daraja Subdivision qo'llangandan keyin to'rtburchak yuzlar soni nechta bo'ladi?",
    "a": [
-    "Avtomatik silliqlash",
-    "Modelni avtomatik o'chiradi",
-    "Hech narsa",
-    "Rang beradi"
+    "96",
+    "24",
+    "48",
+    "192"
    ],
-   "e": "Auto smooth."
+   "e": "6 x 4 x 4 = 96."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Kesish (Knife) vositasi nima uchun ishlatiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Blenderdagi standart UV sfera (32 segment, 16 halqa) nechta yuzdan iborat?",
    "a": [
-    "Qirralar chizish",
-    "Modelni butunlay o'chirish",
-    "Rang berish",
-    "Hech narsa"
+    "512",
+    "256",
+    "480",
+    "1024"
    ],
-   "e": "Knife."
+   "e": "32 x 16 = 512 yuz: qutblarda 64 ta uchburchak va 448 ta to'rtburchak."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Inset amali nima qiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "1920x1080 ruxsatdagi, 8 bitli RGB siqilmagan bitta kadr taxminan qancha joy egallaydi?",
    "a": [
-    "Ichki yuz hosil qiladi",
-    "Yuzni o'chiradi",
-    "Modelni kattalashtiradi",
-    "Hech narsa"
+    "Taxminan 6,2 MB",
+    "Taxminan 2,1 MB",
+    "Taxminan 8,3 MB",
+    "Taxminan 1 MB"
    ],
-   "e": "Inset."
+   "e": "1920 x 1080 x 3 bayt = 6 220 800 bayt."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Bridge Edge Loops nima qiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Nuqtaviy yorug'lik manbai personajdan 4 m uzoqlikda edi va 1 m gacha yaqinlashtirildi. Personaj yoritilganligi necha baravar ortadi?",
    "a": [
-    "Halqalarni tutashtiradi",
-    "Halqalarni o'chiradi",
-    "Rang beradi",
-    "Hech narsa"
+    "16 baravar",
+    "4 baravar",
+    "8 baravar",
+    "2 baravar"
    ],
-   "e": "Bridge."
+   "e": "Teskari kvadrat qonuni: (4/1)^2 = 16."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Proportional editing nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "12 fps \"ikkilikda\" chizilgan 2D sahna 8 soniya davom etsa (24 fps loyihada), nechta turli rasm chiziladi?",
    "a": [
-    "Yumshoq ta'sir",
-    "Faqat bitta uchni o'zgartirish",
-    "Hech narsa",
-    "Kamera"
+    "96",
+    "192",
+    "48",
+    "288"
    ],
-   "e": "Proportional."
+   "e": "8 s x 12 rasm/s = 96 rasm."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Lattice deformatori nima uchun ishlatiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "O'quvchi Blender faylini boshqa kompyuterda ochganda teksturalar pushti (magenta) rangda chiqdi. Sababi va yechimi qaysi?",
    "a": [
-    "Panjara orqali deformatsiya",
-    "Rang berish",
-    "Hech narsa",
-    "Kamera"
+    "Teksturalar topilmagan; Pack Resources kerak",
+    "Video karta eskirgan; yangisini o'rnatish kerak",
+    "Blender versiyasi eski; faylni JPG ga aylantirish kerak",
+    "Material Metallic qiymati 1 ga teng; uni 0 qilish kerak"
    ],
-   "e": "Lattice."
+   "e": "Pushti rang - \"tekstura topilmadi\" belgisi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Curve (egri chiziq) obyektlari qayerda ishlatiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Animatsiyada qo'l bukilganda IK zanjirida tirsak kutilmaganda teskari tomonga sakrab ketmoqda. Qanday tuzatiladi?",
    "a": [
-    "Quvur va kabellar",
-    "Faqat matn yozishda",
-    "Hech qayerda",
-    "Faqat render"
+    "Pole Target qo'shib, tirsak yo'nalishini belgilash",
+    "Render namunalari sonini oshirish",
+    "Qo'lga Subdivision qo'shish",
+    "Interpolyatsiyani Constant'ga o'zgartirish"
    ],
-   "e": "Curves."
+   "e": "Pole target IK yechimining yo'nalishini barqarorlashtiradi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "3D matn yaratish mumkinmi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Personaj qadam tashlaganda oyog'i yerda sirpanib ketmoqda (foot sliding). Asosiy sabab nima?",
    "a": [
-    "Ha",
-    "Yo'q, 3D dasturda matn bo'lmaydi",
-    "Faqat 2D da",
-    "Hech qachon"
+    "Tayanch oyoq yerga mahkamlanmagan va tana tezligiga mos kelmaydi",
+    "Personaj teksturasi past ruxsatli",
+    "Sahna yorug'ligi juda kuchli",
+    "Kamera 180 gradus qoidasini buzgan"
    ],
-   "e": "Text."
+   "e": "Kontakt davomida tayanch oyoq harakatsiz bo'lishi, tana esa oldinga siljishi kerak."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Modelni masshtabga to'g'ri yaratish nima uchun muhim?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Talaba bir xil 500 ta daraxtni nusxa (Shift+D) bilan joylagan va fayl juda og'irlashgan. Qanday optimallashtirish mumkin?",
    "a": [
-    "To'g'ri ishlash uchun",
-    "Muhim emas",
-    "Faqat bezak",
-    "Faqat fayl nomi uchun"
+    "Linked duplicate (Alt+D) yoki instancing/Geometry Nodes ishlatish",
+    "Har bir daraxtga alohida yangi material berish",
+    "Har bir daraxtga Subdivision qo'shish",
+    "Daraxtlarni OBJ formatida alohida saqlash"
    ],
-   "e": "Scale."
+   "e": "Instance'lar bitta mesh'ni bo'lishadi va xotirani tejaydi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Referens (namuna) rasmlar nima uchun ishlatiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Video montajda ovoz tasvirdan sekin-asta orqada qola boshladi. Ehtimoliy sabab nima?",
    "a": [
-    "Aniq proporsiya uchun",
-    "Kerak emas",
-    "Faqat bezak",
-    "Faqat sotish"
+    "Loyiha kadr tezligi va manba video kadr tezligi mos emas",
+    "Kamera fokus masofasi va diafragmasi noto'g'ri sozlangan",
+    "Teksturalar sRGB'da emas, Non-Color rang fazosida saqlangan",
+    "Model normal vektorlari teskari"
    ],
-   "e": "Reference."
+   "e": "Masalan, 30 fps videoni 25 fps loyihada ishlatish sinxronlikni buzadi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Blueprint (chizma) asosida modellashtirish nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "3D printerda bosilgan qism yuqori qatlamlarda \"spagetti\" kabi osilib, buzilib qoldi. Asosiy sabab nima?",
    "a": [
-    "Chizmalar bo'yicha yasash",
-    "Tasodifiy shakl yasash",
-    "Hech narsa",
-    "Faqat rang"
+    "Osilib turgan qism tayanchsiz bosilgan",
+    "Model UV'si noto'g'ri yoyilgan",
+    "Model teksturasi juda katta",
+    "Model FBX formatida saqlangan"
    ],
-   "e": "Blueprint."
+   "e": "Katta osilmalar uchun slayserda support yoqilishi kerak."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Kompyuterda 3D ishlash uchun qaysi komponent ayniqsa muhim?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Personaj yuz modelining ko'z atrofida qanday topologiya bo'lishi kerak?",
    "a": [
-    "GPU va RAM",
-    "Faqat sichqoncha rangi",
-    "Faqat klaviatura",
-    "Hech qaysi"
+    "Ko'z atrofida konsentrik halqa qirralar (edge loops)",
+    "Tasodifiy uchburchaklar to'plami",
+    "Faqat vertikal parallel qirralar",
+    "Bitta katta n-gon"
    ],
-   "e": "Hardware."
+   "e": "Halqa qirralar mushak yo'nalishiga mos bo'lib, ko'z qisilishini tabiiy qiladi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Grafik planshet 3D sculpting da nima beradi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Sahnada oyna (ko'zgu) va metall obyektlar bor, atrof bo'sh qora fon. Metall nega \"qora\" ko'rinmoqda?",
    "a": [
-    "Aniq boshqaruv",
-    "Hech narsa",
-    "Faqat bezak",
-    "Kompyuterni sekinlashtiradi"
+    "Aks etadigan atrof yo'q; HDRI kerak",
+    "Metallarga hech qachon yorug'lik ta'sir qilmaydi",
+    "Kameraning diafragmasi juda ochiq",
+    "Animatsiya kalitlari o'chib ketgan"
    ],
-   "e": "Tablet."
+   "e": "Metall asosan atrofni aks ettiradi; qora atrof - qora metall."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "3D sahnada \"World\" sozlamalari nimani belgilaydi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Talaba 10 soniyalik reklama roligi uchun 24 fps'da kadrlarni render qildi, lekin buyurtmachi 25 fps PAL formatini talab qilmoqda. Davomiylik saqlansa, nechta kadr yetishmaydi?",
    "a": [
-    "Fon va yoritishni",
-    "Obyekt geometriyasini",
-    "Fayl nomini",
-    "Hech narsani"
+    "10 kadr",
+    "1 kadr",
+    "25 kadr",
+    "24 kadr"
    ],
-   "e": "World."
+   "e": "25 x 10 = 250, 24 x 10 = 240; farq 10 kadr."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Kameraning \"clip start/end\" parametrlari nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Teksturalash uchun UV yoyilganda UV orollar bir-birining ustiga tushib qolgan. Bu nimaga olib keladi?",
    "a": [
-    "Ko'rinish chegaralari",
-    "Kamera rangi",
-    "Fayl hajmi",
-    "Hech narsa"
+    "Tekstura bir necha joyda takrorlanib, bake buziladi",
+    "Model render qilinmay qoladi",
+    "Animatsiya tezligi ikki baravar oshadi",
+    "Model normal vektorlari teskari bo'ladi"
    ],
-   "e": "Clipping."
+   "e": "Bake uchun UV orollari bir-birini qoplamasligi kerak."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Animatsiya \"loop\" (sikl) qilinishi qayerda kerak?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Personaj qo'li ko'tarilganda yelka hududidagi teri g'alati tortilib ketmoqda. Birinchi navbatda nimani tekshirish kerak?",
    "a": [
-    "Takroriy harakatlarda",
-    "Hech qayerda",
-    "Faqat render da",
-    "Faqat matnda"
+    "Yelka va qo'l suyaklarining vazn taqsimotini (weight paint)",
+    "Kamera fokus masofasini",
+    "Teksturaning rang fazosini",
+    "Render chiqish formatini"
    ],
-   "e": "Loop."
+   "e": "Noto'g'ri vaznlar teri deformatsiyasini buzadi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Walk cycle (yurish sikli) nima?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Eevee renderda shaffof shisha qora va xira chiqmoqda, Cycles'da esa to'g'ri. Qaysi sozlamalar tekshiriladi?",
    "a": [
-    "Takrorlanuvchi yurish harakati",
-    "Bitta harakatsiz poza",
-    "Kamera aylanishi",
-    "Hech narsa"
+    "Screen Space Refraction va material sozlamalari",
+    "Kamera sensor o'lchami va fokus masofasi",
+    "Armaturaning IK sozlamalari",
+    "Sahna birliklari va masshtabi"
    ],
-   "e": "Walk cycle."
+   "e": "Eevee'da sindirish uchun maxsus ekran fazosi effektlari yoqilishi kerak."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "3D modellashtirish va multiplikatsiyaning kelajakdagi rivojlanishiga nima ta'sir qiladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Animatsiya juda \"robotdek\" ko'rinmoqda: barcha bo'g'imlar bir vaqtda harakatlanib, bir vaqtda to'xtaydi. Qaysi tamoyil yetishmayapti?",
    "a": [
-    "SI va VR",
-    "Faqat qog'oz chizmalar",
-    "Hech narsa",
-    "Rivojlanmaydi"
+    "Overlapping action (qismlar harakatidagi kechikish)",
+    "Solid drawing",
+    "Staging",
+    "Appeal"
    ],
-   "e": "Kelajak."
+   "e": "Tana qismlari turli vaqtda boshlanib-tugashi harakatni tabiiy qiladi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Sun'iy intellekt 3D grafikada qanday qo'llaniladi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Kamera bilan sahna yaqindan olinganda obyektlar qirqilib, yo'qolib qolmoqda. Qaysi parametr tekshiriladi?",
    "a": [
-    "Tekstura generatsiyasi",
-    "Qo'llanilmaydi",
-    "Faqat matn",
-    "Faqat ovoz"
+    "Kameraning Clip Start qiymati",
+    "Yorug'likning Power qiymati",
+    "Materialning Roughness qiymati",
+    "Animatsiyaning End Frame qiymati"
    ],
-   "e": "AI."
+   "e": "Clip Start'dan yaqin obyektlar chizilmaydi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "3D model fayli juda katta bo'lsa nima qilinadi?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Modelda 10 000 ta uchburchak bor. Uni yarim zichlikka tushirish uchun qaysi modifikator va qiymat ishlatiladi?",
    "a": [
-    "Optimallashtirish",
-    "Yana ko'proq tafsilot qo'shish",
-    "Hech narsa",
-    "Faylni yashirish"
+    "Decimate, Ratio = 0,5",
+    "Subdivision, Levels = 2",
+    "Solidify, Thickness = 0,5",
+    "Remesh, Voxel = 0"
    ],
-   "e": "Optimize."
+   "e": "Decimate Ratio poligonlar ulushini belgilaydi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Animatsiyada personaj vaznini his qildirish uchun nima muhim?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Blenderda tekis tekislikka qalinlik berish (masalan, devor) uchun qaysi modifikator ishlatiladi?",
    "a": [
-    "Timing",
-    "Faqat rang",
-    "Hech narsa",
-    "Faqat kamera"
+    "Solidify",
+    "Decimate",
+    "Triangulate",
+    "Smooth"
    ],
-   "e": "Weight."
+   "e": "Solidify yuzani normal bo'ylab qalinlashtiradi."
   },
   {
-   "b": "Yakuniy savollar",
-   "q": "Mo'yna va soch render qilishda qanday qiyinchilik bor?",
+   "b": "Amaliy vaziyatlar va masalalar",
+   "q": "Ochiq dars uchun o'qituvchi 3D model namoyish qilmoqchi, lekin xonada kuchli kompyuter yo'q. Qaysi yechim maqbul?",
    "a": [
-    "Ko'p resurs talab qiladi",
-    "Juda oson, resurs talab qilmaydi",
-    "Hech qanday",
-    "Faqat rang"
+    "glTF'ga optimallashtirib, brauzerda ko'rsatish",
+    "Modelni 8K teksturalar bilan Cycles'da real vaqtda aylantirish",
+    "Modelni STL'ga aylantirib, proyektorda ochish",
+    "Darsni butunlay bekor qilish"
    ],
-   "e": "Hair render."
-  },
-  {
-   "b": "Yakuniy savollar",
-   "q": "3D modellashtirish ta'limida loyihaga asoslangan o'qitish nima beradi?",
-   "a": [
-    "Amaliy natija",
-    "Hech narsa",
-    "Faqat nazariya",
-    "Faqat baho"
-   ],
-   "e": "PBL."
-  },
-  {
-   "b": "Yakuniy savollar",
-   "q": "Model tayyor bo'lgach portfolioga qo'yishdan oldin nima qilinadi?",
-   "a": [
-    "Sifatli render",
-    "Hech narsa",
-    "Modelni o'chirish",
-    "Faqat nomlash"
-   ],
-   "e": "Presentation."
-  },
-  {
-   "b": "Yakuniy savollar",
-   "q": "Turntable render nima?",
-   "a": [
-    "Aylanuvchi video",
-    "Statik bitta rasm",
-    "Hech narsa",
-    "Fayl formati"
-   ],
-   "e": "Turntable."
-  },
-  {
-   "b": "Yakuniy savollar",
-   "q": "Clay render nima?",
-   "a": [
-    "Kulrang render",
-    "Rangli to'liq render",
-    "Hech narsa",
-    "Video"
-   ],
-   "e": "Clay."
-  },
-  {
-   "b": "Yakuniy savollar",
-   "q": "3D modellashtirish dasturida ishlashda ergonomika nima uchun muhim?",
-   "a": [
-    "Sog'liqni saqlash",
-    "Muhim emas",
-    "Faqat bezak",
-    "Faqat tezlik"
-   ],
-   "e": "Ergonomika."
-  },
-  {
-   "b": "Yakuniy savollar",
-   "q": "Uch o'lchovli modellashtirish fani qaysi fanlar bilan bog'liq?",
-   "a": [
-    "Chizmachilik va san'at",
-    "Faqat kimyo",
-    "Faqat tarix",
-    "Hech qaysi"
-   ],
-   "e": "Bog'liqlik."
+   "e": "glTF veb uchun yengil va keng qo'llanadigan format."
   }
  ],
  "kalit": "uch o'lchovli 3D modellashtirish multiplikatsiya animatsiya Blender render"
