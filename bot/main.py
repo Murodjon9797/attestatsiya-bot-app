@@ -119,6 +119,10 @@ def paywall_kb() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(inline_keyboard=[[btn("💎 Premium olish", "premium")], [btn("🏠 Bosh menyu", "home")]])
 
 
+DISCLAIMER = ("ℹ️ <i>Bu savollar rasmiy attestatsiya savollari emas — ular faqat tayyorgarlik "
+              "ko'rish uchun tuzilgan mashq testlaridir.</i>")
+
+
 async def menu_home(target: CallbackQuery | Message, state: FSMContext) -> None:
     await state.clear()
     uid = target.from_user.id
@@ -132,7 +136,7 @@ async def menu_home(target: CallbackQuery | Message, state: FSMContext) -> None:
             f"📚 {len(bank.subjects)} ta fan bo'yicha tayyor testlar"
             + (f", yana {len(bank.soon)} ta fan tez orada qo'shiladi" if bank.soon else "") + ".\n\n"
             "👇 <b>Yo'nalishingizni tanlang</b> yoki shunchaki <b>fan nomini yozib yuboring</b> "
-            "(masalan: <i>dasturlash</i>, <i>lotin</i>, <i>temir yo'l</i>).")
+            "(masalan: <i>dasturlash</i>, <i>lotin</i>, <i>temir yo'l</i>).\n\n" + DISCLAIMER)
     await show(target, text, home_kb(uid))
 
 
@@ -299,7 +303,8 @@ def count_kb() -> InlineKeyboardMarkup:
 
 
 async def ask_count(target: CallbackQuery | Message, fan: str) -> None:
-    await show(target, f"📘 Fan: <b>{escape(fan)}</b>\n\nNechta savoldan iborat test tuzilsin?", count_kb())
+    await show(target, f"📘 Fan: <b>{escape(fan)}</b>\n\n{DISCLAIMER}\n\nNechta savoldan iborat test tuzilsin?",
+               count_kb())
 
 
 @router.callback_query(F.data.startswith("f:"))
