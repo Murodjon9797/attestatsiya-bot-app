@@ -6,773 +6,2423 @@
  "savollar": [
   {
    "b": "Yer — sayyora",
-   "q": "Yerning o'rtacha radiusi qancha?",
+   "q": "Yerning ekvatorial va qutbiy radiuslari farqi taxminan qancha va bu nimani ko'rsatadi?",
    "a": [
-    "6371 km",
-    "12 742 km, ya'ni ekvator bo'ylab to'liq uzunlik",
-    "40 000 km",
-    "1000 km"
+    "Taxminan 21 km; Yer qutblarda siqilgan",
+    "Taxminan 210 km; Yer ekvatorda siqilgan",
+    "Taxminan 2 km; Yer deyarli ideal shar",
+    "Taxminan 43 km; Yer qutblarda cho'zilgan"
    ],
-   "e": "Radius."
+   "e": "Ekvatorial radius ~6378 km, qutbiy radius ~6357 km; ~21 km farq Yerning aylanishi tufayli qutblarda siqilganini ko'rsatadi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Ikki nuqta bir meridianda: biri 38° sh.k.da, ikkinchisi 43° sh.k.da. Meridianning 1° yoyi ~111 km bo'lsa, ular orasidagi masofa qancha?",
+   "a": [
+    "Taxminan 555 km",
+    "Taxminan 444 km",
+    "Taxminan 666 km",
+    "Taxminan 8 990 km"
+   ],
+   "e": "Kenglik farqi 5°, 5 × 111 km ≈ 555 km."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Parallel bo'ylab 1° yoy uzunligi ekvatordan qutbga tomon qanday o'zgaradi?",
+   "a": [
+    "Kamayadi va 60° kenglikda ekvatordagining yarmiga teng bo'ladi",
+    "O'zgarmaydi va barcha kengliklarda taxminan 111 km bo'ladi",
+    "Kamayadi va 45° kenglikda ekvatordagining yarmiga teng bo'ladi",
+    "Ortadi, chunki Yer qutblarda siqilgan va parallellar uzayadi"
+   ],
+   "e": "Parallel uzunligi kenglik kosinusiga proporsional, cos 60° = 0,5."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "A nuqta 45° sh.u.da, B nuqta 75° sh.u.da joylashgan. A da mahalliy vaqt 10:00 bo'lsa, B da mahalliy vaqt qancha?",
+   "a": [
+    "12:00",
+    "08:00",
+    "10:30",
+    "13:00"
+   ],
+   "e": "Uzunlik farqi 30°, 30 × 4 daqiqa = 2 soat; sharqdagi B nuqtada vaqt oldinda."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Bahorgi tengkunlik kuni 41° sh.k.da joylashgan nuqtada tush paytida Quyoshning ufqdan balandligi qancha bo'ladi?",
+   "a": [
+    "49°",
+    "41°",
+    "72,5°",
+    "25,5°"
+   ],
+   "e": "Tengkunlikda h = 90° − φ = 90° − 41° = 49°."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "22 iyun kuni 40° sh.k.da tush paytida Quyosh qanday balandlikda bo'ladi?",
+   "a": [
+    "73,5°",
+    "50°",
+    "26,5°",
+    "63,5°"
+   ],
+   "e": "Yozgi quyosh turishida h = 90° − φ + 23,5° = 73,5°."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Shimoliy qutb doirasida (66,5° sh.k.) qutb kuni qancha davom etadi?",
+   "a": [
+    "Yozgi quyosh turishi kuni, taxminan bir sutka",
+    "Yarim yil, bahorgi tengkunlikdan kuzgi tengkunlikkacha",
+    "Taxminan uch oy, iyundan sentabrgacha",
+    "Bir oy, 22 iyundan 22 iyulgacha"
+   ],
+   "e": "Qutb doirasida Quyosh faqat 22 iyun kuni botmaydi; qutbga yaqinlashgan sari qutb kuni uzayadi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Yer yuzasining qaysi qismida Quyosh tush paytida zenitda bo'lishi mumkin?",
+   "a": [
+    "Shimoliy va Janubiy tropiklar oralig'ida",
+    "Tropiklar va qutb doiralari oralig'ida",
+    "Ekvator chizig'ining o'zida, boshqa kengliklarda emas",
+    "0° dan 45° gacha bo'lgan kengliklarda"
+   ],
+   "e": "Quyoshning og'ishi yil davomida ±23,5° oralig'ida o'zgargani uchun zenit holati faqat tropiklar orasida kuzatiladi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Yer o'qi Yer orbitasi tekisligiga nisbatan qanday burchak hosil qiladi?",
+   "a": [
+    "66,5°",
+    "23,5°",
+    "90°",
+    "33,5°"
+   ],
+   "e": "Yer o'qi orbita tekisligining perpendikulyaridan 23,5° og'gan, demak tekislikning o'zi bilan 66,5° burchak hosil qiladi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Yil fasllari almashinishining asosiy sababi nima?",
+   "a": [
+    "Yer o'qining og'maligi va uning fazodagi yo'nalishi saqlanishi",
+    "Yerning Quyoshgacha bo'lgan masofasi yil davomida sezilarli o'zgarishi",
+    "Yerning o'z o'qi atrofida aylanish tezligi o'zgarib turishi",
+    "Quyosh faolligining yil davomida davriy o'zgarishi"
+   ],
+   "e": "O'q og'ma va yo'nalishi o'zgarmagani uchun yarimsharlar navbatma-navbat Quyoshga ko'proq qaraydi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Yer orbitasining Quyoshga eng yaqin nuqtasidan (perigeliy) taxminan qachon o'tadi?",
+   "a": [
+    "Yanvar boshida",
+    "Iyul boshida",
+    "Mart oxirida",
+    "Dekabr oxirida"
+   ],
+   "e": "Perigeliy ~3 yanvarga to'g'ri keladi; Shimoliy yarimsharda bu qish bo'lgani fasllar masofaga emas, o'q og'maligiga bog'liqligini ko'rsatadi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Shimoliy yarimsharda meridian bo'ylab shimoldan janubga oqayotgan daryo qaysi qirg'og'ini kuchliroq yuvadi?",
+   "a": [
+    "O'ng (g'arbiy) qirg'og'ini",
+    "Chap (sharqiy) qirg'og'ini",
+    "O'ng (sharqiy) qirg'og'ini",
+    "Chap (g'arbiy) qirg'og'ini"
+   ],
+   "e": "Shimoliy yarimsharda Koriolis kuchi harakatni o'ngga og'diradi; janubga oqimda o'ng tomon g'arbdir (Ber qonuni)."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Kema Osiyodan Amerika tomonga (g'arbdan sharqqa) xalqaro sana chizig'ini kesib o'tdi. Sana qanday o'zgartiriladi?",
+   "a": [
+    "Bir kun orqaga suriladi, shu sana takrorlanadi",
+    "Bir kun oldinga suriladi, bir sana tashlab ketiladi",
+    "Sana saqlanib, soatlar 12 soat oldinga o'tkaziladi",
+    "Faqat mahalliy vaqt bir soatga o'zgartiriladi"
+   ],
+   "e": "Sana chizig'ini g'arbdan sharqqa kesib o'tganda bir kun ikki marta hisoblanadi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Quyidagilardan qaysi biri Yerning o'z o'qi atrofida aylanishining oqibati EMAS?",
+   "a": [
+    "Yil fasllarining almashinishi",
+    "Kecha va kunduzning almashinishi",
+    "Harakatlanuvchi jismlarning og'ishi",
+    "Yerning qutblarda siqilganligi"
+   ],
+   "e": "Fasllar Yerning Quyosh atrofida og'ma o'q bilan aylanishi natijasidir."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Yerning ekvatordagi chiziqli aylanish tezligi ~1670 km/soat. 60° kenglikda bu tezlik taxminan qancha bo'ladi?",
+   "a": [
+    "835 km/soat",
+    "1670 km/soat",
+    "1446 km/soat",
+    "557 km/soat"
+   ],
+   "e": "Chiziqli tezlik kenglik kosinusiga proporsional: 1670 × cos 60° ≈ 835 km/soat."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Yer yuzasi nechta soat mintaqasiga bo'lingan va har birining kengligi qancha?",
+   "a": [
+    "24 ta, har biri 15° uzunlikda",
+    "12 ta, har biri 30° uzunlikda",
+    "24 ta, har biri 15° kenglikda",
+    "36 ta mintaqa, kengligi 10° dan"
+   ],
+   "e": "360° : 24 soat = 15°; mintaqalar meridianlar bo'ylab, ya'ni uzunlik bo'yicha ajratiladi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Geografik koordinatalari 0° kenglik va 0° uzunlik bo'lgan nuqta qayerda joylashgan?",
+   "a": [
+    "Gvineya qo'ltig'ida, Atlantika okeanida",
+    "Viktoriya ko'lida, Sharqiy Afrikada",
+    "Hind okeanida, Maldiv orollari yaqinida",
+    "Grinvichda, Buyuk Britaniya hududida"
+   ],
+   "e": "Ekvator va bosh meridian Afrikaning g'arbiy qirg'oqlari yaqinida, Gvineya qo'ltig'ida kesishadi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Geografik kengligi 23,5° j.k. bo'lgan barcha nuqtalar qaysi chiziqni hosil qiladi?",
+   "a": [
+    "Janubiy tropikni",
+    "Shimoliy tropikni",
+    "Janubiy qutb doirasini",
+    "23,5° sharqiy meridianni"
+   ],
+   "e": "Janubiy tropik — 22 dekabrda Quyosh zenitda bo'ladigan 23,5° j.k. paralleli."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "22 dekabr kuni tush paytida Quyosh qaysi kenglikda zenitda bo'ladi?",
+   "a": [
+    "23,5° j.k.da",
+    "23,5° sh.k.da",
+    "Ekvatorda",
+    "66,5° j.k.da"
+   ],
+   "e": "Qishki quyosh turishida Quyosh nurlari Janubiy tropikka tik tushadi."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "Grinvichda mahalliy vaqt 12:00. 69° sh.u.da joylashgan nuqtada mahalliy vaqt qancha?",
+   "a": [
+    "16:36",
+    "07:24",
+    "16:06",
+    "15:24"
+   ],
+   "e": "69° × 4 daqiqa = 276 daqiqa = 4 soat 36 daqiqa; sharqda vaqt oldinda."
+  },
+  {
+   "b": "Yer — sayyora",
+   "q": "\"Geoid\" deganda nima tushuniladi?",
+   "a": [
+    "Okean sathining materiklar ostida fikran davom ettirilgan yuzasi bilan chegaralangan shakl",
+    "Qutblarda siqilgan, matematik jihatdan qat'iy aniqlangan aylanish ellipsoidi",
+    "Yerning tog'lar va botiqlar bilan birga olingan haqiqiy tashqi yuzasi",
+    "Ekvator tekisligida cho'zilgan uch o'qli ellipsoidning soddalashgan modeli"
+   ],
+   "e": "Geoid — og'irlik kuchiga perpendikulyar bo'lgan, tinch okean sathiga mos tekis yuza bilan chegaralangan Yer shakli."
   },
   {
    "b": "Yer — sayyora",
    "q": "Ekvator uzunligi taxminan qancha?",
    "a": [
     "40 000 km",
-    "6371 km",
-    "12 000 km",
-    "100 000 km"
+    "20 000 km",
+    "12 742 km",
+    "6 371 km"
    ],
-   "e": "Ekvator."
+   "e": "Ekvator uzunligi ~40 075 km; 12 742 km diametr, 6 371 km esa o'rtacha radiusdir."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Yer o'z o'qi atrofida qancha vaqtda aylanadi?",
+   "q": "Yerning yulduzlarga nisbatan o'z o'qi atrofida bir marta to'liq aylanishi (yulduz sutkasi) qancha davom etadi?",
    "a": [
-    "Taxminan 24 soatda",
-    "365 kunda, Quyosh atrofida aylanish bilan bir xil",
-    "1 soatda",
-    "30 kunda"
+    "23 soat 56 min",
+    "24 soat 00 min",
+    "24 soat 4 min",
+    "23 soat 4 min"
    ],
-   "e": "Sutka."
+   "e": "Yer orbitada siljigani uchun Quyosh sutkasi (24 soat) yulduz sutkasidan ~4 daqiqa uzun."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Yer Quyosh atrofida qancha vaqtda aylanadi?",
+   "q": "Har to'rt yilda bir marta kabisa yili (366 kun) kiritilishining sababi nima?",
    "a": [
-    "365 kun 6 soatda",
-    "24 soatda",
-    "30 kunda",
-    "10 yilda"
+    "Yer Quyosh atrofini taxminan 365 kun 6 soatda aylanadi",
+    "Yer o'z o'qi atrofida 24 soatdan sekinroq aylanadi",
+    "Oy Yer atrofini taxminan 29,5 sutkada to'liq aylanib chiqadi",
+    "Yer orbitasi har to'rt yilda biroz cho'zilib turadi"
    ],
-   "e": "Yil."
+   "e": "Har yili yig'ilgan ~6 soat to'rt yilda bir sutkani tashkil etadi."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Fasllar almashinishining asosiy sababi nima?",
+   "q": "Yerning harakatlari haqidagi qaysi fikr NOTO'G'RI?",
    "a": [
-    "O'qning og'maligi",
-    "Yerning Quyoshga yaqinlashib-uzoqlashishi faqat",
-    "Oyning tortishi",
-    "Shamollar"
+    "Janubiy yarimsharda eng uzun kun 22 iyunga to'g'ri keladi",
+    "Tengkunlik kunlarida Yerning barcha joyida kun va tun deyarli teng bo'ladi",
+    "22 dekabrda Shimoliy qutb doirasidan shimolda qutb tuni bo'ladi",
+    "Ekvatorda yil davomida kun va tun uzunligi deyarli o'zgarmaydi"
    ],
-   "e": "Og'ish 66,5°."
+   "e": "22 iyunda Janubiy yarimsharda eng qisqa kun, eng uzun kun esa 22 dekabrda bo'ladi."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Yer o'qining orbita tekisligiga og'ish burchagi qancha?",
+   "q": "Mo'tadil yoritilish mintaqasi qaysi chiziqlar oralig'ida joylashgan?",
    "a": [
-    "66,5°",
-    "90°",
-    "45°",
-    "0°"
+    "Tropik va qutb doirasi oralig'ida",
+    "Ekvator va tropik oralig'ida",
+    "Qutb doirasi va qutb oralig'ida",
+    "30° va 60° parallellar oralig'ida"
    ],
-   "e": "Og'ish."
+   "e": "Mo'tadil mintaqada Quyosh zenitga chiqmaydi, qutb kuni va tuni ham bo'lmaydi."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Kun va tun tengligi (ekvinoksiya) qachon bo'ladi?",
+   "q": "41° sh.k.da tengkunlik kuni tush paytida tik o'rnatilgan tayoqning (gnomon) soyasi qaysi tomonga tushadi?",
    "a": [
-    "21 mart va 23 sentabr atrofida",
-    "22 iyun va 22 dekabr",
-    "1 yanvar",
-    "Hech qachon"
+    "Shimolga",
+    "Janubga",
+    "Sharqqa",
+    "G'arbga"
    ],
-   "e": "Tenglik."
+   "e": "Tropikdan shimoldagi joylarda tush paytida Quyosh janubda turadi, shuning uchun soya shimolga tushadi."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Eng uzun kun Shimoliy yarimsharda qachon?",
+   "q": "Bir meridianda, Shimoliy tropikdan shimolda joylashgan ikki shaharda bir kunning o'zida tushki Quyosh balandligi 60° va 50° ga teng. Ular orasidagi masofa va ikkinchi shaharning holati qanday?",
    "a": [
-    "22 iyun atrofida",
-    "22 dekabr",
-    "21 mart",
-    "1 sentabr"
+    "1110 km; ikkinchisi shimolroqda",
+    "1110 km; ikkinchisi janubiyroqda",
+    "555 km; shimolroq joylashgan",
+    "11 100 km; yuqori kenglikda"
    ],
-   "e": "Yozgi quyosh turishi."
+   "e": "Quyosh balandligi 10° kam bo'lsa, kenglik 10° katta: 10 × 111 ≈ 1110 km, shimolroqda."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Ekvator Yerni qanday yarimsharlarga ajratadi?",
+   "q": "Shimoliy yarimsharda Qutb yulduzining ufqdan balandligi nimaga teng bo'ladi?",
    "a": [
-    "Shimoliy va janubiy",
-    "Sharqiy va g'arbiy",
-    "Ichki va tashqi",
-    "Ajratmaydi"
+    "Kuzatuv joyining geografik kengligiga",
+    "Kuzatuv joyining geografik uzunligiga",
+    "90° dan geografik kenglik ayirilgan qiymatga",
+    "Shu kundagi tushki Quyosh balandligiga"
    ],
-   "e": "Ekvator."
+   "e": "Qutb yulduzi olam qutbi yaqinida turgani uchun uning balandligi kenglikka teng bo'ladi."
   },
   {
    "b": "Yer — sayyora",
-   "q": "Bosh meridian qaysi shahar orqali o'tadi?",
+   "q": "Toshkentda (UTC+5) soat 15:00 bo'lganda Moskvada (UTC+3) soat necha bo'ladi?",
    "a": [
-    "Grinvich",
-    "Toshkent",
-    "Parij faqat",
-    "Moskva"
+    "13:00",
+    "17:00",
+    "12:00",
+    "18:00"
    ],
-   "e": "Grinvich."
+   "e": "Moskva Toshkentdan 2 soat g'arbiy mintaqada, shuning uchun vaqt 2 soat kam."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Geografik kenglik nima?",
+   "b": "Kartografiya va GIS",
+   "q": "Xarita masshtabi 1:50 000. Xaritada ikki nuqta orasidagi masofa 4 sm. Joydagi masofa qancha?",
    "a": [
-    "Ekvatordan burchak masofa",
-    "Bosh meridiandan sharq yoki g'arbga masofa",
-    "Dengiz sathidan balandlik",
-    "Yo'l uzunligi"
+    "2 km",
+    "20 km",
+    "200 m",
+    "12,5 km"
    ],
-   "e": "Kenglik."
+   "e": "1 sm 500 m ga teng, 4 × 500 m = 2000 m = 2 km."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Geografik uzunlik nima?",
+   "b": "Kartografiya va GIS",
+   "q": "Joydagi 3 km masofa 1:25 000 masshtabli xaritada necha santimetr bo'lib tasvirlanadi?",
    "a": [
-    "Bosh meridiandan masofa",
-    "Ekvatordan shimolga masofa",
-    "Balandlik",
-    "Chuqurlik"
+    "12 sm",
+    "1,2 sm",
+    "120 sm",
+    "8,3 sm"
    ],
-   "e": "Uzunlik."
+   "e": "3 km = 300 000 sm; 300 000 : 25 000 = 12 sm."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Kenglik qanday chegaralarda o'zgaradi?",
+   "b": "Kartografiya va GIS",
+   "q": "1:200 000 sonli masshtab nomli masshtab ko'rinishida qanday yoziladi?",
    "a": [
-    "0° dan 90° gacha",
-    "0° dan 180° gacha",
-    "0° dan 360° gacha",
-    "0° dan 45° gacha"
+    "1 sm da 2 km",
+    "1 sm da 20 km",
+    "1 sm da 200 km",
+    "1 sm da 200 m"
    ],
-   "e": "Kenglik."
+   "e": "200 000 sm = 2 000 m = 2 km."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Uzunlik qanday chegaralarda o'zgaradi?",
+   "b": "Kartografiya va GIS",
+   "q": "Quyidagi masshtablardan qaysi biri eng yirik, ya'ni joyni eng batafsil tasvirlaydi?",
    "a": [
-    "0° dan 180° gacha",
-    "0° dan 90° gacha",
-    "0° dan 360° gacha",
-    "0° dan 45° gacha"
+    "1:5 000",
+    "1:50 000",
+    "1:500 000",
+    "1:5 000 000"
    ],
-   "e": "Uzunlik."
+   "e": "Masshtab maxraji qancha kichik bo'lsa, masshtab shuncha yirik va tasvir batafsil bo'ladi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Yer necha vaqt mintaqasiga bo'lingan?",
+   "b": "Kartografiya va GIS",
+   "q": "Topografik xaritada gorizontallar bir-biriga juda yaqin joylashgan bo'lsa, bu nimani bildiradi?",
    "a": [
-    "24",
-    "12",
-    "36",
-    "7"
+    "Yonbag'ir tik ekanini",
+    "Yonbag'ir qiya ekanini",
+    "Joyning mutlaq balandligi kichikligini",
+    "Joyda botqoqlik borligini"
    ],
-   "e": "Vaqt mintaqalari."
+   "e": "Kesim balandligi bir xil bo'lganda gorizontallar orasidagi masofa qancha kichik bo'lsa, qiyalik shuncha tik."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Har bir vaqt mintaqasi kengligi necha gradus uzunlikni egallaydi?",
+   "b": "Kartografiya va GIS",
+   "q": "Gorizontallarga qo'yiladigan qisqa chiziqchalar — bergshtrixlar qaysi tomonga yo'naltiriladi?",
    "a": [
-    "15°",
-    "30°",
-    "10°",
+    "Qiyalik pasayadigan tomonga",
+    "Cho'qqi joylashgan tomonga",
+    "Har doim shimol tomonga",
+    "Daryo oqimiga qarshi tomonga"
+   ],
+   "e": "Bergshtrix yonbag'irning pastga tushish yo'nalishini ko'rsatib, tepalik va chuqurlikni farqlashga yordam beradi."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "Kesim balandligi 10 m. A nuqta 150 m, B nuqta 120 m gorizontalda yotadi. Ular orasida yana nechta gorizontal o'tadi?",
+   "a": [
+    "2 ta",
+    "3 ta",
+    "4 ta",
+    "1 ta"
+   ],
+   "e": "Oraliqda faqat 140 m va 130 m gorizontallari bor."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "Tepalik cho'qqisining mutlaq balandligi 320 m, uning etagi 185 m balandlikda. Tepalikning nisbiy balandligi qancha?",
+   "a": [
+    "135 m",
+    "505 m",
+    "320 m",
+    "185 m"
+   ],
+   "e": "Nisbiy balandlik = 320 − 185 = 135 m."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "Janubi-g'arb yo'nalishining azimuti necha gradusga teng?",
+   "a": [
+    "225°",
+    "135°",
+    "315°",
     "45°"
    ],
-   "e": "360/24."
+   "e": "Azimut shimoldan soat mili bo'yicha hisoblanadi: janub 180°, g'arb 270°, ular o'rtasi 225°."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Sana o'zgarish chizig'i qaysi meridian bo'ylab o'tadi?",
+   "b": "Kartografiya va GIS",
+   "q": "To'g'ri azimut 70° bo'lsa, teskari azimut necha gradus bo'ladi?",
    "a": [
-    "180° meridian",
-    "0° meridian",
-    "90° meridian",
-    "45° meridian"
+    "250°",
+    "110°",
+    "290°",
+    "20°"
    ],
-   "e": "Liniya smeny dat."
+   "e": "Teskari azimut to'g'ri azimutdan 180° ga farq qiladi: 70° + 180° = 250°."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Tropiklar qaysi kengliklarda joylashgan?",
+   "b": "Kartografiya va GIS",
+   "q": "Kompas strelkasi geografik shimolni aniq ko'rsatmasligining sababi nima?",
    "a": [
-    "23,5° shimoliy va janubiy",
-    "66,5° shimoliy va janubiy",
-    "0°",
-    "45°"
+    "Magnit qutblar geografik qutblarga mos kelmaydi",
+    "Kompas strelkasi kunduzi Quyosh tomonga og'ib turadi",
+    "Yer o'qi orbita tekisligiga nisbatan og'gan",
+    "Meridianlar qutblarda bir nuqtada tutashadi"
    ],
-   "e": "Tropiklar."
+   "e": "Magnit va geografik meridianlar orasidagi burchak magnit og'ish deyiladi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Qutb doiralari qaysi kenglikda?",
+   "b": "Kartografiya va GIS",
+   "q": "Merkator proyeksiyasining asosiy xususiyati qaysi?",
    "a": [
-    "66,5°",
-    "23,5°",
-    "45°",
-    "90°"
+    "Burchaklarni saqlaydi, yuqori kengliklarda maydonlarni kattalashtiradi",
+    "Maydonlarni saqlaydi, lekin shakllarni kuchli o'zgartiradi",
+    "Barcha yo'nalishlarda masofalarni buzmasdan tasvirlaydi",
+    "Qutbiy hududlarni kichraytirib, ekvatorni kattalashtiradi"
    ],
-   "e": "Polyarnyy krug."
+   "e": "Merkator — teng burchakli silindrik proyeksiya; kenglik ortgan sari maydon buzilishi keskin oshadi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Yerning ichki tuzilishi qanday qatlamlardan iborat?",
+   "b": "Kartografiya va GIS",
+   "q": "Merkator proyeksiyasidagi xaritada Grenlandiya Afrika bilan deyarli teng ko'rinadi. Aslida ularning maydonlari qanday nisbatda?",
    "a": [
-    "Po'st, mantiya, yadro",
-    "Faqat suv va havo qatlamlari",
-    "Faqat tosh",
-    "Qatlamsiz"
+    "Grenlandiya Afrikadan taxminan 14 marta kichik",
+    "Grenlandiya Afrikadan taxminan 2,5 marta kichik",
+    "Grenlandiya va Afrika maydonlari deyarli teng",
+    "Grenlandiya Afrikadan biroz kattaroq"
    ],
-   "e": "Qatlamlar."
+   "e": "Afrika ~30 mln km², Grenlandiya ~2,2 mln km²; farq yuqori kenglikdagi maydon buzilishi tufayli yashiringan."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Litosfera nima?",
+   "b": "Kartografiya va GIS",
+   "q": "Teng maydonli (ekvivalent) kartografik proyeksiya qanday xususiyatga ega?",
    "a": [
-    "Qattiq tosh qobig'i",
-    "Yerning havo qobig'i",
-    "Yerning suv qobig'i",
-    "Tirik qobiq"
+    "Maydonlar nisbatini saqlaydi, shakllar esa buziladi",
+    "Burchak va shakllarni saqlaydi, maydonlar buziladi",
+    "Masofalarni barcha yo'nalishlarda o'zgarishsiz saqlaydi",
+    "Shakl va maydonni bir vaqtda to'liq saqlaydi"
    ],
-   "e": "Litosfera."
+   "e": "Sferani tekislikka bir vaqtda ham shakl, ham maydon saqlangan holda tasvirlab bo'lmaydi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Gidrosfera nima?",
+   "b": "Kartografiya va GIS",
+   "q": "Yillik yog'in miqdori bir xil bo'lgan nuqtalarni tutashtiruvchi chiziqlar qanday ataladi?",
    "a": [
-    "Yerning suv qobig'i",
-    "Havo qobig'i",
-    "Tosh qobig'i",
-    "Tirik organizmlar qobig'i"
+    "Izogiyetalar",
+    "Izotermalar",
+    "Izobatalar",
+    "Izogipslar"
    ],
-   "e": "Gidrosfera."
+   "e": "Izogiyeta — teng yog'in chizig'i; izoterma harorat, izobata chuqurlik, izogips balandlik uchun."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Atmosfera nima?",
+   "b": "Kartografiya va GIS",
+   "q": "Quyidagi izochiziq va ko'rsatkich juftliklaridan qaysi biri TO'G'RI?",
    "a": [
-    "Yerning havo qobig'i",
-    "Suv qobig'i",
-    "Tosh qobig'i",
-    "Yadro"
+    "Izobata — bir xil chuqurlik",
+    "Izogiyeta — bir xil bosim",
+    "Izobara — bir xil harorat",
+    "Izogips — bir xil sho'rlik darajasi"
    ],
-   "e": "Atmosfera."
+   "e": "Izobatalar dengiz va ko'llarning bir xil chuqurlikdagi nuqtalarini tutashtiradi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Biosfera nima?",
+   "b": "Kartografiya va GIS",
+   "q": "Aholi zichligini ma'muriy birliklar bo'yicha rang intensivligi bilan ko'rsatuvchi tasvirlash usuli qanday ataladi?",
    "a": [
-    "Hayot qobig'i",
-    "Faqat havo qobig'i",
-    "Faqat yadro",
-    "Faqat suv"
+    "Kartogramma",
+    "Kartodiagramma",
+    "Areallar usuli",
+    "Sifat fon usuli"
    ],
-   "e": "Biosfera."
+   "e": "Kartogrammada nisbiy ko'rsatkich ma'muriy birlik ichida rang yoki shtrix to'yinganligi bilan beriladi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Atmosferaning eng quyi qatlami qaysi?",
+   "b": "Kartografiya va GIS",
+   "q": "Har bir viloyat ichiga uning paxta yetishtirish hajmiga mutanosib o'lchamdagi doiracha chizilgan. Bu qaysi tasvirlash usuli?",
    "a": [
-    "Troposfera",
-    "Stratosfera",
-    "Mezosfera",
-    "Termosfera"
+    "Kartodiagramma",
+    "Kartogramma",
+    "Izochiziqlar usuli",
+    "Harakat belgilari usuli"
    ],
-   "e": "Troposfera."
+   "e": "Kartodiagrammada mutlaq miqdor ma'muriy birlik ichida diagramma bilan ko'rsatiladi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Ozon qatlami asosan qaysi qatlamda joylashgan?",
+   "b": "Kartografiya va GIS",
+   "q": "Yuk oqimlari, aholi migratsiyasi va dengiz oqimlari yo'nalishini xaritada ko'rsatish uchun qaysi usul qo'llaniladi?",
    "a": [
+    "Harakat belgilari usuli",
+    "Nuqtali usul",
+    "Sifat fon usuli",
+    "Areallar usuli"
+   ],
+   "e": "Harakat belgilari (strelka, chiziq) obyektning yo'nalishi va hajmini ko'rsatadi."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "GISda yo'l tarmog'i va ma'muriy chegaralar odatda qanday ma'lumot modelida saqlanadi?",
+   "a": [
+    "Vektor modelida",
+    "Raster modelida",
+    "Raqamli balandlik modelida",
+    "Ortofotoplan ko'rinishida"
+   ],
+   "e": "Vektor model obyektlarni nuqta, chiziq va poligon ko'rinishida aniq geometriya bilan ifodalaydi."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "GPS qabul qilgichi uch o'lchamli (kenglik, uzunlik, balandlik) joylashuvni aniqlashi uchun kamida nechta sun'iy yo'ldosh signali kerak?",
+   "a": [
+    "4 ta",
+    "2 ta",
+    "3 ta",
+    "6 ta"
+   ],
+   "e": "Uchta koordinata va qabul qilgich soati xatosini topish uchun to'rt noma'lum, demak kamida 4 yo'ldosh kerak."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "Sun'iy yo'ldosh suratlari bo'yicha o'simlik qoplamining holatini baholashda keng qo'llaniladigan ko'rsatkich qaysi?",
+   "a": [
+    "NDVI vegetatsion indeksi",
+    "DEM raqamli balandlik modeli",
+    "UTC vaqt standarti",
+    "WGS-84 ellipsoidi"
+   ],
+   "e": "NDVI qizil va yaqin infraqizil nurlarning qaytishi farqiga asoslanib o'simlik faolligini ko'rsatadi."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "WGS-84 nima?",
+   "a": [
+    "GPSda qo'llaniladigan global geodezik koordinatalar tizimi",
+    "Merkator proyeksiyasining zamonaviy xalqaro nomi",
+    "Raqamli balandlik modellari uchun fayl formati",
+    "Topografik xarita varaqlarining xalqaro nomenklatura tizimi"
+   ],
+   "e": "WGS-84 Yer ellipsoidi va koordinatalar boshlanishini belgilovchi butunjahon geodezik tizimdir."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "1:1 000 000 masshtabli xalqaro xarita varag'i qanday o'lchamdagi trapetsiyani egallaydi (kenglik × uzunlik)?",
+   "a": [
+    "4° × 6°",
+    "6° × 4°",
+    "1° × 1°",
+    "15° × 15°"
+   ],
+   "e": "Millionli xarita varaqlari kenglik bo'yicha 4° li qatorlar va uzunlik bo'yicha 6° li kolonnalarga bo'linadi."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "\"Surat al-arz\" (\"Yerning surati\") asari muallifi kim?",
+   "a": [
+    "Muhammad al-Xorazmiy",
+    "Abu Rayhon Beruniy",
+    "Mahmud Koshg'ariy",
+    "Zahiriddin Muhammad Bobur"
+   ],
+   "e": "Al-Xorazmiy bu asarda Ptolemey ma'lumotlarini tuzatib, ko'plab joylarning koordinatalarini keltirgan."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "O'rta Osiyoda Yer globusini yasagan va Yer radiusini o'lchash usulini taklif etgan olim kim?",
+   "a": [
+    "Abu Rayhon Beruniy",
+    "Muhammad al-Xorazmiy",
+    "Abu Ali ibn Sino",
+    "Mirzo Ulug'bek"
+   ],
+   "e": "Beruniy tog' cho'qqisidan ufqning pasayish burchagini o'lchab, Yer radiusini hisoblagan."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "Xarita masshtabi kichraytirilganda (masalan, 1:100 000 dan 1:1 000 000 ga) qaysi jarayon zarur bo'ladi?",
+   "a": [
+    "Kartografik generalizatsiya",
+    "Proyeksiyani almashtirish",
+    "Kesim balandligini kamaytirish",
+    "Shartli belgilarni ko'paytirish"
+   ],
+   "e": "Generalizatsiya — mayda obyektlarni saralash, soddalashtirish va umumlashtirish jarayoni."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "1:10 000 masshtabli xaritada 2 sm × 3 sm o'lchamli to'rtburchak dala tasvirlangan. Uning joydagi maydoni qancha?",
+   "a": [
+    "6 ga",
+    "60 ga",
+    "0,6 ga",
+    "600 ga"
+   ],
+   "e": "1 sm = 100 m; 200 m × 300 m = 60 000 m² = 6 ga."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "1:10 000 masshtabli xaritada kesim balandligi 10 m bo'lgan ikki qo'shni gorizontal orasidagi masofa 1 sm. Yonbag'ir qiyaligi qancha?",
+   "a": [
+    "10% (taxminan 5,7°)",
+    "1% (taxminan 0,6°)",
+    "100% (taxminan 45°)",
+    "10° (taxminan 18%)"
+   ],
+   "e": "Gorizontal masofa 100 m, balandlik farqi 10 m: 10/100 = 10%, bu ~5,7° ga teng."
+  },
+  {
+   "b": "Kartografiya va GIS",
+   "q": "Quyidagilardan qaysi biri xaritaning matematik asosiga KIRMAYDI?",
+   "a": [
+    "Shartli belgilar tizimi",
+    "Kartografik proyeksiya",
+    "Xarita masshtabi",
+    "Geodezik tayanch punktlar"
+   ],
+   "e": "Shartli belgilar xaritaning mazmuni (legenda) qismiga tegishli."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Seysmik ma'lumotlarga ko'ra Yerning qaysi ichki qatlami suyuq holatda?",
+   "a": [
+    "Tashqi yadro",
+    "Ichki yadro",
+    "Astenosfera",
+    "Quyi mantiya"
+   ],
+   "e": "Ko'ndalang seysmik to'lqinlar tashqi yadrodan o'tmaydi, bu uning suyuqligini ko'rsatadi; astenosfera esa faqat plastik."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Litosfera qaysi qatlamlardan tashkil topgan?",
+   "a": [
+    "Yer po'sti va mantiyaning yuqori qattiq qismi",
+    "Yer po'sti va mantiyadagi astenosfera qatlami",
+    "Mantiya va tashqi yadroning yuqori qismi",
+    "Yer po'sti va unga tutash gidrosfera"
+   ],
+   "e": "Litosfera — astenosfera ustida yotgan, po'st va yuqori mantiyadan iborat qattiq qobiq."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Astenosfera deb nimaga aytiladi?",
+   "a": [
+    "Yuqori mantiyadagi nisbatan plastik, yumshoq qatlamga",
+    "Materik po'stining granit qatlamiga",
+    "Tashqi yadroning suyuq qatlamiga",
+    "Okean po'stining bazalt qatlamiga"
+   ],
+   "e": "Litosfera plitalari astenosferaning plastik qatlami ustida siljiydi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Yer po'stining qalinligi qanday taqsimlangan?",
+   "a": [
+    "Okean tubida yupqa (5–10 km), baland tog'lar ostida eng qalin (70 km gacha)",
+    "Materiklarda yupqa (5–10 km), okean tubida eng qalin (70 km gacha)",
+    "Hamma joyda deyarli bir xil, taxminan 35 km atrofida",
+    "Ekvatorda eng qalin (70 km gacha), qutblarda yupqa (5 km gacha)"
+   ],
+   "e": "Okean po'sti yupqa bazaltli, materik po'sti esa qalin bo'lib, tog'lar ostida \"tog' ildizlari\" hosil qiladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Materik po'stidan farqli ravishda okean po'stida odatda qaysi qatlam bo'lmaydi?",
+   "a": [
+    "Granit-metamorfik qatlam",
+    "Bazalt qatlami",
+    "Cho'kindi jinslar qatlami",
+    "Moxorovichich chegarasi"
+   ],
+   "e": "Okean po'sti cho'kindi va bazalt qatlamlaridan iborat, granit qatlami unda deyarli yo'q."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Litosfera plitalari bir-biridan uzoqlashadigan chegaralarda qanday relyef shakllari hosil bo'ladi?",
+   "a": [
+    "O'rta okean tizmalari va rift vodiylari",
+    "Chuqur okean novlari va orol yoylari",
+    "Burmali baland tog' tizmalari",
+    "Materik yonbag'irlari va shelflar"
+   ],
+   "e": "Ajralish zonalarida mantiyadan ko'tarilgan magma yangi okean po'stini hosil qiladi (spreding)."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Himolay tog'larining hosil bo'lishiga qaysi jarayon sabab bo'lgan?",
+   "a": [
+    "Hindiston va Yevrosiyo materik plitalarining to'qnashuvi",
+    "Okean plitasining materik plitasi ostiga botishi",
+    "Ikki litosfera plitasining bir-biridan ajralishi",
+    "Mantiyadagi issiq nuqta ustida kuchli vulqonlar faolligi"
+   ],
+   "e": "Ikki materik plitasi to'qnashganda po'st burmalanib, eng baland yosh tog'lar hosil bo'ladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Mariana novi singari chuqur okean novlari qanday jarayon natijasida hosil bo'ladi?",
+   "a": [
+    "Bir okean plitasining boshqa plita ostiga botishi (subduksiya)",
+    "Ikki materik plitasining yonma-yon siljishi",
+    "O'rta okean tizmasida plitalarning ajralishi",
+    "Okean tubidagi cho'kindilarning zichlashishi"
+   ],
+   "e": "Subduksiya zonasida botayotgan plita bo'ylab chuqur nov va unga parallel vulqonli orol yoylari hosil bo'ladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Gavayi orollari zanjirining hosil bo'lishi qanday tushuntiriladi?",
+   "a": [
+    "Okean plitasi mantiyaning issiq nuqtasi ustidan siljib o'tishi",
+    "Ikki okean plitasining to'qnashuvi va subduksiya",
+    "O'rta okean tizmasidagi spreding jarayoni",
+    "Materik plitasining parchalanib, bo'laklarga ajralishi"
+   ],
+   "e": "Issiq nuqta joyida qoladi, plita siljigani sababli vulqonlar zanjir bo'lib, yoshi bo'yicha tartiblanadi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Magmaning Yer po'sti ichida sekin sovishidan hosil bo'lgan yirik kristalli tog' jinsi qaysi?",
+   "a": [
+    "Granit",
+    "Bazalt",
+    "Ohaktosh",
+    "Marmar"
+   ],
+   "e": "Granit — intruziv magmatik jins; bazalt esa yuzaga otilib tez sovigan effuziv jins."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Qaysi juftlikda dastlabki tog' jinsi va undan hosil bo'lgan metamorfik jins to'g'ri ko'rsatilgan?",
+   "a": [
+    "Ohaktosh → marmar",
+    "Qumtosh → granit",
+    "Bazalt → ohaktosh",
+    "Granit → bazalt"
+   ],
+   "e": "Ohaktosh yuqori harorat va bosimda qayta kristallanib marmarga aylanadi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Quyidagilardan qaysi biri organik kelib chiqishli cho'kindi tog' jinsi?",
+   "a": [
+    "Toshko'mir",
+    "Granit",
+    "Kvarsit",
+    "Gneys"
+   ],
+   "e": "Toshko'mir qadimgi o'simlik qoldiqlarining ko'milishi va o'zgarishidan hosil bo'lgan."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Cho'llarda sutkalik harorat keskin o'zgarishi natijasida tog' jinslarining yorilib, parchalanishi qanday jarayon?",
+   "a": [
+    "Fizik nurash",
+    "Kimyoviy nurash",
+    "Biologik nurash",
+    "Eol akkumulyatsiyasi"
+   ],
+   "e": "Harorat tebranishida minerallar turlicha kengayib-qisqarib, jins mexanik parchalanadi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Karst relyef shakllari (g'orlar, voronkalar) qanday jarayon natijasida hosil bo'ladi?",
+   "a": [
+    "Ohaktosh, gips kabi eruvchan jinslarning suvda erishi",
+    "Shamolning qum zarralarini uchirib, jinslarni silliqlashi",
+    "Muzlikning harakatlanib tog' jinslarini o'yib ketishi",
+    "Daryo qirg'oqlarining yon eroziya bilan yuvilishi"
+   ],
+   "e": "Karbonat angidrid erigan suv ohaktosh va gipsni eritib, yer osti bo'shliqlarini hosil qiladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Morena deb nimaga aytiladi?",
+   "a": [
+    "Muzlik olib kelib yotqizgan tog' jinslari to'plamiga",
+    "Shamol uyib to'plagan qum tepaligiga",
+    "Daryo yotqizgan allyuvial terrasaga",
+    "Vulqondan otilgan kul qatlamiga"
+   ],
+   "e": "Muzlik harakati davomida yemirilgan jinslarni tashib, chekkalari va oxirida morena uyumlarini hosil qiladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Barxanning qaysi yonbag'ri tik bo'ladi?",
+   "a": [
+    "Shamolga teskari (pana) tomondagi yonbag'ri",
+    "Shamolga qaragan tomondagi yonbag'ri",
+    "Shimolga qaragan yonbag'ri, shamoldan qat'i nazar",
+    "Janubga qaragan yonbag'ri, Quyosh ta'sirida"
+   ],
+   "e": "Shamol qumni qiya yuzi bo'ylab ko'tarib, pana tomonga to'kadi, shuning uchun u tik bo'ladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Lyoss yotqiziqlari keng tarqalgan adirlarda ayniqsa tez rivojlanadigan relyef shakli qaysi?",
+   "a": [
+    "Jarliklar",
+    "Barxanlar",
+    "Karst g'orlari",
+    "Morenalar"
+   ],
+   "e": "Lyoss oson yuviladi, shuning uchun vaqtinchalik oqimlar unda tez chuqur jarliklar hosil qiladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Zilzila episentri va gipotsentri qanday farqlanadi?",
+   "a": [
+    "Episentr — gipotsentrning Yer yuzasidagi proyeksiyasi",
+    "Gipotsentr — episentrning Yer yuzasidagi proyeksiyasi",
+    "Episentr — seysmik to'lqinlar eng kuchsiz yetgan nuqta",
+    "Gipotsentr — vulqon kraterining eng chuqur nuqtasi"
+   ],
+   "e": "Gipotsentr — Yer ichidagi zilzila o'chog'i, episentr — uning ustidagi yuza nuqtasi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Zilzila magnitudasi va intensivligi (balli) o'rtasidagi farq nimada?",
+   "a": [
+    "Magnituda ajralgan energiyani, ball esa muayyan joydagi ta'sir kuchini ifodalaydi",
+    "Magnituda muayyan joydagi vayronalarni, ball esa ajralgan umumiy energiyani ifodalaydi",
+    "Ikkalasi bir xil kattalik bo'lib, faqat turli shkalada o'lchanadi",
+    "Magnituda zilzila davomiyligini, ball esa o'choq chuqurligini ifodalaydi"
+   ],
+   "e": "Bir zilzilaning magnitudasi bitta, balli esa episentrdan uzoqlashgan sari kamayadi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Toshkentda shaharning katta qismini vayron qilgan kuchli zilzila qaysi yilda sodir bo'lgan?",
+   "a": [
+    "1966-yilda",
+    "1976-yilda",
+    "1948-yilda",
+    "1988-yilda"
+   ],
+   "e": "1966-yil 26-aprelda Toshkent zilzilasi sodir bo'lgan; 1976 — Gazli, 1948 — Ashxobod, 1988 — Spitak."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Odam paydo bo'lgan va hozir ham davom etayotgan geologik era qaysi?",
+   "a": [
+    "Kaynozoy",
+    "Mezozoy",
+    "Paleozoy",
+    "Proterozoy"
+   ],
+   "e": "Kaynozoy erasi ~66 mln yil oldin boshlangan, odam uning to'rtlamchi davrida paydo bo'lgan."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Dinozavrlar gullab-yashnagan va oxirida qirilib ketgan geologik era qaysi?",
+   "a": [
+    "Mezozoy",
+    "Paleozoy",
+    "Kaynozoy",
+    "Proterozoy"
+   ],
+   "e": "Dinozavrlar mezozoy erasida hukmron bo'lgan va bo'r davri oxirida qirilib ketgan."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Alp, Himolay va Pomir tog'lari qaysi burmalanish davrida shakllangan?",
+   "a": [
+    "Alp (kaynozoy) burmalanishida",
+    "Gersin (paleozoy) burmalanishida",
+    "Kaledon burmalanishida",
+    "Baykal burmalanishida"
+   ],
+   "e": "Eng yosh va baland tog'lar kaynozoydagi Alp burmalanishida hosil bo'lgan va hozir ham ko'tarilmoqda."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Ural tog'larining kelib chiqishi va hozirgi relyefi haqidagi qaysi fikr to'g'ri?",
+   "a": [
+    "Gersin burmalanishida hosil bo'lgan, uzoq yemirilgan o'rtacha balandlikdagi tog'lar",
+    "Alp burmalanishida hosil bo'lgan, hozir ham ko'tarilayotgan eng baland tog'lar",
+    "Kaledon burmalanishida hosil bo'lgan, butunlay tekislikka aylangan qadimiy qoldiq tog'lar",
+    "Mezozoy burmalanishida hosil bo'lgan, faol vulqonlarga boy tog'lar"
+   ],
+   "e": "Ural paleozoyda shakllangan, uzoq nurash tufayli balandligi 2 km dan oshmaydi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Platforma deb nimaga aytiladi?",
+   "a": [
+    "Yer po'stining qadimiy, nisbatan barqaror va kam harakatchan qismiga",
+    "Plitalar to'qnashuvi zonasidagi faol tog' hosil bo'luvchi qismga",
+    "Okean tubidagi yosh bazaltli po'st qismiga",
+    "Seysmik jihatdan faol burmali o'lkaga"
+   ],
+   "e": "Platformalar kristalli poydevor va uning ustidagi cho'kindi g'ilofdan iborat bo'lib, yirik tekisliklarga mos keladi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Mutlaq balandligi 0–200 m bo'lgan tekisliklar qanday ataladi?",
+   "a": [
+    "Pasttekisliklar",
+    "Qirlar (balandliklar)",
+    "Yassi tog'liklar",
+    "Botiqlar (depressiyalar)"
+   ],
+   "e": "Pasttekislik 0–200 m, qirlar 200–500 m, yassi tog'liklar 500 m dan baland; botiqlar dengiz sathidan past."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Quruqlikdagi eng past nuqta qaysi hududda joylashgan?",
+   "a": [
+    "O'lik dengiz sohilida",
+    "Kaspiy bo'yi pasttekisligida",
+    "Turfon botig'ida",
+    "Qattara botig'ida"
+   ],
+   "e": "O'lik dengiz sohili dengiz sathidan ~430 m pastda bo'lib, quruqlikdagi eng past joy."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Tinch okeanning \"olovli halqasi\"da vulqon va zilzilalar ko'p bo'lishining asosiy sababi nima?",
+   "a": [
+    "Okean plitalarining qo'shni plitalar ostiga botishi",
+    "O'rta okean tizmalarining materiklar chetidan o'tishi",
+    "Okean suvining iliqligi magmani yuqoriga ko'tarishi",
+    "Qadimgi platformalarning yemirilib cho'kishi"
+   ],
+   "e": "Tinch okean chekkalari bo'ylab subduksiya zonalari joylashgan, bu yerda magma hosil bo'ladi va kuchlanish to'planadi."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Islandiyada faol vulqonlar va geyzerlarning ko'pligi sababi nima?",
+   "a": [
+    "Orol O'rta Atlantika tizmasida, plitalar ajraladigan zonada joylashgan",
+    "Orol ikki materik plitasining to'qnashuv zonasida yotadi",
+    "Orol Tinch okean olovli halqasining shimoliy qismiga kiradi",
+    "Orol qadimgi barqaror platformaning markazida joylashgan"
+   ],
+   "e": "Islandiya spreding zonasi va issiq nuqta ustida joylashgani sababli vulqonizm juda faol."
+  },
+  {
+   "b": "Relyef va geologiya",
+   "q": "Tektonik harakatlar natijasida Yer po'stining ko'tarilgan bloki va cho'kkan bloki qanday ataladi?",
+   "a": [
+    "Gorst va graben",
+    "Antiklinal va sinklinal",
+    "Kuesta va kanyon",
+    "Barxan va do'nglik"
+   ],
+   "e": "Uzilmalar bo'ylab ko'tarilgan blok gorst, cho'kkani graben deyiladi; antiklinal va sinklinal esa burmalardir."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Troposferada harorat har 1 km ko'tarilganda ~6°C pasayadi. Yer yuzasida +24°C bo'lsa, 3 km balandlikda harorat qancha bo'ladi?",
+   "a": [
+    "+6°C",
+    "+21°C",
+    "+18°C",
+    "−6°C"
+   ],
+   "e": "3 km × 6°C = 18°C; 24 − 18 = +6°C."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Tog' etagi 500 m balandlikda, harorat +20°C. Cho'qqi 3500 m balandlikda bo'lsa, u yerda harorat taxminan qancha (har 1 km da 6°C)?",
+   "a": [
+    "+2°C",
+    "−1°C",
+    "+17°C",
+    "+8°C"
+   ],
+   "e": "Nisbiy balandlik 3 km, pasayish 18°C: 20 − 18 = +2°C."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Qutb yog'dusi (qutb nurlari) atmosferaning qaysi qatlamida kuzatiladi?",
+   "a": [
+    "Termosferada",
     "Stratosferada",
     "Troposferada",
-    "Litosferada",
-    "Gidrosferada"
+    "Mezosferada"
    ],
-   "e": "Ozon."
+   "e": "Quyosh shamoli zarralari termosferadagi (ionosferadagi) gaz atomlarini 100 km dan yuqorida nurlantiradi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Havo tarkibida eng ko'p gaz qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Ozon qatlamining eng zich qismi atmosferaning qaysi qatlamida joylashgan?",
    "a": [
-    "Azot (taxminan 78%)",
-    "Kislorod (taxminan 78%)",
-    "Karbonat angidrid",
-    "Vodorod"
+    "Stratosferada, taxminan 20–25 km balandlikda",
+    "Troposferaning yuqori qismida, 8–10 km balandlikda",
+    "Mezosferada, taxminan 60–70 km balandlikda",
+    "Termosferada, taxminan 100–120 km balandlikda"
    ],
-   "e": "Azot."
+   "e": "Ozon ultrabinafsha nurlarni yutadigan asosiy qatlam stratosferada joylashgan."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Kislorod havoning necha foizini tashkil etadi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Troposferaning qalinligi qayerda eng katta va taxminan qancha?",
    "a": [
-    "Taxminan 21%",
-    "78%",
-    "1%",
-    "50%"
+    "Ekvatorda, 16–18 km",
+    "Qutblarda, 16–18 km",
+    "Tropiklarda, 40–50 km",
+    "Qutblarda, 8–10 km"
    ],
-   "e": "Kislorod."
+   "e": "Ekvatorda kuchli konveksiya havoni yuqoriga ko'taradi, qutblarda troposfera 8–10 km ga yupqalashadi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Balandlik oshgan sari troposferada harorat qanday o'zgaradi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Tog' etagida bosim 760 mm sim. ust., cho'qqida 655 mm. Bosim har 10,5 m ko'tarilganda 1 mm pasaysa, tog'ning nisbiy balandligi qancha?",
    "a": [
-    "Har km da 6 °C pasayadi",
-    "Har 1 km da 6 °C oshadi",
+    "Taxminan 1100 m",
+    "Taxminan 105 m",
+    "Taxminan 655 m",
+    "Taxminan 10 500 m"
+   ],
+   "e": "Bosim farqi 105 mm; 105 × 10,5 m ≈ 1100 m."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Passat shamollari qayerdan qayerga esadi?",
+   "a": [
+    "Subtropik yuqori bosim mintaqalaridan ekvatorial past bosimga",
+    "Ekvatorial past bosim mintaqasidan subtropik kengliklarga",
+    "Qutbiy yuqori bosimdan mo'tadil kengliklarning past bosimli hududlariga",
+    "Mo'tadil kengliklardan subtropik past bosim mintaqalariga"
+   ],
+   "e": "Havo yuqori bosimdan past bosim tomon harakatlanadi; 30° atrofidagi yuqori bosimdan ekvatorga passatlar esadi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Shimoliy yarimsharda passatlar qaysi yo'nalishda esadi?",
+   "a": [
+    "Shimoli-sharqdan",
+    "Janubi-sharqdan",
+    "Shimoli-g'arbdan",
+    "Janubi-g'arbdan"
+   ],
+   "e": "Ekvatorga intilgan havo Koriolis kuchi ta'sirida o'ngga og'ib, shimoli-sharqiy passatni hosil qiladi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "G'arbiy Yevropa qirg'oqlari xuddi shu kenglikdagi Sharqiy Yevropaga nisbatan qishda ancha iliq. Asosiy sabab nima?",
+   "a": [
+    "G'arbiy havo oqimlari va iliq Shimoliy Atlantika oqimi ta'siri",
+    "G'arbiy Yevropaning dengiz sathidan pastda joylashgani",
+    "Sharqiy Yevropada yozgi mussonlarning ustunligi",
+    "G'arbiy Yevropada Quyosh radiatsiyasining ko'pligi"
+   ],
+   "e": "Mo'tadil kengliklarda g'arbdan esuvchi shamollar iliq oqim ustidan isigan okean havosini olib keladi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Musson qanday shamol?",
+   "a": [
+    "Yozda okeandan quruqlikka, qishda quruqlikdan okeanga esuvchi shamol",
+    "Sutka davomida yo'nalishini o'zgartiruvchi qirg'oq shamoli",
+    "Tog' tizmasidan pastga tushuvchi iliq va quruq shamol",
+    "Subtropiklardan ekvatorga yil bo'yi bir yo'nalishda esuvchi barqaror shamol"
+   ],
+   "e": "Musson quruqlik va okeanning fasliy turlicha isishi natijasida yo'nalishini yarim yilda o'zgartiradi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Tog' tizmasidan oshib, uning pana yonbag'ri bo'ylab pastga tushayotgan havo (fyon) qanday o'zgaradi?",
+   "a": [
+    "Isiydi va quruqlashadi",
+    "Soviydi va namlanadi",
+    "Isiydi va namlanadi",
+    "Soviydi va quruqlashadi"
+   ],
+   "e": "Pastga tushayotgan havo siqilib adiabatik isiydi, nisbiy namligi esa kamayadi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Kunduzi dengizdan quruqlikka, kechasi quruqlikdan dengizga esuvchi mahalliy shamol qanday ataladi?",
+   "a": [
+    "Briz",
+    "Musson",
+    "Fyon",
+    "Bora"
+   ],
+   "e": "Briz quruqlik va suvning sutkalik turlicha isishi va sovishi natijasida paydo bo'ladi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Shimoliy yarimshardagi siklonda (markazida past bosim) havo qanday harakatlanadi?",
+   "a": [
+    "Soat miliga teskari aylanib, markazga yig'iladi",
+    "Soat mili bo'yicha aylanib, chetga tarqaladi",
+    "Soat bo'yicha burilib, markaz tomon oqadi",
+    "Teskari yo'nalishda burilib, chekka tomonga yoyiladi"
+   ],
+   "e": "Havo past bosim markaziga intiladi va Koriolis kuchi ta'sirida o'ngga og'ib, soat miliga teskari aylanma hosil qiladi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Antisiklon hukmron bo'lganda qanday ob-havo kuzatiladi?",
+   "a": [
+    "Ochiq, bulutsiz havo; qishda sovuq, yozda issiq",
+    "Bulutli, uzoq yog'ingarchilikli va shamolli havo",
+    "Doimiy tuman va mayda yomg'irli nam havo",
+    "Kuchli momaqaldiroq, jala va do'lli havo"
+   ],
+   "e": "Antisiklonda havo pastga tushib isiydi va quruqlashadi, bulut hosil bo'lmaydi."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Havoda 8 g/m³ suv bug'i bor, shu haroratda havoni to'yintirish uchun 16 g/m³ kerak. Nisbiy namlik qancha?",
+   "a": [
+    "50%",
+    "200%",
+    "8%",
+    "24%"
+   ],
+   "e": "Nisbiy namlik = 8 / 16 × 100% = 50%."
+  },
+  {
+   "b": "Iqlim va atmosfera",
+   "q": "Havodagi suv bug'i miqdori o'zgarmagan holda harorat ko'tarilsa, nisbiy namlik qanday o'zgaradi?",
+   "a": [
+    "Kamayadi",
+    "Ortadi",
     "O'zgarmaydi",
-    "Har 1 km da 50 °C pasayadi"
+    "Avval ortib, so'ng kamayadi"
    ],
-   "e": "Gradiyent."
+   "e": "Harorat ortishi bilan to'yinish uchun zarur bug' miqdori ortadi, shuning uchun nisbiy namlik pasayadi."
   },
   {
-   "b": "Yer — sayyora",
-   "q": "Atmosfera bosimi qaysi asbob bilan o'lchanadi?",
+   "b": "Iqlim va atmosfera",
+   "q": "\"Shudring nuqtasi\" deb nimaga aytiladi?",
    "a": [
-    "Barometr",
-    "Termometr",
-    "Gigrometr",
-    "Anemometr"
+    "Havodagi suv bug'i to'yinish holatiga keladigan haroratga",
+    "Havo eng ko'p namlik ola oladigan bosimga",
+    "Suvning muzga aylanadigan haroratiga",
+    "Bulutlar hosil bo'la boshlaydigan bosimga"
    ],
-   "e": "Barometr."
+   "e": "Havo shudring nuqtasigacha sovisa, ortiqcha bug' kondensatsiyalanib shudring yoki tuman hosil qiladi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Yer yuzida nechta materik bor?",
+   "b": "Iqlim va atmosfera",
+   "q": "Quyidagilardan qaysi biri asosiy iqlim hosil qiluvchi omillar qatoriga KIRMAYDI?",
    "a": [
-    "Oltita",
-    "To'rtta, faqat Yevrosiyo, Afrika, Amerika va Avstraliya",
-    "O'nta",
-    "Uchta"
+    "Joyning geologik yoshi",
+    "Joyning geografik kengligi",
+    "Okeandan uzoqligi",
+    "Relyef va mutlaq balandlik"
    ],
-   "e": "Materiklar."
+   "e": "Iqlimni Quyosh radiatsiyasi, atmosfera sirkulyatsiyasi va yer yuzasi xususiyatlari belgilaydi, jinslar yoshi emas."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Eng katta materik qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Bir kenglikda yotgan ikki joydan biri okean bo'yida, ikkinchisi materik ichkarisida. Materik ichkarisidagi joy uchun nima xos?",
    "a": [
-    "Yevrosiyo",
-    "Afrika, chunki u ekvator bo'ylab eng keng joylashgan",
-    "Avstraliya",
-    "Antarktida"
+    "Yillik harorat amplitudasi katta, yog'in kam",
+    "Yillik harorat amplitudasi kichik, yog'in ko'p",
+    "Qishi iliq, yozi salqin va nam",
+    "Harorat tebranishi kichik, havo quruq"
    ],
-   "e": "Yevrosiyo."
+   "e": "Okeandan uzoqlashgan sari iqlim kontinentallashadi: harorat tebranishi ortadi, yog'in kamayadi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Eng kichik materik qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Yer yuzida eng past havo harorati qayd etilgan joy qayerda joylashgan?",
    "a": [
-    "Avstraliya",
-    "Yevrosiyo",
-    "Afrika",
-    "Janubiy Amerika"
+    "Antarktidadagi Vostok stansiyasi",
+    "Sharqiy Sibirdagi Oymyakon",
+    "Grenlandiya muz qalqonining markaziy qismi",
+    "Alyaskadagi Denali cho'qqisi"
    ],
-   "e": "Avstraliya."
+   "e": "Vostok stansiyasida −89,2°C qayd etilgan, bu eng past o'lchangan havo haroratidir."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Eng sovuq materik qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Yer yuzidagi eng nam joylardan biri — Cherrapunji qayerda joylashgan va bu yerda yog'in ko'pligining sababi nima?",
    "a": [
-    "Antarktida",
-    "Afrika",
-    "Avstraliya",
-    "Yevrosiyo"
+    "Hindistonda; yozgi musson Himolay oldi tog'lariga urilishi",
+    "Braziliyada; Amazonka ustidagi passatlarning to'qnashuvi",
+    "Indoneziyada; ekvatorial konveksiyaning yil bo'yi kuchliligi",
+    "Kamerunda; iliq Gvineya oqimining yaqinligi"
    ],
-   "e": "Antarktida."
+   "e": "Bengal qo'ltig'idan kelgan nam musson havosi tog' yonbag'iriga ko'tarilib, juda ko'p yog'in beradi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Eng issiq materik qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "B.P. Alisov tasnifi bo'yicha Yerda nechta asosiy va nechta o'tkinchi iqlim mintaqasi ajratiladi (asosiy va o'tkinchi)?",
    "a": [
-    "Afrika",
-    "Antarktida",
-    "Yevrosiyo",
-    "Shimoliy Amerika"
+    "7 va 6",
+    "6 va 7",
+    "4 va 4",
+    "5 va 8"
    ],
-   "e": "Afrika."
+   "e": "Asosiy: ekvatorial, 2 tropik, 2 mo'tadil, arktik va antarktik; o'tkinchi: 2 subekvatorial, 2 subtropik, subarktik va subantarktik."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Eng katta okean qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Subekvatorial iqlimga qanday xususiyat xos?",
    "a": [
-    "Tinch okeani",
-    "Atlantika okeani, Yevropa va Amerika orasidagi",
-    "Hind okeani",
-    "Shimoliy Muz okeani"
+    "Yozi nam (ekvatorial havo), qishi quruq (tropik havo)",
+    "Yil bo'yi nam va issiq, fasllar bir-biridan deyarli farqlanmaydi",
+    "Yil bo'yi quruq va issiq, yog'in juda kam",
+    "Yozi quruq va issiq, qishi iliq va nam"
    ],
-   "e": "Tinch."
+   "e": "Subekvatorial mintaqada fasllarga qarab ekvatorial va tropik havo massalari almashinadi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Eng kichik okean qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "O'rta dengiz tipidagi subtropik iqlimga nima xos?",
    "a": [
-    "Shimoliy Muz okeani",
-    "Tinch okeani",
-    "Atlantika",
-    "Hind"
+    "Yozi issiq va quruq, qishi iliq va yomg'irli",
+    "Yozi issiq va yomg'irli, qishi sovuq va quruq",
+    "Yil bo'yi bir tekis nam va iliq",
+    "Yozi salqin va nam, qishi qattiq sovuq"
    ],
-   "e": "SMO."
+   "e": "Yozda tropik antisiklonlar, qishda mo'tadil kenglik siklonlari ta'sir etadi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Dunyo okeanining eng chuqur joyi qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Issiqxona effektini kuchaytiruvchi asosiy gazlar qaysilar?",
    "a": [
-    "Mariana botig'i",
-    "Kaspiy dengizi tubi",
-    "Baykal ko'li",
-    "Qora dengiz"
+    "Karbonat angidrid, metan va suv bug'i",
+    "Azot, kislorod va argon",
+    "Vodorod, geliy va neon",
+    "Azot, vodorod va kislorod"
    ],
-   "e": "Mariana ~11 km."
+   "e": "Bu gazlar Yer yuzasidan chiqayotgan infraqizil nurlanishni yutib, atmosferani isitadi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Dunyodagi eng baland cho'qqi qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Kontinental tropik havo massasi qanday xususiyatga ega?",
    "a": [
-    "Everest (Jomolungma)",
-    "Elbrus, Kavkaz tog'larida",
-    "Kilimanjaro",
-    "Mont Blan"
+    "Issiq va quruq",
+    "Issiq va nam",
+    "Sovuq va quruq",
+    "Salqin va nam"
    ],
-   "e": "8848 m."
+   "e": "U tropik kengliklardagi cho'llar ustida shakllanadi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Everest qaysi tog' tizimida joylashgan?",
+   "b": "Iqlim va atmosfera",
+   "q": "Iliq front o'tishi bilan odatda qanday ob-havo kuzatiladi?",
    "a": [
-    "Himolay",
-    "And",
-    "Alp",
-    "Ural"
+    "Uzoq davom etadigan qatlamli yomg'ir, so'ngra isish",
+    "Qisqa kuchli jala va momaqaldiroq, so'ngra sovish",
+    "Bulutsiz ochiq havo va keskin bosim ortishi",
+    "Kuchli shamol va qor bo'roni, so'ngra qattiq sovuq tushishi"
    ],
-   "e": "Himolay."
+   "e": "Iliq havo sovuq havo ustiga sekin ko'tarilib, keng qatlam-yomg'ir bulutlarini hosil qiladi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Dunyodagi eng uzun tog' tizimi qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Quyidagi yuzalardan qaysi birining albedosi (Quyosh nurini qaytarish qobiliyati) eng yuqori?",
    "a": [
-    "And tog'lari",
-    "Ural tog'lari",
-    "Alp tog'lari",
-    "Tyanshan"
+    "Yangi yoqqan qor",
+    "Haydalgan qora tuproq",
+    "Ignabargli o'rmon",
+    "Ochiq okean suvi"
    ],
-   "e": "And."
+   "e": "Toza qor tushgan radiatsiyaning 80–90% ini qaytaradi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Dunyodagi eng katta cho'l qaysi (issiq)?",
+   "b": "Iqlim va atmosfera",
+   "q": "Troposfera asosan qanday isiydi?",
    "a": [
-    "Sahroi Kabir",
-    "Qizilqum, O'rta Osiyodagi",
-    "Gobi",
-    "Kalahari"
+    "Pastdan, isigan Yer yuzasining nurlanishi orqali",
+    "Yuqoridan, Quyosh nurlarini bevosita yutish orqali",
+    "Ozon qatlamidan tarqalayotgan issiqlik hisobiga",
+    "Yer yadrosidan chiqayotgan ichki issiqlik hisobiga"
    ],
-   "e": "Sahara."
+   "e": "Quyosh nurlari havodan deyarli o'tib ketadi, yer yuzasi isib, uzun to'lqinli nurlanish bilan havoni isitadi."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Eng katta ko'l (maydoni bo'yicha) qaysi?",
+   "b": "Iqlim va atmosfera",
+   "q": "Soat 1, 7, 13 va 19 da havo harorati +2°C, +6°C, +10°C va +4°C bo'ldi. Sutkalik o'rtacha harorat va sutkalik amplituda (tartib bilan) qancha?",
    "a": [
-    "Kaspiy dengizi",
-    "Baykal ko'li, eng chuqur ko'l",
-    "Viktoriya",
-    "Orol"
+    "+5,5°C va 8°C",
+    "+5,5°C va 12°C",
+    "+6°C va 8°C",
+    "+22°C va 8°C"
    ],
-   "e": "Kaspiy."
+   "e": "O'rtacha (2+6+10+4)/4 = 5,5°C; amplituda eng yuqori va eng past farqi: 10 − 2 = 8°C."
   },
   {
-   "b": "Materiklar va okeanlar",
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Gidrosferadagi suvning eng katta qismi qayerda to'plangan?",
+   "a": [
+    "Dunyo okeanida (taxminan 96–97%)",
+    "Muzliklarda (taxminan 70%)",
+    "Yer osti suvlarida (taxminan 30%)",
+    "Daryo va ko'llarda (taxminan 10%)"
+   ],
+   "e": "Suvning asosiy qismi sho'r okean suvi; 70% va 30% ko'rsatkichlari chuchuk suv tarkibiga tegishli."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Yer sharidagi chuchuk suvning asosiy qismi qayerda saqlanadi?",
+   "a": [
+    "Muzliklar va doimiy qorlarda",
+    "Daryo va ko'llarda",
+    "Atmosferadagi suv bug'ida",
+    "Botqoq va tuproq namligida"
+   ],
+   "e": "Chuchuk suvning taxminan uchdan ikki qismi Antarktida va Grenlandiya muzliklarida."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Okean suvining sho'rligi 35‰ bo'lsa, 2 kg suvda qancha tuz erigan?",
+   "a": [
+    "70 g",
+    "35 g",
+    "7 g",
+    "700 g"
+   ],
+   "e": "35‰ — 1 kg suvda 35 g tuz; 2 kg da 70 g."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Qizil dengizning sho'rligi Boltiq dengizinikidan ancha yuqori bo'lishining sababi nima?",
+   "a": [
+    "Qizil dengizda bug'lanish katta, daryolar deyarli quyilmaydi",
+    "Qizil dengizga ko'plab sho'r daryolar quyiladi",
+    "Boltiq dengizida bug'lanish katta, yog'in esa kam",
+    "Qizil dengiz tubidagi qadimgi tuz qatlamlari suvda doimiy eriydi"
+   ],
+   "e": "Tropik cho'llar orasidagi Qizil dengizda bug'lanish yog'in va oqimdan ancha ko'p, Boltiq esa ko'p daryolardan chuchuk suv oladi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Quyidagi okean oqimlaridan qaysi biri SOVUQ oqim?",
+   "a": [
+    "Kanar oqimi",
+    "Golfstrim",
+    "Kurosio",
+    "Braziliya oqimi"
+   ],
+   "e": "Kanar oqimi yuqori kengliklardan ekvator tomon oqib, Afrikaning shimoli-g'arbiy qirg'oqlarini sovutadi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Atakama cho'lining okean bo'yida joylashganiga qaramay o'ta quruq bo'lishiga asosiy sabab nima?",
+   "a": [
+    "Sovuq Peru oqimi havoni pastdan sovutib, yog'in hosil bo'lishiga to'sqinlik qiladi",
+    "Iliq oqim qirg'oq havosini isitib, bulutlarni tarqatib yuboradi",
+    "Musson shamollari namlikni yil bo'yi okeanga olib ketadi",
+    "Cho'l okean sathidan juda baland platoda joylashgan"
+   ],
+   "e": "Pastki qatlami sovuq havo barqaror bo'lib, konveksiya va yomg'ir bulutlari hosil bo'lmaydi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "El-Ninyo hodisasi nima?",
+   "a": [
+    "Tinch okeanning ekvatorial sharqiy qismida suvning anomal isishi",
+    "Atlantika okeanining shimolida suvning anomal sovishi",
+    "Hind okeanida yozgi mussonning keskin kuchayishi",
+    "Arktikada dengiz muzlarining keskin ko'payishi"
+   ],
+   "e": "El-Ninyo vaqtida Peru qirg'oqlarida sovuq suv ko'tarilishi susayadi va global ob-havo o'zgaradi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Ikki qo'shni daryo havzasini ajratib turuvchi chiziq qanday ataladi?",
+   "a": [
+    "Suvayirg'ich",
+    "Qayir",
+    "Delta",
+    "Irmoq"
+   ],
+   "e": "Suvayirg'ich — yog'in suvlarini turli daryo havzalariga taqsimlovchi chiziq."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Amudaryo va Sirdaryoda eng ko'p suv qachon va nima hisobiga kuzatiladi?",
+   "a": [
+    "Yozda, tog'lardagi qor va muzliklar erishi hisobiga",
+    "Qishda, tekisliklarga yoqqan qor va yomg'irlar hisobiga",
+    "Bahor boshida, tekislikdagi qor erishi hisobiga",
+    "Kuzda, musson yomg'irlari hisobiga"
+   ],
+   "e": "Bu daryolar qor-muzlik suvlaridan to'yinadi, shuning uchun to'lin suv issiq yoz oylariga to'g'ri keladi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Daryo boshlanishi 1200 m, quyilishi 200 m balandlikda, uzunligi 500 km. Daryoning o'rtacha nishabligi qancha?",
+   "a": [
+    "2 m/km",
+    "0,5 m/km",
+    "2,8 m/km",
+    "20 m/km"
+   ],
+   "e": "Tushish 1000 m; 1000 : 500 = 2 m/km."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Daryo ko'ndalang kesimi yuzasi 50 m², oqim tezligi 2 m/s. Suv sarfi qancha?",
+   "a": [
+    "100 m³/s",
+    "25 m³/s",
+    "52 m³/s",
+    "1000 m³/s"
+   ],
+   "e": "Suv sarfi = kesim yuzasi × tezlik = 50 × 2 = 100 m³/s."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Temza va Sent-Lorens kabi daryolar quyilishida delta emas, estuariy hosil bo'lishining asosiy sababi nima?",
+   "a": [
+    "Kuchli qalqish-qaytish oqimlari yotqiziqlarni yuvib ketadi",
+    "Daryolar juda kam suvli va oqimi sekin",
+    "Daryolar tog'lardan ko'p loyqa olib keladi",
+    "Quyilish joyida qirg'oq tez ko'tarilmoqda"
+   ],
+   "e": "Kuchli dengiz oqimlari daryo keltirgan cho'kindilarni to'planishiga yo'l qo'ymay, voronkasimon quyilish hosil qiladi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Qaysi juftlikda ko'l va uning havzasi kelib chiqishi TO'G'RI ko'rsatilgan?",
+   "a": [
+    "Sarez ko'li — tog' qulashidan hosil bo'lgan to'siq ko'l",
+    "Baykal ko'li — muzlik o'yib ketgan havzadagi ko'l",
+    "Kaspiy dengizi — vulqon kraterida hosil bo'lgan ko'l",
+    "Viktoriya ko'li — karst eruvchanligidan hosil bo'lgan ko'l"
+   ],
+   "e": "Sarez ko'li 1911-yildagi zilzila tufayli ulkan tog' qulab, Murg'ob daryosini to'sib qo'yishidan paydo bo'lgan."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Oqmaydigan ko'llarning ko'pincha sho'r bo'lishiga sabab nima?",
+   "a": [
+    "Suv bug'lanish orqali sarflanib, tuzlar havzada to'planadi",
+    "Ularning tubidan dengiz suvi sizib kirib turadi",
+    "Ularga asosan yer osti mineral suvlari quyiladi",
+    "Ular faqat tropik cho'llarda joylashgan"
+   ],
+   "e": "Oqmaydigan ko'ldan suv faqat bug'lanadi, daryolar keltirgan tuzlar esa yillar davomida yig'iladi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
    "q": "Dunyodagi eng chuqur ko'l qaysi?",
    "a": [
     "Baykal",
+    "Tanganika",
     "Kaspiy",
-    "Viktoriya",
     "Issiqko'l"
    ],
-   "e": "Baykal ~1642 m."
+   "e": "Baykalning chuqurligi ~1640 m, u ayni paytda eng katta chuchuk suv zaxirasiga ega ko'l."
   },
   {
-   "b": "Materiklar va okeanlar",
-   "q": "Dunyodagi eng uzun daryolardan biri qaysi?",
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Artezian suvlari qanday suvlar?",
    "a": [
-    "Nil",
-    "Amudaryo",
-    "Volga",
-    "Temza"
+    "Ikki suv o'tkazmaydigan qatlam orasidagi bosimli suvlar",
+    "Birinchi suv o'tkazmaydigan qatlam ustidagi grunt suvlari",
+    "Tuproqning yuqori qismidagi vaqtinchalik suvlar",
+    "Vulqonlar yaqinidan chiqadigan issiq mineral suvlar"
    ],
-   "e": "Nil."
+   "e": "Artezian suvi bosim ostida bo'lgani uchun quduqdan o'zi otilib chiqishi mumkin."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Sug'oriladigan yerlarda grunt suvlari sathining ko'tarilishi qanday salbiy oqibatga olib keladi?",
+   "a": [
+    "Ikkilamchi sho'rlanish va botqoqlanish",
+    "Tuproqning shamol eroziyasi kuchayishi",
+    "Jarlik eroziyasi va sel oqimlari",
+    "Qumlarning ko'chishi va cho'llanish"
+   ],
+   "e": "Yuzaga yaqin grunt suvi bug'lanib, tuzlarni tuproq ustki qatlamida to'playdi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Hozirgi zamon qoplama muzliklari asosan qayerda tarqalgan?",
+   "a": [
+    "Antarktida va Grenlandiyada",
+    "Himolay va Pomirda",
+    "Alp va Kavkazda",
+    "Ural va Skandinaviyada"
+   ],
+   "e": "Qoplama muzliklar butun hududni qoplaydi; tog'larda esa tog'-vodiy muzliklari rivojlangan."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Qutbiy o'lkalardan tashqaridagi eng uzun tog' muzliklaridan biri — Fedchenko muzligi qayerda joylashgan?",
+   "a": [
+    "Pomirda (Tojikiston)",
+    "Tyan-Shanda (Qirg'iziston)",
+    "Hisor tizmasida (O'zbekiston)",
+    "Qoraqurumda (Pokiston)"
+   ],
+   "e": "Fedchenko muzligi Pomirda joylashgan, uzunligi 70 km dan ortiq."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Ko'p yillik muzloq yerlar eng keng tarqalgan hudud qaysi?",
+   "a": [
+    "Sharqiy Sibir va Kanadaning shimoli",
+    "G'arbiy va Markaziy Yevropa",
+    "Markaziy Osiyo cho'llari",
+    "Janubiy Amerika pampasi"
+   ],
+   "e": "Qattiq kontinental sovuq qish sharoitida tuproq yillar davomida erimaydi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Okean tubi relyefining qaysi qismi maydon jihatidan eng katta?",
+   "a": [
+    "Okean to'shagi",
+    "Shelf",
+    "Materik yonbag'ri",
+    "Chuqur novlar"
+   ],
+   "e": "Shelf va materik yonbag'ridan keyin keladigan chuqur okean to'shagi okean tubining asosiy qismini egallaydi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Materik sayozligi (shelf) qanday chuqurlik bilan tavsiflanadi?",
+   "a": [
+    "Odatda 200 m gacha",
+    "Odatda 2000–3000 m",
+    "Odatda 4000–6000 m",
+    "Odatda 6000 m dan ortiq"
+   ],
+   "e": "Shelf — materikning suv osti davomi bo'lib, chuqurligi odatda 200 m gacha."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Dunyo okeanining eng chuqur nuqtasi qaysi chuqur novda joylashgan?",
+   "a": [
+    "Mariana novi",
+    "Puerto-Riko novi",
+    "Yava (Zond) novi",
+    "Kuril-Kamchatka novi"
+   ],
+   "e": "Mariana novidagi Chellenjer chuqurligi ~11 km."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Okeanlarda qalqish va qaytish hodisasining asosiy sababi nima?",
+   "a": [
+    "Oy va Quyoshning tortish kuchi",
+    "Doimiy shamollar ta'siri",
+    "Suv osti zilzilalari",
+    "Atmosfera bosimining farqi"
+   ],
+   "e": "Oyning tortishishi okean suvini ikki tomonda \"do'ng\" qilib ko'taradi, Yer aylanib, ular joyni almashtiradi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Tsunami to'lqinlari asosan nima sababli hosil bo'ladi?",
+   "a": [
+    "Suv osti zilzilalari va vulqon otilishlari",
+    "Kuchli tropik bo'ronlar va shamollar",
+    "Oyning kuchli tortishishi",
+    "Iliq va sovuq oqimlar to'qnashuvi"
+   ],
+   "e": "Okean tubining keskin siljishi butun suv qalinligini harakatga keltiradi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Suvning kichik (okean) aylanishi qaysi zanjirdan iborat?",
+   "a": [
+    "Okean — atmosfera — okean",
+    "Okean — atmosfera — quruqlik — daryo — okean",
+    "Quruqlikdagi bug'lanish — shu hududga yog'in",
+    "Okean — quruqlik — yer osti suvlari — okean"
+   ],
+   "e": "Kichik aylanishda okeandan bug'langan suv yana okeanga yog'in bo'lib tushadi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Orol dengizi sathining keskin pasayishiga asosiy sabab nima?",
+   "a": [
+    "Amudaryo va Sirdaryo suvlarining sug'orish uchun ko'plab olinishi",
+    "Tektonik ko'tarilish natijasida havza tubining sezilarli ko'tarilishi",
+    "Dengiz suvining yer osti bo'shliqlariga sizib ketishi",
+    "Iqlimning sovib, bug'lanishning keskin ortishi"
+   ],
+   "e": "XX asrning 1960-yillaridan sug'orish kengayishi bilan dengizga quyiladigan suv keskin kamaygan."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Kaspiyning \"dengiz\" deb atalishiga qaramay ko'l hisoblanishining asosiy sababi nima?",
+   "a": [
+    "U Dunyo okeani bilan tutashmagan berk havzada joylashgan",
+    "Uning suvi butunlay chuchuk va ichishga yaroqli",
+    "Uning maydoni boshqa dengizlarga nisbatan juda kichik",
+    "U so'nggi muzlik erishidan hosil bo'lgan"
+   ],
+   "e": "Ko'l — okean bilan bevosita aloqasi bo'lmagan suv havzasi; Kaspiy dunyodagi eng katta ko'l."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Nil daryosining quyi oqimida suv toshqini yozning oxiri va kuzga to'g'ri kelishining sababi nima?",
+   "a": [
+    "Efiopiya tog'liklaridagi yozgi yomg'irlar",
+    "O'rta dengizdan kelgan qishki siklonlar",
+    "Atlas tog'laridagi qorlarning erishi",
+    "Sahroi Kabirdagi yer osti suvlarining chiqishi"
+   ],
+   "e": "Ko'k Nil Efiopiya tog'liklaridan boshlanadi, u yerda yozda subekvatorial yomg'irlar yog'adi."
+  },
+  {
+   "b": "Gidrosfera va gidrologiya",
+   "q": "Balxash ko'lining o'ziga xos gidrologik xususiyati nimada?",
+   "a": [
+    "G'arbiy qismi chuchuk, sharqiy qismi sho'rroq",
+    "Sharqiy qismi chuchuk, g'arbiy qismi sho'rroq",
+    "Butun ko'l bir xil darajada sho'r",
+    "Ko'l suvi yil bo'yi muzlamaydi"
+   ],
+   "e": "Asosiy irmoq Ili g'arbiy qismga quyiladi, tor bo'g'oz esa suv almashinuvini cheklaydi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Biogeografiya fani nimani o'rganadi?",
+   "a": [
+    "O'simlik va hayvonlarning Yer yuzida tarqalish qonuniyatlarini",
+    "Organizmlarning hujayra tuzilishi va irsiyatining umumiy mexanizmlarini",
+    "Tuproqlarning kimyoviy tarkibi va unumdorlik darajasini",
+    "Tog' jinslarining hosil bo'lishi va yotish sharoitlarini"
+   ],
+   "e": "Biogeografiya organizmlar va ularning jamoalari tarqalishini hamda bunga ta'sir etuvchi omillarni o'rganadi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Areal deb nimaga aytiladi?",
+   "a": [
+    "Tur yoki boshqa taksonning tarqalish hududiga",
+    "Iqlim sharoiti bir xil bo'lgan yirik tabiiy hududga",
+    "Davlat tomonidan muhofaza qilinadigan tabiiy hududga",
+    "Bir turning ma'lum maydondagi individlar zichligiga"
+   ],
+   "e": "Areal — muayyan tur, urug' yoki oila uchraydigan Yer yuzasi qismi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Faqat Avstraliyada tabiiy holda uchraydigan koala biogeografik jihatdan qanday tur hisoblanadi?",
+   "a": [
+    "Endemik",
+    "Relikt",
+    "Kosmopolit",
+    "Introdutsent"
+   ],
+   "e": "Endemik tur faqat ma'lum cheklangan hududda tarqalgan bo'ladi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Qadimgi geologik davrlarda keng tarqalib, hozirgacha saqlanib qolgan tur yoki jamoa qanday ataladi?",
+   "a": [
+    "Relikt",
+    "Endemik",
+    "Kosmopolit",
+    "Invaziv"
+   ],
+   "e": "Relikt turlar o'tmish tabiiy sharoitining \"tirik guvohlari\" hisoblanadi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Avstraliya zoogeografik oblastining faunasi uchun nima xos?",
+   "a": [
+    "Xaltali va tuxum qo'yuvchi sutemizuvchilar",
+    "Odamsimon maymunlar va fillar",
+    "Bug'ular, ayiqlar va bo'rilar",
+    "Lamalar, yalqovlar va chumolixo'rlar"
+   ],
+   "e": "Avstraliya uzoq vaqt boshqa materiklardan ajralgani sababli bu yerda qadimgi sutemizuvchilar saqlanib qolgan."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Malay arxipelagidagi Uolles chizig'i nimani ajratadi?",
+   "a": [
+    "Osiyo va Avstraliya faunalarini",
+    "Afrika va Yevrosiyo floralarini",
+    "Shimoliy va Janubiy Amerika faunalarini",
+    "Tropik va subtropik o'rmonlarni"
+   ],
+   "e": "Bu chiziq Bali va Lombok orollari orasidan o'tib, ikki xil fauna chegarasini belgilaydi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Yalqov, chumolixo'r va lama qaysi zoogeografik oblastga xos?",
+   "a": [
+    "Neotropik",
+    "Efiop",
+    "Hind-Malay",
+    "Golarktika"
+   ],
+   "e": "Neotropik oblast Janubiy va Markaziy Amerikani o'z ichiga oladi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Tundra zonasida daraxtlar o'smasligining asosiy sababi nima?",
+   "a": [
+    "Yozning qisqa va salqinligi hamda ko'p yillik muzloq",
+    "Yog'inning juda kamligi va havoning o'ta quruqligi",
+    "Tuproqlarning kuchli sho'rlangani va tuz to'planishi",
+    "Qum bo'ronlari va yuqori harorat tebranishlari"
+   ],
+   "e": "Issiqlik yetishmasligi va muzloq tufayli daraxtlar ildiz otib o'sa olmaydi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Tayga zonasida qaysi tuproq tipi asosiy hisoblanadi?",
+   "a": [
+    "Podzol tuproqlar",
+    "Qora tuproqlar",
+    "Qizil tuproqlar",
+    "Bo'z tuproqlar"
+   ],
+   "e": "Sovuq va nam iqlimda ignabargli o'rmon ostida yuvilish kuchli bo'lib, podzol tuproqlar shakllanadi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Eng unumdor qora tuproqlar (chernozemlar) qaysi tabiat zonasida shakllangan?",
+   "a": [
+    "Mo'tadil dasht va o'rmon-dashtda",
+    "Tayga va aralash o'rmonlarda",
+    "Nam ekvatorial o'rmonlarda",
+    "Tundra va o'rmon-tundrada"
+   ],
+   "e": "O't o'simliklarining ildizlari ko'p chirindi to'playdi, yuvilish esa kuchsiz."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Nam ekvatorial o'rmonlarda biomassa juda katta bo'lsa-da, tuproqlar unumsiz. Buning sababi nima?",
+   "a": [
+    "Organik qoldiqlar tez parchalanadi, oziq moddalarni yomg'ir yuvib ketadi",
+    "Tuproq ko'p yillik muzloq ustida shakllanib, isimay qoladi",
+    "Organik qoldiqlar past haroratda parchalanmasdan to'planadi",
+    "Yog'in kamligi sababli tuproq hosil bo'lish jarayoni sust kechadi"
+   ],
+   "e": "Issiq va nam sharoitda chirindi to'planmaydi, moddalar asosan o'simliklarning o'zida aylanadi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Savannalar asosan qaysi iqlim mintaqasiga mos keladi?",
+   "a": [
+    "Subekvatorial",
+    "Ekvatorial",
+    "Mo'tadil kontinental",
+    "O'rta dengiz subtropik"
+   ],
+   "e": "Savannalar nam va quruq fasllar almashinadigan subekvatorial iqlimda rivojlanadi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Baobab, akatsiya, jirafa va zebra qaysi tabiat zonasiga xos?",
+   "a": [
+    "Afrika savannasi",
+    "Afrika nam ekvatorial o'rmoni",
+    "Sahroi Kabir cho'li",
+    "Afrikaning O'rta dengiz bo'yi butazorlari"
+   ],
+   "e": "Siyrak daraxtli o'tloqlar savannaning o'ziga xos landshaftidir."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Tog'larda balandlik mintaqalarining soni nimaga bog'liq?",
+   "a": [
+    "Tog'ning balandligi va geografik kengligiga",
+    "Tog'ning yoshi va tog' jinslarining tarkibiga",
+    "Tog' tizmasining uzunligi va maydoniga",
+    "Tog'ning qaysi materikda joylashganiga"
+   ],
+   "e": "Ekvatorga yaqin va baland tog'larda mintaqalar to'plami to'liqroq bo'ladi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "O'rta Osiyo tog'larida adir mintaqasidan bevosita yuqorida qaysi balandlik mintaqasi joylashadi?",
+   "a": [
+    "Tog'",
+    "Yaylov",
+    "Cho'l",
+    "Nival"
+   ],
+   "e": "Mintaqalar pastdan yuqoriga cho'l — adir — tog' — yaylov tartibida almashinadi, eng yuqorida nival mintaqa."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "O'zbekiston tog'larida archazorlar asosan qaysi balandlik mintaqasida tarqalgan?",
+   "a": [
+    "Tog' mintaqasida",
+    "Cho'l mintaqasida",
+    "Adir mintaqasida",
+    "Yaylov mintaqasida"
+   ],
+   "e": "Archa o'rta balandlikdagi tog' mintaqasining o'ziga xos o'simligi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Qumli cho'llarda keng tarqalgan, ildizi chuqur ketadigan daraxtsimon o'simlik qaysi?",
+   "a": [
+    "Saksovul",
+    "Archa",
+    "Pista",
+    "Do'lana"
+   ],
+   "e": "Saksovul qum ko'chishini to'xtatadi va cho'l sharoitiga yaxshi moslashgan."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Cho'l va adirlarda bahorda tez o'sib, yozgi qurg'oqchilikka qadar hayot siklini tugatadigan bir yillik o'simliklar qanday ataladi?",
+   "a": [
+    "Efemerlar",
+    "Galofitlar",
+    "Gigrofitlar",
+    "Psammofitlar"
+   ],
+   "e": "Efemerlar qisqa nam bahor davridan foydalanib, urug' hosil qilib ulguradi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Sho'r tuproqlarda o'sishga moslashgan o'simliklar qanday ataladi?",
+   "a": [
+    "Galofitlar",
+    "Gigrofitlar",
+    "Psammofitlar",
+    "Efemeroidlar"
+   ],
+   "e": "Galofitlar (masalan, sho'ra, qorasho'ra) hujayralarida tuz to'plashga moslashgan."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Amudaryo va Sirdaryo vodiylaridagi to'qay (tugay) landshaftlari uchun qaysi o'simlik va hayvonlar xos?",
+   "a": [
+    "Turang'il, jiyda va Buxoro bug'usi",
+    "Archa, yong'oq va qor barsi",
+    "Saksovul, selin va jayron",
+    "Do'lana, tobulg'i va tog' echkisi"
+   ],
+   "e": "To'qaylar daryo bo'yidagi nam yerlarda rivojlanib, o'ziga xos hayvonot dunyosiga ega."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Qo'riqxona va milliy bog' o'rtasidagi asosiy farq nimada?",
+   "a": [
+    "Qo'riqxonada xo'jalik faoliyati taqiqlanadi, milliy bog'da muhofaza turizm bilan uyg'unlashadi",
+    "Milliy bog'da har qanday faoliyat taqiqlanadi, qo'riqxonada esa turizm erkin",
+    "Qo'riqxonalar faqat o'simliklarni, milliy bog'lar faqat hayvonlarni muhofaza qiladi",
+    "Qo'riqxonalar xalqaro, milliy bog'lar esa faqat mahalliy ahamiyatga ega"
+   ],
+   "e": "Qo'riqxona — qat'iy muhofaza hududi; milliy bog' esa rekreatsiya va ma'rifiy maqsadlarga ham xizmat qiladi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Qizil kitobga qanday turlar kiritiladi?",
+   "a": [
+    "Kamyob va yo'qolib ketish xavfi ostidagi turlar",
+    "Iqtisodiy ahamiyatga ega ov hayvonlari",
+    "Boshqa hududlardan kelgan invaziv turlar",
+    "Xalq tabobatida keng ishlatiladigan dorivor o'simliklar"
+   ],
+   "e": "Qizil kitob muhofazaga muhtoj turlar ro'yxati va ularning holati haqidagi hujjatdir."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Avstraliyaga keltirilgan quyonlarning tez ko'payib, tabiatga katta zarar yetkazishining asosiy sababi nima?",
+   "a": [
+    "Yangi joyda tabiiy dushmanlari va raqobatchilarining yo'qligi",
+    "Avstraliya iqlimining quyonlar uchun sovuqligi",
+    "Quyonlarning faqat daraxt barglari bilan oziqlanishi",
+    "Avstraliyada o't o'simliklarining juda kamligi"
+   ],
+   "e": "Introdutsent turlar yirtqich va kasalliklar cheklovisiz qolganda invaziv tusga kiradi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "\"Biom\" deganda nima tushuniladi?",
+   "a": [
+    "O'xshash iqlimda shakllangan yirik o'simlik va hayvonot jamoalari majmui",
+    "Bitta ko'ldagi barcha organizmlar va ularning yashash muhiti",
+    "Bitta turning turli hududlardagi barcha populyatsiyalari",
+    "Yer sharidagi barcha tirik organizmlarning umumiy yig'indisi"
+   ],
+   "e": "Tundra, tayga, savanna, cho'l kabi yirik ekologik tizimlar biom deb ataladi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Biosferaning chegaralari qanday belgilanadi?",
+   "a": [
+    "Atmosferaning quyi qismi, butun gidrosfera va litosferaning ustki qismi",
+    "Butun atmosfera, butun gidrosfera va butun litosfera",
+    "Faqat quruqlik yuzasi va daryo-ko'llarning sayoz qismlari",
+    "Troposfera va okeanning ustki 200 metrlik qatlami"
+   ],
+   "e": "Hayot gidrosferaning eng chuqur qismlarigacha, atmosfera va litosferada esa ma'lum balandlik va chuqurlikkacha tarqalgan."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Biosfera haqidagi ta'limotni yaratgan va \"noosfera\" tushunchasini rivojlantirgan olim kim?",
+   "a": [
+    "V.I. Vernadskiy",
+    "V.V. Dokuchayev",
+    "A. Gumboldt",
+    "Ch. Darvin"
+   ],
+   "e": "Vernadskiy tirik moddaning Yer qobiqlaridagi geokimyoviy rolini asoslab bergan."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Tabiat zonalligi qonuni va genetik tuproqshunoslik asoschisi kim?",
+   "a": [
+    "V.V. Dokuchayev",
+    "L.S. Berg",
+    "V.I. Vernadskiy",
+    "P.P. Semyonov-Tyan-Shanskiy"
+   ],
+   "e": "Dokuchayev tuproqni iqlim, o'simlik va tog' jinsi o'zaro ta'sirining mahsuli deb ko'rsatgan."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "O'simliklar geografiyasining asoschilaridan biri bo'lib, And tog'larida balandlik mintaqalanishini o'rgangan olim kim?",
+   "a": [
+    "Aleksandr fon Gumboldt",
+    "Karl Linney",
+    "Charlz Darvin",
+    "Alfred Uolles"
+   ],
+   "e": "Gumboldt Chimboraso vulqoni misolida o'simliklarning balandlik bo'yicha almashinishini tasvirlagan."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Okean orollarida endemik turlar ulushi ayniqsa yuqori bo'lishining sababi nima?",
+   "a": [
+    "Uzoq muddatli geografik izolyatsiya mustaqil evolyutsiyaga olib keladi",
+    "Orollarda iqlim yil davomida har doim issiq va nam bo'ladi",
+    "Orollarda turlar soni materiklarga nisbatan ancha ko'p bo'ladi",
+    "Orollar geologik jihatdan yosh bo'lgani sababli turlar deyarli o'zgarmaydi"
+   ],
+   "e": "Ajralib qolgan populyatsiyalar boshqa turlar bilan aralashmasdan alohida turlarga aylanadi."
+  },
+  {
+   "b": "Biogeografiya",
+   "q": "Quyidagilardan qaysi biri azonal omil ta'siriga misol bo'ladi?",
+   "a": [
+    "Tog'larda balandlik mintaqalarining paydo bo'lishi",
+    "Ekvatordan qutbga tomon tabiat zonalarining almashinishi",
+    "Tundradan taygaga, taygadan aralash o'rmonga o'tish",
+    "Havo haroratining kenglik bo'yicha pasayib borishi"
+   ],
+   "e": "Azonal omillar (relyef, okeandan uzoqlik) kenglik zonalligini buzadi yoki murakkablashtiradi."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Eng sersuv daryo qaysi?",
+   "q": "Maydoni bo'yicha uchinchi o'rinda turadigan materik qaysi?",
+   "a": [
+    "Shimoliy Amerika",
+    "Janubiy Amerika",
+    "Afrika",
+    "Antarktida"
+   ],
+   "e": "Materiklar maydoni bo'yicha: Yevrosiyo, Afrika, Shimoliy Amerika, Janubiy Amerika, Antarktida, Avstraliya."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Qaysi materikni ham ekvator, ham bosh (Grinvich) meridian kesib o'tadi?",
+   "a": [
+    "Afrika",
+    "Janubiy Amerika",
+    "Yevrosiyo",
+    "Antarktida"
+   ],
+   "e": "Janubiy Amerikani faqat ekvator, Yevrosiyo va Antarktidani faqat bosh meridian kesib o'tadi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Ekvator Afrikani deyarli o'rtasidan kesib o'tishi materik tabiatida qanday namoyon bo'ladi?",
+   "a": [
+    "Tabiat zonalari ekvatordan shimol va janubga deyarli simmetrik takrorlanadi",
+    "Materikning deyarli butun hududi yil bo'yi ekvatorial nam iqlimga ega bo'ladi",
+    "Iqlim mintaqalari asosan g'arbdan sharqqa tomon almashinadi",
+    "Materikning shimoliy va janubiy chekkalarida mo'tadil iqlim hukmron"
+   ],
+   "e": "Ekvatorial o'rmondan keyin ikki tomonda savanna, so'ng tropik cho'l va subtropiklar takrorlanadi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Afrikadagi eng katta ko'l va Oq Nil boshlanadigan havza qaysi?",
+   "a": [
+    "Viktoriya",
+    "Tanganika",
+    "Chad",
+    "Malavi"
+   ],
+   "e": "Viktoriya Afrikadagi eng katta ko'l bo'lib, undan Oq Nil oqib chiqadi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Sharqiy Afrikadagi Tanganika va Malavi ko'llarining uzun, tor va chuqur bo'lishining sababi nima?",
+   "a": [
+    "Ular rift yoriqlarida joylashgan",
+    "Ularni qadimgi muzliklar o'yib ketgan",
+    "Ular so'ngan vulqonlar kraterlarida",
+    "Ular daryolarning qoldiq o'zanlari"
+   ],
+   "e": "Sharqiy Afrika rift tizimida po'st cho'zilib, chuqur graben-botiqlar hosil bo'lgan."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Quruqlikdagi eng uzun tog' tizimi qaysi?",
+   "a": [
+    "And",
+    "Himolay",
+    "Qoyali tog'lar",
+    "Ural"
+   ],
+   "e": "And tog'lari Janubiy Amerikaning g'arbiy chekkasi bo'ylab 9 ming km ga cho'zilgan."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Suv miqdori va havzasining maydoni bo'yicha dunyodagi eng katta daryo qaysi?",
    "a": [
     "Amazonka",
     "Nil",
-    "Missisipi",
-    "Dunay"
+    "Kongo",
+    "Missisipi"
    ],
-   "e": "Amazonka."
+   "e": "Amazonka ekvatorial yog'inlar ko'p bo'lgan ulkan havzadan suv yig'adi."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Eng katta orol qaysi?",
+   "q": "Dunyodagi eng baland sharshara qaysi va u qayerda joylashgan?",
+   "a": [
+    "Anxel, Venesuela",
+    "Viktoriya, Zambezi daryosida",
+    "Niagara, AQSh va Kanada chegarasida",
+    "Iguasu, Braziliya va Argentina chegarasida"
+   ],
+   "e": "Anxel sharsharasining balandligi ~1 km atrofida bo'lib, dunyoda eng balanddir."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Maydoni bo'yicha dunyodagi eng katta chuchuk suvli ko'l qaysi?",
+   "a": [
+    "Yuqori ko'l",
+    "Baykal",
+    "Viktoriya",
+    "Michigan"
+   ],
+   "e": "Yuqori ko'l maydoni bo'yicha birinchi; Baykal esa chuchuk suv hajmi bo'yicha birinchi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Dunyodagi eng katta orol qaysi?",
    "a": [
     "Grenlandiya",
-    "Madagaskar",
-    "Kuba",
-    "Shri-Lanka"
+    "Yangi Gvineya",
+    "Kalimantan",
+    "Madagaskar"
    ],
-   "e": "Grenlandiya."
+   "e": "Grenlandiyaning maydoni ~2,2 mln km² bo'lib, u eng yirik orol."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Eng katta yarimorol qaysi?",
+   "q": "Avstraliya ichki qismlarining o'ta qurg'oqchil bo'lishi sabablari haqidagi qaysi fikr NOTO'G'RI?",
    "a": [
-    "Arabiston yarimoroli",
-    "Krim",
-    "Apennin",
-    "Skandinaviya"
+    "Materikni sovuq Golfstrim oqimi yuvib turadi",
+    "Materikning katta qismi tropik yuqori bosim mintaqasida",
+    "Sharqdagi Katta Suvayirg'ich tizmasi passatlar namligini to'sadi",
+    "G'arbiy qirg'oqni sovuq G'arbiy Avstraliya oqimi yuvadi"
    ],
-   "e": "Arabiston."
+   "e": "Golfstrim iliq oqim bo'lib, Atlantika okeanida, Avstraliyadan uzoqda oqadi."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Afrika va Yevrosiyoni qaysi kanal ajratadi?",
+   "q": "Avstraliyaning eng uzun va sersuv daryo tizimi qaysi?",
    "a": [
-    "Suvaysh kanali",
-    "Panama kanali",
-    "Kil kanali",
-    "Korinf kanali"
+    "Murrey",
+    "Kuper-Krik",
+    "Flinders",
+    "Fitsroy"
    ],
-   "e": "Suvaysh."
+   "e": "Murrey o'z irmog'i Darling bilan birga materikning eng yirik daryo tizimini hosil qiladi."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Tinch va Atlantika okeanlarini qaysi kanal bog'laydi?",
+   "q": "Antarktida haqidagi qaysi fikr NOTO'G'RI?",
    "a": [
-    "Panama kanali",
-    "Suvaysh kanali",
-    "Kil kanali",
-    "La-Mansh"
+    "U o'rtacha balandligi eng past materik",
+    "Muz qatlamida chuchuk suvning katta qismi saqlanadi",
+    "Materikda doimiy aholi yo'q, faqat ilmiy stansiyalar bor",
+    "Muz qalqonidan qirg'oqqa kuchli oqma shamollar esadi"
    ],
-   "e": "Panama."
+   "e": "Qalin muz qatlami tufayli Antarktida o'rtacha balandligi eng katta materikdir."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Yevropa va Osiyo chegarasi an'anaviy ravishda qaysi tog'lar bo'ylab o'tadi?",
+   "q": "Antarktidani 1820-yilda kashf etgan ekspeditsiya rahbarlari kimlar?",
    "a": [
-    "Ural tog'lari",
-    "Alp tog'lari",
-    "Himolay",
-    "And"
+    "F. Bellinsgauzen va M. Lazarev",
+    "R. Amundsen va R. Skott",
+    "J. Kuk va F. Magellan",
+    "V. Bering va A. Chirikov"
    ],
-   "e": "Ural."
+   "e": "Rus dengizchilari \"Vostok\" va \"Mirniy\" kemalarida Antarktida qirg'oqlariga yaqinlashgan."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Viktoriya sharsharasi qaysi daryoda joylashgan?",
+   "q": "Janubiy qutbga birinchi bo'lib yetib borgan ekspeditsiya rahbari kim?",
    "a": [
-    "Zambezi",
-    "Nil",
-    "Kongo",
-    "Niger"
+    "Rual Amundsen",
+    "Robert Skott",
+    "Ernest Shekelton",
+    "Fridtyof Nansen"
    ],
-   "e": "Viktoriya."
+   "e": "Amundsen 1911-yil dekabrida Janubiy qutbga Skottdan bir oy oldin yetib borgan."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Dengiz sathidan eng past quruqlik qayerda?",
+   "q": "Jomolungma (Everest) cho'qqisi qaysi tog' tizimida va qaysi davlatlar chegarasida joylashgan?",
    "a": [
-    "O'lik dengiz sohili",
-    "Qizilqum",
-    "Kaspiy bo'yi",
-    "Sahara"
+    "Himolayda, Nepal va Xitoy chegarasida",
+    "Qoraqurumda, Pokiston va Xitoy chegarasida",
+    "Himolayda, Hindiston va Nepal chegarasida",
+    "Pomirda, Tojikiston va Xitoy chegarasida"
    ],
-   "e": "−430 m."
+   "e": "Jomolungma Himolayning bosh tizmasida, Nepal va Xitoy (Tibet) chegarasida joylashgan."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Okean suvining o'rtacha sho'rligi qancha?",
+   "q": "Qora dengizdan O'rta dengizga suzayotgan kema qaysi ketma-ketlikda o'tadi?",
    "a": [
-    "Taxminan 35 ‰",
-    "1 ‰",
-    "100 ‰",
-    "0 ‰"
+    "Bosfor — Marmar dengizi — Dardanell",
+    "Dardanell — Marmar dengizi — Bosfor",
+    "Kerch bo'g'ozi — Azov dengizi — Bosfor",
+    "Bosfor — Egey dengizi — Gibraltar"
    ],
-   "e": "Sho'rlik."
+   "e": "Bosfor Qora va Marmar dengizlarini, Dardanell esa Marmar va Egey dengizlarini bog'laydi."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Eng sho'r dengizlardan biri qaysi?",
+   "q": "Quyidagi bo'g'oz va u bog'laydigan suv havzalari juftliklaridan qaysi biri TO'G'RI?",
    "a": [
-    "O'lik dengiz",
-    "Boltiq dengizi",
-    "Oq dengiz",
-    "Qora dengiz"
+    "Bab-ul-Mandab — Qizil dengiz va Adan qo'ltig'i",
+    "Gibraltar — Qizil dengiz va Hind okeani",
+    "Hormuz — O'rta dengiz va Atlantika okeani",
+    "Bering — Atlantika va Tinch okeani"
    ],
-   "e": "O'lik dengiz."
+   "e": "Bab-ul-Mandab Arabiston yarimoroli va Afrika orasida joylashgan."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Okean oqimlari nima?",
+   "q": "Panama kanali qaysi suv havzalarini bog'laydi?",
    "a": [
-    "Suvning doimiy harakati",
-    "To'lqinlar faqat",
-    "Suv toshqini",
-    "Muzliklar"
+    "Atlantika (Karib dengizi) va Tinch okeanni",
+    "Hind okeani va Tinch okeanni",
+    "Atlantika va Hind okeanlarini",
+    "O'rta dengiz va Qizil dengizni"
    ],
-   "e": "Oqimlar."
+   "e": "Panama kanali Markaziy Amerikadagi Panama bo'yni orqali o'tadi."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Golfstrim qanday oqim?",
+   "q": "Janubiy Amerika va Antarktida orasidagi, dunyodagi eng keng va chuqur bo'g'oz qaysi?",
    "a": [
-    "Iliq oqim",
-    "Sovuq oqim",
-    "Chuchuk suv oqimi",
-    "Yer osti oqimi"
+    "Dreyk bo'g'ozi",
+    "Magellan bo'g'ozi",
+    "Bass bo'g'ozi",
+    "Mozambik bo'g'ozi"
    ],
-   "e": "Golfstrim."
+   "e": "Dreyk bo'g'ozi Tinch va Atlantika okeanlarini bog'laydi."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Okeanlarda suv ko'tarilishi va qaytishi (priliv-otliv) nima sababdan bo'ladi?",
+   "q": "Qadimgi Gondvana materigi tarkibiga quyidagi hududlardan qaysi biri KIRMAGAN?",
    "a": [
-    "Oy va Quyosh tortishidan",
-    "Shamollardan faqat",
-    "Zilziladan",
-    "Daryolardan"
+    "Shimoliy Amerika",
+    "Afrika",
+    "Avstraliya",
+    "Hindiston yarimoroli"
    ],
-   "e": "Prilivy."
+   "e": "Shimoliy Amerika Yevrosiyo bilan birga shimoliy materik — Lavraziyaning bir qismi bo'lgan."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Vulqonlar ko'p tarqalgan \"Olovli halqa\" qaysi okean atrofida?",
+   "q": "Materiklar siljishi gipotezasini ilmiy asoslab bergan olim kim?",
    "a": [
+    "Alfred Vegener",
+    "Charlz Layel",
+    "Jeyms Xatton",
+    "Eduard Zyuss"
+   ],
+   "e": "Vegener 1912-yilda materiklar qirg'oqlarining o'xshashligi va qazilmalar asosida bu g'oyani ilgari surgan."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Quyidagi orollardan qaysi biri materik orollariga kiradi?",
+   "a": [
+    "Buyuk Britaniya",
+    "Gavayi",
+    "Islandiya",
+    "Maldiv"
+   ],
+   "e": "Materik orollari materikdan ajralgan va uning geologik tuzilishiga ega; qolganlari vulqon va marjon orollari."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Marjon riflari va atollar asosan qanday sharoitda hosil bo'ladi?",
+   "a": [
+    "Tropik kengliklarning iliq, tiniq va sayoz suvlarida",
+    "Mo'tadil kengliklarning sovuq, chuchuklashgan suvlarida",
+    "Chuqur okean novlarining tubida, katta bosim ostida",
+    "Qutbiy dengizlarning muz bilan qoplangan qismlarida"
+   ],
+   "e": "Marjon poliplari iliq, yorug' va toza suvda yashaydi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Atlantika okeani tubi relyefidagi eng yirik shakl qaysi?",
+   "a": [
+    "O'rta Atlantika suv osti tizmasi",
+    "Mariana chuqur novi",
+    "Kerguelen suv osti platosi",
+    "Imperator suv osti tog'lari"
+   ],
+   "e": "O'rta Atlantika tizmasi okeanni shimoldan janubga S shaklida kesib o'tadi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Shimoliy qismida oqimlar yo'nalishi yil davomida mussonlar ta'sirida o'zgarib turadigan okean qaysi?",
+   "a": [
+    "Hind okeani",
+    "Atlantika okeani",
     "Tinch okeani",
+    "Shimoliy Muz okeani"
+   ],
+   "e": "Hind okeanining shimolida yozgi va qishki mussonlar oqimlarni teskari yo'nalishga buradi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Shimoliy Muz okeani haqidagi qaysi fikr to'g'ri?",
+   "a": [
+    "Eng kichik va eng sayoz okean, shelfi juda keng",
+    "Eng chuqur okean bo'lib, shelf deyarli rivojlanmagan",
+    "O'rtacha sho'rligi eng yuqori bo'lgan okean",
+    "Suvi yil bo'yi muzdan to'liq ochiq okean"
+   ],
+   "e": "Shimoliy Muz okeani maydonining katta qismini keng shelf egallaydi."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Okeanlar orasida o'rtacha sho'rligi eng yuqori bo'lgani qaysi?",
+   "a": [
     "Atlantika",
+    "Tinch",
     "Hind",
     "Shimoliy Muz"
    ],
-   "e": "Ring of Fire."
+   "e": "Atlantikaga bug'lanish katta bo'lgan O'rta dengiz suvlari qo'shiladi, u tropik kengliklarda keng."
   },
   {
    "b": "Materiklar va okeanlar",
-   "q": "Litosfera plitalari harakati nimaga olib keladi?",
+   "q": "Qirg'oqlari bo'lmay, atrofidan okean oqimlari bilan chegaralangan dengiz qaysi?",
    "a": [
-    "Zilzila va tog' hosil bo'lishiga",
-    "Ob-havo o'zgarishiga faqat",
-    "Hech narsaga",
-    "Okean sho'rlanishiga"
+    "Sargasso dengizi",
+    "Karib dengizi",
+    "Shimoliy dengiz",
+    "Tasman dengizi"
    ],
-   "e": "Tektonika."
+   "e": "Sargasso dengizi Atlantika okeanida Golfstrim va boshqa oqimlar halqasi ichida joylashgan."
+  },
+  {
+   "b": "Materiklar va okeanlar",
+   "q": "Dunyodagi eng katta yarimorol qaysi?",
+   "a": [
+    "Arabiston",
+    "Hindiston",
+    "Skandinaviya",
+    "Labrador"
+   ],
+   "e": "Arabiston yarimorolining maydoni ~3 mln km² dan ortiq."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekiston Respublikasining maydoni qancha?",
+   "q": "O'zbekistonning geografik o'rnidagi o'ziga xoslik nimada?",
    "a": [
-    "448,9 ming km²",
-    "2 724,9 ming km², Qozog'iston bilan bir xil",
-    "100 ming km²",
-    "1 mln km²"
+    "Dunyo okeaniga chiqish uchun kamida ikki davlat hududini kesib o'tish kerak",
+    "Kaspiy dengizi orqali Dunyo okeaniga bevosita chiqish imkoniyatiga ega davlat",
+    "Faqat ikki qo'shni davlat bilan umumiy quruqlik chegarasiga ega",
+    "Ikki materik — Yevropa va Osiyo chegarasida joylashgan davlat"
    ],
-   "e": "Maydon."
+   "e": "O'zbekiston qo'shnilari ham dengizga chiqa olmaydi, shuning uchun u \"ikki karra berk\" davlat hisoblanadi."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekiston nechta davlat bilan chegaradosh?",
+   "q": "Quyidagi davlatlardan qaysi biri O'zbekiston bilan chegaradosh EMAS?",
    "a": [
-    "Beshta",
-    "Uchta, faqat Qozog'iston, Qirg'iziston va Tojikiston",
-    "Sakkizta",
-    "Ikkita"
+    "Eron",
+    "Afg'oniston",
+    "Turkmaniston",
+    "Qirg'iziston"
    ],
-   "e": "Chegara."
+   "e": "O'zbekiston Qozog'iston, Qirg'iziston, Tojikiston, Afg'oniston va Turkmaniston bilan chegaradosh."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekiston qaysi davlatlar bilan chegaradosh?",
+   "q": "O'zbekistonning eng uzun va eng qisqa davlat chegaralari qaysi davlatlar bilan (eng uzuni / eng qisqasi)?",
    "a": [
-    "Beshta qo'shni davlat bilan",
-    "Rossiya, Xitoy, Eron, Pokiston",
-    "Faqat Qozog'iston",
-    "Hindiston va Mo'g'uliston"
+    "Qozog'iston / Afg'oniston",
+    "Turkmaniston / Afg'oniston",
+    "Qozog'iston / Tojikiston",
+    "Qirg'iziston / Turkmaniston"
    ],
-   "e": "Qo'shnilar."
+   "e": "Qozog'iston bilan chegara 2 ming km dan uzun, Afg'oniston bilan Amudaryo bo'ylab qisqa chegara bor."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistonning dengizga chiqish xususiyati qanday?",
-   "a": [
-    "Ikki marta dengizga chiqmaydi",
-    "Kaspiy dengiziga bevosita chiqadi",
-    "Qora dengizga chiqadi",
-    "Hind okeaniga chiqadi"
-   ],
-   "e": "Double landlocked."
-  },
-  {
-   "b": "O'zbekiston geografiyasi",
-   "q": "Ikki marta dengizga chiqmaydigan yana bir davlat qaysi?",
-   "a": [
-    "Lixtenshteyn",
-    "Shveytsariya",
-    "Avstriya",
-    "Mo'g'uliston"
-   ],
-   "e": "Liechtenstein."
-  },
-  {
-   "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistonning eng baland nuqtasi qaysi?",
-   "a": [
-    "Hazrat Sulton cho'qqisi",
-    "Elbrus cho'qqisi",
-    "Everest",
-    "Chimyon cho'qqisi faqat"
-   ],
-   "e": "4643 m."
-  },
-  {
-   "b": "O'zbekiston geografiyasi",
-   "q": "Hazrat Sulton cho'qqisi qaysi tog' tizmasida joylashgan?",
-   "a": [
-    "Hisor tizmasi",
-    "Chotqol tizmasi",
-    "Nurota tog'lari",
-    "Qurama tizmasi"
-   ],
-   "e": "Hisor."
-  },
-  {
-   "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistonning eng past nuqtasi qaysi?",
+   "q": "O'zbekistondagi eng past nuqta — dengiz sathidan pastda joylashgan botiq qaysi?",
    "a": [
     "Mingbuloq botig'i",
-    "Farg'ona vodiysi markazi",
-    "Toshkent shahri",
-    "Zarafshon vodiysi"
+    "Aydarko'l sohili",
+    "Qarshi cho'li",
+    "Mirzacho'l"
    ],
-   "e": "−12 m."
+   "e": "Mingbuloq botig'i Qizilqumda joylashgan bo'lib, dengiz sathidan ~12 m pastda."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistonning eng katta daryosi qaysi?",
+   "q": "O'zbekistonning eng baland nuqtasi — Hazrat Sulton cho'qqisi qaysi tizmada va qaysi viloyatda joylashgan?",
    "a": [
-    "Amudaryo",
-    "Zarafshon",
-    "Chirchiq",
-    "Qashqadaryo"
+    "Hisor tizmasida, Surxondaryo viloyatida",
+    "Chotqol tizmasida, Toshkent viloyatida",
+    "Zarafshon tizmasida, Samarqand viloyatida",
+    "Turkiston tizmasida, Jizzax viloyatida"
    ],
-   "e": "Amudaryo."
+   "e": "Hazrat Sulton (~4643 m) Hisor tizmasining Tojikiston bilan chegarasida joylashgan."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Amudaryo qaysi daryolarning qo'shilishidan hosil bo'ladi?",
+   "q": "Orol dengizi va Kaspiy dengizi oralig'ida joylashgan, chekkalari tik jarliklar (chinklar) bilan o'ralgan yassi tog'lik qaysi?",
    "a": [
-    "Panj va Vaxsh",
-    "Norin va Qoradaryo",
-    "Chirchiq va Ohangaron",
-    "Zarafshon va Qashqadaryo"
+    "Ustyurt",
+    "Qizilqum",
+    "Mirzacho'l",
+    "Qarshi cho'li"
    ],
-   "e": "Amudaryo."
+   "e": "Ustyurt platosi Qoraqalpog'istonning g'arbiy qismini egallaydi."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "Muruntov oltin koni qaysi hududda joylashgan?",
+   "a": [
+    "Qizilqumda, Navoiy viloyatida",
+    "Qurama tog'larida, Toshkent viloyatida",
+    "Hisor tog'larida, Surxondaryo viloyatida",
+    "Ustyurtda, Qoraqalpog'iston hududida"
+   ],
+   "e": "Muruntov — dunyodagi eng yirik ochiq usulda qaziladigan oltin konlaridan biri."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "Foydali qazilma va kon juftliklaridan qaysi biri TO'G'RI?",
+   "a": [
+    "Mis — Olmaliq",
+    "Ko'mir — Sho'rtan",
+    "Oltin — Angren",
+    "Tabiiy gaz — Uchquduq"
+   ],
+   "e": "Olmaliq mis-molibden konlari bilan mashhur; Angren — ko'mir, Sho'rtan — gaz, Uchquduq — uran."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "O'zbekistonda tabiiy gaz asosan qaysi hududlarda qazib olinadi?",
+   "a": [
+    "Buxoro-Xiva va Qashqadaryo (Muborak, Sho'rtan) hududlarida",
+    "Farg'ona vodiysi va Toshkent vohasining markaziy qismlarida",
+    "Zarafshon va Turkiston tog' tizmalarining baland qismlarida",
+    "Nurota va Chotqol tog'larining shimoliy yonbag'irlarida"
+   ],
+   "e": "Gaz konlari Amudaryo neft-gaz havzasiga kiruvchi janubi-g'arbiy hududlarda to'plangan."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "Zarafshon daryosining gidrografik o'ziga xosligi nimada?",
+   "a": [
+    "Muzlikdan boshlanib, Amudaryoga yetib bormay sug'orishga sarflanadi",
+    "Ko'ldan boshlanib, Sirdaryoga quyiladigan yirik irmoqdir",
+    "Orol dengiziga bevosita quyiladigan mustaqil daryodir",
+    "Qoraqumdan boshlanib, Kaspiy dengiziga oqib boradi"
+   ],
+   "e": "Zarafshon Zarafshon muzligidan boshlanadi, suvi Samarqand va Buxoro vohalarini sug'orishda to'liq sarflanadi."
   },
   {
    "b": "O'zbekiston geografiyasi",
@@ -780,2529 +2430,879 @@
    "a": [
     "Norin va Qoradaryo",
     "Panj va Vaxsh",
-    "Chirchiq va Angren",
-    "Surxon va Sherobod"
+    "Chotqol va Piskom",
+    "Norin va Chirchiq"
    ],
-   "e": "Sirdaryo."
+   "e": "Norin va Qoradaryo Farg'ona vodiysining sharqida qo'shilib, Sirdaryoni hosil qiladi; Panj va Vaxsh esa Amudaryoni."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Amudaryo va Sirdaryo qayerga quyilgan (tarixan)?",
+   "q": "Chorvoq suv ombori qaysi daryolarning qo'shilish joyida qurilgan?",
    "a": [
-    "Orol dengiziga",
-    "Kaspiy dengiziga",
-    "Qora dengizga",
-    "Hind okeaniga"
+    "Chotqol va Piskom",
+    "Norin va Qoradaryo",
+    "Ohangaron va Chirchiq",
+    "Zarafshon va Mog'iyon"
    ],
-   "e": "Orol."
+   "e": "Chotqol va Piskom qo'shilishidan Chirchiq daryosi boshlanadi."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistondagi eng katta cho'l qaysi?",
+   "q": "Aydar-Arnasoy ko'llar tizimi qanday paydo bo'lgan?",
    "a": [
-    "Qizilqum",
-    "Sahara",
-    "Gobi",
-    "Qoraqum faqat"
+    "Sirdaryodagi Chordara suv omboridan tashlangan ortiqcha suvlardan",
+    "Tektonik botiqdagi yer osti suvlarining yuzaga chiqishidan",
+    "Zarafshon daryosining qadimgi o'zanini o'zgartirishidan",
+    "So'nggi muzlik davrida muzlarning erishidan"
    ],
-   "e": "Qizilqum."
+   "e": "1969-yildagi katta toshqinda Chordaradan suv Arnasoy botig'iga tashlanib, yirik ko'llar hosil bo'lgan."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Farg'ona vodiysi qanday relyef shakli?",
+   "q": "Amudaryoning quyi oqimida, Xorazm va Qoraqalpog'istonni suv bilan ta'minlovchi yirik suv ombori qaysi?",
    "a": [
-    "O'ralgan botiq",
-    "Baland tog' cho'qqisi",
-    "Qumli cho'l",
-    "Dengiz sohili"
+    "Tuyamo'yin",
+    "Talimarjon",
+    "Chorvoq",
+    "Andijon"
    ],
-   "e": "Vodiy."
+   "e": "Tuyamo'yin gidrouzeli Amudaryoning quyi qismida, Xorazm va Qoraqalpog'iston chegarasida joylashgan."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekiston iqlimi qanday?",
+   "q": "O'zbekiston iqlimining keskin kontinental bo'lishiga asosiy sabab nima?",
    "a": [
-    "Keskin kontinental",
-    "Tropik nam iqlim",
-    "Ekvatorial",
-    "Dengiz iqlimi"
+    "Okeanlardan uzoqligi va materik ichkarisida joylashgani",
+    "Har tomondan baland tog'lar bilan to'liq o'ralgani",
+    "Ekvatorga yaqin, tropik kengliklarda joylashgani",
+    "Sovuq dengiz oqimlarining yil davomida doimiy ta'sir ko'rsatishi"
    ],
-   "e": "Iqlim."
+   "e": "Okean havosi bu yerga yetib kelguncha namligini yo'qotadi, shuning uchun harorat tebranishi katta, yog'in kam."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistonda eng issiq hudud qaysi?",
+   "q": "O'zbekistonda yillik yog'in miqdori eng ko'p tushadigan hudud qaysi?",
    "a": [
-    "Surxondaryo (Termiz)",
-    "Toshkent tog'lari",
-    "Chotqol",
-    "Farg'ona tog'lari"
+    "G'arbiy Tyan-Shanning nam havoga qaragan tog' yonbag'irlari",
+    "Qizilqum cho'lining markaziy va shimoliy qismlari",
+    "Ustyurt platosi va Orol dengizi atrofidagi tekisliklar",
+    "Quyi Amudaryo vohasidagi Xorazm tekisligi"
    ],
-   "e": "Termiz."
+   "e": "G'arbdan kelayotgan nam havo Chotqol, Piskom tog'lariga ko'tarilib, ko'p yog'in beradi."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Orol dengizi muammosining asosiy sababi qaysi?",
+   "q": "O'zbekiston tekisliklarida yog'inning asosiy qismi qaysi fasllarda tushadi?",
    "a": [
-    "Suvning ko'p sarflanishi",
-    "Dengizga meteorit tushishi",
-    "Zilzila",
-    "Dengizning tabiiy chuqurlashishi"
+    "Qish va bahorda",
+    "Yozda",
+    "Yoz va kuzda",
+    "Kuzning oxirida"
    ],
-   "e": "Orol fojiasi."
+   "e": "Yozda tekisliklarda issiq quruq tropik havo hukmron, yog'in siklonlar faol bo'lgan qish-bahorga to'g'ri keladi."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Orol dengizining qurigan tubida qanday cho'l hosil bo'ldi?",
+   "q": "\"Afg'on\" shamoli qanday shamol?",
+   "a": [
+    "Surxondaryo viloyatida esadigan, chang-to'zonli issiq janubi-g'arbiy shamol",
+    "Farg'ona vodiysiga g'arbdan kiradigan kuchli va sovuq qishki shamol",
+    "Chotqol tog'laridan Toshkent vohasiga tushadigan iliq fyon shamoli",
+    "Ustyurt platosidan esadigan, qishda qor bo'ronlarini keltiruvchi shimoliy shamol"
+   ],
+   "e": "Afg'on shamoli Amudaryo vodiysi bo'ylab janubi-g'arbdan esib, chang-to'zon ko'taradi."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "O'zbekistonning eng janubiy shahri bo'lib, mamlakatda eng yuqori yozgi haroratlar qayd etiladigan joy qaysi?",
+   "a": [
+    "Termiz",
+    "Nukus",
+    "Qarshi",
+    "Buxoro"
+   ],
+   "e": "Termiz Amudaryo bo'yida, 37° sh.k. atrofida joylashgan bo'lib, yozda +45°C dan oshadi."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "O'zbekistonda tog' oldi tekisliklari va adirlarda keng tarqalgan, sug'orma dehqonchilik asosini tashkil etuvchi tuproq qaysi?",
+   "a": [
+    "Bo'z tuproqlar",
+    "Qo'ng'ir tuproqlar",
+    "Taqir tuproqlar",
+    "Qumli cho'l tuproqlari"
+   ],
+   "e": "Bo'z tuproqlar lyoss ustida shakllangan va sug'orilganda yuqori hosil beradi."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "Quyi Amudaryo (Xorazm, Qoraqalpog'iston) yerlarida tuproq sho'rlanishi kuchli bo'lishining asosiy sababi nima?",
+   "a": [
+    "Grunt suvlari yaqin, bug'lanish katta, zovurlar yetarli ishlamaydi",
+    "Yog'in ko'p bo'lib, tuzlar yomg'ir suvi bilan yuqoriga ko'tariladi",
+    "Tuproqlar asosan qora tuproq bo'lib, tuzni o'zida ushlab qoladi",
+    "Hudud dengiz sathidan ancha balandda, tog' etagida joylashgan"
+   ],
+   "e": "Quruq issiq iqlimda yuzaga yaqin grunt suvi bug'lanib, tuzni tuproq yuzasida qoldiradi."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "Orol dengizi qurishining hududga ta'siri haqidagi qaysi fikr NOTO'G'RI?",
+   "a": [
+    "Iqlim yumshab, yozlar salqinroq bo'lib qoldi",
+    "Qurigan tubdan tuz va chang ko'tarilmoqda",
+    "Baliqchilik tarmog'i inqirozga yuz tutdi",
+    "Iqlimning kontinentalligi kuchaydi"
+   ],
+   "e": "Dengizning yumshatuvchi ta'siri kamaygani sabab yozlar issiqroq, qishlar sovuqroq bo'lib qolgan."
+  },
+  {
+   "b": "O'zbekiston geografiyasi",
+   "q": "Orol dengizining qurigan tubida hosil bo'lgan yangi qumli-sho'r cho'l qanday ataladi?",
    "a": [
     "Orolqum",
     "Qizilqum",
-    "Sahara",
-    "Gobi"
+    "Qoraqum",
+    "Mo'yinqum"
    ],
-   "e": "Aralkum."
+   "e": "Orolqum — dengiz sathi pasayishi bilan ochilib qolgan tubdagi yangi cho'l."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Ma'muriy jihatdan O'zbekiston qanday bo'linadi?",
+   "q": "O'zbekistonning ma'muriy-hududiy tuzilishi qanday?",
    "a": [
-    "12 viloyat va 2 maxsus hudud",
-    "5 viloyat va 2 respublika",
-    "20 viloyat",
-    "Faqat 3 hudud"
+    "Qoraqalpog'iston Respublikasi, 12 viloyat va Toshkent shahri",
+    "14 viloyat va respublika ahamiyatiga ega bo'lgan Toshkent shahri",
+    "Qoraqalpog'iston Respublikasi va 13 viloyat, poytaxtsiz",
+    "Ikki avtonom respublika, 12 viloyat va poytaxt"
    ],
-   "e": "Ma'muriy."
+   "e": "O'zbekiston tarkibida suveren Qoraqalpog'iston Respublikasi, 12 viloyat va poytaxt Toshkent shahri bor."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Qoraqalpog'iston Respublikasining poytaxti qaysi?",
+   "q": "Toshkent vohasini Farg'ona vodiysi bilan avtomobil yo'li orqali bog'lovchi, Qurama tizmasidagi dovon qaysi?",
    "a": [
-    "Nukus",
-    "Urganch",
-    "Xiva",
-    "Buxoro"
+    "Kamchiq",
+    "Taxtaqoracha",
+    "Temir darvoza",
+    "Xo'jand darvozasi"
    ],
-   "e": "Nukus."
+   "e": "Kamchiq dovoni orqali Toshkent–Qo'qon yo'li va temir yo'l tunneli o'tadi."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Xorazm viloyatining markazi qaysi?",
+   "q": "Severtsov arxarini (qo'yini) muhofaza qilish maqsadida tashkil etilgan qo'riqxona qaysi?",
    "a": [
-    "Urganch",
-    "Xiva",
-    "Nukus",
-    "Buxoro"
+    "Nurota",
+    "Zomin",
+    "Hisor",
+    "Zarafshon"
    ],
-   "e": "Urganch."
+   "e": "Nurota tog' tizmasidagi qo'riqxona noyob Severtsov arxari populyatsiyasini saqlaydi."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Surxondaryo viloyatining markazi qaysi?",
+   "q": "Jayron, Prjevalskiy oti va qulonni ko'paytirish bilan shug'ullanuvchi \"Jayron\" ekomarkazi qaysi viloyatda joylashgan?",
    "a": [
-    "Termiz",
-    "Qarshi",
-    "Denov",
-    "Sherobod"
+    "Buxoro",
+    "Navoiy",
+    "Qashqadaryo",
+    "Xorazm"
    ],
-   "e": "Termiz."
+   "e": "\"Jayron\" ekomarkazi Buxoro viloyatida cho'l tuyoqlilarini tiklash uchun tashkil etilgan."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Qashqadaryo viloyatining markazi qaysi?",
+   "q": "Qashqadaryo viloyatida joylashgan, O'zbekistondagi maydoni eng katta qo'riqxonalardan biri qaysi?",
    "a": [
-    "Qarshi",
-    "Shahrisabz",
-    "Termiz",
-    "Navoiy"
+    "Hisor",
+    "Chotqol",
+    "Kitob",
+    "Surxon"
    ],
-   "e": "Qarshi."
+   "e": "Hisor qo'riqxonasi Hisor tizmasining g'arbiy yonbag'irlarida joylashgan."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "Navoiy viloyatining asosiy boyligi nima bilan bog'liq?",
+   "q": "XX asrning ikkinchi yarmida keng o'zlashtirilgan, Sirdaryo va Jizzax viloyatlari hududidagi cho'l qaysi?",
    "a": [
-    "Oltin va uran",
-    "Paxta faqat",
-    "Baliq ovlash",
-    "Turizm faqat"
+    "Mirzacho'l",
+    "Qarshi cho'li",
+    "Qizilqum",
+    "Markaziy Farg'ona"
    ],
-   "e": "Navoiy."
+   "e": "Mirzacho'l Sirdaryo suvi bilan sug'orilib, yirik paxtachilik hududiga aylantirilgan."
   },
   {
    "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistonda eng katta suv ombori qaysi?",
+   "q": "Qarshi cho'lini sug'oruvchi Qarshi magistral kanali suvni qayerdan oladi?",
    "a": [
-    "Tuyamo'yin suv ombori",
-    "Chorvoq suv ombori, Toshkent viloyatidagi",
-    "Kattaqo'rg'on",
-    "Andijon"
+    "Amudaryodan, nasos stansiyalari kaskadi orqali",
+    "Zarafshondan, o'zi oqar kanallar tarmog'i orqali",
+    "Qashqadaryodan, Chimqo'rg'on suv omboridan",
+    "Sirdaryodan, Janubiy Mirzacho'l kanali orqali"
    ],
-   "e": "Tuyamo'yin."
+   "e": "Suv Amudaryodan bir necha nasos stansiyasi yordamida ko'tarilib, Talimarjon suv omboriga to'planadi."
   },
   {
-   "b": "O'zbekiston geografiyasi",
-   "q": "Chorvoq suv ombori qaysi daryoda?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Viloyat maydoni 5 000 km², aholisi 2,5 mln kishi. Aholi zichligi qancha?",
    "a": [
-    "Chirchiq daryosida",
-    "Zarafshonda",
-    "Amudaryoda",
-    "Qashqadaryoda"
+    "500 kishi/km²",
+    "50 kishi/km²",
+    "2000 kishi/km²",
+    "5000 kishi/km²"
    ],
-   "e": "Chorvoq."
+   "e": "2 500 000 : 5 000 = 500 kishi/km²."
   },
   {
-   "b": "O'zbekiston geografiyasi",
-   "q": "Zarafshon daryosi qaysi shaharlar yonidan oqadi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Tug'ilish koeffitsiyenti 22‰, o'lim koeffitsiyenti 5‰. 2 mln aholili hududda yillik tabiiy o'sish qancha?",
    "a": [
-    "Samarqand va Buxoro",
-    "Toshkent va Andijon",
-    "Termiz va Qarshi",
-    "Nukus va Urganch"
+    "34 000 kishi",
+    "54 000 kishi",
+    "17 000 kishi",
+    "340 000 kishi"
    ],
-   "e": "Zarafshon."
+   "e": "Tabiiy o'sish 22 − 5 = 17‰; 2 000 000 × 0,017 = 34 000."
   },
   {
-   "b": "O'zbekiston geografiyasi",
-   "q": "O'zbekistonning yirik tabiiy gaz koni qaysi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Demografik o'tish nazariyasining so'nggi bosqichi uchun nima xos?",
    "a": [
-    "Sho'rtan",
-    "Muruntov",
-    "Olmaliq",
-    "Angren"
+    "Tug'ilish ham, o'lim ham past, tabiiy o'sish nolga yaqin",
+    "Tug'ilish yuqori, o'lim keskin kamaygan, aholi tez o'smoqda",
+    "Tug'ilish ham, o'lim ham yuqori, tabiiy o'sish juda past",
+    "Tug'ilish va o'lim yuqori, aholi faqat migratsiya hisobiga o'sadi"
    ],
-   "e": "Sho'rtan."
+   "e": "Rivojlangan jamiyatlarda tug'ilish va o'lim pasayib, barqaror yoki sekin o'sish kuzatiladi."
   },
   {
-   "b": "O'zbekiston geografiyasi",
-   "q": "Muruntov koni nima bilan mashhur?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Asosi keng, yuqoriga tomon keskin torayib boruvchi yosh-jins piramidasi qanday aholiga xos?",
    "a": [
-    "Oltin",
-    "Neft",
-    "Ko'mir",
-    "Tuz"
+    "Tug'ilish yuqori bo'lgan, yosh aholili mamlakatlarga",
+    "Aholisi tez qarib borayotgan rivojlangan mamlakatlarga",
+    "Tug'ilish va o'lim uzoq vaqtdan beri teng bo'lgan mamlakatlarga",
+    "Ko'plab mehnat migrantlarini qabul qiluvchi boy mamlakatlarga"
    ],
-   "e": "Muruntau."
+   "e": "Keng asos bolalar ulushi katta ekanini, tez torayish esa o'rtacha umr qisqaroqligini ko'rsatadi."
   },
   {
-   "b": "O'zbekiston geografiyasi",
-   "q": "Angren nima bilan mashhur?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Urbanizatsiya darajasi qanday ko'rsatkich bilan aniqlanadi?",
    "a": [
-    "Ko'mir koni",
-    "Oltin koni",
-    "Neft",
-    "Uran"
+    "Shahar aholisining umumiy aholidagi ulushi",
+    "Shaharlar sonining qishloqlar soniga nisbati",
+    "Shahar hududidagi aholi zichligi",
+    "Yirik shaharlar maydonining hudud maydonidagi ulushi"
    ],
-   "e": "Angren."
+   "e": "Urbanizatsiya darajasi foizda ifodalangan shahar aholisi ulushidir."
   },
   {
-   "b": "Kartografiya",
-   "q": "Kartografiya nimani o'rganadi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Bir necha yirik aglomeratsiyaning qo'shilib ketishidan hosil bo'lgan juda katta shaharlashgan hudud (masalan, Boston–Vashington) qanday ataladi?",
    "a": [
-    "Xaritalar yaratish va ulardan foydalanishni",
-    "Faqat Yer qa'ridagi foydali qazilmalarni qidirishni",
-    "Ob-havo prognozini",
-    "Okean oqimlarini"
+    "Megalopolis",
+    "Aglomeratsiya",
+    "Suburbiya",
+    "Satellit shahar"
    ],
-   "e": "Kartografiya."
+   "e": "Megalopolis — o'nlab mln aholini birlashtirgan, bir-biriga tutashgan aglomeratsiyalar zanjiri."
   },
   {
-   "b": "Kartografiya",
-   "q": "Geografik xarita nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Rivojlanayotgan mamlakatlarda shaharlarning sanoat va infratuzilmadan tezroq o'sishi, \"qashshoqlik kamarlari\"ning paydo bo'lishi qanday ataladi?",
    "a": [
-    "Yer yuzasining tasviri",
-    "Joyning surati, aerofotosuratning o'zi",
-    "Globus",
-    "Rasm"
+    "Soxta urbanizatsiya",
+    "Suburbanizatsiya",
+    "Rurbanizatsiya",
+    "Dezurbanizatsiya"
    ],
-   "e": "Xarita."
+   "e": "Qishloqdan ko'chganlar ish va uy-joy bilan ta'minlanmay, shahar chekkalarida norasmiy turar-joylar hosil bo'ladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Globus nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Shahar aholisining shahar atrofidagi hududlarga ko'chishi va u yerlarning shaharlashuvi qanday ataladi?",
    "a": [
-    "Yerning hajmli modeli",
-    "Tekis xarita",
-    "Atlas",
-    "Plan"
+    "Suburbanizatsiya",
+    "Soxta urbanizatsiya",
+    "Reemigratsiya",
+    "Metropolizatsiya"
    ],
-   "e": "Globus."
+   "e": "Suburbanizatsiya rivojlangan mamlakatlarda transport va avtomobillashuv bilan bog'liq holda kuchaygan."
   },
   {
-   "b": "Kartografiya",
-   "q": "Masshtab nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Alyuminiy eritish zavodlari odatda qayerda joylashtiriladi?",
    "a": [
-    "Masofalar nisbati",
-    "Xaritaning rangi va bezagi",
-    "Xarita qog'ozining o'lchami",
-    "Shartli belgilar ro'yxati"
+    "Arzon elektr energiyasi manbalari, ayniqsa yirik GESlar yaqinida",
+    "Tayyor mahsulotning asosiy iste'molchilari to'plangan shaharlarda",
+    "Faqat boksit qazib olinadigan konlarning bevosita yonida",
+    "Qo'l mehnati arzon bo'lgan, aholisi zich qishloq hududlarida"
    ],
-   "e": "Masshtab."
+   "e": "Alyuminiy ishlab chiqarish juda ko'p elektr energiyasi talab qiladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Masshtabning qanday turlari bor?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Non zavodlari va sut mahsulotlari korxonalari joylashuvida qaysi omil hal qiluvchi hisoblanadi?",
    "a": [
-    "Sonli, nomli, chiziqli",
-    "Faqat rangli va oq-qora",
-    "Faqat bitta tur",
-    "Turlari yo'q"
+    "Iste'molchi omili",
+    "Xomashyo omili",
+    "Energetik omil",
+    "Suv omili"
    ],
-   "e": "Turlar."
+   "e": "Tez buziladigan va tashishga noqulay mahsulotlar iste'molchi yaqinida ishlab chiqariladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "1:100 000 masshtabda 1 sm xaritada necha km ga teng?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Paxta tozalash zavodlari qaysi omilga ko'ra joylashtiriladi?",
    "a": [
-    "1 km",
-    "10 km",
-    "100 m",
-    "100 km"
+    "Xomashyo omiliga",
+    "Iste'molchi omiliga",
+    "Mehnat resurslari omiliga",
+    "Ilmiy-texnik omilga"
    ],
-   "e": "100 000 sm = 1 km."
+   "e": "Paxta xomashyosi hajmli va tashish qimmat, shuning uchun u paxta yetishtiriladigan hududda qayta ishlanadi."
   },
   {
-   "b": "Kartografiya",
-   "q": "1:1 000 000 masshtabda 1 sm necha km?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Ilm-fan sig'imi yuqori tarmoqlar (mikroelektronika, biotexnologiya) joylashuvida asosiy omil qaysi?",
    "a": [
-    "10 km",
-    "1 km",
-    "100 km",
-    "1000 km"
+    "Yuqori malakali kadrlar va ilmiy markazlar",
+    "Xomashyo konlarining yaqinligi",
+    "Arzon suv va yer resurslari",
+    "Dengiz portlariga bevosita yaqinlik"
    ],
-   "e": "10 km."
+   "e": "Bu tarmoqlar universitet va ilmiy-tadqiqot markazlari atrofida texnopolislar shaklida to'planadi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Yirik masshtabli xarita qanday?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Dunyodagi yuqori texnologiyalar markazlarining ramzi bo'lgan \"Kremniy vodiysi\" qayerda joylashgan?",
    "a": [
-    "Kichik hududni batafsil ko'rsatadi",
-    "Butun dunyoni umumiy ko'rsatadi, kam tafsilot bilan",
-    "Faqat okeanlarni",
-    "Masshtabsiz"
+    "AQShning Kaliforniya shtatida",
+    "AQShning Texas shtatida",
+    "Yaponiyaning Tsukuba shahrida",
+    "Hindistonning Bangalor shahrida"
    ],
-   "e": "Yirik."
+   "e": "Kremniy vodiysi San-Fransisko ko'rfazi janubida joylashgan."
   },
   {
-   "b": "Kartografiya",
-   "q": "Mayda masshtabli xaritaga misol qaysi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Mamlakatning xalqaro ixtisoslashuv tarmog'i qaysi belgi bilan aniqlanadi?",
    "a": [
-    "Dunyo siyosiy xaritasi",
-    "Shahar ko'chalari plani",
-    "Hovli plani",
-    "Xona chizmasi"
+    "Mahsulotning sezilarli qismi eksportga yo'naltirilgani",
+    "Tarmoqda band bo'lgan aholi sonining eng ko'pligi",
+    "Tarmoq mahsulotining deyarli faqat ichki bozorda sotilishi",
+    "Tarmoqning mamlakatdagi eng qadimiy tarmoq ekani"
    ],
-   "e": "Mayda."
+   "e": "Xalqaro ixtisoslashuv tarmog'i mahsuloti tashqi bozor uchun ishlab chiqariladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Joyning plani xaritadan nimasi bilan farq qiladi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Yalpi milliy daromad (YaMD) yalpi ichki mahsulotdan (YaIM) nimasi bilan farq qiladi?",
    "a": [
-    "Yer egriligi hisobga olinmaydi",
-    "Plan butun dunyoni ko'rsatadi",
-    "Farqi yo'q",
-    "Planda masshtab bo'lmaydi doimo"
+    "Rezidentlarning chet eldan olgan sof daromadini ham hisobga oladi",
+    "U eksportni emas, faqat import hajmini hisobga oladi",
+    "U faqat sanoat va qishloq xo'jaligida yaratilgan mahsulotni hisobga oladi",
+    "U har doim aholi jon boshiga hisoblanadigan ko'rsatkichdir"
    ],
-   "e": "Plan."
+   "e": "YaIM mamlakat hududida yaratilgan qiymat, YaMD esa rezidentlar olgan barcha daromadlarni ifodalaydi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Gorizontallar (izogipsalar) nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Inson taraqqiyoti indeksi (ITI) qaysi ko'rsatkichlar asosida hisoblanadi?",
    "a": [
-    "Bir xil balandlikdagi nuqtalarni tutashtiruvchi chiziqlar",
-    "Bir xil haroratli nuqtalarni tutashtiruvchi chiziqlar",
-    "Yo'llar",
-    "Daryolar"
+    "Umr davomiyligi, ta'lim darajasi va jon boshiga daromad",
+    "Aholi soni, hudud maydoni va YaIM hajmi",
+    "Urbanizatsiya, tug'ilish va migratsiya darajasi",
+    "Eksport hajmi, inflyatsiya va ishsizlik darajasi"
    ],
-   "e": "Izogipsa."
+   "e": "ITI sog'liq, bilim va turmush darajasini birlashtiruvchi BMT indeksidir."
   },
   {
-   "b": "Kartografiya",
-   "q": "Izotermalar nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Plantatsiya xo'jaligi uchun nima xos?",
    "a": [
-    "Bir xil haroratli nuqtalarni tutashtiruvchi chiziqlar",
-    "Bir xil balandlikdagi nuqtalar chizig'i",
-    "Bir xil bosimli nuqtalar",
-    "Bir xil yog'ingarchilik"
+    "Tropik ekinlarni eksport uchun yirik maydonlarda yetishtirish",
+    "Tog'li hududlarda ko'chmanchi yaylov chorvachiligini yuritish",
+    "Shahar atrofida sabzavotchilik va sutchilik bilan shug'ullanish",
+    "Ichki bozor uchun kichik dehqon xo'jaliklarida g'alla ekish"
    ],
-   "e": "Izoterma."
+   "e": "Plantatsiyalarda kofe, kakao, choy, shakarqamish kabi ekinlar tashqi bozor uchun yetishtiriladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Izobaralar nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "\"Yashil inqilob\" deganda nima tushuniladi?",
    "a": [
-    "Bir xil bosimli nuqtalarni tutashtiruvchi chiziqlar",
-    "Bir xil haroratli chiziqlar",
-    "Bir xil chuqurlikdagi chiziqlar",
-    "Yo'llar"
+    "Yangi navlar, sug'orish va o'g'itlar hisobiga hosildorlikning keskin oshishi",
+    "Rivojlangan mamlakatlarda o'rmonlar maydonining sezilarli darajada kengayishi",
+    "Qishloq xo'jaligida faqat organik o'g'itlardan foydalanishga o'tish",
+    "Yirik shaharlarda yashil hududlarni ko'paytirishga qaratilgan dastur"
    ],
-   "e": "Izobara."
+   "e": "XX asr o'rtalaridan rivojlanayotgan mamlakatlarda g'alla hosildorligi keskin oshirilgan."
   },
   {
-   "b": "Kartografiya",
-   "q": "Izobatalar nimani ko'rsatadi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Yuk aylanmasi bo'yicha dunyoda yetakchi transport turi qaysi?",
    "a": [
-    "Bir xil chuqurliklarni",
-    "Bir xil balandliklarni",
-    "Bir xil haroratni",
-    "Bir xil bosimni"
+    "Dengiz transporti",
+    "Temir yo'l transporti",
+    "Avtomobil transporti",
+    "Havo transporti"
    ],
-   "e": "Izobata."
+   "e": "Xalqaro savdo yuklarining asosiy qismi uzoq masofalarga dengiz orqali tashiladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Xaritadagi shartli belgilar nima uchun kerak?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "100 tonna yuk 300 km masofaga tashildi. Yuk aylanmasi qancha?",
    "a": [
-    "Obyektlarni ifodalash uchun",
-    "Xaritani chiroyli bezash uchungina",
-    "Kerak emas",
-    "Faqat masshtab uchun"
+    "30 000 t·km",
+    "3 000 t·km",
+    "400 t·km",
+    "300 000 t·km"
    ],
-   "e": "Belgilar."
+   "e": "Yuk aylanmasi = yuk massasi × masofa = 100 × 300 = 30 000 t·km."
   },
   {
-   "b": "Kartografiya",
-   "q": "Xaritada balandliklar odatda qanday rang bilan ko'rsatiladi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Neft va gazni quruqlikda uzluksiz va eng arzon tashish usuli qaysi?",
    "a": [
-    "Jigarrang",
-    "Ko'k",
-    "Yashil faqat",
-    "Qizil"
+    "Quvur transporti",
+    "Temir yo'l sisternalari",
+    "Avtomobil sisternalari",
+    "Daryo tankerlari"
    ],
-   "e": "Gipsometriya."
+   "e": "Quvurlar katta hajmdagi suyuq va gazsimon yuklarni doimiy ravishda arzon tashiydi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Xaritada pastliklar (tekisliklar) qanday rang bilan ko'rsatiladi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Quyidagi davlatlardan qaysi biri OPEK a'zosi?",
    "a": [
-    "Yashil",
-    "Jigarrang",
-    "Oq",
-    "Qora"
+    "Saudiya Arabistoni",
+    "Norvegiya",
+    "Kanada",
+    "Qozog'iston"
    ],
-   "e": "Nizmennosti."
+   "e": "Saudiya Arabistoni OPEKning asoschi va yetakchi a'zosi; Qozog'iston faqat OPEK+ kelishuvida ishtirok etadi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Xaritada suv havzalari qanday rangda?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Ekoturizmning asosiy tamoyili nima?",
    "a": [
-    "Ko'k",
-    "Yashil",
-    "Jigarrang",
-    "Sariq"
+    "Tabiatga zarar yetkazmay, mahalliy aholiga daromad keltiruvchi sayohat",
+    "Yirik shaharlarda xalqaro anjuman va ko'rgazmalarda qatnashish",
+    "Tarixiy-me'moriy obidalar va muzeylarni ziyorat qilish",
+    "Xalqaro sport musobaqalarini tomosha qilish uchun sayohat"
    ],
-   "e": "Suv."
+   "e": "Ekoturizm tabiatni muhofaza qilish va barqaror rivojlanish g'oyasiga asoslanadi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Kartografik proyeksiya nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Hududiy ishlab chiqarish majmuasi deganda nima tushuniladi?",
    "a": [
-    "Tekislikka tasvirlash usuli",
-    "Xaritani devorga osish usuli",
-    "Xarita bo'yash",
-    "Xarita chop etish"
+    "Bir hududda resurslardan birgalikda foydalanuvchi, o'zaro bog'langan korxonalar tizimi",
+    "Mamlakatdagi bitta tarmoqqa tegishli barcha korxonalarning umumiy ro'yxati",
+    "Davlat boshqaruv organlarining hududiy bo'linmalari tizimi",
+    "Mamlakatdan eksport qilinadigan mahsulotlarning tarmoqlar bo'yicha guruhi"
    ],
-   "e": "Proyeksiya."
+   "e": "Majmuada korxonalar umumiy infratuzilma, energiya va xomashyodan samarali foydalanadi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Merkator proyeksiyasi qanday proyeksiya?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Erkin iqtisodiy zonalarning asosiy maqsadi nima?",
    "a": [
-    "Silindrik",
-    "Konussimon",
-    "Azimutal",
-    "Sferik"
+    "Imtiyozli soliq va bojxona rejimi orqali investitsiya va eksportni rag'batlantirish",
+    "Hududda faqat davlat korxonalarining faoliyat yuritishiga ruxsat berish",
+    "Chet el kapitalining mamlakatga kirishini qat'iy cheklash",
+    "Qishloq xo'jaligini sanoat tarmoqlaridan butunlay ajratish"
    ],
-   "e": "Merkator."
+   "e": "EIZlarda maxsus huquqiy rejim tashqi investorlarni jalb qiladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Merkator proyeksiyasida qaysi hududlar kattalashib ko'rinadi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Quyidagilardan qaysi biri iqtisodiy faol aholi tarkibiga KIRMAYDI?",
    "a": [
-    "Qutbga yaqin hududlar",
-    "Ekvator atrofi",
-    "Tropiklar faqat",
-    "Hech qaysi"
+    "Ishlamayotgan va ish qidirmayotgan kunduzgi talabalar",
+    "Faol ravishda ish qidirayotgan ishsizlar",
+    "Korxonalarda yollanib ishlovchilar",
+    "O'zini o'zi band qilgan tadbirkorlar"
    ],
-   "e": "Buzilish."
+   "e": "Iqtisodiy faol aholi bandlar va ishsizlardan iborat; ish qidirmayotgan talabalar unga kirmaydi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Har qanday tekis xaritada nima muqarrar?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Iqtisodiy faol aholi 2 mln kishi, ulardan 120 ming kishi ishsiz. Ishsizlik darajasi qancha?",
    "a": [
-    "Buzilishlar",
-    "Mutlaq aniqlik barcha jihatlarda",
-    "Rang yo'qligi",
-    "Masshtab yo'qligi"
+    "6%",
+    "12%",
+    "0,6%",
+    "16,7%"
    ],
-   "e": "Iskajeniya."
+   "e": "120 000 : 2 000 000 × 100% = 6%."
   },
   {
-   "b": "Kartografiya",
-   "q": "Atlas nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Postindustrial iqtisodiyot tarkibida qaysi sektor ustunlik qiladi?",
    "a": [
-    "Xaritalar to'plami",
-    "Bitta xarita",
-    "Globus",
-    "Kompas"
+    "Xizmat ko'rsatish sektori",
+    "Qishloq xo'jaligi sektori",
+    "Qazib oluvchi sanoat",
+    "Og'ir ishlov beruvchi sanoat"
    ],
-   "e": "Atlas."
+   "e": "Rivojlangan mamlakatlarda YaIM va bandlikning katta qismi xizmatlar sohasiga to'g'ri keladi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Kompas nima uchun ishlatiladi?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Dunyo aholisining asosiy qismi qayerda to'plangan?",
    "a": [
-    "Tomonlarni aniqlash",
-    "Masofani o'lchash",
-    "Haroratni o'lchash",
-    "Balandlikni o'lchash"
+    "Shimoliy yarimsharda, ayniqsa Janubiy va Sharqiy Osiyoda",
+    "Janubiy yarimsharda, ayniqsa Afrika va Lotin Amerikasida",
+    "Shimoliy Amerika va Yevropada deyarli teng miqdorda",
+    "Ekvatorial mintaqadagi nam o'rmonlar hududida"
    ],
-   "e": "Kompas."
+   "e": "Hindiston va Xitoyning o'zida dunyo aholisining qariyb uchdan bir qismi yashaydi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Azimut nima?",
+   "b": "Iqtisodiy va ijtimoiy geografiya",
+   "q": "Ona tili sifatida so'zlashuvchilar soni bo'yicha dunyoda birinchi o'rindagi til qaysi?",
    "a": [
-    "Shimoldan burchak",
-    "Dengiz sathidan balandlik",
-    "Masofa",
-    "Kenglik"
+    "Xitoy tili",
+    "Ingliz tili",
+    "Ispan tili",
+    "Hind tili"
    ],
-   "e": "Azimut."
+   "e": "Xitoy (mandarin) tili ona tili sifatida eng ko'p kishi so'zlashadigan til."
   },
   {
-   "b": "Kartografiya",
-   "q": "Orientirlash nima?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Maydoni bo'yicha dunyodagi eng katta ikki davlat qaysilar?",
    "a": [
-    "Yo'nalishni aniqlash",
-    "Xarita chizish",
-    "Masofa o'lchash",
-    "Balandlik o'lchash"
+    "Rossiya va Kanada",
+    "Rossiya va Xitoy",
+    "Kanada va AQSh",
+    "Rossiya va Braziliya"
    ],
-   "e": "Orientirovanie."
+   "e": "Rossiya ~17,1 mln km², Kanada ~10 mln km² bilan birinchi ikki o'rinni egallaydi."
   },
   {
-   "b": "Kartografiya",
-   "q": "Topografik xarita qanday masshtabda bo'ladi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "BMT ma'lumotlariga ko'ra, 2023-yildan aholi soni bo'yicha dunyoda birinchi o'ringa chiqqan mamlakat qaysi?",
    "a": [
-    "Yirik masshtabda",
-    "Faqat juda mayda masshtabda",
-    "Masshtabsiz",
-    "Faqat 1:100 000 000"
-   ],
-   "e": "Topografik."
-  },
-  {
-   "b": "Kartografiya",
-   "q": "Tematik xarita nima?",
-   "a": [
-    "Mavzuli xarita",
-    "Umumgeografik xarita",
-    "Globus",
-    "Plan"
-   ],
-   "e": "Tematik."
-  },
-  {
-   "b": "Kartografiya",
-   "q": "Siyosiy xarita nimani ko'rsatadi?",
-   "a": [
-    "Davlat chegaralarini",
-    "Faqat relyefni",
-    "Faqat iqlimni",
-    "Faqat tuproqlarni"
-   ],
-   "e": "Siyosiy."
-  },
-  {
-   "b": "Kartografiya",
-   "q": "Fizik xarita nimani ko'rsatadi?",
-   "a": [
-    "Relyef va suv obyektlarini",
-    "Davlat chegaralarini faqat",
-    "Aholi sonini",
-    "Iqtisodiyotni"
-   ],
-   "e": "Fizik."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "GIS nima?",
-   "a": [
-    "Geografik axborot tizimi",
-    "Global internet serveri",
-    "Geologik qazish uskunasi",
-    "Davlat statistika qo'mitasi"
-   ],
-   "e": "GIS."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "GPS nima uchun ishlatiladi?",
-   "a": [
-    "Joylashuvni aniqlash",
-    "Ob-havoni o'zgartirish uchun",
-    "Daryo oqimini o'lchash",
-    "Tuproq tahlili"
-   ],
-   "e": "GPS."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Masofadan zondlash nima?",
-   "a": [
-    "Yo'ldosh orqali o'rganish",
-    "Joyni piyoda aylanib o'lchash",
-    "Hech narsa",
-    "Faqat kompas bilan ishlash"
-   ],
-   "e": "DZZ."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Aerofotosurat nima?",
-   "a": [
-    "Havodan surat",
-    "Yer ostidan olingan surat",
-    "Rasm chizish",
-    "Globus"
-   ],
-   "e": "Aerofoto."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Raqamli xaritaning afzalligi nima?",
-   "a": [
-    "Tez yangilanadi",
-    "Hech qachon yangilanmaydi",
-    "Afzalligi yo'q",
-    "Faqat qog'ozda"
-   ],
-   "e": "Raqamli."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Xaritada daraja to'ri nima?",
-   "a": [
-    "Parallel va meridianlar",
-    "Yo'llar tarmog'i",
-    "Daryolar tarmog'i",
-    "Shartli belgilar"
-   ],
-   "e": "Gradusnaya setka."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Parallellar nima?",
-   "a": [
-    "Ekvatorga parallel chiziqlar",
-    "Qutbdan qutbga tortilgan chiziqlar",
-    "Yo'llar",
-    "Daryolar"
-   ],
-   "e": "Parallel."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Meridianlar nima?",
-   "a": [
-    "Qutbdan qutbgacha chiziqlar",
-    "Ekvatorga parallel chiziqlar",
-    "Chegaralar",
-    "Daryolar"
-   ],
-   "e": "Meridian."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Mutlaq balandlik nima?",
-   "a": [
-    "Dengiz sathidan balandlik",
-    "Bir nuqtaning boshqasidan balandligi",
-    "Daraxt balandligi",
-    "Bino balandligi"
-   ],
-   "e": "Absolyutnaya."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Nisbiy balandlik nima?",
-   "a": [
-    "Nuqtalar balandligi farqi",
-    "Dengiz sathidan balandlik",
-    "Okean chuqurligi",
-    "Kenglik"
-   ],
-   "e": "Otnositelnaya."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Profil (kesim) xaritada nima uchun tuziladi?",
-   "a": [
-    "Relyefni ko'rsatish",
-    "Xaritani bezash uchun",
-    "Kerak emas",
-    "Rang berish uchun"
-   ],
-   "e": "Profil."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Xarita generalizatsiyasi nima?",
-   "a": [
-    "Umumlashtirish",
-    "Xaritani yo'q qilish",
-    "Xaritani bo'yash",
-    "Hech narsa"
-   ],
-   "e": "Generalizatsiya."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Qadimgi yunon olimi Ptolemey nima bilan mashhur?",
-   "a": [
-    "Geografiya asari",
-    "Kimyoviy elementlar jadvali",
-    "Tortishish qonuni",
-    "Telefon ixtirosi"
-   ],
-   "e": "Ptolemey."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Kartografiyada \"legenda\" nima?",
-   "a": [
-    "Belgilar izohi",
-    "Afsonaviy hikoya",
-    "Masshtab",
-    "Kompas"
-   ],
-   "e": "Legenda."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Yer yuzasidagi masofani xaritada o'lchash uchun nima ishlatiladi?",
-   "a": [
-    "Masshtab bilan",
-    "Termometr",
-    "Barometr",
-    "Gigrometr"
-   ],
-   "e": "O'lchash."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Egri chiziqlarni o'lchovchi asbob qanday ataladi?",
-   "a": [
-    "Kurvimetr",
-    "Barometr",
-    "Termometr",
-    "Anemometr"
-   ],
-   "e": "Kurvimetr."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Kontur xarita nima?",
-   "a": [
-    "Bo'sh xarita",
-    "To'liq ma'lumotli xarita",
-    "Globus",
-    "Atlas"
-   ],
-   "e": "Konturnaya."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Elektron xarita xizmatlariga misol qaysi?",
-   "a": [
-    "Navigatorlar",
-    "Faqat qog'oz atlaslar",
-    "Hech qaysi",
-    "Faqat globuslar"
-   ],
-   "e": "Online."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Xaritaning matematik asosiga nima kiradi?",
-   "a": [
-    "Masshtab va proyeksiya",
-    "Faqat rang",
-    "Faqat sarlavha",
-    "Faqat legenda"
-   ],
-   "e": "Matematicheskaya osnova."
-  },
-  {
-   "b": "Kartografiya va GIS (davomi)",
-   "q": "Kartografik usullarga misol qaysi?",
-   "a": [
-    "Areallar usuli",
-    "Faqat fotosurat",
-    "Hech qaysi",
-    "Faqat matn"
-   ],
-   "e": "Usullar."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Biogeografiya nimani o'rganadi?",
-   "a": [
-    "Organizmlar tarqalishini",
-    "Faqat tog' jinslari tarkibini",
-    "Faqat ob-havoni",
-    "Faqat aholi sonini"
-   ],
-   "e": "Biogeografiya."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Areal nima?",
-   "a": [
-    "Tur tarqalgan hudud",
-    "Tur nomi",
-    "Tur yoshi",
-    "Tur ozuqasi"
-   ],
-   "e": "Areal."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Endemik tur nima?",
-   "a": [
-    "Bir hududga xos tur",
-    "Butun dunyoda keng tarqalgan tur",
-    "Yo'qolgan tur",
-    "Uy hayvoni"
-   ],
-   "e": "Endemik."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Relikt tur nima?",
-   "a": [
-    "Qadimdan saqlangan tur",
-    "Yangi paydo bo'lgan tur",
-    "Uy hayvoni",
-    "Endemik emas tur"
-   ],
-   "e": "Relikt."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Kosmopolit tur nima?",
-   "a": [
-    "Hamma joyda tarqalgan",
-    "Faqat bitta orolda uchraydigan tur",
-    "Yo'qolgan tur",
-    "Relikt tur"
-   ],
-   "e": "Kosmopolit."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Tabiiy zona nima?",
-   "a": [
-    "O'xshash tabiiy hudud",
-    "Davlatning ma'muriy hududi",
-    "Shahar",
-    "Dengiz"
-   ],
-   "e": "Zona."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Tabiiy zonalar asosan nimaga qarab almashinadi?",
-   "a": [
-    "Issiqlik va namlikka",
-    "Davlat chegaralariga qarab",
-    "Aholi soniga",
-    "Hech narsaga"
-   ],
-   "e": "Zonallik."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Tundra zonasi uchun xos o'simliklar qaysi?",
-   "a": [
-    "Mox va lishaynik",
-    "Baland palma va lianalar",
-    "Kaktuslar",
-    "Bambuk"
-   ],
-   "e": "Tundra."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Tayga zonasining asosiy daraxtlari qaysi?",
-   "a": [
-    "Ignabarglilar",
-    "Palmalar",
-    "Baobab",
-    "Kaktus"
-   ],
-   "e": "Tayga."
-  },
-  {
-   "b": "Biogeografiya",
-   "q": "Ekvatorial nam o'rmonlar qayerda tarqalgan?",
-   "a": [
-    "Ekvator atrofida",
-    "Qutb atrofida",
-    "Mo'tadil kengliklarda faqat",
-    "Cho'llarda"
-   ],
-   "e": "Selva."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Savanna zonasi uchun xos o'simliklar qaysi?",
-   "a": [
-    "O'tlar va siyrak daraxtlar",
-    "Zich ignabargli o'rmonlar",
-    "Mox va lishayniklar",
-    "Muzliklar"
-   ],
-   "e": "Savanna."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Dasht (step) zonasi uchun xos o'simliklar qaysi?",
-   "a": [
-    "Boshoqli o'tlar",
-    "Baland tropik daraxtlar",
-    "Ignabargli o'rmonlar",
-    "Mangrovlar"
-   ],
-   "e": "Dasht."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Cho'l zonasi o'simliklari qanday moslashgan?",
-   "a": [
-    "Chuqur ildiz, kichik barg, tikan",
-    "Katta keng barglar va sayoz ildiz",
-    "Moslashmagan",
-    "Suvda o'sadi"
-   ],
-   "e": "Kserofitlar."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Mangrov o'rmonlari qayerda o'sadi?",
-   "a": [
-    "Tropik sohillarda",
-    "Tog' cho'qqilarida",
-    "Cho'l markazida",
-    "Tundrada"
-   ],
-   "e": "Mangrov."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Balandlik mintaqalanishi nima?",
-   "a": [
-    "Balandlik bo'yicha almashinish",
-    "Kenglik bo'yicha zonalar",
-    "Okean chuqurligi",
-    "Hech narsa"
-   ],
-   "e": "Vysotnaya poyasnost."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "O'zbekiston tog'larida balandlik mintaqalari qanday ketma-ketlikda?",
-   "a": [
-    "Cho'l, adir, tog', yaylov",
-    "Muzlik, tayga, savanna",
-    "Tropik o'rmon, savanna",
-    "Faqat cho'l"
-   ],
-   "e": "Mintaqalar."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Adir mintaqasi qanday?",
-   "a": [
-    "Tog' oldi tepaliklari",
-    "Baland qorli cho'qqilar",
-    "Qumli cho'l",
-    "Okean sohili"
-   ],
-   "e": "Adir."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Biom nima?",
-   "a": [
-    "Yirik ekotizim",
-    "Bitta o'simlik",
-    "Bitta hayvon",
-    "Shahar"
-   ],
-   "e": "Biom."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Biogeografik oblastlarga misol qaysi?",
-   "a": [
-    "Golarktika, Neotropik, Avstraliya",
-    "Toshkent, Samarqand",
-    "Shimol, Janub faqat",
-    "Mavjud emas"
-   ],
-   "e": "Oblastlar."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Avstraliya faunasining o'ziga xosligi nima?",
-   "a": [
-    "Xaltalilar ko'pligi",
-    "Faqat yo'lbarslar",
-    "Hayvonlar yo'q",
-    "Faqat baliqlar"
-   ],
-   "e": "Sumchatye."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Kenguru qaysi materikda tabiiy yashaydi?",
-   "a": [
-    "Avstraliya",
-    "Afrika",
-    "Janubiy Amerika",
-    "Yevrosiyo"
-   ],
-   "e": "Kenguru."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Panda qaysi mamlakatning endemik hayvoni?",
-   "a": [
-    "Xitoy",
     "Hindiston",
-    "Braziliya",
-    "Avstraliya"
-   ],
-   "e": "Panda."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Lemurlar qaysi orolda endemik?",
-   "a": [
-    "Madagaskar",
-    "Grenlandiya",
-    "Islandiya",
-    "Kuba"
-   ],
-   "e": "Madagaskar."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Galapagos orollari kimning ilmiy kuzatishlari bilan mashhur?",
-   "a": [
-    "Charlz Darvin",
-    "Isaak Nyuton",
-    "Lui Paster",
-    "Mendeleyev"
-   ],
-   "e": "Darvin."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Orol ekotizimlari nima uchun endemiklarga boy?",
-   "a": [
-    "Izolyatsiya tufayli",
-    "Iqlim har doim sovuq bo'lgani uchun",
-    "Odamlar ko'pligi uchun",
-    "Sababsiz"
-   ],
-   "e": "Izolyatsiya."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Qizil kitob nima?",
-   "a": [
-    "Noyob turlar ro'yxati",
-    "Eng ko'p tarqalgan turlar ro'yxati",
-    "Kitob nomi faqat",
-    "Hech narsa"
-   ],
-   "e": "Qizil kitob."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "O'zbekiston Qizil kitobiga kiritilgan hayvonga misol qaysi?",
-   "a": [
-    "Qor qoploni (irbis)",
-    "Uy mushugi",
-    "Tovuq",
-    "Sigir"
-   ],
-   "e": "Irbis."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Buxoro bug'usi (xongul) qayerda saqlanmoqda?",
-   "a": [
-    "Qo'riqxonalarda",
-    "Faqat hayvonot bog'larida",
-    "Mavjud emas",
-    "Faqat shahar parkida"
-   ],
-   "e": "Xongul."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Qo'riqxona nima?",
-   "a": [
-    "To'liq muhofaza hududi",
-    "Ov qilish uchun ochiq hudud",
-    "Shahar parki",
-    "Fermer xo'jaligi"
-   ],
-   "e": "Zapovednik."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "O'zbekistondagi eng qadimgi qo'riqxonalardan biri qaysi?",
-   "a": [
-    "Chotqol tog'-o'rmon qo'riqxonasi",
-    "Toshkent hayvonot bog'i",
-    "Chorvoq suv ombori",
-    "Navoiy kon"
-   ],
-   "e": "Chotqol."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Milliy bog' qo'riqxonadan nimasi bilan farq qiladi?",
-   "a": [
-    "Turizm va dam olishga ruxsat bor",
-    "Milliy bog'da hech kim kira olmaydi",
-    "Farqi yo'q",
-    "Faqat ov uchun"
-   ],
-   "e": "Milliy bog'."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Ugom-Chotqol milliy bog'i qaysi viloyatda?",
-   "a": [
-    "Toshkent viloyatida",
-    "Surxondaryoda",
-    "Xorazmda",
-    "Qoraqalpog'istonda"
-   ],
-   "e": "Ugom-Chotqol."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Biologik xilma-xillik nima?",
-   "a": [
-    "Turlar rang-barangligi",
-    "Faqat bitta tur",
-    "Faqat o'simliklar soni",
-    "Hech narsa"
-   ],
-   "e": "Bioraznoobrazie."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Biologik xilma-xillikka asosiy tahdid qaysi?",
-   "a": [
-    "Muhitning yo'qolishi",
-    "Tabiatni muhofaza qilish",
-    "Qo'riqxonalar",
-    "Ekologik ta'lim"
-   ],
-   "e": "Tahdid."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Introduktsiya qilingan turlarning xavfi nima?",
-   "a": [
-    "Mahalliy turlarni siqib chiqarishi",
-    "Ular hech qachon zarar keltirmaydi",
-    "Faqat foyda",
-    "Xavfi yo'q"
-   ],
-   "e": "Invaziv."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Ekotizim nima?",
-   "a": [
-    "Organizm va muhit birligi",
-    "Faqat o'simliklar",
-    "Faqat hayvonlar",
-    "Faqat tuproq"
-   ],
-   "e": "Ekotizim."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Oziq zanjiri nima?",
-   "a": [
-    "Oziqlanish ketma-ketligi",
-    "Do'kondagi oziq-ovqat ro'yxati",
-    "Hech narsa",
-    "Faqat o'simliklar"
-   ],
-   "e": "Pishchevaya tsep."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Produtsentlar kimlar?",
-   "a": [
-    "Yashil o'simliklar",
-    "Yirtqichlar",
-    "Zamburug'lar faqat",
-    "Bakteriyalar faqat"
-   ],
-   "e": "Produtsent."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Redutsentlar qanday vazifani bajaradi?",
-   "a": [
-    "Qoldiqlarni parchalaydi",
-    "Fotosintez qiladi",
-    "O'lja ovlaydi",
-    "Hech narsa"
-   ],
-   "e": "Redutsent."
-  },
-  {
-   "b": "Biogeografiya (davomi)",
-   "q": "Zoogeografiya nimani o'rganadi?",
-   "a": [
-    "Hayvonlar tarqalishini",
-    "O'simliklar tarqalishini",
-    "Tog' jinslarini",
-    "Ob-havoni"
-   ],
-   "e": "Zoogeografiya."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Ob-havo va iqlim farqi nima?",
-   "a": [
-    "Davomiyligi bilan farq qiladi",
-    "Ular mutlaqo bir xil tushuncha",
-    "Iqlim bir kunlik holat",
-    "Farqi yo'q"
-   ],
-   "e": "Farq."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Iqlim hosil qiluvchi asosiy omillar qaysi?",
-   "a": [
-    "Kenglik va relyef",
-    "Faqat aholi soni",
-    "Faqat shahar binolari",
-    "Hech narsa"
-   ],
-   "e": "Omillar."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Shamol nima sababdan hosil bo'ladi?",
-   "a": [
-    "Bosim farqidan",
-    "Daraxtlar tebranishidan",
-    "Daryo oqimidan",
-    "Oy tortishidan"
-   ],
-   "e": "Shamol."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Shamol tezligi qaysi asbob bilan o'lchanadi?",
-   "a": [
-    "Anemometr",
-    "Barometr",
-    "Termometr",
-    "Gigrometr"
-   ],
-   "e": "Anemometr."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Havo namligi qaysi asbob bilan o'lchanadi?",
-   "a": [
-    "Gigrometr",
-    "Barometr",
-    "Anemometr",
-    "Termometr"
-   ],
-   "e": "Gigrometr."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Yog'in miqdori qanday asbob bilan o'lchanadi?",
-   "a": [
-    "Yog'in o'lchagich (osadkomer)",
-    "Barometr",
-    "Kompas",
-    "Termometr"
-   ],
-   "e": "Osadkomer."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Musson nima?",
-   "a": [
-    "Fasliy shamol",
-    "Bir kunlik shamol",
-    "Doimiy bir yo'nalishli shamol",
-    "Tornado"
-   ],
-   "e": "Musson."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Briz nima?",
-   "a": [
-    "Sohil shamoli",
-    "Fasliy shamol",
-    "Bo'ron",
-    "Tornado"
-   ],
-   "e": "Briz."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Passatlar nima?",
-   "a": [
-    "Doimiy tropik shamollar",
-    "Faqat tog' shamollari",
-    "Mavsumiy shamollar",
-    "Hech narsa"
-   ],
-   "e": "Passat."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Siklon nima?",
-   "a": [
-    "Past bosimli havo uyurmasi",
-    "Yuqori bosimli havo massasi",
-    "Tinch ob-havo",
-    "Hech narsa"
-   ],
-   "e": "Siklon."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Antitsiklon qanday ob-havo keltiradi?",
-   "a": [
-    "Ochiq, quruq, barqaror",
-    "Kuchli yomg'ir va bo'ron",
-    "Qor bo'roni har doim",
-    "Hech narsa"
-   ],
-   "e": "Antitsiklon."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Iqlim mintaqalari nechta asosiy turga bo'linadi?",
-   "a": [
-    "Ekvatorial, tropik, mo'tadil, qutb",
-    "Faqat issiq va sovuq",
-    "Bitta",
-    "Bo'linmaydi"
-   ],
-   "e": "Poyasa."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Global isishning asosiy sababi nima deb hisoblanadi?",
-   "a": [
-    "Issiqxona gazlari",
-    "Oyning Yerga yaqinlashishi",
-    "Daraxtlar ko'payishi",
-    "Okeanlar kengayishi"
-   ],
-   "e": "Global isish."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Issiqxona effektini kuchaytiruvchi asosiy gaz qaysi?",
-   "a": [
-    "Karbonat angidrid",
-    "Kislorod",
-    "Azot",
-    "Geliy"
-   ],
-   "e": "CO2."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Daryo havzasi nima?",
-   "a": [
-    "Suv yig'ish hududi",
-    "Daryo tubi",
-    "Daryo og'zi faqat",
-    "Daryo bo'yidagi shahar"
-   ],
-   "e": "Bassein."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Daryo irmog'i nima?",
-   "a": [
-    "Quyiladigan daryo",
-    "Daryo manbai",
-    "Daryo og'zi",
-    "Daryo havzasi"
-   ],
-   "e": "Pritok."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Daryo manbai nima?",
-   "a": [
-    "Boshlanish joyi",
-    "Daryo quyiladigan joy",
-    "Daryo o'rtasi",
-    "Daryo havzasi"
-   ],
-   "e": "Istok."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Daryo deltasi nima?",
-   "a": [
-    "Tarmoqlangan og'iz",
-    "Daryo boshlanishi",
-    "Tog' cho'qqisi",
-    "Ko'l"
-   ],
-   "e": "Delta."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Yer osti suvlarining manbai asosan nima?",
-   "a": [
-    "Yog'in singishi",
-    "Okean suvlari faqat",
-    "Muzliklar faqat",
-    "Hech narsa"
-   ],
-   "e": "Gruntovye."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Muzliklar qayerda hosil bo'ladi?",
-   "a": [
-    "Qutb va tog'larda",
-    "Cho'llarda",
-    "Tropik o'rmonlarda",
-    "Dengiz tubida"
-   ],
-   "e": "Ledniki."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "O'zbekistonda daryolarning asosiy to'yinish manbai nima?",
-   "a": [
-    "Qor va muzliklar",
-    "Faqat yer osti suvlari",
-    "Okean suvlari",
-    "Faqat yomg'ir"
-   ],
-   "e": "Pitanie."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Sel oqimlari O'zbekistonda qachon ko'p kuzatiladi?",
-   "a": [
-    "Bahorda",
-    "Qishning sovuq kunlarida",
-    "Kuz oxirida",
-    "Hech qachon"
-   ],
-   "e": "Sel."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Kollektor-drenaj tarmog'i nima uchun quriladi?",
-   "a": [
-    "Sizot suvni chiqarish",
-    "Ichimlik suvi tayyorlash uchun",
-    "Baliq ovlash uchun",
-    "Bezak uchun"
-   ],
-   "e": "Drenaj."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Ko'l qanday hosil bo'ladi?",
-   "a": [
-    "Botiq to'lishidan",
-    "Tog' cho'qqisida",
-    "Cho'lda qumdan",
-    "Daraxtdan"
-   ],
-   "e": "Ozero."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Tektonik ko'lga misol qaysi?",
-   "a": [
-    "Baykal",
-    "Orol (qoldiq ko'l)",
-    "Kichik ko'lmak",
-    "Suv ombori"
-   ],
-   "e": "Tektonik."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Sun'iy suv havzasiga misol qaysi?",
-   "a": [
-    "Suv ombori",
-    "Baykal ko'li",
-    "Tinch okeani",
-    "Kaspiy dengizi"
-   ],
-   "e": "Vodokhranilishe."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Botqoqlik nima?",
-   "a": [
-    "Ortiqcha namli yer",
-    "Qumli cho'l",
-    "Tog' cho'qqisi",
-    "Muzlik"
-   ],
-   "e": "Boloto."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Iqlim kartasida yog'in miqdori qanday chiziqlar bilan ko'rsatiladi?",
-   "a": [
-    "Izogiyetalar",
-    "Izogipsalar",
-    "Izobatalar",
-    "Izobaralar"
-   ],
-   "e": "Izogiyeta."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Meteorologiya nimani o'rganadi?",
-   "a": [
-    "Atmosfera hodisalarini",
-    "Yer qa'rini",
-    "Okean tubini",
-    "Hayvonlarni"
-   ],
-   "e": "Meteorologiya."
-  },
-  {
-   "b": "Iqlim va gidrologiya",
-   "q": "Gidrologiya nimani o'rganadi?",
-   "a": [
-    "Suv obyektlarini",
-    "Atmosferani",
-    "Tog' jinslarini",
-    "Hayvonlarni"
-   ],
-   "e": "Gidrologiya."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Iqtisodiy geografiya nimani o'rganadi?",
-   "a": [
-    "Xo'jalikning hududiy joylashuvini",
-    "Faqat tog' jinslarining kelib chiqishini",
-    "Faqat hayvonlar tarqalishini",
-    "Faqat ob-havoni"
-   ],
-   "e": "Iqtisodiy geografiya."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Demografiya nimani o'rganadi?",
-   "a": [
-    "Aholi o'zgarishini",
-    "Faqat davlat chegaralarini",
-    "Iqlimni",
-    "Daryolarni"
-   ],
-   "e": "Demografiya."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Aholining tabiiy o'sishi qanday aniqlanadi?",
-   "a": [
-    "Tug'ilish va o'lim farqi",
-    "Faqat migratsiya",
-    "Faqat tug'ilish",
-    "Hech narsa"
-   ],
-   "e": "Tabiiy o'sish."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Migratsiya nima?",
-   "a": [
-    "Ko'chib yurish",
-    "Aholining tug'ilishi",
-    "Aholining o'limi",
-    "Aholi zichligi"
-   ],
-   "e": "Migratsiya."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Aholi zichligi qanday hisoblanadi?",
-   "a": [
-    "Aholi va maydon nisbati",
-    "Tug'ilish va o'lim nisbati",
-    "Shaharlar soni",
-    "Daryolar soni"
-   ],
-   "e": "Zichlik."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "O'zbekistonda aholi eng zich joylashgan hudud qaysi?",
-   "a": [
-    "Farg'ona vodiysi",
-    "Qizilqum cho'li",
-    "Ustyurt platosi",
-    "Orolbo'yi"
-   ],
-   "e": "Zichlik."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Urbanizatsiya nima?",
-   "a": [
-    "Shaharlar o'sishi",
-    "Qishloqlarning kengayishi",
-    "Aholining kamayishi",
-    "O'rmonlar ko'payishi"
-   ],
-   "e": "Urbanizatsiya."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Megapolis nima?",
-   "a": [
-    "Qo'shilgan shaharlar",
-    "Kichik qishloq",
-    "Bitta mahalla",
-    "Fermer xo'jaligi"
-   ],
-   "e": "Megapolis."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Aglomeratsiya nima?",
-   "a": [
-    "Shahar va atrofi",
-    "Faqat bitta uy",
-    "Qishloq xo'jalik maydoni",
-    "Daryo havzasi"
-   ],
-   "e": "Aglomeratsiya."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Yalpi ichki mahsulot (YaIM) nimani ko'rsatadi?",
-   "a": [
-    "Mahsulot qiymatini",
-    "Aholi sonini",
-    "Maydonni",
-    "Daryolar sonini"
-   ],
-   "e": "YaIM."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Xo'jalikning asosiy tarmoqlari qaysi?",
-   "a": [
-    "Sanoat va xizmat",
-    "Faqat sport",
-    "Faqat madaniyat",
-    "Hech qaysi"
-   ],
-   "e": "Tarmoqlar."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "O'zbekiston qishloq xo'jaligining an'anaviy yetakchi ekini qaysi?",
-   "a": [
-    "G'o'za (paxta)",
-    "Kofe",
-    "Choy",
-    "Banan"
-   ],
-   "e": "Paxta."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "O'zbekistonda qaysi sanoat tarmog'i yetakchi o'rinlardan birini egallaydi?",
-   "a": [
-    "Energetika va metallurgiya",
-    "Kemasozlik",
-    "Kosmik sanoat",
-    "Baliq ovlash"
-   ],
-   "e": "Sanoat."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Avtomobil sanoati O'zbekistonda qayerda rivojlangan?",
-   "a": [
-    "Asaka",
-    "Nukus",
-    "Termiz",
-    "Urganch"
-   ],
-   "e": "Asaka."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Olmaliq kon-metallurgiya kombinati nima ishlab chiqaradi?",
-   "a": [
-    "Mis, rux, qo'rg'oshin",
-    "Paxta tolasi",
-    "Avtomobillar",
-    "Baliq"
-   ],
-   "e": "AGMK."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Erkin iqtisodiy zonalar nima uchun tashkil etiladi?",
-   "a": [
-    "Investitsiya jalb qilish uchun",
-    "Savdoni taqiqlash uchun",
-    "Aholi sonini kamaytirish uchun",
-    "Hech narsa"
-   ],
-   "e": "EIZ."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Transport geografiyasi nimani o'rganadi?",
-   "a": [
-    "Transport joylashuvini",
-    "Faqat hayvonlarni",
-    "Faqat iqlimni",
-    "Faqat tog'larni"
-   ],
-   "e": "Transport."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Buyuk Ipak yo'li qaysi mintaqalarni bog'lagan?",
-   "a": [
-    "Xitoy va O'rtayer",
-    "Amerika va Avstraliya",
-    "Antarktida va Afrika",
-    "Grenlandiya va Islandiya"
-   ],
-   "e": "Ipak yo'li."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Rekreatsion resurslar nima?",
-   "a": [
-    "Dam olish resurslari",
-    "Faqat yer osti boyliklari",
-    "Faqat suv",
-    "Hech narsa"
-   ],
-   "e": "Rekreatsiya."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "O'zbekistonning asosiy turistik shaharlari qaysi?",
-   "a": [
-    "Samarqand, Buxoro, Xiva",
-    "Nukus faqat",
-    "Angren va Olmaliq",
-    "Hech qaysi"
-   ],
-   "e": "Turizm."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Tabiiy resurslar qanday turlarga bo'linadi?",
-   "a": [
-    "Tugaydigan va tugamaydigan",
-    "Faqat qimmat va arzon",
-    "Faqat suv",
-    "Bo'linmaydi"
-   ],
-   "e": "Resurslar."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Tiklanadigan resursga misol qaysi?",
-   "a": [
-    "O'rmon",
-    "Neft",
-    "Ko'mir",
-    "Gaz"
-   ],
-   "e": "Vozobnovimye."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Tiklanmaydigan resursga misol qaysi?",
-   "a": [
-    "Neft",
-    "Quyosh energiyasi",
-    "Shamol",
-    "O'rmon"
-   ],
-   "e": "Nevozobnovimye."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Muqobil energiya manbalariga misol qaysi?",
-   "a": [
-    "Quyosh va shamol",
-    "Ko'mir",
-    "Neft",
-    "Torf"
-   ],
-   "e": "Alternativ."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Dunyo aholisi eng ko'p mamlakatlar qaysilar?",
-   "a": [
-    "Hindiston va Xitoy",
-    "Lixtenshteyn va Monako",
-    "Islandiya",
-    "Avstraliya"
-   ],
-   "e": "Aholi."
-  },
-  {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Maydoni bo'yicha eng katta davlat qaysi?",
-   "a": [
-    "Rossiya",
     "Xitoy",
-    "AQSH",
-    "Kanada"
+    "Indoneziya",
+    "AQSh"
    ],
-   "e": "Rossiya."
+   "e": "2023-yilda Hindiston aholisi Xitoy aholisidan oshib ketgan."
   },
   {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Maydoni bo'yicha eng kichik davlat qaysi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Maydoni bo'yicha dunyodagi eng kichik davlat qaysi?",
    "a": [
     "Vatikan",
     "Monako",
-    "Lixtenshteyn",
-    "San-Marino"
+    "San-Marino",
+    "Lixtenshteyn"
    ],
-   "e": "Vatikan."
+   "e": "Vatikan maydoni 0,5 km² dan kam bo'lib, Rim shahri ichida joylashgan."
   },
   {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "BMT nechanchi yilda tashkil etilgan?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Yaponiya iqtisodiyotining asosiy o'ziga xosligi nimada?",
    "a": [
-    "1945 yil",
-    "1918 yil",
-    "1991 yil",
-    "2000 yil"
+    "Xomashyoning katta qismini import qilib, yuqori texnologik mahsulot eksport qiladi",
+    "Mamlakat daromadining asosiy qismini neft va gaz eksporti tashkil etadi",
+    "Iqtisodiyotda qishloq xo'jaligi va plantatsiya xo'jaligi yetakchilik qiladi",
+    "Mamlakat o'z xomashyosi bilan to'liq ta'minlangan va importga deyarli ehtiyoj sezmaydi"
    ],
-   "e": "BMT."
+   "e": "Foydali qazilmalarga kambag'al Yaponiya ilm-fan sig'imli sanoat tarmoqlari hisobiga rivojlangan."
   },
   {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "O'zbekiston BMTga qachon a'zo bo'lgan?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Quyidagi juftliklardan qaysi birida ikkala davlatning poytaxti ham mamlakatning eng yirik shahri EMAS?",
    "a": [
-    "1992 yil 2 mart",
-    "1991 yil 1 sentabr",
-    "2000 yil",
-    "1945 yil"
+    "Avstraliya (Kanberra) va Kanada (Ottava)",
+    "Fransiya (Parij) va Yaponiya (Tokio)",
+    "Misr (Qohira) va Argentina (Buenos-Ayres)",
+    "Buyuk Britaniya (London) va Rossiya (Moskva)"
    ],
-   "e": "BMT."
+   "e": "Avstraliyaning eng yirik shahri Sidney, Kanadaniki Toronto."
   },
   {
-   "b": "Iqtisodiy va ijtimoiy geografiya",
-   "q": "Siyosiy geografiya nimani o'rganadi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Braziliya poytaxtining 1960-yilda Rio-de-Janeyrodan ichki hududdagi Braziliya shahriga ko'chirilishidan asosiy maqsad nima edi?",
    "a": [
-    "Davlatlar hududini",
-    "Faqat o'simliklarni",
-    "Faqat iqlimni",
-    "Faqat tog' jinslarini"
+    "Mamlakat ichki hududlarini o'zlashtirish va rivojlantirish",
+    "Poytaxtni dengiz sathi ko'tarilishi xavfidan himoya qilish",
+    "Kuchli zilzilalar xavfi bo'lgan qirg'oqdan uzoqlashish",
+    "Poytaxtni qo'shni davlatlar chegarasiga yaqinlashtirish"
    ],
-   "e": "Siyosiy geografiya."
+   "e": "Yangi poytaxt kam o'zlashtirilgan markaziy hududlarga aholi va investitsiyani jalb qilishi kerak edi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Relyef nima?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Niderlandiyada \"polder\" deganda nima tushuniladi?",
    "a": [
-    "Yer yuzasi notekisliklari majmui",
-    "Faqat daryolar tarmog'i va ularning havzalari",
-    "Iqlim",
-    "Tuproq"
+    "Dengizdan dambalar bilan to'sib olinib quritilgan past yerlar",
+    "Tog' yonbag'irlarida qurilgan zinapoyasimon ekin maydonlari",
+    "Qumli sohillarni mustahkamlash uchun ekilgan sun'iy o'rmonlar",
+    "Daryo deltasida tabiiy yo'l bilan hosil bo'lgan orolchalar"
    ],
-   "e": "Relyef."
+   "e": "Mamlakat hududining katta qismi dengiz sathidan past bo'lib, polderlar dambalar va nasoslar bilan himoyalanadi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Ichki (endogen) kuchlarga nima kiradi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Norvegiya qirg'oqlaridagi tor, chuqur va tik qirg'oqli qo'ltiqlar — fyordlar qanday hosil bo'lgan?",
    "a": [
-    "Tektonik harakat",
-    "Shamol va suv eroziyasi",
-    "Muzliklar faqat",
-    "Hech narsa"
+    "Muzliklar o'yib ketgan vodiylarni dengiz suvi bosishidan",
+    "Tektonik yoriqlar bo'ylab vulqonlar otilishidan",
+    "Yirik daryolar deltalarining cho'kib ketishidan",
+    "Iliq suvlarda marjon riflarining o'sishidan"
    ],
-   "e": "Endogen."
+   "e": "To'rtlamchi davr muzliklari chuqur trog vodiylarni o'ygan, muz erigach ularni dengiz bosgan."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Tashqi (ekzogen) kuchlarga nima kiradi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Misr aholisining asosiy qismi qayerda to'plangan?",
    "a": [
-    "Shamol va suv",
-    "Vulqon va zilzila",
-    "Mantiya harakati",
-    "Hech narsa"
+    "Nil vodiysi va deltasida",
+    "Qizil dengiz sohillarida",
+    "Liviya cho'lining vohalarida",
+    "Sinay yarimorolida"
    ],
-   "e": "Ekzogen."
+   "e": "Cho'l mamlakatida dehqonchilik va hayot uchun suv faqat Nil bo'ylab mavjud."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Nurash nima?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Hindistonning qaysi tarmog'i so'nggi o'n yilliklarda jahon miqyosida yirik eksport tarmog'iga aylangan?",
    "a": [
-    "Jinslar yemirilishi",
-    "Tog'larning o'sishi",
-    "Vulqon otilishi",
-    "Hech narsa"
+    "Dasturiy ta'minot va IT xizmatlari",
+    "Neft qazib chiqarish va xomashyo eksporti",
+    "Kakao va kofe plantatsiyalari",
+    "Mo'yna va yog'och tayyorlash"
    ],
-   "e": "Vyvetrivanie."
+   "e": "Ingliz tilini biluvchi malakali kadrlar Hindistonni IT-autsorsing markaziga aylantirgan."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Eroziya nima?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Markaziy Osiyodagi eng baland cho'qqi — Ismoil Somoniy cho'qqisi qaysi davlatda joylashgan?",
    "a": [
-    "Tuproq yuvilishi",
-    "Tuproq hosil bo'lishi",
-    "Tog' paydo bo'lishi",
-    "Hech narsa"
+    "Tojikistonda, Pomirda",
+    "Qirg'izistonda, Tyan-Shanda",
+    "Qozog'istonda, Jung'oriya Olatovida",
+    "Turkmanistonda, Kopetdog'da"
    ],
-   "e": "Eroziya."
+   "e": "Ismoil Somoniy cho'qqisi (~7495 m) Pomirda joylashgan."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Barxanlar qayerda hosil bo'ladi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Turkmaniston hududining katta qismini qaysi cho'l egallaydi?",
    "a": [
-    "Qumli cho'llarda",
-    "Tog' cho'qqilarida",
-    "Okean tubida",
-    "O'rmonda"
+    "Qoraqum",
+    "Qizilqum",
+    "Mo'yinqum",
+    "Betpakdala"
    ],
-   "e": "Barxan."
+   "e": "Qoraqum Amudaryo va Kopetdog' oralig'idagi ulkan qumli cho'l."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Tekislik nima?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Issiqko'lning qishda muzlamasligining asosiy sababi nima?",
    "a": [
-    "Keng tekis yer",
-    "Baland tog' tizmasi",
-    "Chuqur botiq",
-    "Vulqon"
+    "Ko'l chuqur, suvi sho'rtob va katta issiqlik zaxirasiga ega",
+    "Ko'l tubidan faol vulqon issiqligi yil davomida doimiy chiqib turadi",
+    "Ko'l ekvatorga yaqin tropik kengliklarda joylashgan",
+    "Ko'lga yil bo'yi issiq geyzer suvlari quyilib turadi"
    ],
-   "e": "Ravnina."
+   "e": "Katta suv massasi yozda to'plagan issiqlikni sekin beradi, sho'rlik esa muzlash haroratini pasaytiradi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Plato (yassi tog'lik) nima?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Sahroi Kabirning janubiy chegarasida joylashgan, cho'llanish jarayoni kuchli kechayotgan o'tkinchi zona qanday ataladi?",
    "a": [
-    "Baland tekis hudud",
-    "Chuqur vodiy",
-    "Dengiz sohili",
-    "Botqoq"
+    "Sahel",
+    "Magrib",
+    "Kalahari",
+    "Namib"
    ],
-   "e": "Plato."
+   "e": "Sahel cho'l va savanna orasidagi qurg'oqchil zona bo'lib, haddan tashqari mol boqish cho'llanishni kuchaytiradi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "O'zbekistondagi Ustyurt qanday relyef shakli?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Argentina pampasi qanday tabiat zonasi va uning xo'jalikdagi ahamiyati qanday?",
    "a": [
-    "Plato",
-    "Baland tog'",
-    "Daryo vodiysi",
-    "Vulqon"
+    "Subtropik dasht; g'alla yetishtirish va go'sht chorvachiligi",
+    "Nam ekvatorial o'rmon; qimmatbaho yog'och tayyorlash",
+    "Baland tog' platosi; lama va alpaka boqish",
+    "Tropik cho'l; neft va mis qazib olish"
    ],
-   "e": "Ustyurt."
+   "e": "Unumdor tuproqli pampas Argentinaning asosiy qishloq xo'jaligi hududi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Tog' jinslari kelib chiqishiga ko'ra qanday bo'linadi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Kanada aholisining asosiy qismi qayerda joylashgan va buning sababi nima?",
    "a": [
-    "Magmatik, cho'kindi, metamorfik",
-    "Faqat qattiq va yumshoq",
-    "Faqat rangli",
-    "Bo'linmaydi"
+    "AQSh chegarasiga yaqin janubiy hududlarda, iqlim qulayroq bo'lgani uchun",
+    "Arktika qirg'oqlarida, baliqchilik rivojlangani uchun",
+    "Markaziy tekisliklarning shimolida, tuproq unumdor bo'lgani uchun",
+    "Qoyali tog'larning baland platolarida, konlar ko'p bo'lgani uchun"
    ],
-   "e": "Jinslar."
+   "e": "Kanadaning shimoli tundra va tayga bilan qoplangan, aholi iliqroq janubiy chekkada to'plangan."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Granit qanday tog' jinsi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Xitoy aholisining asosiy qismi mamlakatning qaysi qismida yashaydi?",
    "a": [
-    "Magmatik",
-    "Cho'kindi",
-    "Metamorfik",
-    "Organik"
+    "Sharqiy tekisliklar va Xuanxe, Yanszi vodiylarida",
+    "G'arbdagi Tibet tog'ligida",
+    "Shimoli-g'arbdagi Taklamakon atrofida",
+    "Mo'g'uliston bilan chegaradagi Gobi cho'lida"
    ],
-   "e": "Granit."
+   "e": "Sharqiy Xitoyda musson iqlimi va unumdor allyuvial tekisliklar aholi uchun qulay."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Ohaktosh qanday tog' jinsi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Shveytsariya va Avstriya iqtisodiyotida Alp tog'lari bilan bog'liq qaysi sohalar muhim o'rin tutadi?",
    "a": [
-    "Cho'kindi",
-    "Magmatik",
-    "Metamorfik",
-    "Vulqonik"
+    "Tog' turizmi va gidroenergetika",
+    "Neft-kimyo va kemasozlik",
+    "Paxtachilik va pillachilik",
+    "Ko'mir qazib olish va metallurgiya"
    ],
-   "e": "Izvestnyak."
+   "e": "Alp tog'larining tabiiy go'zalligi va sersuv daryolari turizm hamda GES qurilishiga imkon beradi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Marmar qanday tog' jinsi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Ko'p sonli orollardan iborat bo'lgan va aholisi bo'yicha eng yirik musulmon mamlakati qaysi?",
    "a": [
-    "Metamorfik",
-    "Magmatik",
-    "Cho'kindi",
-    "Organik"
+    "Indoneziya",
+    "Filippin",
+    "Malayziya",
+    "Pokiston"
    ],
-   "e": "Marmar."
+   "e": "Indoneziya 17 mingdan ortiq oroldan iborat arxipelag davlat."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Foydali qazilmalar qanday guruhlarga bo'linadi?",
+   "b": "Dunyo mintaqalari va mamlakatlar",
+   "q": "Fors ko'rfazi mintaqasining jahon xo'jaligidagi o'rni asosan nimaga bog'liq?",
    "a": [
-    "Rudali va yonuvchi",
-    "Faqat qimmat va arzon",
-    "Faqat suyuq",
-    "Bo'linmaydi"
+    "Neft va gazning juda katta zaxiralariga",
+    "Paxta va g'alla yetishtirishning keng ko'lamiga",
+    "Temir rudasi va ko'mir konlarining boyligiga",
+    "O'rmon va yog'och resurslarining ko'pligiga"
    ],
-   "e": "Guruhlar."
+   "e": "Mintaqada dunyo tasdiqlangan neft zaxiralarining katta qismi joylashgan."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Yonuvchi foydali qazilmalarga qaysi kiradi?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Geografiya darsida xarita bilan ishlash ko'nikmasini shakllantirishda eng samarali yo'l qaysi?",
    "a": [
-    "Neft, gaz, ko'mir",
-    "Oltin va temir",
-    "Tuz va qum",
-    "Marmar"
+    "O'quvchilarning kontur xaritada mustaqil amaliy topshiriqlar bajarishi",
+    "O'qituvchining devoriy xaritani ko'rsatib, mavzuni batafsil o'zi tushuntirishi",
+    "Xaritadagi barcha geografik nomlarni ro'yxat bo'yicha yod oldirish",
+    "Darslikdagi xarita izohlarini ovoz chiqarib o'qib berish"
    ],
-   "e": "Yonuvchi."
+   "e": "Ko'nikma faqat o'quvchining o'zi faol amaliy harakat qilganda shakllanadi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Zilzila markazi Yer ichida qanday ataladi?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Quyidagilardan qaysi biri geografiyada muammoli ta'limga misol bo'ladi?",
    "a": [
-    "Gipotsentr (o'choq)",
-    "Epitsentr",
-    "Krater",
-    "Vulqon"
+    "\"Nega Atakama okean bo'yida bo'lsa ham quruq?\" savoli bilan izlanish",
+    "Iqlim mintaqalari ro'yxatini daftarga ko'chirib yozdirish",
+    "Test savollariga tayyor javoblarni yod oldirish",
+    "Xaritadagi nomlarni o'qituvchi aytib, o'quvchilar takrorlashi"
    ],
-   "e": "Gipotsentr."
+   "e": "Muammoli savol o'quvchini ziddiyat sababini mustaqil izlashga undaydi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Epitsentr nima?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Blum taksonomiyasi bo'yicha \"Iqlim xaritasi asosida hudud uchun eng mos ekin turini tanlang va asoslang\" topshirig'i qaysi darajaga mansub?",
    "a": [
-    "O'choq ustidagi nuqta",
-    "Yer yadrosi",
-    "Vulqon og'zi",
-    "Tog' cho'qqisi"
+    "Baholash",
+    "Eslab qolish",
+    "Tushunish",
+    "Qo'llash"
    ],
-   "e": "Epitsentr."
+   "e": "Mezonlar asosida tanlov qilib, uni asoslash baholash darajasidagi tafakkurni talab qiladi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Seysmograf nima uchun ishlatiladi?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Geografiyada \"xarita masshtabi\" mavzusini o'tishda qaysi fan bilan integratsiya eng tabiiy hisoblanadi?",
    "a": [
-    "Silkinishni qayd etish",
-    "Haroratni o'lchash",
-    "Shamolni o'lchash",
-    "Bosimni o'lchash"
+    "Matematika (nisbat va proporsiya)",
+    "Kimyo (moddalar tarkibi)",
+    "Biologiya (hujayra tuzilishi)",
+    "Tarix (sanalar xronologiyasi)"
    ],
-   "e": "Seysmograf."
+   "e": "Masshtab bilan hisoblash nisbat va proporsiyaga asoslanadi."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Vulqon qismi \"krater\" nima?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Ta'lim muassasasi hududining sxematik planini tuzishda o'quvchilar qaysi usuldan foydalanadi?",
    "a": [
-    "Og'izdagi chuqurlik",
-    "Vulqon etagi",
-    "Lava oqimi",
-    "Tog' tizmasi"
+    "Kompas va qadam yordamida ko'z bilan chamalab syomka qilish",
+    "Aerofotosuratlarni stereoskop yordamida deshifrlash",
+    "Teodolit bilan triangulyatsiya tarmog'ini barpo etish",
+    "Sun'iy yo'ldosh radar ma'lumotlarini qayta ishlash"
    ],
-   "e": "Krater."
+   "e": "Glazomer (ko'z bilan chamalash) syomkasi o'quv sharoitida eng qulay va amaliy usul."
   },
   {
-   "b": "Relyef va geologiya",
-   "q": "Pangeya nima?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "\"Klaster\" grafik organayzerining geografiya darsidagi asosiy vazifasi nima?",
    "a": [
-    "Qadimgi yagona materik",
-    "Zamonaviy okean",
-    "Tog' tizmasi",
-    "Orol"
+    "Tushunchalar orasidagi bog'lanishlarni markaziy g'oya atrofida tizimlashtirish",
+    "O'quvchilarning bilimini ballar asosida reyting bo'yicha baholash",
+    "Xaritadagi masofalarni masshtab yordamida aniq hisoblash",
+    "Darsning vaqt bo'yicha bosqichma-bosqich rejasini tuzish"
    ],
-   "e": "Pangeya."
+   "e": "Klaster mavzuga oid tushunchalarni tarmoq ko'rinishida guruhlab, mantiqiy aloqalarni ko'rsatadi."
   },
   {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Geografiya fanining asosiy maqsadi nima?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Venn diagrammasi geografiya darsida qanday maqsadda qo'llaniladi?",
    "a": [
-    "Hududiy aloqalarni o'rganish",
-    "Faqat mamlakatlar poytaxtlarini yodlash",
-    "Faqat sport",
-    "Faqat matematika"
+    "Ikki obyektning o'xshash va farqli belgilarini solishtirishda",
+    "Hodisalarning vaqt bo'yicha ketma-ketligini tasvirlashda",
+    "Statistik ko'rsatkichlarning umumiy ulushini foizda doiraviy ko'rsatishda",
+    "Hududning relyefini ko'ndalang kesimda tasvirlashda"
    ],
-   "e": "Maqsad."
+   "e": "Kesishuvchi doiralar umumiy va o'ziga xos belgilarni yaqqol ajratadi."
   },
   {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Geografiyada kuzatish usuli nima?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Ob-havo kuzatuvlarida qo'llaniladigan asbob va u o'lchaydigan kattalik juftliklaridan qaysi biri TO'G'RI?",
    "a": [
-    "Joyda o'rganish",
-    "Faqat kitob o'qish",
-    "Hech narsa",
-    "Faqat taxmin"
+    "Barometr — atmosfera bosimi",
+    "Gigrometr — shamol tezligi va kuchi",
+    "Anemometr — havo namligi",
+    "Flyuger — yog'in miqdori"
    ],
-   "e": "Kuzatish."
+   "e": "Gigrometr namlikni, anemometr shamol tezligini, flyuger shamol yo'nalishini o'lchaydi."
   },
   {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Ekskursiya geografiya ta'limida nima beradi?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Geografiya darsida Google Earth kabi raqamli xaritalardan foydalanishning asosiy didaktik afzalligi nimada?",
    "a": [
-    "Amaliy mustahkamlash",
-    "Vaqtni behuda o'tkazish",
-    "Hech narsa",
-    "Faqat dam olish"
+    "Hududni turli masshtab va qatlamlarda interaktiv tahlil qilish imkoni",
+    "O'qituvchining tushuntirishlariga bo'lgan ehtiyojni to'liq yo'qotishi",
+    "Darslik va atlaslardan butunlay voz kechish imkonini berishi",
+    "O'quvchilar bilimini baholash jarayonini to'liq avtomatlashtirishi"
    ],
-   "e": "Ekskursiya."
+   "e": "Raqamli xaritalar ko'rgazmalilikni oshirib, mustaqil tadqiqot olib borishga imkon beradi."
   },
   {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Geografik maydoncha (meteomaydoncha) maktabda nima uchun kerak?",
+   "b": "Geografiya o'qitish metodikasi",
+   "q": "Globusning tekis xaritaga nisbatan asosiy afzalligi nimada?",
    "a": [
-    "Ob-havo kuzatuvi",
-    "Sport o'yinlari uchun",
-    "Kerak emas",
-    "Faqat bezak"
+    "Yer shakli va obyektlar nisbatini buzilishsiz tasvirlaydi",
+    "Masshtabi har doim xaritanikidan yirikroq bo'ladi",
+    "Bir qarashda butun Yer yuzasini to'liq ko'rsatadi",
+    "Relyefni topografik xaritalardan ham batafsilroq ko'rsatadi"
    ],
-   "e": "Meteoploshchadka."
-  },
-  {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Kartografik savodxonlik nima?",
-   "a": [
-    "Xaritani o'qish",
-    "Faqat xarita chizish",
-    "Hech narsa",
-    "Faqat globus"
-   ],
-   "e": "Savodxonlik."
-  },
-  {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Kontur xaritada ishlash qaysi ko'nikmani rivojlantiradi?",
-   "a": [
-    "Obyektlarni joylashtirish",
-    "Faqat bo'yash",
-    "Hech narsa",
-    "Faqat yozish"
-   ],
-   "e": "Kontur."
-  },
-  {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "O'lkashunoslik geografiya ta'limida nima beradi?",
-   "a": [
-    "O'z hududini bilish",
-    "Hech narsa",
-    "Faqat xorijni bilish",
-    "Faqat matematika"
-   ],
-   "e": "O'lkashunoslik."
-  },
-  {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Geografiyada statistik ma'lumotlar qanday ko'rsatiladi?",
-   "a": [
-    "Diagrammalar bilan",
-    "Faqat she'r bilan",
-    "Ko'rsatilmaydi",
-    "Faqat rasm bilan"
-   ],
-   "e": "Statistika."
-  },
-  {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Ekologik ta'lim geografiyada nima uchun muhim?",
-   "a": [
-    "Muhofaza ongini",
-    "Muhim emas",
-    "Faqat imtihon uchun",
-    "Faqat nazariy"
-   ],
-   "e": "Ekologiya."
-  },
-  {
-   "b": "Geografiya o'qitish va umumiy savollar",
-   "q": "Geografiya qaysi fanlar bilan bog'liq?",
-   "a": [
-    "Biologiya va tarix",
-    "Faqat musiqa",
-    "Faqat tasviriy san'at",
-    "Hech qaysi"
-   ],
-   "e": "Bog'liqlik."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Afrikaning eng baland cho'qqisi qaysi?",
-   "a": [
-    "Kilimanjaro",
-    "Everest, Osiyodagi eng baland nuqta",
-    "Elbrus",
-    "Akonkagua"
-   ],
-   "e": "Kilimanjaro."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Janubiy Amerikaning eng baland cho'qqisi qaysi?",
-   "a": [
-    "Akonkagua",
-    "Kilimanjaro, Afrikadagi",
-    "Mont Blan",
-    "Everest"
-   ],
-   "e": "Akonkagua."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Yevropaning eng uzun daryosi qaysi?",
-   "a": [
-    "Volga",
-    "Temza, London orqali oqadigan qisqa daryo",
-    "Sena",
-    "Reyn"
-   ],
-   "e": "Volga."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Shimoliy Amerikaning eng uzun daryo tizimi qaysi?",
-   "a": [
-    "Missisipi-Missuri",
-    "Amazonka, Janubiy Amerikadagi",
-    "Nil",
-    "Kongo"
-   ],
-   "e": "Missisipi."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Osiyoning eng uzun daryosi qaysi?",
-   "a": [
-    "Yanszi",
-    "Amudaryo, O'rta Osiyodagi",
-    "Dunay",
-    "Temza"
-   ],
-   "e": "Yanszi."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Avstraliya poytaxti qaysi?",
-   "a": [
-    "Kanberra",
-    "Sidney, eng yirik va mashhur shahar",
-    "Melburn",
-    "Pert"
-   ],
-   "e": "Kanberra."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Kanada poytaxti qaysi?",
-   "a": [
-    "Ottava",
-    "Toronto, eng yirik shahar",
-    "Monreal",
-    "Vankuver"
-   ],
-   "e": "Ottava."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Turkiya poytaxti qaysi?",
-   "a": [
-    "Anqara",
-    "Istanbul, eng yirik shahar",
-    "Izmir",
-    "Antalya"
-   ],
-   "e": "Anqara."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Qozog'iston poytaxti qaysi?",
-   "a": [
-    "Astana",
-    "Olmaota, eng yirik shahar",
-    "Shimkent",
-    "Qarag'anda"
-   ],
-   "e": "Astana."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Qirg'iziston poytaxti qaysi?",
-   "a": [
-    "Bishkek",
-    "O'sh, janubdagi yirik shahar",
-    "Jalolobod",
-    "Qorako'l"
-   ],
-   "e": "Bishkek."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Tojikiston poytaxti qaysi?",
-   "a": [
-    "Dushanbe",
-    "Xo'jand, shimoldagi yirik shahar",
-    "Ko'lob",
-    "Qo'rg'ontepa"
-   ],
-   "e": "Dushanbe."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Turkmaniston poytaxti qaysi?",
-   "a": [
-    "Ashxobod",
-    "Turkmanobod, sharqdagi shahar",
-    "Mari",
-    "Dashoguz"
-   ],
-   "e": "Ashxobod."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Issiqko'l qaysi davlatda joylashgan?",
-   "a": [
-    "Qirg'iziston",
-    "O'zbekiston, Farg'ona vodiysida",
-    "Qozog'iston",
-    "Tojikiston"
-   ],
-   "e": "Issiqko'l."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Tyanshan tog'lari qaysi mintaqada joylashgan?",
-   "a": [
-    "Markaziy Osiyo",
-    "Janubiy Amerika",
-    "Afrika",
-    "Avstraliya"
-   ],
-   "e": "Tyanshan."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Pomir tog'lari \"dunyo tomi\" deb ataladi, u asosan qaysi davlatda?",
-   "a": [
-    "Tojikiston",
-    "O'zbekiston, Qizilqumda",
-    "Turkmaniston",
-    "Qozog'iston"
-   ],
-   "e": "Pomir."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Kaspiy dengizi bilan chegaradosh O'rta Osiyo davlatlari qaysilar?",
-   "a": [
-    "Qozog'iston va Turkmaniston",
-    "O'zbekiston va Tojikiston",
-    "Qirg'iziston va O'zbekiston",
-    "Hech qaysi"
-   ],
-   "e": "Kaspiy."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Qoraqum cho'li asosan qaysi davlatda joylashgan?",
-   "a": [
-    "Turkmaniston",
-    "O'zbekiston, Toshkent viloyatida",
-    "Qirg'iziston",
-    "Tojikiston"
-   ],
-   "e": "Qoraqum."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Afrikadagi eng katta ko'l qaysi?",
-   "a": [
-    "Viktoriya",
-    "Baykal, Sibirdagi eng chuqur ko'l",
-    "Kaspiy",
-    "Chad"
-   ],
-   "e": "Viktoriya."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Shimoliy yarimsharda qishki quyosh turishi qachon bo'ladi?",
-   "a": [
-    "22 dekabr atrofida",
-    "22 iyun, yozning eng uzun kunida",
-    "21 mart",
-    "23 sentabr"
-   ],
-   "e": "Qishki turish."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Qutb kuni nima?",
-   "a": [
-    "Quyosh botmaydigan uzoq davr",
-    "Quyosh chiqmaydigan uzoq qorong'i davr",
-    "Oddiy bir sutkalik kun",
-    "Hech narsa"
-   ],
-   "e": "Polyarnyy den."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Qutb tuni nima?",
-   "a": [
-    "Quyosh chiqmaydigan davr",
-    "Quyosh botmaydigan davr",
-    "Oddiy kun",
-    "Hech narsa"
-   ],
-   "e": "Polyarnaya noch."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Qaysi okeanni \"Atlantika\" deyiladi?",
-   "a": [
-    "Yevropa-Afrika va Amerika orasidagi okean",
-    "Osiyo va Amerika orasidagi eng katta okean",
-    "Hindiston janubidagi okean",
-    "Shimoliy qutb atrofidagi okean"
-   ],
-   "e": "Atlantika."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Hind okeani qaysi materiklar orasida joylashgan?",
-   "a": [
-    "Afrika, Osiyo, Avstraliya",
-    "Yevropa va Shimoliy Amerika",
-    "Faqat Antarktida",
-    "Janubiy Amerika va Afrika"
-   ],
-   "e": "Hind okeani."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Bo'g'oz nima?",
-   "a": [
-    "Ikki suv havzasini bog'lovchi tor suv yo'li",
-    "Quruqlikka chuqur kirib borgan dengiz qismi",
-    "Tog' tizmasi",
-    "Ko'l"
-   ],
-   "e": "Proliv."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Qo'ltiq nima?",
-   "a": [
-    "Quruqlikka kirib borgan suv qismi",
-    "Ikki dengizni bog'lovchi tor yo'l",
-    "Orol",
-    "Tog'"
-   ],
-   "e": "Zaliv."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Gibraltar bo'g'ozi qaysi suv havzalarini bog'laydi?",
-   "a": [
-    "O'rta yer dengizi va Atlantika",
-    "Qora va Kaspiy dengizlari",
-    "Tinch va Hind okeanlari",
-    "Boltiq va Shimoliy dengiz"
-   ],
-   "e": "Gibraltar."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Bosfor bo'g'ozi qaysi shaharda joylashgan?",
-   "a": [
-    "Istanbul",
-    "Anqara",
-    "Afina",
-    "Qohira"
-   ],
-   "e": "Bosfor."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Arxipelag nima?",
-   "a": [
-    "Orollar guruhi",
-    "Yakka orol",
-    "Yarimorol",
-    "Materik"
-   ],
-   "e": "Arxipelag."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Yaponiya qanday davlat?",
-   "a": [
-    "Orol davlat",
-    "Ichki materik davlati, dengizga chiqmaydigan",
-    "Cho'l davlati",
-    "Tog'siz davlat"
-   ],
-   "e": "Yaponiya."
-  },
-  {
-   "b": "Dunyo mintaqalari va qo'shimcha savollar",
-   "q": "Geografik kashfiyotlar davrida Amerikani kim kashf etgan (1492)?",
-   "a": [
-    "Xristofor Kolumb",
-    "Vasko da Gama, Hindistonga yo'l ochgan",
-    "Magellan",
-    "Marko Polo"
-   ],
-   "e": "Kolumb."
+   "e": "Globus Yerning kichraytirilgan modeli bo'lib, proyeksiya buzilishlariga ega emas."
   }
  ],
  "kalit": "geografiya biogeografiya kartografiya xarita iqlim materik O'zbekiston geografiyasi"
