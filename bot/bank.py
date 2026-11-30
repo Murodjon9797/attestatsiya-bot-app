@@ -121,7 +121,7 @@ CATEGORIES: list[tuple[str, str, list[str]]] = [
     ("muh", "⚙️ Muhandislik va texnika", [
         "amaliy_matematika", "hisob", "mexanika", "texnik_mexanika", "elektrotexnika", "elektr_jihozlari", "qurilish", "payvandlash",
         "konstruksion_materiallar", "metrologiya", "chizma_geometriya", "issiqlik_texnikasi_va_gidroenergetika",
-        "radiotexnika_antenna", "geodeziya", "mehnat_muhofazasi", "kon_ishi", "neft_gaz"]),
+        "radiotexnika_antenna", "geodeziya", "mehnat_muhofazasi", "kon_ishi", "neft_gaz", "gaz_chang_tozalash"]),
     ("tib", "🩺 Tibbiyot", [
         "hamshiralik_ishi", "terapiyada_hamshiralik_ishi", "xirurgiya_hamshiralik", "akusherlik_ginekologiya", "pediatriya_hamshiralik", "farmakologiya", "anatomiya_fiziologiya_patologiya",
         "lotin_tili_va_tibbiy_terminologiya", "mikrobiologiya_virusologiya_va_immunolog", "yuqumli_kasalliklar", "klinik_laboratoriya", "reabilitatsiya", "tor_klinik", "stomatologiya", "farmatsiya", "favqulodda", "dezinfeksiya", "biofizika", "bioetika", "oziq_mikrobiologiya",
