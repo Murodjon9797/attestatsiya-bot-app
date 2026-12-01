@@ -6,3336 +6,3303 @@
  "savollar": [
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Axborot texnologiyalari nima?",
+   "q": "Fon Neyman tamoyillariga ko'ra dastur va u ishlov beradigan ma'lumotlar qayerda saqlanadi?",
    "a": [
-    "Axborot bilan ishlash usullari majmui",
-    "Faqat kompyuterlarni ta'mirlash va yig'ish jarayoni",
-    "Faqat telefon aloqasi xizmatlari",
-    "Faqat qog'oz hujjatlarni arxivlash"
+    "Bitta umumiy xotirada, bir xil ko'rinishda",
+    "Dastur ROMda, ma'lumotlar esa faqat RAMda",
+    "Dastur protsessor registrlarida, ma'lumotlar diskda",
+    "Alohida-alohida, bir-biriga bog'lanmagan xotiralarda"
    ],
-   "e": "AKT — axborot-kommunikatsiya texnologiyalari."
+   "e": "Fon Neyman arxitekturasining asosiy tamoyili — xotiraning bir jinsliligi: buyruqlar va ma'lumotlar bitta xotirada saqlanadi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Axborotning eng kichik o'lchov birligi qaysi?",
+   "q": "Kompyuter elektr ta'minotidan to'satdan uzilganda qaysi xotiradagi ma'lumotlar yo'qoladi?",
    "a": [
-    "Bit",
-    "Bayt",
-    "Kilobayt",
-    "Gers"
-   ],
-   "e": "0 yoki 1."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "1 bayt necha bitga teng?",
-   "a": [
-    "8",
-    "2",
-    "10",
-    "1024"
-   ],
-   "e": "Bitta belgi kodlanadi."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "1 kilobayt necha baytga teng (ikkilik tizimda)?",
-   "a": [
-    "1024",
-    "1000",
-    "8",
-    "100"
-   ],
-   "e": "2¹⁰."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "1 gigabayt necha megabaytga teng?",
-   "a": [
-    "1024",
-    "1000 000",
-    "100",
-    "8"
-   ],
-   "e": "Ikkilik tizimda."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Kompyuterning markaziy protsessori qanday nomlanadi?",
-   "a": [
-    "CPU",
-    "GPU",
-    "RAM",
-    "SSD"
-   ],
-   "e": "Central Processing Unit."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Operativ xotira (RAM) qanday xususiyatga ega?",
-   "a": [
-    "Elektr o'chganda ma'lumot yo'qoladi",
-    "Ma'lumotni abadiy saqlaydi, elektrsiz ham",
-    "Faqat o'qish uchun mo'ljallangan",
-    "Faqat tashqi qurilmalarda bo'ladi"
-   ],
-   "e": "Energiyaga bog'liq xotira."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Ma'lumotlarni uzoq muddat saqlash qurilmasiga misol qaysi?",
-   "a": [
-    "Qattiq disk (HDD/SSD)",
     "Operativ xotira (RAM)",
-    "Protsessor keshi",
-    "Monitor"
+    "Doimiy xotira (ROM)",
+    "SSD to'plagichi",
+    "Flesh-xotira kartasi"
    ],
-   "e": "Doimiy xotira."
+   "e": "RAM energiyaga bog'liq xotira bo'lib, quvvat uzilishi bilan undagi ma'lumotlar o'chadi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Kiritish qurilmasiga misol qaysi?",
+   "q": "Protsessor tarkibidagi arifmetik-mantiqiy qurilma (AMQ) qanday vazifani bajaradi?",
    "a": [
-    "Klaviatura",
-    "Monitor",
-    "Printer",
-    "Karnay"
+    "Sonlar ustida hisob va mantiqiy amallarni bajaradi",
+    "Buyruqlarni xotiradan o'qib, ketma-ketligini boshqaradi",
+    "Tez-tez ishlatiladigan ma'lumotlarni vaqtincha saqlaydi",
+    "Tashqi qurilmalar bilan ma'lumot almashinuvini boshqaradi"
    ],
-   "e": "Sichqoncha, skaner ham."
+   "e": "AMQ (ALU) arifmetik va mantiqiy amallarni bajaradi, boshqaruv qurilmasi esa buyruqlar ketma-ketligini boshqaradi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Chiqarish qurilmasiga misol qaysi?",
+   "q": "Kesh-xotiraning asosiy vazifasi nima?",
    "a": [
-    "Printer",
-    "Klaviatura",
-    "Sichqoncha",
-    "Mikrofon"
+    "Protsessor va RAM orasidagi tezlik farqini kamaytirish",
+    "Kompyuter o'chirilganda ma'lumotlarni uzoq muddat saqlash",
+    "BIOS sozlamalarini doimiy saqlab turish",
+    "Videokartada tasvir kadrlarini shakllantirish"
    ],
-   "e": "Monitor, karnay ham."
+   "e": "Kesh tez-tez murojaat qilinadigan ma'lumotlarni protsessorga yaqin, tez xotirada saqlab, RAMga murojaatlarni kamaytiradi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Operatsion tizimga misol qaysi?",
+   "q": "Xotira ierarxiyasida eng tez ishlaydigan, lekin eng kichik hajmli xotira qaysi?",
    "a": [
-    "Windows",
-    "Microsoft Word",
-    "Google Chrome",
-    "Adobe Photoshop"
+    "Protsessor registrlari",
+    "Kesh-xotira (L3)",
+    "Operativ xotira",
+    "SSD to'plagich"
    ],
-   "e": "Linux, macOS, Android ham."
+   "e": "Registrlar protsessor yadrosi ichida joylashgan bo'lib, eng tez, ammo hajmi bir necha o'nlab baytlar bilan o'lchanadi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Operatsion tizimning asosiy vazifasi nima?",
+   "q": "Kompyuter yoqilganda uskunalarni dastlabki tekshiruvdan (POST) o'tkazib, operatsion tizim yuklovchisini ishga tushiradigan dastur qaysi?",
    "a": [
-    "Resurslarni boshqarish",
-    "Faqat matn terish",
-    "Faqat rasm chizish",
-    "Faqat internetga ulanish"
+    "BIOS yoki UEFI mikrodasturi",
+    "Operatsion tizim yadrosi",
+    "Qurilma drayverlari to'plami",
+    "Fayl menejeri"
    ],
-   "e": "Foydalanuvchi va apparat orasida vositachi."
+   "e": "POST va yuklovchini ishga tushirish ona platadagi BIOS/UEFI mikrodasturi tomonidan bajariladi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Amaliy dasturiy ta'minotga misol qaysi?",
+   "q": "Quyidagilardan qaysi biri tizimli dasturiy ta'minotga KIRMAYDI?",
    "a": [
     "Matn muharriri",
-    "BIOS",
-    "Drayver",
-    "Operatsion tizim yadrosi"
+    "Operatsion tizim",
+    "Qurilma drayveri",
+    "Disk defragmentatori (utilita)"
    ],
-   "e": "Foydalanuvchi vazifalari uchun."
+   "e": "Matn muharriri amaliy dastur hisoblanadi, OT, drayver va utilitalar esa tizimli dasturiy ta'minotga kiradi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Fayl kengaytmasi \".xlsx\" qaysi dasturga tegishli?",
+   "q": "Drayverning vazifasi nima?",
    "a": [
-    "Microsoft Excel",
-    "Microsoft Word",
-    "PowerPoint",
-    "Paint"
+    "Operatsion tizimga muayyan qurilma bilan ishlashni ta'minlash",
+    "Dasturning manba kodini mashina kodiga o'girish",
+    "Kompyuterni zararli dasturlardan himoya qilish",
+    "Fayllarni siqib, arxiv hosil qilish"
    ],
-   "e": "Elektron jadval."
+   "e": "Drayver — OT va aniq qurilma o'rtasidagi vositachi dastur."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "\".docx\" kengaytmali fayl qaysi dasturda ochiladi?",
+   "q": "Kompilyator va interpretator o'rtasidagi asosiy farq nimada?",
    "a": [
-    "Microsoft Word",
-    "Microsoft Excel",
-    "Windows Media Player",
-    "Paint"
+    "Kompilyator butun dasturni oldindan tarjima qiladi, interpretator esa buyruqlarni birma-bir bajaradi",
+    "Kompilyator faqat yuqori darajali tillar bilan, interpretator faqat assembler bilan ishlaydi",
+    "Interpretator bajariluvchi fayl hosil qiladi, kompilyator esa hosil qilmaydi",
+    "Kompilyator xatolarni topmaydi, interpretator esa barcha xatolarni oldindan topadi"
    ],
-   "e": "Matn hujjati."
+   "e": "Kompilyator dasturni to'liq mashina kodiga o'giradi, interpretator esa uni qatorma-qator tahlil qilib darhol bajaradi."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "\".pptx\" kengaytmasi qaysi turdagi fayl?",
+   "q": "Bitda o'lchangan 1 Kbayt axborot hajmi nechaga teng?",
    "a": [
-    "Taqdimot",
-    "Jadval",
-    "Rasm",
-    "Audio"
+    "8192 bit",
+    "1024 bit",
+    "8000 bit",
+    "1000 bit"
    ],
-   "e": "PowerPoint."
+   "e": "1 Kbayt = 1024 bayt = 1024 · 8 = 8192 bit."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "\".pdf\" formatining afzalligi nima?",
+   "q": "16 ta belgidan iborat alifbo bilan yozilgan 200 ta belgili xabarning axborot hajmi qancha?",
    "a": [
-    "Ko'rinish o'zgarmaydi",
-    "Faylni har doim oson tahrirlash mumkin",
-    "Faqat rasm saqlaydi",
-    "Faqat audio saqlaydi"
+    "100 bayt",
+    "200 bayt",
+    "400 bayt",
+    "50 bayt"
    ],
-   "e": "Portable Document Format."
+   "e": "16 = 2^4, ya'ni har belgi 4 bit; 200 · 4 = 800 bit = 100 bayt."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Arxivlash dasturining vazifasi nima?",
+   "q": "Kompyuter klaviaturasidagi 256 ta turli belgini kodlash uchun bitta belgiga kamida necha bit kerak?",
    "a": [
-    "Fayllarni siqish",
-    "Fayllarni butunlay o'chirish",
-    "Viruslarni yaratish",
-    "Rasmlarni bo'yash"
+    "8 bit",
+    "16 bit",
+    "7 bit",
+    "256 bit"
    ],
-   "e": "ZIP, RAR, 7z."
+   "e": "N = 2^i formulasiga ko'ra 256 = 2^8, demak 8 bit (1 bayt) yetarli."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Bulutli texnologiyalar nima?",
+   "q": "Xabar 1/8 ehtimollik bilan sodir bo'ladigan hodisa haqida bo'lsa, u qancha axborot olib keladi?",
    "a": [
-    "Masofaviy hisoblash va saqlash",
-    "Faqat ob-havo prognozi dasturlari",
-    "Faqat lokal disk",
-    "Faqat printerlar tarmog'i"
+    "3 bit",
+    "8 bit",
+    "1/8 bit",
+    "2 bit"
    ],
-   "e": "Google Drive, OneDrive."
+   "e": "Shennon formulasiga ko'ra i = log2(1/p) = log2 8 = 3 bit."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "Ikkilik sanoq sistemasida qaysi raqamlar ishlatiladi?",
+   "q": "Unicode (UTF-16) kodlashda 1 belgi 2 bayt egallasa, 64 belgili satr necha bit hajmga ega?",
    "a": [
-    "0 va 1",
-    "0 dan 9 gacha",
-    "1 va 2",
-    "A dan F gacha"
+    "1024 bit",
+    "512 bit",
+    "128 bit",
+    "2048 bit"
    ],
-   "e": "Kompyuter ichki tili."
+   "e": "64 · 2 bayt = 128 bayt = 128 · 8 = 1024 bit."
   },
   {
    "b": "Axborot va kompyuter asoslari",
-   "q": "O'nlik 5 soni ikkilik sistemada qanday yoziladi?",
+   "q": "Ma'lumotni 100 Mbit/s tezlikdagi kanal orqali uzatishda 50 Mbayt fayl taxminan qancha vaqtda uzatiladi (xizmat ma'lumotlari hisobga olinmasa)?",
    "a": [
-    "101",
-    "110",
+    "4 soniya",
+    "0,5 soniya",
+    "2 soniya",
+    "8 soniya"
+   ],
+   "e": "50 Mbayt = 400 Mbit; 400 / 100 = 4 soniya — tipik xato bayt va bitni chalkashtirishdir."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Axborotning qaysi xossasi uning hozirgi vaqt holatiga mos kelishini bildiradi?",
+   "a": [
+    "Dolzarblik",
+    "To'liqlik",
+    "Ob'ektivlik",
+    "Tushunarlilik"
+   ],
+   "e": "Dolzarblik axborotning ayni vaqtdagi vaziyatga mosligini anglatadi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Bir xil voqea haqida turli manbalar bir-biriga zid ma'lumot berdi. O'qituvchi talabalarga axborotning qaysi xossasini tekshirishni o'rgatmoqda?",
+   "a": [
+    "Ishonchlilik",
+    "Dolzarblik",
+    "To'liqlik",
+    "Tushunarlilik"
+   ],
+   "e": "Manbalarni solishtirish axborotning haqiqatga mosligi, ya'ni ishonchliligini aniqlashga xizmat qiladi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Kompyuterda barcha turdagi axborot (matn, tovush, tasvir) oxir-oqibat qanday ko'rinishda saqlanadi?",
+   "a": [
+    "Ikkilik kod ko'rinishida",
+    "O'nlik raqamlar ko'rinishida",
+    "Analog signal ko'rinishida",
+    "ASCII belgilari ko'rinishida"
+   ],
+   "e": "Kompyuter faqat ikkilik signallar (0 va 1) bilan ishlaydi, har qanday axborot shu ko'rinishga keltiriladi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Tovushni raqamlashtirishda diskretlash chastotasi oshirilsa, nima sodir bo'ladi?",
+   "a": [
+    "Sifat yaxshilanadi, fayl hajmi ortadi",
+    "Yozuv aniqroq, hajm esa kichrayadi",
+    "Faqat ovoz balandligi oshadi",
+    "Bitreyt o'zgarmay, shovqin ko'payadi"
+   ],
+   "e": "Bir soniyada ko'proq o'lchov olinadi — signal aniqroq tiklanadi, lekin ma'lumotlar soni ortadi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Mono tovush 8 kHz chastota va 16 bit chuqurlik bilan 10 soniya yozildi. Fayl hajmi (siqilmagan) qancha?",
+   "a": [
+    "160 000 bayt",
+    "1 280 000 bayt",
+    "80 000 bayt",
+    "16 000 bayt"
+   ],
+   "e": "8000 · 16 · 10 = 1 280 000 bit = 160 000 bayt."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Operatsion tizimning asosiy vazifalaridan biri qaysi?",
+   "a": [
+    "Jarayonlar, xotira va qurilmalar resurslarini taqsimlash",
+    "Hujjatlarni chiroyli formatlash va chop etish",
+    "Veb-sahifalarni yaratish va nashr qilish",
+    "Elektron jadvallarda formulalarni hisoblash"
+   ],
+   "e": "OT kompyuter resurslarini boshqaradi va dasturlar ishlashi uchun muhit yaratadi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Windows operatsion tizimida fayl nomida qaysi belgidan foydalanish mumkin EMAS?",
+   "a": [
+    "? (so'roq belgisi)",
+    "_ (pastki chiziq)",
+    "- (defis)",
+    "( ) (qavslar)"
+   ],
+   "e": "Windowsda \\ / : * ? \" < > | belgilari fayl nomida taqiqlangan."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "\"C:\\Hujjatlar\\2026\\hisobot.docx\" yo'lida \"2026\" nima hisoblanadi?",
+   "a": [
+    "\"Hujjatlar\" papkasi ichidagi quyi papka",
+    "Faylning kengaytmasi",
+    "Mantiqiy disk nomi",
+    "Fayl yaratilgan sana atributi"
+   ],
+   "e": "To'liq yo'lda disk, so'ng ichma-ich papkalar va oxirida fayl nomi ko'rsatiladi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "\"*.doc?\" niqobiga quyidagi fayllardan qaysi biri mos keladi?",
+   "a": [
+    "otchet.docx",
+    "otchet.doc",
+    "otchet.dotx",
+    "otchet.docxx"
+   ],
+   "e": "\"?\" aynan bitta ixtiyoriy belgini bildiradi: \".doc\" dan keyin roppa-rosa bitta belgi bo'lishi kerak."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Arxivlash (siqish) dasturlari asosan qanday maqsadda qo'llaniladi?",
+   "a": [
+    "Fayllar hajmini kamaytirib, saqlash va uzatishni qulaylashtirish",
+    "Fayllardagi viruslarni avtomatik zararsizlantirish",
+    "Disk sektorlaridagi jismoniy nuqsonlarni tuzatish",
+    "Fayllarni bir formatdan boshqa formatga o'girish"
+   ],
+   "e": "Arxivatorlar ma'lumotlarni siqib, bir nechta faylni bitta arxivga jamlaydi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Qaysi siqish turida ma'lumot to'liq, hech qanday yo'qotishsiz tiklanadi?",
+   "a": [
+    "ZIP arxivlash",
+    "JPEG formatida saqlash",
+    "MP3 formatida kodlash",
+    "Past bitreytli MP4 kodlash"
+   ],
+   "e": "ZIP yo'qotishsiz siqish usulidir, JPEG, MP3 va MP4 esa yo'qotishli siqishdan foydalanadi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Defragmentatsiya qaysi muammoni hal qiladi?",
+   "a": [
+    "Fayl qismlarining diskda tarqoq joylashishini",
+    "Diskdagi yashirin zararli dasturlarni",
+    "Operativ xotiraning yetishmasligini",
+    "Fayl tizimidagi ruxsat huquqlari xatolarini"
+   ],
+   "e": "Defragmentatsiya fayl bo'laklarini ketma-ket joylashtirib, HDDda o'qish tezligini oshiradi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Nima uchun SSD to'plagichini muntazam defragmentatsiya qilish tavsiya etilmaydi?",
+   "a": [
+    "Unda mexanik o'qish kallagi yo'q va ortiqcha yozish resursni kamaytiradi",
+    "SSD fayllarni faqat siqilgan holda saqlaydi, defragmentatsiya ularni buzadi",
+    "SSDda fayl tizimi mavjud emas",
+    "SSD faqat ROM rejimida ishlaydi"
+   ],
+   "e": "SSDda murojaat vaqti joylashuvga bog'liq emas, yozish sikllari esa cheklangan."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Protsessorning takt chastotasi nimani belgilaydi?",
+   "a": [
+    "Bir soniyada bajariladigan elementar sikllar sonini",
+    "Bir vaqtda ishlov beriladigan dasturlar sonini",
+    "Operativ xotira hajmini",
+    "Ma'lumot shinasining razryadliligini"
+   ],
+   "e": "Takt chastotasi (GHz) protsessor bir soniyada bajaradigan takt sikllari sonini bildiradi."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Qaysi qurilma ham kiritish, ham chiqarish qurilmasi hisoblanadi?",
+   "a": [
+    "Sensorli ekran",
+    "Skaner",
+    "Proyektor",
+    "Mikrofon"
+   ],
+   "e": "Sensorli ekran tasvirni ko'rsatadi (chiqarish) va teginishni qabul qiladi (kiritish)."
+  },
+  {
+   "b": "Axborot va kompyuter asoslari",
+   "q": "Bulutli hisoblashning SaaS modeli foydalanuvchiga nimani taqdim etadi?",
+   "a": [
+    "Tayyor dasturiy ilovadan internet orqali foydalanishni",
+    "Virtual serverlar va tarmoq infratuzilmasini",
+    "Dastur ishlab chiqish va joylashtirish platformasini",
+    "Jismoniy serverni ijaraga olishni"
+   ],
+   "e": "SaaS (Software as a Service) — tayyor ilova xizmat sifatida, masalan, onlayn ofis dasturlari."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "101101₂ ikkilik sonining o'nlik sanoq sistemasidagi qiymati qancha?",
+   "a": [
+    "45",
+    "43",
+    "53",
+    "90"
+   ],
+   "e": "32 + 8 + 4 + 1 = 45."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "77₁₀ sonining ikkilik ko'rinishi qaysi?",
+   "a": [
+    "1001101",
+    "1011001",
+    "1001011",
+    "1101001"
+   ],
+   "e": "77 = 64 + 8 + 4 + 1, ya'ni 1001101₂."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "2F₁₆ sonining o'nlik qiymati qancha?",
+   "a": [
+    "47",
+    "45",
+    "215",
+    "32"
+   ],
+   "e": "2·16 + 15 = 47."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "157₈ sakkizlik sonini o'nlik sanoq sistemasiga o'tkazing.",
+   "a": [
     "111",
-    "100"
+    "157",
+    "103",
+    "119"
    ],
-   "e": "4 + 1."
+   "e": "1·64 + 5·8 + 7 = 111."
   },
   {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Ikkilik 1010 o'nlik sistemada qancha?",
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "11010111₂ sonining o'n oltilik ko'rinishi qaysi?",
    "a": [
-    "10",
-    "12",
+    "D7",
+    "B7",
+    "D9",
+    "7D"
+   ],
+   "e": "Tetradalarga ajratamiz: 1101 = D, 0111 = 7."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "3A₁₆ sonining ikkilik ko'rinishi qaysi?",
+   "a": [
+    "111010",
+    "1110100",
+    "110011",
+    "101110"
+   ],
+   "e": "3 = 0011, A = 1010, natija 00111010₂ = 111010₂."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "10110₂ + 1011₂ yig'indisi ikkilik sistemada nechaga teng?",
+   "a": [
+    "100001",
+    "11101",
+    "100011",
+    "110001"
+   ],
+   "e": "22 + 11 = 33 = 100001₂."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "11000₂ − 101₂ ayirmasi ikkilik sistemada nechaga teng?",
+   "a": [
+    "10011",
+    "10101",
+    "11011",
+    "10001"
+   ],
+   "e": "24 − 5 = 19 = 10011₂."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "101₂ · 11₂ ko'paytmasi ikkilik sistemada nechaga teng?",
+   "a": [
+    "1111",
+    "1011",
+    "1101",
+    "10001"
+   ],
+   "e": "5 · 3 = 15 = 1111₂."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Qaysi sanoq sistemasida 25 + 13 = 41 tenglik to'g'ri?",
+   "a": [
+    "7 lik sistemada",
+    "8 lik sistemada",
+    "6 lik sistemada",
+    "9 lik sistemada"
+   ],
+   "e": "7 lik sistemada 25 = 19, 13 = 10, 41 = 29 va 19 + 10 = 29."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Quyidagi sonlardan eng kattasini aniqlang.",
+   "a": [
+    "1110000₂",
+    "155₈",
+    "6F₁₆",
+    "110₁₀"
+   ],
+   "e": "1110000₂ = 112, 155₈ = 109, 6F₁₆ = 111, demak eng kattasi 112."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "8 bitli ishorasiz butun son qabul qila oladigan eng katta qiymat qancha?",
+   "a": [
+    "255",
+    "256",
+    "127",
+    "128"
+   ],
+   "e": "8 bit bilan 0 dan 2^8 − 1 = 255 gacha sonlar ifodalanadi."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "8 bitli qo'shimcha kodda (two's complement) −5 soni qanday yoziladi?",
+   "a": [
+    "11111011",
+    "10000101",
+    "11111010",
+    "00000101"
+   ],
+   "e": "5 = 00000101, invertlanadi 11111010, unga 1 qo'shiladi: 11111011."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Ikkilik son oxiriga bitta 0 raqami qo'shilsa, uning qiymati qanday o'zgaradi?",
+   "a": [
+    "2 marta ortadi",
+    "10 marta ortadi",
+    "O'zgarmaydi",
+    "1 ga ortadi"
+   ],
+   "e": "Ikkilik sistemada chapga bir razryad siljitish songa 2 ni ko'paytirishga teng."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "O'n oltilik sanoq sistemasidagi bitta raqam necha bitga mos keladi?",
+   "a": [
+    "4 bit",
+    "3 bit",
+    "8 bit",
+    "2 bit"
+   ],
+   "e": "16 = 2^4, shuning uchun har bir o'n oltilik raqam bitta tetradaga mos."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "100₂ dan 1000₂ gacha (ikkala chegara ham kiradi) nechta butun son mavjud?",
+   "a": [
+    "5",
+    "4",
+    "900",
+    "8"
+   ],
+   "e": "100₂ = 4, 1000₂ = 8; 4, 5, 6, 7, 8 — jami 5 ta son."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "A = 1, B = 0, C = 1 bo'lsa, (A OR B) AND NOT C ifodaning qiymati qancha?",
+   "a": [
+    "0",
+    "1",
+    "Aniqlab bo'lmaydi",
+    "2"
+   ],
+   "e": "A OR B = 1, NOT C = 0, 1 AND 0 = 0."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Qaysi mantiqiy amal faqat ikkala operand ham yolg'on bo'lganda yolg'on qiymat beradi?",
+   "a": [
+    "Diz'yunksiya (OR)",
+    "Kon'yunksiya (AND)",
+    "Implikatsiya",
+    "Ekvivalentlik"
+   ],
+   "e": "OR kamida bitta operand rost bo'lsa rost; faqat ikkalasi yolg'on bo'lganda yolg'on."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Implikatsiya A → B qachon yolg'on qiymat qabul qiladi?",
+   "a": [
+    "A rost, B yolg'on bo'lganda",
+    "A yolg'on, B rost bo'lganda",
+    "A va B ikkalasi yolg'on bo'lganda",
+    "A va B qiymatlari har xil bo'lganda"
+   ],
+   "e": "Implikatsiya faqat rost asosdan yolg'on xulosa kelib chiqqanda yolg'on bo'ladi."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "De Morgan qonuniga ko'ra NOT (A AND B) ifoda nimaga teng?",
+   "a": [
+    "NOT A OR NOT B",
+    "NOT A AND NOT B",
+    "A OR B",
+    "NOT A AND B"
+   ],
+   "e": "Kon'yunksiyaning inkori inkorlarning diz'yunksiyasiga teng."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "A XOR B ifodasi qaysi holatda 1 ga teng bo'ladi?",
+   "a": [
+    "A va B qiymatlari har xil bo'lganda",
+    "Ikkala operand rost bo'lganda",
+    "Operandlar teng bo'lganda",
+    "Kamida bittasi 1 bo'lganda"
+   ],
+   "e": "Istisno qiluvchi YOKI (XOR) operandlar farq qilgandagina rost beradi."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Uchta mantiqiy o'zgaruvchi qatnashgan ifodaning rostlik jadvalida nechta satr (kirish to'plami) bo'ladi?",
+   "a": [
     "8",
+    "6",
+    "3",
+    "9"
+   ],
+   "e": "Har bir o'zgaruvchi 2 qiymat oladi: 2^3 = 8 ta kombinatsiya."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "A AND (A OR B) ifodasi soddalashtirilsa nimaga teng bo'ladi?",
+   "a": [
+    "A",
+    "B",
+    "A AND B",
+    "A OR B"
+   ],
+   "e": "Yutilish qonuniga ko'ra A ∧ (A ∨ B) = A."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "A OR NOT A ifodasining qiymati qanday?",
+   "a": [
+    "A dan qat'i nazar har doim 1",
+    "A dan qat'i nazar har doim 0",
+    "A ning o'ziga teng",
+    "Inkor qilingan A ga teng"
+   ],
+   "e": "Uchinchisi istisno qonuni: o'zgaruvchi va uning inkori diz'yunksiyasi doimo rost."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Mantiqiy ventillardan qaysi biri \"universal\" hisoblanadi, ya'ni faqat uning o'zi bilan istalgan mantiqiy sxemani qurish mumkin?",
+   "a": [
+    "NAND (VA-EMAS)",
+    "XOR (istisno YOKI)",
+    "OR (YOKI)",
+    "NOT (EMAS)"
+   ],
+   "e": "NAND (VA-EMAS) ventili orqali NOT, AND va OR amallarini hosil qilish mumkin, shuning uchun u universal."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Qaysi x butun qiymatida \"NOT (x > 3) AND (x > 1)\" ifodasi rost bo'ladi?",
+   "a": [
+    "x = 2",
+    "x = 4",
+    "x = 1",
+    "x = 5"
+   ],
+   "e": "Shart 1 < x ≤ 3 ni anglatadi, berilganlardan faqat 2 mos keladi."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "\"(x < 5) OR (x > 10)\" sharti yolg'on bo'ladigan x qiymati qaysi?",
+   "a": [
+    "x = 7",
+    "x = 3",
+    "x = 12",
+    "x = 4"
+   ],
+   "e": "Ifoda yolg'on bo'lishi uchun 5 ≤ x ≤ 10 bo'lishi kerak."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Mantiqiy amallarni bajarish ustuvorligi (qavslarsiz) qaysi tartibda to'g'ri?",
+   "a": [
+    "NOT, AND, OR",
+    "AND, OR, NOT",
+    "OR, AND, NOT",
+    "NOT, OR, AND"
+   ],
+   "e": "Avval inkor, keyin kon'yunksiya, so'ng diz'yunksiya bajariladi."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Yarim summator (half adder) chiqishlari qaysi mantiqiy amallar bilan hosil qilinadi?",
+   "a": [
+    "Yig'indi — XOR, ko'chirish — AND",
+    "Ikkala chiqish ham OR orqali",
+    "Yig'indi — AND, ko'chirish — XOR",
+    "Yig'indi — NAND, o'tkazish — NOR"
+   ],
+   "e": "Ikki bitni qo'shishda yig'indi biti A XOR B, ko'chirish biti A AND B bo'ladi."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Quyidagi mulohazalardan qaysi biri mantiqiy ma'noda \"mulohaza\" (rost yoki yolg'onligi aniq) hisoblanadi?",
+   "a": [
+    "\"Toshkent — O'zbekistonning poytaxti\"",
+    "\"Darsga kech qolmang!\"",
+    "\"Soat necha bo'ldi?\"",
+    "\"x + 2 > 5\" (bu yerda x — noma'lum son)"
+   ],
+   "e": "Mulohaza — rost yoki yolg'onligini aniq aytish mumkin bo'lgan darak gap; o'zgaruvchili ifoda predikat hisoblanadi."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "0,375₁₀ o'nlik kasrning ikkilik ko'rinishi qaysi?",
+   "a": [
+    "0,011",
+    "0,101",
+    "0,0011",
+    "0,110"
+   ],
+   "e": "0,375 = 1/4 + 1/8, ya'ni 0,011₂."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Rim raqamlari sistemasi qanday sanoq sistemasiga misol bo'ladi?",
+   "a": [
+    "Pozitsion bo'lmagan sanoq sistemasiga",
+    "O'nlik pozitsion sistemaga",
+    "Aralash pozitsion sistemaga",
+    "Ikkilik-o'nlik sistemaga"
+   ],
+   "e": "Rim raqamlarida belgining qiymati uning o'rniga bog'liq bo'lmaydi (faqat qo'shish/ayirish qoidasi bor)."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "2^10 ta turli holatni kodlash uchun minimal necha bitli kod kerak?",
+   "a": [
+    "10 bit",
+    "1024 bit",
+    "5 bit",
+    "20 bit"
+   ],
+   "e": "n bit 2^n holatni kodlaydi, demak 2^10 holat uchun 10 bit yetarli."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "Uch xonali (3 razryadli) ikkilik kod bilan nechta turli son ifodalash mumkin?",
+   "a": [
+    "8",
+    "3",
+    "6",
+    "9"
+   ],
+   "e": "2^3 = 8 ta kombinatsiya (000 dan 111 gacha)."
+  },
+  {
+   "b": "Sanoq sistemalari va mantiq",
+   "q": "1111₂ va 10000₂ sonlari ayirmasi (10000₂ − 1111₂) qancha?",
+   "a": [
+    "1",
+    "10",
+    "1111",
+    "11"
+   ],
+   "e": "16 − 15 = 1."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Algoritmning qaysi xossasi uning chekli sondagi qadamdan so'ng albatta natijaga olib kelishini bildiradi?",
+   "a": [
+    "Natijaviylik (cheklilik)",
+    "Diskretlik",
+    "Ommaviylik",
+    "Tushunarlilik"
+   ],
+   "e": "Natijaviylik algoritm chekli qadamlarda yakunlanib, natija berishini talab qiladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Algoritmning ommaviylik xossasi nimani anglatadi?",
+   "a": [
+    "U bir turdagi masalalarning turli boshlang'ich ma'lumotlari uchun yaroqli",
+    "U har bir qadamda faqat bitta amalni bajaradi",
+    "Uning har bir buyrug'i ijrochiga bir xil ma'noda tushuniladi",
+    "U kompyuterda ham, qo'lda ham bajarilishi mumkin"
+   ],
+   "e": "Ommaviylik — algoritmning bir sinfdagi masalalar uchun umumiyligi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Blok-sxemada romb shakli qanday amalni ifodalaydi?",
+   "a": [
+    "Shart tekshirish (tarmoqlanish)",
+    "Ma'lumot kiritish yoki chiqarish",
+    "Hisoblash yoki qiymat berish",
+    "Algoritm boshlanishi yoki tugashi"
+   ],
+   "e": "Romb — shart bloki, undan \"ha\" va \"yo'q\" yo'nalishlari chiqadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Blok-sxemada parallelogramm qaysi amal uchun ishlatiladi?",
+   "a": [
+    "Ma'lumotlarni kiritish va chiqarish",
+    "Shartni tekshirish",
+    "Qism dasturni chaqirish",
+    "Takrorlanish parametrini berish"
+   ],
+   "e": "Parallelogramm kiritish/chiqarish blokini bildiradi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: a = 7; b = 2; print(a // b, a % b) natijasi qanday?",
+   "a": [
+    "3 1",
+    "3.5 1",
+    "3 0.5",
+    "1 3"
+   ],
+   "e": "// butun bo'lish (7 // 2 = 3), % qoldiq (7 % 2 = 1)."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(-7 // 2) natijasi qanday?",
+   "a": [
+    "-4",
+    "-3",
+    "-3.5",
+    "3"
+   ],
+   "e": "Python'da // pastga (kichik tomonga) yaxlitlaydi: −3,5 → −4."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(2 ** 3 ** 2) natijasi qanday?",
+   "a": [
+    "512",
+    "64",
+    "36",
+    "18"
+   ],
+   "e": "Daraja amali o'ngdan chapga bajariladi: 3 ** 2 = 9, 2 ** 9 = 512."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(10 / 4) natijasi qanday?",
+   "a": [
+    "2.5",
+    "2",
+    "2.0",
+    "3"
+   ],
+   "e": "Python 3 da / amali har doim haqiqiy son qaytaradi: 2.5."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: s = 0; for i in range(1, 6): s += i; print(s) — ekranga nima chiqadi?",
+   "a": [
+    "15",
+    "21",
+    "10",
     "5"
    ],
-   "e": "8 + 2."
+   "e": "range(1, 6) 1 dan 5 gacha: 1+2+3+4+5 = 15."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(list(range(10, 0, -3))) natijasi qanday?",
+   "a": [
+    "[10, 7, 4, 1]",
+    "[10, 7, 4, 1, -2]",
+    "[10, 7, 4]",
+    "[9, 6, 3, 0]"
+   ],
+   "e": "10 dan boshlab 3 tadan kamayadi, 0 chegarasi kirmaydi: 10, 7, 4, 1."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: k = 0; i = 1; while i < 100: i *= 3; k += 1 — sikldan keyin k qiymati qancha?",
+   "a": [
+    "5",
+    "4",
+    "6",
+    "33"
+   ],
+   "e": "i: 3, 9, 27, 81, 243 — besh marta ko'paytirilgach i ≥ 100 bo'ladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: for i in range(3): for j in range(i, 3): print(\"*\") — jami nechta yulduzcha chiqadi?",
+   "a": [
+    "6",
+    "9",
+    "3",
+    "5"
+   ],
+   "e": "i=0 da 3 ta, i=1 da 2 ta, i=2 da 1 ta: 3 + 2 + 1 = 6."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: x = 15; if x > 10: x -= 5; if x > 8: x *= 2; print(x) — natija qanday?",
+   "a": [
+    "20",
+    "10",
+    "30",
+    "15"
+   ],
+   "e": "15 > 10 → x = 10; 10 > 8 → x = 20 (ikkinchi if mustaqil tekshiriladi)."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: x = 15; if x > 10: x -= 5 elif x > 8: x *= 2 (elif bilan) bo'lsa, x qiymati qancha bo'ladi?",
+   "a": [
+    "10",
+    "20",
+    "30",
+    "15"
+   ],
+   "e": "Birinchi shart bajarilgach elif tekshirilmaydi: x = 10."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: s = \"informatika\"; print(s[2:5]) natijasi qanday?",
+   "a": [
+    "for",
+    "nfo",
+    "form",
+    "fo"
+   ],
+   "e": "Indeks 2 dan 5 gacha (5 kirmaydi): s[2]='f', s[3]='o', s[4]='r'."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: s = \"attestatsiya\"; print(s[::-1][:3]) natijasi qanday?",
+   "a": [
+    "ayi",
+    "att",
+    "yia",
+    "ays"
+   ],
+   "e": "Satr teskari aylantiriladi (\"ayistatsetta\"), so'ng birinchi 3 belgi olinadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(len(\"salom dunyo\")) natijasi qanday?",
+   "a": [
+    "11",
+    "10",
+    "2",
+    "9"
+   ],
+   "e": "Bo'sh joy ham belgi sifatida sanaladi: 5 + 1 + 5 = 11."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: a = [3, 1, 4, 1, 5]; a.sort(); print(a[-2]) natijasi qanday?",
+   "a": [
+    "4",
+    "1",
+    "5",
+    "3"
+   ],
+   "e": "Saralangan ro'yxat [1, 1, 3, 4, 5], oxiridan ikkinchisi 4."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: a = [1, 2, 3]; b = a; b.append(4); print(len(a)) natijasi qanday?",
+   "a": [
+    "4",
+    "3",
+    "1",
+    "Xatolik chiqadi"
+   ],
+   "e": "b = a nusxa emas, bitta ro'yxatga ikkinchi havola; o'zgarish a da ham ko'rinadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print([x * x for x in range(5) if x % 2 == 0]) natijasi qanday?",
+   "a": [
+    "[0, 4, 16]",
+    "[4, 16]",
+    "[1, 9]",
+    "[0, 1, 4, 9, 16]"
+   ],
+   "e": "Juft x lar 0, 2, 4; ularning kvadratlari 0, 4, 16."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python'da o'zgartirib bo'lmaydigan (immutable) ma'lumot turi qaysi?",
+   "a": [
+    "tuple",
+    "list",
+    "dict",
+    "set"
+   ],
+   "e": "Kortej (tuple) yaratilgandan keyin elementlarini o'zgartirib bo'lmaydi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: d = {\"a\": 1, \"b\": 2}; d[\"a\"] = 5; print(sum(d.values())) natijasi qanday?",
+   "a": [
+    "7",
+    "8",
+    "3",
+    "6"
+   ],
+   "e": "\"a\" kalitining qiymati 5 ga almashadi: 5 + 2 = 7."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(len(set([1, 2, 2, 3, 3, 3]))) natijasi qanday?",
+   "a": [
+    "3",
+    "6",
+    "4",
+    "1"
+   ],
+   "e": "To'plam takrorlanuvchi elementlarni saqlamaydi: {1, 2, 3}."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: def f(n): return 1 if n <= 1 else n * f(n - 1); print(f(5)) natijasi qanday?",
+   "a": [
+    "120",
+    "24",
+    "15",
+    "720"
+   ],
+   "e": "Bu faktorialning rekursiv hisoblanishi: 5! = 120."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: def f(n): return n if n < 2 else f(n-1) + f(n-2); print(f(6)) natijasi qanday?",
+   "a": [
+    "8",
+    "13",
+    "5",
+    "6"
+   ],
+   "e": "Fibonachchi: f(0..6) = 0, 1, 1, 2, 3, 5, 8."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Rekursiv funksiyada bazaviy (to'xtash) holati bo'lmasa, qanday oqibat yuz beradi?",
+   "a": [
+    "Chaqiruvlar stekining to'lib ketishi (stack overflow)",
+    "Funksiya bir marta bajarilib, None qaytaradi",
+    "Kompilyator funksiyani avtomatik siklga aylantiradi",
+    "Funksiya faqat birinchi parametr bilan ishlaydi"
+   ],
+   "e": "Cheksiz rekursiya chaqiruvlar stekini to'ldiradi (Python'da RecursionError)."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: def f(a, b=3): return a * b; print(f(2), f(2, 5)) natijasi qanday?",
+   "a": [
+    "6 10",
+    "6 6",
+    "5 7",
+    "Xatolik: b berilmagan"
+   ],
+   "e": "b uchun standart qiymat 3; ikkinchi chaqiruvda 5 beriladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: x = 5; def f(): x = 10; f(); print(x) natijasi qanday?",
+   "a": [
+    "5",
+    "10",
+    "None",
+    "Xatolik chiqadi"
+   ],
+   "e": "Funksiya ichidagi x lokal o'zgaruvchi, global x o'zgarmaydi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: try: print(int(\"12a\")) except ValueError: print(\"xato\") — natija qanday?",
+   "a": [
+    "xato",
+    "12",
+    "12a",
+    "ValueError xabari bilan dastur to'xtaydi"
+   ],
+   "e": "\"12a\" ni butun songa o'girib bo'lmaydi, ValueError ushlanib \"xato\" chiqadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(\"5\" + \"3\", int(\"5\") + int(\"3\")) natijasi qanday?",
+   "a": [
+    "53 8",
+    "8 8",
+    "53 53",
+    "8 53"
+   ],
+   "e": "Satrlarni qo'shish ularni ulaydi, butun sonlarni qo'shish arifmetik yig'indi beradi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python'da quyidagi qiymatlardan qaysi biri bool() funksiyasiga berilganda True qaytaradi?",
+   "a": [
+    "\"0\"",
+    "\"\"",
+    "0",
+    "[]"
+   ],
+   "e": "Bo'sh bo'lmagan har qanday satr, jumladan \"0\", rost hisoblanadi; bo'sh satr, 0 va bo'sh ro'yxat yolg'on."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: a, b = 3, 8; a, b = b, a + b; print(a, b) natijasi qanday?",
+   "a": [
+    "8 11",
+    "8 16",
+    "11 8",
+    "3 11"
+   ],
+   "e": "O'ng tomon avval to'liq hisoblanadi (8, 11), so'ng qiymatlar beriladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: n = 1234; s = 0; while n > 0: s += n % 10; n //= 10 — sikldan keyin s qiymati qancha?",
+   "a": [
+    "10",
+    "4",
+    "1234",
+    "4321"
+   ],
+   "e": "Algoritm sonning raqamlari yig'indisini hisoblaydi: 1 + 2 + 3 + 4 = 10."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(\"a,b,,c\".split(\",\")) natijasi qanday?",
+   "a": [
+    "['a', 'b', '', 'c']",
+    "['a', 'b', 'c']",
+    "['a,b,,c']",
+    "['a', 'b', ',', 'c']"
+   ],
+   "e": "Ketma-ket ikki vergul orasida bo'sh satr element sifatida qoladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(\"-\".join([\"2026\", \"12\", \"01\"])) natijasi qanday?",
+   "a": [
+    "2026-12-01",
+    "['2026', '12', '01']",
+    "20261201",
+    "-2026-12-01-"
+   ],
+   "e": "join ro'yxat elementlarini berilgan ajratuvchi bilan bitta satrga birlashtiradi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(max([3, 7, 2], key=lambda x: -x)) natijasi qanday?",
+   "a": [
+    "2",
+    "7",
+    "-7",
+    "-2"
+   ],
+   "e": "Taqqoslash −x bo'yicha olib boriladi, eng katta −x eng kichik x ga mos: 2."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "1024 ta elementdan iborat saralangan massivda ikkilik qidiruv eng yomon holatda nechta taqqoslash bilan elementni topadi (yoki yo'qligini aniqlaydi)?",
+   "a": [
+    "Taxminan 10–11 ta",
+    "1024 ta",
+    "512 ta",
+    "32 ta"
+   ],
+   "e": "Har qadamda oraliq ikki baravar qisqaradi: log2 1024 = 10."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Chiziqli qidiruvning eng yomon holatdagi vaqt murakkabligi qanday?",
+   "a": [
+    "O(n)",
+    "O(log n)",
+    "O(1)",
+    "O(n²)"
+   ],
+   "e": "Eng yomon holatda barcha n ta element ko'rib chiqiladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Pufakcha (bubble sort) usulida saralashning eng yomon holatdagi murakkabligi qanday?",
+   "a": [
+    "O(n²)",
+    "O(n log n)",
+    "O(n)",
+    "O(log n)"
+   ],
+   "e": "Ichma-ich ikki sikl tufayli taqqoslashlar soni n² ga proporsional."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Qaysi saralash algoritmi o'rtacha holatda O(n log n) murakkablikka ega?",
+   "a": [
+    "Tezkor saralash (quicksort)",
+    "Pufakcha usuli",
+    "Tanlash usuli (selection sort)",
+    "Qo'yish usuli (insertion sort)"
+   ],
+   "e": "Quicksort \"bo'l va hukmronlik qil\" yondashuvida o'rtacha O(n log n) da ishlaydi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "[5, 2, 8, 1] massivi pufakcha usulida o'sish tartibida saralanmoqda. Birinchi to'liq o'tishdan (prohod) keyin massiv qanday ko'rinishda bo'ladi?",
+   "a": [
+    "[2, 5, 1, 8]",
+    "[1, 2, 5, 8]",
+    "[2, 1, 5, 8]",
+    "[5, 2, 1, 8]"
+   ],
+   "e": "Qo'shni juftlar almashtiriladi: (5,2)→2,5; (5,8) joyida; (8,1)→1,8; eng katta element oxiriga \"suzib chiqadi\"."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Tanlash usulida (selection sort) [4, 3, 1, 2] massivi o'sish tartibida saralanmoqda. Birinchi qadamdan keyin massiv qanday bo'ladi?",
+   "a": [
+    "[1, 3, 4, 2]",
+    "[3, 4, 1, 2]",
+    "[1, 2, 3, 4]",
+    "[3, 1, 2, 4]"
+   ],
+   "e": "Eng kichik element (1) topilib, birinchi o'rindagi 4 bilan almashtiriladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Ikkilik qidiruvni qo'llash uchun massivga qo'yiladigan asosiy shart qaysi?",
+   "a": [
+    "Massiv tartiblangan bo'lishi kerak",
+    "Massivda takrorlanuvchi elementlar bo'lmasligi kerak",
+    "Massiv uzunligi 2 ning darajasi bo'lishi kerak",
+    "Massiv elementlari faqat butun sonlar bo'lishi kerak"
+   ],
+   "e": "Ikkilik qidiruv o'rtadagi element bilan taqqoslab, yarmini tashlashga asoslanadi — bu faqat tartiblangan massivda ishlaydi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Stek (stack) ma'lumotlar tuzilmasi qaysi tamoyil asosida ishlaydi?",
+   "a": [
+    "LIFO — oxirgi kirgan birinchi chiqadi",
+    "FIFO — birinchi kirgan birinchi chiqadi",
+    "Ustuvorlik bo'yicha chiqariladi",
+    "Elementlarga indeks orqali tasodifiy murojaat qilinadi"
+   ],
+   "e": "Stekda element faqat yuqori uchiga qo'shiladi va o'sha joydan olinadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Bo'sh navbatga (queue) ketma-ket 1, 2, 3 qo'shildi, so'ng bitta element olindi va 4 qo'shildi. Navbat boshida qaysi element turibdi?",
+   "a": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "e": "Navbat FIFO tamoyilida: 1 chiqarildi, endi boshda 2 turadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Bo'sh stekka 1, 2, 3 qo'shildi (push), so'ng ikki marta pop bajarildi va 4 qo'shildi. Stekda qaysi elementlar qoldi (tagidan tepasiga)?",
+   "a": [
+    "1, 4",
+    "3, 4",
+    "1, 2, 4",
+    "4, 1"
+   ],
+   "e": "Pop 3 va 2 ni oladi, stekda 1 qoladi, keyin 4 tepaga qo'shiladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Qavslar to'g'ri yopilganligini tekshirish (masalan \"({[]})\") uchun qaysi ma'lumotlar tuzilmasi eng mos keladi?",
+   "a": [
+    "Stek",
+    "Navbat",
+    "Lug'at (xesh-jadval)",
+    "Ikkilik qidiruv daraxti"
+   ],
+   "e": "Har bir ochiluvchi qavs stekka qo'yiladi va yopiluvchi qavs uchraganda tepadagisi bilan solishtiriladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "OYD (obyektga yo'naltirilgan dasturlash)da inkapsulyatsiya nimani anglatadi?",
+   "a": [
+    "Ma'lumot va metodlarni sinfda jamlab, ichki holatni yashirish",
+    "Bir sinf xususiyatlarini boshqa sinfga meros qilib berish va kengaytirish",
+    "Bir xil nomli metodning turli sinflarda turlicha ishlashi",
+    "Dasturni mustaqil modullarga bo'lib kompilyatsiya qilish"
+   ],
+   "e": "Inkapsulyatsiya — ma'lumot va uning ustidagi amallarni bitta sinfda jamlash va kirishni cheklash."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Bitta umumiy \"shakl.yuza()\" chaqiruvi Doira va To'rtburchak obyektlari uchun turli formulalar bilan hisoblanishi OYDning qaysi tamoyiliga misol?",
+   "a": [
+    "Polimorfizm",
+    "Inkapsulyatsiya",
+    "Abstraksiya darajalari",
+    "Kompozitsiya"
+   ],
+   "e": "Polimorfizm — bir xil interfeysning turli sinflarda turlicha amalga oshirilishi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: class A: def salom(self): return \"A\"; class B(A): pass; print(B().salom()) natijasi qanday?",
+   "a": [
+    "A",
+    "B",
+    "None",
+    "AttributeError xatoligi"
+   ],
+   "e": "B sinfi A dan meros oladi va salom() metodini o'zida qayta aniqlamagan."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python'da sinfning konstruktor metodi qanday nomlanadi?",
+   "a": [
+    "__init__",
+    "__new_object__",
+    "constructor",
+    "__self__"
+   ],
+   "e": "__init__ obyekt yaratilganda avtomatik chaqiriladigan initsializatsiya metodi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "C++ da int a = 7, b = 2; cout << a / b; buyrug'i natijasi qanday?",
+   "a": [
+    "3",
+    "3.5",
+    "4",
+    "1"
+   ],
+   "e": "Ikkala operand butun bo'lgani uchun butun bo'lish bajariladi, kasr qismi tashlanadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "C++ da int i = 5; int k = i++ + 1; bajarilgandan keyin i va k qiymatlari qanday?",
+   "a": [
+    "i = 6, k = 6",
+    "i = 6, k = 7",
+    "i = 5, k = 6",
+    "i = 7, k = 7"
+   ],
+   "e": "Postfiks i++ avval eski qiymat (5) ni beradi, keyin i ni oshiradi: k = 5 + 1 = 6, i = 6."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "C++ da massiv e'lon qilindi: int a[10]; Uning oxirgi elementi indeksi qaysi?",
+   "a": [
+    "9",
+    "10",
+    "11",
+    "1"
+   ],
+   "e": "C++ da indekslash 0 dan boshlanadi: 0..9."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Pascal tilida \"a := b\" va C++ dagi \"a == b\" ifodalari qanday farqlanadi?",
+   "a": [
+    "Birinchisi qiymat berish, ikkinchisi tenglikni taqqoslash",
+    "Ikkalasi ham qiymat berish amali",
+    "Ikkalasi ham taqqoslash amali",
+    "Birinchisi taqqoslash, ikkinchisi qiymat berish"
+   ],
+   "e": "Pascalda \":=\" o'zlashtirish, C++ da \"==\" tenglikni tekshirish operatori."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Pascal tilida \"for i := 1 to 10 do\" siklining tanasi necha marta bajariladi?",
+   "a": [
+    "10 marta",
+    "9 marta",
+    "11 marta",
+    "Cheksiz"
+   ],
+   "e": "Pascalda for siklida ikkala chegara ham kiradi: 1 dan 10 gacha."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Dastur sintaksis xatosiz ishga tushdi, lekin noto'g'ri natija berdi. Bu qanday xato turi?",
+   "a": [
+    "Mantiqiy xato",
+    "Sintaktik xato",
+    "Kompilyatsiya xatosi",
+    "Leksik xato"
+   ],
+   "e": "Mantiqiy xatoda dastur ishlaydi, ammo algoritm noto'g'ri bo'lgani uchun natija xato bo'ladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: a = [1, 2, 3, 4]; print(a[1:3], a[-1]) natijasi qanday?",
+   "a": [
+    "[2, 3] 4",
+    "[1, 2, 3] 4",
+    "[2, 3, 4] 1",
+    "[2, 3] 1"
+   ],
+   "e": "Kesma 1-indeksdan 3 gacha (3 kirmaydi), a[-1] — oxirgi element."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python'da a = [[0] * 3] * 2; a[0][0] = 1 bajarilgandan keyin print(a) nima chiqaradi?",
+   "a": [
+    "[[1, 0, 0], [1, 0, 0]]",
+    "[[1, 0, 0], [0, 0, 0]]",
+    "[[1, 1, 1], [0, 0, 0]]",
+    "[[1, 0, 0, 1, 0, 0]]"
+   ],
+   "e": "Tashqi * 2 bir xil ichki ro'yxatga ikkita havola yaratadi, shuning uchun o'zgarish ikkala qatorda ko'rinadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Ikki sonning EKUBini topishda Evklid algoritmi qaysi g'oyaga asoslanadi?",
+   "a": [
+    "EKUB(a, b) = EKUB(b, a mod b), b = 0 bo'lguncha",
+    "EKUB(a, b) = a · b / EKUK(a + b)",
+    "Ikkala sonning barcha bo'luvchilarini tub ko'paytuvchilarga ajratish",
+    "Kichik sondan boshlab 1 gacha har bir sonni tekshirish"
+   ],
+   "e": "Evklid algoritmida katta son qoldiq bilan almashtiriladi va b nolga tenglashganda a EKUB bo'ladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Evklid algoritmi bilan EKUB(48, 18) hisoblanmoqda. Qoldiqlar ketma-ketligi qanday bo'ladi?",
+   "a": [
+    "12, 6, 0",
+    "30, 12, 6, 0",
+    "18, 12, 6",
+    "6, 0"
+   ],
+   "e": "48 mod 18 = 12, 18 mod 12 = 6, 12 mod 6 = 0; EKUB = 6."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(sum(i for i in range(1, 101) if i % 3 == 0)) — bu dastur nimani hisoblaydi?",
+   "a": [
+    "1 dan 100 gacha bo'lgan 3 ga karrali sonlar yig'indisini",
+    "Uchga qoldiqsiz bo'linadigan sonlar miqdorini",
+    "Yuzgacha sonlar summasining uchdan bir qismini",
+    "Uchdan yuzgacha butun sonlar jamini"
+   ],
+   "e": "Generator faqat 3 ga qoldiqsiz bo'linadigan sonlarni yig'adi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "n ta elementli massivda ichma-ich ikkita to'liq sikl (har biri n marta) va undan keyin alohida bitta sikl (n marta) bajariladi. Umumiy murakkablik qanday?",
+   "a": [
+    "O(n²)",
+    "O(n³)",
+    "O(n² + n) ni soddalashtirib bo'lmaydi",
+    "O(2n)"
+   ],
+   "e": "O(n² + n) da eng tez o'suvchi had qoldiriladi: O(n²)."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(3 > 2 > 1, (3 > 2) > 1) natijasi qanday?",
+   "a": [
+    "True False",
+    "True True",
+    "False False",
+    "False True"
+   ],
+   "e": "Zanjirli taqqoslash 3 > 2 and 2 > 1 ga teng; (3 > 2) esa True = 1 va 1 > 1 yolg'on."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Dasturni bosqichma-bosqich bajarib, o'zgaruvchilar qiymatini kuzatish orqali xatoni topish jarayoni nima deb ataladi?",
+   "a": [
+    "Sozlash (debugging)",
+    "Kompilyatsiya",
+    "Refaktoring",
+    "Linkovka (bog'lash)"
+   ],
+   "e": "Debugging — dasturdagi xatolarni topish va bartaraf etish jarayoni."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: i = 10; while i > 0: i -= 3 — sikl tanasi necha marta bajariladi va oxirida i qanday?",
+   "a": [
+    "4 marta, i = -2",
+    "3 marta, i = 1",
+    "4 marta, i = 0",
+    "3 marta, i = -2"
+   ],
+   "e": "i: 10 → 7 → 4 → 1 → −2, to'rt marta bajariladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: x = [1, 2, 3]; x.insert(1, 9); x.pop(); print(x) natijasi qanday?",
+   "a": [
+    "[1, 9, 2]",
+    "[9, 1, 2]",
+    "[1, 9, 2, 3]",
+    "[1, 2, 9]"
+   ],
+   "e": "insert(1, 9) → [1, 9, 2, 3]; pop() oxirgi elementni olib tashlaydi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: print(round(2.5), round(3.5)) natijasi qanday?",
+   "a": [
+    "2 4",
+    "3 4",
+    "2 3",
+    "3 3"
+   ],
+   "e": "Python \"bankcha yaxlitlash\"dan foydalanadi: .5 holatida eng yaqin juft songa yaxlitlanadi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Python: s = \"Salom\"; s[0] = \"X\" bajarilsa nima bo'ladi?",
+   "a": [
+    "TypeError xatoligi chiqadi",
+    "s \"Xalom\" ga aylanadi",
+    "s ning boshiga \"X\" qo'shiladi",
+    "IndexError xatoligi chiqadi"
+   ],
+   "e": "Python'da str o'zgarmas (immutable) tur, uning elementiga qiymat berib bo'lmaydi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Qaysi ifoda Python'da n juft son ekanini to'g'ri tekshiradi?",
+   "a": [
+    "n % 2 == 0",
+    "n / 2 == 0",
+    "n // 2 == 0",
+    "n % 2 == 1"
+   ],
+   "e": "Juft son 2 ga qoldiqsiz bo'linadi, qoldiq % orqali topiladi."
+  },
+  {
+   "b": "Algoritmlash va dasturlash",
+   "q": "Matritsaning bosh diagonali elementlari (n×n, indekslar 0 dan) qanday shart bilan aniqlanadi?",
+   "a": [
+    "i == j",
+    "i + j == n − 1",
+    "i < j",
+    "i + j == n"
+   ],
+   "e": "Bosh diagonalda qator va ustun indekslari teng; i + j = n − 1 yordamchi diagonal."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Matn muharririda \"Ctrl + C\" nima qiladi?",
+   "q": "Excelda B2 katagida =A1*2 formulasi bor. U C5 katagiga nusxalansa, qanday ko'rinishga keladi?",
    "a": [
-    "Nusxa oladi",
-    "Joylashtiradi",
-    "Kesib oladi",
-    "Saqlaydi"
+    "=B4*2",
+    "=A1*2",
+    "=B5*2",
+    "=C4*2"
    ],
-   "e": "Ctrl + V — joylashtirish."
+   "e": "Nisbiy manzil siljish miqdoriga mos o'zgaradi: bir ustun o'ngga, uch qator pastga — A1 → B4."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "\"Ctrl + V\" kombinatsiyasi nima qiladi?",
+   "q": "Excelda C1 katagida =$A1+B$1 formulasi bor. U D3 katagiga nusxalansa, formula qanday bo'ladi?",
    "a": [
-    "Joylashtiradi",
-    "Nusxa oladi",
-    "Bekor qiladi",
-    "Chop etadi"
+    "=$A3+C$1",
+    "=$A1+C$1",
+    "=$A3+B$1",
+    "=$B3+C$1"
    ],
-   "e": "Paste."
+   "e": "$ belgisi qo'yilgan qism o'zgarmaydi: ustun A va qator 1 qotirilgan, qolganlari siljiydi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "\"Ctrl + Z\" kombinatsiyasi nima qiladi?",
+   "q": "Excelda F4 tugmasi formulada manzilni tahrirlashda qanday vazifani bajaradi?",
    "a": [
-    "Amalni bekor qiladi",
-    "Faylni saqlaydi",
-    "Matnni qalin qiladi",
-    "Yangi hujjat ochadi"
+    "Manzil turini nisbiy, absolyut va aralash ko'rinishlar orasida almashtiradi",
+    "Formulani natijaga almashtirib, qiymat sifatida saqlaydi",
+    "Formuladagi barcha manzillarni nomlangan diapazonga aylantiradi",
+    "Formuladagi xatoni tekshirib, tuzatish variantini taklif qiladi"
    ],
-   "e": "Undo."
+   "e": "F4 bosilganda A1 → $A$1 → A$1 → $A1 ketma-ketligida almashadi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "\"Ctrl + S\" kombinatsiyasi nima qiladi?",
+   "q": "Excelda A1:A5 da 4, bo'sh, 10, \"matn\", 6 qiymatlari bor. =AVERAGE(A1:A5) natijasi qanday?",
    "a": [
-    "Hujjatni saqlaydi",
-    "Hujjatni o'chiradi",
-    "Hujjatni chop etadi",
-    "Matnni qidiradi"
+    "6,67",
+    "4",
+    "5",
+    "#VALUE!"
    ],
-   "e": "Save."
+   "e": "AVERAGE bo'sh va matnli kataklarni hisobga olmaydi: (4 + 10 + 6) / 3 ≈ 6,67."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excel jadvalida A1 nima?",
+   "q": "Excelda A1:A5 da 4, bo'sh, 10, \"matn\", 6 qiymatlari bor. =COUNT(A1:A5) va =COUNTA(A1:A5) natijalari qanday?",
    "a": [
-    "Katak manzili",
-    "Formula",
-    "Diagramma",
-    "Varaq nomi"
+    "3 va 4",
+    "4 va 5",
+    "3 va 5",
+    "5 va 5"
    ],
-   "e": "A ustun, 1 satr."
+   "e": "COUNT faqat sonli kataklarni, COUNTA barcha bo'sh bo'lmagan kataklarni sanaydi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda formula qaysi belgi bilan boshlanadi?",
+   "q": "Excelda =IF(A1>=60;\"O'tdi\";\"Yiqildi\") formulasida A1 = 60 bo'lsa, natija qanday?",
    "a": [
-    "=",
-    "#",
-    "@",
-    "&"
+    "O'tdi",
+    "Yiqildi",
+    "TRUE",
+    "#NAME?"
    ],
-   "e": "Masalan, =A1+B1."
+   "e": "60 >= 60 sharti rost, shuning uchun birinchi qiymat qaytariladi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda A1:A10 kataklar yig'indisini qaysi formula hisoblaydi?",
+   "q": "Excelda =SUMIF(A1:A6;\">50\";B1:B6) formulasi nimani hisoblaydi?",
    "a": [
-    "=SUM(A1:A10)",
-    "=COUNT(A1:A10)",
-    "=AVERAGE(A1:A10)",
-    "=MAX(A1:A10)"
+    "A ustunidagi qiymati 50 dan katta bo'lgan qatorlarning B ustunidagi yig'indisini",
+    "B ustunidagi 50 dan katta qiymatlarning yig'indisini",
+    "A ustunidagi 50 dan katta qiymatlar sonini",
+    "A va B ustunlaridagi 50 dan katta barcha qiymatlar yig'indisini"
    ],
-   "e": "СУММ (rus versiyada)."
+   "e": "SUMIF shartni birinchi diapazonda tekshiradi va mos qatorlardan uchinchi diapazon qiymatlarini qo'shadi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda o'rtacha qiymatni qaysi funksiya hisoblaydi?",
+   "q": "Excelda =VLOOKUP(105;A2:D50;3;FALSE) formulasi qanday ishlaydi?",
    "a": [
-    "AVERAGE",
-    "SUM",
-    "COUNT",
-    "MIN"
+    "A ustunidan aynan 105 ni topib, shu qatordagi C ustun qiymatini qaytaradi",
+    "3-qatordan 105 ga eng yaqin qiymatni topib qaytaradi",
+    "A2:D50 diapazonidagi 105 dan katta qiymatlarning 3-sini qaytaradi",
+    "D ustunidan 105 ni topib, A ustunidagi mos qiymatni qaytaradi"
    ],
-   "e": "СРЗНАЧ."
+   "e": "VLOOKUP diapazonning birinchi ustunidan qidiradi, 3 — qaytariladigan ustun raqami, FALSE — aniq moslik."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda shartli hisoblash uchun qaysi funksiya ishlatiladi?",
+   "q": "Excel katagida ##### belgilari ko'rinsa, buning eng ehtimoliy sababi nima?",
    "a": [
-    "IF",
-    "SUM",
-    "MAX",
-    "LEN"
+    "Ustun kengligi sonni ko'rsatish uchun yetarli emas",
+    "Formulada nolga bo'lish yuz bergan",
+    "Formulada mavjud bo'lmagan funksiya nomi yozilgan",
+    "Formula o'zi joylashgan katakka havola qilgan"
    ],
-   "e": "=IF(shart; ha; yo'q)."
+   "e": "##### odatda son yoki sana ustun eniga sig'magani uchun chiqadi; ustunni kengaytirish yetarli."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda $A$1 yozuvi nimani bildiradi?",
+   "q": "Excelda #DIV/0! xatosi qachon chiqadi?",
    "a": [
-    "Absolyut manzil",
-    "Nisbiy manzil",
-    "Matn",
-    "Valyuta formati"
+    "Formula qiymati nol yoki bo'sh bo'lgan katakka bo'linganda",
+    "Formula matnli qiymatga ko'paytirilganda",
+    "Havola qilingan katak o'chirib yuborilganda",
+    "Funksiya nomi noto'g'ri yozilganda"
    ],
-   "e": "Nusxalashda o'zgarmaydi."
+   "e": "Nolga bo'lish (bo'sh katak ham 0 deb qaraladi) #DIV/0! xatosini beradi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda katakdagi \"#DIV/0!\" xatosi nimani bildiradi?",
+   "q": "Excelda formula ichidagi funksiya nomi xato yozilsa (masalan =SUMM(A1:A3)), qaysi xato chiqadi?",
    "a": [
-    "Nolga bo'lish",
-    "Noma'lum funksiya",
-    "Matnli qiymat",
-    "Katak juda tor"
+    "#NAME?",
+    "#VALUE!",
+    "#REF!",
+    "#N/A"
    ],
-   "e": "Bo'luvchi nol."
+   "e": "Excel tanimaydigan nom yoki funksiya #NAME? xatosini keltirib chiqaradi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda \"#####\" ko'rinishi nimani bildiradi?",
+   "q": "Excelda =B2 formulasi bor katakdagi havola qilingan B ustuni butunlay o'chirib yuborilsa, qanday xato paydo bo'ladi?",
    "a": [
-    "Ustun tor",
-    "Formulada xato",
-    "Nolga bo'lish",
-    "Fayl buzilgan"
+    "#REF!",
+    "#NAME?",
+    "#N/A",
+    "#NULL!"
    ],
-   "e": "Ustunni kengaytirish kerak."
+   "e": "#REF! — havola qilingan katak mavjud bo'lmay qolganda chiqadi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Ma'lumotlarni vizual ko'rsatish uchun Excelda nima ishlatiladi?",
+   "q": "Excelda =ROUND(3,14159;2) va =INT(-3,7) natijalari qanday?",
    "a": [
-    "Diagrammalar",
-    "Makroslar faqat",
-    "Shriftlar",
-    "Sahifa raqamlari"
+    "3,14 va -4",
+    "3,14 va -3",
+    "3,15 va -4",
+    "3 va -3"
    ],
-   "e": "Ustunli, doiraviy, chiziqli."
+   "e": "ROUND ikki xonagacha yaxlitlaydi; INT sonni kichik tomondagi butun songa olib keladi: −3,7 → −4."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda ma'lumotlarni saralash nima beradi?",
+   "q": "Excelda A1 = 5, A2 = 10, A3 = 15 bo'lsa, =MAX(A1:A3)-MIN(A1:A3)+COUNT(A1:A3) natijasi qanday?",
    "a": [
-    "Ma'lumotlarni tartiblash",
-    "Ma'lumotlarni o'chirish",
-    "Formulalarni bekor qilish",
-    "Faylni shifrlash"
+    "13",
+    "10",
+    "30",
+    "12"
    ],
-   "e": "O'sish yoki kamayish tartibida."
+   "e": "15 − 5 + 3 = 13."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda \"filtr\" nima uchun ishlatiladi?",
+   "q": "Excelda =AND(A1>0;A1<10) formulasi A1 = 10 bo'lganda qanday qiymat qaytaradi?",
    "a": [
-    "Shartga mos satrlarni ko'rsatish",
-    "Barcha ma'lumotlarni o'chirish uchun",
-    "Diagramma chizish uchun",
-    "Faylni chop etish uchun"
+    "FALSE",
+    "TRUE",
+    "10",
+    "#VALUE!"
    ],
-   "e": "Avtofiltr."
+   "e": "10 < 10 sharti yolg'on, AND uchun bitta yolg'on shart yetarli."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Excelda VLOOKUP (ВПР) funksiyasi nima qiladi?",
+   "q": "Excelda =CONCATENATE(\"Ali\";\" \";\"Valiyev\") formulasining natijasi va unga ekvivalent yozuv qaysi?",
    "a": [
-    "Jadvaldan qiymat qidiradi",
-    "Yig'indini hisoblaydi",
-    "Matnni birlashtiradi",
-    "Sanani chiqaradi"
+    "Ali Valiyev; =\"Ali\"&\" \"&\"Valiyev\"",
+    "AliValiyev; =\"Ali\"+\" \"+\"Valiyev\"",
+    "Ali Valiyev; =SUM(\"Ali\";\" \";\"Valiyev\")",
+    "Ali;Valiyev; =\"Ali\";\"Valiyev\""
    ],
-   "e": "Vertikal qidiruv."
+   "e": "Matnlarni birlashtirish uchun CONCATENATE yoki & operatori ishlatiladi."
   },
   {
    "b": "Matn va jadval muharrirlari",
-   "q": "Svodnaya (pivot) jadval nima uchun ishlatiladi?",
+   "q": "Excelda 2000 ta qatorli jadvalda sarlavha qatori pastga aylantirilganda ham ko'rinib turishi uchun qaysi vosita ishlatiladi?",
    "a": [
-    "Ma'lumotlarni umumlashtirish",
-    "Rasm qo'shish uchun",
-    "Matnni tarjima qilish uchun",
-    "Viruslarni tekshirish uchun"
+    "Sohalarni mahkamlash (Freeze Panes)",
+    "Kataklarni birlashtirish (Merge Cells)",
+    "Shartli formatlash",
+    "Ma'lumotlarni tekshirish (Data Validation)"
    ],
-   "e": "Tahlil vositasi."
+   "e": "Freeze Panes tanlangan qator va ustunlarni aylantirishda qotirib qo'yadi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Internet nima?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Excelda baholar 60 dan past bo'lgan kataklar avtomatik qizil rangga bo'yalishi uchun qaysi vosita qo'llaniladi?",
    "a": [
-    "Kompyuter tarmoqlarining global tarmog'i",
-    "Faqat bitta tashkilot ichidagi lokal tarmoq",
-    "Faqat televideniye tizimi",
-    "Faqat telefon liniyasi"
+    "Shartli formatlash",
+    "Avtofiltr",
+    "Ma'lumotlarni tekshirish",
+    "Kataklar uslubini qo'lda tanlash"
    ],
-   "e": "TCP/IP protokollari asosida."
+   "e": "Shartli formatlash katak qiymatiga qarab formatni avtomatik o'zgartiradi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Lokal tarmoq qanday qisqartma bilan ataladi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Excelda katakka faqat 1 dan 5 gacha butun son kiritishga ruxsat berish uchun qaysi vosita ishlatiladi?",
    "a": [
-    "LAN",
-    "WAN",
-    "URL",
-    "HTML"
+    "Ma'lumotlarni tekshirish (Data Validation)",
+    "Shartli formatlash",
+    "Katak formatini \"Butun son\" qilish",
+    "Varaqni parol bilan himoyalash"
    ],
-   "e": "Local Area Network."
+   "e": "Data Validation kiritiladigan qiymatlarga cheklov qo'yadi va noto'g'ri kiritishni rad etadi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Veb-sahifa manzili qanday nomlanadi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Katta jadvaldagi ma'lumotlarni bo'limlar bo'yicha guruhlab, yig'indi va o'rtachalarni dinamik ko'rsatish uchun Excelning qaysi vositasi eng qulay?",
    "a": [
-    "URL",
-    "IP-port",
-    "MAC",
-    "PDF"
+    "Yig'ma jadval (PivotTable)",
+    "Avtofiltr",
+    "Saralash",
+    "Shartli formatlash"
    ],
-   "e": "Uniform Resource Locator."
+   "e": "PivotTable ma'lumotlarni maydonlar bo'yicha guruhlab, umumlashtiruvchi hisob-kitoblarni bajaradi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Veb-sahifalar qaysi til asosida yaratiladi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Bir necha yil davomidagi o'zgarish dinamikasini (trendni) ko'rsatish uchun qaysi diagramma turi eng mos?",
    "a": [
-    "HTML",
-    "SQL",
-    "Excel",
-    "Paint"
+    "Chiziqli grafik",
+    "Doiraviy diagramma",
+    "Radar diagrammasi",
+    "Pufakchali diagramma"
    ],
-   "e": "HyperText Markup Language."
+   "e": "Vaqt bo'yicha o'zgarishni chiziqli grafik eng yaqqol ko'rsatadi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Brauzerga misol qaysi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Butunning qismlari ulushini (masalan, byudjet taqsimotini) ko'rsatish uchun qaysi diagramma mos keladi?",
    "a": [
-    "Google Chrome",
-    "Microsoft Excel",
-    "Windows Explorer faqat fayl uchun",
-    "Notepad"
+    "Doiraviy diagramma",
+    "Chiziqli grafik",
+    "Nuqtali (scatter) diagramma",
+    "Gistogramma"
    ],
-   "e": "Firefox, Edge, Safari ham."
+   "e": "Doiraviy diagramma qismlarning butundagi foiz ulushini aks ettiradi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Qidiruv tizimiga misol qaysi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Excelda sana katakka kiritilganda u ichki ko'rinishda qanday saqlanadi?",
    "a": [
-    "Google",
-    "Microsoft Word",
-    "WinRAR",
-    "Skype"
+    "Tayanch sanadan beri o'tgan kunlar soni sifatida",
+    "Kun, oy va yil alohida uchta yashirin katakda saqlanadi",
+    "Oddiy matn satri sifatida",
+    "Soniyalar soni sifatida"
    ],
-   "e": "Yandex, Bing ham."
+   "e": "Excel sanani butun son (kunlar tartib raqami) sifatida saqlaydi, shuning uchun sanalar ayirmasi kunlarni beradi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Elektron pochta manzilida \"@\" belgisi nimani ajratadi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Wordda bir xil formatni (shrift, o'lcham, interval) hujjatdagi ko'plab sarlavhalarga tez va bir xilda qo'llash hamda keyin avtomatik mundarija yaratish uchun nima qilish kerak?",
    "a": [
-    "Login va domenni",
-    "Parol va loginni",
-    "Sana va vaqtni",
-    "Fayl nomi va kengaytmani"
+    "Sarlavhalarga \"Sarlavha 1/2\" kabi uslublarni (Styles) qo'llash",
+    "Har bir sarlavhani qo'lda qalin va katta shriftga o'tkazish",
+    "Sarlavhalarni alohida matn maydonlariga joylashtirish",
+    "Sarlavhalarni jadval kataklariga yozish"
    ],
-   "e": "user@domain.uz."
+   "e": "Mundarija uslublar asosida yig'iladi, uslubni o'zgartirish barcha sarlavhalarga bir vaqtda ta'sir qiladi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "HTTPS protokolining HTTP dan farqi nima?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Wordda yangi sahifadan boshlanadigan bo'limga boshqa yo'nalish (albom) berish uchun nima qo'llaniladi?",
    "a": [
-    "Shifrlangan uzatish",
-    "Faqat rasm uzatadi",
-    "Shifrlashsiz ishlaydi",
-    "Faqat lokal tarmoqda ishlaydi"
+    "Bo'lim uzilishi (Section Break)",
+    "Sahifa uzilishi (Page Break)",
+    "Abzats ichidagi qator uzilishi",
+    "Kolonkalar soni"
    ],
-   "e": "SSL/TLS."
+   "e": "Sahifa yo'nalishi bo'lim darajasidagi parametr, uni o'zgartirish uchun bo'lim uzilishi kerak."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "IP-manzil nima?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Wordda Ctrl + Enter tugmalari birikmasi qanday amalni bajaradi?",
    "a": [
-    "Qurilma manzili",
-    "Elektron pochta paroli",
-    "Fayl nomi",
-    "Dastur nomi"
+    "Majburiy sahifa uzilishini qo'yadi",
+    "Yangi abzats boshlaydi",
+    "Abzats ichida yangi qatorga o'tkazadi",
+    "Hujjatni saqlaydi"
    ],
-   "e": "Masalan, 192.168.1.1."
+   "e": "Ctrl + Enter kursor joylashgan joydan keyingi matnni yangi sahifaga o'tkazadi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Wi-Fi nima?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Wordda Shift + Enter tugmalari birikmasi Enter dan qanday farq qiladi?",
    "a": [
-    "Simsiz tarmoq",
-    "Simli telefon aloqasi",
-    "Kompyuter protsessori turi",
-    "Matn muharriri"
+    "Yangi abzats emas, shu abzats ichida yangi qator boshlaydi",
+    "Yangi sahifa boshlaydi",
+    "Yangi bo'lim boshlaydi",
+    "Joriy abzatsni oldingisi bilan birlashtiradi"
    ],
-   "e": "Radio to'lqinlar orqali."
+   "e": "Shift + Enter qator uzilishini qo'yadi, abzats formatlash parametrlari saqlanib qoladi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "Videokonferensiya uchun qaysi platforma ishlatiladi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Wordda bir nechta qabul qiluvchiga ismlari bilan shaxsiy taklifnomalar tayyorlash uchun qaysi vosita qo'llaniladi?",
    "a": [
-    "Zoom",
-    "Excel",
-    "Paint",
-    "WinRAR"
+    "Pochta birlashtirish (Mail Merge)",
+    "Tahrirlarni kuzatish (Track Changes)",
+    "Shablon sifatida saqlash",
+    "Hujjatlarni taqqoslash"
    ],
-   "e": "Microsoft Teams, Google Meet ham."
+   "e": "Mail Merge shablon hujjatni ma'lumotlar ro'yxati (masalan, Excel) bilan birlashtiradi."
   },
   {
-   "b": "Axborot xavfsizligi",
-   "q": "Kompyuter virusi nima?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Bir necha hamkasb hujjatni tahrir qilganda, har bir o'zgarishni ko'rib, qabul yoki rad etish uchun Wordda nima yoqiladi?",
    "a": [
-    "Zararli dastur",
-    "Kompyuterning foydali qismi",
-    "Matn muharriri turi",
-    "Operatsion tizimning yangilanishi"
+    "Tahrirlarni kuzatish (Track Changes)",
+    "Pochta birlashtirish",
+    "Hujjatni faqat o'qish uchun ochish",
+    "Avtomatik saqlash"
    ],
-   "e": "Antivirus bilan himoya qilinadi."
+   "e": "Track Changes barcha kiritilgan o'zgarishlarni muallif bilan belgilab boradi."
   },
   {
-   "b": "Axborot xavfsizligi",
-   "q": "Antivirus dasturiga misol qaysi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Matndagi abzatsning birinchi qatori boshqa qatorlardan o'ngroqdan boshlanishi qanday ataladi?",
    "a": [
-    "Kaspersky",
-    "Microsoft Word",
-    "Google Chrome",
-    "Telegram"
+    "Birinchi qator chekinishi",
+    "Osma chekinish",
+    "Qatorlararo interval",
+    "Abzatsdan keyingi interval"
    ],
-   "e": "ESET, Avast ham."
+   "e": "Birinchi qator chekinishi abzats boshini ko'rsatish uchun ishlatiladi; osma chekinishda esa aksincha."
   },
   {
-   "b": "Axborot xavfsizligi",
-   "q": "Fishing (phishing) nima?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Wordda hujjatni PDF formatida saqlashning asosiy afzalligi nima?",
    "a": [
-    "Ma'lumotlarni aldov bilan o'g'irlash",
-    "Baliq ovlash dasturi",
-    "Fayllarni arxivlash",
-    "Kompyuterni tozalash"
+    "Hujjat turli qurilmalarda formati buzilmasdan bir xil ko'rinadi",
+    "Hujjat hajmi har doim .docx ga qaraganda ikki baravar kichik bo'ladi",
+    "PDF faylni Wordda tahrirlash .docx ga qaraganda osonroq bo'ladi",
+    "PDF formatida makroslar saqlanib, avtomatik ishga tushadi"
    ],
-   "e": "Soxta saytlar va xatlar."
+   "e": "PDF sahifa ko'rinishini qurilma va dasturdan qat'i nazar saqlaydi."
   },
   {
-   "b": "Axborot xavfsizligi",
-   "q": "Kuchli parolning belgisi qaysi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Makroslarni o'z ichiga olgan Excel ishchi kitobi qaysi kengaytma bilan saqlanadi?",
    "a": [
-    "Turli belgilar aralashmasi",
-    "Faqat tug'ilgan sana",
-    "\"123456\"",
-    "Faqat ism"
+    ".xlsm",
+    ".xlsx",
+    ".xltx",
+    ".csv"
    ],
-   "e": "Kamida 8–12 belgi."
+   "e": ".xlsx makroslarni saqlamaydi, makrosli kitob uchun .xlsm ishlatiladi."
   },
   {
-   "b": "Axborot xavfsizligi",
-   "q": "Ikki bosqichli autentifikatsiya nima beradi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "CSV formatidagi fayl haqida qaysi fikr to'g'ri?",
    "a": [
-    "Qo'shimcha himoya",
-    "Parolni butunlay bekor qiladi",
-    "Internetni tezlashtiradi",
-    "Faylni siqadi"
+    "Ma'lumotlar ajratuvchi belgilar bilan oddiy matn ko'rinishida saqlanadi",
+    "Formulalar, formatlash va diagrammalar to'liq saqlanadi",
+    "Bir faylda bir nechta varaq saqlash mumkin",
+    "Faqat Excel dasturida ochiladigan ikkilik format"
    ],
-   "e": "SMS kod yoki ilova."
+   "e": "CSV — qiymatlar vergul (yoki nuqtali vergul) bilan ajratilgan matnli fayl, formatlash saqlanmaydi."
   },
   {
-   "b": "Axborot xavfsizligi",
-   "q": "Ma'lumotlarning zaxira nusxasi (backup) nima uchun kerak?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Excelda =COUNTIF(B2:B31;\"<>0\") formulasi nimani hisoblaydi?",
    "a": [
-    "Ma'lumot yo'qolsa tiklash uchun",
-    "Kompyuterni tezlashtirish uchun",
-    "Viruslarni ko'paytirish uchun",
-    "Internet trafikini kamaytirish uchun"
+    "0 dan farqli qiymatli kataklar sonini",
+    "Nolga teng qiymatlar miqdorini",
+    "Diapazondagi musbat sonlar yig'indisini",
+    "Bo'sh qolgan kataklar sonini"
    ],
-   "e": "Muntazam bajarilishi kerak."
+   "e": "\"<>\" — \"teng emas\" operatori; COUNTIF shartga mos kataklarni sanaydi."
   },
   {
-   "b": "Axborot xavfsizligi",
-   "q": "Shaxsga doir ma'lumotlarni himoya qilish O'zbekistonda qaysi qonun bilan tartibga solinadi?",
+   "b": "Matn va jadval muharrirlari",
+   "q": "Elektron jadvalda formulalar ko'rsatilgan katakdagi qiymat o'zgartirilganda, unga bog'liq formulalar bilan nima sodir bo'ladi (avtomatik hisoblash rejimida)?",
    "a": [
-    "\"Shaxsga doir ma'lumotlar to'g'risida\"gi",
-    "\"Yo'l harakati to'g'risida\"gi Qonun",
-    "Oila kodeksi",
-    "Soliq kodeksi"
+    "Ularning natijalari avtomatik qayta hisoblanadi",
+    "Ular o'chirilib, qiymat bilan almashtiriladi",
+    "Ular faqat fayl qayta ochilganda yangilanadi",
+    "Ular xato belgisi bilan belgilanadi"
    ],
-   "e": "2019-yilda qabul qilingan."
-  },
-  {
-   "b": "Axborot xavfsizligi",
-   "q": "Ijtimoiy muhandislik hujumi nimaga asoslanadi?",
-   "a": [
-    "Insonni aldashga",
-    "Faqat kompyuter apparatini buzishga",
-    "Faqat elektr tarmog'ini uzishga",
-    "Faqat parolni taxmin qilishga"
-   ],
-   "e": "Fishing, soxta qo'ng'iroqlar."
-  },
-  {
-   "b": "Axborot xavfsizligi",
-   "q": "Shifrlash nima?",
-   "a": [
-    "Ma'lumotni yopiq holatga keltirish",
-    "Ma'lumotni o'chirish",
-    "Ma'lumotni chop etish",
-    "Ma'lumotni siqish faqat"
-   ],
-   "e": "Konfidensiallikni ta'minlaydi."
-  },
-  {
-   "b": "Axborot xavfsizligi",
-   "q": "Elektron raqamli imzo (ERI) nima uchun ishlatiladi?",
-   "a": [
-    "Muallifni tasdiqlash uchun",
-    "Hujjatni rangli chop etish uchun",
-    "Faylni arxivlash uchun",
-    "Internetni tezlashtirish uchun"
-   ],
-   "e": "Yuridik kuchga ega."
+   "e": "Elektron jadvallarning asosiy afzalligi — bog'liq formulalarni avtomatik qayta hisoblash."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Ma'lumotlar bazasi nima?",
-   "a": [
-    "Tartiblangan ma'lumotlar",
-    "Tasodifiy matnlar yig'indisi",
-    "Faqat rasmlar papkasi",
-    "Faqat audio fayllar"
-   ],
-   "e": "MBBT orqali boshqariladi."
-  },
-  {
-   "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "MBBTga misol qaysi?",
-   "a": [
-    "Microsoft Access",
-    "Microsoft Paint",
-    "WinRAR",
-    "Google Chrome"
-   ],
-   "e": "MySQL, PostgreSQL ham."
-  },
-  {
-   "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Relyatsion ma'lumotlar bazasida ma'lumotlar qanday saqlanadi?",
-   "a": [
-    "Jadvallarda",
-    "Faqat rasmlarda",
-    "Faqat audio fayllarda",
-    "Faqat matnli xatlarda"
-   ],
-   "e": "Satrlar va ustunlar."
-  },
-  {
-   "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Jadvaldagi har bir yozuvni noyob aniqlovchi maydon nima deyiladi?",
+   "q": "Relyatsion ma'lumotlar bazasida jadvalning har bir yozuvini yagona tarzda aniqlaydigan maydon nima deb ataladi?",
    "a": [
     "Birlamchi kalit",
     "Tashqi kalit",
-    "Indeks faqat",
-    "Formula"
+    "Indeks maydoni",
+    "Hisoblanuvchi maydon"
    ],
-   "e": "Primary key."
+   "e": "Birlamchi kalit (primary key) takrorlanmaydi va bo'sh bo'lmaydi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "SQL tilida ma'lumot tanlash buyrug'i qaysi?",
+   "q": "\"Talabalar\" jadvalidagi \"guruh_id\" maydoni \"Guruhlar\" jadvalining birlamchi kalitiga havola qiladi. \"guruh_id\" qanday kalit hisoblanadi?",
    "a": [
-    "SELECT",
-    "DELETE",
-    "DROP",
-    "INSERT"
+    "Tashqi kalit",
+    "Birlamchi kalit",
+    "Muqobil kalit",
+    "Tarkibiy kalit"
    ],
-   "e": "SELECT * FROM jadval."
+   "e": "Tashqi kalit (foreign key) boshqa jadvalning birlamchi kalitiga havola qilib, jadvallarni bog'laydi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Katta ma'lumotlar (Big Data) nima?",
+   "q": "Bitta o'qituvchi ko'p fanlardan dars beradi va bitta fanni ko'p o'qituvchi o'qitadi. Bu bog'lanishni relyatsion bazada to'g'ri amalga oshirish uchun nima kerak?",
    "a": [
-    "Juda katta hajmdagi ma'lumotlar",
-    "Kichik matnli fayllar",
-    "Faqat bitta jadval",
-    "Faqat qog'oz hujjatlar"
+    "Ikkala jadval kalitlarini saqlovchi oraliq (bog'lovchi) jadval",
+    "O'qituvchilar jadvaliga fanlar ro'yxatini vergul bilan yozish",
+    "Fanlar jadvaliga o'qituvchi maydonini qo'shish",
+    "Ikkala jadvalni bitta umumiy jadvalga birlashtirish"
    ],
-   "e": "Hajm, tezlik, xilma-xillik."
+   "e": "\"Ko'pga-ko'p\" bog'lanish ikki \"birga-ko'p\" bog'lanishga bo'linib, oraliq jadval orqali amalga oshiriladi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Sun'iy intellekt nima?",
+   "q": "Jadvalning birinchi normal shakli (1NF) qaysi talabni qo'yadi?",
    "a": [
-    "Aqliy faoliyatni taqlid qiluvchi tizim",
-    "Faqat kalkulyator",
-    "Faqat matn muharriri",
-    "Faqat printer drayveri"
+    "Har bir katakda faqat bitta, bo'linmas (atomar) qiymat bo'lishi",
+    "Har bir jadvalda tashqi kalit bo'lishi",
+    "Kalit bo'lmagan maydonlar bir-biriga bog'liq bo'lmasligi",
+    "Jadvalda kamida uchta maydon bo'lishi"
    ],
-   "e": "Mashinali o'qitish."
+   "e": "1NF qiymatlar atomar bo'lishini va takrorlanuvchi guruhlar bo'lmasligini talab qiladi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Raqamlashtirish (digitalizatsiya) nima?",
+   "q": "Normallashtirishning asosiy maqsadi nima?",
    "a": [
-    "Raqamli texnologiyalarga o'tish",
-    "Hujjatlarni faqat qog'ozda saqlash",
-    "Kompyuterlardan voz kechish",
-    "Internetni o'chirish"
+    "Ma'lumotlar takrorlanishini va o'zgartirishdagi anomaliyalarni kamaytirish",
+    "So'rovlar natijasini alifbo tartibida chiqarish",
+    "Bazadagi jadvallar sonini imkon qadar kamaytirish",
+    "Ma'lumotlarni shifrlab, ruxsatsiz kirishdan himoyalash"
    ],
-   "e": "Raqamli O'zbekiston — 2030 strategiyasi."
+   "e": "Normallashtirish ortiqchalikni bartaraf etib, yangilash, qo'shish va o'chirish anomaliyalarining oldini oladi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "\"Elektron hukumat\" tizimining maqsadi nima?",
+   "q": "SQL so'rovi: SELECT ism FROM talabalar WHERE ball > 80 ORDER BY ism; — bu so'rov nima qaytaradi?",
    "a": [
-    "Elektron davlat xizmatlari",
-    "Davlat idoralarini yopish",
-    "Qog'oz hujjatlarni ko'paytirish",
-    "Internetni cheklash"
+    "Balli 80 dan yuqori talabalarning ismlarini alifbo tartibida",
+    "Barcha talabalarning ismlarini ball bo'yicha kamayish tartibida",
+    "Balli 80 dan yuqori talabalar sonini",
+    "Balli 80 va undan yuqori talabalarning barcha ma'lumotlarini"
    ],
-   "e": "my.gov.uz portali."
+   "e": "WHERE shart bo'yicha filtrlaydi, ORDER BY standart holatda o'sish (alifbo) tartibida saralaydi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "O'zbekistonda davlat xizmatlarining yagona interaktiv portali qaysi?",
+   "q": "SQLda jadvaldagi yozuvlar (qatorlar) sonini qaysi agregat funksiya qaytaradi?",
    "a": [
-    "my.gov.uz",
-    "google.com",
-    "wikipedia.org",
-    "youtube.com"
+    "COUNT(*)",
+    "SUM(*)",
+    "LEN()",
+    "TOTAL()"
    ],
-   "e": "Yagona interaktiv davlat xizmatlari portali."
+   "e": "COUNT(*) agregat funksiyasi jadvaldagi qatorlar sonini qaytaradi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "QR-kod nima?",
+   "q": "SQLda WHERE va HAVING bandlarining farqi nimada?",
    "a": [
-    "Ikki o'lchovli kod",
-    "Kompyuter virusi",
-    "Operatsion tizim",
-    "Internet brauzeri"
+    "WHERE guruhlashdan oldin qatorlarni, HAVING esa guruhlashdan keyin guruhlarni filtrlaydi",
+    "WHERE faqat sonli maydonlar, HAVING faqat matnli maydonlar uchun ishlatiladi",
+    "HAVING faqat birlamchi kalit bo'yicha, WHERE esa istalgan maydon bo'yicha filtrlaydi",
+    "Ular sinonim, faqat turli MBBTlarda turlicha nomlanadi"
    ],
-   "e": "Smartfon kamerasi bilan o'qiladi."
+   "e": "Agregat funksiyalar (COUNT, AVG) bo'yicha shartlar GROUP BY dan keyin HAVING orqali qo'yiladi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Narsalar interneti (IoT) nima?",
+   "q": "SELECT guruh, AVG(ball) FROM talabalar GROUP BY guruh; so'rovi nima qaytaradi?",
    "a": [
-    "Ulangan qurilmalar tarmog'i",
-    "Faqat kompyuterlar tarmog'i",
-    "Faqat telefon aloqasi",
-    "Faqat televideniye"
+    "Har bir guruh uchun talabalarning o'rtacha balini",
+    "Barcha talabalarning umumiy o'rtacha balini",
+    "Har bir talabaning guruhi va balini",
+    "Eng yuqori o'rtacha balli guruhni"
    ],
-   "e": "Datchiklar, aqlli qurilmalar."
+   "e": "GROUP BY yozuvlarni guruhlaydi va AVG har bir guruh uchun alohida hisoblanadi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Mobil ilova nima?",
+   "q": "SQLda jadvaldagi mavjud yozuv qiymatini o'zgartirish uchun qaysi buyruq ishlatiladi?",
    "a": [
-    "Smartfon uchun dastur",
-    "Kompyuter klaviaturasi",
-    "Printer kartriji",
-    "Monitor kabeli"
+    "UPDATE",
+    "ALTER",
+    "INSERT",
+    "MODIFY"
    ],
-   "e": "Android, iOS."
+   "e": "UPDATE yozuvlarni o'zgartiradi, ALTER esa jadval tuzilmasini o'zgartiradi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Taqdimot dasturiga misol qaysi?",
+   "q": "SQL buyruqlaridan qaysi biri jadval TUZILMASINI (ustunlarini) o'zgartiradi?",
    "a": [
-    "PowerPoint",
-    "Excel",
-    "Access",
-    "Notepad"
+    "ALTER TABLE",
+    "UPDATE",
+    "INSERT INTO",
+    "SELECT INTO"
    ],
-   "e": "Google Slides ham."
+   "e": "ALTER TABLE ustun qo'shish, o'chirish yoki turini o'zgartirish uchun ishlatiladi."
   },
   {
    "b": "Ma'lumotlar bazasi va raqamlashtirish",
-   "q": "Grafik muharrirga misol qaysi?",
+   "q": "\"DELETE FROM talabalar;\" buyrug'i WHERE shartisiz bajarilsa nima bo'ladi?",
    "a": [
-    "Adobe Photoshop",
-    "Microsoft Excel",
-    "Microsoft Access",
-    "Skype"
+    "Jadvaldagi barcha yozuvlar o'chadi, jadval tuzilmasi saqlanadi",
+    "Jadval tuzilmasi bilan birga butunlay o'chiriladi",
+    "Faqat birinchi yozuv o'chiriladi",
+    "Buyruq sintaktik xato sifatida rad etiladi"
    ],
-   "e": "Rastr grafika."
+   "e": "DELETE shartsiz barcha qatorlarni o'chiradi; jadvalni butunlay o'chirish DROP TABLE bilan bajariladi."
   },
   {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Axborotning xossalariga nima kiradi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Ikki jadvalning faqat bir-biriga mos keladigan yozuvlarini birlashtirib chiqaradigan JOIN turi qaysi?",
    "a": [
-    "Ishonchlilik, to'liqlik",
-    "Og'irlik, rang va hajm",
-    "Harorat va bosim",
-    "Uzunlik va kenglik"
+    "INNER JOIN",
+    "LEFT JOIN",
+    "FULL OUTER JOIN",
+    "CROSS JOIN"
    ],
-   "e": "Foydalilik, tushunarlilik ham."
+   "e": "INNER JOIN faqat bog'lanish shartiga mos juftliklarni qaytaradi."
   },
   {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Ma'lumot va axborot farqi nima?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "\"Talabalar\" (5 ta yozuv) va \"Fanlar\" (4 ta yozuv) jadvallari shartsiz CROSS JOIN qilinsa, natijada nechta qator hosil bo'ladi?",
    "a": [
-    "Axborot — ma'no berilgan ma'lumot",
-    "Ma'lumot har doim axborotdan muhimroq",
-    "Ular mutlaqo bir xil",
-    "Axborot faqat raqamlar"
-   ],
-   "e": "Ma'lumot — xom faktlar."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Kompyuter avlodlari element bazasiga ko'ra qanday rivojlangan?",
-   "a": [
-    "Lampa → tranzistor → IS → mikroprotsessor",
-    "Mikroprotsessor → lampa → tranzistor",
-    "Faqat lampali kompyuterlar mavjud",
-    "Tranzistor → lampa → integral sxema"
-   ],
-   "e": "To'rt avlod."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Protsessor takt chastotasi qanday birlikda o'lchanadi?",
-   "a": [
-    "GGs",
-    "GB",
-    "Vt",
-    "dpi"
-   ],
-   "e": "Gigagers."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Monitorning ekran ruxsati nimani bildiradi?",
-   "a": [
-    "Piksellar sonini",
-    "Monitor og'irligini",
-    "Elektr sarfini",
-    "Ovoz balandligini"
-   ],
-   "e": "Masalan, 1920×1080."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Printerning sifat ko'rsatkichi qaysi?",
-   "a": [
-    "dpi (dyuymdagi nuqtalar)",
-    "GGs",
-    "Mbit/s",
-    "Vt"
-   ],
-   "e": "Ruxsat."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "USB nima?",
-   "a": [
-    "Universal port",
-    "Operatsion tizim turi",
-    "Dasturlash tili",
-    "Antivirus dasturi"
-   ],
-   "e": "Universal Serial Bus."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Fleshka qanday xotira turiga kiradi?",
-   "a": [
-    "Flesh-xotira (doimiy)",
-    "Operativ xotira",
-    "Protsessor keshi",
-    "Videoxotira"
-   ],
-   "e": "Elektrsiz ham saqlaydi."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "SSD ning HDD ga nisbatan afzalligi nima?",
-   "a": [
-    "Tezroq va zarbaga chidamli",
-    "Har doim arzonroq va katta hajmli",
-    "Magnit disklar asosida ishlaydi",
-    "Elektrsiz ishlaydi"
-   ],
-   "e": "Harakatlanuvchi qismlari yo'q."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Drayver nima?",
-   "a": [
-    "Qurilma dasturi",
-    "Kompyuter korpusidagi vint",
-    "Matn muharriri",
-    "Antivirus bazasi"
-   ],
-   "e": "Printer, videokarta drayverlari."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Litsenziyali dasturiy ta'minot nima?",
-   "a": [
-    "Qonuniy dastur",
-    "Ruxsatsiz nusxalangan dastur",
-    "Virusli dastur",
-    "Faqat bepul o'yin"
-   ],
-   "e": "Mualliflik huquqi."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Ochiq kodli dasturga misol qaysi?",
-   "a": [
-    "Linux",
-    "Microsoft Windows",
-    "Adobe Photoshop",
-    "Microsoft Office"
-   ],
-   "e": "LibreOffice, Firefox ham."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Fayl nima?",
-   "a": [
-    "Nomlangan ma'lumotlar",
-    "Kompyuter korpusi",
-    "Klaviatura tugmasi",
-    "Monitor ekrani"
-   ],
-   "e": "Nom va kengaytma."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Papka (katalog) nima uchun ishlatiladi?",
-   "a": [
-    "Fayllarni guruhlash uchun",
-    "Fayllarni o'chirish uchun",
-    "Internetga ulanish uchun",
-    "Ovoz yozish uchun"
-   ],
-   "e": "Ierarxik tuzilma."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "\"Savat\" (Korzina) nima?",
-   "a": [
-    "O'chirilganlar joyi",
-    "Internet do'kon",
-    "Antivirus dasturi",
-    "Printer navbati"
-   ],
-   "e": "Tiklash mumkin."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Algoritm nima?",
-   "a": [
-    "Aniq qadamlar ketma-ketligi",
-    "Kompyuter qurilmasi",
-    "Fayl turi",
-    "Tarmoq turi"
-   ],
-   "e": "Chiziqli, tarmoqlanuvchi, takrorlanuvchi."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Dasturlash tiliga misol qaysi?",
-   "a": [
-    "Python",
-    "Excel",
-    "Windows",
-    "Chrome"
-   ],
-   "e": "Java, C++ ham."
-  },
-  {
-   "b": "Axborot va kompyuter asoslari",
-   "q": "Blok-sxemada romb shakli nimani bildiradi?",
-   "a": [
-    "Shart (tarmoqlanish)",
-    "Boshlanish",
-    "Kiritish",
-    "Hisoblash"
-   ],
-   "e": "Ha/yo'q chiqishlari."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Word da matnni qalin (bold) qilish kombinatsiyasi qaysi?",
-   "a": [
-    "Ctrl + B",
-    "Ctrl + I",
-    "Ctrl + U",
-    "Ctrl + P"
-   ],
-   "e": "I — kursiv, U — tagiga chizish."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Hujjatni chop etish kombinatsiyasi qaysi?",
-   "a": [
-    "Ctrl + P",
-    "Ctrl + S",
-    "Ctrl + C",
-    "Ctrl + A"
-   ],
-   "e": "Print."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "\"Ctrl + A\" nima qiladi?",
-   "a": [
-    "Hammasini belgilaydi",
-    "Faylni saqlaydi",
-    "Matnni o'chiradi",
-    "Yangi oyna ochadi"
-   ],
-   "e": "Select All."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Word da sahifa raqamlarini qo'yish qaysi menyuda?",
-   "a": [
-    "Qo'shish (Insert)",
-    "Fayl (File) — Chiqish",
-    "Ko'rinish (View) — Masshtab",
-    "Pochta (Mailings)"
-   ],
-   "e": "Kolontitullar ham."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Word da jadval qo'shish mumkinmi?",
-   "a": [
-    "Ha",
-    "Yo'q, faqat Excel da",
-    "Faqat rasm sifatida",
-    "Faqat PDF da"
-   ],
-   "e": "Insert → Table."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Excelda =MAX(B1:B5) nima qaytaradi?",
-   "a": [
-    "Eng katta qiymatni",
-    "Eng kichik qiymatni",
-    "Yig'indini",
-    "O'rtachani"
-   ],
-   "e": "MIN — eng kichik."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Excelda =COUNT(A1:A10) nima hisoblaydi?",
-   "a": [
-    "Sonli kataklar sonini",
-    "Kataklar yig'indisini",
-    "Eng katta qiymatni",
-    "Matnli kataklarni"
-   ],
-   "e": "COUNTA — bo'sh bo'lmaganlarni."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "A1 = 5, A2 = 3 bo'lsa, =A1*A2 natijasi qancha?",
-   "a": [
-    "15",
-    "8",
-    "53",
-    "2"
-   ],
-   "e": "Ko'paytirish."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "A1 = 10, B1 = 4 bo'lsa, =A1/B1 natijasi qancha?",
-   "a": [
-    "2,5",
-    "40",
-    "6",
-    "14"
-   ],
-   "e": "Bo'lish."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Excelda foiz formatini qo'llaganda 0,25 qanday ko'rinadi?",
-   "a": [
-    "25%",
-    "0,25%",
-    "2,5%",
-    "250%"
-   ],
-   "e": "×100."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Excelda ma'lumotni katakda yangi satrga o'tkazish uchun nima bosiladi?",
-   "a": [
-    "Alt + Enter",
-    "Ctrl + Z",
-    "Shift + Tab",
-    "F5"
-   ],
-   "e": "Katak ichida."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Excel ishchi kitobi nima?",
-   "a": [
-    "Varaqlardan iborat fayl",
-    "Faqat bitta katak",
-    "Diagramma turi",
-    "Formula turi"
-   ],
-   "e": "Workbook."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Formulani boshqa kataklarga nusxalashda nisbiy manzil qanday o'zgaradi?",
-   "a": [
-    "Mos ravishda o'zgaradi",
-    "Hech qachon o'zgarmaydi",
-    "Har doim A1 ga aylanadi",
-    "O'chib ketadi"
-   ],
-   "e": "A1 → A2."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Taqdimot slaydida animatsiya nima uchun ishlatiladi?",
-   "a": [
-    "Paydo bo'lish effektlari uchun",
-    "Faylni saqlash uchun",
-    "Matnni tarjima qilish uchun",
-    "Virusni o'chirish uchun"
-   ],
-   "e": "Me'yorida qo'llash kerak."
-  },
-  {
-   "b": "Matn va jadval muharrirlari",
-   "q": "Yaxshi taqdimot slaydi qanday bo'lishi kerak?",
-   "a": [
-    "Qisqa matn va aniq tuzilma",
-    "Juda ko'p mayda matn va ko'p rang",
-    "Faqat matn, rasm va diagrammalarsiz",
-    "Har slaydda turli shrift va fon"
-   ],
-   "e": "Auditoriyaga yo'naltirilgan."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Domen nomidagi \".uz\" nimani bildiradi?",
-   "a": [
-    "O'zbekiston milliy domeni",
-    "Tijorat tashkilotini",
-    "Ta'lim muassasasini faqat",
-    "Davlat organini faqat"
-   ],
-   "e": "Country code TLD."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Internet tezligi qanday birlikda o'lchanadi?",
-   "a": [
-    "Mbit/s",
-    "GGs",
-    "dpi",
-    "Vt"
-   ],
-   "e": "Megabit sekundiga."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Router nima vazifani bajaradi?",
-   "a": [
-    "Ma'lumot yo'naltiradi",
-    "Matn yozadi",
-    "Rasm chop etadi",
-    "Ovoz yozadi"
-   ],
-   "e": "Uy tarmog'ini internetga ulaydi."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Elektron pochta xatiga fayl biriktirish qanday nomlanadi?",
-   "a": [
-    "Ilova (attachment)",
-    "Spam",
-    "Imzo",
-    "Mavzu"
-   ],
-   "e": "Hajmi cheklangan."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Spam nima?",
-   "a": [
-    "Keraksiz ommaviy xabarlar",
-    "Muhim rasmiy xat",
-    "Fayl turi",
-    "Antivirus"
-   ],
-   "e": "Ehtiyot bo'lish kerak."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Ijtimoiy tarmoqda shaxsiy ma'lumotlarni joylashda nima muhim?",
-   "a": [
-    "Maxfiylik sozlamalari",
-    "Barcha ma'lumotlarni ochiq e'lon qilish",
-    "Parolni postda yozish",
-    "Bank karta raqamini ulashish"
-   ],
-   "e": "Raqamli gigiyena."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Kiberxavfsizlik nima?",
-   "a": [
-    "Raqamli tahdidlardan himoya",
-    "Kompyuterni changdan tozalash",
-    "Internetni tezlashtirish",
-    "Dasturlarni bepul yuklab olish"
-   ],
-   "e": "Texnik va tashkiliy choralar."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Ochiq Wi-Fi tarmoqlarida nima tavsiya etilmaydi?",
-   "a": [
-    "Bank operatsiyalarini bajarish",
-    "Yangiliklarni o'qish",
-    "Ob-havoni ko'rish",
-    "Xaritadan foydalanish"
-   ],
-   "e": "Trafik ushlanishi mumkin."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Dasturiy ta'minotni yangilab turish nima uchun muhim?",
-   "a": [
-    "Zaifliklar tuzatiladi",
-    "Kompyuter albatta sekinlashadi",
-    "Litsenziya bekor qilinadi",
-    "Fayllar o'chib ketadi"
-   ],
-   "e": "Avtomatik yangilanishlar."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Elektron tijorat nima?",
-   "a": [
-    "Internet orqali savdo",
-    "Faqat bozorda naqd savdo",
-    "Faqat barter",
-    "Faqat ulgurji ombor"
-   ],
-   "e": "Onlayn do'konlar, to'lov tizimlari."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Onlayn to'lov tizimiga misol qaysi (O'zbekiston)?",
-   "a": [
-    "Click, Payme",
-    "Paint, Notepad",
-    "Excel, Word",
-    "WinRAR, 7-Zip"
-   ],
-   "e": "Mobil to'lovlar."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Masofaviy ta'lim platformasiga misol qaysi?",
-   "a": [
-    "Moodle",
-    "WinRAR",
-    "Paint",
-    "Calculator"
-   ],
-   "e": "Google Classroom ham."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Geoaxborot tizimi (GIS) nima?",
-   "a": [
-    "Fazoviy ma'lumotlar tizimi",
-    "Grafik muharrir",
-    "Matn muharriri",
-    "Antivirus"
-   ],
-   "e": "Xaritalar bilan ishlash."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Blokcheyn texnologiyasining asosiy xususiyati nima?",
-   "a": [
-    "O'zgarmas taqsimlangan yozuvlar",
-    "Ma'lumotlarni bitta markazda saqlash",
-    "Ma'lumotlarni o'chirish oson",
-    "Faqat matn saqlash"
-   ],
-   "e": "Kriptovalyutalar asosi."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Chatbot nima?",
-   "a": [
-    "Avtomatik muloqot dasturi",
-    "Printer turi",
-    "Fayl formati",
-    "Kompyuter korpusi"
-   ],
-   "e": "Masalan, Telegram botlari."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "Raqamli savodxonlik nima?",
-   "a": [
-    "Xavfsiz va to'g'ri foydalanish qobiliyati",
-    "Faqat kompyuter yig'ish",
-    "Faqat dasturlash",
-    "Faqat matn terish tezligi"
-   ],
-   "e": "Zamonaviy kompetensiya."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Dasturlash tili nima?",
-   "a": [
-    "Kompyuterga buyruqlar berish uchun rasmiy til",
-    "Kompyuter qismlarini bir-biriga ulash uchun mo'ljallangan kabel standarti",
-    "Operatsion tizimning grafik interfeysi",
-    "Faqat matn terish dasturi"
-   ],
-   "e": "Dasturlash tili sintaksis va semantikaga ega."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Yuqori darajali dasturlash tillariga qaysi biri kiradi?",
-   "a": [
-    "C++",
-    "Mashina kodi",
-    "Assembler",
-    "Ikkilik kod"
-   ],
-   "e": "Python, Java, C# ham yuqori darajali tillar."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Kompilyatsiya qilinadigan tilga qaysi biri misol?",
-   "a": [
-    "C++",
-    "JavaScript (brauzerda)",
-    "Bash skript",
-    "HTML"
-   ],
-   "e": "C++ dasturi kompilyator orqali mashina kodiga o'giriladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Dastur yaratish bosqichlarining to'g'ri ketma-ketligi qaysi?",
-   "a": [
-    "Masala qo'yish, algoritm, kodlash, sinash, joriy etish",
-    "Kodlash, joriy etish, masala qo'yish, algoritm tuzish va oxirida sinash",
-    "Sinash, joriy etish, kodlash",
-    "Algoritm, sinash, masala qo'yish"
-   ],
-   "e": "Har bir bosqich oldingisiga tayanadi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "IDE nima?",
-   "a": [
-    "Integratsiyalashgan dasturlash muhiti",
-    "Internet tarmog'ini boshqarish dasturi",
-    "Ma'lumotlar bazasi turi",
-    "Operatsion tizim yadrosi"
-   ],
-   "e": "Masalan, Visual Studio, Code::Blocks, CLion."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ dasturining bajarilishi qaysi funksiyadan boshlanadi?",
-   "a": [
-    "main()",
-    "start()",
-    "begin()",
-    "run()"
-   ],
-   "e": "int main() — dastur kirish nuqtasi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ da ekranga chiqarish uchun qaysi obyekt ishlatiladi?",
-   "a": [
-    "cout",
-    "cin",
-    "printf faqat",
-    "scanf"
-   ],
-   "e": "cout << \"Salom\";"
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ da klaviaturadan o'qish uchun qaysi obyekt ishlatiladi?",
-   "a": [
-    "cin",
-    "cout",
-    "cerr",
-    "clog"
-   ],
-   "e": "cin >> x;"
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ da cout va cin qaysi sarlavha faylida e'lon qilingan?",
-   "a": [
-    "<iostream>",
-    "<cmath>",
-    "<string>",
-    "<vector>"
-   ],
-   "e": "#include <iostream>."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ da bir qatorli izoh qanday yoziladi?",
-   "a": [
-    "//",
-    "#",
-    "--",
-    "<!-- -->"
-   ],
-   "e": "Ko'p qatorli izoh /* ... */."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"using namespace std;\" yozuvi nima uchun kerak?",
-   "a": [
-    "std nomlar fazosidagi nomlarni prefikssiz ishlatish uchun",
-    "Dasturni tezroq ishlashga majburlash va xotirani tejash uchun",
-    "Kutubxonani internetdan yuklash uchun",
-    "Dasturni shifrlash uchun"
-   ],
-   "e": "Aks holda std::cout kabi yoziladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ da har bir operator (ifoda) oxiriga qanday belgi qo'yiladi?",
-   "a": [
-    ";",
-    ":",
-    ".",
-    ","
-   ],
-   "e": "Nuqtali vergul operatorni tugatadi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Identifikator (o'zgaruvchi nomi) uchun qaysi nom to'g'ri?",
-   "a": [
-    "summa_1",
-    "1summa",
-    "summa-1",
-    "int"
-   ],
-   "e": "Raqam bilan boshlanmaydi, kalit so'z bo'lmaydi, chiziqcha ishlatilmaydi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ katta va kichik harflarni farqlaydimi?",
-   "a": [
-    "Ha",
-    "Yo'q, Sum va sum bir xil o'zgaruvchi hisoblanadi",
-    "Faqat funksiya nomlarida farqlamaydi",
-    "Faqat izohlarda farqlaydi"
-   ],
-   "e": "Sum va sum — turli identifikatorlar."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ da shart operatori qaysi kalit so'z bilan boshlanadi?",
-   "a": [
-    "if",
-    "for",
-    "while",
-    "switch faqat"
-   ],
-   "e": "if (shart) { ... } else { ... }"
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"if (x > 0) cout << 1; else cout << 2;\" da x = 0 bo'lsa ekranga nima chiqadi?",
-   "a": [
-    "2",
-    "1",
-    "0",
-    "Hech narsa"
-   ],
-   "e": "0 > 0 yolg'on, else bajariladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "switch operatorida har bir case oxirida odatda qaysi operator yoziladi?",
-   "a": [
-    "break",
-    "continue",
-    "return har doim",
-    "goto"
-   ],
-   "e": "break bo'lmasa, keyingi case lar ham bajariladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "switch operatorida hech bir case mos kelmasa qaysi blok bajariladi?",
-   "a": [
-    "default",
-    "else",
-    "otherwise",
-    "finally"
-   ],
-   "e": "default ixtiyoriy."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"for (int i = 0; i < 5; i++)\" sikli necha marta bajariladi?",
-   "a": [
-    "5",
-    "4",
-    "6",
-    "Cheksiz"
-   ],
-   "e": "i = 0, 1, 2, 3, 4."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"for (int i = 1; i <= 10; i += 2)\" siklida i qaysi qiymatlarni oladi?",
-   "a": [
-    "1, 3, 5, 7, 9",
-    "1, 2, 3, ..., 10",
-    "2, 4, 6, 8, 10",
-    "1, 3, 5, 7, 9, 11"
-   ],
-   "e": "Qadam 2, shart i ≤ 10."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "while va do-while sikllarining asosiy farqi nima?",
-   "a": [
-    "do-while tanasi kamida bir marta bajariladi",
-    "while tanasi har doim kamida bir marta bajariladi",
-    "do-while da shart umuman tekshirilmaydi",
-    "Ular o'rtasida farq yo'q"
-   ],
-   "e": "do-while da shart sikl oxirida tekshiriladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"int s = 0; for (int i = 1; i <= 4; i++) s += i;\" dan keyin s nechaga teng?",
-   "a": [
-    "10",
-    "4",
-    "6",
-    "15"
-   ],
-   "e": "1 + 2 + 3 + 4."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"int p = 1; for (int i = 1; i <= 4; i++) p *= i;\" dan keyin p nechaga teng?",
-   "a": [
-    "24",
-    "10",
-    "4",
-    "16"
-   ],
-   "e": "4! = 24."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "break operatori siklda nima qiladi?",
-   "a": [
-    "Sikldan butunlay chiqadi",
-    "Joriy iteratsiyani tashlab, keyingisiga o'tadi",
-    "Dasturni to'liq to'xtatadi",
-    "Siklni boshidan boshlaydi"
-   ],
-   "e": "continue — keyingi iteratsiyaga o'tadi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "continue operatori siklda nima qiladi?",
-   "a": [
-    "Joriy iteratsiyaning qolgan qismini tashlab, keyingisiga o'tadi",
-    "Sikldan butunlay chiqib ketadi",
-    "Dasturni to'xtatadi",
-    "Siklni qayta boshlaydi"
-   ],
-   "e": "Sikl shartiga qaytiladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Cheksiz siklga qaysi biri misol bo'ladi?",
-   "a": [
-    "while (true) { }",
-    "for (int i = 0; i < 3; i++) { }",
-    "while (false) { }",
-    "do { } while (0);"
-   ],
-   "e": "Shart doimo rost."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Ichma-ich sikl \"for i 0..2, for j 0..3\" (i<3, j<4) da ichki sikl tanasi jami necha marta bajariladi?",
-   "a": [
-    "12",
-    "7",
-    "3",
-    "4"
-   ],
-   "e": "3 · 4 = 12."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"int k = 0; while (k < 3) k++;\" dan keyin k nechaga teng?",
-   "a": [
-    "3",
-    "2",
-    "4",
-    "0"
-   ],
-   "e": "k = 3 da shart yolg'on bo'ladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Algoritmning qaysi xossasi har bir qadam bir xil tushunilishini talab qiladi?",
-   "a": [
-    "Aniqlik",
-    "Ommaviylik, ya'ni bir turdagi masalalar sinfiga qo'llanilishi",
-    "Cheklilik",
-    "Natijaviylik"
-   ],
-   "e": "Aniqlik (determinallik) — har bir buyruq bir ma'noli."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Interpretator kompilyatordan nimasi bilan farq qiladi?",
-   "a": [
-    "Dasturni qatorma-qator bajaradi",
-    "Dasturni to'liq mashina kodiga o'girib, bajariladigan fayl yaratadi",
-    "Faqat xatolarni ko'rsatadi",
-    "Faqat izohlarni o'qiydi"
-   ],
-   "e": "Python odatda interpretatsiya qilinadi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Bajariladigan fayl (Windows) odatda qanday kengaytmaga ega?",
-   "a": [
-    ".exe",
-    ".cpp",
-    ".h",
-    ".txt"
-   ],
-   "e": ".cpp — manba kod, .h — sarlavha fayli."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "C++ dasturining manba kodi fayli odatda qanday kengaytmaga ega?",
-   "a": [
-    ".cpp",
-    ".exe",
-    ".obj",
-    ".dll"
-   ],
-   "e": ".obj — obyekt fayl, .dll — dinamik kutubxona."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Preprotsessor direktivalari qaysi belgi bilan boshlanadi?",
-   "a": [
-    "#",
-    "@",
-    "$",
-    "//"
-   ],
-   "e": "#include, #define."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Kompilyatsiya jarayonida \"linker\" (bog'lovchi) qanday vazifani bajaradi?",
-   "a": [
-    "Obyekt fayllar va kutubxonalarni bitta bajariladigan faylga birlashtiradi",
-    "Manba kodni tahrirlaydi va izohlarni o'chiradi",
-    "Dasturni internetga yuklaydi",
-    "Dastur xatolarini avtomatik tuzatadi"
-   ],
-   "e": "Bog'lash kompilyatsiyadan keyingi bosqich."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Versiyalarni boshqarish tizimiga misol qaysi?",
-   "a": [
-    "Git",
-    "Excel",
-    "Paint",
-    "Notepad"
-   ],
-   "e": "Git kod o'zgarishlarini kuzatadi va jamoaviy ishlashni ta'minlaydi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"for (int i = 10; i > 0; i -= 3)\" siklida i qaysi qiymatlarni oladi?",
-   "a": [
-    "10, 7, 4, 1",
-    "10, 7, 4, 1, −2",
-    "10, 7, 4",
-    "9, 6, 3"
-   ],
-   "e": "i = −2 da shart yolg'on."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Diapazonli for sikli (range-based for) qanday yoziladi?",
-   "a": [
-    "for (int x : v)",
-    "for (x in v)",
-    "foreach (x of v)",
-    "for x = v"
-   ],
-   "e": "C++11 dan boshlab mavjud."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Quyidagi kod nechta yulduzcha chiqaradi: \"for (int i = 0; i < 3; i++) for (int j = 0; j <= i; j++) cout << '*';\"",
-   "a": [
-    "6",
+    "20",
     "9",
-    "3",
-    "4"
-   ],
-   "e": "1 + 2 + 3 = 6."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "goto operatoridan foydalanish nima uchun tavsiya etilmaydi?",
-   "a": [
-    "Dastur tuzilishini chalkashtirib, o'qishni qiyinlashtiradi",
-    "U faqat Python tilida ishlaydi va C++ da mavjud emas",
-    "U dasturni tezlashtiradi",
-    "U kompilyatsiya xatosi beradi"
-   ],
-   "e": "Tuzilmaviy dasturlash goto dan qochishni tavsiya etadi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Chiziqli qidiruvning eng yomon holatdagi murakkabligi qanday?",
-   "a": [
-    "O(n)",
-    "O(1)",
-    "O(log n)",
-    "O(n²)"
-   ],
-   "e": "Barcha elementlar ko'rib chiqiladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Ikkilik qidiruvning murakkabligi qanday?",
-   "a": [
-    "O(log n)",
-    "O(n)",
-    "O(n²)",
-    "O(1)"
-   ],
-   "e": "Har qadamda oraliq ikki marta qisqaradi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Ikkilik qidiruv qanday shart bajarilganda qo'llaniladi?",
-   "a": [
-    "Massiv saralangan bo'lsa",
-    "Massiv bo'sh bo'lsa",
-    "Massivda takrorlanuvchi elementlar bo'lmasa",
-    "Massiv elementlari musbat bo'lsa"
-   ],
-   "e": "Saralanmagan massivda natija noto'g'ri bo'ladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Pufakchali (bubble) saralashning o'rtacha murakkabligi qanday?",
-   "a": [
-    "O(n²)",
-    "O(n log n)",
-    "O(n)",
-    "O(log n)"
-   ],
-   "e": "Qo'shni elementlar taqqoslanib, almashtiriladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Tez saralash (quicksort) qanday g'oyaga asoslangan?",
-   "a": [
-    "Tayanch element atrofida bo'lish va rekursiya",
-    "Qo'shni elementlarni ketma-ket solishtirib almashtirish",
-    "Har safar eng kichik elementni boshiga qo'yish",
-    "Elementlarni tasodifiy aralashtirish"
-   ],
-   "e": "O'rtacha murakkabligi O(n log n)."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Massivdagi eng katta elementni topish algoritmi qanday ishlaydi?",
-   "a": [
-    "Birinchi elementni maksimum deb olib, qolganlar bilan solishtiradi",
-    "Massivni teskari tartiblab, oxirgi elementni oladi",
-    "Har bir elementni barcha boshqa elementlar bilan juftlab solishtirib, jadval tuzadi",
-    "Faqat birinchi va oxirgi elementlarni solishtiradi"
-   ],
-   "e": "Bir marta o'tish yetarli — O(n)."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Ikki sonning EKUBini topishning samarali algoritmi qaysi?",
-   "a": [
-    "Evklid algoritmi",
-    "Pufakchali saralash",
-    "Ikkilik qidiruv",
-    "Dijkstra algoritmi"
-   ],
-   "e": "ekub(a, b) = ekub(b, a % b)."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Sonning tub ekanligini tekshirishda bo'luvchilarni qaysi songacha tekshirish yetarli?",
-   "a": [
-    "√n gacha",
-    "n gacha",
-    "n/2 gacha har doim",
-    "10 gacha"
-   ],
-   "e": "Agar n = a·b bo'lsa, a yoki b √n dan oshmaydi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Massivni teskari tartibga keltirish uchun qaysi STL funksiyasi ishlatiladi?",
-   "a": [
-    "reverse()",
-    "sort()",
-    "swap() faqat",
-    "rotate()"
-   ],
-   "e": "reverse(v.begin(), v.end());"
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Fibonachchi sonlarini rekursiv hisoblashning asosiy kamchiligi nima?",
-   "a": [
-    "Bir xil qiymatlar ko'p marta qayta hisoblanadi",
-    "Natija har doim noto'g'ri chiqadi",
-    "Rekursiv funksiya faqat juft indeksli Fibonachchi sonlarini hisoblay oladi",
-    "Faqat juft sonlarni hisoblaydi"
-   ],
-   "e": "Dinamik dasturlash yoki sikl bilan samaraliroq."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Dasturiy ta'minot hayotiy siklining birinchi bosqichi qaysi?",
-   "a": [
-    "Talablarni tahlil qilish",
-    "Dasturni foydalanuvchilarga tarqatish va qo'llab-quvvatlash",
-    "Kodlash",
-    "Testlash"
-   ],
-   "e": "Keyin loyihalash, kodlash, testlash, joriy etish, kuzatib borish."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"Sharshara\" (Waterfall) modelining xususiyati nima?",
-   "a": [
-    "Bosqichlar qat'iy ketma-ket bajariladi",
-    "Bosqichlar qisqa iteratsiyalarda qayta-qayta takrorlanadi",
-    "Rejalashtirish umuman bo'lmaydi",
-    "Faqat testlash bosqichi bor"
-   ],
-   "e": "Agile esa iterativ yondashuv."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Agile (moslashuvchan) metodologiyasining asosiy g'oyasi nima?",
-   "a": [
-    "Qisqa iteratsiyalarda ishlash va o'zgarishlarga tez moslashish",
-    "Barcha talablarni loyiha boshida qat'iy belgilab, o'zgartirmaslik",
-    "Faqat hujjatlarni ko'p yozish",
-    "Mijoz bilan muloqot qilmaslik"
-   ],
-   "e": "Scrum — Agile ning mashhur freymvorki."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Kod sharhlash (code review) nima uchun o'tkaziladi?",
-   "a": [
-    "Xatolarni erta aniqlash va sifatni oshirish",
-    "Dasturchilarning ish vaqtini nazorat qilish va ularni jazolash",
-    "Kodni o'chirish",
-    "Kod hajmini oshirish"
-   ],
-   "e": "Boshqa dasturchi kodni ko'rib chiqadi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Git da o'zgarishlarni saqlash (qayd etish) buyrug'i qaysi?",
-   "a": [
-    "git commit",
-    "git push faqat",
-    "git clone",
-    "git init"
-   ],
-   "e": "git push — masofaviy repozitoriyga yuborish."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Kodni qayta ishlash (refaktoring) nima?",
-   "a": [
-    "Xatti-harakatni o'zgartirmasdan kod tuzilishini yaxshilash",
-    "Dasturga yangi funksiyalar qo'shish va interfeysni o'zgartirish",
-    "Dasturni boshqa tilga tarjima qilish",
-    "Dasturni o'chirib, qaytadan yozish"
-   ],
-   "e": "Refaktoring o'qiluvchanlik va qo'llab-quvvatlashni osonlashtiradi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Dasturlash paradigmalariga qaysi biri kiradi?",
-   "a": [
-    "Protsedurali",
-    "Faqat grafik interfeysli, sichqoncha bilan chiziladigan dasturlash",
-    "Faqat ikkilik kodda yozish",
-    "Faqat matn muharriri"
-   ],
-   "e": "Protsedurali, obyektga yo'naltirilgan, funksional paradigmalar."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Tuzilmaviy dasturlashning asosiy konstruksiyalari qaysilar?",
-   "a": [
-    "Ketma-ketlik, tarmoqlanish, takrorlanish",
-    "Faqat goto va nishonlar",
-    "Faqat funksiyalar va sinflar",
-    "Kompilyatsiya, bog'lash va bajariladigan faylni ishga tushirish"
-   ],
-   "e": "Har qanday algoritmni shu uchta tuzilma bilan ifodalash mumkin."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Kutubxona (library) nima?",
-   "a": [
-    "Tayyor funksiya va sinflar to'plami",
-    "Dasturning faqat birinchi qatori",
-    "Kompyuterdagi barcha fayllar ro'yxati",
-    "Operatsion tizim nomi"
-   ],
-   "e": "Masalan, C++ standart kutubxonasi (STL)."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "API nima?",
-   "a": [
-    "Dasturlar o'zaro muloqot qiladigan interfeys",
-    "Kompyuterning apparat qismi",
-    "Faqat matn fayli formati",
-    "Dasturni ekranda chiroyli ko'rsatish uchun grafik shablon"
-   ],
-   "e": "Application Programming Interface."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Psevdokod va blok-sxemaning umumiy maqsadi nima?",
-   "a": [
-    "Algoritmni dasturlash tilidan mustaqil tasvirlash",
-    "Dasturni to'g'ridan-to'g'ri mashina kodiga o'girish",
-    "Dasturni shifrlash",
-    "Ma'lumotlar bazasini yaratish"
-   ],
-   "e": "Ikkalasi ham kodlashdan oldingi rejalashtirish vositasi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"int n = 5, s = 0; while (n > 0) { s += n; n -= 2; }\" dan keyin s nechaga teng?",
-   "a": [
-    "9",
-    "15",
     "5",
-    "8"
-   ],
-   "e": "5 + 3 + 1 = 9."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"do { x++; } while (x < 0);\" da x = 10 bo'lsa, sikl tanasi necha marta bajariladi?",
-   "a": [
-    "1",
-    "0",
-    "10",
-    "Cheksiz"
-   ],
-   "e": "do-while tanasi kamida bir marta bajariladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Ichma-ich if operatorlarida else qaysi if ga tegishli bo'ladi?",
-   "a": [
-    "Eng yaqin oldingi juftsiz if ga",
-    "Har doim birinchi (tashqi) if ga",
-    "Har doim oxirgi qatordagi if ga",
-    "Hech qaysisiga"
-   ],
-   "e": "Chalkashlikni oldini olish uchun figurali qavslar ishlatiladi."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "switch operatorida case qiymati sifatida nima ishlatilishi mumkin?",
-   "a": [
-    "Butun songa keltiriladigan konstanta",
-    "Istalgan satr (string) qiymati",
-    "Haqiqiy son (double) qiymati",
-    "Har qanday o'zgaruvchi nomi yoki funksiya chaqiruvi natijasi"
-   ],
-   "e": "int, char, enum turidagi konstantalar."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Tanlash orqali saralash (selection sort) qanday ishlaydi?",
-   "a": [
-    "Har qadamda eng kichik elementni topib, joyiga qo'yadi",
-    "Qo'shni elementlarni solishtirib, almashtirib chiqadi",
-    "Massivni ikkiga bo'lib, rekursiv birlashtiradi",
-    "Elementlarni tasodifiy aralashtirib, tartiblangan holat chiqquncha takrorlaydi"
-   ],
-   "e": "Murakkabligi O(n²)."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Birlashtirib saralash (merge sort) murakkabligi qanday?",
-   "a": [
-    "O(n log n)",
-    "O(n²)",
-    "O(n)",
-    "O(log n)"
-   ],
-   "e": "\"Bo'l va hukmronlik qil\" usuli."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"Bo'l va hukmronlik qil\" usuli nimani anglatadi?",
-   "a": [
-    "Masalani kichik qismlarga bo'lib, alohida yechish",
-    "Masalani faqat jadval ko'rinishida yechish",
-    "Masalani tasodifiy yechish",
-    "Masalani bitta katta siklda, qismlarga ajratmasdan yechish"
-   ],
-   "e": "Merge sort, quicksort, ikkilik qidiruv."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Sonning raqamlari yig'indisini topish uchun qaysi amallar ishlatiladi?",
-   "a": [
-    "% 10 va / 10",
-    "* 10 va + 10",
-    "% 2 va / 2",
-    "++ va --"
-   ],
-   "e": "n % 10 — oxirgi raqam, n / 10 — uni olib tashlash."
-  },
-  {
-   "b": "Algoritmlash va dasturlash",
-   "q": "1234 sonining raqamlari yig'indisi nechaga teng?",
-   "a": [
-    "10",
-    "1234",
-    "24",
     "4"
    ],
-   "e": "1 + 2 + 3 + 4."
+   "e": "Dekart ko'paytmasida har bir talaba har bir fan bilan juftlanadi: 5 · 4 = 20."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Mashina kodi nima?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "SQLda \"ism LIKE 'A%'\" sharti qaysi yozuvlarni tanlaydi?",
    "a": [
-    "Protsessor bevosita bajaradigan ikkilik buyruqlar",
-    "Yuqori darajali tilda yozilgan va izohlar bilan to'ldirilgan dastur matni",
-    "Faqat matnli fayl",
-    "Dastur interfeysi"
+    "Ismi \"A\" harfi bilan boshlanadigan yozuvlarni",
+    "Ismi aynan \"A%\" ga teng yozuvlarni",
+    "Ismida \"A\" harfi uchramaydigan yozuvlarni",
+    "Ismi \"A\" harfi bilan tugaydigan yozuvlarni"
    ],
-   "e": "Assembler mashina kodining mnemonik yozuvi."
+   "e": "% ixtiyoriy uzunlikdagi belgilar ketma-ketligini bildiradi."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Dasturning manba kodi nima?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Ma'lumotlar bazasida indeks yaratishning asosiy foydasi nima?",
    "a": [
-    "Dasturchi yozgan dastur matni",
-    "Kompilyatsiyadan keyingi ikkilik fayl",
-    "Dasturning ikona rasmi",
-    "Kompyuter xotirasi manzili"
+    "Qidiruv va saralash so'rovlarini tezlashtiradi",
+    "Ma'lumotlar hajmini siqib, diskni tejaydi",
+    "Takrorlanuvchi yozuvlarni avtomatik o'chiradi",
+    "Jadvallar orasida bog'lanish o'rnatadi"
    ],
-   "e": "Manba kod kompilyator tomonidan qayta ishlanadi."
+   "e": "Indeks qo'shimcha tuzilma bo'lib, qidiruvni tezlashtiradi, ammo yozish amallarini biroz sekinlashtiradi."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Kross-platformali dastur nima?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Tranzaksiyaning ACID xossalaridagi \"atomarlik\" nimani anglatadi?",
    "a": [
-    "Bir nechta operatsion tizimda ishlaydigan dastur",
-    "Faqat bitta kompyuterda ishlaydigan, ko'chirib bo'lmaydigan dastur",
-    "Faqat mobil telefonda ishlaydigan dastur",
-    "Faqat serverda ishlaydigan dastur"
+    "Tranzaksiya amallari yo hammasi bajariladi, yo birortasi ham bajarilmaydi",
+    "Tranzaksiya natijasi tizim nosozligidan keyin ham saqlanib qoladi",
+    "Parallel tranzaksiyalar bir-biriga ta'sir qilmaydi",
+    "Tranzaksiya bazani bir to'g'ri holatdan boshqasiga o'tkazadi"
    ],
-   "e": "Masalan, Windows, Linux va macOS da."
+   "e": "Atomarlik — bo'linmaslik: qisman bajarilgan tranzaksiya bekor qilinadi (rollback)."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "1 dan n gacha sonlar yig'indisini hisoblash uchun qaysi tuzilma qulay?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Bank o'tkazmasida pul bir hisobdan yechilib, ikkinchisiga tushishidan oldin tizim o'chib qoldi. ACID ning qaysi xossasi pulning \"yo'qolib qolmasligini\" kafolatlaydi?",
    "a": [
-    "for sikli",
-    "switch operatori",
-    "goto operatori",
-    "Faqat if operatori"
+    "Atomarlik",
+    "Izolyatsiya",
+    "Uzoq muddatlilik",
+    "Indekslash"
    ],
-   "e": "for (int i = 1; i <= n; i++) s += i;"
+   "e": "Atomarlik tufayli tugallanmagan tranzaksiya to'liq bekor qilinadi va hisoblar avvalgi holatiga qaytadi."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Foydalanuvchi to'g'ri qiymat kiritguncha so'rash uchun qaysi sikl qulay?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Quyidagilardan qaysi biri relyatsion ma'lumotlar bazasini boshqarish tizimi (MBBT) hisoblanadi?",
    "a": [
-    "do-while",
-    "for har doim",
-    "switch",
-    "Rekursiv lambda"
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "Apache Kafka"
    ],
-   "e": "Avval so'raladi, keyin tekshiriladi."
+   "e": "PostgreSQL relyatsion MBBT; MongoDB hujjatga yo'naltirilgan, Redis kalit-qiymat ombori, Kafka xabar brokeri."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"for (int i = 0; i < 10; i++) { if (i == 3) break; cout << i; }\" nima chiqaradi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "NoSQL ma'lumotlar bazalarining relyatsion bazalarga nisbatan odatiy afzalligi nimada?",
    "a": [
-    "012",
-    "0123",
-    "0123456789",
-    "3"
+    "Moslashuvchan sxema va ko'p serverga gorizontal masshtablash",
+    "Murakkab JOIN so'rovlarini SQL ga qaraganda doimo tezroq bajarishi",
+    "ACID tranzaksiyalarini har doim qat'iyroq ta'minlashi",
+    "Faqat bitta kompyuterda ishlashga moslashganligi"
    ],
-   "e": "i = 3 da sikl tugaydi."
+   "e": "NoSQL tizimlar moslashuvchan sxema va ko'plab serverlarga taqsimlashga yo'naltirilgan."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"for (int i = 0; i < 5; i++) { if (i % 2) continue; cout << i; }\" nima chiqaradi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Raqamlashtirishda \"katta ma'lumotlar\" (Big Data) tushunchasini tavsiflovchi asosiy belgilar qaysilar?",
    "a": [
-    "024",
-    "135",
-    "01234",
-    "0"
+    "Hajm, tezlik va xilma-xillik",
+    "Aniqlik, ixchamlik va arzonlik",
+    "Shifrlanganlik, tartiblanganlik va siqilganlik",
+    "Ochiqlik, bepullik va ommaviylik"
    ],
-   "e": "Toq i larda continue bajariladi."
+   "e": "Big Data an'anaviy \"3V\" modeli: Volume, Velocity, Variety."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Ikki o'zgaruvchi qiymatini almashtirish uchun qaysi STL funksiyasi bor?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "\"Buyumlar interneti\" (IoT) deganda nima tushuniladi?",
    "a": [
-    "swap()",
-    "change()",
-    "exchange_all()",
-    "flip()"
+    "Sensorli qurilmalarning tarmoq orqali o'zaro ma'lumot almashib ishlashi",
+    "Internet-do'konlarda tovarlarni onlayn sotish tizimi",
+    "Faqat smartfonlar orasidagi Bluetooth aloqasi",
+    "Ombordagi tovarlarni qog'oz hujjatlar orqali hisobga olish"
    ],
-   "e": "swap(a, b);"
+   "e": "IoT — datchik va qurilmalar internet orqali ma'lumot yig'ib, avtomatik boshqarilishi."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "n elementli massivni pufakchali saralashda tashqi sikl necha marta bajariladi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Elektron raqamli imzo (ERI) hujjatga nima kafolat beradi?",
    "a": [
-    "n − 1",
-    "n²",
-    "1",
-    "log n"
+    "Hujjat muallifini tasdiqlaydi va imzodan keyin o'zgartirilmaganini ko'rsatadi",
+    "Hujjat mazmunini begonalar o'qiy olmasligi uchun shifrlaydi",
+    "Hujjatni viruslardan avtomatik tozalaydi",
+    "Hujjat hajmini siqib, tez uzatilishini ta'minlaydi"
    ],
-   "e": "Har o'tishda eng katta element oxiriga suriladi."
+   "e": "ERI autentiklik va yaxlitlikni ta'minlaydi; maxfiylik uchun alohida shifrlash kerak."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Rekursiv faktorial funksiyasining bazaviy holati qaysi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Elektron raqamli imzo qanday kriptografik kalitlar yordamida yaratiladi va tekshiriladi?",
    "a": [
-    "n ≤ 1 bo'lsa 1 qaytarish",
-    "n = 100 bo'lsa to'xtash",
-    "n manfiy bo'lsa n qaytarish",
-    "Bazaviy holat kerak emas"
+    "Yopiq kalit bilan imzolanadi, ochiq kalit bilan tekshiriladi",
+    "Ochiq kalit bilan imzolanadi, yopiq kalit bilan tekshiriladi",
+    "Bitta umumiy maxfiy kalit bilan imzolanadi va tekshiriladi",
+    "Imzolash ham, tekshirish ham faqat parol orqali bajariladi"
    ],
-   "e": "0! = 1! = 1."
+   "e": "Asimmetrik kriptografiyada imzoni faqat yopiq kalit egasi yarata oladi, istalgan kishi ochiq kalit bilan tekshiradi."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Dinamik dasturlashning asosiy g'oyasi nima?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Elektron hujjatlar aylanishi tizimini joriy etishning muassasa uchun asosiy natijasi nima?",
    "a": [
-    "Kichik masalalar natijalarini saqlab, qayta ishlatish",
-    "Har bir kichik masalani har safar qaytadan hisoblash",
-    "Faqat tasodifiy qiymatlar bilan ishlash",
-    "Dasturni dinamik xotirasiz yozish"
+    "Hujjatlarni tayyorlash, kelishish va nazorat qilish tezlashib, shaffoflik ortadi",
+    "Hujjatlarni ro'yxatga olish talabi butunlay bekor qilinadi",
+    "Hujjatlarni arxivlash zaruriyati yo'qoladi",
+    "Hujjatlarga imzo qo'yish talab etilmaydi"
    ],
-   "e": "Memoizatsiya — natijalarni keshlash."
+   "e": "Elektron hujjat aylanishi qog'oz jarayonlarini avtomatlashtirib, ijro nazoratini soddalashtiradi."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "Ochko'z (greedy) algoritm qanday ishlaydi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Sun'iy intellektning \"mashinali o'qitish\" yo'nalishida dastur qanday ishlaydi?",
    "a": [
-    "Har qadamda eng yaxshi ko'ringan tanlovni qiladi",
-    "Barcha mumkin bo'lgan variantlarni to'liq ko'rib chiqadi",
-    "Tasodifiy tanlov qiladi",
-    "Hech qanday tanlov qilmaydi"
+    "Ko'plab misollar asosida qonuniyatlarni o'zi aniqlab, model hosil qiladi",
+    "Barcha holatlar uchun dasturchi yozgan qat'iy qoidalarni bajaradi",
+    "Internetdan tayyor javoblarni nusxalab beradi",
+    "Faqat foydalanuvchi kiritgan buyruqlarni so'zma-so'z takrorlaydi"
    ],
-   "e": "Har doim ham optimal yechim bermaydi."
+   "e": "Mashinali o'qitishda model o'quv ma'lumotlaridan parametrlarini moslab, umumlashtirishni o'rganadi."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"int i = 0; while (i < 3) { cout << i; i++; }\" nima chiqaradi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Generativ sun'iy intellekt vositasidan dars materiali tayyorlashda foydalangan o'qituvchi uchun eng to'g'ri yondashuv qaysi?",
    "a": [
-    "012",
-    "123",
-    "0123",
-    "3"
+    "Natijadagi faktlarni ishonchli manbalar bilan tekshirib, so'ng foydalanish",
+    "Natijani tekshirmasdan to'g'ridan-to'g'ri talabalarga tarqatish",
+    "Faqat ingliz tilidagi javoblarni to'g'ri deb hisoblash",
+    "Bir xil so'rovni takrorlab, eng uzun javobni tanlash"
    ],
-   "e": "i = 3 da shart yolg'on."
+   "e": "Generativ modellar ishonarli, ammo noto'g'ri ma'lumot (\"gallyutsinatsiya\") yaratishi mumkin."
   },
   {
-   "b": "Algoritmlash va dasturlash",
-   "q": "\"for (int i = 5; i >= 1; i--) cout << i;\" nima chiqaradi?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Bulutli xizmatda hujjat ustida bir vaqtda bir nechta hamkasb ishlaganda eng muhim afzallik qaysi?",
    "a": [
-    "54321",
-    "12345",
-    "5432",
-    "4321"
+    "O'zgarishlar real vaqtda sinxronlanib, versiyalar tarixi saqlanadi",
+    "Hujjat internetsiz ham barcha qurilmalarda avtomatik yangilanadi",
+    "Hujjat hajmi cheklanmagan holda bepul saqlanadi",
+    "Hujjatni faqat bitta kishi tahrirlay oladi, qolganlar ko'radi"
    ],
-   "e": "Kamayuvchi sikl."
+   "e": "Birgalikda tahrirlash o'zgarishlarni darhol barcha ishtirokchilarga yetkazadi va oldingi versiyaga qaytish imkonini beradi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "\"Yulduz\" topologiyasining afzalligi nima?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Ma'lumotlar bazasida zaxira nusxa (backup) olishning \"3-2-1\" qoidasi nimani tavsiya qiladi?",
    "a": [
-    "Bitta kabel uzilsa, faqat bitta qurilma ajraladi",
-    "Markaziy qurilma talab qilinmaydi va kabel kam ketadi",
-    "Barcha qurilmalar bitta kabelga ulanadi",
-    "Juda arzon va oddiy, markaziy nuqta yo'q"
+    "3 ta nusxa, 2 xil tashuvchida, ulardan 1 tasi boshqa joyda",
+    "3 kunda 2 marta, 1 ta tashqi diskka nusxalash",
+    "3 ta server, 2 ta administrator, 1 ta parol",
+    "3 oyda bir marta 2 ta to'liq va 1 ta qisman nusxa olish"
    ],
-   "e": "Kamchiligi — markaziy qurilmaga bog'liqlik."
+   "e": "3-2-1 qoidasi ma'lumotlarni bir joydagi nosozlik yoki ofatdan himoyalaydi."
   },
   {
-   "b": "Tarmoqlar va internet",
-   "q": "\"Shina\" (bus) topologiyasining kamchiligi nima?",
+   "b": "Ma'lumotlar bazasi va raqamlashtirish",
+   "q": "Ma'lumotlar bazasida \"yaxlitlik cheklovi\" (masalan, tashqi kalit bo'yicha havola yaxlitligi) nimani ta'minlaydi?",
    "a": [
-    "Asosiy kabel uzilsa, butun tarmoq ishlamaydi",
-    "Har bir qurilma uchun markazdan alohida kabel tortish kerakligi",
-    "Markaziy kommutator juda qimmat",
-    "Kamchiligi yo'q"
+    "Bog'langan jadvalda mavjud bo'lmagan yozuvga havola qilib bo'lmasligini",
+    "Barcha maydonlarning bir xil turda bo'lishini",
+    "Jadvaldagi yozuvlarning avtomatik saralanishini",
+    "Ma'lumotlarning tarmoq orqali shifrlab uzatilishini"
    ],
-   "e": "Oxirlarida terminatorlar kerak."
-  },
-  {
-   "b": "Tarmoqlar va internet",
-   "q": "\"Halqa\" topologiyasida ma'lumot qanday uzatiladi?",
-   "a": [
-    "Bir qurilmadan keyingisiga ketma-ket",
-    "Barcha qurilmalarga bir vaqtda markazdan",
-    "Tasodifiy yo'nalishda",
-    "Faqat bitta qurilmaga"
-   ],
-   "e": "Token Ring tarmog'ida."
+   "e": "Havola yaxlitligi tashqi kalit qiymati asosiy jadvalda mavjud bo'lishini talab qiladi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "\"To'liq bog'langan\" (mesh) topologiyaning afzalligi nima?",
+   "q": "IPv4 manzili necha bitdan iborat?",
    "a": [
-    "Yuqori ishonchlilik",
-    "Eng kam kabel sarfi va arzonlik",
-    "Oddiy sozlanishi",
-    "Markaziy qurilmaga bog'liqlik"
+    "32 bit",
+    "64 bit",
+    "128 bit",
+    "48 bit"
    ],
-   "e": "Ko'plab zaxira yo'llar mavjud."
+   "e": "IPv4 manzili 4 oktetdan (4 · 8 = 32 bit) tashkil topadi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Lokal tarmoq (LAN) qanday hududni qamrab oladi?",
+   "q": "IPv6 manzilining uzunligi qancha?",
    "a": [
-    "Bino yoki kampus",
-    "Butun dunyo",
-    "Butun mamlakat",
-    "Bir nechta qit'a"
+    "128 bit",
+    "64 bit",
+    "32 bit",
+    "256 bit"
    ],
-   "e": "WAN — global, MAN — shahar tarmog'i."
+   "e": "IPv6 manzil maydoni 128 bitli bo'lib, IPv4 manzillari tanqisligini hal qiladi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Internet qanday tarmoq turiga kiradi?",
+   "q": "Qaysi yozuv to'g'ri IPv4 manzili hisoblanadi?",
    "a": [
-    "Global (WAN)",
-    "Lokal (LAN)",
-    "Shaxsiy (PAN)",
-    "Kampus faqat"
+    "192.168.10.254",
+    "192.168.10.256",
+    "192.168.10",
+    "192.168.1.10.5"
    ],
-   "e": "Tarmoqlar tarmog'i."
+   "e": "Har bir oktet 0–255 oralig'ida bo'ladi va manzil to'rtta oktetdan iborat."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Bluetooth qanday tarmoq turini tashkil qiladi?",
+   "q": "Tarmoq kartasining MAC manzili haqida qaysi fikr to'g'ri?",
    "a": [
-    "PAN",
-    "WAN",
-    "MAN",
-    "SAN"
+    "U 48 bitli bo'lib, qurilmani lokal tarmoq (kanal) darajasida aniqlaydi",
+    "U 32 bitli bo'lib, internetda marshrutlash uchun ishlatiladi",
+    "U har safar kompyuter yoqilganda DHCP server tomonidan beriladi",
+    "U domen nomini IP manzilga o'girish uchun xizmat qiladi"
    ],
-   "e": "Shaxsiy tarmoq, qisqa masofa."
+   "e": "MAC — kanal (2-) darajadagi 48 bitli jismoniy manzil."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Ierarxik tarmoq dizaynining sathlari qaysilar?",
+   "q": "192.168.5.0/24 tarmog'ida qurilmalarga nechta manzil berish mumkin?",
    "a": [
-    "Yadro, taqsimlash, kirish",
-    "Faqat bitta tekis sath",
-    "Kirish, chiqish, saqlash",
-    "Ichki, tashqi"
+    "254",
+    "256",
+    "255",
+    "24"
    ],
-   "e": "Core, Distribution, Access."
+   "e": "8 bit xost qismi 256 ta manzil beradi, tarmoq va keng tarqatish manzillari ayrilgach 254 qoladi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Gibrid topologiya nima?",
+   "q": "/26 niqobli (255.255.255.192) IPv4 tarmog'ida xostlar uchun nechta foydalanish mumkin bo'lgan manzil bor?",
    "a": [
-    "Bir nechta topologiyalarning birikmasi",
-    "Faqat yulduz topologiyasining kattalashtirilgan nusxasi",
-    "Faqat simsiz tarmoq",
-    "Kabelsiz tarmoq"
+    "62",
+    "64",
+    "30",
+    "126"
    ],
-   "e": "Masalan, yulduz-shina."
+   "e": "Xost qismi 6 bit: 2^6 − 2 = 62."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Daraxt (ierarxik yulduz) topologiyasi qanday tuzilgan?",
+   "q": "10.0.0.25/8 manzilining tarmoq qismi (tarmoq manzili) qaysi?",
    "a": [
-    "Bir necha yulduzlar ierarxik bog'langan",
-    "Barcha qurilmalar bitta halqada",
-    "Barcha qurilmalar bitta shina kabelida",
-    "Har bir qurilma boshqa barcha qurilmalar bilan bog'langan"
+    "10.0.0.0",
+    "10.0.0.25",
+    "10.255.255.255",
+    "255.0.0.0"
    ],
-   "e": "Korxona tarmoqlarida keng tarqalgan."
+   "e": "/8 da faqat birinchi oktet tarmoqqa tegishli, qolgan bitlar nolga tenglashtiriladi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Tarmoq sxemasini chizish uchun qaysi dastur ishlatiladi?",
+   "q": "Quyidagi manzillardan qaysi biri xususiy (private) IPv4 diapazoniga kiradi va internetda to'g'ridan-to'g'ri marshrutlanmaydi?",
    "a": [
-    "Cisco Packet Tracer",
-    "Microsoft Paint (oddiy rasm dasturi)",
-    "Kalkulyator",
-    "Audio pleyer"
+    "172.16.4.20",
+    "8.8.8.8",
+    "195.158.1.1",
+    "172.32.4.20"
    ],
-   "e": "Simulyatsiya va o'quv maqsadlarida ham."
+   "e": "Xususiy diapazonlar: 10.0.0.0/8, 172.16.0.0/12 (172.16–172.31) va 192.168.0.0/16."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Ma'lumotlar markazida keng tarqalgan \"spine-leaf\" topologiyasi nima beradi?",
+   "q": "Domen nomini (masalan, edu.uz) IP manzilga o'giradigan xizmat qaysi?",
    "a": [
-    "Barcha serverlar orasida bir xil kechikish",
-    "Faqat bitta markaziy kommutatorga bog'liqlik",
-    "Juda yuqori kechikish",
-    "Kabel sarfini nolga tushirish"
+    "DNS",
+    "DHCP",
+    "NAT",
+    "ARP"
    ],
-   "e": "Gorizontal masshtablashga qulay."
+   "e": "DNS (domen nomlari tizimi) nomlarni IP manzillarga moslaydi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Korxona tarmog'ida zaxira (redundancy) nima uchun kerak?",
+   "q": "Tarmoqqa ulangan kompyuterga IP manzil, niqob va shlyuzni avtomatik beradigan protokol qaysi?",
    "a": [
-    "Bitta element ishdan chiqsa ham tarmoq ishlashi uchun",
-    "Tarmoqni qimmatroq va murakkabroq qilish uchun faqat",
-    "Tezlikni kamaytirish uchun",
-    "Kabel sarfini kamaytirish uchun"
+    "DHCP",
+    "DNS",
+    "FTP",
+    "SNMP"
    ],
-   "e": "Ikki ulanish, ikki quvvat manbai."
+   "e": "DHCP tarmoq parametrlarini mijozlarga avtomatik taqsimlaydi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Tarmoqda bitta nosozlik nuqtasi (single point of failure) nima?",
+   "q": "Lokal tarmoqdagi ko'plab kompyuterlarning bitta umumiy tashqi IP manzil orqali internetga chiqishini ta'minlaydigan texnologiya qaysi?",
    "a": [
-    "Ishdan chiqsa butun tizim to'xtaydigan element",
-    "Tarmoqning eng tez qismi",
-    "Eng arzon qurilma",
-    "Zaxira kabel"
+    "NAT",
+    "DNS",
+    "VLAN",
+    "ARP"
    ],
-   "e": "Masalan, yagona markaziy kommutator."
+   "e": "NAT ichki xususiy manzillarni tashqi manzilga almashtirib beradi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Ofisda 20 ta kompyuterni ulash uchun eng mos topologiya qaysi?",
+   "q": "Ma'lum IP manzilga mos MAC manzilni lokal tarmoqda aniqlash uchun qaysi protokol ishlatiladi?",
    "a": [
-    "Yulduz (kommutator orqali)",
-    "Shina (bitta koaksial kabelga)",
-    "To'liq bog'langan (har bir kompyuter har biri bilan)",
-    "Halqa (token bilan)"
+    "ARP",
+    "DNS",
+    "DHCP",
+    "ICMP"
    ],
-   "e": "Oson kengaytiriladi va boshqariladi."
+   "e": "ARP IP manzil bo'yicha qurilmaning MAC manzilini so'rab aniqlaydi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Tarmoq topologiyasining fizik va mantiqiy turlari farqi nima?",
+   "q": "OSI modelida nechta daraja bor va eng yuqorisi qaysi?",
    "a": [
-    "Fizik — kabellar joylashuvi, mantiqiy — ma'lumot oqimi yo'li",
-    "Fizik — dasturlar, mantiqiy — kabellar",
-    "Ular bir xil",
-    "Mantiqiy topologiya mavjud emas"
+    "7 ta, amaliy daraja",
+    "7 ta, transport daraja",
+    "4 ta, amaliy daraja",
+    "5 ta, tarmoq daraja"
    ],
-   "e": "Masalan, fizik yulduz, mantiqiy shina (hub da)."
+   "e": "OSI modeli fizik darajadan amaliy darajagacha 7 darajadan iborat."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Tarmoqni loyihalashda birinchi qadam nima?",
+   "q": "OSI modelida IP protokoli va marshrutizatorlar qaysi darajada ishlaydi?",
    "a": [
-    "Talablarni tahlil qilish",
-    "Darhol qimmat uskunalarni sotib olish",
-    "Kabellarni tasodifiy tortish",
-    "Router rangini tanlash"
+    "Tarmoq (3-) darajasida",
+    "Kanal (2-) darajasida",
+    "Transport (4-) darajasida",
+    "Seans (5-) darajasida"
    ],
-   "e": "Foydalanuvchilar soni, xizmatlar, xavfsizlik."
+   "e": "Mantiqiy manzillash va marshrutlash tarmoq darajasining vazifasi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Tarmoq hujjatlashtirishiga nima kiradi?",
+   "q": "TCP va UDP protokollarining asosiy farqi nimada?",
    "a": [
-    "Sxemalar, IP-rejalar va qurilmalar ro'yxati",
-    "Faqat xodimlar telefon raqamlari",
-    "Faqat ofis mebellari ro'yxati",
-    "Hech narsa"
+    "TCP yetkazishni kafolatlaydi, UDP kafolatsiz, ammo tezroq",
+    "TCP faqat lokal tarmoqda, UDP esa faqat global internetda ishlaydi",
+    "UDP ma'lumotlarni shifrlaydi, TCP esa ochiq uzatadi",
+    "TCP tarmoq darajasida, UDP esa fizik darajada ishlaydi"
    ],
-   "e": "Nosozliklarni tez topish uchun."
+   "e": "TCP tasdiq va qayta uzatish mexanizmlariga ega; UDP onlayn video va ovoz kabi tezlik muhim joyda qo'llaniladi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Intranet nima?",
+   "q": "Onlayn video qo'ng'iroqlarda nima uchun ko'pincha UDP protokoli afzal ko'riladi?",
    "a": [
-    "Tashkilot ichidagi yopiq tarmoq",
-    "Butun dunyo bo'ylab ochiq global tarmoq",
-    "Faqat mobil tarmoq",
-    "Bluetooth tarmog'i"
+    "Kechikish kichik bo'lishi yo'qolgan paketlarni qayta yuborishdan muhimroq",
+    "UDP barcha paketlarning tartib bilan yetib kelishini kafolatlaydi",
+    "UDP ma'lumotlarni avtomatik shifrlaydi",
+    "UDP faqat yuqori tezlikli optik tolada ishlaydi"
    ],
-   "e": "Internet texnologiyalari asosida."
+   "e": "Real vaqt aloqasida kechikkan paketni qayta yuborishdan foyda yo'q, UDP esa qo'shimcha kechikish yaratmaydi."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "Ekstranet nima?",
+   "q": "HTTPS protokoli standart holatda qaysi portdan foydalanadi?",
    "a": [
-    "Hamkorlar uchun qisman ochilgan korporativ tarmoq",
-    "Faqat korxona ichidagi xodimlar uchun tarmoq",
-    "Butun internet",
-    "Uy Wi-Fi tarmog'i"
+    "443",
+    "80",
+    "21",
+    "8080"
    ],
-   "e": "Masalan, yetkazib beruvchilar portali."
+   "e": "HTTP — 80, HTTPS — 443 port."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "SAN (saqlash tarmog'i) nima uchun ishlatiladi?",
+   "q": "Protokol va uning standart porti juftliklaridan qaysi biri NOTO'G'RI?",
    "a": [
-    "Serverlarni ma'lumot saqlash tizimlariga ulash",
-    "Shahar bo'ylab internet tarqatish",
-    "Bluetooth qurilmalarni ulash",
-    "Telefon qo'ng'iroqlari"
+    "SMTP — 110",
+    "DNS — 53",
+    "HTTP — 80",
+    "SSH — 22"
    ],
-   "e": "Storage Area Network."
+   "e": "SMTP standart porti 25 (yoki 587); 110 — POP3 porti."
   },
   {
    "b": "Tarmoqlar va internet",
-   "q": "NAS qurilmasi nima?",
+   "q": "Elektron pochta xatini serverga yuborish va serverdan qabul qilish uchun qaysi protokollar ishlatiladi?",
    "a": [
-    "Tarmoqqa ulangan fayl saqlash qurilmasi",
-    "Tarmoq kabeli turi",
-    "Wi-Fi standarti",
-    "Router modeli"
+    "Yuborish — SMTP, qabul qilish — IMAP yoki POP3",
+    "Ikkala yo'nalish uchun ham faqat HTTP",
+    "Jo'natish IMAP, olish SMTP orqali",
+    "FTP orqali jo'natiladi, SNMP orqali olinadi"
    ],
-   "e": "Network Attached Storage."
+   "e": "SMTP xat jo'natish protokoli, IMAP/POP3 esa pochta qutisidan xatlarni olish uchun."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "IMAP protokolining POP3 dan asosiy afzalligi nimada?",
+   "a": [
+    "Xatlar serverda saqlanib, bir nechta qurilmada sinxron ko'rinadi",
+    "Xatlarni yuborish tezligi bir necha barobar yuqori",
+    "Xatlar faqat bitta kompyuterga yuklab olinib, serverdan o'chadi",
+    "U elektron pochtani avtomatik shifrlaydi"
+   ],
+   "e": "IMAP pochta qutisini serverda boshqaradi, shuning uchun telefon va kompyuterda bir xil holat ko'rinadi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "\"https://www.edu.uz/uz/news?id=5\" URL manzilida \"edu.uz\" nima hisoblanadi?",
+   "a": [
+    "Domen nomi",
+    "Protokol",
+    "Fayl yo'li",
+    "So'rov parametri"
+   ],
+   "e": "URL tarkibi: protokol (https), domen (www.edu.uz), yo'l (/uz/news) va parametrlar (?id=5)."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Tarmoq qurilmalaridan qaysi biri turli tarmoqlarni bog'lab, paketlarni IP manzil bo'yicha yo'naltiradi?",
+   "a": [
+    "Marshrutizator (router)",
+    "Kommutator (switch)",
+    "Kontsentrator (hub)",
+    "Takrorlagich (repeater)"
+   ],
+   "e": "Router tarmoq darajasida ishlaydi va paketlar uchun yo'l tanlaydi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Kommutator (switch) kontsentratordan (hub) nimasi bilan farq qiladi?",
+   "a": [
+    "Kadrni MAC manzil bo'yicha faqat kerakli portga yuboradi",
+    "Kadrni barcha portlarga bir vaqtda tarqatadi",
+    "Turli tarmoqlarni IP manzillar bo'yicha bog'laydi",
+    "Simsiz aloqa nuqtasi vazifasini bajaradi"
+   ],
+   "e": "Hub signalni hamma portlarga takrorlaydi, switch esa MAC jadvali asosida adresli uzatadi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "\"Yulduz\" topologiyasining asosiy kamchiligi nima?",
+   "a": [
+    "Markaziy qurilma ishdan chiqsa, butun tarmoq ishlamay qoladi",
+    "Bitta kabel uzilsa, barcha kompyuterlar aloqadan uziladi",
+    "Yangi kompyuter qo'shish uchun butun tarmoqni to'xtatish kerak",
+    "Ma'lumot faqat bir yo'nalishda aylanib uzatiladi"
+   ],
+   "e": "Yulduzda har bir tugun markaziy kommutatorga ulanadi — bu yagona nosozlik nuqtasi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "\"Umumiy shina\" topologiyasi uchun qaysi holat xarakterli?",
+   "a": [
+    "Magistral kabel bir joyda uzilsa, tarmoq butunlay ishdan chiqishi mumkin",
+    "Har bir kompyuter boshqa barcha kompyuterlar bilan alohida kabel orqali ulanadi",
+    "Ma'lumot halqa bo'ylab bir yo'nalishda uzatiladi",
+    "Barcha kompyuterlar markaziy kommutatorga ulanadi"
+   ],
+   "e": "Shina topologiyasida barcha tugunlar bitta umumiy kabelni bo'lishadi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "10 ta kompyuter to'liq bog'langan (mesh) topologiyada ulanishi uchun nechta kabel kerak?",
+   "a": [
+    "45",
+    "90",
+    "10",
+    "100"
+   ],
+   "e": "Juftliklar soni n(n − 1)/2 = 10 · 9 / 2 = 45."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Bir bino ichidagi kompyuterlarni birlashtiruvchi tarmoq qanday nomlanadi?",
+   "a": [
+    "LAN (lokal tarmoq)",
+    "WAN (global tarmoq)",
+    "MAN (shahar tarmog'i)",
+    "PAN (shaxsiy tarmoq)"
+   ],
+   "e": "LAN cheklangan hudud — xona, bino yoki kampus doirasidagi tarmoq."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Elektromagnit shovqinlarga eng chidamli va eng katta masofaga yuqori tezlikda uzatuvchi muhit qaysi?",
+   "a": [
+    "Optik tolali kabel",
+    "Ekranlanmagan o'ralgan juftlik (UTP)",
+    "Koaksial kabel",
+    "Wi-Fi radiokanali"
+   ],
+   "e": "Optik tola yorug'lik signalidan foydalanadi, elektromagnit shovqin unga ta'sir qilmaydi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "20 Mbit/s tezlikdagi kanal orqali 1,5 daqiqada qancha hajmdagi ma'lumot uzatiladi?",
+   "a": [
+    "225 Mbayt",
+    "1800 Mbayt",
+    "30 Mbayt",
+    "112,5 Mbayt"
+   ],
+   "e": "20 Mbit/s · 90 s = 1800 Mbit = 225 Mbayt."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Brauzerda sayt manzili yonidagi qulf belgisi nimani bildiradi?",
+   "a": [
+    "Brauzer va server orasidagi aloqa TLS orqali shifrlangan",
+    "Saytda zararli kod yo'qligi antivirus tomonidan tasdiqlangan",
+    "Sayt davlat organi tomonidan tekshirilgan",
+    "Saytga faqat parol bilan kirish mumkin"
+   ],
+   "e": "Qulf belgisi faqat ulanish shifrlanganini bildiradi, saytning ishonchliligini emas."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Veb-sahifa tuzilmasini belgilash uchun qaysi til ishlatiladi?",
+   "a": [
+    "HTML",
+    "CSS",
+    "SQL",
+    "HTTP"
+   ],
+   "e": "HTML sahifa tuzilmasini belgilaydi, CSS ko'rinishini, HTTP esa uzatish protokoli."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "HTML'da gipermurojaat (havola) yaratish uchun qaysi teg ishlatiladi?",
+   "a": [
+    "<a href=\"...\">",
+    "<link src=\"...\">",
+    "<href url=\"...\">",
+    "<img href=\"...\">"
+   ],
+   "e": "<a> tegi href atributi bilan boshqa sahifa yoki manbaga havola yaratadi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Veb-sahifadagi barcha sarlavhalarni ko'k rangga bo'yash uchun qaysi texnologiyadan foydalanish to'g'ri?",
+   "a": [
+    "CSS uslublar jadvali",
+    "HTML'dagi <title> tegi",
+    "JavaScript'dagi alert() funksiyasi",
+    "HTTP sarlavhalari"
+   ],
+   "e": "CSS sahifa elementlarining tashqi ko'rinishini boshqaradi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Brauzerdagi \"cookie\" fayllar asosan nima uchun ishlatiladi?",
+   "a": [
+    "Sayt foydalanuvchi seansi va sozlamalarini eslab qolishi uchun",
+    "Sahifa tasvirlarini yuqori sifatda ko'rsatish uchun",
+    "Brauzerni viruslardan himoya qilish uchun",
+    "Internet tezligini oshirish uchun"
+   ],
+   "e": "Cookie — sayt brauzerda saqlaydigan kichik ma'lumot (masalan, kirish holati, til tanlovi)."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Qidiruv tizimida aniq iborani qidirish uchun so'rov qanday yoziladi?",
+   "a": [
+    "Iborani qo'shtirnoq ichiga olib yoziladi",
+    "Ibora katta harflar bilan yoziladi",
+    "Har bir so'z orasiga vergul qo'yiladi",
+    "Iboradan oldin \"#\" belgisi qo'yiladi"
+   ],
+   "e": "Qo'shtirnoq ichidagi so'zlar aynan shu tartibda qidiriladi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "VPN texnologiyasining asosiy vazifasi nima?",
+   "a": [
+    "Ochiq tarmoq orqali shifrlangan xususiy aloqa kanali yaratish",
+    "Internet provayderining tezligini ikki baravar oshirish",
+    "Domen nomlarini IP manzillarga aylantirish",
+    "Kompyuterga IP manzilni avtomatik berish"
+   ],
+   "e": "VPN trafikni tunnel orqali shifrlab, masofaviy tarmoqqa xavfsiz ulanish imkonini beradi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "ping buyrug'i qaysi protokolga asoslanadi va nimani tekshiradi?",
+   "a": [
+    "ICMP; uzoqdagi xost bilan aloqa mavjudligi va javob vaqtini",
+    "DNS; domen nomi ro'yxatdan o'tganligini",
+    "DHCP; kompyuterga IP manzil berilganligini",
+    "FTP; serverdagi fayllar ro'yxatini"
+   ],
+   "e": "ping ICMP echo so'rovlarini yuborib, javob kelishi va kechikishni o'lchaydi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "tracert (traceroute) buyrug'i qanday ma'lumot beradi?",
+   "a": [
+    "Paket o'tadigan oraliq marshrutizatorlar ro'yxatini",
+    "Kompyuterdagi ochiq portlar va ularni band qilgan dasturlar ro'yxatini",
+    "Tarmoq kartasining MAC manzilini",
+    "Domenning ro'yxatdan o'tgan egasini"
+   ],
+   "e": "traceroute har bir oraliq tugunni va undagi kechikishni ko'rsatadi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "Wi-Fi tarmog'ini himoyalash uchun hozirgi kunda tavsiya etiladigan shifrlash standarti qaysi?",
+   "a": [
+    "WPA3 (yoki kamida WPA2)",
+    "WEP",
+    "Ochiq tarmoq va MAC filtrlash",
+    "WPS PIN kodi"
+   ],
+   "e": "WEP buzilgan va eskirgan; zamonaviy himoya WPA2/WPA3 orqali ta'minlanadi."
+  },
+  {
+   "b": "Tarmoqlar va internet",
+   "q": "FTP protokoli asosan qanday maqsadda ishlatiladi?",
+   "a": [
+    "Kompyuter va server o'rtasida fayllarni uzatish uchun",
+    "Veb-sahifalarni brauzerda ko'rsatish uchun",
+    "Elektron pochta xatlarini yuborish uchun",
+    "Tarmoq vaqtini sinxronlash uchun"
+   ],
+   "e": "FTP (File Transfer Protocol) fayl almashish protokoli."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Xavfsizlik bo'yicha \"hujum yuzasi\" (attack surface) nima?",
+   "q": "Axborot xavfsizligining asosiy uch tamoyili (CIA triadasi) qaysilar?",
    "a": [
-    "Hujumchi foydalanishi mumkin bo'lgan barcha kirish nuqtalari",
-    "Serverning jismoniy o'lchami, og'irligi va u egallagan maydon",
-    "Monitor ekranining yuzi",
-    "Tarmoq kabelining uzunligi"
+    "Maxfiylik, yaxlitlik, foydalanish imkoniyati",
+    "Shifrlash, arxivlash, zaxiralash",
+    "Autentifikatsiya, avtorizatsiya, audit",
+    "Antivirus, tarmoqlararo ekran, parol"
    ],
-   "e": "Keraksiz xizmatlarni o'chirish yuzani kamaytiradi."
+   "e": "CIA — Confidentiality, Integrity, Availability."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "\"Nol kun\" (zero-day) zaifligi nima?",
+   "q": "Xaker hujumi natijasida sayt ma'lumotlari o'g'irlanmadi va o'zgartirilmadi, lekin sayt bir necha soat foydalanuvchilarga ochilmay qoldi. Qaysi xavfsizlik tamoyili buzilgan?",
    "a": [
-    "Ishlab chiqaruvchiga hali noma'lum yoki tuzatilmagan zaiflik",
-    "Bir kun ichida tuzatilgan oddiy xato",
-    "Antivirus aniqlagan virus",
-    "Eski, keng tarqalgan va allaqachon tuzatilgan zaiflik"
+    "Mavjudlik",
+    "Maxfiylik",
+    "Yaxlitlik",
+    "Autentiklik"
    ],
-   "e": "Himoya qilish eng qiyin bo'lgan holat."
+   "e": "Xizmatga kirish imkoni yo'qolishi mavjudlik (availability) buzilishidir."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Kiber gigiyena nima?",
+   "q": "Fayl yuklab olingandan so'ng uning xesh-qiymati (SHA-256) sayt ko'rsatgan qiymat bilan solishtiriladi. Bu nimani tekshiradi?",
    "a": [
-    "Xavfsizlikning kundalik oddiy qoidalariga rioya qilish",
-    "Kompyuter klaviaturasini dezinfeksiya qilish va tozalash",
-    "Faqat tibbiy dastur",
-    "Faqat antivirus sotib olish"
+    "Fayl uzatishda o'zgartirilmagani (yaxlitligi)ni",
+    "Fayl mazmuni begonalardan yashirilganini",
+    "Fayl muallifining shaxsini",
+    "Faylda zararli kod yo'qligini"
    ],
-   "e": "Yangilash, kuchli parol, ehtiyotkorlik."
+   "e": "Xesh-funksiya kichik o'zgarishda ham butunlay boshqa qiymat beradi, shu sababli yaxlitlikni tekshirishga xizmat qiladi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Tizimda uzoq vaqt sezilmay qolish uchun hujumchi qiladigan harakat qanday nomlanadi?",
+   "q": "Autentifikatsiya va avtorizatsiya o'rtasidagi farq nimada?",
    "a": [
-    "Persistence",
-    "Encryption (shifrlash)",
-    "Compression (siqish)",
-    "Indexing (indekslash)"
+    "Autentifikatsiya shaxsni tasdiqlaydi, avtorizatsiya unga ruxsat etilgan amallarni belgilaydi",
+    "Autentifikatsiya ruxsatlarni belgilaydi, avtorizatsiya shaxsni tasdiqlaydi",
+    "Ikkalasi ham parolni shifrlash jarayonini bildiradi",
+    "Autentifikatsiya faqat tarmoqda, avtorizatsiya faqat lokal kompyuterda bo'ladi"
    ],
-   "e": "Mustahkamlanish, masalan avtoyuklashga qo'shish."
+   "e": "Avval \"kimligingizni\" tekshirish, so'ng \"nima qila olishingizni\" aniqlash."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Yaxlitlik nimani bildiradi?",
+   "q": "Ikki faktorli autentifikatsiyaga qaysi misol to'g'ri keladi?",
    "a": [
-    "Ma'lumot ruxsatsiz o'zgartirilmaganligi",
-    "Ma'lumotga faqat egasi va u ruxsat bergan shaxslar kira olishi",
-    "Tizimning doimo ishlab turishi",
-    "Ma'lumotning siqilganligi"
+    "Parol va SMS orqali kelgan kod",
+    "Login va parol",
+    "Parol va maxfiy savolga berilgan javob",
+    "Ikki xil murakkab parol"
    ],
-   "e": "Xesh va raqamli imzo bilan tekshiriladi."
+   "e": "Ikki faktor turli toifadan bo'lishi kerak: bilish (parol) va egalik qilish (telefon)."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Foydalanuvchanlik (availability) nimani bildiradi?",
+   "q": "Quyidagi parollardan qaysi biri eng bardoshli hisoblanadi?",
    "a": [
-    "Tizim va ma'lumot kerak paytda ishlab turishi",
-    "Ma'lumotlarni faqat bitta mas'ul odam ko'ra olishi va boshqalardan yashirilishi",
-    "Ma'lumot o'zgartirilmaganligi",
-    "Ma'lumot shifrlanganligi"
+    "Tg7$kLp2#vQ9wZ",
+    "Toshkent2026",
+    "12345678qwerty",
+    "P@ssw0rd"
    ],
-   "e": "DDoS hujumlari foydalanuvchanlikka tahdid soladi."
+   "e": "Uzun va harf, raqam, belgilar tasodifiy aralashgan parolni lug'at va to'liq tanlash hujumlari bilan topish qiyin."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Kiberxavfsizlikda \"minimal tayanch\" (baseline) nima?",
+   "q": "Faqat kichik lotin harflaridan (26 ta) iborat 6 belgili parollar soni qancha?",
    "a": [
-    "Barcha tizimlar uchun majburiy minimal xavfsizlik sozlamalari",
-    "Kompyuterlarning eng kam narxi",
-    "Eng sekin internet tezligi",
-    "Eng kichik ekran o'lchami"
+    "26^6",
+    "6^26",
+    "26 · 6",
+    "6!"
    ],
-   "e": "Masalan, CIS Benchmarks."
+   "e": "Har bir pozitsiyaga 26 ta harf: 26 · 26 · ... · 26 = 26^6 ≈ 309 mln."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Risklarni boshqarish usullariga qaysilar kiradi?",
+   "q": "Fishing hujumining asosiy usuli qaysi?",
    "a": [
-    "Kamaytirish, o'tkazish, qabul qilish, oldini olish",
-    "Faqat riskni e'tiborsiz qoldirish",
-    "Faqat hujumchini jazolash",
-    "Faqat kompyuterni o'chirish"
+    "Ishonchli tashkilot nomidan soxta xat yoki sayt orqali maxfiy ma'lumotlarni aldab olish",
+    "Tarmoqni ko'p sonli so'rovlar bilan to'ldirib, xizmatni to'xtatish",
+    "Fayllarni shifrlab, ochish uchun to'lov talab qilish",
+    "Dastur kodidagi xatolik orqali serverga ruxsatsiz kirish"
    ],
-   "e": "Masalan, sug'urta — riskni o'tkazish."
+   "e": "Fishing ijtimoiy muhandislikka asoslanib, foydalanuvchini o'zi ma'lumot berishga undaydi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Tahdid (threat) nima?",
+   "q": "Bankdan kelgandek tuyulgan xatda \"Hisobingiz bloklanadi, 24 soat ichida havola orqali kartangizni tasdiqlang\" deyilgan. Eng to'g'ri harakat qaysi?",
    "a": [
-    "Zaiflikdan foydalanib zarar yetkazishi mumkin bo'lgan hodisa yoki shaxs",
-    "Tizimdagi texnik kamchilik, masalan, eski versiya",
-    "Himoya vositasi",
-    "Shifrlash kaliti"
+    "Havolani ochmasdan, bankning rasmiy raqami yoki ilovasi orqali tekshirish",
+    "Havolani ochib, faqat karta raqamini kiritish, PIN kodni kiritmaslik",
+    "Xatga javob yozib, uning haqiqiyligini so'rash",
+    "Havolani antivirusi yo'q boshqa kompyuterda ochib ko'rish"
    ],
-   "e": "Risk = tahdid × zaiflik × oqibat."
+   "e": "Shoshiltiruvchi talab — fishingning tipik belgisi; tekshirish faqat mustaqil rasmiy kanal orqali."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "CVE nima?",
+   "q": "Fayllarni shifrlab, ularni tiklash uchun pul talab qiladigan zararli dastur qanday nomlanadi?",
    "a": [
-    "Ma'lum zaifliklar umumiy ro'yxati identifikatori",
-    "Kompyuter viruslari haqidagi ensiklopediyaning nomi va nashriyoti",
-    "Antivirus kompaniyasi",
-    "Dasturlash tili"
+    "Ransomware",
+    "Josus dastur (spyware)",
+    "Reklama dasturi (adware)",
+    "Tarmoq qurti (worm)"
    ],
-   "e": "Masalan, CVE-2021-44228 (Log4Shell)."
+   "e": "Ransomware qurbon fayllarini shifrlab, \"to'lov\" evaziga kalit va'da qiladi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "\"Qizil jamoa\" (Red Team) nima qiladi?",
+   "q": "Foydali dastur niqobida tarqalib, yashirin zararli funksiyalarni bajaradigan dastur qanday nomlanadi?",
    "a": [
-    "Hujumchi rolida himoyani sinaydi",
-    "Faqat himoya tizimlarini o'rnatadi va kuzatadi",
-    "Faqat hisobot yozadi",
-    "Faqat yangi xodimlarni o'qitadi"
+    "Troyan",
+    "Qurt (worm)",
+    "Makrovirus",
+    "Rootkit"
    ],
-   "e": "\"Ko'k jamoa\" (Blue Team) himoya qiladi."
+   "e": "Troyan o'zini ko'paytirmaydi, foydalanuvchining o'zi uni foydali dastur deb o'rnatadi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Simulyatsion fishing mashg'ulotlari nima uchun o'tkaziladi?",
+   "q": "Tarmoq qurti (worm) oddiy fayl virusidan qanday farq qiladi?",
    "a": [
-    "Xodimlarning fishingni aniqlash ko'nikmasini tekshirish uchun",
-    "Xodimlarni haqiqatda aldab, ularning parollarini sotish uchun",
-    "Pochta serverini sinash uchun faqat",
-    "Reklama uchun"
+    "U boshqa faylga yopishmasdan, tarmoq orqali mustaqil tarqaladi",
+    "U faqat Word hujjatlaridagi makroslar ichida yashaydi",
+    "U faqat foydalanuvchi faylni ochgandagina ko'payadi",
+    "U faqat zararlangan USB-flesh orqali yuqadi"
    ],
-   "e": "Natijalar o'qitishda ishlatiladi."
+   "e": "Qurt mustaqil dastur bo'lib, tarmoqdagi zaifliklardan foydalanib o'zini nusxalaydi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Android qurilmada superfoydalanuvchi huquqini olish qanday nomlanadi?",
+   "q": "DDoS hujumi qanday amalga oshiriladi?",
    "a": [
-    "Root",
-    "Login (oddiy tizimga kirish)",
-    "Logout (tizimdan chiqish)",
-    "Sync (sinxronlash)"
+    "Ko'plab zararlangan qurilmalardan bir vaqtda so'rov yuborib, serverni ishdan chiqarish",
+    "Bitta foydalanuvchining parolini lug'at yordamida tanlash",
+    "Xodimni aldab, maxfiy hujjatni yuborishga undash",
+    "Ma'lumotlar bazasiga SQL so'rov ichiga zararli kod qo'shish"
    ],
-   "e": "Zararli ilovalar uchun xavf oshadi."
+   "e": "Taqsimlangan \"xizmat ko'rsatishdan voz kechish\" hujumi botnet orqali server resurslarini tugatadi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "\"Eng kam imtiyozlar\" tamoyili nima?",
+   "q": "Tarmoqlararo ekran (firewall) qanday vazifani bajaradi?",
    "a": [
-    "Foydalanuvchiga faqat zarur minimal huquq berish",
-    "Barcha foydalanuvchilarga administrator huquqini berish",
-    "Huquqlarni umuman bermaslik",
-    "Faqat rahbarga huquq berish"
+    "Belgilangan qoidalar asosida kiruvchi va chiquvchi trafikni filtrlaydi",
+    "Kompyuterdagi barcha fayllarni viruslardan tozalaydi",
+    "Parollarni shifrlangan holda saqlaydi",
+    "Yo'qolgan ma'lumotlarni zaxiradan tiklaydi"
    ],
-   "e": "Zarar ko'lamini cheklaydi."
+   "e": "Firewall IP, port va protokol bo'yicha ruxsat yoki taqiq qoidalarini qo'llaydi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Konfidensiallik nimani bildiradi?",
+   "q": "Simmetrik shifrlashning asosiy xususiyati qaysi?",
    "a": [
-    "Ma'lumotga faqat ruxsat etilganlar kira olishi",
-    "Ma'lumotning o'zgartirilmaganligi va to'g'riligi",
-    "Ma'lumotning kerak paytda mavjudligi",
-    "Ma'lumotning tez uzatilishi"
+    "Shifrlash va deshifrlash uchun bitta umumiy maxfiy kalit ishlatiladi",
+    "Shifrlash ochiq kalit, deshifrlash yopiq kalit bilan bajariladi",
+    "Kalitlar juftligidan biri hamma uchun ochiq e'lon qilinadi",
+    "Kalit har bir belgi uchun alohida tasodifiy tanlanadi va saqlanmaydi"
    ],
-   "e": "Shifrlash va kirish nazorati bilan ta'minlanadi."
+   "e": "Simmetrik algoritmlarda (masalan, AES) ikkala tomon bir xil kalitga ega bo'ladi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Zaiflik (vulnerability) nima?",
+   "q": "Asimmetrik shifrlashda Ali Vali uchun maxfiy xabarni qaysi kalit bilan shifrlashi kerak?",
    "a": [
-    "Tizimdagi hujumchi foydalanishi mumkin bo'lgan kamchilik",
-    "Hujumchining o'zi, uning niyati va foydalanadigan vositalari",
-    "Antivirus dasturi",
-    "Zaxira nusxa"
+    "Valining ochiq kaliti bilan",
+    "O'zining yopiq kaliti bilan",
+    "Qabul qiluvchining shaxsiy kaliti bilan",
+    "Ikkalasi biladigan umumiy parol bilan"
    ],
-   "e": "Masalan, yangilanmagan dastur."
+   "e": "Xabarni faqat Vali o'qishi uchun u Valining ochiq kaliti bilan shifrlanadi va Valining yopiq kaliti bilan ochiladi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Raqamli iz (digital footprint) nima?",
+   "q": "Sezar shifrida siljish 3 ga teng bo'lsa, \"INFO\" so'zi qanday shifrlanadi?",
    "a": [
-    "Internetda qoldirilgan ma'lumotlar majmui",
-    "Klaviaturadagi barmoq izlari",
-    "Monitordagi chang",
-    "Fayl hajmi"
+    "LQIR",
+    "LQIP",
+    "FKCL",
+    "JOGP"
    ],
-   "e": "Ijtimoiy tarmoqlardagi postlar, qidiruv tarixi."
+   "e": "Har bir harf alifboda 3 o'ringa suriladi: I→L, N→Q, F→I, O→R."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Xavfsizlik bo'yicha \"ijtimoiy muhandislik\" hujumidan eng yaxshi himoya nima?",
+   "q": "Xesh-funksiyaning qaysi xossasi parollarni bazada ochiq ko'rinishda emas, xesh ko'rinishida saqlash imkonini beradi?",
    "a": [
-    "Xodimlar xabardorligi",
-    "Faqat qimmat firewall sotib olish va boshqa hech narsa qilmaslik",
-    "Kompyuterni o'chirib qo'yish",
-    "Internetdan butunlay voz kechish"
+    "Xeshdan dastlabki qiymatni teskari tiklab bo'lmasligi",
+    "Xesh uzunligi kiruvchi ma'lumot uzunligiga teng bo'lishi",
+    "Bir xil parollar har safar turli xesh berishi",
+    "Xeshni maxfiy kalit yordamida ochish mumkinligi"
    ],
-   "e": "O'qitish va tekshirish tartiblari."
+   "e": "Bir tomonlama funksiya tufayli baza o'g'irlansa ham parollar bevosita ochilmaydi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Xavfsizlik bo'yicha o'quv mashg'ulotlarini qanchalik tez-tez o'tkazish kerak?",
+   "q": "Parollarni xeshlashda \"tuz\" (salt) qo'shishning maqsadi nima?",
    "a": [
-    "Muntazam (kamida yiliga bir necha marta)",
-    "Faqat ishga qabul qilinganda bir marta, keyin hech qachon",
-    "Hech qachon",
-    "Faqat hujumdan keyin"
+    "Bir xil parollar xeshini farqli qilib, tayyor xesh-jadvallarni samarasiz qilish",
+    "Xesh hisoblashni tezlashtirish",
+    "Parolni keyinchalik teskari tiklash imkonini berish uchun maxsus kalit qo'shish",
+    "Xesh uzunligini qisqartirib, xotirani tejash"
    ],
-   "e": "Tahdidlar doimiy o'zgaradi."
+   "e": "Tasodifiy tuz har bir foydalanuvchi xeshini noyob qiladi va \"kamalak jadvallari\" hujumini samarasiz qiladi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Kirish nazorati modellariga qaysilar kiradi?",
+   "q": "Veb-ilovada login maydoniga \"' OR '1'='1\" kiritilib, tekshiruvsiz kirishga erishildi. Bu qanday hujum turi?",
    "a": [
-    "DAC, MAC, RBAC",
-    "TCP, UDP, IP",
-    "AES, RSA, SHA",
-    "HTTP, FTP, SMTP"
+    "SQL in'eksiya",
+    "Fishing",
+    "DDoS",
+    "Bufer to'lishi"
    ],
-   "e": "Diskretsion, mandatli, rollarga asoslangan."
+   "e": "Foydalanuvchi kiritgan matn SQL so'rov tarkibiga tekshirilmay qo'shilgani tufayli shart doim rost bo'lib qoladi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Ma'lumotlarni tashqariga yashirincha olib chiqish qanday nomlanadi?",
+   "q": "SQL in'eksiyadan himoyalanishning eng samarali dasturiy usuli qaysi?",
    "a": [
-    "Exfiltration",
-    "Installation (o'rnatish)",
-    "Configuration (sozlash)",
-    "Optimization (optimallashtirish)"
+    "Parametrlangan (tayyorlangan) so'rovlardan foydalanish",
+    "Ma'lumotlar bazasi nomini murakkab qilish",
+    "Sahifani HTTPS orqali ochish",
+    "Foydalanuvchi kiritgan matnni katta harflarga o'girish"
    ],
-   "e": "Ma'lumot sizdirish."
+   "e": "Parametrlangan so'rovda kiritilgan qiymat kod sifatida emas, faqat ma'lumot sifatida qayta ishlanadi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Biznesning uzluksizligi rejasi (BCP) nima?",
+   "q": "Ijtimoiy muhandislik hujumlariga qarshi eng samarali chora qaysi?",
    "a": [
-    "Favqulodda holatda faoliyatni davom ettirish rejasi",
-    "Kompaniyaning yillik moliyaviy hisoboti",
-    "Xodimlarning ta'til jadvali",
-    "Mahsulot reklamasi rejasi"
+    "Xodimlarni muntazam o'qitish va xabardorligini oshirish",
+    "Barcha kompyuterlarga ikkita antivirus o'rnatish",
+    "Internet tezligini cheklash",
+    "Kompyuterlarni har kuni qayta yuklash"
    ],
-   "e": "Tiklash rejasi (DRP) bilan birga."
+   "e": "Ijtimoiy muhandislik insonning ishonuvchanligiga qaratilgan, shuning uchun inson omili bilan ishlash muhim."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Tarmoq ichida bir tizimdan boshqasiga o'tish qanday nomlanadi?",
+   "q": "Ochiq jamoat Wi-Fi tarmog'ida ishlaganda eng xavfsiz amaliyot qaysi?",
    "a": [
-    "Lateral movement",
-    "Load testing (yuklama sinovi)",
-    "Code review (kodni ko'rib chiqish)",
-    "Unit testing (birlik testlash)"
+    "Muhim ma'lumotlarni faqat HTTPS yoki VPN orqali uzatish",
+    "Fayllarga umumiy kirishni (sharing) yoqib qo'yish",
+    "Bank ilovasiga kirib, parolni brauzerda saqlash",
+    "Tarmoq nomi tanish bo'lsa, istalgan tarmoqqa ulanish"
    ],
-   "e": "Gorizontal harakatlanish."
+   "e": "Ochiq tarmoqda trafikni ushlab qolish mumkin, shuning uchun shifrlangan kanal zarur."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Xavfsizlik tekshiruvi ro'yxati (checklist) nima uchun kerak?",
+   "q": "Dastur va OT yangilanishlarini o'z vaqtida o'rnatish nega muhim?",
    "a": [
-    "Muhim choralarni unutmaslik uchun",
-    "Faqat qog'oz sarfini oshirish uchun",
-    "Xodimlarni jazolash uchun",
-    "Faqat reklama uchun"
+    "Yangilanishlar topilgan zaifliklarni yopadigan tuzatishlarni o'z ichiga oladi",
+    "Yangilanish kompyuter xotirasini doimiy ravishda kengaytiradi",
+    "Yangilanishsiz litsenziya avtomatik bekor bo'ladi",
+    "Yangilanishlar faqat dastur dizaynini o'zgartiradi"
    ],
-   "e": "Standart talablar bo'yicha tizimli tekshiruv."
+   "e": "Hujumchilar ko'pincha yangilanmagan tizimlardagi ma'lum zaifliklardan foydalanadi."
   },
   {
    "b": "Axborot xavfsizligi",
-   "q": "Risk nima?",
+   "q": "Ma'lumotlarni zaxiralashda \"inkremental\" nusxa nimani saqlaydi?",
    "a": [
-    "Tahdid amalga oshishi ehtimoli va uning oqibati",
-    "Faqat dasturdagi xato",
-    "Faqat himoya vositalarining narxi va ularni o'rnatish xarajati",
-    "Faqat hujumchi nomi"
+    "Oxirgi istalgan zaxiradan keyin o'zgargan fayllarni",
+    "Har safar diskdagi barcha ma'lumotlarni",
+    "Oxirgi to'liq nusxadan beri o'zgarganlarning hammasini",
+    "Faqat operatsion tizim fayllarini"
    ],
-   "e": "Risklar baholanib, boshqariladi."
+   "e": "Inkremental nusxa oxirgi (to'liq yoki inkremental) zaxiradan keyingi o'zgarishlarni oladi; differensial — oxirgi to'liq zaxiradan keyingilarini."
+  },
+  {
+   "b": "Axborot xavfsizligi",
+   "q": "Shaxsga doir ma'lumotlarni qayta ishlashda tashkilotning asosiy majburiyati qaysi?",
+   "a": [
+    "Rozilik va qonuniy asos bilan, belgilangan maqsadda ishlash va himoyalash",
+    "Ma'lumotlarni ixtiyoriy uchinchi shaxslarga ruxsatsiz va cheklovsiz erkin berish",
+    "Ma'lumotlarni muddatsiz va cheklovsiz saqlash",
+    "Ma'lumotlarni faqat qog'ozda saqlash"
+   ],
+   "e": "Shaxsga doir ma'lumotlar qonunchiligi maqsadga muvofiqlik, rozilik va himoyalash tamoyillariga asoslanadi."
+  },
+  {
+   "b": "Axborot xavfsizligi",
+   "q": "Antivirus dasturining signatura usuli qanday ishlaydi?",
+   "a": [
+    "Fayllarni ma'lum zararli dasturlar namunalari bazasi bilan solishtiradi",
+    "Dastur xatti-harakatini kuzatib, shubhali amallarni bloklaydi",
+    "Barcha yangi fayllarni avtomatik o'chirib yuboradi",
+    "Tarmoq trafigini shifrlaydi"
+   ],
+   "e": "Signatura tahlili ma'lum zararli kodlarni aniqlaydi, yangi noma'lum tahdidlarga qarshi esa evristik tahlil qo'llaniladi."
+  },
+  {
+   "b": "Axborot xavfsizligi",
+   "q": "Nima uchun bitta parolni ko'plab saytlarda ishlatish xavfli?",
+   "a": [
+    "Bir sayt bazasi sizsa, shu parol bilan boshqa hisoblarga kirish mumkin",
+    "Saytlar bir xil parolni aniqlab, hisobni avtomatik ravishda bloklab qo'yadi",
+    "Bir xil parol internet tezligini pasaytiradi",
+    "Parol tez-tez kiritilsa, u eskirib qoladi"
+   ],
+   "e": "Hujumchilar sizib chiqqan login-parol juftliklarini boshqa xizmatlarda sinab ko'radi (credential stuffing)."
+  },
+  {
+   "b": "Axborot xavfsizligi",
+   "q": "Ish kompyuterida noma'lum shaxs tomonidan qoldirilgan USB-flesh topildi. Eng to'g'ri harakat qaysi?",
+   "a": [
+    "Uni ulamasdan, axborot xavfsizligi xizmatiga topshirish",
+    "Egasini aniqlash uchun fayllarini ochib ko'rish",
+    "Antivirus o'rnatilgan kompyuterga ulab tekshirish",
+    "Formatlab, shaxsiy ehtiyoj uchun ishlatish"
+   ],
+   "e": "Tashlab ketilgan flesh — ijtimoiy muhandislikning keng tarqalgan usuli, ulanishi bilan zararli kod ishga tushishi mumkin."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "AutoCADda koordinatalarni nisbiy kiritish uchun qaysi belgi ishlatiladi?",
+   "q": "Rastrli tasvirni katta masshtabda kattalashtirganda nima sodir bo'ladi?",
    "a": [
-    "@",
-    "#",
-    "$",
-    "%"
+    "Piksellar ko'zga tashlanib, tasvir \"pog'onali\" bo'lib qoladi",
+    "Tasvir sifati o'zgarmaydi, chunki u formulalar bilan berilgan",
+    "Tasvirdagi ranglar avtomatik ravishda CMYK ga o'tadi",
+    "Fayl hajmi kamayib, tasvir aniqroq ko'rinadi"
    ],
-   "e": "Masalan, @50,0 — oldingi nuqtadan x bo'yicha 50 birlik."
+   "e": "Rastr tasvir chekli sondagi piksellardan iborat, kattalashtirishda har bir piksel ko'payib ko'rinadi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "AutoCADda ikki chiziqni yoy bilan tutashtirish buyrug'i qaysi?",
-   "a": [
-    "FILLET",
-    "CHAMFER",
-    "BREAK",
-    "JOIN"
-   ],
-   "e": "CHAMFER — fasska yasash."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda blokni alohida obyektlarga ajratish buyrug'i qaysi?",
-   "a": [
-    "EXPLODE",
-    "JOIN",
-    "GROUP",
-    "INSERT"
-   ],
-   "e": "INSERT — blokni chizmaga qo'yish."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Sirt (surface) modelining qattiq jism modelidan farqi nima?",
-   "a": [
-    "Faqat tashqi qobiq tavsiflanadi, ichki hajm yo'q",
-    "Massa va hajm xossalarini hisoblash imkonini beradi",
-    "Faqat chiziqlardan iborat bo'ladi",
-    "Rangsiz bo'ladi"
-   ],
-   "e": "Karkas model esa faqat qirralardan iborat."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCAD dasturining asosiy chizma fayl formati qaysi?",
-   "a": [
-    "DWG",
-    "PSD",
-    "DOCX",
-    "MP3"
-   ],
-   "e": "DXF — almashinuv formati."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda chizma obyektlarini guruhlash va boshqarish uchun nima ishlatiladi?",
-   "a": [
-    "Qatlamlar (Layers)",
-    "Shriftlar",
-    "Makroslar",
-    "Faqat ranglar palitrasi"
-   ],
-   "e": "Har bir qatlamga rang, chiziq turi va qalinlik beriladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda obyektni masshtablash buyrug'i qaysi?",
-   "a": [
-    "SCALE",
-    "STRETCH",
-    "ZOOM",
-    "PAN"
-   ],
-   "e": "ZOOM faqat ekrandagi ko'rinishni kattalashtiradi, obyekt o'lchamini o'zgartirmaydi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda obyektlarning ortiqcha qismini kesib tashlash buyrug'i qaysi?",
-   "a": [
-    "TRIM",
-    "EXTEND",
-    "COPY",
-    "MOVE"
-   ],
-   "e": "EXTEND — uzaytirish."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Model fazosi (Model space) va qog'oz fazosi (Layout) farqi nimada?",
-   "a": [
-    "Modelda chiziladi, layoutda chop etish uchun varaq tayyorlanadi",
-    "Modelda faqat matn yoziladi, layoutda esa barcha chizmalar yaratiladi va tahrirlanadi",
-    "Ular o'rtasida hech qanday farq yo'q",
-    "Layout faqat 3D modellashtirish uchun"
-   ],
-   "e": "Layoutda ko'rish oynalari (viewport) orqali model turli masshtabda ko'rsatiladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda matn yozish buyrug'i qaysi?",
-   "a": [
-    "MTEXT",
-    "DIMTEXT",
-    "LAYER",
-    "TABLE"
-   ],
-   "e": "TEXT — bir qatorli, MTEXT — ko'p qatorli matn."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda obyektni ko'chirish buyrug'i qaysi?",
-   "a": [
-    "MOVE",
-    "COPY",
-    "ROTATE",
-    "STRETCH"
-   ],
-   "e": "COPY — nusxa olish, ROTATE — burish."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda aylana chizish buyrug'i qaysi?",
-   "a": [
-    "CIRCLE",
-    "ARC",
-    "ELLIPSE",
-    "POLYGON"
-   ],
-   "e": "ARC — yoy, POLYGON — muntazam ko'pburchak."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Ortogonal rejim (ORTHO) nima qiladi?",
-   "a": [
-    "Faqat gorizontal va vertikal chizishga imkon beradi",
-    "Chizmani aksonometriyaga aylantiradi va ko'rinishlarni avtomatik yaratadi",
-    "Obyektlarni o'chiradi",
-    "Chizmani avtomatik o'lchamlaydi"
-   ],
-   "e": "F8 tugmasi bilan yoqiladi va o'chiriladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Rastr tasvir qanday elementlardan tashkil topadi?",
-   "a": [
-    "Piksellar",
-    "Vektorlar va formulalar",
-    "Faqat chiziqlar",
-    "Qatlamlar"
-   ],
-   "e": "Rastr tasvir kattalashtirilganda pikselllashadi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda chiziq chizish buyrug'i qaysi?",
-   "a": [
-    "LINE",
-    "CIRCLE",
-    "TRIM",
-    "HATCH"
-   ],
-   "e": "CIRCLE — aylana, TRIM — kesish, HATCH — shtrixlash."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Vektor grafika fayl formatiga misol keltiring.",
+   "q": "Logotipni turli o'lchamda (vizitkadan bannergacha) sifat yo'qotmasdan chop etish uchun qaysi formatda saqlash maqsadga muvofiq?",
    "a": [
     "SVG",
     "JPEG",
     "BMP",
-    "PNG"
+    "GIF"
    ],
-   "e": "JPEG, BMP, PNG — rastr formatlar."
+   "e": "SVG vektor format bo'lib, tasvir istalgan masshtabda sifatini saqlaydi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "Rastr tasvir sifati asosan qaysi ko'rsatkich bilan belgilanadi?",
+   "q": "Quyidagi formatlardan qaysi biri vektor grafika formati hisoblanadi?",
    "a": [
-    "Ruxsat etish qobiliyati (dpi)",
-    "Fayl nomining uzunligi va kengaytmasi",
-    "Vektorlar soni",
-    "Qatlamlar soni"
+    "AI",
+    "PNG",
+    "TIFF",
+    "JPEG"
    ],
-   "e": "Dpi — dyuymdagi nuqtalar soni."
+   "e": "AI, SVG, EPS, CDR — vektor formatlar; PNG, TIFF, JPEG — rastr."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "Kompyuterda chizma bajarishning qo'lda bajarishdan asosiy afzalligi nima?",
+   "q": "Shaffof fon va yo'qotishsiz siqishni qo'llab-quvvatlovchi rastr format qaysi?",
    "a": [
-    "Aniqlik, tezkor tahrir va nusxalash",
-    "Chizma asboblari va qog'oz ko'proq kerak bo'ladi",
-    "Chizmani o'zgartirib bo'lmaydi",
-    "Standartlarga rioya qilish shart emas"
+    "PNG",
+    "JPEG",
+    "BMP",
+    "PDF"
    ],
-   "e": "Kompyuter chizmalari ham ESKD talablariga javob berishi kerak."
+   "e": "PNG alfa-kanal (shaffoflik) va yo'qotishsiz siqishga ega; JPEG shaffoflikni qo'llamaydi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "CAD tizimlari nima uchun mo'ljallangan?",
+   "q": "Fotosuratlarni veb-saytda kichik hajmda joylashtirish uchun odatda qaysi format ishlatiladi va uning kamchiligi nima?",
    "a": [
-    "Avtomatlashtirilgan loyihalash uchun",
-    "Faqat matn terish uchun",
-    "Buxgalteriya hisobini yuritish uchun",
-    "Musiqa yaratish uchun"
+    "JPEG; har safar qayta saqlashda sifat biroz yo'qoladi",
+    "PNG; ranglar soni 256 tadan oshmaydi",
+    "BMP; shaffoflikni qo'llab-quvvatlamaydi",
+    "GIF; animatsiya qilib bo'lmaydi"
    ],
-   "e": "CAM — ishlab chiqarishni, CAE — muhandislik tahlilini avtomatlashtiradi."
+   "e": "JPEG yo'qotishli siqish bilan kichik hajm beradi, ammo takroriy saqlash artefaktlarni ko'paytiradi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "Polilinya (PLINE) oddiy chiziqdan nimasi bilan farq qiladi?",
+   "q": "RGB rang modelida qaysi ranglar asosiy hisoblanadi va u qayerda qo'llaniladi?",
    "a": [
-    "Bir nechta segment yagona obyekt hisoblanadi",
-    "Faqat bitta kesmadan iborat bo'ladi va qalinlik bera olmaydi",
-    "Faqat egri chiziq bo'ladi",
-    "Chop etilmaydi"
+    "Qizil, yashil, ko'k; monitor va ekranlarda",
+    "Havorang, binafsha, sariq, qora; bosmaxonada",
+    "Qizil, sariq, ko'k; rassomlik bo'yoqlarida",
+    "Ton, to'yinganlik, yorqinlik; fotoapparatlarda"
    ],
-   "e": "Polilinyaga qalinlik berish va yoy segmentlar qo'shish mumkin."
+   "e": "RGB — additiv model: nurlar qo'shilib rang hosil qiladi, ekranlarda ishlatiladi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "3D modeldan chizma olishning afzalligi nima?",
+   "q": "Nashriyotga chop etish uchun tayyorlanayotgan tasvir qaysi rang modelida bo'lishi kerak?",
    "a": [
-    "Ko'rinish va qirqimlar avtomatik bog'liq holda yangilanadi",
-    "Chizma har safar qo'lda qaytadan chizilishi kerak bo'ladi va xatolar ko'payadi",
-    "Model va chizma bir-biriga bog'liq bo'lmaydi",
-    "O'lchamlar qo'yish imkoni yo'qoladi"
+    "CMYK",
+    "RGB",
+    "HSB",
+    "Indekslangan rang"
    ],
-   "e": "Assotsiativ chizmalar modeldagi o'zgarishlarni avtomatik aks ettiradi."
+   "e": "Bosma uskunalar havorang, binafsha, sariq va qora bo'yoqlar bilan subtraktiv usulda ishlaydi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "3D modellashtirishda \"Boolean\" amallariga nima kiradi?",
+   "q": "RGB modelida (255, 255, 0) rang kodi qaysi rangga mos keladi?",
    "a": [
-    "Birlashtirish, ayirish, kesishma",
-    "Faqat bo'yash, rang berish va tekstura qo'shish",
-    "Faqat matn qo'shish",
-    "Faylni saqlash va ochish"
+    "Sariq",
+    "Oq",
+    "Havorang",
+    "Binafsha"
    ],
-   "e": "AutoCADda UNION, SUBTRACT, INTERSECT buyruqlari."
+   "e": "Qizil va yashil nurlar to'liq qo'shilsa sariq rang hosil bo'ladi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "Vektor grafikaning asosiy afzalligi nima?",
+   "q": "Veb-sahifada #FF0000 rang kodi qaysi rangni bildiradi?",
    "a": [
-    "Masshtablashda sifat yo'qolmaydi",
-    "Fotosuratlarni eng real tasvirlaydi va har bir pikselni alohida saqlaydi",
-    "Har doim katta hajmli fayllar hosil qiladi",
-    "Faqat internetda ishlatiladi"
+    "Qizil",
+    "Yashil",
+    "Ko'k",
+    "Qora"
    ],
-   "e": "Vektor tasvir matematik tavsiflangan obyektlardan iborat."
+   "e": "#RRGGBB formatida faqat qizil kanal maksimal (FF = 255)."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "AutoCADda obyektni ko'zgu aksida nusxalash buyrug'i qaysi?",
+   "q": "Rang chuqurligi 24 bit bo'lgan tasvirda nechta turli rang ifodalanishi mumkin?",
    "a": [
-    "MIRROR",
+    "2^24",
+    "24",
+    "256",
+    "2^8 · 3 = 768"
+   ],
+   "e": "Har bir piksel uchun 24 bit: 2^24 = 16 777 216 rang."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "1024 × 768 o'lchamli, 16 ta rangli (palitra) tasvir siqilmagan holda qancha xotira egallaydi?",
+   "a": [
+    "384 Kbayt",
+    "768 Kbayt",
+    "1,5 Mbayt",
+    "96 Kbayt"
+   ],
+   "e": "16 rang uchun 4 bit: 1024 · 768 · 4 = 3 145 728 bit = 393 216 bayt = 384 Kbayt."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "800 × 600 o'lchamli 24 bitli tasvir siqilmagan holda taxminan qancha joy egallaydi?",
+   "a": [
+    "1,37 Mbayt",
+    "11 Mbayt",
+    "480 Kbayt",
+    "3,6 Mbayt"
+   ],
+   "e": "800 · 600 · 3 bayt = 1 440 000 bayt ≈ 1,37 Mbayt."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "Tasvirdagi ranglar soni 256 dan 16 taga kamaytirildi. Siqilmagan fayl hajmi qanday o'zgaradi?",
+   "a": [
+    "2 marta kamayadi",
+    "16 baravar qisqaradi",
+    "To'rt barobar kichrayadi",
+    "O'zgarmaydi"
+   ],
+   "e": "256 rang — 8 bit, 16 rang — 4 bit; bir piksel uchun bitlar soni ikki baravar kamayadi."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "Chop etishda tasvir sifatini belgilovchi \"ruxsat\" ko'rsatkichi dpi nimani bildiradi?",
+   "a": [
+    "Bir dyuym uzunlikdagi nuqtalar sonini",
+    "Tasvirning umumiy piksellar sonini",
+    "Bir pikseldagi ranglar sonini",
+    "Bir soniyadagi kadrlar sonini"
+   ],
+   "e": "dpi (dots per inch) — bir dyuymga to'g'ri keladigan nuqtalar soni."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "300 dpi ruxsatda 10 × 15 sm (taxminan 4 × 6 dyuym) fotosurat chop etish uchun tasvir kamida necha pikselli bo'lishi kerak?",
+   "a": [
+    "1200 × 1800 piksel",
+    "300 × 450 piksel",
+    "3000 × 4500 piksel",
+    "400 × 600 piksel"
+   ],
+   "e": "4 · 300 = 1200 va 6 · 300 = 1800 piksel."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "Grafik muharrirda qatlamlar (layers) bilan ishlashning asosiy afzalligi nima?",
+   "a": [
+    "Tasvir qismlarini bir-biriga ta'sirsiz alohida tahrirlash",
+    "Tasvir avtomatik vektor formatga o'tadi",
+    "Fayl hajmi har doim kamayadi",
+    "Tasvirni faqat qatlamlarga ajratilgan holda printerda chop etish mumkin"
+   ],
+   "e": "Har bir qatlam mustaqil element bo'lib, boshqalarini buzmasdan o'zgartiriladi."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "Qatlamlarni saqlagan holda tasvirni keyinchalik tahrirlash uchun Photoshop'da qaysi formatda saqlash kerak?",
+   "a": [
+    "PSD",
+    "JPEG",
+    "PNG",
+    "GIF"
+   ],
+   "e": "PSD dasturning o'z formati bo'lib, qatlamlar, niqoblar va effektlarni saqlaydi."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "Vektor grafikada tasvir qanday saqlanadi?",
+   "a": [
+    "Geometrik primitivlar va ularning matematik tavsifi ko'rinishida",
+    "Har bir nuqtaning rangini saqlovchi piksellar matritsasi ko'rinishida",
+    "Faqat qora-oq nuqtalar ketma-ketligi ko'rinishida",
+    "Kadrlar ketma-ketligi va ular orasidagi vaqt ko'rinishida"
+   ],
+   "e": "Vektor tasvir chiziqlar, egri chiziqlar va shakllarning koordinata va parametrlaridan iborat."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "Qaysi dastur asosan vektor grafika bilan ishlashga mo'ljallangan?",
+   "a": [
+    "CorelDRAW",
+    "Adobe Photoshop",
+    "GIMP",
+    "Microsoft Paint"
+   ],
+   "e": "CorelDRAW va Illustrator — vektor muharrirlar; Photoshop, GIMP, Paint — rastr muharrirlar."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "Animatsiyada kadrlar chastotasi (fps) 24 bo'lsa, 5 soniyali animatsiya uchun nechta kadr kerak?",
+   "a": [
+    "120",
+    "29",
+    "24",
+    "240"
+   ],
+   "e": "24 kadr/s · 5 s = 120 kadr."
+  },
+  {
+   "b": "Kompyuter grafikasi",
+   "q": "AutoCADda mavjud ob'ektga parallel ravishda ma'lum masofada nusxa yaratish buyrug'i qaysi?",
+   "a": [
+    "OFFSET",
     "COPY",
-    "OFFSET",
-    "ROTATE"
-   ],
-   "e": "Simmetrik detallarda yarmini chizib MIRROR qo'llaniladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Ekstruziya (siqib chiqarish) operatsiyasi nima qiladi?",
-   "a": [
-    "Yassi eskizdan hajmli jism yaratadi",
-    "Hajmli jismni yassi eskizga aylantiradi",
-    "Faylni chop etadi",
-    "Chizmaga ramka qo'shadi"
-   ],
-   "e": "Eskiz konturi berilgan masofaga yo'naltiriladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Kompyuter grafikasida RGB modeli nimani bildiradi?",
-   "a": [
-    "Qizil, yashil, ko'k ranglar aralashmasi",
-    "Qora, oq va kulrang tuslarning turli aralashmalari",
-    "Sariq, ko'k, yashil",
-    "Rastr, grafik, bit"
-   ],
-   "e": "Bosmaxonada CMYK modeli ishlatiladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda shtrixlash buyrug'i qaysi?",
-   "a": [
-    "HATCH",
-    "OFFSET",
-    "FILLET",
+    "MIRROR",
     "ARRAY"
    ],
-   "e": "FILLET — tutashma (yoy bilan), OFFSET — parallel nusxa."
+   "e": "OFFSET ob'ektni berilgan masofaga parallel siljitib nusxalaydi."
   },
   {
    "b": "Kompyuter grafikasi",
-   "q": "Kompyuter grafikasida \"piksel\" nima?",
+   "q": "AutoCADda chiziqning kesishish nuqtasidan ortib qolgan qismini kesib tashlash buyrug'i qaysi?",
    "a": [
-    "Rastr tasvirning eng kichik elementi",
-    "Vektor chiziq",
-    "3D modelning yog'i",
-    "Shrift o'lchami birligi"
-   ],
-   "e": "Piksel rang va yorqinlik qiymatiga ega."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda bekor qilish (undo) uchun qaysi tugmalar kombinatsiyasi ishlatiladi?",
-   "a": [
-    "Ctrl+Z",
-    "Ctrl+P",
-    "Ctrl+S",
-    "Ctrl+N"
-   ],
-   "e": "Ctrl+S — saqlash, Ctrl+P — chop etish."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Chizmani chop etishda masshtab qayerda belgilanadi?",
-   "a": [
-    "Chop etish (Plot) oynasida",
-    "Faqat chiziq turi sozlamalarida",
-    "Qatlamlar panelida faqat",
-    "Hech qayerda"
-   ],
-   "e": "Layoutdagi viewport masshtabi ham qo'llaniladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda qatlam xossalariga nima kiradi?",
-   "a": [
-    "Rang, chiziq turi va qalinligi",
-    "Faqat fayl nomi va saqlangan sanasi",
-    "Faqat masshtab",
-    "Faqat varaq formati"
-   ],
-   "e": "Qatlamni yashirish, muzlatish va qulflash ham mumkin."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda qutbiy koordinatalar qanday kiritiladi?",
-   "a": [
-    "@masofa<burchak",
-    "@burchak,masofa",
-    "masofa#burchak",
-    "burchak%masofa"
-   ],
-   "e": "Masalan, @100<30."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Ob'ektlarni bog'lash rejimi (OSNAP) nima uchun ishlatiladi?",
-   "a": [
-    "Aniq nuqtalarni tanlash uchun",
-    "Chizmani avtomatik chop etish uchun",
-    "Rangni o'zgartirish uchun",
-    "Faylni saqlash uchun"
-   ],
-   "e": "Masalan: Endpoint, Midpoint, Center, Intersection."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "Aylantirish (revolve) operatsiyasi bilan qanday jismlar yaratiladi?",
-   "a": [
-    "Aylanish jismlari (val, vtulka, disk)",
-    "Faqat prizmalar",
-    "Faqat yassi plastinalar va listlar",
-    "Faqat piramidalar"
-   ],
-   "e": "Eskiz o'q atrofida aylantiriladi."
-  },
-  {
-   "b": "Kompyuter grafikasi",
-   "q": "AutoCADda obyektni o'chirish buyrug'i qaysi?",
-   "a": [
-    "ERASE",
-    "EXPLODE",
     "TRIM",
-    "BREAK"
+    "EXTEND",
+    "FILLET",
+    "BREAK AT POINT"
    ],
-   "e": "Delete tugmasi ham ishlatiladi."
+   "e": "TRIM chegaraviy ob'ektlar bo'yicha ortiqcha qismni qirqadi, EXTEND esa aksincha uzaytiradi."
   },
   {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "1011₂ sonini o'nlik sanoq sistemasida yozing.",
+   "b": "Kompyuter grafikasi",
+   "q": "AutoCADda nuqtaga nisbatan nisbiy dekart koordinatalar qanday kiritiladi?",
    "a": [
-    "11",
-    "13",
-    "9",
-    "10"
+    "@x,y",
+    "x<y",
+    "#x,y",
+    "x;y"
    ],
-   "e": "8+0+2+1 = 11."
+   "e": "@ belgisi oldingi nuqtaga nisbatan hisoblashni bildiradi; @masofa<burchak — nisbiy qutbiy koordinata."
   },
   {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "25₁₀ sonini ikkilik sanoq sistemasida yozing.",
+   "b": "Kompyuter grafikasi",
+   "q": "AutoCADda ob'ektni simmetriya o'qiga nisbatan akslantirish buyrug'i qaysi?",
    "a": [
-    "11001",
-    "10101",
-    "11011",
-    "10011"
+    "MIRROR",
+    "ROTATE",
+    "SCALE",
+    "STRETCH"
    ],
-   "e": "16+8+1 = 25."
+   "e": "MIRROR ob'ektni chiziq (o'q) atrofida akslantirib, nusxa yaratadi."
   },
   {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "1F₁₆ sonining o'nlik qiymati qancha?",
+   "b": "Kompyuter grafikasi",
+   "q": "Uch o'lchamli modellashda \"rendering\" jarayoni nima?",
    "a": [
-    "31",
-    "15",
-    "16",
-    "32"
+    "Model, yorug'lik va materiallardan yakuniy tasvirni hisoblash",
+    "Modelni yaratish uchun ko'pburchakli to'r (mesh) chizish va tahrirlash",
+    "Modelni bir dasturdan boshqasiga eksport qilish",
+    "Modeldagi ortiqcha qirralarni o'chirish"
    ],
-   "e": "16+15 = 31."
+   "e": "Rendering — 3D sahnadan yorug'lik, soya va teksturani hisobga olib rastr tasvir hosil qilish."
   },
   {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "17₈ sonining o'nlik qiymati qancha?",
+   "b": "Kompyuter grafikasi",
+   "q": "3D modellashda \"tekstura\" nima?",
    "a": [
-    "15",
-    "17",
-    "13",
-    "9"
+    "Ob'ekt sirtiga qoplanadigan tasvir yoki naqsh",
+    "Modelning ichki skelet tuzilmasi",
+    "Kamera harakat traektoriyasi",
+    "Sahnadagi yorug'lik manbalari soni"
    ],
-   "e": "8+7 = 15."
+   "e": "Tekstura sirtga real ko'rinish (yog'och, metall) beradi."
   },
   {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "O'n oltilik sanoq sistemasida \"A\" raqami nechaga teng?",
+   "b": "Kompyuter grafikasi",
+   "q": "Rasmni ekran o'lchamiga moslash uchun proporsiyani saqlab kichraytirishda nima nazorat qilinadi?",
    "a": [
-    "10",
-    "11",
-    "1",
-    "16"
+    "Eni va bo'yi nisbati (aspect ratio) o'zgarmasligi",
+    "Rang chuqurligining ikki baravar oshishi",
+    "Rang modelining CMYK ga o'tishi",
+    "Piksellar soni o'zgarmasligi"
    ],
-   "e": "A=10, ..., F=15."
+   "e": "Proporsiya buzilsa, tasvir cho'zilgan yoki siqilgan ko'rinadi."
   },
   {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "Sakkizlik sanoq sistemasida nechta raqam ishlatiladi?",
+   "b": "Kompyuter grafikasi",
+   "q": "GIF formatining o'ziga xos xususiyati qaysi?",
    "a": [
-    "8 ta (0–7)",
-    "7 ta (1–7)",
-    "10 ta (0–9)",
-    "16 ta"
+    "256 tagacha rangli palitra va oddiy animatsiyani qo'llashi",
+    "16 mln rang va yo'qotishli siqishni qo'llashi",
+    "Vektor grafikani saqlashi",
+    "Qatlamlar va niqoblarni saqlashi"
    ],
-   "e": "Asos 8."
+   "e": "GIF indekslangan 8 bitli palitra va ko'p kadrli animatsiyani qo'llab-quvvatlaydi."
   },
   {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "Ikkilik sistemada 111 + 1 natijasi qanday?",
+   "b": "Kompyuter grafikasi",
+   "q": "Infografika tayyorlashda o'qituvchi uchun asosiy talab qaysi?",
    "a": [
-    "1000",
-    "1110",
-    "112",
-    "1111"
+    "Ma'lumotni qisqa, vizual va mantiqiy tartibda berish",
+    "Iloji boricha ko'p shrift, rang va bezak elementlarini ishlatish",
+    "Barcha matnni bitta blokda to'liq yozish",
+    "Faqat fotosuratlardan foydalanish"
    ],
-   "e": "7 + 1 = 8."
-  },
-  {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "Bir bayt bilan nechta turli qiymatni kodlash mumkin?",
-   "a": [
-    "256",
-    "255",
-    "128",
-    "512"
-   ],
-   "e": "2⁸ = 256."
-  },
-  {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "Mantiqiy \"VA\" (AND) amali qachon rost qiymat beradi?",
-   "a": [
-    "Ikkala operand rost bo'lganda",
-    "Kamida bittasi rost bo'lganda",
-    "Ikkalasi yolg'on bo'lganda",
-    "Har doim"
-   ],
-   "e": "Kon'yunksiya."
-  },
-  {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "Mantiqiy \"YOKI\" (OR) amali qachon yolg'on qiymat beradi?",
-   "a": [
-    "Ikkala operand yolg'on bo'lganda",
-    "Ikkalasi rost bo'lganda",
-    "Bittasi rost bo'lganda",
-    "Hech qachon"
-   ],
-   "e": "Diz'yunksiya."
-  },
-  {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "\"INKOR\" (NOT) amali rost qiymatga qo'llansa nima hosil bo'ladi?",
-   "a": [
-    "Yolg'on",
-    "Rost",
-    "Noaniq",
-    "Nol va bir"
-   ],
-   "e": "Inversiya."
-  },
-  {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "A = 1, B = 0 bo'lsa, A AND B qiymati qancha?",
-   "a": [
-    "0",
-    "1",
-    "2",
-    "Aniqlab bo'lmaydi"
-   ],
-   "e": "Ikkalasi 1 bo'lishi kerak."
-  },
-  {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "A = 1, B = 0 bo'lsa, A XOR B qiymati qancha?",
-   "a": [
-    "1",
-    "0",
-    "2",
-    "Aniqlab bo'lmaydi"
-   ],
-   "e": "Qiymatlar farqli bo'lsa — 1."
-  },
-  {
-   "b": "Sanoq sistemalari va mantiq",
-   "q": "Axborot miqdorining eng kichik o'lchov birligi qaysi?",
-   "a": [
-    "Bit",
-    "Bayt",
-    "Kilobayt",
-    "Herts"
-   ],
-   "e": "1 bayt = 8 bit."
+   "e": "Infografikaning maqsadi murakkab ma'lumotni tez idrok qilinadigan vizual shaklda berish."
   }
  ],
  "kalit": "axborot texnologiyalari asoslari kasbiy faoliyatda axborot texnologiyalari media savodxonligi kompyuter savodxonligi"
