@@ -26,7 +26,7 @@ from bot.bank import QuestionBank
 from bot.data import Catalog
 from bot.db import ResultsDB
 from bot.premium import Premium
-from bot import quiz
+from bot import elon, quiz
 from claude_json import ClaudeError
 
 log = logging.getLogger("bot")
@@ -710,11 +710,13 @@ async def run() -> None:
             await bot.set_webhook(webhook_url, secret_token=webhook_secret, allowed_updates=allowed)
             log.info("Webhook rejimi: %s/tg/…", public_url)
             await dp.emit_startup(bot=bot)
+            elon_task = asyncio.create_task(elon.run(bot, db))  # noqa: F841
             backup_task = asyncio.create_task(_daily_backup(bot))  # noqa: F841
             keepalive_task = asyncio.create_task(_keepalive(bot, public_url, webhook_url, webhook_secret, allowed))  # noqa: F841
             await asyncio.Event().wait()
         else:
             await bot.delete_webhook()
+            elon_task = asyncio.create_task(elon.run(bot, db))  # noqa: F841
             await dp.start_polling(bot)
     finally:
         await runner.cleanup()
