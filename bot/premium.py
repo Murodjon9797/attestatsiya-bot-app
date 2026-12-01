@@ -33,7 +33,7 @@ class Premium:
     def __init__(self, db: ResultsDB):
         self.db = db
         self.bot: Bot | None = None
-        self.free_questions = int(os.getenv("FREE_QUESTIONS", "5"))
+        self.free_questions = int(os.getenv("FREE_QUESTIONS", "10"))
         self.plans = {
             "1oy": {"nomi": "1 oylik", "kun": 30, "narx": int(os.getenv("PRICE_1M", "40000"))},
             "3oy": {"nomi": "3 oylik", "kun": 90, "narx": int(os.getenv("PRICE_3M", "60000"))},
