@@ -6,3336 +6,3303 @@
  "savollar": [
   {
    "b": "Funksiya va limit",
-   "q": "f(x) = √(x − 3) funksiyaning aniqlanish sohasi qaysi?",
+   "q": "f(x) = √(x − 3) / ln(5 − x) funksiyaning aniqlanish sohasini toping.",
    "a": [
-    "[3; +∞)",
-    "(−∞; 3]",
-    "(3; +∞)",
-    "(−∞; +∞)"
+    "[3; 4) ∪ (4; 5)",
+    "[3; 5)",
+    "(3; 4) ∪ (4; 5)",
+    "[3; 4) ∪ (4; 5]"
    ],
-   "e": "x − 3 ≥ 0."
+   "e": "x − 3 ≥ 0, 5 − x > 0 va ln(5 − x) ≠ 0, ya'ni x ≠ 4 shartlari birgalikda [3; 4) ∪ (4; 5) ni beradi."
   },
   {
    "b": "Funksiya va limit",
-   "q": "f(x) = 1/(x² − 4) funksiyaning aniqlanish sohasi qaysi?",
+   "q": "lim (x→∞) (3x² − 5x + 1)/(2x² + 7) limitni hisoblang.",
    "a": [
-    "x ≠ ±2",
-    "x > 2",
-    "x ≠ 4",
-    "Barcha haqiqiy sonlar"
-   ],
-   "e": "Maxraj nolga teng bo'lmasligi kerak."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = ln(x + 1) funksiyaning aniqlanish sohasi qaysi?",
-   "a": [
-    "(−1; +∞)",
-    "[−1; +∞)",
-    "(0; +∞)",
-    "(−∞; −1)"
-   ],
-   "e": "Logarifm argumenti musbat."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "Qaysi funksiya juft?",
-   "a": [
-    "f(x) = x²·cos x",
-    "f(x) = x³ + x",
-    "f(x) = sin x",
-    "f(x) = eˣ"
-   ],
-   "e": "f(−x) = f(x)."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "Qaysi funksiya toq?",
-   "a": [
-    "f(x) = x³ − sin x",
-    "f(x) = x² + 1",
-    "f(x) = cos x",
-    "f(x) = |x|"
-   ],
-   "e": "f(−x) = −f(x)."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = sin(2x) funksiyaning eng kichik musbat davri qancha?",
-   "a": [
-    "π",
-    "2π",
-    "π/2",
-    "4π"
-   ],
-   "e": "T = 2π/2."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = 2x + 3 funksiyaga teskari funksiya qaysi?",
-   "a": [
-    "y = (x − 3)/2",
-    "y = (x + 3)/2",
-    "y = 2x − 3",
-    "y = 1/(2x + 3)"
-   ],
-   "e": "x = 2y + 3 dan y ni topamiz."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = x² va g(x) = x + 1 bo'lsa, f(g(x)) qanday?",
-   "a": [
-    "(x + 1)²",
-    "x² + 1",
-    "x³ + x²",
-    "x² + x + 1"
-   ],
-   "e": "Murakkab funksiya."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→2) (x² − 4)/(x − 2) qancha?",
-   "a": [
-    "4",
+    "3/2",
+    "1/7",
     "0",
-    "2",
     "∞"
    ],
-   "e": "(x − 2)(x + 2)/(x − 2) = x + 2."
+   "e": "Surat va maxrajning darajalari teng bo'lgani uchun limit bosh koeffitsiyentlar nisbatiga, ya'ni 3/2 ga teng."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→0) sin x / x qancha?",
+   "q": "lim (x→0) sin 5x / (3x) limitni hisoblang.",
    "a": [
+    "5/3",
+    "3/5",
+    "1",
+    "5"
+   ],
+   "e": "sin 5x ~ 5x ekvivalentligidan limit 5x/(3x) = 5/3 bo'ladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0) (1 + 2x)^(1/x) limitni hisoblang.",
+   "a": [
+    "e²",
+    "e",
+    "2e",
+    "√e"
+   ],
+   "e": "(1 + 2x)^(1/x) = [(1 + 2x)^(1/(2x))]² bo'lib, ikkinchi ajoyib limitga ko'ra e² ga intiladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→∞) (1 + 3/x)^(2x) limitni hisoblang.",
+   "a": [
+    "e⁶",
+    "e³",
+    "e^(3/2)",
+    "e⁵"
+   ],
+   "e": "(1 + 3/x)^(2x) = [(1 + 3/x)^(x/3)]⁶ → e⁶."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→2) (x² − 4)/(x − 2) limitni hisoblang.",
+   "a": [
+    "4",
+    "2",
+    "0",
+    "∞"
+   ],
+   "e": "0/0 aniqmaslik x² − 4 = (x − 2)(x + 2) ko'paytuvchiga ajratish bilan ochiladi va limit 2 + 2 = 4 bo'ladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→1) (x³ − 1)/(x² − 1) limitni hisoblang.",
+   "a": [
+    "3/2",
+    "2",
+    "1",
+    "3"
+   ],
+   "e": "(x − 1)(x² + x + 1) / ((x − 1)(x + 1)) qisqartirilgach x = 1 da 3/2 hosil bo'ladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0) (1 − cos x)/x² limitni hisoblang.",
+   "a": [
+    "1/2",
     "1",
     "0",
-    "∞",
-    "Mavjud emas"
+    "2"
    ],
-   "e": "Birinchi ajoyib limit."
+   "e": "1 − cos x = 2sin²(x/2) ~ x²/2 bo'lgani uchun limit 1/2 ga teng."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→0) sin 3x / x qancha?",
+   "q": "lim (x→+∞) (√(x² + x) − x) limitni hisoblang.",
+   "a": [
+    "1/2",
+    "0",
+    "1",
+    "∞"
+   ],
+   "e": "Qo'shmaga ko'paytirilsa x/(√(x² + x) + x) hosil bo'ladi va u 1/2 ga intiladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0) ln(1 + 3x)/x limitni hisoblang.",
    "a": [
     "3",
     "1",
     "1/3",
-    "0"
+    "e³"
    ],
-   "e": "3·(sin 3x/3x)."
+   "e": "ln(1 + 3x) ~ 3x ekvivalentligidan limit 3 ga teng."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→∞) (1 + 1/x)ˣ qancha?",
+   "q": "lim (x→0) (e^(2x) − 1)/sin x limitni hisoblang.",
    "a": [
-    "e",
-    "1",
-    "∞",
-    "0"
-   ],
-   "e": "Ikkinchi ajoyib limit."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→∞) (3x² + 1)/(x² − 5) qancha?",
-   "a": [
-    "3",
-    "0",
-    "∞",
-    "−1/5"
-   ],
-   "e": "Bosh koeffitsiyentlar nisbati."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→∞) (2x + 1)/(x² + 3) qancha?",
-   "a": [
-    "0",
     "2",
-    "∞",
+    "1",
+    "1/2",
+    "e²"
+   ],
+   "e": "e^(2x) − 1 ~ 2x va sin x ~ x bo'lgani uchun limit 2x/x = 2."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "Quyidagi funksiyalardan qaysi biri toq funksiya?",
+   "a": [
+    "f(x) = x³ − sin x",
+    "f(x) = x²·cos x",
+    "f(x) = x³ + 1",
+    "f(x) = x·sin x"
+   ],
+   "e": "f(−x) = −x³ + sin x = −f(x) bo'lgani uchun x³ − sin x toq funksiyadir."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "y = sin 3x + cos 2x funksiyaning eng kichik musbat davri qancha?",
+   "a": [
+    "2π",
+    "π",
+    "2π/3",
+    "6π"
+   ],
+   "e": "Qo'shiluvchilar davrlari 2π/3 va π bo'lib, ularning eng kichik umumiy karralisi 2π ga teng."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "f(x) = (x² − 1)/(x − 1) funksiya x = 1 nuqtada qanday xususiyatga ega?",
+   "a": [
+    "Bartaraf qilinadigan uzilishga ega",
+    "Birinchi tur sakrashli uzilishga ega",
+    "Ikkinchi tur uzilishga ega",
+    "Shu nuqtada uzluksiz bo'ladi"
+   ],
+   "e": "Funksiya x = 1 da aniqlanmagan, lekin limit 2 ga teng va chekli, shuning uchun uzilish bartaraf qilinadi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "f(x) = 1/(x − 2) funksiya x = 2 nuqtada qanday uzilishga ega?",
+   "a": [
+    "Ikkinchi tur uzilish",
+    "Bartaraf qilinadigan uzilish",
+    "Birinchi tur sakrashli uzilish",
+    "Uzilish yo'q, funksiya uzluksiz"
+   ],
+   "e": "Bir tomonli limitlar cheksiz (−∞ va +∞) bo'lgani uchun bu ikkinchi tur uzilishdir."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "f(x) = x/|x| funksiyaning x = 0 nuqtadagi sakrashi kattaligi qancha?",
+   "a": [
+    "2",
+    "1",
+    "0",
+    "−1"
+   ],
+   "e": "O'ngdan limit 1, chapdan limit −1, sakrash |1 − (−1)| = 2 ga teng."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "y = (2x² + 3x)/(x − 1) funksiya grafigining og'ma asimptotasini toping.",
+   "a": [
+    "y = 2x + 5",
+    "y = x + 3",
+    "y = 2x",
+    "y = x + 5"
+   ],
+   "e": "k = lim y/x = 2, b = lim (y − 2x) = lim 5x/(x − 1) = 5, demak y = 2x + 5."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "y = (3x + 1)/(x − 2) funksiya grafigining gorizontal asimptotasini ko'rsating.",
+   "a": [
+    "y = 3",
+    "x = 2",
+    "y = −1/2",
+    "y = 0"
+   ],
+   "e": "x → ∞ da funksiya bosh koeffitsiyentlar nisbati 3 ga intiladi; x = 2 esa vertikal asimptotadir."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "x → 0 da quyidagi juftliklardan qaysi biri ekvivalent cheksiz kichik funksiyalar EMAS?",
+   "a": [
+    "1 − cos x va x",
+    "tg x va x",
+    "arcsin x va x",
+    "sin x va x"
+   ],
+   "e": "1 − cos x ~ x²/2 bo'lib, x ga nisbatan yuqori tartibli cheksiz kichikdir."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "y = (2x + 1)/(x − 3) funksiyaga teskari funksiyani toping.",
+   "a": [
+    "y = (3x + 1)/(x − 2)",
+    "y = (3x + 1)/(x + 2)",
+    "y = (x − 3)/(2x + 1)",
+    "y = (2x − 1)/(x + 3)"
+   ],
+   "e": "y(x − 3) = 2x + 1 tenglikdan x = (3y + 1)/(y − 2) topiladi va o'zgaruvchilar almashtiriladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "f(x) = x² + 1 va g(x) = 2x − 3 bo'lsa, f(g(2)) qiymati nechaga teng?",
+   "a": [
+    "2",
+    "7",
+    "5",
+    "1"
+   ],
+   "e": "g(2) = 1, so'ngra f(1) = 1 + 1 = 2; 7 esa g(f(2)) qiymatidir."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (n→∞) (2ⁿ + 3ⁿ)/3ⁿ⁺¹ limitni hisoblang.",
+   "a": [
+    "1/3",
+    "1",
+    "0",
+    "2"
+   ],
+   "e": "Surat va maxraj 3ⁿ ga bo'linsa ((2/3)ⁿ + 1)/3 → 1/3 hosil bo'ladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "Ketma-ketliklar haqidagi qaysi tasdiq to'g'ri?",
+   "a": [
+    "Har qanday monoton va chegaralangan ketma-ketlik chekli limitga ega",
+    "Har qanday chegaralangan ketma-ketlik chekli limitga ega",
+    "Har qanday yaqinlashuvchi ketma-ketlik monoton bo'ladi",
+    "Monoton o'suvchi ketma-ketlik doimo yuqoridan chegaralangan"
+   ],
+   "e": "Bu Veyershtrass teoremasi; masalan (−1)ⁿ chegaralangan, lekin yaqinlashmaydi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "y = arcsin((x − 1)/2) funksiyaning aniqlanish sohasini toping.",
+   "a": [
+    "[−1; 3]",
+    "[0; 3]",
+    "[0; 2]",
+    "[1; 3]"
+   ],
+   "e": "−1 ≤ (x − 1)/2 ≤ 1 tengsizlikdan −1 ≤ x ≤ 3 kelib chiqadi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0) (tg x − sin x)/x³ limitni hisoblang.",
+   "a": [
+    "1/2",
+    "1/6",
+    "0",
     "1/3"
    ],
-   "e": "Maxraj darajasi katta."
+   "e": "tg x − sin x = tg x(1 − cos x) ~ x·x²/2, shuning uchun limit 1/2."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→∞) (x³ − x)/(2x² + 1) qancha?",
+   "q": "lim (x→0⁻) e^(1/x) chap limitni hisoblang.",
    "a": [
-    "∞",
-    "1/2",
     "0",
-    "1"
-   ],
-   "e": "Surat darajasi katta."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) (eˣ − 1)/x qancha?",
-   "a": [
+    "+∞",
     "1",
-    "0",
-    "e",
-    "∞"
+    "e"
    ],
-   "e": "Ekvivalent cheksiz kichiklar."
+   "e": "x → 0⁻ da 1/x → −∞ va e^(−∞) = 0."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→0) ln(1 + x)/x qancha?",
-   "a": [
-    "1",
-    "0",
-    "e",
-    "∞"
-   ],
-   "e": "ln(1 + x) ~ x."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) (1 − cos x)/x² qancha?",
-   "a": [
-    "1/2",
-    "1",
-    "0",
-    "2"
-   ],
-   "e": "1 − cos x ~ x²/2."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) tg x / x qancha?",
+   "q": "lim (x→∞) x·sin(1/x) limitni hisoblang.",
    "a": [
     "1",
     "0",
     "∞",
-    "π"
+    "Limit mavjud emas"
    ],
-   "e": "tg x ~ x."
+   "e": "t = 1/x → 0 almashtirish bilan limit sin t / t → 1 ga keltiriladi."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→∞) (1 + 2/x)ˣ qancha?",
+   "q": "f(x) = sin 2x / x (x ≠ 0) va f(0) = a bo'lsa, a ning qanday qiymatida funksiya x = 0 da uzluksiz bo'ladi?",
    "a": [
+    "a = 2",
+    "a = 1",
+    "a = 0",
+    "a = 1/2"
+   ],
+   "e": "Uzluksizlik uchun f(0) limitga teng bo'lishi kerak: lim sin 2x / x = 2."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→3) (√(x + 1) − 2)/(x − 3) limitni hisoblang.",
+   "a": [
+    "1/4",
+    "1/2",
+    "4",
+    "0"
+   ],
+   "e": "Qo'shmaga ko'paytirilsa 1/(√(x + 1) + 2) qoladi va x = 3 da 1/4 bo'ladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "Bolsano–Koshi teoremasiga ko'ra x³ + x − 1 = 0 tenglamaning ildizi qaysi oraliqda yotadi?",
+   "a": [
+    "(0; 1)",
+    "(1; 2)",
+    "(−1; 0)",
+    "(2; 3)"
+   ],
+   "e": "f(0) = −1 < 0 va f(1) = 1 > 0, uzluksiz funksiya ishorasini o'zgartirgani uchun (0; 1) da ildiz bor."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→∞) ((x + 2)/(x − 1))^x limitni hisoblang.",
+   "a": [
+    "e³",
+    "e",
     "e²",
-    "e",
-    "2",
-    "1"
+    "e^(1/3)"
    ],
-   "e": "[(1 + 2/x)^(x/2)]²."
+   "e": "(x + 2)/(x − 1) = 1 + 3/(x − 1) bo'lgani uchun ikkinchi ajoyib limitga ko'ra natija e³."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→3) (x² − 9)/(x² − 3x) qancha?",
+   "q": "lim (x→0) arctg 4x / sin 2x limitni hisoblang.",
    "a": [
     "2",
-    "0",
-    "3",
-    "6"
+    "1/2",
+    "4",
+    "1"
    ],
-   "e": "(x + 3)/x = 6/3."
+   "e": "arctg 4x ~ 4x va sin 2x ~ 2x ekvivalentliklaridan limit 4x/(2x) = 2."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→0) (√(1 + x) − 1)/x qancha?",
+   "q": "lim (x→+∞) √(4x² + 1)/(x + 5) limitni hisoblang.",
+   "a": [
+    "2",
+    "4",
+    "1",
+    "0"
+   ],
+   "e": "Surat va maxraj x ga bo'linsa √(4 + 1/x²)/(1 + 5/x) → √4 = 2."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0) (5ˣ − 1)/x limitni hisoblang.",
+   "a": [
+    "ln 5",
+    "5",
+    "1",
+    "5·ln 5"
+   ],
+   "e": "(aˣ − 1)/x → ln a muhim limitidan natija ln 5."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "Cheksiz kichik va cheksiz katta funksiyalar haqidagi qaysi tasdiq NOTO'G'RI?",
+   "a": [
+    "Ikki cheksiz katta funksiyaning ayirmasi har doim cheksiz katta bo'ladi",
+    "Ikki cheksiz kichik funksiyaning ko'paytmasi cheksiz kichik bo'ladi",
+    "Chegaralangan funksiya bilan cheksiz kichikning ko'paytmasi cheksiz kichik",
+    "Noldan farqli cheksiz kichikka teskari funksiya cheksiz katta bo'ladi"
+   ],
+   "e": "∞ − ∞ aniqmaslik bo'lib, ayirma chekli songa yoki nolga intilishi ham mumkin."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "Quyidagi ifodalardan qaysi biri aniqmaslik EMAS?",
+   "a": [
+    "0/∞",
+    "1^∞",
+    "∞ − ∞",
+    "0·∞"
+   ],
+   "e": "Surat nolga, maxraj cheksizlikka intilsa kasr albatta nolga intiladi, shuning uchun 0/∞ aniqmaslik emas."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "f(x) = |x − 2| + |x + 1| funksiyaning eng kichik qiymati qancha?",
+   "a": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "e": "−1 ≤ x ≤ 2 oraliqda f(x) = (2 − x) + (x + 1) = 3 o'zgarmas, tashqarida esa qiymat kattaroq."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "f(x) = ln((1 − x)/(1 + x)) funksiya juft-toqligi bo'yicha qanday?",
+   "a": [
+    "Toq, grafigi koordinata boshiga nisbatan simmetrik",
+    "Juft, chunki f(−x) = f(x) bajariladi",
+    "Juft ham, toq ham emas",
+    "Toq, grafigi Ox o'qiga nisbatan simmetrik"
+   ],
+   "e": "Soha (−1; 1) simmetrik va f(−x) = ln((1 + x)/(1 − x)) = −f(x) bo'lgani uchun funksiya toq."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0⁺) x·ln x limitni hisoblang.",
+   "a": [
+    "0",
+    "−∞",
+    "1",
+    "−1"
+   ],
+   "e": "x·ln x = ln x / (1/x) ko'rinishida Lopital qoidasi qo'llansa −x → 0 hosil bo'ladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "x → +∞ da quyidagi funksiyalardan qaysi biri eng tez o'sadi?",
+   "a": [
+    "2ˣ",
+    "x¹⁰⁰",
+    "(ln x)¹⁰⁰",
+    "x·ln x"
+   ],
+   "e": "Ko'rsatkichli funksiya har qanday darajali va logarifmik funksiyadan tezroq o'sadi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→π/2) (1 − sin x)/(π/2 − x)² limitni hisoblang.",
+   "a": [
+    "1/2",
+    "1/4",
+    "1",
+    "0"
+   ],
+   "e": "t = π/2 − x almashtirishda 1 − sin x = 1 − cos t ~ t²/2, demak limit 1/2."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0) (sin 3x − sin x)/x limitni hisoblang.",
+   "a": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "e": "sin 3x/x → 3 va sin x/x → 1, ayirma 3 − 1 = 2."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "y = 2^(−x²) funksiyaning qiymatlar sohasini toping.",
+   "a": [
+    "(0; 1]",
+    "(0; +∞)",
+    "[0; 1]",
+    "(0; 1)"
+   ],
+   "e": "−x² ≤ 0 bo'lgani uchun 0 < 2^(−x²) ≤ 1, maksimum 1 qiymat x = 0 da erishiladi."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "y = 3 − 2sin x funksiyaning qiymatlar sohasini toping.",
+   "a": [
+    "[1; 5]",
+    "[2; 4]",
+    "[−1; 5]",
+    "[1; 3]"
+   ],
+   "e": "−1 ≤ sin x ≤ 1 bo'lgani uchun 3 − 2 ≤ y ≤ 3 + 2."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→∞) (x + sin x)/(2x − cos x) limitni hisoblang.",
    "a": [
     "1/2",
     "1",
     "0",
-    "2"
+    "Limit mavjud emas"
    ],
-   "e": "Qo'shmasiga ko'paytirish."
+   "e": "sin x va cos x chegaralangan, x ga bo'lgach ular nolga intiladi va limit 1/2 qoladi."
   },
   {
    "b": "Funksiya va limit",
-   "q": "lim (x→1) (x³ − 1)/(x − 1) qancha?",
+   "q": "Boshlang'ich summa P yillik r stavka bilan uzluksiz (har onda) foizga qo'yilsa, t yildan keyingi summa qanday formula bilan topiladi?",
    "a": [
-    "3",
+    "S = P·e^(rt)",
+    "S = P(1 + rt)",
+    "S = P(1 + r)^t",
+    "S = P·r^t"
+   ],
+   "e": "(1 + r/n)^(nt) ifodaning n → ∞ dagi limiti e^(rt) ga teng."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→a) f(x) = A ning Koshi bo'yicha ta'rifini ko'rsating.",
+   "a": [
+    "∀ε > 0 ∃δ > 0: 0 < |x − a| < δ ⇒ |f(x) − A| < ε",
+    "∃ε > 0 ∀δ > 0: 0 < |x − a| < δ ⇒ |f(x) − A| < ε",
+    "∀δ > 0 ∃ε > 0: |f(x) − A| < ε ⇒ 0 < |x − a| < δ",
+    "∀ε > 0 ∃δ > 0: |f(x) − A| < ε ⇒ 0 < |x − a| < δ"
+   ],
+   "e": "Har qanday ε uchun shunday δ topilishi kerakki, x ning a ga δ-yaqinligidan f(x) ning A ga ε-yaqinligi kelib chiqsin."
+  },
+  {
+   "b": "Funksiya va limit",
+   "q": "lim (x→0) (1 + sin x)^(1/x) limitni hisoblang.",
+   "a": [
+    "e",
     "1",
-    "0",
+    "e⁻¹",
     "∞"
    ],
-   "e": "x² + x + 1 → 3."
+   "e": "1^∞ aniqmaslik: limit e^(lim sin x / x) = e¹ = e."
   },
   {
    "b": "Funksiya va limit",
-   "q": "Funksiya x₀ nuqtada uzluksiz bo'lishi uchun qanday shart bajarilishi kerak?",
+   "q": "lim (x→∞) (x³ + 2x)/(5x² − 1) limitni hisoblang.",
    "a": [
-    "lim f(x) = f(x₀)",
-    "f(x₀) = 0",
-    "f(x₀) mavjud bo'lmasligi",
-    "Funksiya x₀ da cheksiz bo'lishi"
+    "∞",
+    "1/5",
+    "0",
+    "2/5"
    ],
-   "e": "Chap va o'ng limitlar teng va funksiya qiymatiga teng."
+   "e": "Suratning darajasi maxrajnikidan katta bo'lgani uchun kasr cheksiz o'sadi."
   },
   {
    "b": "Funksiya va limit",
-   "q": "f(x) = 1/x funksiyaning x = 0 nuqtadagi uzilishi qanday turda?",
-   "a": [
-    "II tur uzilish",
-    "I tur bartaraf etiladigan",
-    "Sakrash (I tur)",
-    "Uzluksiz"
-   ],
-   "e": "Bir tomonlama limitlar cheksiz."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = sin x / x funksiyaning x = 0 dagi uzilishi qanday?",
-   "a": [
-    "Bartaraf etiladigan uzilish",
-    "II tur uzilish",
-    "Sakrash",
-    "Uzilish yo'q"
-   ],
-   "e": "Limit mavjud (1), lekin f(0) aniqlanmagan."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = |x|/x funksiyaning x = 0 dagi uzilishi qanday?",
-   "a": [
-    "Sakrash (I tur)",
-    "Bartaraf etiladigan",
-    "II tur",
-    "Uzilish yo'q"
-   ],
-   "e": "Chapda −1, o'ngda +1."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "Cheksiz kichik funksiya deb nimaga aytiladi?",
-   "a": [
-    "Limiti nolga teng funksiyaga",
-    "Qiymati har doim manfiy funksiyaga",
-    "Limiti cheksiz bo'lgan funksiyaga",
-    "O'zgarmas funksiyaga"
-   ],
-   "e": "α(x) → 0."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "x → 0 da qaysi juftlik ekvivalent cheksiz kichiklar?",
-   "a": [
-    "sin x va x",
-    "x va x²",
-    "cos x va x",
-    "eˣ va x"
-   ],
-   "e": "sin x ~ x."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (n→∞) (n + 1)/n qancha?",
+   "q": "lim (x→1) ln x/(x − 1) limitni hisoblang.",
    "a": [
     "1",
     "0",
-    "∞",
-    "2"
-   ],
-   "e": "1 + 1/n → 1."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "Sonlar ketma-ketligi aₙ = 1/n ning limiti qancha?",
-   "a": [
-    "0",
-    "1",
-    "∞",
-    "Mavjud emas"
-   ],
-   "e": "Cheksiz kichik ketma-ketlik."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "aₙ = (−1)ⁿ ketma-ketligining limiti haqida nima deyish mumkin?",
-   "a": [
-    "Limiti mavjud emas",
-    "Limiti 1",
-    "Limiti 0",
-    "Limiti −1"
-   ],
-   "e": "Ikki qiymat atrofida tebranadi."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "Kesmada uzluksiz funksiya haqidagi Veyershtrass teoremasi nimani ta'kidlaydi?",
-   "a": [
-    "Funksiya kesmada eng katta va eng kichik qiymatga erishadi",
-    "Funksiya kesmada har doim o'suvchi",
-    "Funksiya kesmada nolga teng",
-    "Funksiyaning hosilasi mavjud"
-   ],
-   "e": "Chegaralanganlik ham."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "Bolsano–Koshi teoremasiga ko'ra f(a) va f(b) har xil ishorali bo'lsa (f uzluksiz)...",
-   "a": [
-    "(a; b) da kamida bitta ildiz bor",
-    "(a; b) da ildiz yo'q",
-    "f har doim o'suvchi",
-    "f(a) = f(b)"
-   ],
-   "e": "Tenglamalarni taqribiy yechishda (kesmani teng ikkiga bo'lish)."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→+∞) arctg x qancha?",
-   "a": [
-    "π/2",
-    "0",
-    "π",
+    "e",
     "∞"
    ],
-   "e": "Gorizontal asimptota y = π/2."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0⁺) ln x qancha?",
-   "a": [
-    "−∞",
-    "0",
-    "1",
-    "+∞"
-   ],
-   "e": "Vertikal asimptota x = 0."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "y = (2x + 1)/(x − 3) funksiyaning vertikal asimptotasi qaysi?",
-   "a": [
-    "x = 3",
-    "x = −1/2",
-    "y = 2",
-    "x = 2"
-   ],
-   "e": "Maxraj nolga aylanadi."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "y = (2x + 1)/(x − 3) funksiyaning gorizontal asimptotasi qaysi?",
-   "a": [
-    "y = 2",
-    "y = 0",
-    "x = 3",
-    "y = −1/3"
-   ],
-   "e": "x → ∞ dagi limit."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "y = x + 1/x funksiyaning og'ma asimptotasi qaysi?",
-   "a": [
-    "y = x",
-    "y = 1",
-    "x = 0",
-    "y = 2x"
-   ],
-   "e": "k = 1, b = 0."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) x·sin(1/x) qancha?",
-   "a": [
-    "0",
-    "1",
-    "∞",
-    "Mavjud emas"
-   ],
-   "e": "Chegaralangan × cheksiz kichik."
+   "e": "t = x − 1 almashtirishda ln(1 + t)/t → 1."
   },
   {
    "b": "Hosila",
-   "q": "Funksiya hosilasining ta'rifi qaysi?",
+   "q": "f(x) funksiyaning x₀ nuqtadagi hosilasi ta'rifini ko'rsating.",
    "a": [
-    "f′(x) = lim (Δx→0) Δy/Δx",
-    "f′(x) = lim (Δx→∞) Δy·Δx",
-    "f′(x) = Δy + Δx",
-    "f′(x) = f(x)/x"
+    "lim (Δx→0) [f(x₀ + Δx) − f(x₀)]/Δx",
+    "lim (Δx→0) [f(x₀ + Δx) − f(x₀)]",
+    "lim (Δx→∞) [f(x₀ + Δx) − f(x₀)]/Δx",
+    "lim (Δx→0) Δx/[f(x₀ + Δx) − f(x₀)]"
    ],
-   "e": "Orttirmalar nisbatining limiti."
+   "e": "Hosila — funksiya orttirmasining argument orttirmasiga nisbatining Δx → 0 dagi limiti."
   },
   {
    "b": "Hosila",
-   "q": "Hosilaning geometrik ma'nosi nima?",
+   "q": "f′(x₀) ning geometrik ma'nosi nima?",
    "a": [
-    "Urinmaning burchak koeffitsiyenti",
-    "Egri chiziq ostidagi yuzaning qiymati",
-    "Egri chiziq yoyining uzunligi",
-    "Funksiyaning eng katta qiymati"
+    "x₀ nuqtadagi urinmaning burchak koeffitsiyenti",
+    "x₀ nuqtadagi normalning og'ish burchagi",
+    "Grafikning x₀ nuqtadagi ordinatasi",
+    "Egri chiziq ostidagi yuzaning qiymati"
    ],
-   "e": "f′(x₀) = tg α."
+   "e": "f′(x₀) = tg α, bu yerda α — urinmaning Ox o'qi bilan hosil qilgan burchagi."
   },
   {
    "b": "Hosila",
-   "q": "Hosilaning mexanik ma'nosi nima?",
+   "q": "Nuqta s(t) = t³ − 6t² + 5 (m) qonun bo'yicha harakatlanadi. t = 3 s da uning tezlanishi qancha?",
    "a": [
-    "Oniy tezlik",
-    "Bosib o'tilgan yo'l",
-    "Massa",
-    "Kuch impulsi"
+    "6 m/s²",
+    "−9 m/s²",
+    "18 m/s²",
+    "0 m/s²"
    ],
-   "e": "v = s′(t)."
+   "e": "a(t) = s″(t) = 6t − 12, t = 3 da a = 6 m/s²; −9 esa shu paytdagi tezlik."
   },
   {
    "b": "Hosila",
-   "q": "(xⁿ)′ qanday?",
+   "q": "y = x² − 3x egri chiziqqa abssissasi x = 1 bo'lgan nuqtada o'tkazilgan urinma tenglamasini toping.",
    "a": [
-    "n·xⁿ⁻¹",
-    "xⁿ⁺¹/(n + 1)",
-    "n·xⁿ",
-    "xⁿ⁻¹"
+    "y = −x − 1",
+    "y = 1 − x",
+    "y = x − 3",
+    "y = −2x"
    ],
-   "e": "Darajali funksiya hosilasi."
+   "e": "y(1) = −2, y′(1) = 2 − 3 = −1, urinma y + 2 = −(x − 1), ya'ni y = −x − 1."
   },
   {
    "b": "Hosila",
-   "q": "(x⁵)′ qanday?",
+   "q": "y = x²·eˣ funksiyaning hosilasini toping.",
    "a": [
-    "5x⁴",
-    "x⁶/6",
-    "5x⁵",
-    "4x⁵"
+    "eˣ(x² + 2x)",
+    "2x·eˣ",
+    "eˣ(x² + 2)",
+    "x²eˣ + 2x"
    ],
-   "e": "n·xⁿ⁻¹."
+   "e": "Ko'paytma qoidasi: (x²)′eˣ + x²(eˣ)′ = 2xeˣ + x²eˣ."
   },
   {
    "b": "Hosila",
-   "q": "(√x)′ qanday?",
+   "q": "y = ln(sin x) funksiyaning hosilasini toping.",
    "a": [
-    "1/(2√x)",
-    "2√x",
-    "√x/2",
-    "1/√x"
+    "ctg x",
+    "1/sin x",
+    "tg x",
+    "−ctg x"
    ],
-   "e": "(x^(1/2))′."
+   "e": "Murakkab funksiya hosilasi: (1/sin x)·cos x = ctg x."
   },
   {
    "b": "Hosila",
-   "q": "(1/x)′ qanday?",
+   "q": "y = (x − 1)/(x + 1) funksiyaning hosilasini toping.",
+   "a": [
+    "2/(x + 1)²",
+    "−2/(x + 1)²",
+    "1/(x + 1)²",
+    "2x/(x + 1)²"
+   ],
+   "e": "[(x + 1) − (x − 1)]/(x + 1)² = 2/(x + 1)²."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = sin²(3x) funksiyaning hosilasini toping.",
+   "a": [
+    "3sin 6x",
+    "sin 6x",
+    "6sin 3x",
+    "6cos 3x"
+   ],
+   "e": "y′ = 2sin 3x·cos 3x·3 = 3sin 6x."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = xˣ (x > 0) funksiyaning hosilasini toping.",
+   "a": [
+    "xˣ(ln x + 1)",
+    "x·xˣ⁻¹",
+    "xˣ·ln x",
+    "xˣ⁻¹(x + 1)"
+   ],
+   "e": "Logarifmlash: ln y = x ln x, y′/y = ln x + 1, demak y′ = xˣ(ln x + 1)."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = arcsin √x funksiyaning hosilasini toping.",
+   "a": [
+    "1/(2√(x − x²))",
+    "1/√(1 − x)",
+    "1/(2√(1 − x))",
+    "1/√(x − x²)"
+   ],
+   "e": "y′ = 1/√(1 − x) · 1/(2√x) = 1/(2√(x(1 − x)))."
+  },
+  {
+   "b": "Hosila",
+   "q": "x² + y² = 25 aylananing (3; 4) nuqtasida y′ qiymatini toping.",
+   "a": [
+    "−3/4",
+    "3/4",
+    "−4/3",
+    "4/3"
+   ],
+   "e": "Oshkormas differensiallash: 2x + 2yy′ = 0, y′ = −x/y = −3/4."
+  },
+  {
+   "b": "Hosila",
+   "q": "x = cos t, y = sin t parametrik funksiya uchun dy/dx ni toping.",
+   "a": [
+    "−ctg t",
+    "ctg t",
+    "−tg t",
+    "tg t"
+   ],
+   "e": "dy/dx = y′ₜ/x′ₜ = cos t/(−sin t) = −ctg t."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = ln x funksiyaning ikkinchi tartibli hosilasini toping.",
    "a": [
     "−1/x²",
     "1/x²",
-    "ln x",
-    "−1/x"
+    "−1/x",
+    "2/x³"
    ],
-   "e": "(x⁻¹)′."
+   "e": "y′ = 1/x, y″ = −1/x²."
   },
   {
    "b": "Hosila",
-   "q": "(sin x)′ qanday?",
+   "q": "y = e^(2x) funksiyaning n-tartibli hosilasini toping.",
    "a": [
-    "cos x",
-    "−cos x",
-    "sin x",
-    "−sin x"
+    "2ⁿ·e^(2x)",
+    "2n·e^(2x)",
+    "2·e^(2x)",
+    "n·e^(2nx)"
    ],
-   "e": "Asosiy formula."
+   "e": "Har bir differensiallashda 2 ko'paytuvchi chiqadi, n martada 2ⁿ to'planadi."
   },
   {
    "b": "Hosila",
-   "q": "(cos x)′ qanday?",
+   "q": "y = sin x funksiyaning n-tartibli hosilasini toping.",
    "a": [
-    "−sin x",
-    "sin x",
-    "cos x",
-    "−cos x"
+    "sin(x + nπ/2)",
+    "cos(x + nπ)",
+    "(−1)ⁿ·sin x",
+    "sin(x + nπ)"
    ],
-   "e": "Asosiy formula."
+   "e": "Har bir differensiallash argumentni π/2 ga suradi: (sin x)′ = cos x = sin(x + π/2)."
   },
   {
    "b": "Hosila",
-   "q": "(tg x)′ qanday?",
+   "q": "y = x³ funksiyaning x = 2, dx = 0,01 bo'lgandagi differensialini hisoblang.",
    "a": [
-    "1/cos²x",
-    "−1/sin²x",
-    "1/sin²x",
-    "ctg x"
+    "0,12",
+    "0,08",
+    "0,012",
+    "1,2"
    ],
-   "e": "(ctg x)′ = −1/sin²x."
+   "e": "dy = 3x²dx = 3·4·0,01 = 0,12."
   },
   {
    "b": "Hosila",
-   "q": "(eˣ)′ qanday?",
-   "a": [
-    "eˣ",
-    "x·eˣ⁻¹",
-    "eˣ/x",
-    "ln x"
-   ],
-   "e": "Eksponenta hosilasi o'ziga teng."
-  },
-  {
-   "b": "Hosila",
-   "q": "(aˣ)′ qanday?",
-   "a": [
-    "aˣ·ln a",
-    "x·aˣ⁻¹",
-    "aˣ/ln a",
-    "aˣ"
-   ],
-   "e": "a > 0, a ≠ 1."
-  },
-  {
-   "b": "Hosila",
-   "q": "(ln x)′ qanday?",
-   "a": [
-    "1/x",
-    "ln x/x",
-    "eˣ",
-    "x·ln x"
-   ],
-   "e": "x > 0."
-  },
-  {
-   "b": "Hosila",
-   "q": "(arcsin x)′ qanday?",
-   "a": [
-    "1/√(1 − x²)",
-    "−1/√(1 − x²)",
-    "1/(1 + x²)",
-    "√(1 − x²)"
-   ],
-   "e": "|x| < 1."
-  },
-  {
-   "b": "Hosila",
-   "q": "(arctg x)′ qanday?",
-   "a": [
-    "1/(1 + x²)",
-    "1/√(1 − x²)",
-    "−1/(1 + x²)",
-    "1 + x²"
-   ],
-   "e": "Asosiy formula."
-  },
-  {
-   "b": "Hosila",
-   "q": "Ko'paytma hosilasi (u·v)′ qanday?",
-   "a": [
-    "u′v + uv′",
-    "u′v′",
-    "u′v − uv′",
-    "u′/v′"
-   ],
-   "e": "Leybnits qoidasi."
-  },
-  {
-   "b": "Hosila",
-   "q": "Bo'linma hosilasi (u/v)′ qanday?",
-   "a": [
-    "(u′v − uv′)/v²",
-    "(u′v + uv′)/v²",
-    "u′/v′",
-    "(uv′ − u′v)/v"
-   ],
-   "e": "v ≠ 0."
-  },
-  {
-   "b": "Hosila",
-   "q": "Murakkab funksiya hosilasi [f(g(x))]′ qanday?",
-   "a": [
-    "f′(g(x))·g′(x)",
-    "f′(x)·g′(x)",
-    "f′(g′(x))",
-    "f(g′(x))"
-   ],
-   "e": "Zanjir qoidasi."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = (3x + 2)⁴ funksiya hosilasi qanday?",
-   "a": [
-    "12(3x + 2)³",
-    "4(3x + 2)³",
-    "3(3x + 2)⁴",
-    "(3x + 2)³"
-   ],
-   "e": "4(3x + 2)³·3."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = sin(x²) funksiya hosilasi qanday?",
-   "a": [
-    "2x·cos(x²)",
-    "cos(x²)",
-    "2x·sin(x²)",
-    "cos(2x)"
-   ],
-   "e": "Zanjir qoidasi."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = e^(3x) funksiya hosilasi qanday?",
-   "a": [
-    "3e^(3x)",
-    "e^(3x)",
-    "3x·e^(3x−1)",
-    "e^(3x)/3"
-   ],
-   "e": "(e^u)′ = e^u·u′."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = ln(x² + 1) funksiya hosilasi qanday?",
-   "a": [
-    "2x/(x² + 1)",
-    "1/(x² + 1)",
-    "2x·ln(x² + 1)",
-    "(x² + 1)/2x"
-   ],
-   "e": "u′/u."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = x·eˣ funksiya hosilasi qanday?",
-   "a": [
-    "eˣ(x + 1)",
-    "eˣ",
-    "x·eˣ",
-    "eˣ(x − 1)"
-   ],
-   "e": "u′v + uv′."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = x²·ln x funksiya hosilasi qanday?",
-   "a": [
-    "2x·ln x + x",
-    "2x·ln x − x",
-    "2x·ln x",
-    "2x + 1/x"
-   ],
-   "e": "2x·ln x + x²·(1/x)."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = x³ − 3x² + 5 funksiyaning x = 1 dagi hosilasi qancha?",
-   "a": [
-    "−3",
-    "3",
-    "0",
-    "6"
-   ],
-   "e": "3x² − 6x → 3 − 6."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = x² funksiyaga x = 3 nuqtada o'tkazilgan urinma burchak koeffitsiyenti qancha?",
-   "a": [
-    "6",
-    "9",
-    "3",
-    "2"
-   ],
-   "e": "y′ = 2x."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = x² funksiyaga (1; 1) nuqtada o'tkazilgan urinma tenglamasi qaysi?",
-   "a": [
-    "y = 2x − 1",
-    "y = 2x + 1",
-    "y = x",
-    "y = x + 1"
-   ],
-   "e": "y − 1 = 2(x − 1)."
-  },
-  {
-   "b": "Hosila",
-   "q": "Ikkinchi tartibli hosila (x⁴)″ qanday?",
-   "a": [
-    "12x²",
-    "4x³",
-    "24x",
-    "x²"
-   ],
-   "e": "(4x³)′."
-  },
-  {
-   "b": "Hosila",
-   "q": "(sin x)″ qanday?",
-   "a": [
-    "−sin x",
-    "cos x",
-    "sin x",
-    "−cos x"
-   ],
-   "e": "(cos x)′."
-  },
-  {
-   "b": "Hosila",
-   "q": "Ikkinchi tartibli hosilaning mexanik ma'nosi nima?",
-   "a": [
-    "Tezlanish",
-    "Tezlik",
-    "Yo'l",
-    "Kuch momenti"
-   ],
-   "e": "a = s″(t)."
-  },
-  {
-   "b": "Hosila",
-   "q": "Nuqta s = t³ − 2t qonun bo'yicha harakatlanmoqda. t = 2 s da tezlanish qancha?",
-   "a": [
-    "12",
-    "10",
-    "6",
-    "4"
-   ],
-   "e": "s″ = 6t."
-  },
-  {
-   "b": "Hosila",
-   "q": "Funksiya differensiali qanday ifodalanadi?",
-   "a": [
-    "dy = f′(x)·dx",
-    "dy = f(x)·dx",
-    "dy = f′(x)/dx",
-    "dy = f″(x)·dx²"
-   ],
-   "e": "Orttirmaning bosh chiziqli qismi."
-  },
-  {
-   "b": "Hosila",
-   "q": "Differensial yordamida taqribiy hisoblash formulasi qaysi?",
-   "a": [
-    "f(x₀ + Δx) ≈ f(x₀) + f′(x₀)·Δx",
-    "f(x₀ + Δx) ≈ f′(x₀)·Δx",
-    "f(x₀ + Δx) ≈ f(x₀)·Δx",
-    "f(x₀ + Δx) ≈ f(x₀)/Δx"
-   ],
-   "e": "Chiziqli yaqinlashish."
-  },
-  {
-   "b": "Hosila",
-   "q": "√4,02 ni differensial yordamida taxminan hisoblang.",
+   "q": "Differensial yordamida √4,02 ning taqribiy qiymatini toping.",
    "a": [
     "2,005",
     "2,01",
     "2,02",
-    "2,0005"
+    "2,0025"
    ],
-   "e": "2 + 0,02/(2·2)."
+   "e": "√(x + Δx) ≈ √x + Δx/(2√x) = 2 + 0,02/4 = 2,005."
   },
   {
    "b": "Hosila",
-   "q": "Oshkormas funksiya x² + y² = 25 uchun y′ qanday?",
+   "q": "Quyidagi funksiyalardan qaysi biri x = 0 nuqtada uzluksiz, lekin differensiallanuvchi emas?",
    "a": [
-    "−x/y",
-    "x/y",
-    "−y/x",
-    "2x + 2y"
+    "y = |x|",
+    "y = x·|x|",
+    "y = x²",
+    "y = eˣ"
    ],
-   "e": "2x + 2y·y′ = 0."
+   "e": "|x| uchun x = 0 da chap hosila −1, o'ng hosila 1, ular teng emas."
   },
   {
    "b": "Hosila",
-   "q": "Parametrik funksiya x = t², y = t³ uchun dy/dx qanday?",
+   "q": "Hosila haqidagi qaysi tasdiq NOTO'G'RI?",
    "a": [
-    "3t/2",
-    "2t/3",
-    "3t²",
-    "t"
+    "Nuqtada uzluksiz funksiya shu nuqtada albatta differensiallanuvchi",
+    "Nuqtada differensiallanuvchi funksiya shu nuqtada uzluksiz",
+    "Yig'indining hosilasi hosilalar yig'indisiga teng",
+    "O'zgarmas ko'paytuvchini hosila belgisidan chiqarish mumkin"
    ],
-   "e": "(3t²)/(2t)."
+   "e": "Uzluksizlik differensiallanuvchanlik uchun yetarli emas, masalan |x| funksiya x = 0 da."
   },
   {
    "b": "Hosila",
-   "q": "Lopital qoidasi qanday noaniqliklarni ochishda qo'llaniladi?",
+   "q": "Bo'linmaning hosilasi (u/v)′ formulasini ko'rsating.",
    "a": [
-    "0/0 va ∞/∞",
-    "Faqat 1 + 1",
-    "Faqat 0 + 0",
-    "Faqat aniq qiymatlar"
+    "(u′v − uv′)/v²",
+    "(u′v + uv′)/v²",
+    "(uv′ − u′v)/v²",
+    "(u′v − uv′)/v"
    ],
-   "e": "Hosilalar nisbati limiti."
+   "e": "Bo'linma qoidasi: suratda u′v − uv′, maxrajda v²."
   },
   {
    "b": "Hosila",
-   "q": "Lopital qoidasi bo'yicha lim (x→0) (x − sin x)/x³ qancha?",
+   "q": "y = tg(x²) funksiyaning hosilasini toping.",
    "a": [
-    "1/6",
-    "0",
-    "1",
+    "2x/cos²(x²)",
+    "1/cos²(x²)",
+    "2x/sin²x",
+    "2x/cos²x"
+   ],
+   "e": "(tg u)′ = u′/cos²u, bu yerda u = x², u′ = 2x."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = log₃(2x + 1) funksiyaning hosilasini toping.",
+   "a": [
+    "2/((2x + 1)·ln 3)",
+    "1/((2x + 1)·ln 3)",
+    "2/(2x + 1)",
+    "2·ln 3/(2x + 1)"
+   ],
+   "e": "(logₐu)′ = u′/(u·ln a), bu yerda u′ = 2."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = 5^(x²) funksiyaning hosilasini toping.",
+   "a": [
+    "2x·5^(x²)·ln 5",
+    "x²·5^(x² − 1)",
+    "5^(x²)·ln 5",
+    "2x·5^(x²)"
+   ],
+   "e": "(aᵘ)′ = aᵘ·ln a·u′, u′ = 2x."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = arctg(1/x) funksiyaning hosilasini toping.",
+   "a": [
+    "−1/(x² + 1)",
+    "1/(x² + 1)",
+    "−x²/(x² + 1)",
+    "−1/(x²(x² + 1))"
+   ],
+   "e": "y′ = 1/(1 + 1/x²)·(−1/x²) = −1/(x² + 1)."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = √(1 + x²) funksiyaning hosilasini toping.",
+   "a": [
+    "x/√(1 + x²)",
+    "1/(2√(1 + x²))",
+    "2x/√(1 + x²)",
+    "x/(1 + x²)"
+   ],
+   "e": "y′ = 2x/(2√(1 + x²)) = x/√(1 + x²)."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = cos³x funksiyaning hosilasini toping.",
+   "a": [
+    "−3cos²x·sin x",
+    "3cos²x·sin x",
+    "−3sin x·cos x",
+    "−sin³x"
+   ],
+   "e": "y′ = 3cos²x·(cos x)′ = −3cos²x·sin x."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = e^(sin x) funksiyaning hosilasini toping.",
+   "a": [
+    "cos x·e^(sin x)",
+    "sin x·e^(sin x)",
+    "e^(cos x)",
+    "cos x·e^(cos x)"
+   ],
+   "e": "(eᵘ)′ = eᵘ·u′, bu yerda u′ = cos x."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = x³/3 egri chiziqqa x = 1 nuqtada o'tkazilgan urinma Ox o'qi bilan qanday burchak hosil qiladi?",
+   "a": [
+    "45°",
+    "30°",
+    "60°",
+    "0°"
+   ],
+   "e": "y′(1) = 1² = 1 = tg α, demak α = 45°."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = x² parabolaga (1; 1) nuqtada o'tkazilgan normal tenglamasini toping.",
+   "a": [
+    "y = −x/2 + 3/2",
+    "y = 2x − 1",
+    "y = −2x + 3",
+    "y = x/2 + 1/2"
+   ],
+   "e": "Urinma koeffitsiyenti 2, normalniki −1/2: y − 1 = −(x − 1)/2."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = x² − 4x + 1 parabolaning qaysi nuqtasida o'tkazilgan urinma Ox o'qiga parallel?",
+   "a": [
+    "(2; −3)",
+    "(0; 1)",
+    "(4; 1)",
+    "(−2; 13)"
+   ],
+   "e": "y′ = 2x − 4 = 0 dan x = 2, y(2) = 4 − 8 + 1 = −3."
+  },
+  {
+   "b": "Hosila",
+   "q": "Murakkab funksiya hosilasi [f(g(x))]′ qanday hisoblanadi?",
+   "a": [
+    "f′(g(x))·g′(x)",
+    "f′(x)·g′(x)",
+    "f′(g′(x))",
+    "f′(g(x)) + g′(x)"
+   ],
+   "e": "Tashqi funksiya hosilasi ichki funksiya hosilasiga ko'paytiriladi (zanjir qoidasi)."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = ln(x + √(x² + 1)) funksiyaning hosilasini toping.",
+   "a": [
+    "1/√(x² + 1)",
+    "1/(x + √(x² + 1))",
+    "x/√(x² + 1)",
+    "1/√(x² − 1)"
+   ],
+   "e": "y′ = (1 + x/√(x² + 1))/(x + √(x² + 1)) = 1/√(x² + 1)."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = x·ln x − x funksiyaning hosilasini toping.",
+   "a": [
+    "ln x",
+    "ln x − 1",
+    "1/x − 1",
+    "ln x + 1"
+   ],
+   "e": "(x ln x)′ = ln x + 1, undan 1 ayirilsa ln x qoladi."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = x·eˣ funksiyaning ikkinchi tartibli hosilasini toping.",
+   "a": [
+    "(x + 2)eˣ",
+    "(x + 1)eˣ",
+    "x·eˣ",
+    "2eˣ"
+   ],
+   "e": "y′ = (x + 1)eˣ, y″ = eˣ + (x + 1)eˣ = (x + 2)eˣ."
+  },
+  {
+   "b": "Hosila",
+   "q": "O'tkazgich ko'ndalang kesimidan o'tgan zaryad q(t) = 3t² + 2t (Kl) qonun bilan o'zgaradi. t = 2 s dagi tok kuchi qancha?",
+   "a": [
+    "14 A",
+    "16 A",
+    "12 A",
+    "8 A"
+   ],
+   "e": "I = q′(t) = 6t + 2, t = 2 da I = 14 A; 16 esa zaryadning o'zi."
+  },
+  {
+   "b": "Hosila",
+   "q": "Ikki funksiya ko'paytmasining ikkinchi hosilasi (uv)″ ni ko'rsating (Leybnis formulasi).",
+   "a": [
+    "u″v + 2u′v′ + uv″",
+    "u″v + u′v′ + uv″",
+    "u″v + uv″",
+    "u″v″ + 2u′v′"
+   ],
+   "e": "Leybnis formulasida binomial koeffitsiyentlar 1, 2, 1 bo'ladi."
+  },
+  {
+   "b": "Hosila",
+   "q": "eʸ + xy = e tenglama bilan berilgan oshkormas funksiya uchun (0; 1) nuqtada y′ ni toping.",
+   "a": [
+    "−1/e",
+    "1/e",
+    "−e",
+    "−1"
+   ],
+   "e": "eʸy′ + y + xy′ = 0, x = 0, y = 1 da e·y′ + 1 = 0, ya'ni y′ = −1/e."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = x³ + x funksiyaga teskari funksiyaning y = 2 nuqtadagi hosilasini toping.",
+   "a": [
+    "1/4",
+    "4",
+    "1/3",
     "1/2"
    ],
-   "e": "Uch marta differensiallash."
+   "e": "y = 2 ga x = 1 mos keladi, y′(1) = 3 + 1 = 4, teskari funksiya hosilasi 1/4."
   },
   {
    "b": "Hosila",
-   "q": "lim (x→∞) ln x / x qancha?",
+   "q": "y = sin x·cos x funksiyaning hosilasini toping.",
+   "a": [
+    "cos 2x",
+    "−cos 2x",
+    "sin 2x",
+    "2cos 2x"
+   ],
+   "e": "y = (1/2)sin 2x, demak y′ = cos 2x."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = 1/x³ funksiyaning hosilasini toping.",
+   "a": [
+    "−3/x⁴",
+    "−3/x²",
+    "3/x⁴",
+    "−1/(3x²)"
+   ],
+   "e": "y = x⁻³, y′ = −3x⁻⁴."
+  },
+  {
+   "b": "Hosila",
+   "q": "Korxonaning xarajat funksiyasi C(q) = 0,5q² + 10q + 200. q = 40 birlik ishlab chiqarilganda chegaraviy xarajat qancha?",
+   "a": [
+    "50",
+    "35",
+    "40",
+    "30"
+   ],
+   "e": "Chegaraviy xarajat C′(q) = q + 10, q = 40 da 50; 35 esa o'rtacha xarajat C(40)/40."
+  },
+  {
+   "b": "Hosila",
+   "q": "Agar f(x) juft va differensiallanuvchi funksiya bo'lsa, uning hosilasi f′(x) qanday funksiya bo'ladi?",
+   "a": [
+    "Toq funksiya",
+    "Juft funksiya",
+    "Davriy funksiya",
+    "Juft ham, toq ham emas"
+   ],
+   "e": "f(−x) = f(x) ni differensiallasak −f′(−x) = f′(x), ya'ni f′ toq."
+  },
+  {
+   "b": "Hosila",
+   "q": "x < 0 bo'lganda (ln|x|)′ nimaga teng?",
+   "a": [
+    "1/x",
+    "−1/x",
+    "1/|x|",
+    "−1/|x|"
+   ],
+   "e": "x < 0 da ln|x| = ln(−x), hosila (−1)/(−x) = 1/x."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = arccos x funksiyaning hosilasini toping.",
+   "a": [
+    "−1/√(1 − x²)",
+    "1/√(1 − x²)",
+    "−1/(1 + x²)",
+    "−1/(1 − x²)"
+   ],
+   "e": "arccos x = π/2 − arcsin x bo'lgani uchun hosila −1/√(1 − x²)."
+  },
+  {
+   "b": "Hosila",
+   "q": "Logarifmik differensiallash usuli qaysi hollarda ayniqsa qulay?",
+   "a": [
+    "Ko'rsatkichli-darajali va ko'p ko'paytuvchili kasr funksiyalarda",
+    "Ko'phadlarni hadma-had differensiallashda",
+    "Trigonometrik funksiyalar yig'indisini differensiallashda",
+    "Parametrik ko'rinishda berilgan funksiyalarda"
+   ],
+   "e": "Logarifmlash ko'paytmani yig'indiga, darajani ko'paytmaga aylantirib, hisobni soddalashtiradi."
+  },
+  {
+   "b": "Hosila",
+   "q": "x = t², y = t³ parametrik funksiya uchun ikkinchi hosila d²y/dx² ni toping.",
+   "a": [
+    "3/(4t)",
+    "3/2",
+    "6t",
+    "3/(2t)"
+   ],
+   "e": "dy/dx = 3t/2, d²y/dx² = (3t/2)′ₜ/x′ₜ = (3/2)/(2t) = 3/(4t)."
+  },
+  {
+   "b": "Hosila",
+   "q": "f(x) = |x² − 4| funksiyaning x = 2 nuqtadagi chap va o'ng hosilalarini toping.",
+   "a": [
+    "−4 va 4",
+    "4 va 4",
+    "0 va 0",
+    "−2 va 2"
+   ],
+   "e": "x < 2 (x yaqinida) f = 4 − x², f′ = −2x = −4; x > 2 da f = x² − 4, f′ = 4."
+  },
+  {
+   "b": "Hosila",
+   "q": "Shar radiusi 0,2 sm/s tezlik bilan ortmoqda. Radius 5 sm bo'lgan paytda shar hajmi qanday tezlik bilan ortadi?",
+   "a": [
+    "20π sm³/s",
+    "100π sm³/s",
+    "5π sm³/s",
+    "4π sm³/s"
+   ],
+   "e": "V′ = 4πr²·r′ = 4π·25·0,2 = 20π sm³/s."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = (2x − 1)⁵ funksiyaning hosilasini toping.",
+   "a": [
+    "10(2x − 1)⁴",
+    "5(2x − 1)⁴",
+    "10x(2x − 1)⁴",
+    "2(2x − 1)⁵"
+   ],
+   "e": "y′ = 5(2x − 1)⁴·2 = 10(2x − 1)⁴."
+  },
+  {
+   "b": "Hosila",
+   "q": "y = sin(ln x) funksiyaning hosilasini toping.",
+   "a": [
+    "cos(ln x)/x",
+    "cos(ln x)",
+    "cos(1/x)",
+    "−cos(ln x)/x"
+   ],
+   "e": "(sin u)′ = cos u·u′, bu yerda u′ = 1/x."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "f(x) = x³ − 3x funksiya qaysi oraliqda kamayadi?",
+   "a": [
+    "(−1; 1)",
+    "(−∞; −1)",
+    "(1; +∞)",
+    "(−√3; √3)"
+   ],
+   "e": "f′(x) = 3x² − 3 < 0 tengsizlik −1 < x < 1 da bajariladi."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "f(x) = 2x³ − 9x² + 12x funksiyaning lokal maksimum nuqtasi va maksimum qiymatini toping.",
+   "a": [
+    "x = 1, f_max = 5",
+    "x = 2, f_max = 4",
+    "x = 2, f_max = 5",
+    "x = 1, f_max = 4"
+   ],
+   "e": "f′ = 6(x − 1)(x − 2), x = 1 da ishora + dan − ga o'tadi, f(1) = 2 − 9 + 12 = 5."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "y = x³ − 6x² + 5 funksiya grafigining egilish nuqtasini toping.",
+   "a": [
+    "(2; −11)",
+    "(4; −27)",
+    "(0; 5)",
+    "(1; 0)"
+   ],
+   "e": "y″ = 6x − 12 = 0 dan x = 2, bu nuqtada y″ ishorasini o'zgartiradi, y(2) = −11."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "Agar biror intervalda f″(x) > 0 bo'lsa, funksiya grafigi shu intervalda qanday bo'ladi?",
+   "a": [
+    "Urinmalaridan yuqorida yotadi (pastga qarab qavariq)",
+    "Urinmalaridan pastda yotadi (yuqoriga qavariq)",
+    "Funksiya shu intervalda albatta o'suvchi",
+    "Hosila shu oraliqda manfiy bo'ladi"
+   ],
+   "e": "f″ > 0 da f′ o'sadi va grafik har bir urinmasidan yuqorida joylashadi."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "Lopital qoidasi yordamida lim (x→0) (x − sin x)/x³ limitni hisoblang.",
+   "a": [
+    "1/6",
+    "1/2",
+    "0",
+    "1/3"
+   ],
+   "e": "Uch marta Lopital: (1 − cos x)/(3x²) → sin x/(6x) → 1/6."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "lim (x→+∞) x²/eˣ limitni hisoblang.",
    "a": [
     "0",
-    "1",
     "∞",
-    "e"
+    "1",
+    "2"
    ],
-   "e": "Lopital: (1/x)/1."
+   "e": "Ikki marta Lopital qoidasi qo'llansa 2/eˣ → 0."
   },
   {
-   "b": "Hosila",
-   "q": "lim (x→∞) x/eˣ qancha?",
+   "b": "Hosila tatbiqlari",
+   "q": "Quyidagi limitlardan qaysi biriga Lopital qoidasini bevosita (o'zgartirishsiz) qo'llash mumkin?",
    "a": [
+    "lim (x→0) (eˣ − 1)/sin x",
+    "lim (x→0) cos x / x",
+    "lim (x→0⁺) x·ln x",
+    "lim (x→0) (1 + x)^(1/x)"
+   ],
+   "e": "Faqat birinchisida 0/0 ko'rinish bor; 0·∞ va 1^∞ avval kasrga keltirilishi kerak, cos x/x esa aniqmaslik emas."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "f(x) = x³ − 3x funksiyaning [0; 2] kesmadagi eng kichik qiymatini toping.",
+   "a": [
+    "−2",
     "0",
-    "1",
-    "∞",
-    "e"
+    "2",
+    "−3"
    ],
-   "e": "Eksponenta tezroq o'sadi."
-  },
-  {
-   "b": "Hosila",
-   "q": "Lagranj teoremasi (o'rta qiymat haqida) nimani ta'kidlaydi?",
-   "a": [
-    "f(b) − f(a) = f′(c)(b − a) bo'ladigan c mavjud",
-    "f(a) = f(b) har doim, funksiya qanday bo'lishidan qat'i nazar",
-    "Har qanday nuqtada f′(x) = 0 bo'ladi",
-    "f(b) = f′(b)·b tenglik o'rinli bo'ladi"
-   ],
-   "e": "[a; b] da uzluksiz, (a; b) da differensiallanuvchi."
-  },
-  {
-   "b": "Hosila",
-   "q": "Roll teoremasida qanday qo'shimcha shart bor?",
-   "a": [
-    "f(a) = f(b)",
-    "f(a) = 0",
-    "f′(a) = f′(b)",
-    "f″(x) > 0"
-   ],
-   "e": "Shunda f′(c) = 0 bo'ladigan c mavjud."
+   "e": "Kritik nuqta x = 1 da f = −2, chetlarda f(0) = 0, f(2) = 2; eng kichigi −2."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "Funksiya oraliqda o'suvchi bo'lishining yetarli sharti qaysi?",
+   "q": "Perimetri 40 m bo'lgan to'g'ri to'rtburchaklar ichida eng katta yuzali to'rtburchakning yuzi qancha?",
    "a": [
-    "f′(x) > 0",
-    "f′(x) < 0",
-    "f″(x) = 0",
-    "f(x) > 0"
+    "100 m²",
+    "96 m²",
+    "84 m²",
+    "400 m²"
    ],
-   "e": "Kamayuvchi — f′(x) < 0."
+   "e": "S = x(20 − x), S′ = 20 − 2x = 0 da x = 10, ya'ni kvadrat va S = 100 m²."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "Ekstremumning zaruriy sharti qaysi?",
+   "q": "Devor yonidagi to'g'ri to'rtburchak maydonni uch tomondan o'rash uchun 60 m to'r bor. Maydonning eng katta yuzi qancha?",
    "a": [
-    "f′(x₀) = 0 yoki mavjud emas",
-    "f(x₀) = 0",
-    "f″(x₀) = 0 har doim",
-    "f′(x₀) > 0"
+    "450 m²",
+    "400 m²",
+    "225 m²",
+    "900 m²"
    ],
-   "e": "Kritik nuqtalar."
+   "e": "S = x(60 − 2x), S′ = 60 − 4x = 0 dan x = 15, S = 15·30 = 450 m²."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "f′(x₀) = 0 va f″(x₀) > 0 bo'lsa, x₀ nuqtada nima bor?",
+   "q": "Tomoni 12 sm bo'lgan kvadrat tunukaning burchaklaridan teng kvadratlar kesib, ustsiz quti yasaladi. Quti hajmi eng katta bo'lishi uchun kesiladigan kvadrat tomoni qancha bo'lishi kerak?",
    "a": [
-    "Minimum",
-    "Maksimum",
-    "Egilish nuqtasi",
-    "Uzilish"
+    "2 sm",
+    "3 sm",
+    "4 sm",
+    "1,5 sm"
    ],
-   "e": "Ikkinchi hosila bo'yicha yetarli shart."
+   "e": "V = x(12 − 2x)², V′ = (12 − 2x)(12 − 6x) = 0 dan x = 2 sm (x = 6 ma'nosiz)."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "f′(x₀) = 0 va f″(x₀) < 0 bo'lsa, x₀ nuqtada nima bor?",
+   "q": "Roll teoremasi shartlari bajarilsa (f kesmada uzluksiz, ichida differensiallanuvchi, f(a) = f(b)), qaysi xulosa to'g'ri?",
    "a": [
-    "Maksimum",
-    "Minimum",
-    "Egilish nuqtasi",
-    "Asimptota"
+    "Kamida bitta c ∈ (a; b) nuqtada f′(c) = 0",
+    "Aniq bitta c ∈ (a; b) nuqtada f′(c) = 0",
+    "Funksiya [a; b] da o'zgarmas bo'ladi",
+    "Barcha x ∈ (a; b) uchun f′(x) ≠ 0"
    ],
-   "e": "Grafik qavariq (yuqoriga)."
+   "e": "Roll teoremasi bunday nuqta mavjudligini kafolatlaydi, lekin ular bir nechta bo'lishi mumkin."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "y = x² − 4x + 3 funksiyaning minimum nuqtasi qaysi?",
+   "q": "f(x) = x² funksiya uchun [1; 3] kesmada Lagranj teoremasidagi c nuqtani toping.",
    "a": [
-    "x = 2",
-    "x = −2",
-    "x = 4",
-    "x = 3"
+    "c = 2",
+    "c = 1,5",
+    "c = 2,5",
+    "c = √5"
    ],
-   "e": "y′ = 2x − 4 = 0."
+   "e": "f′(c) = (9 − 1)/(3 − 1) = 4, ya'ni 2c = 4 va c = 2."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "y = x² − 4x + 3 funksiyaning eng kichik qiymati qancha?",
+   "q": "y = f(x) grafigining y = kx + b og'ma asimptotasi koeffitsiyentlari qanday topiladi?",
    "a": [
-    "−1",
+    "k = lim f(x)/x, b = lim (f(x) − kx)",
+    "k = lim f′(x), b = lim f(x)",
+    "k = lim f(x), b = lim (f(x) − x)",
+    "k = lim x/f(x), b = lim f(x)"
+   ],
+   "e": "Og'ma asimptota ta'rifidan f(x) − kx − b → 0 bo'lishi kerak, bundan k va b formulalari kelib chiqadi."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "Ekstremumlar haqidagi qaysi tasdiq NOTO'G'RI?",
+   "a": [
+    "Agar f′(x₀) = 0 bo'lsa, x₀ albatta ekstremum nuqtasi bo'ladi",
+    "Ekstremum nuqtasida hosila nolga teng yoki mavjud emas",
+    "Hosila ishorasi + dan − ga o'tsa, nuqta maksimum bo'ladi",
+    "f′(x₀) = 0 va f″(x₀) > 0 bo'lsa, x₀ minimum nuqtasi"
+   ],
+   "e": "Masalan y = x³ uchun y′(0) = 0, lekin x = 0 ekstremum nuqtasi emas."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "Agar f′(x₀) = 0 va f″(x₀) < 0 bo'lsa, x₀ nuqta haqida nima deyish mumkin?",
+   "a": [
+    "x₀ — lokal maksimum nuqtasi",
+    "x₀ — lokal minimum nuqtasi",
+    "x₀ — egilish nuqtasi",
+    "x₀ — uzilish nuqtasi"
+   ],
+   "e": "Ikkinchi hosila manfiy bo'lsa grafik yuqoriga qavariq va statsionar nuqta maksimum bo'ladi."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "y = x·e^(−x) funksiyaning ekstremum nuqtasini toping.",
+   "a": [
+    "(1; 1/e) — maksimum",
+    "(1; 1/e) — minimum",
+    "(0; 0) — minimum",
+    "(−1; −e) — minimum"
+   ],
+   "e": "y′ = e^(−x)(1 − x) ishorasi x = 1 da + dan − ga o'tadi, y(1) = 1/e."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "Jism s(t) = −t³ + 6t² (m) qonun bo'yicha harakatlanadi. Qaysi paytda uning tezligi eng katta bo'ladi?",
+   "a": [
+    "t = 2 s",
+    "t = 4 s",
+    "t = 0 s",
+    "t = 6 s"
+   ],
+   "e": "v = −3t² + 12t, v′ = −6t + 12 = 0 dan t = 2 s; t = 4 da esa tezlik nolga teng."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "x³ − 3x + 1 = 0 tenglama nechta haqiqiy ildizga ega?",
+   "a": [
     "3",
-    "0",
-    "−4"
+    "1",
+    "2",
+    "0"
    ],
-   "e": "y(2) = 4 − 8 + 3."
+   "e": "Maksimum f(−1) = 3 > 0, minimum f(1) = −1 < 0 bo'lgani uchun grafik Ox ni uch marta kesadi."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "y = x³ − 3x funksiyaning kritik nuqtalari qaysilar?",
+   "q": "Talab funksiyasi q = 100 − 2p. p = 20 narxda talabning narx bo'yicha elastikligi qancha?",
+   "a": [
+    "−2/3",
+    "−3/2",
+    "−2",
+    "−40"
+   ],
+   "e": "E = q′·p/q = −2·20/60 = −2/3."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "Talabning narx bo'yicha elastikligi |E| > 1 bo'lsa, bu iqtisodiy jihatdan nimani bildiradi?",
+   "a": [
+    "Narx 1% oshganda talab 1% dan ko'proq kamayadi",
+    "Narx 1% oshganda talab 1% dan kam kamayadi",
+    "Narx o'zgarganda talab miqdori o'zgarmaydi",
+    "Narxning o'sishi talabni ham oshiradi"
+   ],
+   "e": "Elastiklik talabning nisbiy o'zgarishini narxning nisbiy o'zgarishiga nisbatidir; |E| > 1 elastik talabni bildiradi."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "y = x⁴ − 6x² funksiya grafigi egilish nuqtalarining abssissalarini toping.",
    "a": [
     "x = ±1",
+    "x = ±√3",
     "x = 0",
-    "x = ±3",
-    "x = ±√3"
+    "x = ±√6"
    ],
-   "e": "3x² − 3 = 0."
+   "e": "y″ = 12x² − 12 = 0 dan x = ±1, bu nuqtalarda y″ ishorasini o'zgartiradi; ±√3 esa ekstremum nuqtalari."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "y = x³ − 3x funksiyaning x = −1 nuqtasida nima bor?",
+   "q": "y = x + 4/x funksiyaning [1; 4] kesmadagi eng katta va eng kichik qiymatlarini toping.",
    "a": [
-    "Maksimum",
-    "Minimum",
-    "Egilish nuqtasi",
-    "Ekstremum yo'q"
+    "5 va 4",
+    "5 va 2",
+    "4 va 0",
+    "8 va 5"
    ],
-   "e": "y″ = 6x = −6 < 0."
+   "e": "y′ = 1 − 4/x² = 0 dan x = 2, y(2) = 4; chetlarda y(1) = y(4) = 5."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "Egilish (bukilish) nuqtasining zaruriy sharti qaysi?",
+   "q": "Berilgan V hajmli yopiq silindrsimon idishning to'la sirti eng kichik bo'lishi uchun balandlik h va radius r qanday bog'langan bo'lishi kerak?",
    "a": [
-    "f″(x₀) = 0 yoki mavjud emas",
-    "f′(x₀) = 0",
-    "f(x₀) = 0",
-    "f‴(x₀) = 0"
+    "h = 2r",
+    "h = r",
+    "h = 3r",
+    "h = r/2"
    ],
-   "e": "Ikkinchi hosila ishorasini o'zgartirishi kerak."
+   "e": "S = 2πr² + 2V/r, S′ = 0 dan V = 2πr³, ya'ni πr²h = 2πr³ va h = 2r."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "y = x³ funksiyaning egilish nuqtasi qaysi?",
+   "q": "Foyda funksiyasi maksimal bo'lishining zaruriy sharti qaysi?",
    "a": [
-    "x = 0",
-    "x = 1",
-    "x = −1",
-    "Egilish nuqtasi yo'q"
+    "Chegaraviy daromad chegaraviy xarajatga teng",
+    "O'rtacha xarajat minimal bo'ladi",
+    "Umumiy daromad eng katta qiymatga erishadi",
+    "Chegaraviy xarajat nolga teng bo'ladi"
    ],
-   "e": "y″ = 6x ishorasini o'zgartiradi."
+   "e": "P(q) = R(q) − C(q), P′(q) = 0 sharti R′(q) = C′(q) ni beradi."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "Oraliqda f″(x) > 0 bo'lsa, grafik qanday?",
+   "q": "Foyda funksiyasi P(q) = −q² + 40q − 300. Eng katta foyda qancha?",
    "a": [
-    "Botiq (pastga qavariq)",
-    "Qavariq (yuqoriga)",
-    "To'g'ri chiziq",
-    "O'suvchi har doim"
+    "100",
+    "20",
+    "300",
+    "400"
    ],
-   "e": "\"Kosa\" shaklida."
+   "e": "P′ = −2q + 40 = 0 dan q = 20, P(20) = −400 + 800 − 300 = 100."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "y = x³ funksiyaning x = 0 nuqtasida ekstremum bormi?",
+   "q": "y = (x² + 1)/x funksiya grafigining og'ma asimptotasini toping.",
    "a": [
-    "Yo'q",
-    "Ha, minimum",
-    "Ha, maksimum",
-    "Ha, ikkalasi ham"
+    "y = x",
+    "y = x + 1",
+    "y = 1",
+    "y = 2x"
    ],
-   "e": "y′ = 0, lekin ishora o'zgarmaydi."
+   "e": "y = x + 1/x, x → ∞ da 1/x → 0, demak og'ma asimptota y = x."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "[0; 3] kesmada y = x² − 2x funksiyaning eng katta qiymati qancha?",
+   "q": "Agar biror intervalda f′(x) > 0 va f″(x) < 0 bo'lsa, funksiya grafigi qanday bo'ladi?",
    "a": [
-    "3",
+    "Funksiya o'sadi, grafik yuqoriga qavariq",
+    "Funksiya o'sadi, grafik urinmalaridan yuqorida yotadi",
+    "Funksiya kamayadi, grafik yuqoriga qavariq",
+    "Kamayuvchi va pastga qavariq grafikka ega"
+   ],
+   "e": "f′ > 0 o'sishni, f″ < 0 esa grafikning yuqoriga qavariqligini (urinmadan pastda yotishini) bildiradi."
+  },
+  {
+   "b": "Hosila tatbiqlari",
+   "q": "lim (x→0⁺) xˣ limitni hisoblang.",
+   "a": [
+    "1",
     "0",
-    "−1",
-    "9"
+    "e",
+    "∞"
    ],
-   "e": "y(0) = 0, y(1) = −1, y(3) = 3."
+   "e": "xˣ = e^(x·ln x), x·ln x → 0 bo'lgani uchun limit e⁰ = 1."
   },
   {
    "b": "Hosila tatbiqlari",
-   "q": "Perimetri 20 sm bo'lgan to'g'ri to'rtburchaklardan qaysi biri eng katta yuzaga ega?",
+   "q": "lim (x→+∞) ln x / √x limitni hisoblang.",
    "a": [
-    "Tomoni 5 sm kvadrat",
-    "Tomonlari 4 va 6 sm",
-    "Tomonlari 2 va 8 sm",
-    "Tomonlari 1 va 9 sm"
-   ],
-   "e": "S = x(10 − x), max x = 5."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Yig'indisi 10 ga teng ikki musbat sonning ko'paytmasi eng katta bo'lishi uchun ular qanday bo'lishi kerak?",
-   "a": [
-    "5 va 5",
-    "1 va 9",
-    "2 va 8",
-    "3 va 7"
-   ],
-   "e": "x(10 − x) → max."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Nuqta s = t² − 6t qonun bo'yicha harakatlanadi. U qaysi paytda to'xtaydi?",
-   "a": [
-    "t = 3 s",
-    "t = 6 s",
-    "t = 0 s",
-    "t = 2 s"
-   ],
-   "e": "v = 2t − 6 = 0."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Funksiyani to'liq tekshirishda birinchi bosqich nima?",
-   "a": [
-    "Aniqlanish sohasini topish",
-    "Darhol grafik chizish",
-    "Ikkinchi hosilani hisoblash",
-    "Integralni hisoblash"
-   ],
-   "e": "Keyin juft-toqlik, asimptotalar, ekstremumlar."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Teylor formulasining ma'nosi nima?",
-   "a": [
-    "Funksiyani ko'phad bilan yaqinlashtirish",
-    "Funksiya integralini hisoblash",
-    "Funksiya grafigini chizish",
-    "Funksiya davrini topish"
-   ],
-   "e": "Hosilalar orqali."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Makloren formulasi Teylor formulasining qaysi holati?",
-   "a": [
-    "x₀ = 0 bo'lgan holi",
-    "x₀ = 1 bo'lgan holi",
-    "x₀ = ∞ bo'lgan holi",
-    "Faqat chiziqli holi"
-   ],
-   "e": "Nol atrofida yoyilma."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "eˣ ning Makloren qatoridagi dastlabki hadlar qaysi?",
-   "a": [
-    "1 + x + x²/2! + x³/3! + ...",
-    "x − x³/3! + x⁵/5! − ...",
-    "1 − x²/2! + x⁴/4! − ...",
-    "1 + x + x² + x³ + ..."
-   ],
-   "e": "Barcha x da yaqinlashadi."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "sin x ning Makloren qatoridagi dastlabki hadlar qaysi?",
-   "a": [
-    "x − x³/3! + x⁵/5! − ...",
-    "1 + x + x²/2! + ...",
-    "1 − x²/2! + x⁴/4! − ...",
-    "x + x²/2 + x³/3 + ..."
-   ],
-   "e": "Faqat toq darajalar."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "cos x ning Makloren qatoridagi dastlabki hadlar qaysi?",
-   "a": [
-    "1 − x²/2! + x⁴/4! − ...",
-    "x − x³/3! + ...",
-    "1 + x + x²/2! + ...",
-    "1 − x + x² − ..."
-   ],
-   "e": "Faqat juft darajalar."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Nyuton (urinmalar) usuli nima uchun qo'llaniladi?",
-   "a": [
-    "Tenglama ildizini taqribiy topish uchun",
-    "Integralni aniq hisoblash uchun",
-    "Grafikni bo'yash uchun",
-    "Matritsa determinantini topish uchun"
-   ],
-   "e": "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Elastiklik (iqtisodiyotda) hosila orqali qanday ifodalanadi?",
-   "a": [
-    "E = (x/y)·y′",
-    "E = y′/x",
-    "E = x·y",
-    "E = y″"
-   ],
-   "e": "Nisbiy o'zgarishlar nisbati."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Chegaraviy xarajat (marginal cost) matematik jihatdan nima?",
-   "a": [
-    "Xarajat funksiyasining hosilasi",
-    "Xarajat funksiyasining integrali",
-    "Xarajatning o'rtacha qiymati",
-    "Xarajatning maksimal qiymati"
-   ],
-   "e": "C′(q)."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Kubning qirrasi 0,1 sm ga oshsa (a = 10 sm), hajmi taxminan qancha oshadi?",
-   "a": [
-    "30 sm³",
-    "3 sm³",
-    "100 sm³",
-    "0,3 sm³"
-   ],
-   "e": "dV = 3a²·da = 3·100·0,1."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "y = eˣ funksiya grafigi butun son o'qida qanday?",
-   "a": [
-    "O'suvchi va botiq",
-    "Kamayuvchi va qavariq",
-    "O'suvchi va qavariq",
-    "Kamayuvchi va botiq"
-   ],
-   "e": "y′ > 0, y″ > 0."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "y = ln x funksiya grafigi (0; +∞) da qanday?",
-   "a": [
-    "O'suvchi va qavariq",
-    "O'suvchi va botiq",
-    "Kamayuvchi va botiq",
-    "Kamayuvchi va qavariq"
-   ],
-   "e": "y′ = 1/x > 0, y″ = −1/x² < 0."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "Boshlang'ich funksiya deb nimaga aytiladi?",
-   "a": [
-    "Hosilasi berilgan funksiyaga teng funksiyaga",
-    "Berilgan funksiyaning birinchi tartibli hosilasiga",
-    "Berilgan funksiyaga teskari bo'lgan funksiyaga",
-    "Berilgan funksiyaning kvadratiga"
-   ],
-   "e": "F′(x) = f(x)."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "Bitta funksiyaning boshlang'ich funksiyalari bir-biridan nimasi bilan farq qiladi?",
-   "a": [
-    "O'zgarmas son bilan",
-    "O'zgarmas ko'paytuvchi bilan",
-    "Darajasi bilan",
-    "Hech narsasi bilan, ular bir xil"
-   ],
-   "e": "F(x) + C."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫xⁿdx (n ≠ −1) qanday?",
-   "a": [
-    "xⁿ⁺¹/(n + 1) + C",
-    "n·xⁿ⁻¹ + C",
-    "xⁿ⁺¹ + C",
-    "xⁿ/n + C"
-   ],
-   "e": "Asosiy jadval formulasi."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫x³dx qanday?",
-   "a": [
-    "x⁴/4 + C",
-    "3x² + C",
-    "x⁴ + C",
-    "x³/3 + C"
-   ],
-   "e": "n = 3."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫dx/x qanday?",
-   "a": [
-    "ln|x| + C",
-    "1/x² + C",
-    "−1/x² + C",
-    "x + C"
-   ],
-   "e": "n = −1 holi."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫eˣdx qanday?",
-   "a": [
-    "eˣ + C",
-    "x·eˣ + C",
-    "eˣ⁺¹/(x + 1) + C",
-    "ln x + C"
-   ],
-   "e": "Asosiy formula."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫cos x dx qanday?",
-   "a": [
-    "sin x + C",
-    "−sin x + C",
-    "cos x + C",
-    "−cos x + C"
-   ],
-   "e": "(sin x)′ = cos x."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫sin x dx qanday?",
-   "a": [
-    "−cos x + C",
-    "cos x + C",
-    "sin x + C",
-    "−sin x + C"
-   ],
-   "e": "(−cos x)′ = sin x."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫dx/cos²x qanday?",
-   "a": [
-    "tg x + C",
-    "ctg x + C",
-    "−tg x + C",
-    "sin x + C"
-   ],
-   "e": "Jadval integrali."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫dx/(1 + x²) qanday?",
-   "a": [
-    "arctg x + C",
-    "arcsin x + C",
-    "ln(1 + x²) + C",
-    "1/(1 + x) + C"
-   ],
-   "e": "Jadval integrali."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫dx/√(1 − x²) qanday?",
-   "a": [
-    "arcsin x + C",
-    "arctg x + C",
-    "√(1 − x²) + C",
-    "ln|x| + C"
-   ],
-   "e": "Jadval integrali."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫aˣdx qanday?",
-   "a": [
-    "aˣ/ln a + C",
-    "aˣ·ln a + C",
-    "x·aˣ⁻¹ + C",
-    "aˣ⁺¹/(x + 1) + C"
-   ],
-   "e": "a > 0, a ≠ 1."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫(3x² + 2x)dx qanday?",
-   "a": [
-    "x³ + x² + C",
-    "6x + 2 + C",
-    "3x³ + 2x² + C",
-    "x³ + 2x + C"
-   ],
-   "e": "Hadma-had integrallash."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫5dx qanday?",
-   "a": [
-    "5x + C",
-    "5 + C",
     "0",
-    "x⁵ + C"
+    "∞",
+    "1",
+    "2"
    ],
-   "e": "O'zgarmasning integrali."
+   "e": "Lopital qoidasi: (1/x)/(1/(2√x)) = 2/√x → 0."
   },
   {
-   "b": "Aniqmas integral",
-   "q": "∫e^(2x)dx qanday?",
+   "b": "Hosila tatbiqlari",
+   "q": "f(x) = x² − 2 funksiya ildizini Nyuton (urinmalar) usulida x₀ = 1 boshlang'ich qiymatdan topishda birinchi yaqinlashish x₁ qancha?",
    "a": [
-    "e^(2x)/2 + C",
-    "2e^(2x) + C",
-    "e^(2x) + C",
-    "e^(2x+1)/(2x + 1) + C"
+    "1,5",
+    "2",
+    "1,25",
+    "1,4"
    ],
-   "e": "∫e^(kx)dx = e^(kx)/k."
+   "e": "x₁ = x₀ − f(x₀)/f′(x₀) = 1 − (−1)/2 = 1,5."
   },
   {
-   "b": "Aniqmas integral",
-   "q": "∫cos(3x)dx qanday?",
+   "b": "Hosila tatbiqlari",
+   "q": "a ning qanday qiymatlarida f(x) = x³ + ax² + 3x funksiya butun son o'qida o'suvchi bo'ladi?",
    "a": [
-    "sin(3x)/3 + C",
-    "3sin(3x) + C",
-    "−sin(3x)/3 + C",
-    "sin(3x) + C"
+    "a ∈ [−3; 3]",
+    "a ∈ [−9; 9]",
+    "a ∈ (−∞; −3] ∪ [3; +∞)",
+    "a ∈ [0; 3]"
    ],
-   "e": "Chiziqli almashtirish."
+   "e": "f′ = 3x² + 2ax + 3 ≥ 0 bo'lishi uchun diskriminant 4a² − 36 ≤ 0, ya'ni |a| ≤ 3."
   },
   {
-   "b": "Aniqmas integral",
-   "q": "∫dx/(2x + 1) qanday?",
+   "b": "Hosila tatbiqlari",
+   "q": "Lagranj teoremasining formulasini ko'rsating.",
    "a": [
-    "ln|2x + 1|/2 + C",
-    "ln|2x + 1| + C",
-    "2ln|2x + 1| + C",
-    "1/(2x + 1)² + C"
+    "f(b) − f(a) = f′(c)(b − a)",
+    "f(b) + f(a) = f′(c)(b − a)",
+    "f′(b) − f′(a) = f(c)(b − a)",
+    "f(b) − f(a) = f′(c)"
    ],
-   "e": "(1/k)·ln|kx + b|."
+   "e": "Kesmadagi o'rtacha o'zgarish tezligi biror ichki nuqtadagi hosilaga teng."
   },
   {
-   "b": "Aniqmas integral",
-   "q": "O'zgaruvchini almashtirish usuli ∫2x·cos(x²)dx da qanday almashtirish qulay?",
+   "b": "Hosila tatbiqlari",
+   "q": "Ferma teoremasi nimani tasdiqlaydi?",
    "a": [
-    "t = x²",
-    "t = cos x",
-    "t = 2x",
-    "t = sin x"
+    "Ichki nuqtada lokal ekstremumga ega differensiallanuvchi funksiyaning shu nuqtadagi hosilasi nolga teng",
+    "Kesmada uzluksiz funksiya o'zining eng katta va eng kichik qiymatlariga erishadi",
+    "Hosilasi nolga teng bo'lgan har bir nuqta funksiyaning lokal ekstremum nuqtasidir",
+    "Kesma chetlarida teng qiymat qabul qiluvchi funksiya hosilasi biror nuqtada nolga teng"
    ],
-   "e": "Natija: sin(x²) + C."
+   "e": "Ferma teoremasi ekstremumning zaruriy shartini beradi; ikkinchi variant Veyershtrass, to'rtinchisi Roll teoremasi."
   },
   {
-   "b": "Aniqmas integral",
-   "q": "∫2x·cos(x²)dx qanday?",
+   "b": "Hosila tatbiqlari",
+   "q": "Funksiyani to'liq tekshirish va grafigini chizishda odatda qaysi ketma-ketlik to'g'ri?",
    "a": [
-    "sin(x²) + C",
-    "cos(x²) + C",
-    "2sin(x²) + C",
-    "x²·sin x + C"
+    "Aniqlanish sohasi → asimptotalar → monotonlik va ekstremumlar → qavariqlik va egilish → grafik",
+    "Grafik eskizi → ekstremumlar → soha → asimptotalar → egilish nuqtalari",
+    "Ikkinchi hosila → birinchi hosila → grafik → aniqlanish sohasi",
+    "Asimptotalar → grafik → aniqlanish sohasi → monotonlik oraliqlari"
    ],
-   "e": "dt = 2x dx."
+   "e": "Avval soha va asimptotalar, so'ng birinchi va ikkinchi hosila tahlili qilinadi va natijalar asosida grafik chiziladi."
   },
   {
    "b": "Aniqmas integral",
-   "q": "∫f′(x)/f(x) dx qanday?",
-   "a": [
-    "ln|f(x)| + C",
-    "f(x)²/2 + C",
-    "1/f(x) + C",
-    "f′(x) + C"
-   ],
-   "e": "Logarifmik integral."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫tg x dx qanday?",
-   "a": [
-    "−ln|cos x| + C",
-    "ln|sin x| + C",
-    "1/cos²x + C",
-    "ln|cos x| + C"
-   ],
-   "e": "sin x/cos x = −(cos x)′/cos x."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "Bo'laklab integrallash formulasi qaysi?",
-   "a": [
-    "∫u dv = uv − ∫v du",
-    "∫u dv = uv + ∫v du",
-    "∫u dv = u′v′",
-    "∫u dv = ∫u·∫v"
-   ],
-   "e": "Ko'paytma hosilasidan kelib chiqadi."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫x·eˣdx qanday?",
+   "q": "∫x·eˣdx integralni hisoblang.",
    "a": [
     "eˣ(x − 1) + C",
     "eˣ(x + 1) + C",
     "x²eˣ/2 + C",
     "x·eˣ + C"
    ],
-   "e": "u = x, dv = eˣdx."
+   "e": "Bo'laklab integrallash: u = x, dv = eˣdx, natija xeˣ − eˣ + C."
   },
   {
    "b": "Aniqmas integral",
-   "q": "∫ln x dx qanday?",
-   "a": [
-    "x·ln x − x + C",
-    "1/x + C",
-    "x·ln x + C",
-    "ln²x/2 + C"
-   ],
-   "e": "u = ln x, dv = dx."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫x·cos x dx qanday?",
+   "q": "∫x·cos x dx integralni hisoblang.",
    "a": [
     "x·sin x + cos x + C",
     "x·sin x − cos x + C",
-    "−x·sin x + C",
-    "x²·sin x/2 + C"
+    "−x·sin x + cos x + C",
+    "(x²/2)·sin x + C"
    ],
-   "e": "u = x, dv = cos x dx."
+   "e": "u = x, dv = cos x dx: x sin x − ∫sin x dx = x sin x + cos x + C."
   },
   {
    "b": "Aniqmas integral",
-   "q": "Ratsional kasrni integrallashda avval nima qilinadi?",
+   "q": "∫ln x dx integralni hisoblang.",
    "a": [
-    "Sodda kasrlarga yoyiladi",
-    "Surat va maxraj ko'paytiriladi",
-    "Kasr kvadratga oshiriladi",
-    "Darhol hosila olinadi"
+    "x·ln x − x + C",
+    "ln x − x + C",
+    "1/x + C",
+    "ln²x/2 + C"
    ],
-   "e": "Noma'lum koeffitsiyentlar usuli."
+   "e": "u = ln x, dv = dx: x ln x − ∫x·(1/x)dx = x ln x − x + C."
   },
   {
    "b": "Aniqmas integral",
-   "q": "∫dx/(x² − 1) qanday?",
+   "q": "∫dx/(x² + 4) integralni hisoblang.",
    "a": [
-    "(1/2)·ln|(x − 1)/(x + 1)| + C",
-    "arctg x + C",
-    "ln|x² − 1| + C",
-    "(1/2)·ln|(x + 1)/(x − 1)| + C"
-   ],
-   "e": "1/(x² − 1) = (1/2)[1/(x − 1) − 1/(x + 1)]."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫dx/(x² + 4) qanday?",
-   "a": [
-    "(1/2)·arctg(x/2) + C",
+    "(1/2)arctg(x/2) + C",
     "arctg(x/2) + C",
-    "2·arctg(2x) + C",
+    "2arctg(x/2) + C",
     "ln(x² + 4) + C"
    ],
-   "e": "(1/a)·arctg(x/a)."
+   "e": "∫dx/(x² + a²) = (1/a)arctg(x/a) + C, a = 2."
   },
   {
    "b": "Aniqmas integral",
-   "q": "∫sin²x dx ni hisoblashda qaysi formuladan foydalaniladi?",
+   "q": "∫dx/(x² − 9) integralni hisoblang.",
    "a": [
-    "sin²x = (1 − cos 2x)/2",
-    "sin²x = 1 + cos²x",
-    "sin²x = 2sin x",
-    "sin²x = sin 2x"
+    "(1/6)ln|(x − 3)/(x + 3)| + C",
+    "(1/3)ln|(x − 3)/(x + 3)| + C",
+    "(1/6)ln|(x + 3)/(x − 3)| + C",
+    "(1/3)arctg(x/3) + C"
    ],
-   "e": "Darajani pasaytirish."
+   "e": "∫dx/(x² − a²) = (1/(2a))ln|(x − a)/(x + a)| + C, a = 3."
   },
   {
    "b": "Aniqmas integral",
-   "q": "∫sin²x dx qanday?",
+   "q": "∫tg x dx integralni hisoblang.",
    "a": [
-    "x/2 − sin(2x)/4 + C",
-    "x/2 + sin(2x)/4 + C",
-    "−cos³x/3 + C",
-    "sin³x/3 + C"
+    "−ln|cos x| + C",
+    "ln|cos x| + C",
+    "1/cos²x + C",
+    "ln|sin x| + C"
    ],
-   "e": "(1 − cos 2x)/2 ni integrallash."
+   "e": "tg x = sin x/cos x, cos x = t almashtirishda −∫dt/t = −ln|cos x| + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫sin²x dx integralni hisoblang.",
+   "a": [
+    "x/2 − sin 2x/4 + C",
+    "x/2 + sin 2x/4 + C",
+    "sin³x/3 + C",
+    "−cos²x/2 + C"
+   ],
+   "e": "sin²x = (1 − cos 2x)/2 formulasidan foydalaniladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫2x/(x² + 1) dx integralni hisoblang.",
+   "a": [
+    "ln(x² + 1) + C",
+    "arctg x + C",
+    "2arctg x + C",
+    "x²·ln(x² + 1) + C"
+   ],
+   "e": "Surat maxrajning hosilasi: ∫f′/f dx = ln|f| + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫x·√(x² + 1) dx integralni hisoblang.",
+   "a": [
+    "(1/3)(x² + 1)^(3/2) + C",
+    "(2/3)(x² + 1)^(3/2) + C",
+    "(1/2)(x² + 1)^(3/2) + C",
+    "(1/3)(x² + 1)^(1/2) + C"
+   ],
+   "e": "t = x² + 1, dt = 2x dx: (1/2)∫√t dt = (1/3)t^(3/2) + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫cos(5x + 2) dx integralni hisoblang.",
+   "a": [
+    "(1/5)sin(5x + 2) + C",
+    "5sin(5x + 2) + C",
+    "−(1/5)sin(5x + 2) + C",
+    "sin(5x + 2) + C"
+   ],
+   "e": "∫f(kx + b)dx = (1/k)F(kx + b) + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/(2x − 1) integralni hisoblang.",
+   "a": [
+    "(1/2)ln|2x − 1| + C",
+    "ln|2x − 1| + C",
+    "2ln|2x − 1| + C",
+    "−1/(2x − 1)² + C"
+   ],
+   "e": "Chiziqli argument uchun 1/k = 1/2 ko'paytuvchi paydo bo'ladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "Bo'laklab integrallash formulasini ko'rsating.",
+   "a": [
+    "∫u dv = uv − ∫v du",
+    "∫u dv = uv + ∫v du",
+    "∫u dv = u′v − ∫uv′ dx",
+    "∫u dv = ∫u du · ∫v dv"
+   ],
+   "e": "Formula ko'paytma differensiali d(uv) = u dv + v du dan kelib chiqadi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/√(9 − x²) integralni hisoblang.",
+   "a": [
+    "arcsin(x/3) + C",
+    "(1/3)arcsin(x/3) + C",
+    "arcsin(x/9) + C",
+    "(1/3)arctg(x/3) + C"
+   ],
+   "e": "∫dx/√(a² − x²) = arcsin(x/a) + C, a = 3."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "F(x) funksiya f(x) = 3x² + 1 ning boshlang'ich funksiyasi va F(0) = 2. F(x) ni toping.",
+   "a": [
+    "x³ + x + 2",
+    "x³ + x",
+    "6x + 2",
+    "x³ + 2"
+   ],
+   "e": "F(x) = x³ + x + C, F(0) = C = 2."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/x² integralni hisoblang.",
+   "a": [
+    "−1/x + C",
+    "1/x + C",
+    "−2/x³ + C",
+    "ln x² + C"
+   ],
+   "e": "∫x⁻²dx = x⁻¹/(−1) + C = −1/x + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫eˣ·sin x dx integralni hisoblang.",
+   "a": [
+    "eˣ(sin x − cos x)/2 + C",
+    "eˣ(sin x + cos x)/2 + C",
+    "−eˣ·cos x + C",
+    "eˣ·cos x + C"
+   ],
+   "e": "Ikki marta bo'laklab integrallab, integralni o'ziga nisbatan tenglamadan topamiz; hosilasini olib tekshirish mumkin."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/(x(x + 1)) integralni hisoblang.",
+   "a": [
+    "ln|x/(x + 1)| + C",
+    "ln|(x + 1)/x| + C",
+    "ln|x² + x| + C",
+    "(1/2)ln|x/(x + 1)| + C"
+   ],
+   "e": "1/(x(x + 1)) = 1/x − 1/(x + 1) sodda kasrlarga yoyiladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/(1 + √x) integralni hisoblashda qaysi almashtirish maqsadga muvofiq?",
+   "a": [
+    "x = t² (ya'ni t = √x)",
+    "x = sin t",
+    "t = tg(x/2)",
+    "x = 1/t"
+   ],
+   "e": "t = √x almashtirish ildizdan qutqaradi va integral ratsional funksiyaga keladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "Universal trigonometrik almashtirish t = tg(x/2) da sin x qanday ifodalanadi?",
+   "a": [
+    "2t/(1 + t²)",
+    "(1 − t²)/(1 + t²)",
+    "2t/(1 − t²)",
+    "t/√(1 + t²)"
+   ],
+   "e": "sin x = 2tg(x/2)/(1 + tg²(x/2)); ikkinchi variant cos x, uchinchisi tg x ifodasi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫sin x·cos x dx integralning boshlang'ich funksiyasini ko'rsating.",
+   "a": [
+    "sin²x/2 + C",
+    "cos²x/2 + C",
+    "−sin²x/2 + C",
+    "cos 2x/4 + C"
+   ],
+   "e": "sin x = t almashtirishda ∫t dt = t²/2; boshqa variantlar hosilasi −sin x·cos x ni beradi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/(x·ln x) integralni hisoblang.",
+   "a": [
+    "ln|ln x| + C",
+    "ln²x/2 + C",
+    "1/ln x + C",
+    "ln x/x + C"
+   ],
+   "e": "t = ln x, dt = dx/x: ∫dt/t = ln|t| + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫(ln x/x)dx integralni hisoblang.",
+   "a": [
+    "ln²x/2 + C",
+    "ln|ln x| + C",
+    "ln x² + C",
+    "(1 − ln x)/x² + C"
+   ],
+   "e": "t = ln x, dt = dx/x: ∫t dt = t²/2 + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "Aniqmas integral xossalariga oid qaysi tasdiq NOTO'G'RI?",
+   "a": [
+    "∫f(x)g(x)dx = ∫f(x)dx · ∫g(x)dx",
+    "∫(f(x) + g(x))dx = ∫f(x)dx + ∫g(x)dx",
+    "∫k·f(x)dx = k∫f(x)dx, k ≠ 0",
+    "(∫f(x)dx)′ = f(x)"
+   ],
+   "e": "Ko'paytmaning integrali integrallar ko'paytmasiga teng emas; masalan ∫x·x dx ≠ (x²/2)²."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫2ˣdx integralni hisoblang.",
+   "a": [
+    "2ˣ/ln 2 + C",
+    "2ˣ·ln 2 + C",
+    "2ˣ⁺¹/(x + 1) + C",
+    "x·2ˣ⁻¹ + C"
+   ],
+   "e": "∫aˣdx = aˣ/ln a + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/(x² + 2x + 5) integralni hisoblang.",
+   "a": [
+    "(1/2)arctg((x + 1)/2) + C",
+    "arctg((x + 1)/2) + C",
+    "(1/2)arctg(x + 1) + C",
+    "(1/4)arctg(x + 1) + C"
+   ],
+   "e": "x² + 2x + 5 = (x + 1)² + 4, keyin ∫dt/(t² + a²) formulasi qo'llaniladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫x²eˣdx integralni hisoblang.",
+   "a": [
+    "eˣ(x² − 2x + 2) + C",
+    "eˣ(x² + 2x + 2) + C",
+    "eˣ(x² − 2x) + C",
+    "x³eˣ/3 + C"
+   ],
+   "e": "Ikki marta bo'laklab integrallash: x²eˣ − 2(x − 1)eˣ + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫cos³x dx integralni hisoblang.",
+   "a": [
+    "sin x − sin³x/3 + C",
+    "sin x + sin³x/3 + C",
+    "cos⁴x/4 + C",
+    "−sin x + sin³x/3 + C"
+   ],
+   "e": "cos³x = (1 − sin²x)cos x, t = sin x almashtirishda ∫(1 − t²)dt."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫arctg x dx integralni hisoblang.",
+   "a": [
+    "x·arctg x − (1/2)ln(1 + x²) + C",
+    "x·arctg x + (1/2)ln(1 + x²) + C",
+    "x·arctg x − ln(1 + x²) + C",
+    "1/(1 + x²) + C"
+   ],
+   "e": "u = arctg x, dv = dx: x arctg x − ∫x/(1 + x²)dx."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫(x + 1)/(x² + 1) dx integralni hisoblang.",
+   "a": [
+    "(1/2)ln(x² + 1) + arctg x + C",
+    "ln(x² + 1) + arctg x + C",
+    "(1/2)ln(x² + 1) + x + C",
+    "(1/2)arctg x + ln|x| + C"
+   ],
+   "e": "Integral ∫x/(x² + 1)dx va ∫dx/(x² + 1) yig'indisiga ajratiladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "Jism tezligi v(t) = 3t² + 2 (m/s), boshlang'ich paytda s(0) = 5 m. Harakat qonunini toping.",
+   "a": [
+    "s(t) = t³ + 2t + 5",
+    "s(t) = t³ + 2t",
+    "s(t) = 6t + 5",
+    "s(t) = 3t³ + 2t + 5"
+   ],
+   "e": "s(t) = ∫v dt = t³ + 2t + C, s(0) = C = 5."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/cos²x integralni hisoblang.",
+   "a": [
+    "tg x + C",
+    "−ctg x + C",
+    "ctg x + C",
+    "−tg x + C"
+   ],
+   "e": "(tg x)′ = 1/cos²x bo'lgani uchun boshlang'ich funksiya tg x."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫sin 3x·cos x dx integralni hisoblang.",
+   "a": [
+    "−cos 4x/8 − cos 2x/4 + C",
+    "cos 4x/8 + cos 2x/4 + C",
+    "−cos 4x/4 − cos 2x/2 + C",
+    "−cos 3x·sin x/3 + C"
+   ],
+   "e": "sin 3x·cos x = (sin 4x + sin 2x)/2 formulasi bilan yig'indiga keltiriladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "Quyidagi integrallardan qaysi biri elementar funksiyalarda ifodalanmaydi?",
+   "a": [
+    "∫e^(−x²)dx",
+    "∫x·e^(−x²)dx",
+    "∫x·e^(2x)dx",
+    "∫e^(−2x)dx"
+   ],
+   "e": "e^(−x²) ning boshlang'ich funksiyasi elementar emas (u Laplas funksiyasi orqali ifodalanadi), x·e^(−x²) esa t = x² bilan oson olinadi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫R(x, √(a² − x²))dx ko'rinishidagi integrallarda qaysi trigonometrik almashtirish qo'llaniladi?",
+   "a": [
+    "x = a·sin t",
+    "x = a·tg t",
+    "x = a/cos t",
+    "x = a·ctg t"
+   ],
+   "e": "a² − a²sin²t = a²cos²t bo'lib, ildiz yo'qoladi; tg t almashtirish a² + x² uchun qulay."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫x/(x + 1) dx integralni hisoblang.",
+   "a": [
+    "x − ln|x + 1| + C",
+    "x + ln|x + 1| + C",
+    "ln|x + 1| + C",
+    "(x²/2)·ln|x + 1| + C"
+   ],
+   "e": "x/(x + 1) = 1 − 1/(x + 1) ko'rinishida yoziladi."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫dx/√(x² + 1) integralni hisoblang.",
+   "a": [
+    "ln(x + √(x² + 1)) + C",
+    "ln|x + √(x² − 1)| + C",
+    "arcsin x + C",
+    "arctg x + C"
+   ],
+   "e": "Bu \"uzun logarifm\" jadval integrali; hosilasi 1/√(x² + 1) ga teng."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "Quyidagi funksiyalardan qaysi biri f(x) = 2sin x·cos x uchun boshlang'ich funksiya EMAS?",
+   "a": [
+    "sin 2x",
+    "sin²x",
+    "−cos²x",
+    "−cos 2x/2"
+   ],
+   "e": "(sin 2x)′ = 2cos 2x ≠ sin 2x; qolganlarining hosilasi sin 2x ga teng (ular o'zgarmasga farq qiladi)."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫tg²x dx integralni hisoblang.",
+   "a": [
+    "tg x − x + C",
+    "tg x + x + C",
+    "tg³x/3 + C",
+    "−ln|cos x| − x + C"
+   ],
+   "e": "tg²x = 1/cos²x − 1 bo'lgani uchun integral tg x − x + C."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "∫(3x² − 4x + 1)dx integralni hisoblang.",
+   "a": [
+    "x³ − 2x² + x + C",
+    "6x − 4 + C",
+    "x³ − 4x² + x + C",
+    "3x³ − 2x² + x + C"
+   ],
+   "e": "Hadma-had integrallash: 3·x³/3 − 4·x²/2 + x."
+  },
+  {
+   "b": "Aniqmas integral",
+   "q": "Agar F′(x) = f(x) bo'lsa, quyidagilardan qaysi biri to'g'ri?",
+   "a": [
+    "∫f(2x + 3)dx = (1/2)F(2x + 3) + C",
+    "∫f(2x + 3)dx = 2F(2x + 3) + C",
+    "∫f(2x + 3)dx = F(2x + 3) + C",
+    "∫f(2x + 3)dx = F(x)/2 + 3x + C"
+   ],
+   "e": "t = 2x + 3, dx = dt/2 almashtirish natijasida 1/2 ko'paytuvchi chiqadi."
   },
   {
    "b": "Aniq integral",
-   "q": "Nyuton–Leybnits formulasi qaysi?",
+   "q": "∫₀² (3x² − 2x)dx integralni hisoblang.",
    "a": [
-    "∫ₐᵇ f(x)dx = F(b) − F(a)",
-    "∫ₐᵇ f(x)dx = F(a) − F(b)",
-    "∫ₐᵇ f(x)dx = f(b) − f(a)",
-    "∫ₐᵇ f(x)dx = F(a)·F(b)"
-   ],
-   "e": "F — boshlang'ich funksiya."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "Aniq integralning geometrik ma'nosi nima (f ≥ 0)?",
-   "a": [
-    "Egri chiziqli trapetsiya yuzi",
-    "Urinma burchak koeffitsiyenti",
-    "Funksiyaning eng katta qiymati",
-    "Egri chiziq uzunligi"
-   ],
-   "e": "y = f(x), x = a, x = b, y = 0 bilan chegaralangan."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀¹ x² dx qancha?",
-   "a": [
-    "1/3",
-    "1/2",
-    "1",
+    "4",
+    "8",
+    "6",
     "2"
    ],
-   "e": "x³/3 |₀¹."
+   "e": "[x³ − x²]₀² = 8 − 4 = 4."
   },
   {
    "b": "Aniq integral",
-   "q": "∫₀² x dx qancha?",
-   "a": [
-    "2",
-    "4",
-    "1",
-    "0"
-   ],
-   "e": "x²/2 |₀²."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀^π sin x dx qancha?",
+   "q": "∫₀^π sin x dx integralni hisoblang.",
    "a": [
     "2",
     "0",
     "1",
-    "π"
+    "−2"
    ],
-   "e": "−cos x |₀^π = 1 + 1."
+   "e": "[−cos x]₀^π = −(−1) + 1 = 2."
   },
   {
    "b": "Aniq integral",
-   "q": "∫₁^e dx/x qancha?",
+   "q": "∫₁^e (1/x)dx integralni hisoblang.",
    "a": [
     "1",
-    "e",
-    "0",
-    "e − 1"
-   ],
-   "e": "ln e − ln 1."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀¹ eˣ dx qancha?",
-   "a": [
     "e − 1",
     "e",
+    "1 − 1/e"
+   ],
+   "e": "[ln x]₁^e = 1 − 0 = 1."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₀¹ x·eˣdx integralni hisoblang.",
+   "a": [
     "1",
-    "e + 1"
+    "e",
+    "e − 1",
+    "e/2"
    ],
-   "e": "eˣ |₀¹."
+   "e": "[eˣ(x − 1)]₀¹ = 0 − (−1) = 1."
   },
   {
    "b": "Aniq integral",
-   "q": "∫₋₁¹ x³ dx qancha?",
-   "a": [
-    "0",
-    "1/2",
-    "2",
-    "1/4"
-   ],
-   "e": "Toq funksiya simmetrik oraliqda."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₋₂² x² dx qancha?",
-   "a": [
-    "16/3",
-    "8/3",
-    "0",
-    "4"
-   ],
-   "e": "Juft funksiya: 2·∫₀² x²dx = 2·8/3."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫ₐᵃ f(x)dx qancha?",
-   "a": [
-    "0",
-    "f(a)",
-    "a",
-    "2f(a)"
-   ],
-   "e": "Chegaralar teng."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫ₐᵇ f(x)dx va ∫ᵦₐ f(x)dx qanday bog'langan?",
-   "a": [
-    "Ishoralari qarama-qarshi",
-    "Teng",
-    "Biri ikkinchisidan ikki baravar katta",
-    "Bog'lanmagan"
-   ],
-   "e": "Chegaralarni almashtirish ishorani o'zgartiradi."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "y = x² va y = x chiziqlar bilan chegaralangan yuza qancha?",
+   "q": "y = x² va y = x chiziqlar bilan chegaralangan figura yuzini toping.",
    "a": [
     "1/6",
     "1/3",
     "1/2",
-    "1"
+    "5/6"
    ],
-   "e": "∫₀¹ (x − x²)dx = 1/2 − 1/3."
+   "e": "Kesishish nuqtalari 0 va 1: ∫₀¹(x − x²)dx = 1/2 − 1/3 = 1/6."
   },
   {
    "b": "Aniq integral",
-   "q": "y = 4 − x² parabola va Ox o'qi bilan chegaralangan yuza qancha?",
+   "q": "y = 4 − x² parabola va Ox o'qi bilan chegaralangan figura yuzini toping.",
    "a": [
     "32/3",
     "16/3",
     "8",
     "16"
    ],
-   "e": "∫₋₂² (4 − x²)dx."
+   "e": "Parabola Ox ni x = ±2 da kesadi: ∫₋₂²(4 − x²)dx = 16 − 16/3 = 32/3."
   },
   {
    "b": "Aniq integral",
-   "q": "Ox o'qi atrofida aylanishdan hosil bo'lgan jism hajmi formulasi qaysi?",
+   "q": "y = √x, x = 4 va Ox o'qi bilan chegaralangan figura Ox atrofida aylanishidan hosil bo'lgan jism hajmini toping.",
    "a": [
-    "V = π∫ₐᵇ f²(x)dx",
-    "V = ∫ₐᵇ f(x)dx",
-    "V = 2π∫ₐᵇ f(x)dx",
-    "V = π∫ₐᵇ f(x)dx"
+    "8π",
+    "16π",
+    "4π",
+    "16π/3"
    ],
-   "e": "Kesimlar doira."
+   "e": "V = π∫₀⁴(√x)²dx = π·x²/2|₀⁴ = 8π."
   },
   {
    "b": "Aniq integral",
-   "q": "y = x, x ∈ [0; 1] ni Ox atrofida aylantirganda hosil bo'lgan konus hajmi qancha?",
+   "q": "[a; b] kesmada y = f(x) egri chiziq yoyi uzunligi qaysi formula bilan hisoblanadi?",
    "a": [
-    "π/3",
-    "π/2",
-    "π",
-    "1/3"
+    "L = ∫ₐᵇ √(1 + (f′(x))²)dx",
+    "L = ∫ₐᵇ (1 + f′(x))dx",
+    "L = ∫ₐᵇ √(1 + f(x)²)dx",
+    "L = π∫ₐᵇ f(x)²dx"
    ],
-   "e": "π∫₀¹ x²dx."
+   "e": "Yoy elementi dL = √(dx² + dy²) = √(1 + y′²)dx; oxirgi formula esa aylanish jismi hajmi."
   },
   {
    "b": "Aniq integral",
-   "q": "Egri chiziq yoyi uzunligi formulasi qaysi?",
+   "q": "Nyuton–Leybnis formulasini ko'rsating (F′ = f).",
    "a": [
-    "L = ∫ₐᵇ √(1 + (y′)²)dx",
-    "L = ∫ₐᵇ y dx",
-    "L = ∫ₐᵇ (1 + y′)dx",
-    "L = π∫ₐᵇ y²dx"
+    "∫ₐᵇ f(x)dx = F(b) − F(a)",
+    "∫ₐᵇ f(x)dx = F(a) − F(b)",
+    "∫ₐᵇ f(x)dx = f(b) − f(a)",
+    "∫ₐᵇ f(x)dx = F(b)·F(a)"
    ],
-   "e": "Dekart koordinatalarida."
+   "e": "Aniq integral boshlang'ich funksiyaning yuqori va quyi chegaralardagi qiymatlari ayirmasiga teng."
   },
   {
    "b": "Aniq integral",
-   "q": "O'zgaruvchan kuch bajargan ish qanday hisoblanadi?",
+   "q": "∫₋₁¹ x³·cos x dx integralni hisoblang.",
    "a": [
-    "A = ∫ₐᵇ F(x)dx",
-    "A = F(b) − F(a)",
-    "A = F·(b − a)²",
-    "A = ∫ₐᵇ F′(x)dx faqat"
+    "0",
+    "2cos 1",
+    "1",
+    "2"
    ],
-   "e": "Masalan, prujinani cho'zish ishi."
+   "e": "x³·cos x toq funksiya, simmetrik oraliqda toq funksiyaning integrali nolga teng."
   },
   {
    "b": "Aniq integral",
-   "q": "Aniq integralni taqribiy hisoblashning usullaridan biri qaysi?",
+   "q": "f(x) = x² funksiyaning [0; 3] kesmadagi o'rta qiymatini toping.",
    "a": [
-    "Simpson usuli",
-    "Lopital usuli",
-    "Gauss eliminatsiya usuli",
-    "Kramer usuli"
+    "3",
+    "9",
+    "4,5",
+    "1,5"
    ],
-   "e": "To'g'ri to'rtburchaklar, trapetsiyalar usullari ham."
+   "e": "O'rta qiymat (1/(b − a))∫ₐᵇ f dx = (1/3)·9 = 3."
   },
   {
    "b": "Aniq integral",
-   "q": "Trapetsiyalar usulida integral nima bilan almashtiriladi?",
-   "a": [
-    "Trapetsiyalar yuzalari yig'indisi bilan",
-    "Doiralar yuzalari yig'indisi bilan",
-    "Funksiyaning eng katta qiymati bilan",
-    "Hosilalar yig'indisi bilan"
-   ],
-   "e": "Egri chiziq siniq chiziq bilan almashtiriladi."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "Xosmas integral ∫₁^∞ dx/x² qancha?",
+   "q": "∫₁^∞ dx/x² xosmas integralni hisoblang.",
    "a": [
     "1",
-    "∞",
-    "0",
-    "1/2"
+    "2",
+    "1/2",
+    "Uzoqlashuvchi"
    ],
-   "e": "−1/x |₁^∞ = 0 + 1."
+   "e": "lim (b→∞) [−1/x]₁ᵇ = 0 + 1 = 1."
   },
   {
    "b": "Aniq integral",
-   "q": "Xosmas integral ∫₁^∞ dx/x haqida nima deyish mumkin?",
+   "q": "∫₁^∞ dx/xᵖ xosmas integral p ning qanday qiymatlarida yaqinlashadi?",
    "a": [
-    "Uzoqlashadi",
-    "1 ga teng",
-    "0 ga teng",
-    "e ga teng"
+    "p > 1",
+    "p ≥ 1",
+    "p < 1",
+    "0 < p < 1"
    ],
-   "e": "ln x → ∞."
+   "e": "p = 1 da integral ln x ga keladi va uzoqlashadi, p > 1 da esa 1/(p − 1) ga teng."
   },
   {
    "b": "Aniq integral",
-   "q": "∫₁^∞ dx/xᵖ qachon yaqinlashadi?",
-   "a": [
-    "p > 1 da",
-    "p < 1 da",
-    "p = 1 da",
-    "Hech qachon"
-   ],
-   "e": "Etalon integral."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "O'rta qiymat haqidagi teoremaga ko'ra [a; b] da f ning o'rta qiymati qanday?",
-   "a": [
-    "(1/(b − a))·∫ₐᵇ f(x)dx",
-    "f(a) + f(b)",
-    "∫ₐᵇ f(x)dx·(b − a)",
-    "f((a + b)/2) har doim"
-   ],
-   "e": "Integral o'rta qiymat."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "Yuqori chegarasi o'zgaruvchi integralning hosilasi d/dx ∫ₐˣ f(t)dt qanday?",
-   "a": [
-    "f(x)",
-    "F(x)",
-    "f′(x)",
-    "0"
-   ],
-   "e": "Barrou teoremasi."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀^(π/2) cos x dx qancha?",
-   "a": [
-    "1",
-    "0",
-    "π/2",
-    "−1"
-   ],
-   "e": "sin x |₀^(π/2)."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀¹ (2x + 1)dx qancha?",
+   "q": "∫₀¹ dx/√x xosmas integralni hisoblang.",
    "a": [
     "2",
     "1",
-    "3",
-    "1,5"
+    "1/2",
+    "Uzoqlashuvchi"
    ],
-   "e": "x² + x |₀¹."
+   "e": "[2√x]₀¹ = 2; integral ostidagi funksiya chegaralanmagan bo'lsa ham integral yaqinlashadi."
   },
   {
    "b": "Aniq integral",
-   "q": "∫₀³ dx qancha?",
+   "q": "∫₀¹ 2x(x² + 1)³dx integralni hisoblang.",
    "a": [
-    "3",
+    "15/4",
+    "15/8",
+    "4",
+    "7/2"
+   ],
+   "e": "t = x² + 1 almashtirishda chegaralar 1 va 2: ∫₁²t³dt = (16 − 1)/4 = 15/4."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "d/dx ∫₀ˣ sin(t²)dt hosilani toping.",
+   "a": [
+    "sin(x²)",
+    "cos(x²)",
+    "2x·sin(x²)",
+    "2x·cos(x²)"
+   ],
+   "e": "Yuqori chegarasi o'zgaruvchi integralning hosilasi integral ostidagi funksiyaning shu chegaradagi qiymatiga teng."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "d/dx ∫₀^(x²) eᵗdt hosilani toping.",
+   "a": [
+    "2x·e^(x²)",
+    "e^(x²)",
+    "e^(x²) − 1",
+    "2x·eˣ"
+   ],
+   "e": "Murakkab chegara uchun F′ = e^(x²)·(x²)′ = 2x·e^(x²)."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Prujina bikrligi k = 200 N/m. Uni muvozanat holatidan 0,1 m ga cho'zish uchun qancha ish bajariladi?",
+   "a": [
+    "1 J",
+    "2 J",
+    "20 J",
+    "10 J"
+   ],
+   "e": "A = ∫₀^0,1 kx dx = kx²/2 = 200·0,01/2 = 1 J."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Jism tezligi v(t) = 3t² (m/s). Birinchi 2 sekundda bosib o'tilgan yo'lni toping.",
+   "a": [
+    "8 m",
+    "12 m",
+    "6 m",
+    "4 m"
+   ],
+   "e": "s = ∫₀²3t²dt = t³|₀² = 8 m; 12 esa t = 2 dagi tezlik."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Trapetsiyalar formulasini ko'rsating (h — qadam, n — bo'laklar soni).",
+   "a": [
+    "h[(y₀ + yₙ)/2 + y₁ + y₂ + … + yₙ₋₁]",
+    "h[y₀ + y₁ + y₂ + … + yₙ]",
+    "(h/3)[y₀ + 4y₁ + 2y₂ + … + yₙ]",
+    "h[(y₀ + yₙ) + (y₁ + … + yₙ₋₁)/2]"
+   ],
+   "e": "Har bir bo'lakdagi trapetsiya yuzi h(yᵢ + yᵢ₊₁)/2 yig'ilsa, chetki ordinatalar yarim vazn bilan qatnashadi."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Simpson (parabolalar) formulasini qo'llashda kesma bo'laklari soni n qanday bo'lishi kerak?",
+   "a": [
+    "Juft son",
+    "Toq son",
+    "3 ga karrali son",
+    "Ixtiyoriy natural son"
+   ],
+   "e": "Simpson formulasi har ikki qo'shni bo'lakni bitta parabola bilan almashtiradi, shuning uchun n juft bo'lishi shart."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "y = sin x (0 ≤ x ≤ 2π) va Ox o'qi bilan chegaralangan figura yuzini toping.",
+   "a": [
+    "4",
     "0",
-    "1",
-    "9"
+    "2",
+    "2π"
    ],
-   "e": "x |₀³."
+   "e": "∫₀^(2π) sin x dx = 0, lekin yuza ∫₀^π sin x dx + |∫_π^(2π) sin x dx| = 2 + 2 = 4."
   },
   {
    "b": "Aniq integral",
-   "q": "Qutb koordinatalarida egri chiziqli sektor yuzi formulasi qaysi?",
+   "q": "∫₀^(π/2) cos²x dx integralni hisoblang.",
    "a": [
-    "S = (1/2)∫ r²(φ)dφ",
-    "S = ∫ r(φ)dφ",
-    "S = π∫ r²dφ",
-    "S = 2∫ r dφ"
+    "π/4",
+    "π/2",
+    "1/2",
+    "π/8"
    ],
-   "e": "α ≤ φ ≤ β."
+   "e": "cos²x = (1 + cos 2x)/2, integral (1/2)(π/2) + 0 = π/4."
   },
   {
    "b": "Aniq integral",
-   "q": "Ikki karrali integral ∬_D dxdy nimani beradi?",
+   "q": "∫₀³ |x − 1| dx integralni hisoblang.",
+   "a": [
+    "5/2",
+    "3/2",
+    "2",
+    "7/2"
+   ],
+   "e": "∫₀¹(1 − x)dx + ∫₁³(x − 1)dx = 1/2 + 2 = 5/2; 3/2 modulni hisobga olmaslik natijasi."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₁⁴ √x dx integralni hisoblang.",
+   "a": [
+    "14/3",
+    "7/3",
+    "7",
+    "16/3"
+   ],
+   "e": "(2/3)x^(3/2)|₁⁴ = (2/3)(8 − 1) = 14/3."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Radiusi R bo'lgan shar hajmi qaysi integral yordamida hisoblanadi?",
+   "a": [
+    "V = π∫₋R^R (R² − x²)dx",
+    "V = π∫₀^R (R² − x²)dx",
+    "V = 2π∫₋R^R √(R² − x²)dx",
+    "V = ∫₋R^R (R² − x²)dx"
+   ],
+   "e": "Shar y = √(R² − x²) yarim aylananing Ox atrofida aylanishidan hosil bo'ladi va V = π∫y²dx."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "y = x² va y = 2x chiziqlar bilan chegaralangan figura yuzini toping.",
+   "a": [
+    "4/3",
+    "8/3",
+    "4",
+    "2/3"
+   ],
+   "e": "Kesishish nuqtalari 0 va 2: ∫₀²(2x − x²)dx = 4 − 8/3 = 4/3."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "y = eˣ, y = 0, x = 0 va x = ln 3 chiziqlar bilan chegaralangan figura yuzini toping.",
+   "a": [
+    "2",
+    "3",
+    "ln 3",
+    "e³ − 1"
+   ],
+   "e": "∫₀^(ln 3) eˣdx = e^(ln 3) − e⁰ = 3 − 1 = 2."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Aniq integral xossalariga oid qaysi tasdiq NOTO'G'RI?",
+   "a": [
+    "Agar ∫ₐᵇ f(x)dx = 0 bo'lsa, [a; b] da f(x) ≡ 0",
+    "∫ₐᵃ f(x)dx = 0",
+    "∫ₐᵇ f(x)dx = ∫ₐᶜ f(x)dx + ∫ᶜᵇ f(x)dx",
+    "a < b va f(x) ≥ 0 bo'lsa, ∫ₐᵇ f(x)dx ≥ 0"
+   ],
+   "e": "Masalan ∫₋₁¹ x dx = 0, ammo f(x) = x nolga aynan teng emas."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₀^∞ e^(−x)dx xosmas integralni hisoblang.",
+   "a": [
+    "1",
+    "∞",
+    "e",
+    "0"
+   ],
+   "e": "lim (b→∞) [−e^(−x)]₀ᵇ = 0 + 1 = 1."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₀^∞ dx/(1 + x²) xosmas integralni hisoblang.",
+   "a": [
+    "π/2",
+    "π",
+    "π/4",
+    "Uzoqlashuvchi"
+   ],
+   "e": "lim (b→∞) arctg b − arctg 0 = π/2."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₀^π x·sin x dx integralni hisoblang.",
+   "a": [
+    "π",
+    "2",
+    "0",
+    "π/2"
+   ],
+   "e": "Bo'laklab: [−x cos x + sin x]₀^π = π."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₁^e ln x dx integralni hisoblang.",
+   "a": [
+    "1",
+    "e",
+    "e − 1",
+    "0"
+   ],
+   "e": "[x ln x − x]₁^e = (e − e) − (0 − 1) = 1."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Uzunligi 3 m bo'lgan sterjenning chiziqli zichligi ρ(x) = 2x + 1 (kg/m). Sterjen massasini toping.",
+   "a": [
+    "12 kg",
+    "7 kg",
+    "9 kg",
+    "21 kg"
+   ],
+   "e": "m = ∫₀³(2x + 1)dx = 9 + 3 = 12 kg; 7 esa x = 3 nuqtadagi zichlik qiymati."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Qutb koordinatalarida r = r(φ), α ≤ φ ≤ β egri chiziqli sektor yuzi qanday hisoblanadi?",
+   "a": [
+    "S = (1/2)∫_α^β r²(φ)dφ",
+    "S = ∫_α^β r(φ)dφ",
+    "S = π∫_α^β r²(φ)dφ",
+    "S = (1/2)∫_α^β r(φ)dφ"
+   ],
+   "e": "Elementar sektor yuzi (1/2)r²dφ ga teng."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "x = a·cos t, y = b·sin t (0 ≤ t ≤ 2π) ellips bilan chegaralangan figura yuzi nimaga teng?",
+   "a": [
+    "πab",
+    "2πab",
+    "π(a + b)",
+    "πa²b"
+   ],
+   "e": "S = ∫|y·x′ₜ|dt = ab∫₀^(2π) sin²t dt = πab."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Aniq integral integral yig'indilarning qaysi shartdagi limiti sifatida ta'riflanadi?",
+   "a": [
+    "Bo'linish qismlari uzunliklarining eng kattasi nolga intilganda",
+    "Bo'linish nuqtalari soni o'zgarmas qolganda",
+    "Barcha ξᵢ nuqtalar kesma chetlarida tanlanganda",
+    "Kesma uzunligi b − a nolga intilganda"
+   ],
+   "e": "∫ₐᵇ f dx = lim (max Δxᵢ → 0) Σ f(ξᵢ)Δxᵢ, ξᵢ ning tanlanishiga bog'liq bo'lmagan limit."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₀¹ dx/(1 + x²) integralni hisoblang.",
+   "a": [
+    "π/4",
+    "π/2",
+    "ln 2",
+    "1/2"
+   ],
+   "e": "[arctg x]₀¹ = π/4 − 0 = π/4."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Quyidagi munosabatlardan qaysi biri to'g'ri?",
+   "a": [
+    "∫₀¹ x²dx > ∫₀¹ x³dx",
+    "∫₀¹ x²dx < ∫₀¹ x³dx",
+    "∫₀¹ √x dx < ∫₀¹ x dx",
+    "∫₁² ln x dx > ∫₁² x dx"
+   ],
+   "e": "[0; 1] da x² ≥ x³ bo'lgani uchun integrallar ham shu tartibda bo'ladi (1/3 > 1/4)."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "f(x) = sin x funksiyaning [0; π] kesmadagi o'rta qiymatini toping.",
+   "a": [
+    "2/π",
+    "1/2",
+    "1/π",
+    "π/2"
+   ],
+   "e": "(1/π)∫₀^π sin x dx = 2/π."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "Quyidagi xosmas integrallardan qaysi biri uzoqlashuvchi?",
+   "a": [
+    "∫₀¹ dx/x",
+    "∫₀¹ dx/√x",
+    "∫₁^∞ dx/x³",
+    "∫₀^∞ e^(−2x)dx"
+   ],
+   "e": "∫₀¹ dx/x = lim (ε→0) (−ln ε) = ∞; qolganlari mos ravishda 2, 1/2 va 1/2 ga teng."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "y = x², x = 1 va Ox o'qi bilan chegaralangan figura Ox atrofida aylanishidan hosil bo'lgan jism hajmini toping.",
+   "a": [
+    "π/5",
+    "π/3",
+    "π/2",
+    "π/4"
+   ],
+   "e": "V = π∫₀¹(x²)²dx = π/5."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "F(x) = 3x² (N) o'zgaruvchan kuch jismni x = 1 m dan x = 2 m gacha ko'chiradi. Bajarilgan ishni toping.",
+   "a": [
+    "7 J",
+    "12 J",
+    "9 J",
+    "3 J"
+   ],
+   "e": "A = ∫₁²3x²dx = 8 − 1 = 7 J."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "y = (2/3)x^(3/2) egri chiziqning x = 0 dan x = 8 gacha bo'lgan yoyi uzunligini toping.",
+   "a": [
+    "52/3",
+    "26/3",
+    "18",
+    "16"
+   ],
+   "e": "y′ = √x, L = ∫₀⁸√(1 + x)dx = (2/3)(27 − 1) = 52/3."
+  },
+  {
+   "b": "Aniq integral",
+   "q": "∫₀^(π/2) sin x·cos²x dx integralni hisoblang.",
+   "a": [
+    "1/3",
+    "2/3",
+    "1/2",
+    "π/6"
+   ],
+   "e": "t = cos x almashtirishda chegaralar 1 va 0: ∫₀¹t²dt = 1/3."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = x²y³ funksiyaning ∂z/∂x xususiy hosilasini toping.",
+   "a": [
+    "2xy³",
+    "3x²y²",
+    "6xy²",
+    "2x + 3y²"
+   ],
+   "e": "x bo'yicha differensiallashda y o'zgarmas deb qaraladi."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = x²y³ funksiyaning aralash hosilasi ∂²z/∂x∂y ni toping.",
+   "a": [
+    "6xy²",
+    "2xy³",
+    "6x²y",
+    "12xy"
+   ],
+   "e": "∂z/∂x = 2xy³, so'ngra y bo'yicha: 6xy²."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = ln(x² + y²) funksiyaning aniqlanish sohasini ko'rsating.",
+   "a": [
+    "Koordinata boshidan tashqari butun tekislik",
+    "Butun koordinata tekisligi",
+    "x > 0, y > 0 bo'lgan birinchi chorak",
+    "x² + y² > 1 bo'lgan nuqtalar to'plami"
+   ],
+   "e": "Logarifm argumenti musbat bo'lishi kerak: x² + y² > 0, bu faqat (0; 0) da buziladi."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = √(4 − x² − y²) funksiyaning aniqlanish sohasi qanday to'plam?",
+   "a": [
+    "Markazi (0; 0), radiusi 2 bo'lgan yopiq doira",
+    "Radiusi 2 bo'lgan ochiq doira",
+    "x² + y² ≤ 16 tengsizlik bilan berilgan doira",
+    "Radiusi 2 bo'lgan aylana tashqarisidagi soha"
+   ],
+   "e": "4 − x² − y² ≥ 0, ya'ni x² + y² ≤ 4 — chegarasi bilan olingan doira."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = x·y funksiyaning to'liq differensialini toping.",
+   "a": [
+    "dz = y dx + x dy",
+    "dz = x dx + y dy",
+    "dz = dx·dy",
+    "dz = (x + y)(dx + dy)"
+   ],
+   "e": "dz = (∂z/∂x)dx + (∂z/∂y)dy = y dx + x dy."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "u = x² + y² + z² funksiyaning M(1; −1; 2) nuqtadagi gradientini toping.",
+   "a": [
+    "(2; −2; 4)",
+    "(1; −1; 2)",
+    "(2; 2; 4)",
+    "(2; −2; 2)"
+   ],
+   "e": "grad u = (2x; 2y; 2z), M nuqtada (2; −2; 4)."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "Funksiya gradienti qaysi yo'nalishni ko'rsatadi?",
+   "a": [
+    "Funksiya eng tez o'sadigan yo'nalishni",
+    "Funksiya eng tez kamayadigan yo'nalishni",
+    "Sath chizig'iga urinma yo'nalishni",
+    "Har doim Ox o'qi yo'nalishini"
+   ],
+   "e": "Yo'nalish bo'yicha hosila grad bilan birlik vektor skalyar ko'paytmasi bo'lib, gradient yo'nalishida eng katta bo'ladi."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = x² + y² funksiyaning (1; 1) nuqtada l = (3; 4) vektor yo'nalishi bo'yicha hosilasini toping.",
+   "a": [
+    "2,8",
+    "14",
+    "2√2",
+    "1,4"
+   ],
+   "e": "grad z = (2; 2), birlik vektor (0,6; 0,8): 2·0,6 + 2·0,8 = 2,8."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = x² + xy + y² − 3x funksiyaning ekstremumini toping.",
+   "a": [
+    "(2; −1) nuqtada minimum, z = −3",
+    "(2; −1) nuqtada maksimum, z = −3",
+    "(−2; 1) nuqtada minimum, z = 9",
+    "(2; −1) nuqtada ekstremum yo'q"
+   ],
+   "e": "z′ₓ = 2x + y − 3 = 0, z′ᵧ = x + 2y = 0 dan (2; −1); A = 2, B = 1, C = 2, AC − B² = 3 > 0 va A > 0 — minimum."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = x² − y² funksiya (0; 0) nuqtada qanday xususiyatga ega?",
+   "a": [
+    "Statsionar nuqta, lekin ekstremum yo'q (egar nuqta)",
+    "Lokal minimumga ega",
+    "Lokal maksimumga ega",
+    "Funksiya bu nuqtada differensiallanuvchi emas"
+   ],
+   "e": "AC − B² = 2·(−2) − 0 = −4 < 0, shuning uchun ekstremum yo'q."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "Shvars teoremasiga ko'ra qaysi shartda f″ₓᵧ = f″ᵧₓ bo'ladi?",
+   "a": [
+    "Aralash hosilalar nuqta atrofida mavjud va uzluksiz bo'lsa",
+    "Funksiyaning o'zi uzluksiz bo'lsa yetarli",
+    "Birinchi tartibli hosilalar nolga teng bo'lsa",
+    "Funksiya ko'phad bo'lgandagina"
+   ],
+   "e": "Aralash hosilalar uzluksiz bo'lsa, differensiallash tartibi natijaga ta'sir qilmaydi."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = e^(xy) funksiyaning ∂z/∂y xususiy hosilasini toping.",
+   "a": [
+    "x·e^(xy)",
+    "y·e^(xy)",
+    "e^(xy)",
+    "xy·e^(xy − 1)"
+   ],
+   "e": "y bo'yicha differensiallashda ichki funksiya hosilasi x ga teng."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = x² + y² funksiyaning sath chiziqlari qanday chiziqlar?",
+   "a": [
+    "Markazi koordinata boshida bo'lgan konsentrik aylanalar",
+    "Uchi koordinata boshida bo'lgan parabolalar",
+    "Koordinata boshidan o'tuvchi to'g'ri chiziqlar",
+    "Asimptotalari koordinata o'qlari bo'lgan giperbolalar"
+   ],
+   "e": "x² + y² = C (C > 0) tenglama radiusi √C bo'lgan aylanani beradi."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = f(x, y), x = x(t), y = y(t) bo'lsa, dz/dt qanday topiladi?",
+   "a": [
+    "(∂z/∂x)·x′(t) + (∂z/∂y)·y′(t)",
+    "(∂z/∂x)·(∂z/∂y)·x′(t)·y′(t)",
+    "∂z/∂x + ∂z/∂y",
+    "(∂z/∂x)·y′(t) + (∂z/∂y)·x′(t)"
+   ],
+   "e": "Murakkab funksiyani differensiallash qoidasi: har bir oraliq o'zgaruvchi bo'yicha hissalar qo'shiladi."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "x³ + y³ − 3xy = 0 tenglama bilan berilgan oshkormas funksiya uchun y′ ni toping.",
+   "a": [
+    "(y − x²)/(y² − x)",
+    "(x² − y)/(y² − x)",
+    "(y² − x)/(y − x²)",
+    "−x²/y²"
+   ],
+   "e": "y′ = −F′ₓ/F′ᵧ = −(3x² − 3y)/(3y² − 3x) = (y − x²)/(y² − x)."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "∬_D dx dy ikki karrali integral geometrik jihatdan nimani ifodalaydi?",
    "a": [
     "D sohaning yuzini",
     "D sohaning perimetrini",
-    "D sohaning hajmini",
-    "D sohaning markazini"
+    "D soha ustidagi jism hajmini",
+    "D soha og'irlik markazini"
    ],
-   "e": "f = 1 bo'lganda."
+   "e": "Integral ostidagi funksiya 1 ga teng bo'lsa, integral sohaning yuzini beradi."
   },
   {
-   "b": "Aniq integral",
-   "q": "∫₀¹∫₀¹ xy dxdy qancha?",
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "∫₀¹ dx ∫₀² xy dy ikki karrali integralni hisoblang.",
    "a": [
-    "1/4",
+    "1",
+    "2",
     "1/2",
-    "1",
-    "0"
+    "4"
    ],
-   "e": "(1/2)·(1/2)."
+   "e": "Ichki integral ∫₀²xy dy = 2x, tashqi ∫₀¹2x dx = 1."
   },
   {
    "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x²y funksiyaning x bo'yicha xususiy hosilasi qanday?",
+   "q": "Ikki karrali integralda qutb koordinatalariga o'tilganda dx dy qanday almashtiriladi?",
    "a": [
-    "2xy",
-    "x²",
-    "2x",
-    "x²y"
+    "r dr dφ",
+    "dr dφ",
+    "r² dr dφ",
+    "dr dφ / r"
    ],
-   "e": "y o'zgarmas deb olinadi."
+   "e": "Almashtirish yakobiani r ga teng, shuning uchun dx dy = r dr dφ."
   },
   {
    "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x²y funksiyaning y bo'yicha xususiy hosilasi qanday?",
+   "q": "z = x² + y² sirtga M(1; 1; 2) nuqtada o'tkazilgan urinma tekislik tenglamasini toping.",
    "a": [
-    "x²",
-    "2xy",
-    "2x",
-    "y"
+    "z = 2x + 2y − 2",
+    "z = 2x + 2y + 2",
+    "z = 2x + 2y − 4",
+    "z = x + y"
    ],
-   "e": "x o'zgarmas."
+   "e": "z − 2 = 2(x − 1) + 2(y − 1), ya'ni z = 2x + 2y − 2."
   },
   {
    "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x³ + y³ − 3xy funksiyaning ∂z/∂x qanday?",
+   "q": "Tajriba nuqtalari bo'yicha y = ax + b to'g'ri chiziqni eng kichik kvadratlar usulida topishda a va b qanday aniqlanadi?",
    "a": [
-    "3x² − 3y",
-    "3x² − 3x",
-    "3y² − 3x",
-    "x³ − 3y"
+    "S = Σ(yᵢ − axᵢ − b)² uchun ∂S/∂a = 0 va ∂S/∂b = 0 sistemasidan",
+    "Ikkita ixtiyoriy tajriba nuqtasidan o'tuvchi to'g'ri chiziq sifatida",
+    "S = Σ(yᵢ − axᵢ − b) yig'indini nolga tenglashtirib",
+    "Eng chetki ikki nuqtani tutashtiruvchi kesma sifatida"
    ],
-   "e": "Hadma-had."
+   "e": "Chetlanishlar kvadratlari yig'indisi ikki o'zgaruvchili funksiya bo'lib, uning minimumi xususiy hosilalarni nolga tenglash orqali topiladi."
   },
   {
    "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = sin(xy) funksiyaning ∂z/∂x qanday?",
+   "q": "x + y = 10 shartda z = xy funksiyaning eng katta qiymatini Lagranj ko'paytuvchilari usulida toping.",
    "a": [
-    "y·cos(xy)",
-    "x·cos(xy)",
-    "cos(xy)",
-    "−y·sin(xy)"
+    "25",
+    "50",
+    "20",
+    "100"
    ],
-   "e": "Zanjir qoidasi."
+   "e": "L = xy + λ(10 − x − y) dan y = λ, x = λ, demak x = y = 5 va z = 25."
   },
   {
    "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = eˣʸ funksiyaning ∂z/∂y qanday?",
+   "q": "z = sin(x − 2y) funksiyaning ∂z/∂y xususiy hosilasini toping.",
    "a": [
-    "x·eˣʸ",
-    "y·eˣʸ",
-    "eˣʸ",
-    "xy·eˣʸ"
+    "−2cos(x − 2y)",
+    "2cos(x − 2y)",
+    "cos(x − 2y)",
+    "−2sin(x − 2y)"
    ],
-   "e": "(xy)′_y = x."
+   "e": "Ichki funksiyaning y bo'yicha hosilasi −2 ga teng."
   },
   {
    "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "To'liq differensial dz qanday ifodalanadi?",
+   "q": "Quyidagi funksiyalardan qaysi biri Laplas tenglamasi z″ₓₓ + z″ᵧᵧ = 0 ni qanoatlantiradi?",
    "a": [
-    "dz = z′ₓdx + z′ᵧdy",
-    "dz = z′ₓ·z′ᵧ",
-    "dz = z′ₓ + z′ᵧ",
-    "dz = z″ₓᵧdxdy"
+    "z = x² − y²",
+    "z = x² + y²",
+    "z = xy²",
+    "z = e^(x + y)"
    ],
-   "e": "Bosh chiziqli qism."
+   "e": "z″ₓₓ = 2, z″ᵧᵧ = −2, yig'indi 0; boshqalarida yig'indi mos ravishda 4, 2x va 2e^(x + y)."
   },
   {
    "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "Aralash xususiy hosilalar z″ₓᵧ va z″ᵧₓ (uzluksiz bo'lsa) qanday bog'langan?",
+   "q": "z = x²y funksiya uchun x = 2, y = 1, Δx = 0,1, Δy = 0,05 bo'lganda to'liq differensial qiymati qancha?",
    "a": [
-    "Teng",
-    "Ishoralari qarama-qarshi",
-    "Biri ikkinchisining kvadrati",
-    "Bog'lanmagan"
+    "0,6",
+    "0,4",
+    "0,2",
+    "0,5"
    ],
-   "e": "Shvarts teoremasi."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x²y³ uchun z″ₓᵧ qanday?",
-   "a": [
-    "6xy²",
-    "2y³",
-    "6x²y",
-    "3x²y²"
-   ],
-   "e": "(2xy³)′ᵧ."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "Ikki o'zgaruvchili funksiya ekstremumining zaruriy sharti qanday?",
-   "a": [
-    "z′ₓ = 0 va z′ᵧ = 0",
-    "z = 0",
-    "z″ₓₓ = 0",
-    "z′ₓ = z′ᵧ = 1"
-   ],
-   "e": "Statsionar nuqta."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x² + y² funksiyaning statsionar nuqtasi qaysi?",
-   "a": [
-    "(0; 0)",
-    "(1; 1)",
-    "(1; 0)",
-    "Statsionar nuqta yo'q"
-   ],
-   "e": "2x = 0, 2y = 0."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x² + y² funksiyaning (0; 0) nuqtasida nima bor?",
-   "a": [
-    "Minimum",
-    "Maksimum",
-    "Egar nuqta",
-    "Ekstremum yo'q"
-   ],
-   "e": "z ≥ 0, z(0; 0) = 0."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x² − y² funksiyaning (0; 0) nuqtasi qanday nuqta?",
-   "a": [
-    "Egar nuqta",
-    "Minimum",
-    "Maksimum",
-    "Uzilish nuqtasi"
-   ],
-   "e": "AC − B² = −4 < 0."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "Ikki o'zgaruvchili funksiya ekstremumining yetarli sharti qanday (A = z″ₓₓ, B = z″ₓᵧ, C = z″ᵧᵧ)?",
-   "a": [
-    "AC − B² > 0",
-    "AC − B² < 0",
-    "A + C = 0",
-    "B = 0 faqat"
-   ],
-   "e": "A > 0 — minimum, A < 0 — maksimum."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "Gradient vektori nimani ko'rsatadi?",
-   "a": [
-    "Funksiyaning eng tez o'sish yo'nalishini",
-    "Funksiyaning sohadagi eng kichik qiymatini",
-    "Funksiyaning ikki karrali integralini",
-    "Funksiyaning aniqlanish sohasini"
-   ],
-   "e": "grad z = (z′ₓ; z′ᵧ)."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x² + 3y funksiyaning (1; 2) nuqtadagi gradienti qanday?",
-   "a": [
-    "(2; 3)",
-    "(1; 3)",
-    "(2; 6)",
-    "(3; 2)"
-   ],
-   "e": "(2x; 3)."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "Shartli ekstremumni topishda qaysi usul qo'llaniladi?",
-   "a": [
-    "Lagranj ko'paytuvchilari usuli",
-    "Lopital qoidasi",
-    "Simpson usuli",
-    "Gauss usuli"
-   ],
-   "e": "L = f + λφ."
-  },
-  {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "Eng kichik kvadratlar usuli nima uchun qo'llaniladi?",
-   "a": [
-    "Tajriba ma'lumotlariga eng mos funksiyani tanlash uchun",
-    "Aniq integralni analitik usulda hisoblash uchun",
-    "Tenglama ildizini urinmalar bilan topish uchun",
-    "Funksiya davrini topish uchun"
-   ],
-   "e": "Σ(yᵢ − f(xᵢ))² → min."
+   "e": "dz = 2xy·Δx + x²·Δy = 4·0,1 + 4·0,05 = 0,6."
   },
   {
    "b": "Differensial tenglamalar",
-   "q": "Differensial tenglama deb nimaga aytiladi?",
+   "q": "y‴ + (y′)⁵ = x differensial tenglamaning tartibi nechaga teng?",
    "a": [
-    "Noma'lum funksiya va uning hosilalarini bog'lovchi tenglamaga",
-    "Faqat sonlar va o'zgarmaslardan iborat algebraik tenglamaga",
-    "Faqat aniq integrallar qatnashgan tenglamaga",
-    "Ikki noma'lumli chiziqli tenglamaga"
-   ],
-   "e": "F(x, y, y′, ...) = 0."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Differensial tenglamaning tartibi nimaga qarab aniqlanadi?",
-   "a": [
-    "Eng yuqori tartibli hosilaga",
-    "Tenglamadagi noma'lumlar soniga",
-    "Tenglamaning algebraik darajasiga",
-    "Tenglamadagi hadlar soniga"
-   ],
-   "e": "Masalan, y″ + y = 0 — ikkinchi tartibli."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y′ = 2x tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = x² + C",
-    "y = 2x + C",
-    "y = x²",
-    "y = 2"
-   ],
-   "e": "To'g'ridan-to'g'ri integrallash."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y′ = y tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C·eˣ",
-    "y = x + C",
-    "y = eˣ + C",
-    "y = C·x"
-   ],
-   "e": "O'zgaruvchilari ajraladigan."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y′ = y, y(0) = 2 Koshi masalasining yechimi qanday?",
-   "a": [
-    "y = 2eˣ",
-    "y = eˣ + 2",
-    "y = 2x",
-    "y = e²ˣ"
-   ],
-   "e": "C = 2."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "O'zgaruvchilari ajraladigan tenglama qanday ko'rinishda?",
-   "a": [
-    "y′ = f(x)·g(y)",
-    "y′ = f(x) + g(y)",
-    "y″ + y = 0",
-    "y′ = f(x + y)"
-   ],
-   "e": "dy/g(y) = f(x)dx."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y′ = −y/x tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C/x",
-    "y = Cx",
-    "y = C·eˣ",
-    "y = x + C"
-   ],
-   "e": "ln|y| = −ln|x| + C."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Birinchi tartibli chiziqli tenglama qanday ko'rinishda?",
-   "a": [
-    "y′ + p(x)y = q(x)",
-    "y′ = y²",
-    "y″ + y′ + y = 0",
-    "y′·y = x"
-   ],
-   "e": "Bernulli yoki Lagranj usullari bilan yechiladi."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Bir jinsli tenglama y′ = f(y/x) qanday almashtirish bilan yechiladi?",
-   "a": [
-    "y = u·x",
-    "y = u + x",
-    "y = eᵘ",
-    "y = 1/u"
-   ],
-   "e": "u — yangi noma'lum funksiya."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ + y = 0 tenglamaning xarakteristik tenglamasi qaysi?",
-   "a": [
-    "k² + 1 = 0",
-    "k + 1 = 0",
-    "k² − 1 = 0",
-    "k² + k = 0"
-   ],
-   "e": "k = ±i."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ + y = 0 tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C₁cos x + C₂sin x",
-    "y = C₁eˣ + C₂e⁻ˣ",
-    "y = C₁ + C₂x",
-    "y = Ceˣ"
-   ],
-   "e": "Garmonik tebranishlar."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ − y = 0 tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C₁eˣ + C₂e⁻ˣ",
-    "y = C₁cos x + C₂sin x",
-    "y = C₁ + C₂x",
-    "y = C·x²"
-   ],
-   "e": "k = ±1."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ − 5y′ + 6y = 0 tenglamaning xarakteristik ildizlari qaysilar?",
-   "a": [
-    "2 va 3",
-    "−2 va −3",
-    "1 va 6",
-    "−1 va 6"
-   ],
-   "e": "k² − 5k + 6 = 0."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ − 4y′ + 4y = 0 tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = (C₁ + C₂x)e²ˣ",
-    "y = C₁e²ˣ + C₂e⁻²ˣ",
-    "y = C₁cos 2x + C₂sin 2x",
-    "y = C₁e⁴ˣ"
-   ],
-   "e": "Karrali ildiz k = 2."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ = 0 tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C₁x + C₂",
-    "y = C",
-    "y = Cx²",
-    "y = 0"
-   ],
-   "e": "Ikki marta integrallash."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Ikkinchi tartibli tenglama umumiy yechimida nechta ixtiyoriy o'zgarmas bo'ladi?",
-   "a": [
-    "2",
-    "1",
     "3",
-    "0"
-   ],
-   "e": "Tartibiga teng."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Bir jinslimas chiziqli tenglama umumiy yechimi qanday tuziladi?",
-   "a": [
-    "Bir jinsli tenglama umumiy yechimi + xususiy yechim",
-    "Faqat bitta xususiy yechimning o'zi",
-    "Faqat bir jinsli tenglamaning umumiy yechimi",
-    "Ikki xususiy yechimning ko'paytmasi"
-   ],
-   "e": "y = ȳ + y*."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Radioaktiv yemirilish qonuni qaysi differensial tenglama bilan ifodalanadi?",
-   "a": [
-    "dN/dt = −λN",
-    "dN/dt = λ",
-    "d²N/dt² = N",
-    "dN/dt = N²"
-   ],
-   "e": "N = N₀e^(−λt)."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Sonli qator yaqinlashuvchi deyiladi, agar...",
-   "a": [
-    "qismiy yig'indilar ketma-ketligi chekli limitga ega bo'lsa",
-    "qatorning barcha hadlari musbat va kamayuvchi bo'lsa",
-    "qatorning birinchi hadi nolga teng bo'lsa",
-    "qator hadlari soni chekli bo'lsa"
-   ],
-   "e": "S = lim Sₙ."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Qator yaqinlashishining zaruriy sharti qaysi?",
-   "a": [
-    "lim aₙ = 0",
-    "lim aₙ = 1",
-    "aₙ > 0",
-    "aₙ₊₁ > aₙ"
-   ],
-   "e": "Yetarli emas (garmonik qator)."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Garmonik qator 1 + 1/2 + 1/3 + ... haqida nima deyish mumkin?",
-   "a": [
-    "Uzoqlashadi",
-    "1 ga yaqinlashadi",
-    "2 ga yaqinlashadi",
-    "e ga yaqinlashadi"
-   ],
-   "e": "aₙ → 0 bo'lsa ham uzoqlashadi."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Σ 1/n² qatori haqida nima deyish mumkin?",
-   "a": [
-    "Yaqinlashadi",
-    "Uzoqlashadi",
-    "Yig'indisi cheksiz",
-    "Aniqlab bo'lmaydi"
-   ],
-   "e": "Yig'indisi π²/6."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Σ 1/nᵖ (Dirixle qatori) qachon yaqinlashadi?",
-   "a": [
-    "p > 1 da",
-    "p ≤ 1 da",
-    "p = 1 da",
-    "Hech qachon"
-   ],
-   "e": "Integral alomat bilan."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Geometrik qator Σ qⁿ qachon yaqinlashadi?",
-   "a": [
-    "|q| < 1 da",
-    "|q| > 1 da",
-    "q = 1 da",
-    "Har doim"
-   ],
-   "e": "S = a₁/(1 − q)."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "1 + 1/2 + 1/4 + 1/8 + ... qatorining yig'indisi qancha?",
-   "a": [
-    "2",
+    "5",
     "1",
-    "∞",
-    "1,5"
+    "15"
    ],
-   "e": "1/(1 − 1/2)."
+   "e": "Tenglama tartibi unga kirgan hosilaning eng yuqori tartibi bilan aniqlanadi; daraja (5) tartibga ta'sir qilmaydi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y′ = 2xy tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = C·e^(x²)",
+    "y = e^(x²) + C",
+    "y = C·e^(2x)",
+    "y = Cx²"
+   ],
+   "e": "O'zgaruvchilarni ajratish: dy/y = 2x dx, ln|y| = x² + C₁."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y′ = y/x tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = Cx",
+    "y = x + C",
+    "y = C/x",
+    "y = C·eˣ"
+   ],
+   "e": "dy/y = dx/x dan ln|y| = ln|x| + C₁, ya'ni y = Cx."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y′ + 2y = eˣ chiziqli tenglama uchun integrallovchi ko'paytuvchini toping.",
+   "a": [
+    "e^(2x)",
+    "e^(−2x)",
+    "eˣ",
+    "2x"
+   ],
+   "e": "μ(x) = e^(∫p(x)dx) = e^(∫2dx) = e^(2x)."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y′ + y = 0, y(0) = 3 Koshi masalasining yechimini toping.",
+   "a": [
+    "y = 3e^(−x)",
+    "y = 3eˣ",
+    "y = e^(−x) + 2",
+    "y = −3x + 3"
+   ],
+   "e": "Umumiy yechim y = Ce^(−x), boshlang'ich shartdan C = 3."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y″ + 4y = 0 tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = C₁cos 2x + C₂sin 2x",
+    "y = C₁e^(2x) + C₂e^(−2x)",
+    "y = (C₁ + C₂x)e^(2x)",
+    "y = C₁cos 4x + C₂sin 4x"
+   ],
+   "e": "Xarakteristik tenglama k² + 4 = 0 ning ildizlari k = ±2i."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y″ − 5y′ + 6y = 0 tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = C₁e^(2x) + C₂e^(3x)",
+    "y = C₁e^(−2x) + C₂e^(−3x)",
+    "y = C₁e^(x) + C₂e^(6x)",
+    "y = (C₁ + C₂x)e^(5x)"
+   ],
+   "e": "k² − 5k + 6 = 0 ning ildizlari k₁ = 2, k₂ = 3."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y″ + 2y′ + 5y = 0 tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = e^(−x)(C₁cos 2x + C₂sin 2x)",
+    "y = eˣ(C₁cos 2x + C₂sin 2x)",
+    "y = C₁e^(−x) + C₂xe^(−x)",
+    "y = C₁e^(−x) + C₂e^(2x)"
+   ],
+   "e": "k² + 2k + 5 = 0 ning ildizlari k = −1 ± 2i."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y″ − 3y′ + 2y = eˣ tenglamaning xususiy yechimi qanday ko'rinishda izlanadi?",
+   "a": [
+    "y* = Axeˣ",
+    "y* = Aeˣ",
+    "y* = Ax²eˣ",
+    "y* = (Ax + B)"
+   ],
+   "e": "Xarakteristik tenglama ildizlari 1 va 2; o'ng tomondagi daraja ko'rsatkichi 1 bir karrali ildiz bo'lgani uchun x ko'paytuvchi qo'shiladi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y″ + y = x tenglamaning xususiy yechimini toping.",
+   "a": [
+    "y* = x",
+    "y* = x²",
+    "y* = −x",
+    "y* = x·sin x"
+   ],
+   "e": "y* = Ax + B qo'yilsa Ax + B = x, ya'ni A = 1, B = 0."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Nyutonning sovish qonuni (T — jism harorati, Tₘ — muhit harorati) qaysi tenglama bilan ifodalanadi?",
+   "a": [
+    "dT/dt = −k(T − Tₘ)",
+    "dT/dt = −kT²",
+    "dT/dt = k(T + Tₘ)",
+    "dT/dt = −k·T"
+   ],
+   "e": "Sovish tezligi jism va muhit haroratlari farqiga proporsional."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Radioaktiv yemirilish N = N₀e^(−λt) qonuniga bo'ysunadi. Yarim yemirilish davri T qanday ifodalanadi?",
+   "a": [
+    "T = ln 2/λ",
+    "T = λ·ln 2",
+    "T = 1/λ",
+    "T = 2/λ"
+   ],
+   "e": "N₀/2 = N₀e^(−λT) dan λT = ln 2."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Bakteriyalar soni o'z soniga proporsional tezlikda ortadi va 3 soatda ikki marta ko'payadi. 9 soatdan keyin ularning soni boshlang'ichga nisbatan necha marta ko'payadi?",
+   "a": [
+    "8 marta",
+    "6 marta",
+    "3 marta",
+    "9 marta"
+   ],
+   "e": "N = N₀·2^(t/3), t = 9 da 2³ = 8 marta."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "M(x, y)dx + N(x, y)dy = 0 tenglama to'liq differensialli tenglama bo'lishi shartini ko'rsating.",
+   "a": [
+    "∂M/∂y = ∂N/∂x",
+    "∂M/∂x = ∂N/∂y",
+    "M = N",
+    "∂M/∂x + ∂N/∂y = 0"
+   ],
+   "e": "Chap tomon biror U(x, y) ning to'liq differensiali bo'lishi uchun aralash hosilalar teng bo'lishi kerak."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Bernulli tenglamasi y′ + p(x)y = q(x)yⁿ (n ≠ 0; 1) qaysi almashtirish bilan chiziqli tenglamaga keltiriladi?",
+   "a": [
+    "z = y^(1 − n)",
+    "z = yⁿ",
+    "z = y/x",
+    "z = yⁿ⁻¹"
+   ],
+   "e": "z = y^(1 − n) almashtirish z ga nisbatan chiziqli tenglama beradi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y′ = 2x, y(1) = 3 Koshi masalasining yechimini toping.",
+   "a": [
+    "y = x² + 2",
+    "y = x² + 3",
+    "y = 2x + 1",
+    "y = x² + 4"
+   ],
+   "e": "y = x² + C, x = 1 da 1 + C = 3, demak C = 2."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y‴ − y′ = 0 tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = C₁ + C₂eˣ + C₃e^(−x)",
+    "y = C₁eˣ + C₂e^(−x)",
+    "y = C₁cos x + C₂sin x",
+    "y = C₁ + C₂x + C₃eˣ"
+   ],
+   "e": "k³ − k = 0 ning ildizlari 0, 1, −1."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Quyidagi tenglamalardan qaysi biri birinchi tartibli bir jinsli tenglama (y′ = f(y/x) ko'rinishiga keladi)?",
+   "a": [
+    "y′ = (x² + y²)/(xy)",
+    "y′ = x + y²",
+    "y′ = (x + 1)/y",
+    "y′ = xy + 1"
+   ],
+   "e": "O'ng tomon x/y + y/x ga teng, ya'ni faqat y/x ga bog'liq."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Quyidagi tenglamalardan qaysi biri birinchi tartibli chiziqli tenglama?",
+   "a": [
+    "y′ + x²y = sin x",
+    "y′ + y² = x",
+    "y·y′ = x",
+    "y′ = sin y"
+   ],
+   "e": "Chiziqli tenglamada y va y′ birinchi darajada qatnashadi va o'zaro ko'paytirilmaydi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Bir jinsli bo'lmagan chiziqli tenglamaning ikki xususiy yechimi ayirmasi nimadan iborat?",
+   "a": [
+    "Mos bir jinsli tenglamaning yechimi",
+    "Shu bir jinsli bo'lmagan tenglamaning yechimi",
+    "Har doim aynan nolga teng funksiya",
+    "Tenglamaning umumiy yechimi"
+   ],
+   "e": "L(y₁) = f va L(y₂) = f bo'lsa, chiziqlilikka ko'ra L(y₁ − y₂) = 0."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Massasi m bo'lgan yuk bikrligi k bo'lgan prujinada erkin tebranadi (mx″ + kx = 0). Tebranish davri qanday?",
+   "a": [
+    "T = 2π√(m/k)",
+    "T = 2π√(k/m)",
+    "T = √(m/k)",
+    "T = π√(m/k)"
+   ],
+   "e": "Xarakteristik ildizlar ±iω, ω = √(k/m), davr T = 2π/ω."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y₁, y₂ yechimlar chiziqli erkli ekanligi qaysi shart bilan tekshiriladi?",
+   "a": [
+    "Vronskiy determinanti noldan farqli",
+    "Vronskiy determinanti nolga teng",
+    "y₁/y₂ nisbati o'zgarmas",
+    "y₁ + y₂ ham yechim bo'ladi"
+   ],
+   "e": "Chiziqli bir jinsli tenglama yechimlari uchun W(y₁, y₂) ≠ 0 chiziqli erklilikni bildiradi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y′ = e^(x − y) tenglamaning umumiy integralini toping.",
+   "a": [
+    "eʸ = eˣ + C",
+    "y = eˣ + C",
+    "e^(−y) = e^(−x) + C",
+    "eʸ = C·eˣ"
+   ],
+   "e": "y′ = eˣ/eʸ dan eʸdy = eˣdx, integrallasak eʸ = eˣ + C."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Populyatsiya soni P cheklangan resurslar sharoitida o'sadi va K qiymatdan oshmaydi. Bu jarayon qaysi tenglama (logistik model) bilan ifodalanadi?",
+   "a": [
+    "dP/dt = rP(1 − P/K)",
+    "dP/dt = rP",
+    "dP/dt = −rP",
+    "dP/dt = r(K + P)"
+   ],
+   "e": "Kichik P da o'sish eksponensialga yaqin, P → K da esa o'sish tezligi nolga intiladi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y″ = sin x tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = −sin x + C₁x + C₂",
+    "y = sin x + C₁x + C₂",
+    "y = −cos x + C₁x + C₂",
+    "y = −sin x + C"
+   ],
+   "e": "Birinchi integrallash y′ = −cos x + C₁, ikkinchisi y = −sin x + C₁x + C₂."
+  },
+  {
+   "b": "Ko'p o'zgaruvchili funksiyalar",
+   "q": "z = f(x, y) funksiyaning barcha ikkinchi tartibli xususiy hosilalari uzluksiz bo'lsa, ulardan nechtasi o'zaro farqli bo'lishi mumkin?",
+   "a": [
+    "3",
+    "4",
+    "2",
+    "6"
+   ],
+   "e": "To'rtta hosiladan aralash f″ₓᵧ va f″ᵧₓ Shvars teoremasiga ko'ra teng, shuning uchun farqlilari 3 ta."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y‴ = 6 tenglamaning umumiy yechimini toping.",
+   "a": [
+    "y = x³ + C₁x² + C₂x + C₃",
+    "y = x³ + C",
+    "y = 6x + C₁x + C₂",
+    "y = x³ + C₁x + C₂"
+   ],
+   "e": "Uch marta integrallash uchta ixtiyoriy o'zgarmasni beradi: y″ = 6x + C, y′ = 3x² + …, y = x³ + …."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y′ = x + y, y(0) = 1 masalani Eyler usulida h = 0,1 qadam bilan yechganda y₁ qiymati qancha bo'ladi?",
+   "a": [
+    "1,1",
+    "1,0",
+    "1,01",
+    "1,2"
+   ],
+   "e": "y₁ = y₀ + h·f(x₀, y₀) = 1 + 0,1·(0 + 1) = 1,1."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "y″ + 4y = sin 2x tenglamaning xususiy yechimi qanday ko'rinishda izlanadi?",
+   "a": [
+    "y* = x(A·cos 2x + B·sin 2x)",
+    "y* = A·cos 2x + B·sin 2x",
+    "y* = A·sin 2x",
+    "y* = Ax·sin 2x + B"
+   ],
+   "e": "±2i xarakteristik tenglamaning ildizi (rezonans holati), shuning uchun x ko'paytuvchi qo'shiladi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Differensial tenglamaning xususiy yechimi deb nimaga aytiladi?",
+   "a": [
+    "Umumiy yechimdagi ixtiyoriy o'zgarmaslarning aniq qiymatlarida hosil bo'lgan yechim",
+    "Tenglamani qanoatlantiruvchi va ixtiyoriy o'zgarmaslar soni tartibga teng bo'lgan yechim",
+    "Faqat x = 0 nuqtada tenglamani qanoatlantiradigan funksiya",
+    "Bir jinsli tenglamaning nolga teng bo'lgan trivial yechimi"
+   ],
+   "e": "Masalan Koshi masalasining boshlang'ich shartlari o'zgarmaslarni aniqlab, xususiy yechimni ajratadi."
+  },
+  {
+   "b": "Differensial tenglamalar",
+   "q": "Omonat uzluksiz foiz bo'yicha dS/dt = 0,05S qonuni bilan o'sadi. Omonat taxminan necha yilda ikki baravar ortadi?",
+   "a": [
+    "≈ 13,9 yil",
+    "20 yil",
+    "10 yil",
+    "≈ 6,9 yil"
+   ],
+   "e": "S = S₀e^(0,05t) = 2S₀ dan t = ln 2/0,05 ≈ 13,9 yil."
   },
   {
    "b": "Qatorlar",
-   "q": "1 − 1/3 + 1/9 − 1/27 + ... qatorining yig'indisi qancha?",
+   "q": "Sonli qator yaqinlashishining zaruriy sharti qaysi?",
    "a": [
-    "3/4",
+    "Umumiy had nolga intiladi: lim aₙ = 0",
+    "Qismiy yig'indilar chegaralanmagan bo'ladi",
+    "Qatorning hadlari monoton o'sadi",
+    "lim (aₙ₊₁/aₙ) = 1 bo'ladi"
+   ],
+   "e": "Yaqinlashuvchi qatorda aₙ = Sₙ − Sₙ₋₁ → S − S = 0; lekin bu shart yetarli emas."
+  },
+  {
+   "b": "Qatorlar",
+   "q": "Garmonik qator Σ 1/n haqida qaysi tasdiq to'g'ri?",
+   "a": [
+    "Umumiy hadi nolga intilsa ham qator uzoqlashadi",
+    "Umumiy hadi nolga intilgani uchun qator yaqinlashadi",
+    "Qator yaqinlashadi va yig'indisi e ga teng",
+    "Qator shartli yaqinlashadi"
+   ],
+   "e": "Zaruriy shart bajariladi, lekin qismiy yig'indilar ln n kabi cheksiz o'sadi."
+  },
+  {
+   "b": "Qatorlar",
+   "q": "Σ 1/nᵖ (umumlashgan garmonik) qator p ning qanday qiymatlarida yaqinlashadi?",
+   "a": [
+    "p > 1",
+    "p ≥ 1",
+    "p > 0",
+    "0 < p < 1"
+   ],
+   "e": "Integral alomatga ko'ra ∫₁^∞ dx/xᵖ kabi faqat p > 1 da yaqinlashadi."
+  },
+  {
+   "b": "Qatorlar",
+   "q": "Σ (1/3)ⁿ (n = 0 dan ∞ gacha) qator yig'indisini toping.",
+   "a": [
     "3/2",
+    "1/2",
+    "3",
+    "4/3"
+   ],
+   "e": "Cheksiz kamayuvchi geometrik progressiya yig'indisi 1/(1 − q) = 1/(1 − 1/3) = 3/2."
+  },
+  {
+   "b": "Qatorlar",
+   "q": "Σ 1/(n(n + 1)) (n = 1 dan ∞ gacha) qator yig'indisini toping.",
+   "a": [
     "1",
-    "2/3"
-   ],
-   "e": "q = −1/3: 1/(1 + 1/3)."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Dalamber alomati qanday?",
-   "a": [
-    "lim aₙ₊₁/aₙ = l; l < 1 bo'lsa yaqinlashadi",
-    "lim aₙ = 0 bo'lsa har doim yaqinlashadi",
-    "lim aₙ₊₁/aₙ = l; l > 1 bo'lsa yaqinlashadi",
-    "aₙ > 0 bo'lsa yaqinlashadi"
-   ],
-   "e": "l = 1 bo'lsa savol ochiq qoladi."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Koshi (radikal) alomati qanday?",
-   "a": [
-    "lim ⁿ√aₙ = l; l < 1 bo'lsa yaqinlashadi",
-    "lim aₙ·n = 0 bo'lsa yaqinlashadi",
-    "lim ⁿ√aₙ = l; l > 1 bo'lsa yaqinlashadi",
-    "aₙ < 1 bo'lsa yaqinlashadi"
-   ],
-   "e": "Musbat hadli qatorlar uchun."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Σ 1/n! qatori haqida nima deyish mumkin?",
-   "a": [
-    "Yaqinlashadi",
-    "Uzoqlashadi",
-    "Yig'indisi 1 ga teng",
-    "Yig'indisi cheksiz"
-   ],
-   "e": "Dalamber: 1/(n + 1) → 0; Σ (n=0) 1/n! = e."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Σ 2ⁿ/n! qatoriga Dalamber alomati qo'llanganda limit qancha?",
-   "a": [
-    "0",
+    "1/2",
     "2",
-    "1",
     "∞"
    ],
-   "e": "2/(n + 1) → 0, yaqinlashadi."
+   "e": "1/(n(n + 1)) = 1/n − 1/(n + 1), qismiy yig'indi Sₙ = 1 − 1/(n + 1) → 1."
   },
   {
    "b": "Qatorlar",
-   "q": "Ishorasi almashinuvchi qatorlar uchun qaysi alomat qo'llaniladi?",
+   "q": "Σ n/2ⁿ qatorni Dalamber alomati bilan tekshiring.",
    "a": [
-    "Leybnits alomati",
-    "Dalamber alomati faqat",
-    "Koshi alomati faqat",
-    "Taqqoslash alomati faqat"
+    "lim aₙ₊₁/aₙ = 1/2 < 1, qator yaqinlashadi",
+    "lim aₙ₊₁/aₙ = 2 > 1, qator uzoqlashadi",
+    "lim aₙ₊₁/aₙ = 1, alomat javob bermaydi",
+    "lim aₙ₊₁/aₙ = 0, alomat qo'llanmaydi"
    ],
-   "e": "|aₙ| kamayib nolga intilsa."
+   "e": "aₙ₊₁/aₙ = (n + 1)/(2n) → 1/2."
   },
   {
    "b": "Qatorlar",
-   "q": "1 − 1/2 + 1/3 − 1/4 + ... qatori haqida nima deyish mumkin?",
+   "q": "Σ (n/(2n + 1))ⁿ qatorni Koshi radikal alomati bilan tekshiring.",
+   "a": [
+    "Yaqinlashadi, chunki ⁿ√aₙ → 1/2",
+    "Uzoqlashadi, chunki ⁿ√aₙ → 2",
+    "Alomat javob bermaydi, chunki ⁿ√aₙ → 1",
+    "Zaruriy shart bajarilmagani uchun uzoqlashadi"
+   ],
+   "e": "ⁿ√aₙ = n/(2n + 1) → 1/2 < 1."
+  },
+  {
+   "b": "Qatorlar",
+   "q": "Σ (−1)ⁿ⁺¹/n qator qanday yaqinlashadi?",
    "a": [
     "Shartli yaqinlashadi",
     "Absolyut yaqinlashadi",
     "Uzoqlashadi",
-    "Yig'indisi 0"
+    "Faqat juft hadlari yaqinlashadi"
    ],
-   "e": "Yig'indisi ln 2; modullar qatori uzoqlashadi."
+   "e": "Leybnis alomatiga ko'ra yaqinlashadi, lekin modullar qatori garmonik qator bo'lib uzoqlashadi."
   },
   {
    "b": "Qatorlar",
-   "q": "Absolyut yaqinlashuvchi qator deb qanday qatorga aytiladi?",
+   "q": "Σ (−1)ⁿ/n² qator haqida qaysi xulosa to'g'ri?",
    "a": [
-    "Hadlari modullaridan tuzilgan qator yaqinlashsa",
-    "Qatorning barcha hadlari musbat sonlardan iborat bo'lsa",
-    "Qator yig'indisi musbat son bo'lsa",
-    "Hadlari ishorasi almashib kelsa"
+    "Absolyut yaqinlashadi",
+    "Shartli yaqinlashadi",
+    "Uzoqlashadi",
+    "Leybnis alomati qo'llanmaydi"
    ],
-   "e": "Absolyut yaqinlashish — oddiy yaqinlashishdan kuchliroq."
+   "e": "Modullar qatori Σ 1/n² yaqinlashuvchi (p = 2 > 1)."
   },
   {
    "b": "Qatorlar",
-   "q": "Darajali qator Σ aₙxⁿ ning yaqinlashish radiusi qanday topiladi?",
+   "q": "Σ xⁿ/n darajali qatorning yaqinlashish sohasini toping.",
    "a": [
-    "R = lim |aₙ/aₙ₊₁|",
-    "R = lim aₙ",
-    "R = aₙ·aₙ₊₁",
-    "R = Σaₙ"
-   ],
-   "e": "Yoki Koshi–Adamar formulasi."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Σ xⁿ darajali qatorining yaqinlashish oralig'i qaysi?",
-   "a": [
+    "[−1; 1)",
     "(−1; 1)",
     "[−1; 1]",
-    "(−∞; +∞)",
-    "(0; 1)"
+    "(−1; 1]"
    ],
-   "e": "Geometrik qator."
+   "e": "R = 1; x = 1 da garmonik qator uzoqlashadi, x = −1 da Leybnis qatori yaqinlashadi."
   },
   {
    "b": "Qatorlar",
-   "q": "Σ xⁿ/n! darajali qatorining yaqinlashish radiusi qancha?",
+   "q": "Σ xⁿ/n! darajali qatorning yaqinlashish radiusi qancha?",
    "a": [
-    "∞",
-    "1",
-    "0",
-    "e"
+    "R = ∞",
+    "R = 1",
+    "R = 0",
+    "R = e"
    ],
-   "e": "eˣ yoyilmasi."
+   "e": "|aₙ/aₙ₊₁| = n + 1 → ∞, qator barcha x da yaqinlashadi (bu eˣ qatori)."
   },
   {
    "b": "Qatorlar",
-   "q": "ln(1 + x) ning Makloren qatori qanday?",
+   "q": "Σ n!·xⁿ darajali qatorning yaqinlashish radiusi qancha?",
    "a": [
-    "x − x²/2 + x³/3 − ...",
-    "1 + x + x²/2 + ...",
-    "x + x²/2 + x³/3 + ...",
-    "1 − x + x² − ..."
+    "R = 0",
+    "R = 1",
+    "R = ∞",
+    "R = 1/e"
    ],
-   "e": "−1 < x ≤ 1."
+   "e": "|aₙ/aₙ₊₁| = 1/(n + 1) → 0, qator faqat x = 0 da yaqinlashadi."
   },
   {
    "b": "Qatorlar",
-   "q": "1/(1 − x) ning darajali qatori qanday?",
+   "q": "eˣ funksiyaning Makloren qatoriga yoyilmasini ko'rsating.",
    "a": [
-    "1 + x + x² + x³ + ...",
-    "1 − x + x² − x³ + ...",
-    "x + x²/2 + x³/3 + ...",
-    "1 + x²/2! + ..."
+    "1 + x + x²/2! + x³/3! + …",
+    "1 + x + x² + x³ + …",
+    "x − x²/2 + x³/3 − …",
+    "1 − x + x²/2! − x³/3! + …"
    ],
-   "e": "|x| < 1."
+   "e": "(eˣ)⁽ⁿ⁾(0) = 1 bo'lgani uchun koeffitsiyentlar 1/n!; oxirgi variant e^(−x) yoyilmasi."
   },
   {
    "b": "Qatorlar",
-   "q": "Furye qatori qanday funksiyalarni yoyishda qo'llaniladi?",
+   "q": "sin x funksiyaning Makloren qatoriga yoyilmasini ko'rsating.",
    "a": [
-    "Davriy funksiyalarni",
-    "Faqat ko'phadlarni",
-    "Faqat ko'rsatkichli funksiyalarni",
-    "Faqat chiziqli funksiyalarni"
+    "x − x³/3! + x⁵/5! − …",
+    "1 − x²/2! + x⁴/4! − …",
+    "x + x³/3! + x⁵/5! + …",
+    "x − x²/2 + x³/3 − …"
    ],
-   "e": "Sinus va kosinuslar bo'yicha."
+   "e": "sin x toq funksiya, yoyilmada faqat toq darajalar ishoralari almashib keladi; ikkinchi variant cos x qatori."
   },
   {
    "b": "Qatorlar",
-   "q": "Juft funksiyaning Furye qatorida qanday hadlar qatnashadi?",
+   "q": "ln(1 + x) ning Makloren qatori x ning qaysi qiymatlarida funksiyaga yaqinlashadi?",
    "a": [
-    "Faqat kosinuslar (va o'zgarmas)",
-    "Faqat sinuslar",
-    "Sinuslar va kosinuslar teng",
-    "Faqat o'zgarmas son"
+    "−1 < x ≤ 1",
+    "−1 ≤ x ≤ 1",
+    "−1 < x < 1",
+    "Barcha haqiqiy x da"
    ],
-   "e": "bₙ = 0."
+   "e": "R = 1; x = 1 da Leybnis qatori ln 2 ga yaqinlashadi, x = −1 da esa garmonik qator (manfiy) uzoqlashadi."
   },
   {
    "b": "Qatorlar",
-   "q": "Toq funksiyaning Furye qatorida qanday hadlar qatnashadi?",
+   "q": "1/(1 − x) funksiyaning darajali qatorga yoyilmasi va uning yaqinlashish sohasini ko'rsating.",
    "a": [
-    "Faqat sinuslar",
-    "Faqat kosinuslar",
-    "Faqat o'zgarmas son",
-    "Kosinuslar va o'zgarmas"
+    "1 + x + x² + …, |x| < 1",
+    "1 − x + x² − …, |x| < 1",
+    "1 + x + x² + …, |x| ≤ 1",
+    "1 + x/1! + x²/2! + …, barcha x"
    ],
-   "e": "a₀ = aₙ = 0."
+   "e": "Bu cheksiz geometrik progressiya, u faqat |x| < 1 da yaqinlashadi."
   },
   {
    "b": "Qatorlar",
-   "q": "Taqqoslash alomati mazmuni qanday?",
+   "q": "Makloren qatorining dastlabki uchta hadi yordamida e^0,1 ning taqribiy qiymatini toping.",
    "a": [
-    "Katta qator yaqinlashsa, kichigi ham yaqinlashadi",
-    "Kichik qator yaqinlashsa, kattasi ham yaqinlashadi",
-    "Ikki qator har doim bir xil yig'indiga ega",
-    "Taqqoslash mumkin emas"
+    "1,105",
+    "1,1",
+    "1,01",
+    "1,15"
    ],
-   "e": "Musbat hadli qatorlar uchun."
+   "e": "e^0,1 ≈ 1 + 0,1 + 0,01/2 = 1,105."
   },
   {
    "b": "Qatorlar",
-   "q": "Integral alomat (Koshi) qanday?",
-   "a": [
-    "Σf(n) va ∫₁^∞ f(x)dx bir vaqtda yaqinlashadi yoki uzoqlashadi",
-    "Σf(n) har doim integraldan katta",
-    "Integral har doim yaqinlashadi",
-    "Qator har doim uzoqlashadi"
-   ],
-   "e": "f musbat, kamayuvchi."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Σ n/(n + 1) qatori haqida nima deyish mumkin?",
-   "a": [
-    "Uzoqlashadi",
-    "Yaqinlashadi",
-    "Yig'indisi 1",
-    "Absolyut yaqinlashadi"
-   ],
-   "e": "aₙ → 1 ≠ 0."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "0,(3) davriy kasr qaysi qator yig'indisi sifatida qaraladi?",
-   "a": [
-    "3/10 + 3/100 + 3/1000 + ...",
-    "1/3 + 1/9 + 1/27 + ...",
-    "3 + 0,3 + 0,03 + ...",
-    "1/10 + 1/100 + ..."
-   ],
-   "e": "Yig'indisi 1/3."
-  },
-  {
-   "b": "Qatorlar",
-   "q": "Funksional qatorning tekis yaqinlashishini tekshirishda qaysi alomat qo'llaniladi?",
-   "a": [
-    "Veyershtrass alomati",
-    "Leybnits alomati",
-    "Lopital qoidasi",
-    "Simpson usuli"
-   ],
-   "e": "Majorant sonli qator orqali."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = cos(3x) funksiya hosilasi qanday?",
-   "a": [
-    "−3sin(3x)",
-    "3sin(3x)",
-    "−sin(3x)",
-    "3cos(3x)"
-   ],
-   "e": "Zanjir qoidasi."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = tg(2x) funksiya hosilasi qanday?",
-   "a": [
-    "2/cos²(2x)",
-    "1/cos²(2x)",
-    "2tg(2x)",
-    "−2/sin²(2x)"
-   ],
-   "e": "(tg u)′ = u′/cos²u."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = √(x² + 1) funksiya hosilasi qanday?",
-   "a": [
-    "x/√(x² + 1)",
-    "1/(2√(x² + 1))",
-    "2x√(x² + 1)",
-    "√(2x)"
-   ],
-   "e": "(2x)/(2√(x² + 1))."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = 1/(x + 1) funksiya hosilasi qanday?",
-   "a": [
-    "−1/(x + 1)²",
-    "1/(x + 1)²",
-    "ln|x + 1|",
-    "−1/(x + 1)"
-   ],
-   "e": "(u⁻¹)′."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = eˣ·sin x funksiya hosilasi qanday?",
-   "a": [
-    "eˣ(sin x + cos x)",
-    "eˣ·cos x",
-    "eˣ(sin x − cos x)",
-    "eˣ·sin x"
-   ],
-   "e": "Ko'paytma hosilasi."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = (x + 1)/(x − 1) funksiya hosilasi qanday?",
-   "a": [
-    "−2/(x − 1)²",
-    "2/(x − 1)²",
-    "1/(x − 1)²",
-    "(x − 1)/(x + 1)"
-   ],
-   "e": "[(x − 1) − (x + 1)]/(x − 1)²."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = ln(sin x) funksiya hosilasi qanday?",
-   "a": [
-    "ctg x",
-    "tg x",
-    "1/sin x",
-    "cos x"
-   ],
-   "e": "cos x/sin x."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = arctg(2x) funksiya hosilasi qanday?",
-   "a": [
-    "2/(1 + 4x²)",
-    "1/(1 + 4x²)",
-    "2/(1 + 2x²)",
-    "1/(1 + x²)"
-   ],
-   "e": "u′/(1 + u²)."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = xˣ (x > 0) funksiya hosilasi qanday?",
-   "a": [
-    "xˣ(ln x + 1)",
-    "x·xˣ⁻¹",
-    "xˣ·ln x",
-    "xˣ"
-   ],
-   "e": "Logarifmik differensiallash."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = 2ˣ funksiyaning x = 0 dagi hosilasi qancha?",
-   "a": [
-    "ln 2",
-    "1",
-    "2",
-    "0"
-   ],
-   "e": "2⁰·ln 2."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = x² funksiya grafigiga qaysi nuqtada o'tkazilgan urinma y = 4x − 4 ga parallel?",
-   "a": [
-    "(2; 4)",
-    "(4; 16)",
-    "(1; 1)",
-    "(0; 0)"
-   ],
-   "e": "2x = 4."
-  },
-  {
-   "b": "Hosila",
-   "q": "y = x³ funksiyaning n-tartibli hosilasi (n ≥ 4) nimaga teng?",
-   "a": [
-    "0",
-    "6",
-    "3x²",
-    "x³"
-   ],
-   "e": "y‴ = 6, keyin 0."
-  },
-  {
-   "b": "Hosila",
-   "q": "(eˣ)⁽ⁿ⁾ qanday?",
-   "a": [
-    "eˣ",
-    "n·eˣ",
-    "eⁿˣ",
-    "0"
-   ],
-   "e": "Har qanday tartibda."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫(x² + 1)²dx qanday?",
-   "a": [
-    "x⁵/5 + 2x³/3 + x + C",
-    "(x² + 1)³/3 + C",
-    "x⁵/5 + x + C",
-    "(x² + 1)³/(6x) + C"
-   ],
-   "e": "Qavsni ochib integrallash."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫(1/√x)dx qanday?",
-   "a": [
-    "2√x + C",
-    "√x/2 + C",
-    "1/(2√x) + C",
-    "ln√x + C"
-   ],
-   "e": "x^(−1/2) → 2x^(1/2)."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫x·√(x² + 1)dx qanday?",
-   "a": [
-    "(x² + 1)^(3/2)/3 + C",
-    "(x² + 1)^(3/2) + C",
-    "2(x² + 1)^(1/2) + C",
-    "x²√(x² + 1)/2 + C"
-   ],
-   "e": "t = x² + 1."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫sin x·cos x dx qanday?",
-   "a": [
-    "sin²x/2 + C",
-    "cos²x/2 + C",
-    "−sin²x + C",
-    "sin 2x + C"
-   ],
-   "e": "t = sin x."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫eˣ/(eˣ + 1)dx qanday?",
-   "a": [
-    "ln(eˣ + 1) + C",
-    "eˣ + C",
-    "1/(eˣ + 1) + C",
-    "x + C"
-   ],
-   "e": "f′/f."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫ctg x dx qanday?",
-   "a": [
-    "ln|sin x| + C",
-    "−ln|sin x| + C",
-    "−1/sin²x + C",
-    "ln|cos x| + C"
-   ],
-   "e": "cos x/sin x."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫dx/√(4 − x²) qanday?",
-   "a": [
-    "arcsin(x/2) + C",
-    "arctg(x/2) + C",
-    "(1/2)arcsin(x/2) + C",
-    "√(4 − x²) + C"
-   ],
-   "e": "arcsin(x/a)."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫x²·eˣdx ni hisoblashda bo'laklab integrallash necha marta qo'llaniladi?",
-   "a": [
-    "2 marta",
-    "1 marta",
-    "3 marta",
-    "Qo'llanilmaydi"
-   ],
-   "e": "Natija: eˣ(x² − 2x + 2) + C."
-  },
-  {
-   "b": "Aniqmas integral",
-   "q": "∫cos²x dx qanday?",
-   "a": [
-    "x/2 + sin(2x)/4 + C",
-    "x/2 − sin(2x)/4 + C",
-    "sin³x/3 + C",
-    "−sin²x + C"
-   ],
-   "e": "(1 + cos 2x)/2."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀^(π/4) dx/cos²x qancha?",
-   "a": [
-    "1",
-    "0",
-    "π/4",
-    "√2"
-   ],
-   "e": "tg(π/4) − tg 0."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀¹ dx/(1 + x²) qancha?",
-   "a": [
-    "π/4",
-    "π/2",
-    "1",
-    "ln 2"
-   ],
-   "e": "arctg 1."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀¹ x·eˣ dx qancha?",
-   "a": [
-    "1",
-    "e",
-    "e − 1",
-    "0"
-   ],
-   "e": "eˣ(x − 1)|₀¹ = 0 − (−1)."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₁² (1/x²)dx qancha?",
-   "a": [
-    "1/2",
-    "1",
-    "2",
-    "3/4"
-   ],
-   "e": "−1/x |₁² = −1/2 + 1."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀⁴ √x dx qancha?",
-   "a": [
-    "16/3",
-    "8/3",
-    "4",
-    "8"
-   ],
-   "e": "(2/3)x^(3/2) |₀⁴ = (2/3)·8."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "Tezligi v(t) = 3t² bo'lgan nuqta [0; 2] vaqt oralig'ida qancha yo'l bosadi?",
-   "a": [
-    "8",
-    "12",
-    "6",
-    "4"
-   ],
-   "e": "∫₀² 3t²dt = t³ |₀²."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "Prujinani 0,1 m ga cho'zish uchun bajariladigan ish qancha (c = 200 N/m)?",
-   "a": [
-    "1 J",
-    "20 J",
-    "2 J",
-    "0,5 J"
-   ],
-   "e": "∫₀^0,1 200x dx = 100·0,01."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "y = sin x, x ∈ [0; π] va Ox o'qi bilan chegaralangan yuza qancha?",
-   "a": [
-    "2",
-    "1",
-    "π",
-    "0"
-   ],
-   "e": "∫₀^π sin x dx."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "y = eˣ, x = 0, x = 1 va Ox bilan chegaralangan yuza qancha?",
-   "a": [
-    "e − 1",
-    "e",
-    "1",
-    "e + 1"
-   ],
-   "e": "∫₀¹ eˣdx."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "y = √x, x ∈ [0; 4] ni Ox atrofida aylantirganda hosil bo'lgan jism hajmi qancha?",
-   "a": [
-    "8π",
-    "4π",
-    "16π",
-    "2π"
-   ],
-   "e": "π∫₀⁴ x dx = π·8."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y′ = 3x² tenglamaning y(0) = 1 shartni qanoatlantiruvchi yechimi qanday?",
-   "a": [
-    "y = x³ + 1",
-    "y = x³",
-    "y = 3x³ + 1",
-    "y = 6x + 1"
-   ],
-   "e": "C = 1."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y′ = 2y tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C·e²ˣ",
-    "y = 2eˣ + C",
-    "y = C·eˣ/2",
-    "y = x² + C"
-   ],
-   "e": "dy/y = 2dx."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ + 4y = 0 tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C₁cos 2x + C₂sin 2x",
-    "y = C₁e²ˣ + C₂e⁻²ˣ",
-    "y = C₁cos 4x + C₂sin 4x",
-    "y = (C₁ + C₂x)e²ˣ"
-   ],
-   "e": "k = ±2i."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y″ + 2y′ + 5y = 0 tenglamaning xarakteristik ildizlari qanday?",
-   "a": [
-    "−1 ± 2i",
-    "1 ± 2i",
-    "−2 ± i",
-    "−1 va −5"
-   ],
-   "e": "k = −1 ± √(1 − 5)."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Nyutonning sovish qonuni qanday differensial tenglama bilan ifodalanadi?",
-   "a": [
-    "dT/dt = −k(T − T₀)",
-    "dT/dt = k",
-    "d²T/dt² = −T",
-    "dT/dt = T²"
-   ],
-   "e": "T₀ — muhit harorati."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "Bakteriyalar soni ko'payish tezligi ularning soniga proporsional. Bu qanday qonun?",
-   "a": [
-    "Eksponensial o'sish",
-    "Chiziqli o'sish",
-    "Kvadratik o'sish",
-    "Logarifmik kamayish"
-   ],
-   "e": "dN/dt = kN."
-  },
-  {
-   "b": "Differensial tenglamalar",
-   "q": "y′ + y = 0 tenglamaning umumiy yechimi qanday?",
-   "a": [
-    "y = C·e⁻ˣ",
-    "y = C·eˣ",
-    "y = −x + C",
-    "y = Cx"
-   ],
-   "e": "k = −1."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) sin 5x / sin 2x qancha?",
-   "a": [
-    "5/2",
-    "2/5",
-    "1",
-    "0"
-   ],
-   "e": "Ekvivalentlik: 5x/2x."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→∞) (1 − 1/x)ˣ qancha?",
-   "a": [
-    "1/e",
-    "e",
-    "1",
-    "0"
-   ],
-   "e": "e⁻¹."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→∞) (√(x² + x) − x) qancha?",
-   "a": [
-    "1/2",
-    "0",
-    "1",
-    "∞"
-   ],
-   "e": "x/(√(x² + x) + x) → 1/2."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) (e²ˣ − 1)/x qancha?",
-   "a": [
-    "2",
-    "1",
-    "e²",
-    "0"
-   ],
-   "e": "e²ˣ − 1 ~ 2x."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) arcsin x / x qancha?",
-   "a": [
-    "1",
-    "0",
-    "π/2",
-    "∞"
-   ],
-   "e": "arcsin x ~ x."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→2) (x³ − 8)/(x − 2) qancha?",
-   "a": [
-    "12",
-    "8",
-    "4",
-    "0"
-   ],
-   "e": "x² + 2x + 4 → 12."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→∞) (x² + 3x)/(2x² − 1) qancha?",
-   "a": [
-    "1/2",
-    "3/2",
-    "0",
-    "∞"
-   ],
-   "e": "Bosh koeffitsiyentlar nisbati."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→1) ln x / (x − 1) qancha?",
-   "a": [
-    "1",
-    "0",
-    "e",
-    "∞"
-   ],
-   "e": "Lopital: (1/x)/1."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0⁺) x·ln x qancha?",
-   "a": [
-    "0",
-    "−∞",
-    "1",
-    "−1"
-   ],
-   "e": "Lopital: ln x/(1/x)."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "lim (x→0) (1 + x)^(1/x) qancha?",
-   "a": [
-    "e",
-    "1",
-    "0",
-    "∞"
-   ],
-   "e": "Ikkinchi ajoyib limitning boshqa ko'rinishi."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = x² − 1 funksiya qiymatlar sohasi qaysi?",
-   "a": [
-    "[−1; +∞)",
-    "(−∞; +∞)",
-    "[0; +∞)",
-    "(−1; +∞)"
-   ],
-   "e": "x² ≥ 0."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "f(x) = 3 sin x + 1 funksiyaning eng katta qiymati qancha?",
-   "a": [
-    "4",
-    "3",
-    "1",
-    "2"
-   ],
-   "e": "sin x = 1."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "Qaysi funksiya chegaralangan?",
-   "a": [
-    "y = sin x",
-    "y = x²",
-    "y = eˣ",
-    "y = ln x"
-   ],
-   "e": "|sin x| ≤ 1."
-  },
-  {
-   "b": "Funksiya va limit",
-   "q": "y = log₂x funksiya qaysi funksiyaga teskari?",
-   "a": [
-    "y = 2ˣ",
-    "y = x²",
-    "y = √x",
-    "y = eˣ"
-   ],
-   "e": "Logarifm — ko'rsatkichli funksiyaga teskari."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "y = x⁴ − 2x² funksiyaning kritik nuqtalari qaysilar?",
-   "a": [
-    "x = 0 va x = ±1",
-    "Faqat x = 0",
-    "x = ±2",
-    "x = ±√2"
-   ],
-   "e": "4x³ − 4x = 4x(x² − 1)."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "y = x·e⁻ˣ funksiyaning maksimum nuqtasi qaysi?",
-   "a": [
-    "x = 1",
-    "x = 0",
-    "x = −1",
-    "x = e"
-   ],
-   "e": "y′ = e⁻ˣ(1 − x)."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "y = x + 4/x (x > 0) funksiyaning eng kichik qiymati qancha?",
-   "a": [
-    "4",
-    "2",
-    "5",
-    "0"
-   ],
-   "e": "1 − 4/x² = 0 → x = 2, y = 4."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Hajmi 8 m³ bo'lgan qopqoqli kub shaklidagi idishning eng kichik sirt yuzi qancha?",
-   "a": [
-    "24 m²",
-    "16 m²",
-    "32 m²",
-    "8 m²"
-   ],
-   "e": "Kub qirrasi 2 m: 6·4."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "y = (x − 1)³ funksiyaning egilish nuqtasi qaysi?",
-   "a": [
-    "x = 1",
-    "x = 0",
-    "x = −1",
-    "Egilish nuqtasi yo'q"
-   ],
-   "e": "y″ = 6(x − 1)."
-  },
-  {
-   "b": "Hosila tatbiqlari",
-   "q": "Doiraning radiusi 0,01 ga oshdi (r = 5). Yuzasi taxminan qancha oshadi?",
-   "a": [
-    "0,1π",
-    "0,01π",
-    "0,5π",
-    "π"
-   ],
-   "e": "dS = 2πr·dr = 10π·0,01."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀^(2π) sin x dx qancha?",
-   "a": [
-    "0",
-    "2",
-    "4",
-    "2π"
-   ],
-   "e": "To'liq davr bo'yicha."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀^(2π) |sin x| dx qancha?",
-   "a": [
-    "4",
-    "0",
-    "2",
-    "2π"
-   ],
-   "e": "2·∫₀^π sin x dx."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₋₁¹ |x| dx qancha?",
-   "a": [
-    "1",
-    "0",
-    "2",
-    "1/2"
-   ],
-   "e": "Ikki uchburchak yuzi."
-  },
-  {
-   "b": "Aniq integral",
-   "q": "∫₀¹ (x³ + x)dx qancha?",
-   "a": [
-    "3/4",
-    "1/2",
-    "1",
+   "q": "cos x ning Makloren qatoridagi x⁴ oldidagi koeffitsiyent nechaga teng?",
+   "a": [
+    "1/24",
+    "−1/2",
+    "1/12",
     "1/4"
    ],
-   "e": "1/4 + 1/2."
+   "e": "cos x = 1 − x²/2! + x⁴/4! − …, 4! = 24 va ishora musbat."
   },
   {
-   "b": "Aniq integral",
-   "q": "Agar ∫₀² f(x)dx = 5 bo'lsa, ∫₀² 3f(x)dx qancha?",
+   "b": "Qatorlar",
+   "q": "Σ 1/(n² + 1) qator yaqinlashishini qaysi mulohaza to'g'ri asoslaydi?",
    "a": [
-    "15",
-    "5",
-    "8",
-    "5/3"
+    "1/(n² + 1) < 1/n² va Σ 1/n² yaqinlashadi",
+    "1/(n² + 1) > 1/n va Σ 1/n uzoqlashadi",
+    "Dalamber alomatida limit 1/2 ga teng",
+    "Umumiy had nolga intilgani kifoya"
    ],
-   "e": "O'zgarmas ko'paytuvchi chiqariladi."
+   "e": "Taqqoslash alomati: kattaroq hadli qator yaqinlashsa, kichik hadli musbat qator ham yaqinlashadi."
   },
   {
-   "b": "Aniq integral",
-   "q": "Agar ∫₀¹ f = 2 va ∫₁³ f = 4 bo'lsa, ∫₀³ f qancha?",
+   "b": "Qatorlar",
+   "q": "Quyidagi qatorlardan qaysi biri yaqinlashadi?",
    "a": [
-    "6",
-    "2",
-    "8",
-    "4"
+    "Σ 1/n^(3/2)",
+    "Σ 1/√n",
+    "Σ 1/n",
+    "Σ n/(n + 1)"
    ],
-   "e": "Aditivlik xossasi."
+   "e": "p = 3/2 > 1; Σ1/√n va Σ1/n uzoqlashadi, Σ n/(n + 1) da esa umumiy had 1 ga intiladi."
   },
   {
-   "b": "Aniq integral",
-   "q": "[0; 2] da f(x) = x² ning o'rta qiymati qancha?",
+   "b": "Qatorlar",
+   "q": "Σ (n + 1)/n qator haqida qaysi xulosa to'g'ri?",
    "a": [
-    "4/3",
-    "2",
-    "8/3",
-    "1"
+    "Zaruriy shart bajarilmaydi, qator uzoqlashadi",
+    "Dalamber alomatiga ko'ra yaqinlashadi",
+    "Shartli yaqinlashadi",
+    "Absolyut yaqinlashadi"
    ],
-   "e": "(1/2)·(8/3)."
+   "e": "(n + 1)/n → 1 ≠ 0, shuning uchun qator uzoqlashadi."
   },
   {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = ln(x² + y²) funksiyaning ∂z/∂x qanday?",
+   "b": "Qatorlar",
+   "q": "[−π; π] da berilgan toq f(x) funksiyaning Furye qatori qanday ko'rinishda bo'ladi?",
    "a": [
-    "2x/(x² + y²)",
-    "1/(x² + y²)",
-    "2x·ln(x² + y²)",
-    "2y/(x² + y²)"
+    "Faqat sinuslar qatnashadi (a₀ = aₙ = 0)",
+    "Faqat kosinuslar va ozod had qatnashadi (bₙ = 0)",
+    "Faqat ozod had a₀/2 qoladi",
+    "Sinus va kosinuslar teng koeffitsiyentlar bilan qatnashadi"
    ],
-   "e": "Zanjir qoidasi."
+   "e": "f(x)·cos nx toq bo'lgani uchun aₙ = (1/π)∫₋π^π f cos nx dx = 0."
   },
   {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = x/y funksiyaning ∂z/∂y qanday?",
+   "b": "Qatorlar",
+   "q": "Σ (−1)ⁿ⁺¹/n² qator yig'indisini 0,001 dan oshmaydigan xato bilan hisoblash uchun Leybnis bahosiga ko'ra kamida nechta had olish kerak?",
    "a": [
-    "−x/y²",
-    "1/y",
-    "x/y²",
-    "−1/y²"
+    "31",
+    "30",
+    "32",
+    "1000"
    ],
-   "e": "x·(−1/y²)."
+   "e": "|Rₙ| ≤ aₙ₊₁ = 1/(n + 1)² ≤ 0,001 bo'lishi uchun (n + 1)² ≥ 1000, ya'ni n + 1 ≥ 32 va n = 31."
   },
   {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "z = 3x + 4y funksiyaning gradienti moduli qancha?",
+   "b": "Qatorlar",
+   "q": "Σ 1/(n·ln n) (n ≥ 2) qator haqida qaysi xulosa to'g'ri?",
    "a": [
-    "5",
-    "7",
-    "12",
-    "1"
+    "Uzoqlashadi, buni integral alomat ko'rsatadi",
+    "Yaqinlashadi, chunki hadlari 1/n dan kichik",
+    "Yaqinlashadi, buni Dalamber alomati ko'rsatadi",
+    "Shartli yaqinlashadi, Leybnis alomatiga ko'ra"
    ],
-   "e": "√(9 + 16)."
+   "e": "∫₂^∞ dx/(x ln x) = lim ln(ln x) = ∞; Dalamber alomatida esa limit 1 bo'lib, u javob bermaydi."
   },
   {
-   "b": "Ko'p o'zgaruvchili funksiyalar",
-   "q": "f(x, y) = x² + y² funksiyaning sath chiziqlari qanday?",
+   "b": "Qatorlar",
+   "q": "[−π; π] da berilgan juft f(x) funksiyaning Furye qatori koeffitsiyentlari haqida qaysi tasdiq to'g'ri?",
    "a": [
-    "Konsentrik aylanalar",
-    "Parallel to'g'ri chiziqlar",
-    "Giperbolalar",
-    "Parabolalar"
+    "bₙ = 0, aₙ = (2/π)∫₀^π f(x)cos nx dx",
+    "aₙ = 0, bₙ = (2/π)∫₀^π f(x)sin nx dx",
+    "a₀ = 0, bₙ = (1/π)∫₀^π f(x)sin nx dx",
+    "aₙ = bₙ = (1/π)∫₋π^π f(x)dx"
    ],
-   "e": "x² + y² = C."
+   "e": "f(x)·sin nx toq bo'lgani uchun bₙ = 0, f(x)·cos nx juft bo'lgani uchun integral ikki baravar yarim oraliqqa keltiriladi."
   }
  ]
 }

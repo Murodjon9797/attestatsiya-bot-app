@@ -6,3325 +6,3303 @@
  "savollar": [
   {
    "b": "Matritsalar va determinantlar",
-   "q": "Matritsa nima?",
+   "q": "A matritsa 3×4, B matritsa 4×2 o'lchamli. AB ko'paytma qanday o'lchamli bo'ladi?",
    "a": [
-    "Sonlarning to'g'ri burchakli jadvali",
-    "Faqat bitta sondan iborat algebraik ifoda",
-    "Tenglamaning koordinata tekisligidagi grafigi",
-    "Sonlar ketma-ketligining yig'indisi"
+    "3×2",
+    "4×4",
+    "3×4",
+    "2×3"
    ],
-   "e": "m × n o'lchamli."
+   "e": "Ko'paytmada birinchi matritsaning satrlari soni va ikkinchisining ustunlari soni qoladi: (3×4)(4×2) = 3×2."
   },
   {
    "b": "Matritsalar va determinantlar",
-   "q": "3 × 4 o'lchamli matritsada nechta element bor?",
-   "a": [
-    "12",
-    "7",
-    "3",
-    "4"
-   ],
-   "e": "Satrlar × ustunlar."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Kvadrat matritsa deb qanday matritsaga aytiladi?",
-   "a": [
-    "Satrlar va ustunlar soni teng matritsaga",
-    "Barcha elementlari kvadrat sonlar bo'lgan matritsaga",
-    "Faqat bitta satrdan iborat matritsaga",
-    "Barcha elementlari nol bo'lgan matritsaga"
-   ],
-   "e": "n × n."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Birlik matritsa qanday matritsa?",
-   "a": [
-    "Bosh diagonalida 1, qolganlari 0",
-    "Barcha elementlari 1 ga teng bo'lgan matritsa",
-    "Faqat bitta elementdan iborat matritsa",
-    "Barcha elementlari 0 ga teng matritsa"
-   ],
-   "e": "E yoki I bilan belgilanadi."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Transponirlangan matritsa qanday hosil qilinadi?",
-   "a": [
-    "Satrlar ustunlar bilan almashtiriladi",
-    "Barcha elementlar teskari ishoraga o'zgartiriladi",
-    "Elementlar kvadratga oshiriladi",
-    "Diagonal elementlar nolga aylantiriladi"
-   ],
-   "e": "Aᵀ."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Ikki matritsani qo'shish uchun qanday shart bajarilishi kerak?",
-   "a": [
-    "O'lchamlari bir xil bo'lishi",
-    "Birinchisining ustunlari ikkinchisining satrlariga teng bo'lishi",
-    "Ikkalasi ham kvadrat bo'lishi",
-    "Determinantlari teng bo'lishi"
-   ],
-   "e": "Mos elementlar qo'shiladi."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "A (m × n) va B (n × k) matritsalar ko'paytmasi qanday o'lchamda bo'ladi?",
-   "a": [
-    "m × k",
-    "n × n",
-    "m × n",
-    "k × m"
-   ],
-   "e": "Ichki o'lchamlar teng bo'lishi kerak."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Matritsalar ko'paytmasi umumiy holda kommutativmi (AB = BA)?",
-   "a": [
-    "Yo'q",
-    "Ha, har doim",
-    "Faqat 2 × 2 da",
-    "Faqat nol matritsada"
-   ],
-   "e": "Kommutativlik umumiy holda bajarilmaydi."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "A = [[1, 2], [3, 4]] matritsaning determinanti qancha?",
+   "q": "A = [1 2; 3 4] matritsaning determinanti nechaga teng? (\";\" satrlarni ajratadi)",
    "a": [
     "−2",
     "2",
     "10",
     "−10"
    ],
-   "e": "1·4 − 2·3."
+   "e": "det A = 1·4 − 2·3 = 4 − 6 = −2."
   },
   {
    "b": "Matritsalar va determinantlar",
-   "q": "[[2, 0], [0, 5]] matritsaning determinanti qancha?",
+   "q": "3-tartibli A matritsa uchun det A = 5. det(2A) nechaga teng?",
    "a": [
-    "10",
-    "7",
-    "0",
-    "2,5"
-   ],
-   "e": "Diagonal elementlar ko'paytmasi."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[3, 1], [6, 2]] matritsaning determinanti qancha?",
-   "a": [
-    "0",
-    "12",
-    "6",
-    "−12"
-   ],
-   "e": "3·2 − 1·6; satrlar proporsional."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Determinantning ikki satri o'rni almashtirilsa, uning qiymati qanday o'zgaradi?",
-   "a": [
-    "Ishorasi o'zgaradi",
-    "O'zgarmaydi",
-    "Nolga aylanadi",
-    "Ikki baravar ortadi"
-   ],
-   "e": "Determinant xossasi."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Determinantning ikki satri teng bo'lsa, uning qiymati qancha?",
-   "a": [
-    "0",
-    "1",
-    "Satr elementlari yig'indisi",
-    "Aniqlab bo'lmaydi"
-   ],
-   "e": "Xossa."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Determinantning bir satri k ga ko'paytirilsa, determinant qanday o'zgaradi?",
-   "a": [
-    "k marta ortadi",
-    "k² marta ortadi",
-    "O'zgarmaydi",
-    "k ga bo'linadi"
-   ],
-   "e": "Umumiy ko'paytuvchini chiqarish mumkin."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Transponirlashda determinant qiymati qanday o'zgaradi?",
-   "a": [
-    "O'zgarmaydi",
-    "Ishorasi o'zgaradi",
-    "Nolga aylanadi",
-    "Kvadratga oshadi"
-   ],
-   "e": "det Aᵀ = det A."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "3 × 3 determinantni hisoblashning usullaridan biri qaysi?",
-   "a": [
-    "Sarryus (uchburchaklar) qoidasi",
-    "Pifagor teoremasi",
-    "Lopital qoidasi",
-    "Simpson usuli"
-   ],
-   "e": "Satr bo'yicha yoyish ham."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 0, 0], [0, 2, 0], [0, 0, 3]] matritsaning determinanti qancha?",
-   "a": [
-    "6",
-    "3",
-    "0",
-    "1"
-   ],
-   "e": "Diagonal matritsa."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 2, 3], [0, 1, 4], [0, 0, 2]] matritsaning determinanti qancha?",
-   "a": [
-    "2",
-    "6",
-    "0",
-    "12"
-   ],
-   "e": "Uchburchak matritsa: diagonal ko'paytmasi 1·1·2."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Minor nima?",
-   "a": [
-    "Satr va ustun o'chirilgandan qolgan determinant",
-    "Matritsaning eng kichik elementi",
-    "Matritsaning barcha elementlari yig'indisi",
-    "Diagonal elementlar ko'paytmasi"
-   ],
-   "e": "Mᵢⱼ."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Algebraik to'ldiruvchi qanday aniqlanadi?",
-   "a": [
-    "Aᵢⱼ = (−1)^(i+j)·Mᵢⱼ",
-    "Aᵢⱼ = Mᵢⱼ²",
-    "Aᵢⱼ = aᵢⱼ·Mᵢⱼ",
-    "Aᵢⱼ = −aᵢⱼ"
-   ],
-   "e": "Ishora shaxmat tartibida."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Teskari matritsa qachon mavjud?",
-   "a": [
-    "Determinant noldan farqli bo'lganda",
-    "Determinant nolga teng bo'lganda",
-    "Matritsa to'rtburchak bo'lganda",
-    "Har doim mavjud"
-   ],
-   "e": "Xosmas matritsa."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "A·A⁻¹ nimaga teng?",
-   "a": [
-    "Birlik matritsaga",
-    "Nol matritsaga",
-    "A ga",
-    "A² ga"
-   ],
-   "e": "Ta'rif bo'yicha."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "A = [[2, 1], [1, 1]] uchun A⁻¹ qanday?",
-   "a": [
-    "[[1, −1], [−1, 2]]",
-    "[[1, 1], [1, 2]]",
-    "[[2, −1], [−1, 1]]",
-    "[[−1, 1], [1, −2]]"
-   ],
-   "e": "det = 1; [[d, −b], [−c, a]]."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Matritsaning rangi nima?",
-   "a": [
-    "Noldan farqli minorlarning eng yuqori tartibi",
-    "Matritsadagi barcha elementlar soni",
-    "Matritsaning eng katta elementi",
-    "Diagonal elementlar yig'indisi"
-   ],
-   "e": "Chiziqli erkli satrlar soni."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 2], [2, 4]] matritsaning rangi qancha?",
-   "a": [
-    "1",
-    "2",
-    "0",
-    "4"
-   ],
-   "e": "Satrlar proporsional."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Matritsa izi (trace) nima?",
-   "a": [
-    "Bosh diagonal elementlari yig'indisi",
-    "Barcha elementlar ko'paytmasi",
-    "Determinantning kvadrati",
-    "Eng katta element"
-   ],
-   "e": "tr A."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 2], [3, 4]] ni 2 ga ko'paytirganda qanday matritsa hosil bo'ladi?",
-   "a": [
-    "[[2, 4], [6, 8]]",
-    "[[3, 4], [5, 6]]",
-    "[[1, 4], [9, 16]]",
-    "[[2, 2], [3, 4]]"
-   ],
-   "e": "Har bir element 2 ga ko'paytiriladi."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 2], [3, 4]] · [[1, 0], [0, 1]] qanday?",
-   "a": [
-    "[[1, 2], [3, 4]]",
-    "[[1, 0], [0, 4]]",
-    "[[2, 2], [3, 5]]",
-    "[[0, 0], [0, 0]]"
-   ],
-   "e": "Birlik matritsaga ko'paytirish."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 2]] · [[3], [4]] ko'paytmasi qancha?",
-   "a": [
-    "11",
-    "[[3, 6], [4, 8]]",
-    "10",
-    "7"
-   ],
-   "e": "1·3 + 2·4."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 1], [0, 1]]² qanday?",
-   "a": [
-    "[[1, 2], [0, 1]]",
-    "[[1, 1], [0, 1]]",
-    "[[2, 2], [0, 2]]",
-    "[[1, 0], [0, 1]]"
-   ],
-   "e": "Matritsani o'ziga ko'paytirish."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Simmetrik matritsa qanday shartni qanoatlantiradi?",
-   "a": [
-    "A = Aᵀ",
-    "A = −A",
-    "A² = E",
-    "det A = 0"
-   ],
-   "e": "aᵢⱼ = aⱼᵢ."
-  },
-  {
-   "b": "Matritsalar va determinantlar",
-   "q": "Xos (maxsus) matritsa deb qanday matritsaga aytiladi?",
-   "a": [
-    "Determinanti nolga teng matritsaga",
-    "Determinanti birga teng matritsaga",
-    "Faqat birlik matritsaga",
-    "Teskari matritsasi mavjud matritsaga"
-   ],
-   "e": "Teskarisi mavjud emas."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Chiziqli tenglamalar sistemasi birgalikda deyiladi, agar...",
-   "a": [
-    "kamida bitta yechimga ega bo'lsa",
-    "hech qanday yechimga ega bo'lmasa",
-    "tenglamalar soni noma'lumlardan ko'p bo'lsa",
-    "barcha koeffitsiyentlar nolga teng bo'lsa"
-   ],
-   "e": "Birgalikda bo'lmagan — yechimi yo'q."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Kramer formulalari qachon qo'llaniladi?",
-   "a": [
-    "Asosiy determinant noldan farqli bo'lsa",
-    "Asosiy determinant nolga teng bo'lsa",
-    "Tenglamalar soni noma'lumlardan ko'p bo'lsa",
-    "Har doim, istalgan sistemada"
-   ],
-   "e": "xᵢ = Δᵢ/Δ."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "x + y = 5, x − y = 1 sistemasining yechimi qanday?",
-   "a": [
-    "x = 3, y = 2",
-    "x = 2, y = 3",
-    "x = 4, y = 1",
-    "x = 5, y = 0"
-   ],
-   "e": "Qo'shish usuli."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "2x + y = 7, x + y = 4 sistemasining yechimi qanday?",
-   "a": [
-    "x = 3, y = 1",
-    "x = 1, y = 3",
-    "x = 2, y = 3",
-    "x = 4, y = 0"
-   ],
-   "e": "Ayirish: x = 3."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "3x − 2y = 4, x + 2y = 4 sistemasining yechimi qanday?",
-   "a": [
-    "x = 2, y = 1",
-    "x = 1, y = 2",
-    "x = 4, y = 0",
-    "x = 0, y = 2"
-   ],
-   "e": "Qo'shish: 4x = 8."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "2x + 3y = 5, 4x + 6y = 10 sistemasi haqida nima deyish mumkin?",
-   "a": [
-    "Cheksiz ko'p yechimga ega",
-    "Yagona yechimga ega",
-    "Yechimga ega emas",
-    "Faqat x = 0 yechimga ega"
-   ],
-   "e": "Tenglamalar proporsional."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "x + y = 2, x + y = 5 sistemasi haqida nima deyish mumkin?",
-   "a": [
-    "Yechimga ega emas",
-    "Yagona yechimga ega",
-    "Cheksiz ko'p yechimga ega",
-    "x = 2, y = 5"
-   ],
-   "e": "Parallel to'g'ri chiziqlar."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Gauss usulining mohiyati nima?",
-   "a": [
-    "Noma'lumlarni ketma-ket yo'qotish",
-    "Determinantlarni hisoblash",
-    "Grafik chizish",
-    "Tasodifiy sonlarni tanlash"
-   ],
-   "e": "Uchburchak ko'rinishga keltirish."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Kroneker–Kapelli teoremasiga ko'ra sistema qachon birgalikda?",
-   "a": [
-    "Asosiy va kengaytirilgan matritsa ranglari teng bo'lsa",
-    "Asosiy matritsa determinanti nol bo'lsa",
-    "Noma'lumlar soni tenglamalardan ko'p bo'lsa",
-    "Ozod hadlar nolga teng bo'lsa"
-   ],
-   "e": "rang A = rang Ā."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Bir jinsli chiziqli tenglamalar sistemasi har doim qanday yechimga ega?",
-   "a": [
-    "Nol (trivial) yechimga",
-    "Yechimga ega emas",
-    "Faqat musbat yechimga",
-    "Faqat butun son yechimga"
-   ],
-   "e": "Barcha noma'lumlar 0."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Bir jinsli sistema notrivial yechimga ega bo'lishi uchun (n × n) nima shart?",
-   "a": [
-    "Determinant nolga teng",
-    "Determinant birga teng",
-    "Determinant musbat",
-    "Ozod hadlar noldan farqli"
-   ],
-   "e": "Chiziqli bog'liq tenglamalar."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Matritsa usulida sistema yechimi qanday topiladi?",
-   "a": [
-    "X = A⁻¹·B",
-    "X = A·B",
-    "X = B·A",
-    "X = A + B"
-   ],
-   "e": "AX = B."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Kramer usulida Δ = 2, Δx = 6 bo'lsa, x qancha?",
-   "a": [
-    "3",
-    "12",
-    "8",
-    "1/3"
-   ],
-   "e": "x = Δx/Δ."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "2 × 2 sistema uchun asosiy determinant Δ = 0, Δx ≠ 0 bo'lsa nima bo'ladi?",
-   "a": [
-    "Sistema yechimga ega emas",
-    "Yagona yechim mavjud",
-    "Cheksiz ko'p yechim",
-    "x = 0"
-   ],
-   "e": "Birgalikda emas."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Uch noma'lumli x + y + z = 6, y + z = 5, z = 3 sistemasining yechimi qanday?",
-   "a": [
-    "x = 1, y = 2, z = 3",
-    "x = 3, y = 2, z = 1",
-    "x = 2, y = 1, z = 3",
-    "x = 6, y = 5, z = 3"
-   ],
-   "e": "Teskari yo'l bilan."
-  },
-  {
-   "b": "Chiziqli tenglamalar sistemasi",
-   "q": "Jordan–Gauss usulida matritsa qanday ko'rinishga keltiriladi?",
-   "a": [
-    "Birlik matritsa ko'rinishiga",
-    "Nol matritsa ko'rinishiga",
-    "Simmetrik ko'rinishga",
-    "Transponirlangan ko'rinishga"
-   ],
-   "e": "Har bir noma'lum alohida ajraladi."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Vektor nima?",
-   "a": [
-    "Yo'nalgan kesma",
-    "Faqat musbat son",
-    "Ikki nuqta orasidagi burchak",
-    "To'g'ri chiziqning tenglamasi"
-   ],
-   "e": "Uzunlik va yo'nalishga ega."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "a = (3; 4) vektorning uzunligi qancha?",
-   "a": [
-    "5",
-    "7",
-    "25",
-    "1"
-   ],
-   "e": "√(9 + 16)."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "a = (1; 2) va b = (3; −1) vektorlar yig'indisi qanday?",
-   "a": [
-    "(4; 1)",
-    "(2; −3)",
-    "(3; −2)",
-    "(4; 3)"
-   ],
-   "e": "Koordinatalar qo'shiladi."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "a = (1; 2) va b = (3; 4) vektorlarning skalyar ko'paytmasi qancha?",
-   "a": [
-    "11",
-    "10",
-    "(3; 8)",
-    "14"
-   ],
-   "e": "1·3 + 2·4."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Ikki vektor perpendikulyar bo'lishining sharti qanday?",
-   "a": [
-    "Skalyar ko'paytma nolga teng",
-    "Vektor ko'paytma nolga teng",
-    "Uzunliklari teng",
-    "Koordinatalari teng"
-   ],
-   "e": "cos 90° = 0."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "a = (2; −1) va b = (1; 2) vektorlar qanday joylashgan?",
-   "a": [
-    "Perpendikulyar",
-    "Parallel",
-    "Bir xil yo'nalgan",
-    "Teng"
-   ],
-   "e": "2·1 + (−1)·2 = 0."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Ikki vektor kollinear bo'lishining sharti qanday?",
-   "a": [
-    "Koordinatalari proporsional",
-    "Skalyar ko'paytmasi nolga teng",
-    "Uzunliklari teng",
-    "Yig'indisi nol vektor"
-   ],
-   "e": "a = k·b."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Ikki vektor orasidagi burchak kosinusi qanday topiladi?",
-   "a": [
-    "cos φ = (a·b)/(|a|·|b|)",
-    "cos φ = |a|·|b|",
-    "cos φ = a + b",
-    "cos φ = |a|/|b|"
-   ],
-   "e": "Skalyar ko'paytma orqali."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "A(1; 2) va B(4; 6) nuqtalar orasidagi masofa qancha?",
-   "a": [
-    "5",
-    "7",
-    "25",
-    "√7"
-   ],
-   "e": "√(9 + 16)."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "A(2; 4) va B(6; 8) kesma o'rtasining koordinatalari qanday?",
-   "a": [
-    "(4; 6)",
-    "(8; 12)",
-    "(2; 2)",
-    "(3; 5)"
-   ],
-   "e": "Yarim yig'indi."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "y = 2x + 3 to'g'ri chiziqning burchak koeffitsiyenti qancha?",
-   "a": [
-    "2",
-    "3",
-    "5",
-    "1/2"
-   ],
-   "e": "y = kx + b."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "y = 2x + 3 to'g'ri chiziq Oy o'qini qaysi nuqtada kesadi?",
-   "a": [
-    "(0; 3)",
-    "(3; 0)",
-    "(0; 2)",
-    "(−1,5; 0)"
-   ],
-   "e": "x = 0."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Ikki to'g'ri chiziq y = k₁x + b₁ va y = k₂x + b₂ parallel bo'lishi sharti qanday?",
-   "a": [
-    "k₁ = k₂, b₁ ≠ b₂",
-    "k₁·k₂ = −1",
-    "b₁ = b₂",
-    "k₁ + k₂ = 0"
-   ],
-   "e": "Perpendikulyarlik sharti — k₁·k₂ = −1."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "y = 3x − 1 ga perpendikulyar to'g'ri chiziqning burchak koeffitsiyenti qancha?",
-   "a": [
-    "−1/3",
-    "3",
-    "−3",
-    "1/3"
-   ],
-   "e": "k₁·k₂ = −1."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "(1; 1) va (3; 5) nuqtalardan o'tuvchi to'g'ri chiziqning burchak koeffitsiyenti qancha?",
-   "a": [
-    "2",
-    "4",
-    "1/2",
-    "3"
-   ],
-   "e": "(5 − 1)/(3 − 1)."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "x² + y² = 25 tenglama qanday chiziqni ifodalaydi?",
-   "a": [
-    "Markazi (0; 0), radiusi 5 bo'lgan aylana",
-    "Markazi (0; 0), radiusi 25 bo'lgan aylana",
-    "Parabola",
-    "Giperbola"
-   ],
-   "e": "x² + y² = R²."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "(x − 2)² + (y + 1)² = 9 aylananing markazi qaysi nuqta?",
-   "a": [
-    "(2; −1)",
-    "(−2; 1)",
-    "(2; 1)",
-    "(9; 0)"
-   ],
-   "e": "Radiusi 3."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "y = x² tenglama qanday chiziqni ifodalaydi?",
-   "a": [
-    "Parabola",
-    "Aylana",
-    "Ellips",
-    "To'g'ri chiziq"
-   ],
-   "e": "Uchi koordinata boshida."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "x²/9 + y²/4 = 1 tenglama qanday chiziqni ifodalaydi?",
-   "a": [
-    "Ellips",
-    "Giperbola",
-    "Parabola",
-    "Aylana"
-   ],
-   "e": "Yarim o'qlar 3 va 2."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "x²/9 − y²/4 = 1 tenglama qanday chiziqni ifodalaydi?",
-   "a": [
-    "Giperbola",
-    "Ellips",
-    "Parabola",
-    "Aylana"
-   ],
-   "e": "Ayirma ishorasi."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Nuqtadan to'g'ri chiziqqacha masofa formulasi qaysi?",
-   "a": [
-    "d = |Ax₀ + By₀ + C|/√(A² + B²)",
-    "d = Ax₀ + By₀",
-    "d = √(x₀² + y₀²)",
-    "d = |A + B + C|"
-   ],
-   "e": "Ax + By + C = 0."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "(0; 0) nuqtadan 3x + 4y − 10 = 0 to'g'ri chiziqqacha masofa qancha?",
-   "a": [
-    "2",
-    "10",
-    "5",
-    "1"
-   ],
-   "e": "|−10|/5."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Hodisa ehtimolining klassik ta'rifi qaysi?",
-   "a": [
-    "P = m/n",
-    "P = n/m",
-    "P = m + n",
-    "P = m·n"
-   ],
-   "e": "0 ≤ P ≤ 1."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Muqarrar hodisaning ehtimoli qancha?",
-   "a": [
-    "1",
-    "0",
-    "0,5",
-    "∞"
-   ],
-   "e": "Albatta ro'y beradi."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Mumkin bo'lmagan hodisaning ehtimoli qancha?",
-   "a": [
-    "0",
-    "1",
-    "−1",
-    "0,5"
-   ],
-   "e": "Hech qachon ro'y bermaydi."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Tanga tashlanganda gerb tushish ehtimoli qancha?",
-   "a": [
-    "1/2",
-    "1",
-    "1/4",
-    "1/3"
-   ],
-   "e": "Ikki teng imkoniyatli hol."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "O'yin kubigi tashlanganda 6 tushish ehtimoli qancha?",
-   "a": [
-    "1/6",
-    "1/2",
-    "1/3",
-    "6"
-   ],
-   "e": "Olti yoqli kub."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "O'yin kubigi tashlanganda juft son tushish ehtimoli qancha?",
-   "a": [
-    "1/2",
-    "1/3",
-    "1/6",
-    "2/3"
-   ],
-   "e": "2, 4, 6 — 3/6."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Qutida 3 ta oq va 7 ta qora shar bor. Tavakkal olingan shar oq bo'lish ehtimoli qancha?",
-   "a": [
-    "0,3",
-    "0,7",
-    "3/7",
-    "0,5"
-   ],
-   "e": "3/10."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Qarama-qarshi hodisa ehtimoli qanday topiladi?",
-   "a": [
-    "P(Ā) = 1 − P(A)",
-    "P(Ā) = P(A)",
-    "P(Ā) = 1 + P(A)",
-    "P(Ā) = P(A)²"
-   ],
-   "e": "Ikkalasi yig'indisi 1."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "P(A) = 0,8 bo'lsa, P(Ā) qancha?",
-   "a": [
-    "0,2",
-    "0,8",
-    "1,8",
-    "0,64"
-   ],
-   "e": "1 − 0,8."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Birgalikda bo'lmagan hodisalar yig'indisi ehtimoli qanday?",
-   "a": [
-    "P(A + B) = P(A) + P(B)",
-    "P(A + B) = P(A)·P(B)",
-    "P(A + B) = P(A) − P(B)",
-    "P(A + B) = 1"
-   ],
-   "e": "Qo'shish teoremasi."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Erkli hodisalar ko'paytmasi ehtimoli qanday?",
-   "a": [
-    "P(AB) = P(A)·P(B)",
-    "P(AB) = P(A) + P(B)",
-    "P(AB) = P(A) − P(B)",
-    "P(AB) = 0"
-   ],
-   "e": "Ko'paytirish teoremasi."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Ikki tanga tashlanganda ikkalasida ham gerb tushish ehtimoli qancha?",
-   "a": [
-    "1/4",
-    "1/2",
-    "1",
-    "3/4"
-   ],
-   "e": "1/2 · 1/2."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Ikki o'q otuvchi nishonga tegish ehtimollari 0,8 va 0,9. Ikkalasi ham tekkizish ehtimoli qancha?",
-   "a": [
-    "0,72",
-    "1,7",
-    "0,85",
-    "0,1"
-   ],
-   "e": "Erkli hodisalar."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Yuqoridagi masalada kamida bittasi tekkizish ehtimoli qancha?",
-   "a": [
-    "0,98",
-    "0,72",
-    "0,02",
-    "0,85"
-   ],
-   "e": "1 − 0,2·0,1."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Birgalikda bo'lgan hodisalar uchun qo'shish formulasi qaysi?",
-   "a": [
-    "P(A + B) = P(A) + P(B) − P(AB)",
-    "P(A + B) = P(A) + P(B)",
-    "P(A + B) = P(A)·P(B)",
-    "P(A + B) = P(AB)"
-   ],
-   "e": "Kesishma ikki marta sanalmasligi uchun."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Shartli ehtimol P(A|B) qanday aniqlanadi?",
-   "a": [
-    "P(AB)/P(B)",
-    "P(A)·P(B)",
-    "P(A) + P(B)",
-    "P(B)/P(AB)"
-   ],
-   "e": "B ro'y bergan shartda A ehtimoli."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "To'liq ehtimol formulasi qanday?",
-   "a": [
-    "P(A) = Σ P(Hᵢ)·P(A|Hᵢ)",
-    "P(A) = P(H₁) + P(A)",
-    "P(A) = Π P(Hᵢ)",
-    "P(A) = 1/n"
-   ],
-   "e": "Gipotezalar to'liq guruh tashkil etadi."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Bayes formulasi nimani hisoblaydi?",
-   "a": [
-    "Tajribadan keyingi gipoteza ehtimolini",
-    "Tajriba o'tkazilgunga qadar hodisalar sonini",
-    "Matritsa determinantini",
-    "Funksiya hosilasini"
-   ],
-   "e": "Aposterior ehtimol."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Bernulli formulasi qanday masalani yechadi?",
-   "a": [
-    "n sinovda k marta ro'y berish ehtimolini",
-    "Ikki vektor orasidagi burchakni",
-    "Funksiya ekstremumini",
-    "Integral qiymatini"
-   ],
-   "e": "Pₙ(k) = Cₙᵏ pᵏ qⁿ⁻ᵏ."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Tanga 3 marta tashlanganda aniq 2 marta gerb tushish ehtimoli qancha?",
-   "a": [
-    "3/8",
-    "1/8",
-    "1/2",
-    "2/3"
-   ],
-   "e": "C₃² · (1/2)³."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "5! qancha?",
-   "a": [
-    "120",
-    "25",
-    "60",
-    "15"
-   ],
-   "e": "1·2·3·4·5."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "5 ta elementdan 2 tadan guruhlashlar soni C₅² qancha?",
-   "a": [
+    "40",
     "10",
     "20",
-    "25",
+    "80"
+   ],
+   "e": "n-tartibli matritsada det(kA) = kⁿ·det A, ya'ni 2³·5 = 40."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Determinant xossalariga oid qaysi tasdiq NOTO'G'RI?",
+   "a": [
+    "Ikki satr o'rni almashtirilsa, determinant qiymati o'zgarmaydi",
+    "Matritsa transponirlanganda determinant qiymati o'zgarmaydi",
+    "Satrga boshqa satrni songa ko'paytirib qo'shganda determinant o'zgarmaydi",
+    "Ikki satri proporsional bo'lgan determinant nolga teng bo'ladi"
+   ],
+   "e": "Ikki satr (ustun) o'rni almashtirilganda determinant ishorasi qarama-qarshisiga o'zgaradi."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Mos o'lchamli A va B matritsalar uchun (AB)ᵀ nimaga teng?",
+   "a": [
+    "BᵀAᵀ",
+    "AᵀBᵀ",
+    "ABᵀ",
+    "BᵀA"
+   ],
+   "e": "Ko'paytmani transponirlashda ko'paytuvchilar tartibi teskarisiga almashadi: (AB)ᵀ = BᵀAᵀ."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [2 1; 5 3] matritsaga teskari matritsani toping.",
+   "a": [
+    "[3 −1; −5 2]",
+    "[3 −5; −1 2]",
+    "[−3 1; 5 −2]",
+    "[2 −1; −5 3]"
+   ],
+   "e": "det A = 6 − 5 = 1, shuning uchun A⁻¹ = [3 −1; −5 2] (diagonal elementlar almashadi, qolganlari ishorasini o'zgartiradi)."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [1 2 3; 2 4 6; 1 0 1] matritsaning rangi nechaga teng?",
+   "a": [
+    "2",
+    "3",
+    "1",
+    "0"
+   ],
+   "e": "Ikkinchi satr birinchisining 2 barobariga teng, birinchi va uchinchi satrlar esa chiziqli erkli, shuning uchun rang 2 ga teng."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [1 2 3; 4 5 6; 7 8 9] matritsada a₁₂ elementning algebraik to'ldiruvchisi A₁₂ nechaga teng?",
+   "a": [
+    "6",
+    "−6",
+    "3",
+    "−3"
+   ],
+   "e": "M₁₂ = 4·9 − 6·7 = −6, A₁₂ = (−1)¹⁺²·M₁₂ = 6."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "[2 5 7; 0 3 1; 0 0 −4] matritsaning determinanti nechaga teng?",
+   "a": [
+    "−24",
+    "24",
+    "1",
+    "0"
+   ],
+   "e": "Uchburchak matritsaning determinanti bosh diagonal elementlari ko'paytmasiga teng: 2·3·(−4) = −24."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Matritsaning teskari matritsasi mavjud bo'lishi uchun qanday shart zarur va yetarli?",
+   "a": [
+    "Kvadrat bo'lishi va determinanti noldan farqli bo'lishi",
+    "Kvadrat bo'lishi va simmetrik bo'lishi",
+    "Determinanti musbat son bo'lishi",
+    "Barcha elementlari noldan farqli bo'lishi"
+   ],
+   "e": "Teskari matritsa faqat xosmas (det A ≠ 0) kvadrat matritsa uchun mavjud."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Matritsalar ko'paytmasiga oid qaysi tenglik umumiy holda NOTO'G'RI?",
+   "a": [
+    "AB = BA",
+    "(AB)C = A(BC)",
+    "A(B + C) = AB + AC",
+    "(AB)ᵀ = BᵀAᵀ"
+   ],
+   "e": "Matritsalar ko'paytmasi umumiy holda kommutativ emas, ya'ni AB ≠ BA bo'lishi mumkin."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [1 1; 1 0] bo'lsa, A² nimaga teng?",
+   "a": [
+    "[2 1; 1 1]",
+    "[1 1; 1 0]",
+    "[2 2; 2 0]",
+    "[1 2; 1 1]"
+   ],
+   "e": "A·A = [1·1+1·1 1·1+1·0; 1·1+0·1 1·1+0·0] = [2 1; 1 1]."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [3 1 0; 2 −1 4; 5 0 2] matritsaning izi (trace) nechaga teng?",
+   "a": [
+    "4",
+    "16",
+    "−6",
     "5"
    ],
-   "e": "5!/(2!·3!)."
+   "e": "Matritsa izi bosh diagonal elementlari yig'indisi: 3 + (−1) + 2 = 4."
   },
   {
-   "b": "Ehtimollar nazariyasi",
-   "q": "5 ta elementdan 2 tadan o'rinlashtirishlar soni A₅² qancha?",
+   "b": "Matritsalar va determinantlar",
+   "q": "Xosmas kvadrat matritsa uchun det A = 4 bo'lsa, det(A⁻¹) nechaga teng?",
    "a": [
-    "20",
-    "10",
-    "25",
-    "120"
-   ],
-   "e": "5·4."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "4 ta kitobni javonga necha xil usulda terish mumkin?",
-   "a": [
-    "24",
-    "16",
+    "1/4",
+    "−4",
     "4",
-    "12"
+    "−1/4"
    ],
-   "e": "4! o'rin almashtirish."
+   "e": "det(A·A⁻¹) = det E = 1, demak det(A⁻¹) = 1/det A = 1/4."
   },
   {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Tasodifiy miqdorning matematik kutilmasi nima?",
+   "b": "Matritsalar va determinantlar",
+   "q": "Bir xil tartibli kvadrat matritsalar uchun det A = 3, det B = −2. det(AB) nechaga teng?",
    "a": [
-    "Qiymatlarning ehtimollar bo'yicha o'rtachasi",
-    "Tasodifiy miqdorning eng katta qiymati",
-    "Eng kichik qiymati",
-    "Qiymatlar soni"
-   ],
-   "e": "M(X) = Σxᵢpᵢ."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "X: 1, 2, 3 qiymatlarni 0,2; 0,5; 0,3 ehtimollar bilan qabul qiladi. M(X) qancha?",
-   "a": [
-    "2,1",
-    "2",
-    "6",
-    "1"
-   ],
-   "e": "0,2 + 1 + 0,9."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Dispersiya nimani tavsiflaydi?",
-   "a": [
-    "Qiymatlarning o'rtacha atrofida tarqoqligini",
-    "Qiymatlarning oddiy arifmetik o'rtachasini",
-    "Eng ehtimolli qiymatni",
-    "Qiymatlar sonini"
-   ],
-   "e": "D(X) = M(X²) − (M(X))²."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "O'rta kvadratik chetlanish dispersiya bilan qanday bog'langan?",
-   "a": [
-    "σ = √D",
-    "σ = D²",
-    "σ = D/2",
-    "σ = 1/D"
-   ],
-   "e": "Bir xil o'lchov birligida."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "O'zgarmas sonning matematik kutilmasi qancha (M(C))?",
-   "a": [
-    "C",
-    "0",
+    "−6",
     "1",
-    "C²"
+    "6",
+    "−3/2"
    ],
-   "e": "Xossa."
+   "e": "Ko'paytma determinanti determinantlar ko'paytmasiga teng: 3·(−2) = −6."
   },
   {
-   "b": "Ehtimollar nazariyasi",
-   "q": "O'zgarmas sonning dispersiyasi qancha?",
+   "b": "Matritsalar va determinantlar",
+   "q": "[1 0 2; 3 1 0; 0 2 1] determinantini Sarryus qoidasi bilan hisoblang.",
    "a": [
-    "0",
-    "C",
-    "C²",
+    "13",
+    "11",
+    "−11",
     "1"
    ],
-   "e": "Tarqoqlik yo'q."
+   "e": "1·1·1 + 0·0·0 + 2·3·2 − (2·1·0 + 0·3·1 + 1·0·2) = 13."
   },
   {
-   "b": "Ehtimollar nazariyasi",
-   "q": "M(2X + 3) qanday topiladi?",
+   "b": "Matritsalar va determinantlar",
+   "q": "Quyidagi amallardan qaysi biri matritsa rangini o'zgartirishi mumkin?",
    "a": [
-    "2M(X) + 3",
-    "4M(X) + 3",
-    "2M(X)",
-    "M(X) + 5"
+    "Biror satrni nolga ko'paytirish",
+    "Ikki satrning o'rnini almashtirish",
+    "Satrni noldan farqli songa ko'paytirish",
+    "Satrga boshqa satrni songa ko'paytirib qo'shish"
    ],
-   "e": "Chiziqlilik xossasi."
+   "e": "Nolga ko'paytirish elementar almashtirish emas, u satrni yo'qotib rangni kamaytirishi mumkin."
   },
   {
-   "b": "Ehtimollar nazariyasi",
-   "q": "D(2X) qanday topiladi?",
+   "b": "Matritsalar va determinantlar",
+   "q": "Qaysi shart ortogonal matritsani ifodalaydi?",
    "a": [
-    "4D(X)",
-    "2D(X)",
-    "D(X)",
-    "D(X) + 2"
+    "AᵀA = E",
+    "Aᵀ = A",
+    "Aᵀ = −A",
+    "A² = A"
    ],
-   "e": "D(CX) = C²D(X)."
+   "e": "Ortogonal matritsada Aᵀ = A⁻¹, ya'ni AᵀA = E; qolganlari simmetrik, kososimmetrik va idempotent matritsalar shartlari."
   },
   {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Normal taqsimot egri chizig'i qanday shaklda?",
+   "b": "Matritsalar va determinantlar",
+   "q": "Toq tartibli kososimmetrik (Aᵀ = −A) matritsaning determinanti haqida nima deyish mumkin?",
    "a": [
-    "Qo'ng'iroqsimon, simmetrik",
-    "To'g'ri chiziq",
-    "Parabola, tarmoqlari yuqoriga",
-    "Giperbola"
+    "U doimo nolga teng bo'ladi",
+    "U doimo birga teng bo'ladi",
+    "U diagonal elementlar ko'paytmasiga teng",
+    "U doimo manfiy son bo'ladi"
    ],
-   "e": "Gauss egri chizig'i."
+   "e": "det A = det Aᵀ = det(−A) = (−1)ⁿ det A, n toq bo'lsa det A = −det A, demak det A = 0."
   },
   {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Katta sonlar qonunining mazmuni nima?",
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [2 0; 0 3] diagonal matritsaga teskari matritsa qaysi?",
    "a": [
-    "Nisbiy chastota ehtimolga yaqinlashadi",
-    "Katta sonlar har doim kichiklardan ko'p uchraydi",
-    "Ehtimol har doim 1 ga teng",
-    "Sinovlar soni ahamiyatsiz"
+    "[1/2 0; 0 1/3]",
+    "[−2 0; 0 −3]",
+    "[3 0; 0 2]",
+    "[1/3 0; 0 1/2]"
    ],
-   "e": "Chebishev, Bernulli teoremalari."
+   "e": "Diagonal matritsaning teskarisi diagonal elementlarning teskarilaridan iborat: 1/2 va 1/3."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Bosh to'plam va tanlanma farqi nima?",
+   "b": "Matritsalar va determinantlar",
+   "q": "A xosmas matritsa bo'lsa, AX = B matritsali tenglamaning yechimi qaysi?",
    "a": [
-    "Tanlanma — bosh to'plamdan olingan qism",
-    "Bosh to'plam — tanlanmaning bir qismi",
-    "Ular bir xil tushuncha",
-    "Tanlanma har doim bosh to'plamdan katta"
+    "X = A⁻¹B",
+    "X = BA⁻¹",
+    "X = AB⁻¹",
+    "X = B⁻¹A"
    ],
-   "e": "Tanlanma reprezentativ bo'lishi kerak."
+   "e": "Tenglikni chapdan A⁻¹ ga ko'paytirsak, A⁻¹AX = A⁻¹B, ya'ni X = A⁻¹B."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Tanlanmaning o'rta arifmetigi: 2, 4, 6, 8 qancha?",
+   "b": "Matritsalar va determinantlar",
+   "q": "Laplas teoremasiga ko'ra determinant nimaga teng?",
    "a": [
-    "5",
-    "4",
-    "6",
-    "20"
+    "Biror satr elementlarining o'z algebraik to'ldiruvchilariga ko'paytmalari yig'indisiga",
+    "Biror satr elementlarining o'z minorlariga ko'paytmalari yig'indisiga",
+    "Bosh diagonal elementlari ko'paytmasiga",
+    "Bir qator elementlarini qo'shni qator to'ldiruvchilariga ko'paytirib qo'shilganiga"
    ],
-   "e": "20/4."
+   "e": "Determinant satr (ustun) bo'yicha yoyilganda elementlar ishorasi hisobga olingan algebraik to'ldiruvchilarga ko'paytiriladi."
   },
   {
-   "b": "Matematik statistika",
-   "q": "3, 7, 1, 9, 5 qatorining medianasi qancha?",
+   "b": "Matritsalar va determinantlar",
+   "q": "k ning qanday qiymatlarida [k 2; 8 k] matritsa xos (det = 0) bo'ladi?",
    "a": [
-    "5",
-    "7",
+    "k = 4 yoki k = −4",
+    "k = 4",
+    "k = 16 yoki k = −16",
+    "k = 2 yoki k = −2"
+   ],
+   "e": "k² − 16 = 0 tenglamadan k = ±4."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "4×4 matritsaning rangi 3 ga teng. Uning determinanti haqida nima deyish mumkin?",
+   "a": [
+    "Determinant nolga teng",
+    "Determinant rangga, ya'ni 3 ga teng",
+    "Determinant noldan farqli, ishorasi noma'lum",
+    "Determinant matritsa tartibiga teng"
+   ],
+   "e": "Rangi tartibidan kichik kvadrat matritsaning satrlari chiziqli bog'liq, shuning uchun determinanti nolga teng."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "1×n satr-matritsani n×1 ustun-matritsaga ko'paytirsak, natija qanday bo'ladi?",
+   "a": [
+    "1×1 o'lchamli matritsa (bitta son)",
+    "n×n o'lchamli kvadrat matritsa",
+    "n×1 o'lchamli ustun-matritsa",
+    "1×n o'lchamli satr-matritsa"
+   ],
+   "e": "(1×n)(n×1) ko'paytmaning o'lchami 1×1, ya'ni skalyar ko'paytmaga teng bitta son."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [1 2; 3 4], B = [0 1; 1 0] bo'lsa, AB nimaga teng?",
+   "a": [
+    "[2 1; 4 3]",
+    "[3 4; 1 2]",
+    "[0 2; 3 0]",
+    "[1 3; 2 4]"
+   ],
+   "e": "B ga o'ngdan ko'paytirish A ning ustunlarini almashtiradi: AB = [2 1; 4 3]; [3 4; 1 2] esa BA ga teng."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A⁻¹ = (1/det A)·Ã formulasidagi biriktirilgan matritsa Ã qanday tuziladi?",
+   "a": [
+    "Algebraik to'ldiruvchilardan tuzilib, so'ng transponirlanadi",
+    "Minorlardan tuziladi va transponirlanmaydi",
+    "Algebraik to'ldiruvchilardan tuziladi va transponirlanmaydi",
+    "Har bir element 1/aᵢⱼ bilan almashtirib tuziladi"
+   ],
+   "e": "Biriktirilgan matritsa elementlari Aᵢⱼ algebraik to'ldiruvchilar bo'lib, ular transponirlangan holda joylashadi."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "3-tartibli determinantning bitta ustuni elementlari 3 ga ko'paytirilsa, determinant qanday o'zgaradi?",
+   "a": [
+    "3 marta ortadi",
+    "27 marta ortadi",
+    "O'zgarmay qoladi",
+    "9 marta kattalashadi"
+   ],
+   "e": "Bitta ustunning umumiy ko'paytuvchisini determinant belgisidan tashqariga chiqarish mumkin, shuning uchun qiymat 3 marta ortadi."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Do'kon uch xil mahsulotdan mos ravishda 3, 5 va 2 dona sotdi; ularning narxlari 4, 2 va 10 ming so'm. Miqdorlar satri va narxlar ustuni ko'paytmasi bo'yicha tushum qancha?",
+   "a": [
+    "42 000 so'm",
+    "26 000 so'm",
+    "160 000 so'm",
+    "34 000 so'm"
+   ],
+   "e": "Tushum (3; 5; 2)·(4; 2; 10)ᵀ = 12 + 10 + 20 = 42 ming so'm."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Simmetrik matritsa qaysi shartni qanoatlantiradi?",
+   "a": [
+    "aᵢⱼ = aⱼᵢ",
+    "aᵢⱼ = −aⱼᵢ",
+    "i ≠ j da aᵢⱼ = 0",
+    "aᵢᵢ = 1"
+   ],
+   "e": "Simmetrik matritsa A = Aᵀ shartni, ya'ni bosh diagonalga nisbatan simmetrik elementlar tengligini qanoatlantiradi."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [1 2; 2 1] matritsaning xos sonlari qaysilar?",
+   "a": [
+    "3 va −1",
+    "1 va 1",
+    "2 va −2",
+    "3 va 1"
+   ],
+   "e": "det(A − λE) = (1 − λ)² − 4 = 0, bundan 1 − λ = ±2, ya'ni λ = 3 va λ = −1."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Leontyevning tarmoqlararo balans modelida yalpi mahsulot vektori x yakuniy mahsulot vektori y orqali qanday topiladi (A – to'g'ri xarajatlar matritsasi)?",
+   "a": [
+    "x = (E − A)⁻¹y",
+    "x = (E + A)⁻¹y",
+    "x = (A − E)y",
+    "x = A⁻¹y"
+   ],
+   "e": "Balans tenglamasi x = Ax + y dan (E − A)x = y, demak x = (E − A)⁻¹y."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "[2 −1 0; 1 3 2; 0 1 1] determinantini hisoblang.",
+   "a": [
     "3",
-    "25"
-   ],
-   "e": "Tartiblangan: 1, 3, 5, 7, 9."
-  },
-  {
-   "b": "Matematik statistika",
-   "q": "2, 3, 3, 5, 3, 7 qatorining modasi qancha?",
-   "a": [
-    "3",
-    "5",
-    "2",
+    "1",
+    "−1",
     "7"
    ],
-   "e": "Eng ko'p uchraydigan qiymat."
+   "e": "Birinchi satr bo'yicha: 2·(3·1 − 2·1) − (−1)·(1·1 − 2·0) + 0 = 2 + 1 = 3."
   },
   {
-   "b": "Matematik statistika",
-   "q": "2, 4, 6, 8, 10 qatorining variatsiya kengligi (razmax) qancha?",
+   "b": "Matritsalar va determinantlar",
+   "q": "3×5 o'lchamli matritsaning rangi eng ko'pi bilan nechaga teng bo'lishi mumkin?",
    "a": [
-    "8",
-    "10",
-    "6",
-    "30"
+    "3",
+    "5",
+    "15",
+    "8"
    ],
-   "e": "10 − 2."
+   "e": "Rang satrlar va ustunlar sonining kichigidan oshmaydi: min(3; 5) = 3."
   },
   {
-   "b": "Matematik statistika",
-   "q": "1, 2, 3, 4 qatori uchun medianani toping.",
+   "b": "Matritsalar va determinantlar",
+   "q": "A kvadrat matritsaning xos vektori deb nimaga aytiladi?",
    "a": [
-    "2,5",
+    "Ax = λx tenglikni qanoatlantiruvchi noldan farqli x vektorga",
+    "Ax = 0 tenglikni qanoatlantiruvchi ixtiyoriy x vektorga",
+    "det(A − λE) = 0 tenglamani qanoatlantiruvchi λ songa",
+    "Uzunligi birga teng bo'lgan ixtiyoriy ustun vektorga"
+   ],
+   "e": "Xos vektor A ta'sirida faqat songa ko'payadigan noldan farqli vektor; λ esa xos son deyiladi."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "det A = 5 bo'lgan 2×2 matritsada avval satrlar o'rni almashtirildi, so'ng yangi birinchi satr 2 ga ko'paytirildi. Hosil bo'lgan determinant nechaga teng?",
+   "a": [
+    "−10",
+    "10",
+    "−20",
+    "20"
+   ],
+   "e": "Satrlar almashuvi ishorani o'zgartiradi (−5), bitta satrni 2 ga ko'paytirish qiymatni 2 marta oshiradi: −10."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A = [0 1; 0 0] uchun A² nimaga teng?",
+   "a": [
+    "Nol matritsa [0 0; 0 0]",
+    "A matritsaning o'ziga",
+    "Birlik matritsa E ga",
+    "[0 0; 1 0] matritsaga"
+   ],
+   "e": "A·A = [0·0+1·0 0·1+1·0; 0 0] = [0 0; 0 0], bunday matritsa nilpotent deyiladi."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "A va B xosmas kvadrat matritsalar bo'lsa, (AB)⁻¹ nimaga teng?",
+   "a": [
+    "B⁻¹A⁻¹",
+    "A⁻¹B⁻¹",
+    "(BA)ᵀ",
+    "A⁻¹B"
+   ],
+   "e": "(AB)(B⁻¹A⁻¹) = A(BB⁻¹)A⁻¹ = E, demak (AB)⁻¹ = B⁻¹A⁻¹."
+  },
+  {
+   "b": "Matritsalar va determinantlar",
+   "q": "Kvadrat matritsaning barcha xos sonlari (karraliligi bilan) ko'paytmasi nimaga teng?",
+   "a": [
+    "Matritsa determinantiga",
+    "Matritsa iziga",
+    "Matritsa rangiga",
+    "Matritsa tartibiga"
+   ],
+   "e": "Xarakteristik ko'phadning ozod hadidan ko'rinadiki, xos sonlar ko'paytmasi det A ga, yig'indisi esa izga teng."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "2x + y = 5, x − y = 1 sistemani Kramer usuli bilan yeching. x nechaga teng?",
+   "a": [
+    "x = 2",
+    "x = 1",
+    "x = −2",
+    "x = 3"
+   ],
+   "e": "Δ = 2·(−1) − 1·1 = −3, Δx = 5·(−1) − 1·1 = −6, x = Δx/Δ = 2."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Kramer formulalarini qachon qo'llash mumkin?",
+   "a": [
+    "Tenglamalar soni noma'lumlar soniga teng va asosiy determinant noldan farqli bo'lsa",
+    "Tenglamalar soni noma'lumlar sonidan ko'p bo'lsa",
+    "Asosiy determinant nolga teng bo'lsa",
+    "Barcha ozod hadlar nolga teng bo'lsa"
+   ],
+   "e": "Kramer usuli kvadrat sistemaning asosiy determinanti Δ ≠ 0 bo'lgan holda yagona yechimni beradi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Kroneker–Kapelli teoremasiga ko'ra chiziqli tenglamalar sistemasi qachon birgalikda bo'ladi?",
+   "a": [
+    "Asosiy va kengaytirilgan matritsalar ranglari teng bo'lsa",
+    "Asosiy matritsa determinanti musbat bo'lsa",
+    "Kengaytirilgan matritsa rangi asosiy matritsa rangidan katta bo'lsa",
+    "Noma'lumlar soni tenglamalar sonidan kichik bo'lsa"
+   ],
+   "e": "Sistema birgalikda bo'lishining zarur va yetarli sharti rang A = rang(A|B)."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Birgalikdagi sistemada 5 ta noma'lum bor, asosiy matritsa rangi 3 ga teng. Umumiy yechimda nechta erkin noma'lum bo'ladi?",
+   "a": [
     "2",
     "3",
-    "10"
+    "5",
+    "8"
    ],
-   "e": "O'rtadagi ikki qiymat o'rtachasi."
+   "e": "Erkin noma'lumlar soni n − r = 5 − 3 = 2."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Gistogramma nima?",
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "n noma'lumli n ta bir jinsli tenglamalar sistemasi noldan farqli yechimga ega bo'lishi uchun qanday shart bajarilishi kerak?",
    "a": [
-    "Chastotalarning ustunli grafigi",
-    "Matritsaning maxsus turi",
-    "Tenglamaning ildizlari jadvali",
-    "Integral belgisi"
+    "Asosiy determinant nolga teng bo'lishi kerak",
+    "Asosiy determinant noldan farqli bo'lishi kerak",
+    "Ozod hadlardan biri noldan farqli bo'lishi kerak",
+    "Matritsa simmetrik bo'lishi kerak"
    ],
-   "e": "Intervallar bo'yicha."
+   "e": "Δ ≠ 0 bo'lsa bir jinsli sistema faqat nol yechimga ega, notrivial yechim Δ = 0 bo'lganda mavjud."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Korrelyatsiya koeffitsiyenti qanday oraliqda bo'ladi?",
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "2×2 sistemani yechishda Δ = 0 va Δx ≠ 0 chiqdi. Qanday xulosa to'g'ri?",
    "a": [
-    "[−1; 1]",
-    "[0; ∞)",
-    "[0; 100]",
-    "(−∞; ∞)"
+    "Sistema birgalikda emas (yechimga ega emas)",
+    "Sistema yagona yechimga ega",
+    "Sistema cheksiz ko'p yechimga ega",
+    "Sistemaning yechimi x = 0 bo'ladi"
    ],
-   "e": "|r| ga yaqin 1 — kuchli bog'lanish."
+   "e": "Δ = 0 bo'lib, yordamchi determinantlardan kamida biri noldan farqli bo'lsa, sistema yechimga ega emas."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Korrelyatsiya koeffitsiyenti r = 0 bo'lsa nima bildiradi?",
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "x + 2y = 3, 2x + ay = 6 sistema a ning qaysi qiymatida cheksiz ko'p yechimga ega?",
    "a": [
-    "Chiziqli bog'lanish yo'q",
-    "Kuchli to'g'ri bog'lanish",
-    "Kuchli teskari bog'lanish",
-    "Funksional bog'lanish"
+    "a = 4",
+    "a = 2",
+    "a = −4",
+    "a = 1"
    ],
-   "e": "Nochiziqli bog'lanish bo'lishi mumkin."
+   "e": "a = 4 da ikkinchi tenglama birinchisining 2 barobari bo'lib qoladi va tenglamalar ustma-ust tushadi."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Korrelyatsiya koeffitsiyenti −0,95 bo'lsa nima bildiradi?",
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "x + 2y = 3, 2x + 4y = 5 sistema haqida qaysi xulosa to'g'ri?",
    "a": [
-    "Kuchli teskari chiziqli bog'lanish",
-    "Kuchsiz to'g'ri bog'lanish",
-    "Bog'lanish yo'q",
-    "Kuchli to'g'ri bog'lanish"
+    "Chap qismlari proporsional, o'ng qismlari esa proporsional emas, shuning uchun yechim yo'q",
+    "Determinanti noldan farqli, demak yechim yagona",
+    "Δ = 0 bo'lgani uchun tenglamalar ustma-ust tushadi va yechimlar cheksiz ko'p",
+    "x = 1, y = 1 juftlik uning yagona yechimi"
    ],
-   "e": "Biri ortsa, ikkinchisi kamayadi."
+   "e": "Δ = 4 − 4 = 0, lekin 3/5 ≠ 1/2 nisbat buzilgani sababli sistema birgalikda emas."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Regressiya tenglamasi nima uchun tuziladi?",
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Gauss usulining mohiyati nimadan iborat?",
    "a": [
-    "Bir o'zgaruvchini boshqasi bilan bashorat qilish",
-    "Matritsa determinantini topish uchun",
-    "Ehtimolni nolga tenglash uchun",
-    "Vektor uzunligini topish uchun"
+    "Noma'lumlarni ketma-ket yo'qotib, sistemani uchburchak ko'rinishga keltirishdan",
+    "Har bir noma'lumni determinantlar nisbati orqali topishdan",
+    "Teskari matritsani topib, uni ozod hadlar ustuniga ko'paytirishdan",
+    "Noma'lumlarni ketma-ket yaqinlashishlar yordamida taxminan topishdan"
    ],
-   "e": "y = a + bx."
+   "e": "Gauss usulida to'g'ri yo'lda noma'lumlar ketma-ket yo'qotiladi, teskari yo'lda esa qiymatlari topiladi."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Chiziqli regressiya koeffitsiyentlari qaysi usul bilan topiladi?",
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "x + y + z = 6, x − y = −1, y + z = 5 sistemadan z ni toping.",
    "a": [
-    "Eng kichik kvadratlar usuli",
-    "Kramer usuli faqat",
-    "Lopital qoidasi",
-    "Simpson usuli"
+    "3",
+    "2",
+    "1",
+    "4"
    ],
-   "e": "Chetlanishlar kvadratlari yig'indisi minimal."
+   "e": "Birinchi va uchinchi tenglamadan x = 1, ikkinchisidan y = 2, so'ng z = 5 − 2 = 3."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Tanlanma dispersiyasi: 1, 3, 5 (o'rtacha 3) qancha (n ga bo'lib)?",
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "A = [2 1; 5 3], B = (4; 11) bo'lsa, AX = B sistemaning yechimi (x; y) qaysi?",
    "a": [
-    "8/3",
+    "(1; 2)",
+    "(2; 1)",
+    "(1; −2)",
+    "(−1; 2)"
+   ],
+   "e": "A⁻¹ = [3 −1; −5 2], X = A⁻¹B = (12 − 11; −20 + 22) = (1; 2)."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Jordan–Gauss usuli oddiy Gauss usulidan nimasi bilan farq qiladi?",
+   "a": [
+    "Asosiy matritsa qismini birlik matritsaga keltirib, teskari yo'lga ehtiyoj qoldirmaydi",
+    "Asosiy matritsani yuqori uchburchak ko'rinishga keltirish bilan cheklanadi",
+    "Noma'lumlarni yordamchi determinantlar nisbati orqali hisoblaydi",
+    "Simmetrik matritsali sistemalar uchungina mo'ljallangan"
+   ],
+   "e": "Jordan–Gauss usulida har bir noma'lum qolgan barcha tenglamalardan yo'qotiladi va yechim bevosita o'qiladi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Oddiy iteratsiya (va Zeydel) usulining yaqinlashishini ta'minlovchi yetarli shart qaysi?",
+   "a": [
+    "Matritsada diagonal elementlar modullarining satrdagi qolgan elementlar modullari yig'indisidan katta bo'lishi",
+    "Asosiy determinantning nolga teng bo'lishi",
+    "Barcha ozod hadlarning musbat bo'lishi",
+    "Matritsa rangining noma'lumlar sonidan kichik bo'lishi"
+   ],
+   "e": "Diagonal ustunlik sharti iteratsion jarayonning aniq yechimga yaqinlashishini kafolatlaydi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "3x − 2y = 4, x + y = 3 sistemada y bo'yicha yordamchi determinant Δy nechaga teng?",
+   "a": [
+    "5",
+    "−5",
+    "10",
+    "13"
+   ],
+   "e": "Δy = 3·3 − 1·4 = 5 (Δx = 10 va Δ = 5 bo'lib, y = 1, x = 2)."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Ikki noma'lumli ikki chiziqli tenglama sistemasi yechimga ega bo'lmasa, bu geometrik jihatdan nimani bildiradi?",
+   "a": [
+    "To'g'ri chiziqlar parallel va ustma-ust tushmaydi",
+    "To'g'ri chiziqlar bitta nuqtada kesishadi",
+    "To'g'ri chiziqlar ustma-ust tushadi",
+    "To'g'ri chiziqlar o'zaro perpendikulyar"
+   ],
+   "e": "Har bir tenglama tekislikdagi to'g'ri chiziq; umumiy nuqta yo'qligi ularning parallelligini bildiradi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Sistemada rang A = 2, rang(A|B) = 3 bo'lsa, qanday xulosa chiqariladi?",
+   "a": [
+    "Sistema birgalikda emas",
+    "Sistema yagona yechimga ega",
+    "Sistema cheksiz ko'p yechimga ega",
+    "Sistemaning bitta erkin noma'lumi bor"
+   ],
+   "e": "Ranglar teng bo'lmagani uchun Kroneker–Kapelli teoremasiga ko'ra sistema yechimga ega emas."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "2 kg olma va 1 kg nok 23 ming so'm, 1 kg olma va 2 kg nok 25 ming so'm turadi. 1 kg nok narxi qancha?",
+   "a": [
+    "9 000 so'm",
+    "7 000 so'm",
+    "8 000 so'm",
+    "16 000 so'm"
+   ],
+   "e": "Tenglamalarni qo'shsak o + n = 16, ayirsak o − n = −2, bundan n = 9 ming so'm."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Chiziqli tenglamalar sistemasining bazis yechimi deb qanday yechimga aytiladi?",
+   "a": [
+    "Erkin noma'lumlarni nolga tenglab olingan xususiy yechimga",
+    "Barcha noma'lumlari musbat bo'lgan yechimga",
+    "Ozod hadlarni nolga tenglab olingan yechimga",
+    "Bazis noma'lumlarni nolga tenglab olingan yechimga"
+   ],
+   "e": "Umumiy yechimda erkin noma'lumlar nolga tenglanganda bazis (tayanch) yechim hosil bo'ladi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "X₁ va X₂ bir jinsli chiziqli sistemaning yechimlari bo'lsa, qaysi tasdiq to'g'ri?",
+   "a": [
+    "X₁ + X₂ va istalgan k uchun kX₁ ham shu sistemaning yechimi bo'ladi",
+    "X₁ − X₂ yechim bo'ladi, X₁ + X₂ esa yechim bo'lmaydi",
+    "X₁ + X₂ mos bir jinslimas sistemaning yechimi bo'ladi",
+    "kX₁ vektor k > 0 bo'lgandagina yechim bo'ladi"
+   ],
+   "e": "A(X₁ + X₂) = AX₁ + AX₂ = 0 va A(kX₁) = k·AX₁ = 0, ya'ni yechimlar to'plami chiziqli fazo hosil qiladi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Uch noma'lumli sistemada Δ = −2, Δx = 4, Δy = −6, Δz = 2. y nechaga teng?",
+   "a": [
+    "3",
+    "−3",
+    "12",
+    "−1/3"
+   ],
+   "e": "y = Δy/Δ = −6/(−2) = 3."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Birgalikdagi bir jinslimas chiziqli sistemaning umumiy yechimi qanday tuziladi?",
+   "a": [
+    "Biror xususiy yechim va mos bir jinsli sistema umumiy yechimining yig'indisi sifatida",
+    "Ikki xususiy yechimning ko'paytmasi sifatida",
+    "Mos bir jinsli sistemaning umumiy yechimi sifatida",
+    "Ikki bazis yechimning ayirmasi sifatida"
+   ],
+   "e": "Bir jinslimas sistema yechimlari X = X₀ + X_bir jinsli ko'rinishda ifodalanadi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Sex A va B detallardan jami 25 dona ishlab chiqardi; A ga 2 soat, B ga 3 soat sarflanib, jami 60 soat ishlangan. A detaldan nechta tayyorlangan?",
+   "a": [
+    "15",
+    "10",
+    "12",
+    "20"
+   ],
+   "e": "x + y = 25, 2x + 3y = 60 sistemadan 2x + 3(25 − x) = 60, x = 15."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Uch noma'lumli 3×3 sistemada Δ = Δx = Δy = Δz = 0 chiqdi. Qaysi xulosa to'g'ri?",
+   "a": [
+    "Sistema yechimga ega bo'lmasligi ham, cheksiz ko'p yechimli bo'lishi ham mumkin",
+    "Sistema albatta cheksiz ko'p yechimga ega",
+    "Sistema yagona nol yechimga ega",
+    "Sistema albatta birgalikda emas"
+   ],
+   "e": "n ≥ 3 da barcha determinantlar nolga teng bo'lishi birgalikdalikni kafolatlamaydi, masala ranglar orqali hal qilinadi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "2x − y = 3, x + 4z = 5, y − z = 0 sistemaning asosiy matritsasi (x, y, z tartibida) qaysi?",
+   "a": [
+    "[2 −1 0; 1 0 4; 0 1 −1]",
+    "[2 −1 3; 1 4 5; 1 −1 0]",
+    "[2 1 0; −1 0 1; 0 4 −1]",
+    "[2 −1 0; 1 4 0; 0 1 −1]"
+   ],
+   "e": "Har bir satrga mos tenglamadagi x, y, z koeffitsiyentlari yoziladi, yo'q noma'lum o'rniga 0 qo'yiladi."
+  },
+  {
+   "b": "Chiziqli tenglamalar sistemasi",
+   "q": "Uch noma'lumli ikkita chiziqli tenglamadan iborat sistema birgalikda bo'lsa, u nechta yechimga ega?",
+   "a": [
+    "Cheksiz ko'p yechimga",
+    "Yagona yechimga",
+    "Aynan ikkita yechimga",
+    "Trivial (nol) yechimga"
+   ],
+   "e": "Rang ≤ 2 < 3 bo'lgani uchun kamida bitta erkin noma'lum qoladi va yechimlar cheksiz ko'p bo'ladi."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a = (2; −1; 3) va b = (1; 4; 2) vektorlarning skalyar ko'paytmasi nechaga teng?",
+   "a": [
     "4",
+    "12",
+    "0",
+    "(2; −4; 6)"
+   ],
+   "e": "a·b = 2·1 + (−1)·4 + 3·2 = 2 − 4 + 6 = 4."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a = (2; −1; 2) vektorning uzunligi nechaga teng?",
+   "a": [
+    "3",
+    "9",
+    "√5",
+    "5"
+   ],
+   "e": "|a| = √(4 + 1 + 4) = √9 = 3."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "m ning qanday qiymatida a = (3; m; 2) va b = (2; −1; 4) vektorlar perpendikulyar bo'ladi?",
+   "a": [
+    "14",
+    "−14",
+    "2",
+    "−2"
+   ],
+   "e": "a·b = 6 − m + 8 = 0 shartdan m = 14."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "m ning qanday qiymatida a = (2; −4; 6) va b = (−1; m; −3) vektorlar kollinear bo'ladi?",
+   "a": [
+    "2",
+    "−2",
+    "4",
+    "−8"
+   ],
+   "e": "Koordinatalar proporsional bo'lishi kerak: −1/2 = m/(−4) = −3/6, bundan m = 2."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a = (1; 2; 0) va b = (0; 1; 3) vektorlarning vektor ko'paytmasi a × b ni toping.",
+   "a": [
+    "(6; −3; 1)",
+    "(6; 3; 1)",
+    "(−6; 3; −1)",
+    "(0; 2; 0)"
+   ],
+   "e": "a × b = (2·3 − 0·1; 0·0 − 1·3; 1·1 − 2·0) = (6; −3; 1); (−6; 3; −1) esa b × a ga teng."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a = (3; 0; 0) va b = (1; 2; 0) vektorlarga qurilgan uchburchakning yuzi nechaga teng?",
+   "a": [
+    "3",
+    "6",
+    "1,5",
+    "9"
+   ],
+   "e": "|a × b| = |(0; 0; 6)| = 6 parallelogramm yuzi, uchburchak yuzi uning yarmi: 3."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "Uch vektor komplanar bo'lishining zarur va yetarli sharti qaysi?",
+   "a": [
+    "Ularning aralash ko'paytmasi nolga teng bo'lishi",
+    "Ularning juft-jufti bilan skalyar ko'paytmalari nolga teng bo'lishi",
+    "Ixtiyoriy ikkitasining vektor ko'paytmasi nol vektor bo'lishi",
+    "Ularning uzunliklari o'zaro teng bo'lishi"
+   ],
+   "e": "Aralash ko'paytma parallelepiped hajmini beradi, u nolga teng bo'lsa vektorlar bir tekislikda yotadi."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "Tetraedr a = (1; 0; 0), b = (0; 2; 0), c = (1; 1; 3) vektorlarga qurilgan. Uning hajmi nechaga teng?",
+   "a": [
+    "1",
+    "6",
     "3",
     "2"
    ],
-   "e": "(4 + 0 + 4)/3."
+   "e": "Aralash ko'paytma 1·(2·3 − 0·1) = 6, tetraedr hajmi uning 1/6 qismi: 1."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Variatsiya koeffitsiyenti qanday hisoblanadi?",
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a = (1; 1; 0) va b = (1; 0; 1) vektorlar orasidagi burchak nechaga teng?",
    "a": [
-    "V = σ/x̄ · 100%",
-    "V = x̄/σ",
-    "V = σ·x̄",
-    "V = σ²"
+    "60°",
+    "45°",
+    "30°",
+    "90°"
    ],
-   "e": "Nisbiy tarqoqlik."
+   "e": "cos φ = 1/(√2·√2) = 1/2, demak φ = 60°."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Statistik gipotezani tekshirishda \"ahamiyatlilik darajasi\" nima?",
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a = (2; 3) vektorning b = (3; 4) vektor yo'nalishiga proyeksiyasi nechaga teng?",
    "a": [
-    "To'g'ri gipotezani rad etish ehtimoli",
-    "Tanlanma hajmi va uning chegarasi",
-    "O'rta arifmetik qiymat",
-    "Dispersiya qiymati"
+    "3,6",
+    "18",
+    "18/√13",
+    "0,72"
    ],
-   "e": "Odatda 0,05."
+   "e": "pr_b a = (a·b)/|b| = 18/5 = 3,6; 18/√13 esa b ning a ga proyeksiyasi."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Indeks (iqtisodiy statistikada) nima?",
+   "b": "Vektorlar va analitik geometriya",
+   "q": "A(2; −3) va B(6; 5) nuqtalarni tutashtiruvchi kesma o'rtasining koordinatalari qaysi?",
    "a": [
-    "Darajaning bazis davrga nisbati",
-    "Kitob oxiridagi alifbo ko'rsatkichi",
-    "Pochta indeksi",
-    "Matritsa rangi"
+    "(4; 1)",
+    "(2; 4)",
+    "(8; 2)",
+    "(4; 4)"
    ],
-   "e": "Narxlar indeksi, hajm indeksi."
+   "e": "O'rta nuqta koordinatalari uchlar koordinatalarining o'rta arifmetigi: ((2 + 6)/2; (−3 + 5)/2) = (4; 1)."
   },
   {
-   "b": "Matematik statistika",
-   "q": "Narx 200 so'mdan 250 so'mga oshdi. Narx indeksi qancha?",
+   "b": "Vektorlar va analitik geometriya",
+   "q": "M(1; 2) nuqtadan 3x + 4y − 1 = 0 to'g'ri chiziqqacha bo'lgan masofa nechaga teng?",
    "a": [
-    "1,25",
-    "0,8",
-    "50",
-    "2,5"
-   ],
-   "e": "250/200."
-  },
-  {
-   "b": "Matematik statistika",
-   "q": "O'sish sur'ati 120% bo'lsa, qo'shimcha o'sish sur'ati qancha?",
-   "a": [
-    "20%",
-    "120%",
-    "220%",
-    "1,2%"
-   ],
-   "e": "120% − 100%."
-  },
-  {
-   "b": "Matematik statistika",
-   "q": "Dinamika qatori nima?",
-   "a": [
-    "Ko'rsatkichning vaqt bo'yicha qatori",
-    "Matritsa satri",
-    "Sonli qatorning yig'indisi",
-    "Funksiyaning hosilalari"
-   ],
-   "e": "Mutlaq o'sish, o'sish sur'ati."
-  },
-  {
-   "b": "Matematik statistika",
-   "q": "O'rtacha o'sish sur'ati qaysi o'rtacha orqali hisoblanadi?",
-   "a": [
-    "Geometrik o'rtacha",
-    "Arifmetik o'rtacha",
-    "Garmonik o'rtacha faqat",
-    "Mediana"
-   ],
-   "e": "Zanjirli koeffitsiyentlar ko'paytmasining ildizi."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "1 000 000 so'm yillik 20% oddiy foiz bilan 3 yilga qo'yildi. Jami summa qancha?",
-   "a": [
-    "1 600 000 so'm",
-    "1 728 000 so'm",
-    "1 200 000 so'm",
-    "3 000 000 so'm"
-   ],
-   "e": "S = P(1 + ni) = 1 000 000·1,6."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "1 000 000 so'm yillik 20% murakkab foiz bilan 2 yilga qo'yildi. Jami summa qancha?",
-   "a": [
-    "1 440 000 so'm",
-    "1 400 000 so'm",
-    "1 200 000 so'm",
-    "2 000 000 so'm"
-   ],
-   "e": "1 000 000·1,2²."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Murakkab foiz formulasi qaysi?",
-   "a": [
-    "S = P(1 + i)ⁿ",
-    "S = P(1 + ni)",
-    "S = P·i·n",
-    "S = P/(1 + i)"
-   ],
-   "e": "Foizga foiz qo'shiladi."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Diskontlash nimani anglatadi?",
-   "a": [
-    "Kelajak summasining hozirgi qiymati",
-    "Foiz stavkasini oshirish",
-    "Kredit muddatini uzaytirish",
-    "Mahsulot narxini oshirish"
-   ],
-   "e": "P = S/(1 + i)ⁿ."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Tovar narxi 25% ga oshirildi, so'ng 20% ga kamaytirildi. Yakuniy narx dastlabkiga nisbatan qanday?",
-   "a": [
-    "O'zgarmadi",
-    "5% ga oshdi",
-    "5% ga kamaydi",
-    "45% ga oshdi"
-   ],
-   "e": "1,25·0,8 = 1."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "200 ning 15% i qancha?",
-   "a": [
-    "30",
-    "15",
-    "20",
-    "3"
-   ],
-   "e": "200·0,15."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Chiziqli dasturlash masalasi nimani maqsad qiladi?",
-   "a": [
-    "Chiziqli funksiya ekstremumini topish",
-    "Kvadrat tenglama ildizlarini topish",
-    "Integralni hisoblash",
-    "Matritsa rangini topish"
-   ],
-   "e": "Masalan, foydani maksimallashtirish."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Chiziqli dasturlash masalasini ikki o'zgaruvchida yechishning usuli qaysi?",
-   "a": [
-    "Grafik usul",
-    "Lopital usuli",
-    "Kramer usuli faqat",
-    "Nyuton usuli"
-   ],
-   "e": "Yechimlar ko'pburchagi uchlarida optimum."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Chiziqli dasturlashda optimal yechim qayerda joylashadi?",
-   "a": [
-    "Yo'l qo'yiladigan soha uchlarida",
-    "Sohaning ixtiyoriy ichki nuqtasida",
-    "Koordinata boshida har doim",
-    "Cheksizlikda"
-   ],
-   "e": "Burchak nuqtalari."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Simpleks usuli nima uchun qo'llaniladi?",
-   "a": [
-    "Chiziqli dasturlash uchun",
-    "Determinantni hisoblash uchun",
-    "Ehtimolni topish uchun",
-    "Hosila olish uchun"
-   ],
-   "e": "Dansig usuli."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Transport masalasining maqsadi nima?",
-   "a": [
-    "Tashish xarajatini kamaytirish",
-    "Transport tezligini oshirish",
-    "Yo'l uzunligini hisoblash",
-    "Avtomobil narxini topish"
-   ],
-   "e": "Ta'minotchilar va iste'molchilar orasida."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Transport masalasi yopiq deyiladi, agar...",
-   "a": [
-    "zaxiralar talablarga teng bo'lsa",
-    "zaxiralar talablardan ko'p bo'lsa",
-    "talablar nolga teng bo'lsa",
-    "tashish narxi nolga teng bo'lsa"
-   ],
-   "e": "Muvozanatli masala."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Leontyev \"xarajat–ishlab chiqarish\" modeli nimani tahlil qiladi?",
-   "a": [
-    "Tarmoqlararo balansni",
-    "Faqat bitta korxona foydasini",
-    "Valyuta kursini",
-    "Soliq stavkalarini"
-   ],
-   "e": "X = AX + Y."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Talab funksiyasi odatda narxga qanday bog'liq?",
-   "a": [
-    "Narx oshsa, talab kamayadi",
-    "Narx oshsa, talab ortadi",
-    "Talab narxga bog'liq emas",
-    "Talab har doim o'zgarmas"
-   ],
-   "e": "Talab qonuni."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Talab D = 100 − 2p, taklif S = 20 + 2p. Muvozanat narx qancha?",
-   "a": [
-    "20",
-    "40",
-    "60",
-    "10"
-   ],
-   "e": "100 − 2p = 20 + 2p."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Yuqoridagi masalada muvozanat miqdori qancha?",
-   "a": [
-    "60",
-    "20",
-    "40",
-    "100"
-   ],
-   "e": "100 − 40."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Daromad R = 50q, xarajat C = 20q + 300. Zararsizlik nuqtasi qancha?",
-   "a": [
-    "q = 10",
-    "q = 30",
-    "q = 6",
-    "q = 15"
-   ],
-   "e": "50q = 20q + 300."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Foyda funksiyasi qanday aniqlanadi?",
-   "a": [
-    "Daromad minus xarajat",
-    "Daromad plus xarajat",
-    "Xarajat bo'lingan daromad",
-    "Faqat daromad"
-   ],
-   "e": "π = R − C."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "f(x) = √(x − 3) funksiyaning aniqlanish sohasi qaysi?",
-   "a": [
-    "[3; +∞)",
-    "(−∞; 3]",
-    "(3; +∞)",
-    "(−∞; +∞)"
-   ],
-   "e": "x − 3 ≥ 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "f(x) = ln(x + 1) funksiyaning aniqlanish sohasi qaysi?",
-   "a": [
-    "(−1; +∞)",
-    "[−1; +∞)",
-    "(0; +∞)",
-    "(−∞; −1)"
-   ],
-   "e": "Logarifm argumenti musbat."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Qaysi funksiya toq?",
-   "a": [
-    "f(x) = x³ − sin x",
-    "f(x) = x² + 1",
-    "f(x) = cos x",
-    "f(x) = |x|"
-   ],
-   "e": "f(−x) = −f(x)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "f(x) = 2x + 3 funksiyaga teskari funksiya qaysi?",
-   "a": [
-    "y = (x − 3)/2",
-    "y = (x + 3)/2",
-    "y = 2x − 3",
-    "y = 1/(2x + 3)"
-   ],
-   "e": "x = 2y + 3 dan y ni topamiz."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→2) (x² − 4)/(x − 2) qancha?",
-   "a": [
-    "4",
-    "0",
     "2",
-    "∞"
-   ],
-   "e": "(x − 2)(x + 2)/(x − 2) = x + 2."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→0) sin 3x / x qancha?",
-   "a": [
-    "3",
-    "1",
-    "1/3",
-    "0"
-   ],
-   "e": "3·(sin 3x/3x)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→∞) (3x² + 1)/(x² − 5) qancha?",
-   "a": [
-    "3",
-    "0",
-    "∞",
-    "−1/5"
-   ],
-   "e": "Bosh koeffitsiyentlar nisbati."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→∞) (x³ − x)/(2x² + 1) qancha?",
-   "a": [
-    "∞",
-    "1/2",
-    "0",
+    "10",
+    "2,4",
     "1"
    ],
-   "e": "Surat darajasi katta."
+   "e": "d = |3·1 + 4·2 − 1|/√(9 + 16) = 10/5 = 2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "lim (x→0) ln(1 + x)/x qancha?",
+   "b": "Vektorlar va analitik geometriya",
+   "q": "A(1; 2) va B(3; 8) nuqtalardan o'tuvchi to'g'ri chiziq tenglamasi qaysi?",
+   "a": [
+    "y = 3x − 1",
+    "y = 3x + 1",
+    "y = x/3 + 5/3",
+    "y = 6x − 4"
+   ],
+   "e": "Burchak koeffitsiyenti k = (8 − 2)/(3 − 1) = 3, y − 2 = 3(x − 1), ya'ni y = 3x − 1."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "y = 2x + 1 to'g'ri chiziqqa perpendikulyar va (0; 3) nuqtadan o'tuvchi to'g'ri chiziq tenglamasi qaysi?",
+   "a": [
+    "y = −x/2 + 3",
+    "y = 2x + 3",
+    "y = x/2 + 3",
+    "y = −2x + 3"
+   ],
+   "e": "Perpendikulyarlik sharti k₁k₂ = −1 dan k₂ = −1/2, (0; 3) nuqtadan o'tgani uchun b = 3."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "y = 2x va y = −3x to'g'ri chiziqlar orasidagi o'tkir burchak nechaga teng?",
+   "a": [
+    "45°",
+    "90°",
+    "60°",
+    "30°"
+   ],
+   "e": "tg φ = |(k₂ − k₁)/(1 + k₁k₂)| = |−5/(−5)| = 1, demak φ = 45°."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "x² + y² − 4x + 6y − 3 = 0 aylananing markazi va radiusi qaysi?",
+   "a": [
+    "Markaz (2; −3), R = 4",
+    "Markaz (−2; 3), R = 4",
+    "Markaz (2; −3), R = 16",
+    "Markaz (−2; 3), R = 16"
+   ],
+   "e": "To'la kvadratga ajratsak (x − 2)² + (y + 3)² = 16, ya'ni markaz (2; −3), R = 4."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "x²/25 + y²/9 = 1 ellipsning ekssentrisiteti nechaga teng?",
+   "a": [
+    "0,8",
+    "0,6",
+    "1,25",
+    "5/3"
+   ],
+   "e": "c = √(25 − 9) = 4, e = c/a = 4/5 = 0,8 (ellips uchun e < 1)."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "x²/16 − y²/9 = 1 giperbolaning asimptotalari qaysi?",
+   "a": [
+    "y = ±(3/4)x",
+    "y = ±(4/3)x",
+    "y = ±(9/16)x",
+    "y = ±(5/4)x"
+   ],
+   "e": "x²/a² − y²/b² = 1 giperbolaning asimptotalari y = ±(b/a)x, bu yerda a = 4, b = 3."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "y² = 8x parabolaning fokusi qaysi nuqtada joylashgan?",
+   "a": [
+    "F(2; 0)",
+    "F(8; 0)",
+    "F(4; 0)",
+    "F(0; 2)"
+   ],
+   "e": "y² = 2px ko'rinishda 2p = 8, p = 4, fokus F(p/2; 0) = (2; 0)."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "Qaysi vektor 2x − 3y + z − 5 = 0 tekislikka perpendikulyar?",
+   "a": [
+    "(2; −3; 1)",
+    "(2; −3; −5)",
+    "(3; 2; 0)",
+    "(−3; 1; −5)"
+   ],
+   "e": "Ax + By + Cz + D = 0 tekislikning normal vektori (A; B; C) = (2; −3; 1); (3; 2; 0) esa tekislikka parallel."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "M(1; 1; 1) nuqtadan x + 2y + 2z − 2 = 0 tekislikkacha bo'lgan masofa nechaga teng?",
    "a": [
     "1",
+    "3",
+    "5/3",
+    "7/3"
+   ],
+   "e": "d = |1 + 2 + 2 − 2|/√(1 + 4 + 4) = 3/3 = 1."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a ning qanday qiymatida 2x − y + 3z = 1 va 4x + ay + 6z = 5 tekisliklar parallel bo'ladi?",
+   "a": [
+    "−2",
+    "2",
+    "−1/2",
+    "5"
+   ],
+   "e": "Normal vektorlar kollinear bo'lishi kerak: 4/2 = a/(−1) = 6/3, bundan a = −2."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "(x − 1)/2 = (y + 3)/(−1) = z/4 to'g'ri chiziqning yo'naltiruvchi vektori va u o'tadigan nuqta qaysi?",
+   "a": [
+    "s = (2; −1; 4), M(1; −3; 0)",
+    "s = (1; −3; 0), M(2; −1; 4)",
+    "s = (2; −1; 4), M(−1; 3; 0)",
+    "s = (−1; 3; 0), M(2; −1; 4)"
+   ],
+   "e": "Kanonik tenglamada maxrajlar yo'naltiruvchi vektorni, suratdagi ayriluvchilar esa nuqta koordinatalarini beradi."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "Tekislikdagi (ikki o'lchovli) ixtiyoriy uchta vektor haqida qaysi tasdiq doim to'g'ri?",
+   "a": [
+    "Ular chiziqli bog'liq bo'ladi",
+    "Ular chiziqli erkli bo'ladi",
+    "Ular tekislikda bazis tashkil etadi",
+    "Ulardan ikkitasi albatta kollinear bo'ladi"
+   ],
+   "e": "Ikki o'lchovli fazoda chiziqli erkli vektorlar soni 2 dan oshmaydi, shuning uchun uchta vektor chiziqli bog'liq."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "A(1; 2; 3) va B(4; 0; 5) nuqtalar orasidagi masofa nechaga teng?",
+   "a": [
+    "√17",
+    "17",
+    "√93",
+    "7"
+   ],
+   "e": "AB = (3; −2; 2), |AB| = √(9 + 4 + 4) = √17."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "2x + 3y − 6 = 0 to'g'ri chiziq koordinata o'qlaridan qanday kesmalar ajratadi?",
+   "a": [
+    "Ox o'qidan 3, Oy o'qidan 2",
+    "Ox o'qidan 2, Oy o'qidan 3",
+    "Ox o'qidan −3, Oy o'qidan −2",
+    "Ox o'qidan 6, Oy o'qidan 6"
+   ],
+   "e": "Tenglamani kesmalardagi ko'rinishga keltirsak x/3 + y/2 = 1 hosil bo'ladi."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "x + y = 5 va 2x − y = 1 to'g'ri chiziqlar qaysi nuqtada kesishadi?",
+   "a": [
+    "(2; 3)",
+    "(3; 2)",
+    "(1; 4)",
+    "(2; −3)"
+   ],
+   "e": "Tenglamalarni qo'shsak 3x = 6, x = 2, so'ng y = 5 − 2 = 3."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "c = (4; 1) vektorni a = (1; 1) va b = (2; −1) bazis vektorlar bo'yicha yoying.",
+   "a": [
+    "c = 2a + b",
+    "c = a + 2b",
+    "c = 2a − b",
+    "c = 3a + b"
+   ],
+   "e": "α + 2β = 4, α − β = 1 sistemadan β = 1, α = 2."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "a = (3; −4) vektor yo'nalishidagi birlik vektor (ort) qaysi?",
+   "a": [
+    "(0,6; −0,8)",
+    "(0,8; −0,6)",
+    "(3/7; −4/7)",
+    "(−0,6; 0,8)"
+   ],
+   "e": "|a| = 5, ort a/|a| = (3/5; −4/5) = (0,6; −0,8)."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "Fazodagi vektorning yo'naltiruvchi kosinuslari uchun qaysi tenglik o'rinli?",
+   "a": [
+    "cos²α + cos²β + cos²γ = 1",
+    "cos α + cos β + cos γ = 1",
+    "cos²α + cos²β + cos²γ = 0",
+    "cos α · cos β · cos γ = 1"
+   ],
+   "e": "Yo'naltiruvchi kosinuslar birlik vektor koordinatalari bo'lgani uchun ularning kvadratlari yig'indisi 1 ga teng."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "M(1; −2; 3) nuqtadan o'tuvchi va n = (2; 1; −1) vektorga perpendikulyar tekislik tenglamasi qaysi?",
+   "a": [
+    "2x + y − z + 3 = 0",
+    "2x + y − z − 3 = 0",
+    "2x + y − z = 0",
+    "x − 2y + 3z − 6 = 0"
+   ],
+   "e": "2(x − 1) + (y + 2) − (z − 3) = 0, soddalashtirsak 2x + y − z + 3 = 0."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "s yo'naltiruvchi vektorli to'g'ri chiziq va n normal vektorli tekislik orasidagi φ burchak qanday topiladi?",
+   "a": [
+    "sin φ = |n·s|/(|n|·|s|)",
+    "cos φ = |n·s|/(|n|·|s|)",
+    "tg φ = |n·s|/(|n|·|s|)",
+    "sin φ = |n × s|/(|n|·|s|)"
+   ],
+   "e": "Normal va yo'naltiruvchi vektorlar orasidagi burchak 90° − φ ga teng, shuning uchun kosinus o'rniga sinus olinadi."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "4x² − 9y² = 36 tenglama qaysi egri chiziqni ifodalaydi?",
+   "a": [
+    "Giperbolani",
+    "Ellipsni",
+    "Parabolani",
+    "Aylanani"
+   ],
+   "e": "36 ga bo'lsak x²/9 − y²/4 = 1 kanonik giperbola tenglamasi hosil bo'ladi."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "4x² + 9y² = 36 ellipsning fokuslari qaysi nuqtalarda joylashgan?",
+   "a": [
+    "(±√5; 0)",
+    "(±√13; 0)",
+    "(0; ±√5)",
+    "(±5; 0)"
+   ],
+   "e": "x²/9 + y²/4 = 1, a = 3, b = 2, c = √(a² − b²) = √5, katta o'q Ox bo'ylab yotadi."
+  },
+  {
+   "b": "Vektorlar va analitik geometriya",
+   "q": "A(0; 0), B(4; 0), C(1; 3) uchlarga ega uchburchakning yuzi nechaga teng?",
+   "a": [
+    "6",
+    "12",
+    "3",
+    "7,5"
+   ],
+   "e": "S = ½·|x_B·y_C − x_C·y_B| = ½·|4·3 − 1·0| = 6."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "f(x) = √(4 − x²) + ln x funksiyaning aniqlanish sohasi qaysi?",
+   "a": [
+    "(0; 2]",
+    "[−2; 2]",
+    "(0; 2)",
+    "[0; 2]"
+   ],
+   "e": "4 − x² ≥ 0 dan −2 ≤ x ≤ 2, x > 0 shart bilan kesishmasi (0; 2]."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "Quyidagi funksiyalardan qaysi biri juft?",
+   "a": [
+    "f(x) = x·sin x",
+    "f(x) = x² + x",
+    "f(x) = x·cos x",
+    "f(x) = eˣ"
+   ],
+   "e": "f(−x) = (−x)·sin(−x) = x·sin x = f(x); x·cos x esa toq funksiya."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "y = sin 3x + cos 2x funksiyaning eng kichik musbat davri nechaga teng?",
+   "a": [
+    "2π",
+    "π",
+    "2π/3",
+    "6π"
+   ],
+   "e": "Qo'shiluvchilar davrlari 2π/3 va π, ularning eng kichik umumiy karralisi 2π."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "y = (x + 1)/(x − 2) funksiyaga teskari funksiya qaysi?",
+   "a": [
+    "y = (2x + 1)/(x − 1)",
+    "y = (x − 2)/(x + 1)",
+    "y = (2x − 1)/(x + 1)",
+    "y = (x + 2)/(x − 1)"
+   ],
+   "e": "y(x − 2) = x + 1 dan x(y − 1) = 2y + 1, x = (2y + 1)/(y − 1), so'ng o'zgaruvchilar almashtiriladi."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→2) (x² − 5x + 6)/(x² − 4) nechaga teng?",
+   "a": [
+    "−1/4",
+    "1/4",
     "0",
+    "−1"
+   ],
+   "e": "(x − 2)(x − 3)/((x − 2)(x + 2)) qisqartirilgach x = 2 da (−1)/4 = −1/4."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→∞) (1 + 2/x)ˣ nechaga teng?",
+   "a": [
+    "e²",
     "e",
-    "∞"
+    "1",
+    "2e"
    ],
-   "e": "ln(1 + x) ~ x."
+   "e": "Ikkinchi ajoyib limitga ko'ra (1 + k/x)ˣ → eᵏ, bu yerda k = 2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "lim (x→0) tg x / x qancha?",
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→0) (1 − cos x)/x² nechaga teng?",
    "a": [
+    "1/2",
     "1",
     "0",
-    "∞",
-    "π"
+    "2"
    ],
-   "e": "tg x ~ x."
+   "e": "1 − cos x = 2sin²(x/2) ~ x²/2, shuning uchun limit 1/2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "lim (x→3) (x² − 9)/(x² − 3x) qancha?",
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→0) (e^(2x) − 1)/sin x nechaga teng?",
    "a": [
     "2",
-    "0",
-    "3",
-    "6"
+    "1",
+    "1/2",
+    "0"
    ],
-   "e": "(x + 3)/x = 6/3."
+   "e": "x → 0 da e^(2x) − 1 ~ 2x va sin x ~ x, nisbat 2 ga intiladi."
   },
   {
-   "b": "Matematik analiz",
-   "q": "lim (x→1) (x³ − 1)/(x − 1) qancha?",
+   "b": "Funksiya va limitlar",
+   "q": "x → ∞ da quyidagi limitlardan qaysi biri nolga teng?",
    "a": [
-    "3",
+    "lim (x² + 1)/(x³ − 2)",
+    "lim (x³ + 1)/(x³ − 2)",
+    "lim (x³ − 1)/(x² + 2)",
+    "lim (5x² + x)/(x² + 3)"
+   ],
+   "e": "Surat darajasi maxraj darajasidan kichik bo'lsa, kasr x → ∞ da nolga intiladi."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→4) (√x − 2)/(x − 4) nechaga teng?",
+   "a": [
+    "1/4",
+    "1/2",
+    "4",
+    "0"
+   ],
+   "e": "x − 4 = (√x − 2)(√x + 2), qisqartirgach 1/(√x + 2) → 1/4."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→0) (1 + 3x)^(1/x) nechaga teng?",
+   "a": [
+    "e³",
+    "e",
+    "3e",
+    "e^(1/3)"
+   ],
+   "e": "(1 + 3x)^(1/x) = [(1 + 3x)^(1/(3x))]³ → e³."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "x → 0 da cheksiz kichiklarning ekvivalentligiga oid qaysi munosabat NOTO'G'RI?",
+   "a": [
+    "1 − cos x ~ x",
+    "sin x ~ x",
+    "ln(1 + x) ~ x",
+    "eˣ − 1 ~ x"
+   ],
+   "e": "1 − cos x ikkinchi tartibli cheksiz kichik bo'lib, x²/2 ga ekvivalent."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "f(x) = sin x / x funksiya x = 0 nuqtada qanday uzilishga ega?",
+   "a": [
+    "Bartaraf qilinadigan uzilishga",
+    "Birinchi tur sakrash uzilishiga",
+    "Ikkinchi tur cheksiz uzilishga",
+    "Uzilishga ega emas, funksiya bu nuqtada uzluksiz"
+   ],
+   "e": "Funksiya x = 0 da aniqlanmagan, lekin chekli limit (1) mavjud, demak uzilish bartaraf qilinadi."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "f(x) = x + 1 (x < 0 da) va f(x) = x² (x ≥ 0 da) funksiyaning x = 0 nuqtadagi xarakteri qanday?",
+   "a": [
+    "Birinchi tur uzilish, sakrash kattaligi 1 ga teng",
+    "Bartaraf qilinadigan uzilish",
+    "Ikkinchi tur uzilish",
+    "Funksiya bu nuqtada uzluksiz"
+   ],
+   "e": "Chap limit 1, o'ng limit 0 – ular chekli, lekin har xil, demak birinchi tur (sakrash) uzilish."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "a ning qanday qiymatida f(x) = ax + 1 (x ≤ 2 da) va f(x) = x² (x > 2 da) funksiya x = 2 da uzluksiz bo'ladi?",
+   "a": [
+    "3/2",
+    "2",
+    "4",
+    "5/2"
+   ],
+   "e": "Bir tomonli limitlar teng bo'lishi kerak: 2a + 1 = 4, bundan a = 3/2."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "y = (x² − 1)/(x² − x) funksiya grafigining vertikal asimptotasi qaysi?",
+   "a": [
+    "x = 0",
+    "x = 1",
+    "x = 0 va x = 1",
+    "x = −1"
+   ],
+   "e": "Kasr (x + 1)/x ga qisqaradi; x = 1 da bartaraf qilinadigan uzilish, x = 0 da esa cheksiz limit bor."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "y = (3x − 1)/(x + 2) funksiya grafigining gorizontal asimptotasi qaysi?",
+   "a": [
+    "y = 3",
+    "y = −1/2",
+    "x = −2",
+    "y = 0"
+   ],
+   "e": "x → ±∞ da kasr bosh koeffitsiyentlar nisbatiga, ya'ni 3 ga intiladi."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "y = (x² + 1)/(x − 1) funksiya grafigining og'ma asimptotasi qaysi?",
+   "a": [
+    "y = x + 1",
+    "y = x",
+    "y = x − 1",
+    "x = 1"
+   ],
+   "e": "Bo'lishda (x² + 1)/(x − 1) = x + 1 + 2/(x − 1), oxirgi had x → ∞ da nolga intiladi."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "lim (n→∞) (2n + 1)/(3n − 1) nechaga teng?",
+   "a": [
+    "2/3",
     "1",
+    "−1",
+    "0"
+   ],
+   "e": "Surat va maxrajni n ga bo'lsak (2 + 1/n)/(3 − 1/n) → 2/3."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "x³ + x − 1 = 0 tenglama [0; 1] kesmada ildizga ega ekanini qaysi teorema kafolatlaydi?",
+   "a": [
+    "Bolsano–Koshining oraliq qiymat haqidagi teoremasi",
+    "Roll teoremasi",
+    "Lopital qoidasi",
+    "Veyershtrassning chegaralanganlik teoremasi"
+   ],
+   "e": "Funksiya kesmada uzluksiz va f(0) = −1 < 0, f(1) = 1 > 0, shuning uchun ichida kamida bitta nol bor."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→+∞) (√(x² + 4x) − x) nechaga teng?",
+   "a": [
+    "2",
+    "4",
     "0",
     "∞"
    ],
-   "e": "x² + x + 1 → 3."
+   "e": "Qo'shmaga ko'paytirsak 4x/(√(x² + 4x) + x) → 4/2 = 2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "f(x) = 1/x funksiyaning x = 0 nuqtadagi uzilishi qanday turda?",
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→0) arctg 3x / (5x) nechaga teng?",
    "a": [
-    "II tur uzilish",
-    "I tur bartaraf etiladigan",
-    "Sakrash (I tur)",
-    "Uzluksiz"
+    "3/5",
+    "5/3",
+    "3",
+    "1"
    ],
-   "e": "Bir tomonlama limitlar cheksiz."
+   "e": "x → 0 da arctg 3x ~ 3x, shuning uchun limit 3x/(5x) = 3/5."
   },
   {
-   "b": "Matematik analiz",
-   "q": "f(x) = |x|/x funksiyaning x = 0 dagi uzilishi qanday?",
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→∞) ((x + 3)/(x − 1))ˣ nechaga teng?",
    "a": [
-    "Sakrash (I tur)",
-    "Bartaraf etiladigan",
-    "II tur",
-    "Uzilish yo'q"
+    "e⁴",
+    "e³",
+    "e²",
+    "1"
    ],
-   "e": "Chapda −1, o'ngda +1."
+   "e": "(x + 3)/(x − 1) = 1 + 4/(x − 1), shuning uchun ifoda ikkinchi ajoyib limit bo'yicha e⁴ ga intiladi."
   },
   {
-   "b": "Matematik analiz",
-   "q": "x → 0 da qaysi juftlik ekvivalent cheksiz kichiklar?",
-   "a": [
-    "sin x va x",
-    "x va x²",
-    "cos x va x",
-    "eˣ va x"
-   ],
-   "e": "sin x ~ x."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Sonlar ketma-ketligi aₙ = 1/n ning limiti qancha?",
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→+∞) x²/eˣ nechaga teng?",
    "a": [
     "0",
     "1",
     "∞",
-    "Mavjud emas"
+    "2"
    ],
-   "e": "Cheksiz kichik ketma-ketlik."
+   "e": "Lopital qoidasini ikki marta qo'llasak 2/eˣ → 0, ko'rsatkichli funksiya darajali funksiyadan tez o'sadi."
   },
   {
-   "b": "Matematik analiz",
-   "q": "Kesmada uzluksiz funksiya haqidagi Veyershtrass teoremasi nimani ta'kidlaydi?",
+   "b": "Funksiya va limitlar",
+   "q": "x → +∞ da quyidagi funksiyalardan qaysi biri eng tez o'sadi?",
    "a": [
-    "Funksiya kesmada eng katta va eng kichik qiymatga erishadi",
-    "Funksiya kesmada har doim o'suvchi",
-    "Funksiya kesmada nolga teng",
-    "Funksiyaning hosilasi mavjud"
+    "2ˣ",
+    "x¹⁰⁰",
+    "x·ln x",
+    "(ln x)¹⁰⁰"
    ],
-   "e": "Chegaralanganlik ham."
+   "e": "Ko'rsatkichli funksiya istalgan darajali funksiyadan, darajali funksiya esa logarifmning istalgan darajasidan tez o'sadi."
   },
   {
-   "b": "Matematik analiz",
-   "q": "lim (x→+∞) arctg x qancha?",
+   "b": "Funksiya va limitlar",
+   "q": "f(x) = x² va g(x) = 2x + 1 bo'lsa, f(g(x)) murakkab funksiya qaysi?",
    "a": [
-    "π/2",
+    "4x² + 4x + 1",
+    "2x² + 1",
+    "4x² + 1",
+    "2x³ + x²"
+   ],
+   "e": "f(g(x)) = (2x + 1)² = 4x² + 4x + 1; 2x² + 1 esa g(f(x)) ga teng."
+  },
+  {
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→1) (x² − 1)/ln x nechaga teng?",
+   "a": [
+    "2",
+    "1",
     "0",
-    "π",
     "∞"
    ],
-   "e": "Gorizontal asimptota y = π/2."
+   "e": "0/0 noaniqlikda Lopital qoidasi: 2x/(1/x) = 2x² → 2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "y = (2x + 1)/(x − 3) funksiyaning vertikal asimptotasi qaysi?",
+   "b": "Funksiya va limitlar",
+   "q": "Quyidagilardan qaysi biri noaniqlik HISOBLANMAYDI?",
    "a": [
-    "x = 3",
-    "x = −1/2",
-    "y = 2",
-    "x = 2"
+    "∞ + ∞",
+    "∞ − ∞",
+    "1^∞",
+    "0·∞"
    ],
-   "e": "Maxraj nolga aylanadi."
+   "e": "Ikki musbat cheksiz katta miqdor yig'indisi aniq natija (+∞) beradi, qolganlari esa noaniqliklardir."
   },
   {
-   "b": "Matematik analiz",
-   "q": "y = x + 1/x funksiyaning og'ma asimptotasi qaysi?",
+   "b": "Funksiya va limitlar",
+   "q": "lim (x→0) (√(1 + x) − 1)/x nechaga teng?",
    "a": [
-    "y = x",
-    "y = 1",
-    "x = 0",
-    "y = 2x"
+    "1/2",
+    "1",
+    "2",
+    "0"
    ],
-   "e": "k = 1, b = 0."
+   "e": "Qo'shmaga ko'paytirsak 1/(√(1 + x) + 1) → 1/2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "Funksiya hosilasining ta'rifi qaysi?",
+   "b": "Funksiya va limitlar",
+   "q": "Monoton va chegaralangan sonlar ketma-ketligi haqida qaysi tasdiq to'g'ri?",
    "a": [
-    "f′(x) = lim (Δx→0) Δy/Δx",
-    "f′(x) = lim (Δx→∞) Δy·Δx",
-    "f′(x) = Δy + Δx",
-    "f′(x) = f(x)/x"
+    "U albatta chekli limitga ega bo'ladi",
+    "U albatta nolga intiladi",
+    "U uzoqlashuvchi bo'lishi ham mumkin",
+    "U o'zgarmas ketma-ketlik bo'ladi"
    ],
-   "e": "Orttirmalar nisbatining limiti."
+   "e": "Veyershtrass teoremasiga ko'ra monoton chegaralangan ketma-ketlik yaqinlashuvchi."
   },
   {
-   "b": "Matematik analiz",
-   "q": "Hosilaning mexanik ma'nosi nima?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x²·ln x funksiyaning hosilasi qaysi?",
    "a": [
-    "Oniy tezlik",
-    "Bosib o'tilgan yo'l",
-    "Massa",
-    "Kuch impulsi"
+    "2x·ln x + x",
+    "2x·ln x",
+    "2x + 1/x",
+    "2"
    ],
-   "e": "v = s′(t)."
+   "e": "(uv)′ = u′v + uv′ = 2x·ln x + x²·(1/x) = 2x·ln x + x."
   },
   {
-   "b": "Matematik analiz",
-   "q": "(x⁵)′ qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = sin²(3x) funksiyaning hosilasi qaysi?",
    "a": [
-    "5x⁴",
-    "x⁶/6",
-    "5x⁵",
-    "4x⁵"
+    "3·sin 6x",
+    "2·sin 3x",
+    "6·sin 3x",
+    "sin 6x"
    ],
-   "e": "n·xⁿ⁻¹."
+   "e": "y′ = 2 sin 3x · cos 3x · 3 = 3·sin 6x (ikki karrali burchak formulasi bo'yicha)."
   },
   {
-   "b": "Matematik analiz",
-   "q": "(1/x)′ qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = ln(x² + 1) funksiyaning hosilasi qaysi?",
+   "a": [
+    "2x/(x² + 1)",
+    "1/(x² + 1)",
+    "2x·ln(x² + 1)",
+    "1/(2x)"
+   ],
+   "e": "Murakkab funksiya hosilasi: (ln u)′ = u′/u = 2x/(x² + 1)."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = √(2x + 5) funksiyaning hosilasi qaysi?",
+   "a": [
+    "1/√(2x + 5)",
+    "1/(2√(2x + 5))",
+    "2/√(2x + 5)",
+    "√(2x + 5)/2"
+   ],
+   "e": "y′ = (2x + 5)′/(2√(2x + 5)) = 2/(2√(2x + 5)) = 1/√(2x + 5)."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x³ − 2x funksiya grafigiga x₀ = 2 nuqtada o'tkazilgan urinma tenglamasi qaysi?",
+   "a": [
+    "y = 10x − 16",
+    "y = 10x + 4",
+    "y = 12x − 20",
+    "y = 10x − 24"
+   ],
+   "e": "y(2) = 4, y′(2) = 3·4 − 2 = 10, urinma: y − 4 = 10(x − 2), ya'ni y = 10x − 16."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x² parabolaga x₀ = 1 nuqtada o'tkazilgan normalning burchak koeffitsiyenti nechaga teng?",
+   "a": [
+    "−1/2",
+    "2",
+    "−2",
+    "1/2"
+   ],
+   "e": "Urinma koeffitsiyenti y′(1) = 2, normal unga perpendikulyar: k = −1/2."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "Nuqta s(t) = t³ − 6t² + 9t qonun bo'yicha harakatlanmoqda. U qaysi vaqt momentlarida to'xtaydi (v = 0)?",
+   "a": [
+    "t = 1 va t = 3",
+    "t = 0 va t = 3",
+    "t = 2",
+    "t = 1 va t = 2"
+   ],
+   "e": "v = s′ = 3t² − 12t + 9 = 3(t − 1)(t − 3) = 0, bundan t = 1 va t = 3."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "s(t) = t³ − 6t² + 9t harakat qonunida tezlanish qaysi momentda nolga teng bo'ladi?",
+   "a": [
+    "t = 2",
+    "t = 1",
+    "t = 3",
+    "t = 0"
+   ],
+   "e": "a = s″ = 6t − 12 = 0 dan t = 2."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = ln x funksiyaning ikkinchi tartibli hosilasi qaysi?",
    "a": [
     "−1/x²",
     "1/x²",
-    "ln x",
+    "1/x",
     "−1/x"
    ],
-   "e": "(x⁻¹)′."
+   "e": "y′ = 1/x = x⁻¹, y″ = −x⁻² = −1/x²."
   },
   {
-   "b": "Matematik analiz",
-   "q": "(cos x)′ qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = e^(2x) funksiyaning n-tartibli hosilasi qaysi?",
    "a": [
-    "−sin x",
-    "sin x",
-    "cos x",
-    "−cos x"
+    "2ⁿ·e^(2x)",
+    "e^(2x)",
+    "2n·e^(2x)",
+    "2ⁿ·eˣ"
    ],
-   "e": "Asosiy formula."
+   "e": "Har bir differensiallashda 2 ko'paytuvchi paydo bo'ladi, n marta hosila olinganda 2ⁿ·e^(2x)."
   },
   {
-   "b": "Matematik analiz",
-   "q": "(eˣ)′ qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x³ funksiyaning x = 2 nuqtada dx = 0,1 bo'lgandagi differensiali dy nechaga teng?",
    "a": [
-    "eˣ",
-    "x·eˣ⁻¹",
-    "eˣ/x",
-    "ln x"
-   ],
-   "e": "Eksponenta hosilasi o'ziga teng."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "(ln x)′ qanday?",
-   "a": [
-    "1/x",
-    "ln x/x",
-    "eˣ",
-    "x·ln x"
-   ],
-   "e": "x > 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "(arctg x)′ qanday?",
-   "a": [
-    "1/(1 + x²)",
-    "1/√(1 − x²)",
-    "−1/(1 + x²)",
-    "1 + x²"
-   ],
-   "e": "Asosiy formula."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Bo'linma hosilasi (u/v)′ qanday?",
-   "a": [
-    "(u′v − uv′)/v²",
-    "(u′v + uv′)/v²",
-    "u′/v′",
-    "(uv′ − u′v)/v"
-   ],
-   "e": "v ≠ 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = (3x + 2)⁴ funksiya hosilasi qanday?",
-   "a": [
-    "12(3x + 2)³",
-    "4(3x + 2)³",
-    "3(3x + 2)⁴",
-    "(3x + 2)³"
-   ],
-   "e": "4(3x + 2)³·3."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = e^(3x) funksiya hosilasi qanday?",
-   "a": [
-    "3e^(3x)",
-    "e^(3x)",
-    "3x·e^(3x−1)",
-    "e^(3x)/3"
-   ],
-   "e": "(e^u)′ = e^u·u′."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x·eˣ funksiya hosilasi qanday?",
-   "a": [
-    "eˣ(x + 1)",
-    "eˣ",
-    "x·eˣ",
-    "eˣ(x − 1)"
-   ],
-   "e": "u′v + uv′."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x³ − 3x² + 5 funksiyaning x = 1 dagi hosilasi qancha?",
-   "a": [
-    "−3",
-    "3",
-    "0",
-    "6"
-   ],
-   "e": "3x² − 6x → 3 − 6."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x² funksiyaga (1; 1) nuqtada o'tkazilgan urinma tenglamasi qaysi?",
-   "a": [
-    "y = 2x − 1",
-    "y = 2x + 1",
-    "y = x",
-    "y = x + 1"
-   ],
-   "e": "y − 1 = 2(x − 1)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "(sin x)″ qanday?",
-   "a": [
-    "−sin x",
-    "cos x",
-    "sin x",
-    "−cos x"
-   ],
-   "e": "(cos x)′."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Nuqta s = t³ − 2t qonun bo'yicha harakatlanmoqda. t = 2 s da tezlanish qancha?",
-   "a": [
+    "1,2",
+    "0,12",
     "12",
-    "10",
-    "6",
-    "4"
+    "0,8"
    ],
-   "e": "s″ = 6t."
+   "e": "dy = y′dx = 3x²·dx = 3·4·0,1 = 1,2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "Differensial yordamida taqribiy hisoblash formulasi qaysi?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "Differensial yordamida √4,04 ning taqribiy qiymatini toping.",
    "a": [
-    "f(x₀ + Δx) ≈ f(x₀) + f′(x₀)·Δx",
-    "f(x₀ + Δx) ≈ f′(x₀)·Δx",
-    "f(x₀ + Δx) ≈ f(x₀)·Δx",
-    "f(x₀ + Δx) ≈ f(x₀)/Δx"
+    "2,01",
+    "2,02",
+    "2,04",
+    "2,001"
    ],
-   "e": "Chiziqli yaqinlashish."
+   "e": "√(x + Δx) ≈ √x + Δx/(2√x) = 2 + 0,04/4 = 2,01."
   },
   {
-   "b": "Matematik analiz",
-   "q": "Oshkormas funksiya x² + y² = 25 uchun y′ qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "Roll teoremasini qo'llash uchun f(x) funksiya [a; b] da qanday shartlarni qanoatlantirishi kerak?",
    "a": [
-    "−x/y",
-    "x/y",
-    "−y/x",
-    "2x + 2y"
+    "Kesmada uzluksiz, intervalda differensiallanuvchi va f(a) = f(b) bo'lishi",
+    "Kesmada uzluksiz va f(a)·f(b) < 0 bo'lishi",
+    "Intervalda differensiallanuvchi va hamma joyda f′(x) > 0 bo'lishi",
+    "Kesmada monoton va f(a) = −f(b) bo'lishi"
    ],
-   "e": "2x + 2y·y′ = 0."
+   "e": "Uch shart bajarilsa, intervalda f′(c) = 0 bo'ladigan kamida bitta c nuqta mavjud."
   },
   {
-   "b": "Matematik analiz",
-   "q": "Lopital qoidasi qanday noaniqliklarni ochishda qo'llaniladi?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "f(x) = x² funksiya uchun [1; 3] kesmada Lagranj teoremasidagi c nuqta qaysi?",
    "a": [
-    "0/0 va ∞/∞",
-    "Faqat 1 + 1",
-    "Faqat 0 + 0",
-    "Faqat aniq qiymatlar"
+    "c = 2",
+    "c = 4",
+    "c = 1,5",
+    "c = √5"
    ],
-   "e": "Hosilalar nisbati limiti."
+   "e": "(f(3) − f(1))/(3 − 1) = 8/2 = 4 = f′(c) = 2c, bundan c = 2."
   },
   {
-   "b": "Matematik analiz",
-   "q": "lim (x→∞) ln x / x qancha?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x³ − 3x² funksiya qaysi oraliqda kamayadi?",
    "a": [
-    "0",
-    "1",
-    "∞",
-    "e"
+    "(0; 2)",
+    "(−∞; 0)",
+    "(2; +∞)",
+    "(−∞; 0) ∪ (2; +∞)"
    ],
-   "e": "Lopital: (1/x)/1."
+   "e": "y′ = 3x(x − 2) < 0 tengsizlik 0 < x < 2 da bajariladi."
   },
   {
-   "b": "Matematik analiz",
-   "q": "Lagranj teoremasi (o'rta qiymat haqida) nimani ta'kidlaydi?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = −x² + 4x + 1 funksiyaning eng katta qiymati nechaga teng?",
    "a": [
-    "f(b) − f(a) = f′(c)(b − a) bo'ladigan c mavjud",
-    "f(a) = f(b) har doim, funksiya qanday bo'lishidan qat'i nazar",
-    "Har qanday nuqtada f′(x) = 0 bo'ladi",
-    "f(b) = f′(b)·b tenglik o'rinli bo'ladi"
-   ],
-   "e": "[a; b] da uzluksiz, (a; b) da differensiallanuvchi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Funksiya oraliqda o'suvchi bo'lishining yetarli sharti qaysi?",
-   "a": [
-    "f′(x) > 0",
-    "f′(x) < 0",
-    "f″(x) = 0",
-    "f(x) > 0"
-   ],
-   "e": "Kamayuvchi — f′(x) < 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "f′(x₀) = 0 va f″(x₀) > 0 bo'lsa, x₀ nuqtada nima bor?",
-   "a": [
-    "Minimum",
-    "Maksimum",
-    "Egilish nuqtasi",
-    "Uzilish"
-   ],
-   "e": "Ikkinchi hosila bo'yicha yetarli shart."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x² − 4x + 3 funksiyaning minimum nuqtasi qaysi?",
-   "a": [
-    "x = 2",
-    "x = −2",
-    "x = 4",
-    "x = 3"
-   ],
-   "e": "y′ = 2x − 4 = 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x³ − 3x funksiyaning kritik nuqtalari qaysilar?",
-   "a": [
-    "x = ±1",
-    "x = 0",
-    "x = ±3",
-    "x = ±√3"
-   ],
-   "e": "3x² − 3 = 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Egilish (bukilish) nuqtasining zaruriy sharti qaysi?",
-   "a": [
-    "f″(x₀) = 0 yoki mavjud emas",
-    "f′(x₀) = 0",
-    "f(x₀) = 0",
-    "f‴(x₀) = 0"
-   ],
-   "e": "Ikkinchi hosila ishorasini o'zgartirishi kerak."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Oraliqda f″(x) > 0 bo'lsa, grafik qanday?",
-   "a": [
-    "Botiq (pastga qavariq)",
-    "Qavariq (yuqoriga)",
-    "To'g'ri chiziq",
-    "O'suvchi har doim"
-   ],
-   "e": "\"Kosa\" shaklida."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "[0; 3] kesmada y = x² − 2x funksiyaning eng katta qiymati qancha?",
-   "a": [
-    "3",
-    "0",
-    "−1",
-    "9"
-   ],
-   "e": "y(0) = 0, y(1) = −1, y(3) = 3."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Yig'indisi 10 ga teng ikki musbat sonning ko'paytmasi eng katta bo'lishi uchun ular qanday bo'lishi kerak?",
-   "a": [
-    "5 va 5",
-    "1 va 9",
-    "2 va 8",
-    "3 va 7"
-   ],
-   "e": "x(10 − x) → max."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Funksiyani to'liq tekshirishda birinchi bosqich nima?",
-   "a": [
-    "Aniqlanish sohasini topish",
-    "Darhol grafik chizish",
-    "Ikkinchi hosilani hisoblash",
-    "Integralni hisoblash"
-   ],
-   "e": "Keyin juft-toqlik, asimptotalar, ekstremumlar."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Makloren formulasi Teylor formulasining qaysi holati?",
-   "a": [
-    "x₀ = 0 bo'lgan holi",
-    "x₀ = 1 bo'lgan holi",
-    "x₀ = ∞ bo'lgan holi",
-    "Faqat chiziqli holi"
-   ],
-   "e": "Nol atrofida yoyilma."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "sin x ning Makloren qatoridagi dastlabki hadlar qaysi?",
-   "a": [
-    "x − x³/3! + x⁵/5! − ...",
-    "1 + x + x²/2! + ...",
-    "1 − x²/2! + x⁴/4! − ...",
-    "x + x²/2 + x³/3 + ..."
-   ],
-   "e": "Faqat toq darajalar."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Nyuton (urinmalar) usuli nima uchun qo'llaniladi?",
-   "a": [
-    "Tenglama ildizini taqribiy topish uchun",
-    "Integralni aniq hisoblash uchun",
-    "Grafikni bo'yash uchun",
-    "Matritsa determinantini topish uchun"
-   ],
-   "e": "xₙ₊₁ = xₙ − f(xₙ)/f′(xₙ)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Chegaraviy xarajat (marginal cost) matematik jihatdan nima?",
-   "a": [
-    "Xarajat funksiyasining hosilasi",
-    "Xarajat funksiyasining integrali",
-    "Xarajatning o'rtacha qiymati",
-    "Xarajatning maksimal qiymati"
-   ],
-   "e": "C′(q)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = eˣ funksiya grafigi butun son o'qida qanday?",
-   "a": [
-    "O'suvchi va botiq",
-    "Kamayuvchi va qavariq",
-    "O'suvchi va qavariq",
-    "Kamayuvchi va botiq"
-   ],
-   "e": "y′ > 0, y″ > 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Boshlang'ich funksiya deb nimaga aytiladi?",
-   "a": [
-    "Hosilasi berilgan funksiyaga teng funksiyaga",
-    "Berilgan funksiyaning birinchi tartibli hosilasiga",
-    "Berilgan funksiyaga teskari bo'lgan funksiyaga",
-    "Berilgan funksiyaning kvadratiga"
-   ],
-   "e": "F′(x) = f(x)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫xⁿdx (n ≠ −1) qanday?",
-   "a": [
-    "xⁿ⁺¹/(n + 1) + C",
-    "n·xⁿ⁻¹ + C",
-    "xⁿ⁺¹ + C",
-    "xⁿ/n + C"
-   ],
-   "e": "Asosiy jadval formulasi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫dx/x qanday?",
-   "a": [
-    "ln|x| + C",
-    "1/x² + C",
-    "−1/x² + C",
-    "x + C"
-   ],
-   "e": "n = −1 holi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫cos x dx qanday?",
-   "a": [
-    "sin x + C",
-    "−sin x + C",
-    "cos x + C",
-    "−cos x + C"
-   ],
-   "e": "(sin x)′ = cos x."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫dx/cos²x qanday?",
-   "a": [
-    "tg x + C",
-    "ctg x + C",
-    "−tg x + C",
-    "sin x + C"
-   ],
-   "e": "Jadval integrali."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫dx/√(1 − x²) qanday?",
-   "a": [
-    "arcsin x + C",
-    "arctg x + C",
-    "√(1 − x²) + C",
-    "ln|x| + C"
-   ],
-   "e": "Jadval integrali."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫(3x² + 2x)dx qanday?",
-   "a": [
-    "x³ + x² + C",
-    "6x + 2 + C",
-    "3x³ + 2x² + C",
-    "x³ + 2x + C"
-   ],
-   "e": "Hadma-had integrallash."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫e^(2x)dx qanday?",
-   "a": [
-    "e^(2x)/2 + C",
-    "2e^(2x) + C",
-    "e^(2x) + C",
-    "e^(2x+1)/(2x + 1) + C"
-   ],
-   "e": "∫e^(kx)dx = e^(kx)/k."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫dx/(2x + 1) qanday?",
-   "a": [
-    "ln|2x + 1|/2 + C",
-    "ln|2x + 1| + C",
-    "2ln|2x + 1| + C",
-    "1/(2x + 1)² + C"
-   ],
-   "e": "(1/k)·ln|kx + b|."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫2x·cos(x²)dx qanday?",
-   "a": [
-    "sin(x²) + C",
-    "cos(x²) + C",
-    "2sin(x²) + C",
-    "x²·sin x + C"
-   ],
-   "e": "dt = 2x dx."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫tg x dx qanday?",
-   "a": [
-    "−ln|cos x| + C",
-    "ln|sin x| + C",
-    "1/cos²x + C",
-    "ln|cos x| + C"
-   ],
-   "e": "sin x/cos x = −(cos x)′/cos x."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫x·eˣdx qanday?",
-   "a": [
-    "eˣ(x − 1) + C",
-    "eˣ(x + 1) + C",
-    "x²eˣ/2 + C",
-    "x·eˣ + C"
-   ],
-   "e": "u = x, dv = eˣdx."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫x·cos x dx qanday?",
-   "a": [
-    "x·sin x + cos x + C",
-    "x·sin x − cos x + C",
-    "−x·sin x + C",
-    "x²·sin x/2 + C"
-   ],
-   "e": "u = x, dv = cos x dx."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫dx/(x² − 1) qanday?",
-   "a": [
-    "(1/2)·ln|(x − 1)/(x + 1)| + C",
-    "arctg x + C",
-    "ln|x² − 1| + C",
-    "(1/2)·ln|(x + 1)/(x − 1)| + C"
-   ],
-   "e": "1/(x² − 1) = (1/2)[1/(x − 1) − 1/(x + 1)]."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫sin²x dx ni hisoblashda qaysi formuladan foydalaniladi?",
-   "a": [
-    "sin²x = (1 − cos 2x)/2",
-    "sin²x = 1 + cos²x",
-    "sin²x = 2sin x",
-    "sin²x = sin 2x"
-   ],
-   "e": "Darajani pasaytirish."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Nyuton–Leybnits formulasi qaysi?",
-   "a": [
-    "∫ₐᵇ f(x)dx = F(b) − F(a)",
-    "∫ₐᵇ f(x)dx = F(a) − F(b)",
-    "∫ₐᵇ f(x)dx = f(b) − f(a)",
-    "∫ₐᵇ f(x)dx = F(a)·F(b)"
-   ],
-   "e": "F — boshlang'ich funksiya."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₀¹ x² dx qancha?",
-   "a": [
-    "1/3",
-    "1/2",
-    "1",
-    "2"
-   ],
-   "e": "x³/3 |₀¹."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₀^π sin x dx qancha?",
-   "a": [
+    "5",
     "2",
-    "0",
     "1",
-    "π"
-   ],
-   "e": "−cos x |₀^π = 1 + 1."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₀¹ eˣ dx qancha?",
-   "a": [
-    "e − 1",
-    "e",
-    "1",
-    "e + 1"
-   ],
-   "e": "eˣ |₀¹."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₋₂² x² dx qancha?",
-   "a": [
-    "16/3",
-    "8/3",
-    "0",
     "4"
    ],
-   "e": "Juft funksiya: 2·∫₀² x²dx = 2·8/3."
+   "e": "y′ = −2x + 4 = 0 dan x = 2, y(2) = −4 + 8 + 1 = 5."
   },
   {
-   "b": "Matematik analiz",
-   "q": "∫ₐᵇ f(x)dx va ∫ᵦₐ f(x)dx qanday bog'langan?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x³ − 12x funksiyaning maksimum qiymati nechaga teng?",
    "a": [
-    "Ishoralari qarama-qarshi",
-    "Teng",
-    "Biri ikkinchisidan ikki baravar katta",
-    "Bog'lanmagan"
-   ],
-   "e": "Chegaralarni almashtirish ishorani o'zgartiradi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = 4 − x² parabola va Ox o'qi bilan chegaralangan yuza qancha?",
-   "a": [
-    "32/3",
-    "16/3",
-    "8",
-    "16"
-   ],
-   "e": "∫₋₂² (4 − x²)dx."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x, x ∈ [0; 1] ni Ox atrofida aylantirganda hosil bo'lgan konus hajmi qancha?",
-   "a": [
-    "π/3",
-    "π/2",
-    "π",
-    "1/3"
-   ],
-   "e": "π∫₀¹ x²dx."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "O'zgaruvchan kuch bajargan ish qanday hisoblanadi?",
-   "a": [
-    "A = ∫ₐᵇ F(x)dx",
-    "A = F(b) − F(a)",
-    "A = F·(b − a)²",
-    "A = ∫ₐᵇ F′(x)dx faqat"
-   ],
-   "e": "Masalan, prujinani cho'zish ishi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Trapetsiyalar usulida integral nima bilan almashtiriladi?",
-   "a": [
-    "Trapetsiyalar yuzalari yig'indisi bilan",
-    "Doiralar yuzalari yig'indisi bilan",
-    "Funksiyaning eng katta qiymati bilan",
-    "Hosilalar yig'indisi bilan"
-   ],
-   "e": "Egri chiziq siniq chiziq bilan almashtiriladi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Xosmas integral ∫₁^∞ dx/x haqida nima deyish mumkin?",
-   "a": [
-    "Uzoqlashadi",
-    "1 ga teng",
-    "0 ga teng",
-    "e ga teng"
-   ],
-   "e": "ln x → ∞."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "O'rta qiymat haqidagi teoremaga ko'ra [a; b] da f ning o'rta qiymati qanday?",
-   "a": [
-    "(1/(b − a))·∫ₐᵇ f(x)dx",
-    "f(a) + f(b)",
-    "∫ₐᵇ f(x)dx·(b − a)",
-    "f((a + b)/2) har doim"
-   ],
-   "e": "Integral o'rta qiymat."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₀^(π/2) cos x dx qancha?",
-   "a": [
-    "1",
-    "0",
-    "π/2",
-    "−1"
-   ],
-   "e": "sin x |₀^(π/2)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₀³ dx qancha?",
-   "a": [
-    "3",
-    "0",
-    "1",
-    "9"
-   ],
-   "e": "x |₀³."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Ikki karrali integral ∬_D dxdy nimani beradi?",
-   "a": [
-    "D sohaning yuzini",
-    "D sohaning perimetrini",
-    "D sohaning hajmini",
-    "D sohaning markazini"
-   ],
-   "e": "f = 1 bo'lganda."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = tg(2x) funksiya hosilasi qanday?",
-   "a": [
-    "2/cos²(2x)",
-    "1/cos²(2x)",
-    "2tg(2x)",
-    "−2/sin²(2x)"
-   ],
-   "e": "(tg u)′ = u′/cos²u."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = 1/(x + 1) funksiya hosilasi qanday?",
-   "a": [
-    "−1/(x + 1)²",
-    "1/(x + 1)²",
-    "ln|x + 1|",
-    "−1/(x + 1)"
-   ],
-   "e": "(u⁻¹)′."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = (x + 1)/(x − 1) funksiya hosilasi qanday?",
-   "a": [
-    "−2/(x − 1)²",
-    "2/(x − 1)²",
-    "1/(x − 1)²",
-    "(x − 1)/(x + 1)"
-   ],
-   "e": "[(x − 1) − (x + 1)]/(x − 1)²."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = arctg(2x) funksiya hosilasi qanday?",
-   "a": [
-    "2/(1 + 4x²)",
-    "1/(1 + 4x²)",
-    "2/(1 + 2x²)",
-    "1/(1 + x²)"
-   ],
-   "e": "u′/(1 + u²)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = 2ˣ funksiyaning x = 0 dagi hosilasi qancha?",
-   "a": [
-    "ln 2",
-    "1",
+    "16",
+    "−16",
     "2",
     "0"
    ],
-   "e": "2⁰·ln 2."
+   "e": "y′ = 3x² − 12 = 0 dan x = ±2; y″(−2) = −12 < 0, shuning uchun x = −2 maksimum nuqta va y(−2) = 16."
   },
   {
-   "b": "Matematik analiz",
-   "q": "y = x³ funksiyaning n-tartibli hosilasi (n ≥ 4) nimaga teng?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x³ − 6x² + 1 funksiya grafigining egilish nuqtasi qaysi?",
    "a": [
+    "(2; −15)",
+    "(0; 1)",
+    "(4; −31)",
+    "(2; 15)"
+   ],
+   "e": "y″ = 6x − 12 = 0 dan x = 2, y(2) = 8 − 24 + 1 = −15, y″ shu nuqtada ishorasini almashtiradi."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "f′(x₀) = 0 bo'lsa-yu, x₀ ekstremum nuqta bo'lmaydigan misol qaysi?",
+   "a": [
+    "y = x³, x₀ = 0",
+    "y = x², x₀ = 0",
+    "y = −x², x₀ = 0",
+    "y = x⁴, x₀ = 0"
+   ],
+   "e": "y = x³ uchun y′(0) = 0, lekin hosila nol nuqtadan o'tishda ishorasini o'zgartirmaydi, shuning uchun ekstremum yo'q."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "Devor bo'yidagi to'g'ri to'rtburchak maydonni qolgan uch tomondan 40 m panjara bilan o'rash kerak. Maydonning eng katta yuzi qancha?",
+   "a": [
+    "200 m²",
+    "100 m²",
+    "400 m²",
+    "150 m²"
+   ],
+   "e": "2x + y = 40, S = x(40 − 2x), S′ = 40 − 4x = 0 dan x = 10, y = 20, S = 200 m²."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "Xarajat funksiyasi C(q) = 0,5q² + 10q + 800. q = 20 bo'lganda chegaraviy xarajat qancha?",
+   "a": [
+    "30",
+    "60",
+    "1200",
+    "20"
+   ],
+   "e": "MC = C′(q) = q + 10 = 30; 60 esa o'rtacha xarajat (1200/20)."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "Talab funksiyasi q = 100 − 2p. p = 30 narxda talabning narx bo'yicha elastikligi nechaga teng?",
+   "a": [
+    "−1,5",
+    "−0,6",
+    "−2",
+    "−0,75"
+   ],
+   "e": "E = q′(p)·p/q = −2·30/40 = −1,5 (q = 100 − 60 = 40)."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "Daromad R(q) = 100q − q², xarajat C(q) = 20q + 100. Foyda qaysi ishlab chiqarish hajmida maksimal bo'ladi?",
+   "a": [
+    "q = 40",
+    "q = 50",
+    "q = 60",
+    "q = 20"
+   ],
+   "e": "P(q) = 80q − q² − 100, P′ = 80 − 2q = 0 dan q = 40; q = 50 esa daromad maksimumi."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "x² + xy + y² = 3 tenglama bilan oshkormas berilgan funksiyaning hosilasi y′ qaysi?",
+   "a": [
+    "−(2x + y)/(x + 2y)",
+    "−(x + 2y)/(2x + y)",
+    "(2x + y)/(x + 2y)",
+    "−x/y"
+   ],
+   "e": "Differensiallasak 2x + y + xy′ + 2yy′ = 0, bundan y′ = −(2x + y)/(x + 2y)."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "x = t², y = t³ parametrik funksiyaning hosilasi dy/dx qaysi?",
+   "a": [
+    "3t/2",
+    "2/(3t)",
+    "3t²",
+    "3t²/2"
+   ],
+   "e": "dy/dx = y′ₜ/x′ₜ = 3t²/(2t) = 3t/2."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = xˣ (x > 0) funksiyaning hosilasi qaysi?",
+   "a": [
+    "xˣ(ln x + 1)",
+    "x·xˣ⁻¹",
+    "xˣ·ln x",
+    "xˣ"
+   ],
+   "e": "ln y = x·ln x ni differensiallasak y′/y = ln x + 1, demak y′ = xˣ(ln x + 1)."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "lim (x→0) (x − sin x)/x³ nechaga teng?",
+   "a": [
+    "1/6",
+    "1/3",
     "0",
-    "6",
-    "3x²",
-    "x³"
+    "1/2"
    ],
-   "e": "y‴ = 6, keyin 0."
+   "e": "Lopital qoidasini uch marta qo'llasak yoki sin x = x − x³/6 + ... yoyilmasidan limit 1/6."
   },
   {
-   "b": "Matematik analiz",
-   "q": "∫(x² + 1)²dx qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "f(x) = 0 tenglamani Nyuton (urinmalar) usulida yechishning iteratsion formulasi qaysi?",
    "a": [
-    "x⁵/5 + 2x³/3 + x + C",
-    "(x² + 1)³/3 + C",
-    "x⁵/5 + x + C",
-    "(x² + 1)³/(6x) + C"
+    "x_(n+1) = xₙ − f(xₙ)/f′(xₙ)",
+    "x_(n+1) = xₙ + f(xₙ)/f′(xₙ)",
+    "x_(n+1) = xₙ − f′(xₙ)/f(xₙ)",
+    "x_(n+1) = (aₙ + bₙ)/2"
    ],
-   "e": "Qavsni ochib integrallash."
+   "e": "Keyingi yaqinlashish urinmaning Ox o'qi bilan kesishish nuqtasidir; oxirgi formula esa kesmani teng ikkiga bo'lish usuliga tegishli."
   },
   {
-   "b": "Matematik analiz",
-   "q": "∫x·√(x² + 1)dx qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "x² − 2 = 0 tenglama Nyuton usulida x₀ = 1 boshlang'ich yaqinlashish bilan yechilmoqda. x₁ nechaga teng?",
    "a": [
-    "(x² + 1)^(3/2)/3 + C",
-    "(x² + 1)^(3/2) + C",
-    "2(x² + 1)^(1/2) + C",
-    "x²√(x² + 1)/2 + C"
+    "1,5",
+    "0,5",
+    "2",
+    "1,25"
    ],
-   "e": "t = x² + 1."
+   "e": "x₁ = 1 − f(1)/f′(1) = 1 − (−1)/2 = 1,5."
   },
   {
-   "b": "Matematik analiz",
-   "q": "∫eˣ/(eˣ + 1)dx qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "eˣ funksiyaning Makloren formulasi bo'yicha ikkinchi darajali yaqinlashishi qaysi?",
    "a": [
-    "ln(eˣ + 1) + C",
-    "eˣ + C",
-    "1/(eˣ + 1) + C",
-    "x + C"
+    "1 + x + x²/2",
+    "1 + x + x²",
+    "x + x²/2",
+    "1 − x + x²/2"
    ],
-   "e": "f′/f."
+   "e": "Makloren formulasi f(0) + f′(0)x + f″(0)x²/2!, eˣ uchun barcha hosilalar nolda 1 ga teng."
   },
   {
-   "b": "Matematik analiz",
-   "q": "∫dx/√(4 − x²) qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "ln(1 + x) funksiyaning Makloren qatorida x³ oldidagi koeffitsiyent nechaga teng?",
    "a": [
-    "arcsin(x/2) + C",
-    "arctg(x/2) + C",
-    "(1/2)arcsin(x/2) + C",
-    "√(4 − x²) + C"
+    "1/3",
+    "−1/3",
+    "1/6",
+    "1/2"
    ],
-   "e": "arcsin(x/a)."
+   "e": "ln(1 + x) = x − x²/2 + x³/3 − ..., x³ koeffitsiyenti 1/3."
   },
   {
-   "b": "Matematik analiz",
-   "q": "∫cos²x dx qanday?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "z = x²y + 3y² funksiyaning y bo'yicha xususiy hosilasi qaysi?",
    "a": [
-    "x/2 + sin(2x)/4 + C",
-    "x/2 − sin(2x)/4 + C",
-    "sin³x/3 + C",
-    "−sin²x + C"
+    "x² + 6y",
+    "2xy",
+    "2xy + 6y",
+    "x² + 3y²"
    ],
-   "e": "(1 + cos 2x)/2."
+   "e": "x o'zgarmas deb qaralganda ∂z/∂y = x² + 6y; 2xy esa x bo'yicha xususiy hosila."
   },
   {
-   "b": "Matematik analiz",
-   "q": "∫₀¹ dx/(1 + x²) qancha?",
+   "b": "Hosila va uning tatbiqlari",
+   "q": "f′(x) = (x − 1)²(x + 2) bo'lsa, f(x) funksiyaning ekstremum nuqtalari haqida qaysi xulosa to'g'ri?",
+   "a": [
+    "x = −2 minimum nuqta, x = 1 da ekstremum yo'q",
+    "x = −2 maksimum nuqta, x = 1 minimum nuqta",
+    "x = 1 maksimum nuqta, x = −2 da ekstremum yo'q",
+    "x = −2 va x = 1 ikkalasi ham minimum nuqta"
+   ],
+   "e": "Hosila x = −2 dan o'tishda ishorasini \"−\" dan \"+\" ga o'zgartiradi, x = 1 da esa (x − 1)² tufayli ishora saqlanadi."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "y = x³ − 3x funksiyaning [0; 2] kesmadagi eng kichik qiymati nechaga teng?",
+   "a": [
+    "−2",
+    "0",
+    "2",
+    "−1"
+   ],
+   "e": "y′ = 3x² − 3 = 0 dan x = 1 kesmaga tegishli; y(0) = 0, y(1) = −2, y(2) = 2, eng kichigi −2."
+  },
+  {
+   "b": "Hosila va uning tatbiqlari",
+   "q": "f′(x₀) hosilaning geometrik ma'nosi nima?",
+   "a": [
+    "Grafikka x₀ nuqtada o'tkazilgan urinmaning burchak koeffitsiyenti",
+    "Grafik va Ox o'qi orasidagi egri chiziqli trapetsiya yuzi",
+    "Funksiyaning x₀ nuqta atrofidagi o'rtacha qiymati",
+    "Urinmaning Oy o'qi bilan kesishish nuqtasi ordinatasi"
+   ],
+   "e": "f′(x₀) = tg α, bu yerda α – urinma bilan Ox o'qining musbat yo'nalishi orasidagi burchak."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫(2x + 1)⁵dx ni toping.",
+   "a": [
+    "(2x + 1)⁶/12 + C",
+    "(2x + 1)⁶/6 + C",
+    "10(2x + 1)⁴ + C",
+    "(2x + 1)⁶/2 + C"
+   ],
+   "e": "t = 2x + 1, dx = dt/2 almashtirish bilan ∫t⁵dt/2 = t⁶/12 + C."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫x·ln x dx ni toping.",
+   "a": [
+    "(x²/2)·ln x − x²/4 + C",
+    "(x²/2)·ln x + C",
+    "x·ln x − x + C",
+    "(x²/2)·ln x − x²/2 + C"
+   ],
+   "e": "Bo'laklab integrallash: u = ln x, dv = x dx, natija (x²/2)ln x − ∫(x/2)dx = (x²/2)ln x − x²/4 + C."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫sin x·cos x dx ni toping.",
+   "a": [
+    "sin²x/2 + C",
+    "cos²x/2 + C",
+    "−sin²x/2 + C",
+    "sin 2x + C"
+   ],
+   "e": "t = sin x almashtirishda dt = cos x dx va ∫t dt = t²/2 + C."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Bo'laklab integrallash formulasi qaysi?",
+   "a": [
+    "∫u dv = uv − ∫v du",
+    "∫u dv = uv + ∫v du",
+    "∫u dv = u′v − ∫v du",
+    "∫u dv = ∫u du · ∫dv"
+   ],
+   "e": "Formula ko'paytma differensiali d(uv) = u dv + v du ni integrallashdan kelib chiqadi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₁ᵉ ln x dx nechaga teng?",
+   "a": [
+    "1",
+    "e − 1",
+    "e",
+    "0"
+   ],
+   "e": "Boshlang'ich funksiya x·ln x − x: (e − e) − (0 − 1) = 1."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₀^(π/2) sin²x dx nechaga teng?",
    "a": [
     "π/4",
     "π/2",
-    "1",
-    "ln 2"
-   ],
-   "e": "arctg 1."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₁² (1/x²)dx qancha?",
-   "a": [
     "1/2",
-    "1",
-    "2",
-    "3/4"
-   ],
-   "e": "−1/x |₁² = −1/2 + 1."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Tezligi v(t) = 3t² bo'lgan nuqta [0; 2] vaqt oralig'ida qancha yo'l bosadi?",
-   "a": [
-    "8",
-    "12",
-    "6",
-    "4"
-   ],
-   "e": "∫₀² 3t²dt = t³ |₀²."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = sin x, x ∈ [0; π] va Ox o'qi bilan chegaralangan yuza qancha?",
-   "a": [
-    "2",
-    "1",
-    "π",
-    "0"
-   ],
-   "e": "∫₀^π sin x dx."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = √x, x ∈ [0; 4] ni Ox atrofida aylantirganda hosil bo'lgan jism hajmi qancha?",
-   "a": [
-    "8π",
-    "4π",
-    "16π",
-    "2π"
-   ],
-   "e": "π∫₀⁴ x dx = π·8."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→0) sin 5x / sin 2x qancha?",
-   "a": [
-    "5/2",
-    "2/5",
-    "1",
-    "0"
-   ],
-   "e": "Ekvivalentlik: 5x/2x."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→∞) (√(x² + x) − x) qancha?",
-   "a": [
-    "1/2",
-    "0",
-    "1",
-    "∞"
-   ],
-   "e": "x/(√(x² + x) + x) → 1/2."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→0) arcsin x / x qancha?",
-   "a": [
-    "1",
-    "0",
-    "π/2",
-    "∞"
-   ],
-   "e": "arcsin x ~ x."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→∞) (x² + 3x)/(2x² − 1) qancha?",
-   "a": [
-    "1/2",
-    "3/2",
-    "0",
-    "∞"
-   ],
-   "e": "Bosh koeffitsiyentlar nisbati."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "lim (x→0⁺) x·ln x qancha?",
-   "a": [
-    "0",
-    "−∞",
-    "1",
-    "−1"
-   ],
-   "e": "Lopital: ln x/(1/x)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "f(x) = x² − 1 funksiya qiymatlar sohasi qaysi?",
-   "a": [
-    "[−1; +∞)",
-    "(−∞; +∞)",
-    "[0; +∞)",
-    "(−1; +∞)"
-   ],
-   "e": "x² ≥ 0."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Qaysi funksiya chegaralangan?",
-   "a": [
-    "y = sin x",
-    "y = x²",
-    "y = eˣ",
-    "y = ln x"
-   ],
-   "e": "|sin x| ≤ 1."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x⁴ − 2x² funksiyaning kritik nuqtalari qaysilar?",
-   "a": [
-    "x = 0 va x = ±1",
-    "Faqat x = 0",
-    "x = ±2",
-    "x = ±√2"
-   ],
-   "e": "4x³ − 4x = 4x(x² − 1)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = x + 4/x (x > 0) funksiyaning eng kichik qiymati qancha?",
-   "a": [
-    "4",
-    "2",
-    "5",
-    "0"
-   ],
-   "e": "1 − 4/x² = 0 → x = 2, y = 4."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "y = (x − 1)³ funksiyaning egilish nuqtasi qaysi?",
-   "a": [
-    "x = 1",
-    "x = 0",
-    "x = −1",
-    "Egilish nuqtasi yo'q"
-   ],
-   "e": "y″ = 6(x − 1)."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₀^(2π) sin x dx qancha?",
-   "a": [
-    "0",
-    "2",
-    "4",
-    "2π"
-   ],
-   "e": "To'liq davr bo'yicha."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "∫₋₁¹ |x| dx qancha?",
-   "a": [
-    "1",
-    "0",
-    "2",
-    "1/2"
-   ],
-   "e": "Ikki uchburchak yuzi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "Agar ∫₀² f(x)dx = 5 bo'lsa, ∫₀² 3f(x)dx qancha?",
-   "a": [
-    "15",
-    "5",
-    "8",
-    "5/3"
-   ],
-   "e": "O'zgarmas ko'paytuvchi chiqariladi."
-  },
-  {
-   "b": "Matematik analiz",
-   "q": "[0; 2] da f(x) = x² ning o'rta qiymati qancha?",
-   "a": [
-    "4/3",
-    "2",
-    "8/3",
     "1"
    ],
-   "e": "(1/2)·(8/3)."
+   "e": "sin²x = (1 − cos 2x)/2, integral (x/2 − sin 2x/4) chegaralarda π/4 ga teng."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "A = [[1, 2], [0, 1]] va B = [[1, 0], [3, 1]] bo'lsa, A + B qanday?",
+   "b": "Integral hisob",
+   "q": "y = x² va y = x chiziqlar bilan chegaralangan figuraning yuzi nechaga teng?",
    "a": [
-    "[[2, 2], [3, 2]]",
-    "[[1, 2], [3, 1]]",
-    "[[2, 0], [3, 2]]",
-    "[[1, 0], [0, 1]]"
+    "1/6",
+    "1/2",
+    "1/3",
+    "5/6"
    ],
-   "e": "Mos elementlar qo'shiladi."
+   "e": "Kesishish nuqtalari 0 va 1, S = ∫₀¹(x − x²)dx = 1/2 − 1/3 = 1/6."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[2, 1], [0, 3]] · [[1, 2], [1, 0]] qanday?",
+   "b": "Integral hisob",
+   "q": "y = x², 0 ≤ x ≤ 1 egri chiziqni Ox o'qi atrofida aylantirishdan hosil bo'lgan jism hajmi nechaga teng?",
    "a": [
-    "[[3, 4], [3, 0]]",
-    "[[2, 2], [0, 0]]",
-    "[[3, 3], [4, 0]]",
-    "[[2, 1], [3, 0]]"
+    "π/5",
+    "π/3",
+    "π/2",
+    "1/5"
    ],
-   "e": "Satrni ustunga ko'paytirish."
+   "e": "V = π∫₀¹(x²)²dx = π∫₀¹x⁴dx = π/5."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "det(A·B) qanday topiladi?",
+   "b": "Integral hisob",
+   "q": "∫x²/(x³ + 1)dx ni toping.",
    "a": [
-    "det A · det B",
-    "det A + det B",
-    "det A − det B",
-    "det A / det B"
+    "(1/3)·ln|x³ + 1| + C",
+    "ln|x³ + 1| + C",
+    "3·ln|x³ + 1| + C",
+    "(1/3)·arctg(x³) + C"
    ],
-   "e": "Ko'paytma determinanti."
+   "e": "t = x³ + 1 bo'lsa dt = 3x²dx, integral (1/3)∫dt/t = (1/3)ln|t| + C."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "det A = 3 bo'lsa, det(A⁻¹) qancha?",
+   "b": "Integral hisob",
+   "q": "∫dx/(x² + 9) ni toping.",
+   "a": [
+    "(1/3)·arctg(x/3) + C",
+    "arctg(x/3) + C",
+    "(1/9)·arctg(x/9) + C",
+    "(1/6)·ln|(x − 3)/(x + 3)| + C"
+   ],
+   "e": "Jadval formulasi ∫dx/(x² + a²) = (1/a)·arctg(x/a) + C, bu yerda a = 3."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₁^∞ dx/x² xosmas integralning qiymati nechaga teng?",
+   "a": [
+    "1",
+    "∞ (integral uzoqlashuvchi)",
+    "1/2",
+    "2"
+   ],
+   "e": "lim (b→∞) [−1/x]₁ᵇ = lim (1 − 1/b) = 1, integral yaqinlashuvchi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₁^∞ dx/xᵖ xosmas integral p ning qanday qiymatlarida yaqinlashadi?",
+   "a": [
+    "p > 1",
+    "p ≥ 1",
+    "p < 1",
+    "p > 0"
+   ],
+   "e": "p > 1 da boshlang'ich funksiya x^(1−p)/(1 − p) cheksizlikda nolga intiladi, p ≤ 1 da integral uzoqlashadi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Simpson formulasida integral ostidagi funksiya har bir qo'shni ikki qadamda nima bilan almashtiriladi?",
+   "a": [
+    "Kvadrat parabola bilan",
+    "To'g'ri chiziq kesmasi bilan",
+    "O'zgarmas qiymat (to'rtburchak) bilan",
+    "Ko'rsatkichli funksiya bilan"
+   ],
+   "e": "Simpson (parabolalar) usulida uchta ketma-ket tugun orqali ikkinchi darajali ko'phad o'tkaziladi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₀² x²dx trapetsiyalar formulasi bilan n = 2 (h = 1) da hisoblansa, qanday taqribiy qiymat olinadi?",
+   "a": [
+    "3",
+    "8/3",
+    "1",
+    "5"
+   ],
+   "e": "(h/2)(y₀ + 2y₁ + y₂) = 0,5·(0 + 2 + 4) = 3; aniq qiymat 8/3, 1 va 5 esa chap va o'ng to'rtburchaklar natijasi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "f(x) – [−a; a] kesmada uzluksiz toq funksiya. ∫₋ₐᵃ f(x)dx nimaga teng?",
+   "a": [
+    "0",
+    "2∫₀ᵃ f(x)dx",
+    "∫₀ᵃ f(x)dx",
+    "a·f(a)"
+   ],
+   "e": "Toq funksiya grafigi koordinata boshiga nisbatan simmetrik, chap va o'ng qismdagi integrallar bir-birini yo'qotadi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫(3x² − 4x + 5)dx ni toping.",
+   "a": [
+    "x³ − 2x² + 5x + C",
+    "6x − 4 + C",
+    "x³ − 4x² + 5x + C",
+    "3x³ − 2x² + 5x + C"
+   ],
+   "e": "Har bir hadni darajali funksiya integrali formulasi bilan integrallaymiz: x³ − 2x² + 5x + C."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫dx/√x ni toping.",
+   "a": [
+    "2√x + C",
+    "√x/2 + C",
+    "−1/(2x√x) + C",
+    "ln √x + C"
+   ],
+   "e": "∫x^(−1/2)dx = x^(1/2)/(1/2) + C = 2√x + C."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫3ˣdx ni toping.",
+   "a": [
+    "3ˣ/ln 3 + C",
+    "3ˣ·ln 3 + C",
+    "3ˣ⁺¹/(x + 1) + C",
+    "x·3ˣ⁻¹ + C"
+   ],
+   "e": "∫aˣdx = aˣ/ln a + C; 3ˣ·ln 3 esa 3ˣ ning hosilasi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫dx/(x² − 5x + 6) ni toping.",
+   "a": [
+    "ln|(x − 3)/(x − 2)| + C",
+    "ln|(x − 2)/(x − 3)| + C",
+    "ln|(x − 2)(x − 3)| + C",
+    "(1/5)·ln|x² − 5x + 6| + C"
+   ],
+   "e": "1/((x − 2)(x − 3)) = 1/(x − 3) − 1/(x − 2) sodda kasrlarga yoyiladi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫x·sin x dx ni toping.",
+   "a": [
+    "−x·cos x + sin x + C",
+    "x·cos x − sin x + C",
+    "−x·cos x − sin x + C",
+    "(x²/2)·sin x + C"
+   ],
+   "e": "u = x, dv = sin x dx: −x·cos x + ∫cos x dx = −x·cos x + sin x + C."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₁⁴ √x dx nechaga teng?",
+   "a": [
+    "14/3",
+    "7/3",
+    "16/3",
+    "7"
+   ],
+   "e": "(2/3)x^(3/2) chegaralarda: (2/3)(8 − 1) = 14/3."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₀^(ln 2) eˣdx nechaga teng?",
+   "a": [
+    "1",
+    "2",
+    "ln 2",
+    "e² − 1"
+   ],
+   "e": "e^(ln 2) − e⁰ = 2 − 1 = 1."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∫₀¹ x·√(1 − x²) dx nechaga teng?",
    "a": [
     "1/3",
-    "3",
-    "−3",
-    "9"
+    "2/3",
+    "1/2",
+    "π/4"
    ],
-   "e": "det A⁻¹ = 1/det A."
+   "e": "t = 1 − x² almashtirishda boshlang'ich funksiya −(1/3)(1 − x²)^(3/2), chegaralarda 0 − (−1/3) = 1/3."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "2 × 2 matritsa uchun det(2A) qancha, agar det A = 5?",
+   "b": "Integral hisob",
+   "q": "∫₀¹ 2x·e^(x²)dx nechaga teng?",
+   "a": [
+    "e − 1",
+    "e",
+    "2(e − 1)",
+    "(e − 1)/2"
+   ],
+   "e": "t = x² almashtirishda chegaralar 0 va 1 bo'ladi: ∫₀¹eᵗdt = e − 1."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "y = x³ egri chiziq, Ox o'qi va x = −1, x = 1 to'g'ri chiziqlar bilan chegaralangan figuraning yuzi nechaga teng?",
+   "a": [
+    "1/2",
+    "0",
+    "1/4",
+    "2"
+   ],
+   "e": "[−1; 0] da grafik Ox ostida, shuning uchun S = 2∫₀¹x³dx = 2·(1/4) = 1/2; aniq integral esa 0 ga teng."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Bikrligi k = 100 N/m bo'lgan prujinani 0,1 m ga cho'zish uchun qancha ish bajariladi?",
+   "a": [
+    "0,5 J",
+    "10 J",
+    "1 J",
+    "5 J"
+   ],
+   "e": "A = ∫₀^0,1 kx dx = kx²/2 = 100·0,01/2 = 0,5 J."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Talab funksiyasi p = 50 − q, muvozanat nuqtasi q₀ = 20, p₀ = 30. Iste'molchi yutug'i (iste'molchi ortiqchaligi) nechaga teng?",
+   "a": [
+    "200",
+    "800",
+    "600",
+    "400"
+   ],
+   "e": "CS = ∫₀²⁰(50 − q)dq − p₀q₀ = 800 − 600 = 200."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Chegaraviy xarajat MC(q) = 2q + 5, doimiy xarajatlar 100. q = 10 bo'lgandagi umumiy xarajat qancha?",
+   "a": [
+    "250",
+    "150",
+    "125",
+    "25"
+   ],
+   "e": "C(q) = q² + 5q + 100, C(10) = 100 + 50 + 100 = 250."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "y′ = 2xy differensial tenglamaning umumiy yechimi qaysi?",
+   "a": [
+    "y = C·e^(x²)",
+    "y = C·e^(2x)",
+    "y = x² + C",
+    "y = C·x²·eˣ"
+   ],
+   "e": "O'zgaruvchilarni ajratsak dy/y = 2x dx, ln|y| = x² + C₁, ya'ni y = C·e^(x²)."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "y″ − 5y′ + 6y = 0 differensial tenglamaning umumiy yechimi qaysi?",
+   "a": [
+    "y = C₁e^(2x) + C₂e^(3x)",
+    "y = C₁e^(−2x) + C₂e^(−3x)",
+    "y = (C₁ + C₂x)e^(2x)",
+    "y = C₁cos 2x + C₂sin 3x"
+   ],
+   "e": "Xarakteristik tenglama k² − 5k + 6 = 0 ning ildizlari k = 2 va k = 3 haqiqiy va har xil."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "y′ + y = 0, y(0) = 3 Koshi masalasining yechimi qaysi?",
+   "a": [
+    "y = 3e^(−x)",
+    "y = 3eˣ",
+    "y = e^(−x) + 2",
+    "y = 3 − x"
+   ],
+   "e": "Umumiy yechim y = Ce^(−x), boshlang'ich shartdan C = 3."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Omonat uzluksiz yillik 10% stavka bilan S = S₀·e^(0,1t) qonun bo'yicha o'sadi. U taxminan necha yilda ikki barobar ortadi?",
+   "a": [
+    "≈ 6,9 yil",
+    "5 yil",
+    "10 yil",
+    "20 yil"
+   ],
+   "e": "e^(0,1t) = 2 dan t = ln 2/0,1 ≈ 0,693/0,1 ≈ 6,9 yil."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "∬_D (x + y)dxdy integralni D = [0; 1]×[0; 2] to'g'ri to'rtburchak bo'yicha hisoblang.",
+   "a": [
+    "3",
+    "2",
+    "1,5",
+    "4"
+   ],
+   "e": "∫₀¹(∫₀²(x + y)dy)dx = ∫₀¹(2x + 2)dx = 1 + 2 = 3."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Quyidagi sonli qatorlardan qaysi biri yaqinlashuvchi?",
+   "a": [
+    "Σ 1/n²",
+    "Σ 1/n",
+    "Σ 1/√n",
+    "Σ n/(n + 1)"
+   ],
+   "e": "Σ1/nᵖ qator p > 1 da yaqinlashadi; Σn/(n + 1) da esa umumiy had nolga intilmaydi."
+  },
+  {
+   "b": "Integral hisob",
+   "q": "Σ (1/3)ⁿ (n = 0 dan ∞ gacha) qatorning yig'indisi nechaga teng?",
+   "a": [
+    "3/2",
+    "1/2",
+    "3",
+    "2/3"
+   ],
+   "e": "Cheksiz kamayuvchi geometrik progressiya yig'indisi b₁/(1 − q) = 1/(1 − 1/3) = 3/2."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Ikkita o'yin kubigi tashlanganda ochkolar yig'indisi 8 ga teng bo'lish ehtimoli qancha?",
+   "a": [
+    "5/36",
+    "1/6",
+    "1/9",
+    "5/11"
+   ],
+   "e": "36 ta teng imkoniyatli natijadan 5 tasi qulay: (2;6), (3;5), (4;4), (5;3), (6;2)."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "P(A) = 0,5, P(B) = 0,4, P(AB) = 0,2 bo'lsa, P(A + B) nechaga teng?",
+   "a": [
+    "0,7",
+    "0,9",
+    "0,2",
+    "0,5"
+   ],
+   "e": "Birgalikdagi hodisalar uchun P(A + B) = P(A) + P(B) − P(AB) = 0,9 − 0,2 = 0,7."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Ikki o'q otuvchining nishonga tekkizish ehtimollari 0,7 va 0,8. Har biri bittadan o'q uzganda nishonga aynan bitta o'q tegish ehtimoli qancha?",
+   "a": [
+    "0,38",
+    "0,56",
+    "0,94",
+    "0,06"
+   ],
+   "e": "0,7·0,2 + 0,3·0,8 = 0,14 + 0,24 = 0,38; 0,56 – ikkalasi, 0,94 – kamida bittasi tegishi."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Mahsulotning 60% i 1-zavodda, 40% i 2-zavodda ishlab chiqariladi; ulardagi brak ulushi mos ravishda 2% va 5%. Tavakkal olingan mahsulot brak bo'lish ehtimoli qancha?",
+   "a": [
+    "0,032",
+    "0,035",
+    "0,07",
+    "0,0035"
+   ],
+   "e": "To'liq ehtimol formulasi: 0,6·0,02 + 0,4·0,05 = 0,012 + 0,020 = 0,032."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Oldingi shartda (60% va 40%, brak 2% va 5%) tavakkal olingan mahsulot brak chiqdi. Uning 2-zavodda ishlab chiqarilgan bo'lish ehtimoli qancha?",
+   "a": [
+    "0,625",
+    "0,4",
+    "0,05",
+    "0,375"
+   ],
+   "e": "Bayes formulasi: 0,4·0,05/0,032 = 0,02/0,032 = 0,625."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Tanga 4 marta tashlanganda aynan 2 marta gerb tushish ehtimoli qancha?",
+   "a": [
+    "3/8",
+    "1/2",
+    "1/4",
+    "1/16"
+   ],
+   "e": "Bernulli formulasi: C₄²·(1/2)²·(1/2)² = 6/16 = 3/8."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "5 kishini bir qatorga shunday o'tqazish kerakki, A va B yonma-yon o'tirsin. Buni necha usulda bajarish mumkin?",
+   "a": [
+    "48",
+    "24",
+    "120",
+    "96"
+   ],
+   "e": "A va B ni bitta blok deb olsak 4! = 24 joylashuv, blok ichida 2 ta tartib: 24·2 = 48."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "10 ta detaldan 3 tasi nuqsonli. Tavakkal 2 ta detal olinganda ikkalasi ham sifatli bo'lish ehtimoli qancha?",
+   "a": [
+    "7/15",
+    "49/100",
+    "7/10",
+    "1/15"
+   ],
+   "e": "C₇²/C₁₀² = 21/45 = 7/15; 49/100 qaytarib olish holatiga, 1/15 esa ikkalasi nuqsonli bo'lishiga mos."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Oilada ikki farzand bor va ulardan kamida bittasi o'g'il ekani ma'lum. Ikkala farzand ham o'g'il bo'lish ehtimoli qancha?",
+   "a": [
+    "1/3",
+    "1/2",
+    "1/4",
+    "2/3"
+   ],
+   "e": "Teng imkoniyatli o'o', o'q, qo' natijalaridan faqat bittasi qulay: P = (1/4)/(3/4) = 1/3."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "100 ta erkli sinovning har birida hodisa ro'y berish ehtimoli 0,03. Hodisa ro'y berishlar soni X ning dispersiyasi nechaga teng?",
+   "a": [
+    "2,91",
+    "3",
+    "0,0291",
+    "97"
+   ],
+   "e": "Binomial taqsimotda D(X) = npq = 100·0,03·0,97 = 2,91; 3 esa matematik kutilma."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Ehtimolning klassik ta'rifini qo'llash uchun qanday shart bajarilishi kerak?",
+   "a": [
+    "Elementar natijalar soni chekli bo'lishi va ular teng imkoniyatli bo'lishi",
+    "Elementar natijalar soni cheksiz bo'lishi",
+    "Hodisalar o'zaro birgalikda bo'lishi",
+    "Sinovlar soni yetarlicha katta bo'lishi"
+   ],
+   "e": "Klassik ta'rif P(A) = m/n faqat chekli sondagi teng imkoniyatli natijalar fazosi uchun o'rinli."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Tomoni 2 ga teng kvadratga tavakkal nuqta tashlanadi. Uning kvadratga ichki chizilgan doiraga tushish ehtimoli qancha?",
+   "a": [
+    "π/4",
+    "1/2",
+    "π/2",
+    "1/π"
+   ],
+   "e": "Geometrik ehtimol: doira yuzi π·1² ning kvadrat yuzi 4 ga nisbati π/4."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "P(A) > 0 va P(B) > 0 bo'lgan birgalikda bo'lmagan A va B hodisalar haqida qaysi tasdiq to'g'ri?",
+   "a": [
+    "Ular bog'liq hodisalardir, chunki P(AB) = 0, P(A)·P(B) esa noldan farqli",
+    "Ular o'zaro erkli, chunki bir-biriga ta'sir qilmaydi",
+    "Ular qarama-qarshi hodisalar juftini tashkil etadi",
+    "Ularning yig'indisi muqarrar hodisa bo'ladi"
+   ],
+   "e": "Erklilik P(AB) = P(A)P(B) ni talab qiladi, birgalikda bo'lmaganda esa P(AB) = 0, shuning uchun ular bog'liq."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Har bir sinovda hodisa ehtimoli 0,2. Uchta erkli sinovda hodisa kamida bir marta ro'y berish ehtimoli qancha?",
+   "a": [
+    "0,488",
+    "0,6",
+    "0,008",
+    "0,512"
+   ],
+   "e": "P = 1 − qⁿ = 1 − 0,8³ = 1 − 0,512 = 0,488."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "n = 10 ta erkli sinovning har birida p = 0,3. Hodisa ro'y berishlarining eng ehtimolli soni k₀ nechaga teng?",
+   "a": [
+    "3",
+    "2",
+    "4",
+    "7"
+   ],
+   "e": "np − q ≤ k₀ ≤ np + p, ya'ni 2,3 ≤ k₀ ≤ 3,3 dan k₀ = 3."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Bernulli sxemasida Puasson taqribiy formulasi qachon qo'llaniladi?",
+   "a": [
+    "Sinovlar soni katta, bitta sinovdagi ehtimol esa juda kichik bo'lganda",
+    "Sinovlar soni kichik, ehtimol 0,5 ga yaqin bo'lganda",
+    "Sinovlar natijalari bir-biriga bog'liq bo'lganda",
+    "Tasodifiy miqdor uzluksiz taqsimlangan bo'lganda"
+   ],
+   "e": "Puasson formulasi kam uchraydigan hodisalar uchun λ = np o'zgarmas bo'lganda Bernulli formulasini yaxshi almashtiradi."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Bernulli sxemasida n = 400, p = 0,5. Hodisaning aynan 200 marta ro'y berish ehtimolini taqribiy hisoblash uchun qaysi vosita qulay?",
+   "a": [
+    "Muavr–Laplasning lokal teoremasi",
+    "Puasson formulasi",
+    "Bayes formulasi",
+    "To'liq ehtimol formulasi"
+   ],
+   "e": "n katta va p nol yoki birga yaqin bo'lmaganda Muavr–Laplas teoremasi qo'llaniladi."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "X tasodifiy miqdor 0, 1, 2 qiymatlarni mos ravishda 0,3; p; 0,5 ehtimollar bilan qabul qiladi. M(X) nechaga teng?",
+   "a": [
+    "1,2",
+    "1",
+    "0,7",
+    "1,5"
+   ],
+   "e": "Ehtimollar yig'indisi 1 dan p = 0,2; M(X) = 0·0,3 + 1·0,2 + 2·0,5 = 1,2."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "X tasodifiy miqdor 1 va 3 qiymatlarni 0,5 dan ehtimol bilan qabul qiladi. D(X) nechaga teng?",
+   "a": [
+    "1",
+    "5",
+    "2",
+    "3"
+   ],
+   "e": "M(X) = 2, M(X²) = 5, D(X) = M(X²) − M²(X) = 5 − 4 = 1."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "D(X) = 4 bo'lsa, D(3X − 5) nechaga teng?",
+   "a": [
+    "36",
+    "7",
+    "12",
+    "31"
+   ],
+   "e": "D(aX + b) = a²·D(X), o'zgarmas qo'shiluvchi dispersiyaga ta'sir qilmaydi: 9·4 = 36."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "X va Y erkli tasodifiy miqdorlar, D(X) = 3, D(Y) = 2. D(X − Y) nechaga teng?",
+   "a": [
+    "5",
+    "1",
+    "6",
+    "√5"
+   ],
+   "e": "Erkli miqdorlar uchun D(X − Y) = D(X) + (−1)²·D(Y) = 3 + 2 = 5."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "[2; 8] oraliqda tekis taqsimlangan X tasodifiy miqdorning dispersiyasi nechaga teng?",
+   "a": [
+    "3",
+    "6",
+    "9",
+    "5"
+   ],
+   "e": "Tekis taqsimotda D(X) = (b − a)²/12 = 36/12 = 3; 5 esa matematik kutilma."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Zichlik funksiyasi [0; 2] oraliqda f(x) = Cx, undan tashqarida 0 ga teng. C nechaga teng?",
+   "a": [
+    "1/2",
+    "2",
+    "1/4",
+    "1"
+   ],
+   "e": "∫₀²Cx dx = 2C = 1 shartdan C = 1/2."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Taqsimot funksiyasi F(x) xossalariga oid qaysi tasdiq NOTO'G'RI?",
+   "a": [
+    "F(x) istalgan haqiqiy son qiymatini qabul qilishi mumkin",
+    "F(x) kamaymaydigan funksiya",
+    "F(−∞) = 0 va F(+∞) = 1",
+    "P(a ≤ X < b) = F(b) − F(a)"
+   ],
+   "e": "F(x) ehtimol bo'lgani uchun uning qiymatlari doimo [0; 1] oraliqda yotadi."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Normal taqsimlangan tasodifiy miqdor uchun \"uch sigma\" qoidasiga ko'ra P(|X − a| < 3σ) taxminan nechaga teng?",
+   "a": [
+    "0,9973",
+    "0,6827",
+    "0,9545",
+    "0,5"
+   ],
+   "e": "Normal miqdorning qiymatlari deyarli muqarrar ravishda (≈ 99,73%) a ± 3σ oraliqda yotadi."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "X ~ N(50; 5²) normal taqsimlangan. P(40 < X < 60) taxminan nechaga teng?",
+   "a": [
+    "0,9545",
+    "0,6827",
+    "0,9973",
+    "0,4772"
+   ],
+   "e": "40 va 60 chegaralar a ± 2σ ga mos, bu oraliqqa tushish ehtimoli ≈ 0,9545."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Ko'rsatkichli taqsimot parametri λ = 0,5 bo'lsa, matematik kutilma nechaga teng?",
+   "a": [
+    "2",
+    "0,5",
+    "4",
+    "0,25"
+   ],
+   "e": "Ko'rsatkichli taqsimotda M(X) = 1/λ = 2, D(X) = 1/λ² = 4."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "D(X) = 4 bo'lsa, Chebishev tengsizligiga ko'ra P(|X − M(X)| ≥ 4) ehtimol yuqoridan qaysi son bilan baholanadi?",
+   "a": [
+    "0,25",
+    "1",
+    "0,75",
+    "0,5"
+   ],
+   "e": "P(|X − M(X)| ≥ ε) ≤ D(X)/ε² = 4/16 = 0,25."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Markaziy limit teoremasining mazmuni nimadan iborat?",
+   "a": [
+    "Ko'p sonli erkli tasodifiy miqdorlar yig'indisining taqsimoti normal taqsimotga yaqinlashadi",
+    "Sinovlar soni ortganda nisbiy chastota nolga intiladi",
+    "Erkli tasodifiy miqdorlarning dispersiyalari o'zaro tenglashadi",
+    "Ko'p sonli tasodifiy miqdorlar yig'indisi tekis taqsimlanadi"
+   ],
+   "e": "Lyapunov teoremasiga ko'ra hissasi kichik ko'plab erkli omillar yig'indisi normal qonunga bo'ysunadi."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "\"ANANAS\" so'zidagi harflarning o'rnini almashtirib nechta har xil so'z (harflar ketma-ketligi) hosil qilish mumkin?",
+   "a": [
+    "60",
+    "720",
+    "120",
+    "360"
+   ],
+   "e": "Takrorli o'rin almashtirishlar: 6!/(3!·2!·1!) = 720/12 = 60."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "5 o'g'il va 4 qiz boladan 3 kishilik guruh tuzilishi kerak, guruhda aynan bitta qiz bo'lsin. Buni necha usulda bajarish mumkin?",
+   "a": [
+    "40",
+    "84",
+    "20",
+    "10"
+   ],
+   "e": "C₄¹·C₅² = 4·10 = 40; 84 esa cheklovsiz C₉³ ga teng."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "0–9 raqamlaridan raqamlari har xil bo'lgan 4 xonali kod (0 bilan boshlanishi mumkin) tuziladi. Nechta kod mavjud?",
+   "a": [
+    "5040",
+    "210",
+    "10000",
+    "4536"
+   ],
+   "e": "Tartib muhim va takror yo'q: A₁₀⁴ = 10·9·8·7 = 5040; 210 esa guruhlashlar soni."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Ketma-ket ulangan uchta erkli elementning ishdan chiqish ehtimollari 0,1; 0,2 va 0,1. Zanjirning ishlash ehtimoli qancha?",
+   "a": [
+    "0,648",
+    "0,6",
+    "0,352",
+    "0,998"
+   ],
+   "e": "Ketma-ket ulashda barcha elementlar ishlashi kerak: 0,9·0,8·0,9 = 0,648; 0,998 parallel ulashga mos."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Qutida 4 ta oq va 6 ta qora shar bor. Ketma-ket qaytarmasdan 2 ta shar olinadi. Ikkalasi ham oq bo'lish ehtimoli qancha?",
+   "a": [
+    "2/15",
+    "4/25",
+    "1/5",
+    "2/5"
+   ],
+   "e": "Ko'paytirish teoremasi: (4/10)·(3/9) = 12/90 = 2/15; 4/25 qaytarib olish holatiga mos."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Quyidagi tengliklardan qaysi biri faqat erkli X va Y tasodifiy miqdorlar uchun kafolatlanadi?",
+   "a": [
+    "M(XY) = M(X)·M(Y)",
+    "M(X + Y) = M(X) + M(Y)",
+    "M(CX) = C·M(X)",
+    "M(X + C) = M(X) + C"
+   ],
+   "e": "Yig'indining kutilmasi har qanday miqdorlar uchun qo'shiladi, ko'paytma kutilmasi esa erklilikda ko'paytmaga teng."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "X uzluksiz tasodifiy miqdor bo'lsa, P(X = a) ehtimol nimaga teng?",
+   "a": [
+    "0",
+    "f(a)",
+    "F(a)",
+    "1 − F(a)"
+   ],
+   "e": "Uzluksiz miqdorning bitta aniq qiymatni qabul qilish ehtimoli nolga teng, zichlik f(a) esa ehtimol emas."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Ehtimolning statistik ta'rifi nimaga asoslanadi?",
+   "a": [
+    "Ko'p sonli sinovlarda hodisa nisbiy chastotasining barqarorligiga",
+    "Teng imkoniyatli natijalar sonlarining nisbatiga",
+    "Geometrik shakllar o'lchovlarining nisbatiga",
+    "Mutaxassislarning subyektiv baholashiga"
+   ],
+   "e": "Statistik ehtimol sifatida ko'p sinovlarda barqarorlashadigan nisbiy chastota olinadi."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "A₁, A₂, A₃ hodisalar juft-jufti bilan birgalikda bo'lmagan to'liq guruh tashkil etadi; P(A₁) = 0,3, P(A₂) = 0,45. P(A₃) nechaga teng?",
+   "a": [
+    "0,25",
+    "0,75",
+    "0,135",
+    "0,5"
+   ],
+   "e": "To'liq guruh hodisalari ehtimollarining yig'indisi 1 ga teng: 1 − 0,3 − 0,45 = 0,25."
+  },
+  {
+   "b": "Ehtimollar nazariyasi",
+   "q": "Ikkita o'yin kubigi tashlanganda kamida bittasida 6 ochko tushish ehtimoli qancha?",
+   "a": [
+    "11/36",
+    "1/3",
+    "1/6",
+    "25/36"
+   ],
+   "e": "Qarama-qarshi hodisa orqali: 1 − (5/6)² = 1 − 25/36 = 11/36; 1/3 – hodisalar birgalikdaligini hisobga olmaslik xatosi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Tanlanma reprezentativ (bosh to'plamni to'g'ri aks ettiruvchi) bo'lishi uchun asosiy talab qaysi?",
+   "a": [
+    "Bosh to'plamning har bir elementi tanlanmaga tushish uchun teng imkoniyatga ega bo'lishi",
+    "Tanlanma hajmi bosh to'plam hajmining yarmidan ko'p bo'lishi",
+    "Tanlanmaga o'rtachaga yaqin qiymatlar ataylab kiritilishi",
+    "Tanlanma elementlari o'sish tartibida yig'ilishi"
+   ],
+   "e": "Reprezentativlik tasodifiy tanlash orqali ta'minlanadi, hajmning kattaligi buni o'zi kafolatlamaydi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Diskret variatsion qator: xᵢ = 2, 3, 5; chastotalar nᵢ = 3, 5, 2. Tanlanma o'rta qiymati nechaga teng?",
+   "a": [
+    "3,1",
+    "3,33",
+    "3,5",
+    "31"
+   ],
+   "e": "x̄ = (2·3 + 3·5 + 5·2)/10 = 31/10 = 3,1; 3,33 – chastotalarni hisobga olmagan oddiy o'rtacha."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "4, 1, 7, 3, 9, 2 tanlanmaning medianasi nechaga teng?",
+   "a": [
+    "3,5",
+    "5",
+    "4,33",
+    "3"
+   ],
+   "e": "Tartiblangan qator 1, 2, 3, 4, 7, 9; juft sonli qatorda mediana o'rtadagi ikki son o'rtachasi: (3 + 4)/2 = 3,5."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Qiymatlar 10, 20, 30 mos ravishda 4, 7, 2 chastotalar bilan uchraydi. Moda nechaga teng?",
    "a": [
     "20",
+    "7",
+    "18,46",
+    "30"
+   ],
+   "e": "Moda eng katta chastotaga ega qiymat (20); 7 esa chastotaning o'zi, 18,46 – o'rtacha qiymat."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "2, 4, 6 tanlanmaning tuzatilgan (siljimagan) dispersiyasi s² nechaga teng?",
+   "a": [
+    "4",
+    "8/3",
+    "8",
+    "2"
+   ],
+   "e": "x̄ = 4, chetlanishlar kvadratlari yig'indisi 8, s² = 8/(n − 1) = 4; 8/3 esa siljigan baho."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "O'rtacha qiymat 20, o'rtacha kvadratik chetlanish 4 ga teng. Variatsiya koeffitsiyenti nechaga teng?",
+   "a": [
+    "20%",
+    "5%",
+    "80%",
+    "16%"
+   ],
+   "e": "V = σ/x̄·100% = 4/20·100% = 20%."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Tanlanmaning har bir qiymatiga 5 qo'shilsa, o'rtacha va dispersiya qanday o'zgaradi?",
+   "a": [
+    "O'rtacha 5 ga ortadi, dispersiya o'zgarmaydi",
+    "Ikkala ko'rsatkich ham 5 birlikka kattalashadi",
+    "O'rta qiymat saqlanib, tarqoqlik 25 birlikka oshadi",
+    "O'rtacha 5 ga, dispersiya esa 25 marta ortadi"
+   ],
+   "e": "Siljitish barcha qiymatlarni va o'rtachani bir xil miqdorga suradi, chetlanishlar esa o'zgarmaydi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Tanlanmaning barcha qiymatlari 3 ga ko'paytirilsa, o'rtacha kvadratik chetlanish qanday o'zgaradi?",
+   "a": [
+    "3 marta ortadi",
+    "9 marta ortadi",
+    "O'zgarmaydi",
+    "√3 baravar kattalashadi"
+   ],
+   "e": "Dispersiya 3² = 9 marta, undan olingan kvadrat ildiz – o'rtacha kvadratik chetlanish esa 3 marta ortadi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Statistik baho qachon siljimagan deyiladi?",
+   "a": [
+    "Bahoning matematik kutilmasi baholanayotgan parametrga teng bo'lganda",
+    "Bahoning dispersiyasi nolga teng bo'lganda",
+    "Baho tanlanma hajmiga bog'liq bo'lmaganda",
+    "Baho parametrdan doimo katta bo'lganda"
+   ],
+   "e": "Siljimaganlik M(θ*) = θ shartini, ya'ni bahoda sistematik xato yo'qligini bildiradi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "x̄ = 50, σ = 10 (ma'lum), n = 100. Bosh o'rtacha uchun 0,95 ishonchlilik intervali (t = 1,96) qaysi?",
+   "a": [
+    "(48,04; 51,96)",
+    "(30,4; 69,6)",
+    "(49,804; 50,196)",
+    "(40; 60)"
+   ],
+   "e": "x̄ ± t·σ/√n = 50 ± 1,96·10/10 = 50 ± 1,96."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Boshqa shartlar o'zgarmagan holda tanlanma hajmi 4 marta oshirilsa, o'rtacha uchun ishonchlilik intervalining uzunligi qanday o'zgaradi?",
+   "a": [
+    "2 marta kamayadi",
+    "4 marta kamayadi",
+    "2 marta ortadi",
+    "O'zgarmaydi"
+   ],
+   "e": "Interval uzunligi σ/√n ga proporsional, √4 = 2 bo'lgani uchun u 2 marta qisqaradi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Statistik gipotezani tekshirishda birinchi tur xato nima?",
+   "a": [
+    "Aslida to'g'ri bo'lgan nol gipotezani rad etish",
+    "Aslida noto'g'ri bo'lgan nol gipotezani qabul qilish",
+    "Alternativ gipotezani rad etish",
+    "Tanlanma hajmini noto'g'ri belgilash"
+   ],
+   "e": "Birinchi tur xato – to'g'ri H₀ ni rad etish, uning ehtimoli ahamiyatlilik darajasi α ga teng."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Gipotezani tekshirishda ahamiyatlilik darajasi α = 0,05 deb olingan. Bu nimani anglatadi?",
+   "a": [
+    "Nol gipoteza to'g'ri bo'lganda uni xato rad etish ehtimoli 5% ekanini",
+    "Nol gipoteza 95% ehtimol bilan to'g'ri ekanini",
+    "Ikkinchi tur xato ehtimoli 5% ekanini",
+    "Tanlanma qiymatlarining 5% i xato o'lchanganini"
+   ],
+   "e": "α – birinchi tur xatoga yo'l qo'yishning yo'l qo'yiladigan ehtimoli."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Pirson χ² (xi-kvadrat) kriteriysi asosan nima uchun qo'llaniladi?",
+   "a": [
+    "Empirik va nazariy taqsimotlarning muvofiqligini tekshirish uchun",
+    "Regressiya tenglamasi koeffitsiyentlarini topish uchun",
+    "Tanlanma medianasini aniqlash uchun",
+    "Variatsiya kengligini hisoblash uchun"
+   ],
+   "e": "χ² kriteriysi kuzatilgan va nazariy chastotalar farqini baholab, taqsimot haqidagi gipotezani tekshiradi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Regressiya tenglamasi y = 5 − 2x, determinatsiya koeffitsiyenti R² = 0,81. Korrelyatsiya koeffitsiyenti nechaga teng?",
+   "a": [
+    "−0,9",
+    "0,9",
+    "0,81",
+    "−0,81"
+   ],
+   "e": "|r| = √0,81 = 0,9, regressiya koeffitsiyenti manfiy bo'lgani uchun r = −0,9."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Eng kichik kvadratlar usulining mohiyati nimadan iborat?",
+   "a": [
+    "Kuzatilgan va hisoblangan qiymatlar farqlari kvadratlari yig'indisini minimallashtirishdan",
+    "Kuzatilgan va hisoblangan qiymatlar farqlari yig'indisini nolga tenglashtirishdan",
+    "Farqlar modullarining eng kattasini minimallashtirishdan",
+    "Regressiya chizig'ini eng ko'p nuqtadan o'tkazishdan"
+   ],
+   "e": "Parametrlar Σ(yᵢ − ŷᵢ)² → min shartdan topiladi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "x: 1, 2, 3 va y: 2, 4, 5 ma'lumotlar bo'yicha eng kichik kvadratlar usulida tuzilgan regressiya to'g'ri chizig'i qaysi?",
+   "a": [
+    "y = 1,5x + 2/3",
+    "y = 2x",
+    "y = 1,5x + 0,5",
+    "y = 1,5x + 1"
+   ],
+   "e": "x̄ = 2, ȳ = 11/3, b = Σ(x − x̄)(y − ȳ)/Σ(x − x̄)² = 3/2, a = ȳ − b·x̄ = 2/3."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Ikki ko'rsatkich orasida r = 0,95 korrelyatsiya koeffitsiyenti aniqlandi. Qaysi xulosa to'g'ri?",
+   "a": [
+    "Kuchli musbat chiziqli bog'lanish bor, ammo bu sabab-oqibat bog'lanishini isbotlamaydi",
+    "Birinchi ko'rsatkich ikkinchisining sababchisi ekani isbotlandi",
+    "Bog'lanish kuchsiz va teskari yo'nalishda",
+    "Ko'rsatkichlar orasida qat'iy funksional bog'lanish bor"
+   ],
+   "e": "Korrelyatsiya faqat birgalikdagi o'zgarishni o'lchaydi, sababiyatni esa mazmuniy tahlil bilan asoslash kerak."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Diskret variatsion qatorda (xᵢ; nᵢ) nuqtalarni siniq chiziq bilan tutashtirishdan nima hosil bo'ladi?",
+   "a": [
+    "Chastotalar poligoni",
+    "Gistogramma",
+    "Kumulyata",
+    "Lorens egri chizig'i"
+   ],
+   "e": "Poligon variantalar va ularning chastotalari juftliklarini tutashtiradi; kumulyata esa jamlangan chastotalar asosida quriladi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Sterjess formulasi k = 1 + 3,322·lg n bo'yicha n = 100 ta kuzatuvni guruhlashda intervallar soni taxminan nechaga teng?",
+   "a": [
+    "8",
     "10",
+    "5",
+    "33"
+   ],
+   "e": "k = 1 + 3,322·2 ≈ 7,64, yaxlitlaganda taxminan 8 ta interval."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Ko'rsatkich birinchi yili 10% ga, ikkinchi yili 20% ga o'sdi. Ikki yildagi umumiy o'sish necha foiz?",
+   "a": [
+    "32%",
+    "30%",
+    "15%",
+    "21%"
+   ],
+   "e": "Zanjirli o'sish koeffitsiyentlari ko'paytiriladi: 1,1·1,2 = 1,32, ya'ni 32% o'sish."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Ko'rsatkich ikki yilda 21% ga o'sdi. O'rtacha yillik o'sish sur'ati necha foiz?",
+   "a": [
+    "10%",
+    "10,5%",
+    "21%",
+    "11%"
+   ],
+   "e": "O'rtacha o'sish koeffitsiyenti geometrik o'rtacha bilan topiladi: √1,21 = 1,1."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Paashe narx indeksida vazn (ko'paytuvchi) sifatida qaysi miqdorlar olinadi?",
+   "a": [
+    "Joriy (hisobot) davri miqdorlari",
+    "Bazis davri miqdorlari",
+    "Bazis davri narxlari",
+    "Ikki davr miqdorlarining o'rtachasi"
+   ],
+   "e": "Paashe indeksi Σp₁q₁/Σp₀q₁ ko'rinishda, Laspeyres indeksi esa bazis davri miqdorlari q₀ dan foydalanadi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Ikki tovar: bazis narxlari 10 va 20, joriy narxlari 12 va 22, bazis davri miqdorlari 5 va 10. Laspeyres narx indeksi nechaga teng?",
+   "a": [
+    "1,12",
+    "1,15",
+    "1,1",
+    "1,2"
+   ],
+   "e": "Σp₁q₀/Σp₀q₀ = (12·5 + 22·10)/(10·5 + 20·10) = 280/250 = 1,12."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Taqsimotda o'rta arifmetik qiymat medianadan sezilarli darajada katta. Bu taqsimot haqida nimani bildiradi?",
+   "a": [
+    "Taqsimot o'ng tomonga (musbat) asimmetriyaga ega",
+    "Taqsimot chap tomonga (manfiy) asimmetriyaga ega",
+    "Taqsimot simmetrik",
+    "Taqsimot normal va ikki modali"
+   ],
+   "e": "Katta qiymatlar tomonidagi uzun \"dum\" o'rtachani medianadan o'ngga tortadi."
+  },
+  {
+   "b": "Matematik statistika",
+   "q": "Tanlanma medianasi qaysi kvartilga teng?",
+   "a": [
+    "Ikkinchi kvartil Q₂ ga",
+    "Birinchi kvartil Q₁ ga",
+    "Uchinchi kvartil Q₃ ga",
+    "Kvartillararo kenglik Q₃ − Q₁ ga"
+   ],
+   "e": "Q₂ tartiblangan qatorni teng ikki qismga bo'ladi, ya'ni mediana bilan ustma-ust tushadi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "2 000 000 so'm yillik 18% oddiy foiz bilan 9 oyga qo'yildi. Foiz daromadi qancha?",
+   "a": [
+    "270 000 so'm",
+    "360 000 so'm",
+    "135 000 so'm",
+    "3 240 000 so'm"
+   ],
+   "e": "I = P·i·t = 2 000 000·0,18·(9/12) = 270 000 so'm."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Yillik nominal stavka 12%, foizlar har oyda kapitallashtiriladi. Samarali (effektiv) yillik stavka taxminan nechaga teng?",
+   "a": [
+    "≈ 12,68%",
+    "12%",
+    "≈ 12,36%",
+    "≈ 11,39%"
+   ],
+   "e": "i_ef = (1 + 0,12/12)¹² − 1 = 1,01¹² − 1 ≈ 0,1268; 12,36% yarim yillik kapitallashtirishga mos."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Ikki yildan so'ng 1 210 000 so'm olish uchun yillik 10% murakkab foiz bilan bugun qancha qo'yish kerak?",
+   "a": [
+    "1 000 000 so'm",
+    "1 008 333 so'm",
+    "968 000 so'm",
+    "1 100 000 so'm"
+   ],
+   "e": "Diskontlash: P = S/(1 + i)ⁿ = 1 210 000/1,21 = 1 000 000 so'm."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "\"72 qoidasi\"ga ko'ra yillik 8% murakkab foiz bilan qo'yilgan pul taxminan necha yilda ikki barobar ortadi?",
+   "a": [
+    "≈ 9 yil",
+    "≈ 12,5 yil",
+    "≈ 8 yil",
+    "≈ 16 yil"
+   ],
+   "e": "Ikki barobar o'sish vaqti ≈ 72/8 = 9 yil (aniq qiymat ln 2/ln 1,08 ≈ 9,01)."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Chiziqli dasturlash masalasining mohiyati nimadan iborat?",
+   "a": [
+    "Chiziqli cheklovlar ostida chiziqli maqsad funksiyasining ekstremumini topishdan",
+    "Nochiziqli funksiya hosilasini nolga tenglab kritik nuqtalarni topishdan",
+    "Tenglamalar sistemasining barcha yechimlarini sanab chiqishdan",
+    "Texnologik matritsaning xos sonlarini aniqlashdan"
+   ],
+   "e": "Chiziqli dasturlashda maqsad funksiyasi ham, cheklovlar ham o'zgaruvchilarga nisbatan chiziqli bo'ladi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "F = 2x + 3y maqsad funksiyasi; ruxsat etilgan ko'pburchak uchlari (0; 0), (4; 0), (3; 2), (0; 3). F ning maksimumi nechaga teng?",
+   "a": [
+    "12",
+    "9",
+    "8",
+    "13"
+   ],
+   "e": "Uchlardagi qiymatlar 0, 8, 12, 9; eng kattasi (3; 2) uchda: 2·3 + 3·2 = 12."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Grafik usulda maqsad funksiyasini maksimallashtirishda sath chizig'i qaysi yo'nalishda suriladi?",
+   "a": [
+    "Maqsad funksiyasi koeffitsiyentlaridan tuzilgan gradient vektor yo'nalishida",
+    "Gradient vektorga qarama-qarshi yo'nalishda",
+    "Ox o'qiga parallel ravishda o'ngga",
+    "Koordinata boshiga tomon"
+   ],
+   "e": "Gradient yo'nalishida funksiya eng tez o'sadi, shuning uchun sath chizig'i shu tomonga oxirgi tayanch nuqtagacha suriladi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Chiziqli dasturlash masalasi qachon cheksiz ko'p optimal yechimga ega bo'ladi?",
+   "a": [
+    "Sath chizig'i ruxsat etilgan sohaning optimal chegaraviy qirrasiga parallel bo'lganda",
+    "Ruxsat etilgan soha bo'sh to'plam bo'lganda",
+    "Maqsad funksiyasining barcha koeffitsiyentlari manfiy bo'lganda",
+    "Cheklovlar soni o'zgaruvchilar sonidan kam bo'lganda"
+   ],
+   "e": "Bu holda optimal qiymatga qirraning barcha nuqtalarida erishiladi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Quyidagi holatlardan qaysi biri chiziqli dasturlash masalasining yechimga ega bo'lmasligiga sabab bo'ladi?",
+   "a": [
+    "Cheklovlar o'zaro zid bo'lib, ruxsat etilgan soha bo'sh to'plam bo'lishi",
+    "Optimal nuqtaning ruxsat etilgan soha uchida yotishi",
+    "Maqsad funksiyasida ikkita o'zgaruvchi qatnashishi",
+    "Cheklovlarning tengsizlik ko'rinishida berilishi"
+   ],
+   "e": "Ruxsat etilgan reja mavjud bo'lmasa, optimal reja ham bo'lmaydi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Simpleks usulida har bir iteratsiyada nima sodir bo'ladi?",
+   "a": [
+    "Bir tayanch rejadan maqsad funksiyasi yomonlashmaydigan qo'shni tayanch rejaga o'tiladi",
+    "Ruxsat etilgan sohaning barcha uchlari birdaniga tekshiriladi",
+    "Maqsad funksiyasining hosilasi nolga tenglashtiriladi",
+    "Cheklovlar soni bittaga kamaytiriladi"
+   ],
+   "e": "Simpleks usuli ko'pyoqning qo'shni uchlari bo'ylab yo'naltirilgan saralashdir."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Chiziqli dasturlashning ikkilangan masalasidagi o'zgaruvchilar soni nimaga teng?",
+   "a": [
+    "To'g'ri masaladagi cheklovlar soniga",
+    "To'g'ri masaladagi o'zgaruvchilar soniga",
+    "To'g'ri masala maqsad funksiyasidagi musbat koeffitsiyentlar soniga",
+    "Cheklovlar va o'zgaruvchilar sonlari ayirmasiga"
+   ],
+   "e": "To'g'ri masalaning har bir cheklovi ikkilangan masalaning bitta o'zgaruvchisiga mos keladi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Ikkilanish nazariyasining asosiy teoremasi nimani ta'kidlaydi?",
+   "a": [
+    "Ikkala masala optimal yechimga ega bo'lsa, ularning maqsad funksiyalari optimal qiymatlari teng bo'ladi",
+    "To'g'ri masala maksimumi ikkilangan masala minimumidan doimo qat'iy katta bo'ladi",
+    "Ikkilangan masalaning optimal o'zgaruvchilari doimo nolga teng bo'ladi",
+    "Ikkilangan masala to'g'ri masala bilan bir xil o'zgaruvchilarga ega bo'ladi"
+   ],
+   "e": "Asosiy teoremaga ko'ra F_max = G_min, ikkilangan baholar esa resurslarning qadrliligini ko'rsatadi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "3 ta ta'minotchi va 4 ta iste'molchidan iborat yopiq transport masalasining xosmas tayanch rejasida nechta band katak bo'ladi?",
+   "a": [
+    "6",
+    "7",
+    "12",
+    "5"
+   ],
+   "e": "Xosmas tayanch rejada band kataklar soni m + n − 1 = 3 + 4 − 1 = 6."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Transport masalasida jami zaxira 300 t, jami talab 250 t. Masala yopiq ko'rinishga qanday keltiriladi?",
+   "a": [
+    "Talabi 50 t ga teng, tariflari nolga teng soxta iste'molchi kiritiladi",
+    "Zaxirasi 50 t ga teng soxta ta'minotchi kiritiladi",
+    "Eng arzon yo'nalishdagi tarif 50 ga oshiriladi",
+    "Masala yechimga ega emas deb topiladi"
+   ],
+   "e": "Zaxira talabdan ortiq bo'lsa, ortiqcha yuk soxta iste'molchiga nol tarif bilan \"yuboriladi\"."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Quyidagilardan qaysi biri transport masalasida boshlang'ich tayanch rejani tuzish usuli EMAS?",
+   "a": [
+    "Potensiallar usuli",
+    "Shimoli-g'arbiy burchak usuli",
+    "Minimal element usuli",
+    "Fogel usuli"
+   ],
+   "e": "Potensiallar usuli tayyor tayanch rejani optimallikka tekshirish va yaxshilash uchun qo'llaniladi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Transport masalasini potensiallar usulida yechishda band kataklar uchun qaysi tenglik bajariladi?",
+   "a": [
+    "uᵢ + vⱼ = cᵢⱼ",
+    "uᵢ − vⱼ = cᵢⱼ",
+    "uᵢ·vⱼ = cᵢⱼ",
+    "uᵢ + vⱼ = 0"
+   ],
+   "e": "Potensiallar band kataklar tariflari orqali uᵢ + vⱼ = cᵢⱼ sistemadan topiladi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Doimiy xarajatlar 1 200 000 so'm, mahsulot birligi narxi 8 000 so'm, o'zgaruvchan xarajat birligiga 5 000 so'm. Zararsizlik nuqtasi necha dona?",
+   "a": [
+    "400 dona",
+    "150 dona",
+    "240 dona",
+    "92 dona"
+   ],
+   "e": "q = FC/(p − v) = 1 200 000/(8 000 − 5 000) = 400 dona."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Talab D = 120 − 3p, taklif S = 2p + 20. Muvozanat narx va muvozanat miqdor qaysi?",
+   "a": [
+    "p = 20, q = 60",
+    "p = 28, q = 36",
+    "p = 25, q = 45",
+    "p = 20, q = 100"
+   ],
+   "e": "120 − 3p = 2p + 20 dan p = 20, q = 120 − 60 = 60."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Talab D = 120 − 3p, taklif S = 2p + 20. Ishlab chiqaruvchiga mahsulot birligi uchun 5 so'm soliq solinsa, yangi muvozanat narx (xaridor to'laydigan) qancha bo'ladi?",
+   "a": [
+    "22",
+    "25",
+    "18",
+    "20"
+   ],
+   "e": "Taklif S = 2(p − 5) + 20 = 2p + 10 ga siljiydi, 120 − 3p = 2p + 10 dan p = 22."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Talab narx bo'yicha elastik (|E| > 1). Narx biroz pasaytirilsa, sotuvchining umumiy tushumi qanday o'zgaradi?",
+   "a": [
+    "Ortadi, chunki sotuv hajmi narxga nisbatan kattaroq foizga o'sadi",
+    "Kamayadi, chunki mahsulot birligi arzonlashadi",
+    "O'zgarmaydi, chunki narx va miqdor teng foizga o'zgaradi",
+    "Narx o'zgarishiga bog'liq bo'lmaydi"
+   ],
+   "e": "Elastik talabda miqdorning nisbiy o'sishi narxning nisbiy pasayishidan katta, shuning uchun p·q ortadi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Kobb–Duglas funksiyasi Q = A·K^0,4·L^0,7 uchun masshtab samarasi qanday?",
+   "a": [
+    "O'suvchi, chunki daraja ko'rsatkichlari yig'indisi 1 dan katta",
+    "Kamayuvchi, chunki ko'rsatkichlarning har biri 1 dan kichik",
+    "O'zgarmas, chunki funksiya bir jinsli",
+    "Kamayuvchi, chunki K ning ko'rsatkichi L nikidan kichik"
+   ],
+   "e": "0,4 + 0,7 = 1,1 > 1, resurslar k marta oshirilsa ishlab chiqarish k^1,1 marta, ya'ni tezroq ortadi."
+  },
+  {
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Q = 10·K^0,5·L^0,5, K = 16, L = 4 bo'lganda mehnatning chegaraviy mahsuloti nechaga teng?",
+   "a": [
+    "10",
+    "20",
     "5",
     "40"
    ],
-   "e": "det(kA) = kⁿ det A, n = 2."
+   "e": "MP_L = 5·K^0,5·L^(−0,5) = 5·4/2 = 10; 20 esa mehnatning o'rtacha mahsuloti (80/4)."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[1, 2, 3], [4, 5, 6], [7, 8, 9]] matritsaning determinanti qancha?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Har yil oxirida 100 000 so'mdan 3 yil davomida yillik 10% murakkab foiz bilan hisobga qo'yiladi. 3-yil oxiridagi jamg'arma qancha?",
    "a": [
-    "0",
-    "45",
-    "−3",
-    "15"
+    "331 000 so'm",
+    "300 000 so'm",
+    "330 000 so'm",
+    "364 100 so'm"
    ],
-   "e": "Satrlar chiziqli bog'liq."
+   "e": "Postnumerando annuitetning kelajak qiymati 100 000·(1,1³ − 1)/0,1 = 331 000; 364 100 yil boshidagi to'lovlarga mos."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "Matritsa elementar almashtirishlari nimaga ta'sir qilmaydi?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Nominal yillik stavka 15%, inflyatsiya 10%. Fisher formulasi bo'yicha aniq real foiz stavkasi taxminan nechaga teng?",
    "a": [
-    "Matritsa rangiga",
-    "Matritsa elementlarining qiymatlariga",
-    "Matritsa determinantining ishorasiga har doim",
-    "Matritsa elementlari yig'indisiga"
+    "≈ 4,55%",
+    "5%",
+    "25%",
+    "≈ 3,5%"
    ],
-   "e": "Rang saqlanadi."
+   "e": "r = (1 + 0,15)/(1 + 0,10) − 1 ≈ 0,0455; 5% faqat taqribiy ayirma natijasi."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "Nol matritsa deb qanday matritsaga aytiladi?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Mahsulot narxi 20% ga oshirildi. Avvalgi narxga qaytarish uchun yangi narxni necha foizga kamaytirish kerak?",
    "a": [
-    "Barcha elementlari nolga teng",
-    "Diagonal elementlari nolga teng",
-    "Determinanti birga teng",
-    "Faqat bitta elementi nol"
+    "≈ 16,7%",
+    "20%",
+    "25%",
+    "18%"
    ],
-   "e": "O."
+   "e": "Yangi narx 1,2p, kerakli kamaytirish 0,2p/1,2p = 1/6 ≈ 16,7%."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "Diagonal matritsa nima?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Yillik talab 1800 dona, bitta buyurtma xarajati 100 000 so'm, bir dona mahsulotni bir yil saqlash xarajati 1 000 so'm. Uilson formulasi bo'yicha optimal buyurtma hajmi qancha?",
    "a": [
-    "Bosh diagonaldan tashqari elementlari nol",
-    "Barcha elementlari bir xil son bo'lgan matritsa",
-    "Faqat bitta satrdan iborat matritsa",
-    "Barcha elementlari musbat matritsa"
+    "600 dona",
+    "424 dona",
+    "849 dona",
+    "360 000 dona"
    ],
-   "e": "Masalan, birlik matritsa."
+   "e": "Q* = √(2DS/H) = √(2·1800·100 000/1000) = √360 000 = 600."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "Matritsaning xos qiymatlari qaysi tenglamadan topiladi?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Loyihada A (3 kun) va B (5 kun) ishlar parallel bajariladi, C ish (4 kun) ikkalasi tugagach boshlanadi. Loyihaning eng qisqa bajarilish muddati qancha?",
    "a": [
-    "det(A − λE) = 0",
-    "det A = λ",
-    "A + λ = 0",
-    "A·λ = E"
+    "9 kun",
+    "12 kun",
+    "7 kun",
+    "8 kun"
    ],
-   "e": "Xarakteristik tenglama."
+   "e": "Kritik yo'l B → C bo'lib, uning davomiyligi 5 + 4 = 9 kun."
   },
   {
-   "b": "Matritsalar va determinantlar",
-   "q": "[[2, 0], [0, 3]] matritsaning xos qiymatlari qaysilar?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Tarmoqli grafikda kritik yo'lda yotgan ishlarning vaqt zaxirasi haqida qaysi tasdiq to'g'ri?",
    "a": [
-    "2 va 3",
-    "0 va 5",
-    "6 va 1",
-    "1 va 1"
+    "Zaxira nolga teng, bu ishlarning kechikishi butun loyihani kechiktiradi",
+    "Zaxira eng katta bo'ladi, ularni istalgancha kechiktirish mumkin",
+    "Zaxira loyihaning umumiy muddatiga teng bo'ladi",
+    "Zaxira barcha ishlar uchun bir xil va musbat bo'ladi"
    ],
-   "e": "Diagonal matritsada diagonal elementlar."
+   "e": "Kritik yo'l eng uzun yo'l bo'lgani uchun undagi ishlarda vaqt zaxirasi bo'lmaydi."
   },
   {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "a = (1; 2; 2) vektorning uzunligi qancha?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "To'lov matritsasi [3 5; 2 1] bo'lgan matritsali o'yinning qiymati nechaga teng?",
    "a": [
     "3",
     "5",
-    "9",
-    "√5"
+    "2",
+    "1"
    ],
-   "e": "√(1 + 4 + 4)."
+   "e": "Quyi qiymat max(min satr) = max(3; 1) = 3, yuqori qiymat min(max ustun) = min(3; 5) = 3, egar nuqta mavjud."
   },
   {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Ikki vektorning vektor ko'paytmasi moduli nimaga teng?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Matritsali o'yinda quyi qiymat yuqori qiymatdan kichik (α < β) bo'lsa, qanday xulosa chiqariladi?",
    "a": [
-    "Ularga qurilgan parallelogramm yuziga",
-    "Ikki vektorning skalyar ko'paytmasiga",
-    "Vektorlar uzunliklarining yig'indisiga",
-    "Har doim nolga"
+    "Egar nuqta yo'q va o'yin aralash strategiyalarda yechiladi",
+    "O'yin qiymati nolga teng",
+    "O'yin umuman yechimga ega emas",
+    "Birinchi o'yinchi har doim yutqazadi"
    ],
-   "e": "|a × b| = |a||b|sin φ."
+   "e": "Fon Neyman teoremasiga ko'ra har qanday chekli o'yin aralash strategiyalarda yechimga ega."
   },
   {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Uch vektorning aralash ko'paytmasi nimani beradi?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Bir kanalli ommaviy xizmat tizimida talablar oqimi intensivligi λ = 4 (soatiga), xizmat intensivligi μ = 5 (soatiga). Tizimning bo'sh turish ehtimoli qancha (M/M/1 model)?",
    "a": [
-    "Parallelepiped hajmini",
-    "Uchburchak perimetrini",
-    "Vektorlar yig'indisini",
-    "Burchaklar yig'indisini"
+    "0,2",
+    "0,8",
+    "1,25",
+    "0,25"
    ],
-   "e": "Nolga teng bo'lsa — vektorlar komplanar."
+   "e": "Yuklanish ρ = λ/μ = 0,8, bo'sh turish ehtimoli P₀ = 1 − ρ = 0,2."
   },
   {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "a = (2; 3) vektorni 3 ga ko'paytirsak nima hosil bo'ladi?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Leontyev modelida manfiy bo'lmagan A matritsa produktiv bo'lishining yetarli sharti qaysi?",
    "a": [
-    "(6; 9)",
-    "(5; 6)",
-    "(2; 9)",
-    "(6; 3)"
+    "A ning har bir ustuni elementlari yig'indisi 1 dan kichik bo'lishi",
+    "A ning determinanti 1 dan katta bo'lishi",
+    "A ning simmetrik matritsa bo'lishi",
+    "A ning har bir elementi birdan oshiq bo'lishi"
    ],
-   "e": "Har bir koordinata ko'paytiriladi."
+   "e": "Ustunlar yig'indilari 1 dan kichik bo'lsa, (E − A)⁻¹ mavjud va manfiy emas, ya'ni har qanday yakuniy talab qondiriladi."
   },
   {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "To'g'ri chiziqning umumiy tenglamasi qanday?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Ikki tarmoqli Leontyev modelida A = [0,2 0,1; 0,3 0,4], yakuniy mahsulot y = (60; 90). Yalpi mahsulot vektori x qaysi?",
    "a": [
-    "Ax + By + C = 0",
-    "y = ax² + bx + c",
-    "x² + y² = R²",
-    "xy = k"
+    "(100; 200)",
+    "(200; 100)",
+    "(75; 150)",
+    "(60; 90)"
    ],
-   "e": "A va B bir vaqtda nol emas."
+   "e": "(E − A)x = y: 0,8·100 − 0,1·200 = 60 va −0,3·100 + 0,6·200 = 90 tengliklar bajariladi."
   },
   {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "(0; 0) va (2; 4) nuqtalardan o'tuvchi to'g'ri chiziq tenglamasi qanday?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "O'rtacha xarajat funksiyasi AC(q) = q + 400/q. O'rtacha xarajat qaysi ishlab chiqarish hajmida minimal bo'ladi?",
    "a": [
-    "y = 2x",
-    "y = x + 2",
-    "y = 4x",
-    "y = x/2"
-   ],
-   "e": "k = 4/2."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "y = −x + 4 to'g'ri chiziq Ox o'qini qaysi nuqtada kesadi?",
-   "a": [
-    "(4; 0)",
-    "(0; 4)",
-    "(−4; 0)",
-    "(1; 0)"
-   ],
-   "e": "y = 0."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "y = x² − 4x + 3 parabola uchining koordinatalari qanday?",
-   "a": [
-    "(2; −1)",
-    "(−2; 15)",
-    "(4; 3)",
-    "(0; 3)"
-   ],
-   "e": "x₀ = −b/2a = 2."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Tekislikning umumiy tenglamasi qanday?",
-   "a": [
-    "Ax + By + Cz + D = 0",
-    "Ax + By = 0",
-    "x² + y² + z² = R²",
-    "z = x²"
-   ],
-   "e": "(A; B; C) — normal vektor."
-  },
-  {
-   "b": "Vektorlar va analitik geometriya",
-   "q": "Ellipsning ekssentrisiteti qanday oraliqda bo'ladi?",
-   "a": [
-    "0 ≤ e < 1",
-    "e > 1",
-    "e = 1",
-    "e < 0"
-   ],
-   "e": "Aylanada e = 0, parabolada e = 1."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Ishlab chiqarish funksiyasi nimani ifodalaydi?",
-   "a": [
-    "Resurs va mahsulot bog'lanishini",
-    "Faqat mahsulot narxini",
-    "Faqat ishchilar sonini",
-    "Faqat soliq miqdorini"
-   ],
-   "e": "Masalan, Kobb–Duglas funksiyasi."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Kobb–Duglas ishlab chiqarish funksiyasi qanday ko'rinishda?",
-   "a": [
-    "Q = A·K^α·L^β",
-    "Q = K + L",
-    "Q = A/(K·L)",
-    "Q = K² − L²"
-   ],
-   "e": "K — kapital, L — mehnat."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Chegaraviy daromad nima?",
-   "a": [
-    "Daromad funksiyasining hosilasi",
-    "Daromadning integrali",
-    "O'rtacha daromad",
-    "Umumiy xarajat"
-   ],
-   "e": "MR = R′(q)."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "R(q) = 100q − q² daromad funksiyasi uchun maksimal daromad qaysi q da?",
-   "a": [
-    "q = 50",
-    "q = 100",
-    "q = 25",
+    "q = 20",
+    "q = 400",
+    "q = 40",
     "q = 10"
    ],
-   "e": "R′ = 100 − 2q = 0."
+   "e": "AC′ = 1 − 400/q² = 0 dan q = 20, bunda AC = 40."
   },
   {
-   "b": "Iqtisodiy masalalar",
-   "q": "Talabning narx bo'yicha elastikligi |E| > 1 bo'lsa talab qanday?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "O'rtacha xarajat qaysi nuqtada o'zining minimal qiymatiga erishadi?",
    "a": [
-    "Elastik",
-    "Noelastik",
-    "Birlik elastik",
-    "Mutlaq noelastik"
+    "Chegaraviy xarajat o'rtacha xarajatga teng bo'lgan nuqtada",
+    "Chegaraviy xarajat nolga teng bo'lgan nuqtada",
+    "Umumiy xarajat maksimal bo'lgan nuqtada",
+    "Doimiy xarajatlar nolga teng bo'lgan nuqtada"
    ],
-   "e": "Narx o'zgarishiga sezgir."
+   "e": "(C/q)′ = (C′q − C)/q² = 0 shartdan MC = C/q = AC."
   },
   {
-   "b": "Iqtisodiy masalalar",
-   "q": "Xarajat C = 2q² + 10 bo'lsa, q = 5 da chegaraviy xarajat qancha?",
+   "b": "Iqtisodiy-matematik masalalar",
+   "q": "Nominal qiymati 5 000 000 so'm bo'lgan veksel to'lov muddatidan 6 oy oldin yillik 20% hisob (bank) stavkasi bo'yicha hisobga olindi. Veksel egasi qancha oladi?",
    "a": [
-    "20",
-    "60",
-    "10",
-    "50"
+    "4 500 000 so'm",
+    "4 000 000 so'm",
+    "4 545 455 so'm",
+    "4 166 667 so'm"
    ],
-   "e": "C′ = 4q."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Yillik inflyatsiya 10%, nominal foiz 15% bo'lsa, real foiz taxminan qancha?",
-   "a": [
-    "5%",
-    "25%",
-    "1,5%",
-    "10%"
-   ],
-   "e": "Taxminan ayirma."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Annuitet nima?",
-   "a": [
-    "Teng davriy to'lovlar oqimi",
-    "Bir martalik katta hajmdagi to'lov",
-    "Soliq to'lovining bir turi",
-    "Chet el valyutasi turi"
-   ],
-   "e": "Kredit to'lovlarida."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Matritsali o'yinlar nazariyasida \"egar nuqta\" nima?",
-   "a": [
-    "Sof strategiyalarda o'yin qiymati",
-    "O'yin tugashi nuqtasi",
-    "O'yinchining yutqazishi",
-    "Tasodifiy tanlov"
-   ],
-   "e": "Maksimin = minimaks."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Ommaviy xizmat ko'rsatish nazariyasi nimani o'rganadi?",
-   "a": [
-    "Navbatlar va xizmat tizimlarini",
-    "Faqat matritsalar va determinantlarni",
-    "Faqat geometrik shakllarni",
-    "Faqat funksiya hosilalarini"
-   ],
-   "e": "Bank, do'kon, telefon tarmoqlari."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Tarmoqli rejalashtirishda \"kritik yo'l\" nima?",
-   "a": [
-    "Eng uzun yo'l",
-    "Eng qisqa yo'l",
-    "Eng arzon yo'l",
-    "Ishlatilmaydigan yo'l"
-   ],
-   "e": "Kritik yo'l usuli (CPM)."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Zaxiralarni boshqarishda Uilson formulasi nimani aniqlaydi?",
-   "a": [
-    "Buyurtmaning optimal hajmini",
-    "Korxonadagi ishchilarning optimal sonini",
-    "Mahsulotning sotish narxini",
-    "Soliq stavkasini"
-   ],
-   "e": "EOQ modeli."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Iqtisodiy matematik modelning birinchi bosqichi nima?",
-   "a": [
-    "Masalani matematik ifodalash",
-    "Darhol natijani yozish",
-    "Kompyuterni yoqish",
-    "Hisobotni chop etish"
-   ],
-   "e": "So'ng yechish va tahlil."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Chiziqli dasturlashda maqsad funksiyasi F = 3x + 2y, uchlar (0; 0), (4; 0), (0; 5), (2; 3). Maksimum qancha?",
-   "a": [
-    "12",
-    "10",
-    "15",
-    "0"
-   ],
-   "e": "(4; 0): 12; (0; 5): 10; (2; 3): 12 — maksimum 12."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "36 ta kartadan tavakkal olingan karta tuz bo'lish ehtimoli qancha (4 ta tuz)?",
-   "a": [
-    "1/9",
-    "1/36",
-    "1/4",
-    "4/9"
-   ],
-   "e": "4/36."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Ikki kubik tashlanganda ochkolar yig'indisi 7 bo'lish ehtimoli qancha?",
-   "a": [
-    "1/6",
-    "1/12",
-    "7/36",
-    "1/36"
-   ],
-   "e": "6 ta qulay hol / 36."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "Ikki kubik tashlanganda ikkalasida 6 tushish ehtimoli qancha?",
-   "a": [
-    "1/36",
-    "1/6",
-    "1/12",
-    "2/6"
-   ],
-   "e": "1/6 · 1/6."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "10 ta detaldan 2 tasi nuqsonli. Tavakkal olingan detal sifatli bo'lish ehtimoli qancha?",
-   "a": [
-    "0,8",
-    "0,2",
-    "0,5",
-    "0,1"
-   ],
-   "e": "8/10."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "6 kishidan 2 kishilik guruhni necha usulda tanlash mumkin?",
-   "a": [
-    "15",
-    "30",
-    "12",
-    "36"
-   ],
-   "e": "C₆²."
-  },
-  {
-   "b": "Ehtimollar nazariyasi",
-   "q": "3 ta raqamdan (1, 2, 3) takrorlanmaydigan uch xonali sonlar nechta tuzish mumkin?",
-   "a": [
-    "6",
-    "9",
-    "27",
-    "3"
-   ],
-   "e": "3!."
-  },
-  {
-   "b": "Matematik statistika",
-   "q": "Tanlanmada 5 ta qiymat: 10, 12, 14, 16, 18. O'rta arifmetik qancha?",
-   "a": [
-    "14",
-    "12",
-    "16",
-    "70"
-   ],
-   "e": "70/5."
-  },
-  {
-   "b": "Matematik statistika",
-   "q": "Ko'rsatkich 2023-yilda 100, 2024-yilda 110 bo'ldi. Mutlaq o'sish qancha?",
-   "a": [
-    "10",
-    "110",
-    "1,1",
-    "210"
-   ],
-   "e": "110 − 100."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "Mahsulot narxi 10% ga arzonlashdi va 900 so'm bo'ldi. Dastlabki narx qancha edi?",
-   "a": [
-    "1000 so'm",
-    "990 so'm",
-    "810 so'm",
-    "1100 so'm"
-   ],
-   "e": "900/0,9."
-  },
-  {
-   "b": "Iqtisodiy masalalar",
-   "q": "500 000 so'm 4 oyga yillik 24% oddiy foiz bilan qo'yildi. Foiz daromadi qancha?",
-   "a": [
-    "40 000 so'm",
-    "120 000 so'm",
-    "24 000 so'm",
-    "480 000 so'm"
-   ],
-   "e": "500 000·0,24·4/12."
+   "e": "Bank diskonti D = S·d·t = 5 000 000·0,2·0,5 = 500 000, egasi 4 500 000 so'm oladi; 4 545 455 – matematik diskontlash natijasi."
   }
  ]
 }
