@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Maishiy texnika elektr jihozlarini sozlash, ta'mirlash va ishlatish",
+ "turi": "maxsus",
+ "manba": "Maishiy texnika elektr jihozlarini sozlash, ta'mirlash va ishlatish fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: 11 ta mazmun sohasi (elektr motorlar, qizdirish buyumlari, uskunalarni tanlash, ta'mirlash har biri 10%; texnik diagnostika, mikroiqlim asboblari, uy ro'zg'or buyumlarini ta'mirlash 7,5%; elektr nasoslar 5%; ekspluatatsiyaning umumiy muammolari 10%, ekspluatatsiya sharoitlari 12,5%, qishloq va suv xo'jaligi uskunalari 10%); kognitiv darajalar 20/60/20; test turlari Y1 (yagona javob), Y2 (bir nechta to'g'ri javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: Muzafarov Sh.M., Batqrova L.A. Uy-ro'zg'or elektrotexnik buyumlari (2012); Raxmatov A.D. va boshq. Elektr uskunalar ekspluatatsiyasi va ta'mirlash (2009); Eroshenko G.P. va boshq. Ekspluatatsiya elektrooborudovaniya (2013); Katsman M.M. Elektricheskie mashiny (2017)",
+ "kalit": "maishiy texnika elektr motor qizdirish ta'mirlash ekspluatatsiya diagnostika nasos konditsioner izolyatsiya kondensator",
+ "savollar": [
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Faqat bitta (ishchi) chulg'ami tarmoqqa ulangan bir fazali asinxron motor qo'zg'almas holatdan o'zi yurib keta olmasligining asosiy sababi nimada?",
+   "a": [
+    "Chulg'am pulsatsiyalanuvchi maydon hosil qiladi va uning qarama-qarshi aylanuvchi ikki tashkil etuvchisi rotorga teng va qarama-qarshi moment beradi",
+    "Rotor chulg'amida EYuK induksiyalanmaydi, chunki stator maydoni rotor bilan sinxron aylanadi",
+    "Stator chulg'amining induktiv qarshiligi juda katta bo'lgani uchun ishga tushirish toki deyarli nolga teng bo'ladi",
+    "Stator maydoni aylanuvchi bo'ladi, ammo uning aylanish chastotasi rotor inersiyasini yengishga yetmaydi"
+   ],
+   "e": "Pulsatsiyalanuvchi maydonni teng amplitudali ikki qarama-qarshi aylanuvchi maydon yig'indisi deb qarash mumkin, qo'zg'almas rotorda ularning momentlari o'zaro muvozanatlashadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Bir fazali asinxron motorda ishga tushirish (yordamchi) chulg'ami stator pazlarida asosiy chulg'amga nisbatan qanday joylashtiriladi?",
+   "a": [
+    "Asosiy chulg'am o'qiga nisbatan fazoda 90 elektr gradusga siljitilgan holda",
+    "Asosiy chulg'am bilan bir xil pazlarda, uning o'qi bo'ylab ketma-ket holda",
+    "Asosiy chulg'am o'qiga nisbatan fazoda 120 elektr gradusga siljitilgan holda",
+    "Asosiy chulg'am o'qiga nisbatan 180 elektr gradusga, qarama-qarshi yo'nalishda"
+   ],
+   "e": "Aylanuvchi maydon hosil bo'lishi uchun chulg'amlar fazoda 90 el. gradusga siljigan va ulardagi toklar vaqt bo'yicha fazaga siljigan bo'lishi kerak."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Kondensator yordamida ishga tushiriladigan bir fazali motor normal yurib ketgach ham ishga tushirish chulg'ami kuchli qizib, motor g'uvillayapti. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Markazdan qochma uzgich (yoki ishga tushirish relesi) kontaktlari yopishib qolib, yordamchi faza uzilmayapti",
+    "Ishchi chulg'amda uzilish bo'lib, motor faqat yordamchi chulg'am hisobiga aylanmoqda",
+    "Ishga tushirish kondensatori sig'imini yo'qotgan, shuning uchun faza siljishi kamaygan",
+    "Rotor sterjenlaridan biri uzilgani sababli sirpanish nominaldan ikki baravar kamaygan"
+   ],
+   "e": "Ishga tushirish chulg'ami qisqa muddatli rejimga hisoblangan, u uzilmasa tez qiziydi; buning odatiy sababi uzgich yoki rele kontaktlarining yopishib qolishidir."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Uy ventilyatorlari va konditsioner ventilyatorlarida ko'pincha doimiy ulangan (ishchi) kondensatorli motor qo'llanilishini qanday asoslash mumkin?",
+   "a": [
+    "Bunday motor ishga tushirish momenti kichik bo'lsa-da, ish rejimida cosφ va FIK yuqori, shovqini kam; ventilyatorga esa katta ishga tushirish momenti talab qilinmaydi",
+    "Bunday motorning ishga tushirish momenti nominaldan 3–4 marta katta bo'lib, og'ir yuklamali ventilyatorni tez yurgizadi",
+    "Bunday motorda markazdan qochma uzgich bo'lgani uchun ishga tushirish toki uch fazali motornikidan kichik bo'ladi",
+    "Bunday motorning aylanish chastotasi yuklamaga bog'liq bo'lmagani sababli ventilyator havo sarfi doimiy saqlanadi"
+   ],
+   "e": "Ishchi kondensator yordamchi fazani doimo ulab turib aylanuvchi maydonni yaxshilaydi, natijada energetik ko'rsatkichlar yuqori bo'ladi, ishga tushirish momenti esa ventilyator yuklamasi uchun yetarli."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Uch fazali motor (220/380 V, chulg'amlar uchburchak ulangan, faza toki bo'yicha nominal tok 5 A) bir fazali 220 V tarmoqqa ulanmoqda. Cish = 4800·I/U formulasi bo'yicha ishchi kondensator sig'imi taxminan qancha bo'ladi?",
+   "a": [
+    "≈ 109 mkF",
+    "≈ 64 mkF",
+    "≈ 218 mkF",
+    "≈ 327 mkF"
+   ],
+   "e": "4800·5/220 ≈ 109 mkF; 64 mkF yulduz sxemasi formulasi (2800·I/U) natijasi, 218–327 mkF esa ishga tushirish sig'imiga xos qiymatlar."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Uch fazali motorni bir fazali tarmoqda og'ir yuklama bilan ishga tushirish kerak bo'lsa, ishga tushirish kondensatori qanday tanlanadi va ulanadi?",
+   "a": [
+    "Sig'imi ishchi kondensatornikidan taxminan 2–3 marta katta olinib, unga parallel ulanadi va motor yurib ketgach uziladi",
+    "Sig'imi ishchi kondensatornikiga teng olinib, unga ketma-ket ulanadi va doimiy ulangan holda qoldiriladi",
+    "Sig'imi ishchi kondensatornikidan 2–3 marta kichik olinib, unga parallel ulanadi va ish rejimida ham qoldiriladi",
+    "Sig'imi ishchi kondensatornikidan 5–10 marta katta olinib, motor chulg'amiga ketma-ket ulanadi va ishga tushgach shuntlanadi"
+   ],
+   "e": "Ishga tushirish paytida katta sig'im faza siljishini va momentni oshiradi, ish rejimida esa ortiqcha sig'im chulg'amni qizdirgani uchun u uziladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "220 V tarmoqda ishlaydigan motor uchun ishchi kondensator sifatida qaysi kondensatorni tanlash to'g'ri?",
+   "a": [
+    "Nominal kuchlanishi 400–450 V bo'lgan, o'zgaruvchan tokka mo'ljallangan qutbsiz plyonkali kondensator",
+    "Nominal kuchlanishi 250 V bo'lgan, sig'imi mos keladigan qutbli alyuminiy elektrolitik kondensator",
+    "Nominal kuchlanishi 450 V bo'lgan, doimiy tok filtrlari uchun mo'ljallangan qutbli elektrolitik kondensator",
+    "Nominal kuchlanishi 50 V bo'lgan, yuqori chastotali zanjirlar uchun mo'ljallangan keramik kondensator"
+   ],
+   "e": "Ish rejimida kondensator doimiy o'zgaruvchan kuchlanish ostida bo'ladi, shuning uchun u qutbsiz bo'lishi va nominal kuchlanishi tarmoq amplitudasidan (≈311 V) ancha yuqori bo'lishi kerak."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Kondensatorli bir fazali motor kir yuvish mashinasida teskari tomonga aylanishi kerak. Buning uchun ulanishda qanday o'zgartirish kiritiladi?",
+   "a": [
+    "Ishchi chulg'amga nisbatan yordamchi chulg'am (kondensatorli zanjir) uchlarining o'rni almashtiriladi",
+    "Tarmoqdan keladigan faza va nol simlarining motor qisqichlaridagi o'rni almashtiriladi",
+    "Kondensator sig'imi ikki baravar oshirilib, u ishchi chulg'amga ketma-ket ulanadi",
+    "Ishchi va yordamchi chulg'amlar umumiy nuqtadan ajratilib, o'zaro parallel ulanadi"
+   ],
+   "e": "Aylanish yo'nalishini bir chulg'am tokining fazasi boshqasiga nisbatan qaysi tomonga siljigani belgilaydi; bitta chulg'am uchlarini almashtirish shu siljishni teskarisiga o'zgartiradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Ekranlangan qutbli bir fazali asinxron motorda qutbning bir qismiga kiygizilgan qisqa tutashtirilgan mis o'ram (halqa) qanday vazifani bajaradi?",
+   "a": [
+    "Qutbning shu qismidagi magnit oqimini fazaga kechiktirib, siljigan oqimlar hisobiga aylanuvchi (elliptik) maydon hosil qiladi",
+    "Stator po'latidagi uyurma toklarni so'ndirib, motorning salt ishlash isrofini kamaytiradi",
+    "Rotorning qutb ostidagi magnit tortilishini kamaytirib, podshipniklarni radial kuchdan himoyalaydi",
+    "Chulg'am qizib ketganda erib, termik saqlagich vazifasini bajaradi va motorni tarmoqdan uzadi"
+   ],
+   "e": "Qisqa tutashtirilgan o'ramdagi induksion tok ekranlangan qismdagi oqimni kechiktiradi, natijada oqimlar fazoda ham, vaqtda ham siljiydi va ishga tushirish momenti paydo bo'ladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Ekranlangan qutbli motorni kondensatorli motor bilan solishtirganda qaysi xulosa to'g'ri bo'ladi?",
+   "a": [
+    "U tuzilishi sodda va arzon, ammo FIK va ishga tushirish momenti past, aylanish yo'nalishini chulg'am uchlarini almashtirib o'zgartirib bo'lmaydi",
+    "U FIK yuqori va ishga tushirish momenti katta, shuning uchun muzlatkich kompressorlarida asosiy motor sifatida ishlatiladi",
+    "U kollektor va cho'tkalari borligi sababli murakkab, ammo aylanish chastotasini keng diapazonda silliq rostlash imkonini beradi",
+    "U tuzilishi murakkab va qimmat, lekin har qanday yuklamada sinxron tezlikda aylanib, aylanish chastotasini saqlaydi"
+   ],
+   "e": "Ekranlangan qutbli motor faqat kam quvvatli yuritmalarda (kichik ventilyatorlar va h.k.) qo'llanadi, chunki isroflari katta va yo'nalishi qutb konstruksiyasi bilan belgilangan."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Universal kollektorli motor o'zgaruvchan tokda ham bir yo'nalishda moment hosil qila olishining sababi nimada?",
+   "a": [
+    "Qo'zg'atish va yakor chulg'amlari ketma-ket ulangani uchun ulardagi tok yo'nalishi bir vaqtda o'zgarib, moment ishorasi saqlanadi",
+    "Kollektor o'zgaruvchan tokni to'g'rilab, yakor chulg'amiga faqat bir yo'nalishli tok beradi",
+    "Qo'zg'atish chulg'ami parallel ulangani sababli uning oqimi tarmoq kuchlanishiga nisbatan 90° ga siljiydi",
+    "Statorda doimiy magnitlar bo'lgani uchun qo'zg'atish oqimi tok yo'nalishiga bog'liq bo'lmaydi"
+   ],
+   "e": "Moment oqim va yakor toki ko'paytmasiga proporsional; ketma-ket ulanishda ikkalasi bir vaqtda ishorasini o'zgartiradi, ko'paytma esa musbat qoladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Changyutgichdagi universal motorning aylanish chastotasi havo yo'li to'silganda (chang xalta to'lganda) sezilarli oshib ketadi. Bu motorning qaysi xususiyati bilan bog'liq?",
+   "a": [
+    "Ketma-ket qo'zg'atishli motorning mexanik tavsifi yumshoq: yuklama kamayganda tok va oqim kamayib, tezlik keskin ortadi",
+    "Asinxron motorning mexanik tavsifi qattiq bo'lib, yuklama kamayganda sirpanish manfiy qiymatga o'tadi",
+    "Parallel qo'zg'atishli motorda yuklama kamayganda qo'zg'atish toki ortadi va tezlik oshadi",
+    "Sinxron motor yuklamasi kamayganda yuklama burchagi kamayib, rotor sinxron tezlikdan oshib ketadi"
+   ],
+   "e": "Havo oqimi to'silganda ventilyator yuklamasi kamayadi; ketma-ket qo'zg'atishli motorda bu oqimning kamayishiga va tezlikning ortishiga olib keladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Elektr drel yoki mikserdagi universal motorning aylanish chastotasi ko'pincha qanday usulda silliq rostlanadi?",
+   "a": [
+    "Simistorli (triakli) fazaviy boshqaruv bilan motorga beriladigan kuchlanishning ta'sir etuvchi qiymatini o'zgartirib",
+    "Tarmoq chastotasini chastota o'zgartkich yordamida 50 Hz dan 400 Hz gacha oshirib-kamaytirib",
+    "Stator qutblari sonini qutblarni qayta ulash orqali 2 dan 4 ga, 4 dan 8 ga o'zgartirib",
+    "Rotor zanjiriga reostat ulab, uning faol qarshiligini bosqichma-bosqich oshirib"
+   ],
+   "e": "Universal motor tezligi beriladigan kuchlanishga kuchli bog'liq, simistorli regulyator esa ochilish burchagini o'zgartirib kuchlanishni silliq rostlaydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Stator chulg'ami to'rt qutbli (2p = 4) bo'lgan asinxron motor 50 Hz tarmoqda ishlaydi. Uning magnit maydonining sinxron aylanish chastotasi qancha?",
+   "a": [
+    "1500 ayl/min",
+    "3000 ayl/min",
+    "1000 ayl/min",
+    "1450 ayl/min"
+   ],
+   "e": "n0 = 60f/p = 60·50/2 = 1500 ayl/min; 1450 ayl/min esa sirpanishni hisobga olgan rotor tezligiga xos qiymat."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Sinxron chastotasi 1500 ayl/min bo'lgan asinxron motor rotori 1425 ayl/min tezlikda aylanmoqda. Sirpanish qancha?",
+   "a": [
+    "0,05 (5 %)",
+    "0,053 (5,3 %)",
+    "0,075 (7,5 %)",
+    "0,95 (95 %)"
+   ],
+   "e": "s = (n0 − n)/n0 = (1500 − 1425)/1500 = 0,05; 0,053 esa farqni rotor tezligiga bo'lish xatosidan kelib chiqadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Zamonaviy muzlatkich kompressorining ishga tushirish relesi sifatida qo'llaniladigan posistor (PTC-rele) qanday ishlaydi?",
+   "a": [
+    "Tok o'tganda u qizib, qarshiligi keskin ortadi va ishga tushirish chulg'amidagi tokni amalda to'xtatadi",
+    "Tok o'tganda u soviydi va qarshiligi nolgacha kamayib, ishchi chulg'amni shuntlaydi",
+    "Harorat ortganda qarshiligi kamayib, ishga tushirish chulg'amiga to'liq tarmoq kuchlanishini uzatadi",
+    "Elektromagnit g'altagidagi tok ortganda yakorini tortib, kondensatorni ishchi chulg'amga parallel ulaydi"
+   ],
+   "e": "Posistor musbat harorat koeffitsiyentli rezistor bo'lib, ishga tushishdan so'ng qizib, qarshiligi keskin oshadi va yordamchi chulg'amni amalda uzib qo'yadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Muzlatkich kompressori ishga tushmayapti: har 1–2 daqiqada chiqillagan tovush eshitilib, himoya rele o'chiryapti. Tarmoq kuchlanishi normal, ohmmetr chulg'amlarning butunligini ko'rsatdi. Birinchi navbatda nimani tekshirish kerak?",
+   "a": [
+    "Ishga tushirish-himoya relesini: u ishga tushirish chulg'amini ulamayotgan bo'lishi mumkin (yoki kompressor mexanik tiqilgan)",
+    "Termostatni: uning kontaktlari ochiq qolib, kompressorga kuchlanish berilmayotgan bo'lishi mumkin",
+    "Eshik o'chirgichini: u yoritish chirog'i bilan birga kompressor zanjirini ham uzib qo'yayotgan bo'lishi mumkin",
+    "Muzlatish kamerasining isitgichini: u doimiy yoqilgani uchun kamerada harorat ko'tarilgan bo'lishi mumkin"
+   ],
+   "e": "Kompressorga kuchlanish kelib, himoya ortiqcha tokdan qayta-qayta ishlayotgani motor ishga tushmay qolganini bildiradi; buning odatiy sababi ishga tushirish relesi yoki mexanik tiqilish."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Kollektorli motorli kir yuvish mashinasida motor valiga o'rnatilgan taxogenerator (yoki Xoll datchigi) qanday vazifani bajaradi?",
+   "a": [
+    "Baraban aylanish chastotasi haqida signal berib, boshqaruv moduliga tezlikni rostlash va barqarorlashtirish imkonini beradi",
+    "Motor chulg'amlari haroratini o'lchab, qizib ketganda tarmoqdan uzish uchun signal beradi",
+    "Baraban muvozanatsizligi (disbalans) natijasida hosil bo'lgan tebranish amplitudasini bevosita o'lchaydi",
+    "Motor uchun qo'shimcha qo'zg'atish kuchlanishini ishlab chiqarib, kollektordagi uchqunlanishni kamaytiradi"
+   ],
+   "e": "Taxogenerator chiqish signalining chastotasi (amplitudasi) tezlikka proporsional bo'lib, boshqaruv bloki bu teskari aloqa orqali simistor ochilish burchagini o'zgartiradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Mikroto'lqinli pech likopchasini aylantiruvchi va taymer mexanizmlarida qo'llaniladigan doimiy magnitli sinxron mikromotorning asosiy afzalligi qaysi?",
+   "a": [
+    "Ruxsat etilgan yuklama chegarasida aylanish chastotasi tarmoq chastotasi bilan qat'iy belgilanib, yuklamaga bog'liq bo'lmaydi",
+    "Uning ishga tushirish momenti nominaldan bir necha marta katta bo'lib, og'ir mexanizmlarni yurgizishga mo'ljallangan",
+    "U kollektorli bo'lgani uchun aylanish tezligini kuchlanish orqali keng diapazonda silliq rostlash mumkin",
+    "Uning FIK asinxron motornikidan past, ammo qisqa vaqtli ortiqcha yuklamalarga juda chidamli bo'ladi"
+   ],
+   "e": "Sinxron motor rotori maydon bilan birga sinxron aylanadi, shuning uchun vaqt o'lchovi va bir maromdagi aylanish kerak bo'lgan qurilmalarda qo'llanadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Bir fazali asinxron motorlar haqidagi qaysi fikrlar to'g'ri: 1) faqat bitta chulg'amli motor ishga tushirish momentiga ega emas; 2) aylanib turgan rotorga ega bunday motor yuklama ostida ishlay oladi; 3) ishga tushirish momenti kondensator sig'imiga bog'liq emas; 4) uch fazali motor bir fazali tarmoqda ishlatilganda undan olinadigan quvvat nominaldan kamayadi; 5) ekranlangan qutbli motorlar eng yuqori FIK ga ega?",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Pulsatsiyalanuvchi maydonda ishga tushirish momenti yo'q, ammo aylanayotgan rotor bir tomonga moment oladi; bir fazali ulanishda uch fazali motor quvvati odatda 50–70% gacha kamayadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Universal kollektorli motorda cho'tkalar ostida kuchli uchqunlanish kuzatilmoqda. Quyidagilardan qaysilari bunga sabab bo'lishi mumkin: 1) cho'tkalar yeyilgan va prujinalar bosimi yetarli emas; 2) kollektor sirti iflos, ovallashgan; 3) plastinalar orasidagi mikanit kollektor sirtidan chiqib turibdi; 4) yakor seksiyalaridan birida o'ramlararo qisqa tutashuv bor; 5) motor korpusi himoya yerga ulangan?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4, 5",
+    "2, 3, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Kontakt bosimi, kollektor sirti holati va yakor chulg'ami nosozliklari kommutatsiyani buzadi; korpusni yerga ulash uchqunlanishga sabab bo'lmaydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Kondensatorli motor me'yoridan ortiq qiziyapti. Quyidagilardan qaysilari bunga sabab bo'lishi mumkin: 1) ishchi kondensator sig'imi hisobiydan ancha katta tanlangan; 2) podshipniklar moysiz qolib, rotor og'ir aylanmoqda; 3) ventilyatsiya kanallari chang bilan to'lgan; 4) kondensatorning nominal kuchlanishi tarmoq kuchlanishidan ancha yuqori; 5) ishga tushirish kondensatori ishga tushgach uzilmay qolgan?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Ortiqcha sig'im, mexanik yuklamaning ortishi va sovutishning yomonlashuvi tokni yoki issiqlikni oshiradi; kondensator kuchlanish zaxirasining kattaligi esa zararsiz."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Muzlatkich kompressorining ishga tushirish-himoya relesi qaysi vazifalarni bajaradi: 1) ishga tushirish paytida yordamchi chulg'amni ulaydi; 2) ortiqcha tok yoki qizishda kompressorni tarmoqdan uzadi; 3) kamera ichidagi haroratni berilgan qiymatda ushlab turadi; 4) eshik ochilganda yoritish chirog'ini yoqadi; 5) motor yurib ketgach yordamchi chulg'am zanjirini uzadi?",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 3"
+   ],
+   "e": "Haroratni termostat, chiroqni eshik o'chirgichi boshqaradi; rele esa ishga tushirish va motor himoyasi bilan bog'liq."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Maishiy texnika buyumlarini ularda odatda qo'llaniladigan motor turi bilan moslashtiring: 1) changyutgich; 2) muzlatkich kompressori; 3) kichik isitgich-ventilyator (eng sodda arzon model); 4) mikroto'lqinli pech likopchasi yuritmasi va a) ishga tushirish relesi bilan bir fazali asinxron motor; b) universal kollektorli motor; c) sinxron mikromotor; d) ekranlangan qutbli asinxron motor.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Changyutgichga yuqori tezlik (universal motor), kompressorga ishonchli asinxron motor, sodda yuritmaga ekranlangan qutbli, likopchaga doimiy sekin aylanish (sinxron mikromotor) kerak."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Motor turlarini ularning konstruktiv belgisi bilan moslashtiring: 1) kondensator yordamida ishga tushiriladigan motor; 2) doimiy ulangan kondensatorli motor; 3) ekranlangan qutbli motor; 4) universal motor va a) qutbning bir qismida qisqa tutashtirilgan o'ram bor; b) yordamchi faza ish rejimida ham ulanib turadi; c) ketma-ket qo'zg'atish va cho'tka-kollektor uzeli bor; d) yurib ketgach uzgich yordamchi fazani uzadi.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Kondensatorli ishga tushirishda yordamchi faza vaqtincha, doimiy kondensatorli motorda doimiy ulanadi; ekranlangan qutb va kollektor esa mos turlarning belgilari."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Asinxron motor kattaliklarini ularning hisoblash ifodasi bilan moslashtiring: 1) magnit maydonining sinxron chastotasi; 2) sirpanish; 3) validagi foydali quvvat; 4) bir fazali motorning quvvat koeffitsiyenti va a) η·P1; b) (n0 − n)/n0; c) P1/(U·I); d) 60·f/p.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "n0 = 60f/p, s = (n0 − n)/n0, P2 = η·P1, cosφ = P1/(U·I) — asinxron motorning asosiy ifodalari."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Kondensatorli motor nosozligi belgisini uning ehtimolli sababi bilan moslashtiring: 1) motor g'uvillaydi, qo'lda turtilsa istalgan tomonga aylanib ketadi; 2) motor ishlaydi, lekin teskari tomonga; 3) korpusga tegilganda tok uradi; 4) yuklama normal bo'lsa ham motor bir necha daqiqada qattiq qiziydi va tutun hidi chiqadi va a) chulg'am izolyatsiyasi korpusga teshilgan, himoya o'tkazgichi yo'q; b) yordamchi chulg'am uchlari teskari ulangan; c) kondensator yoki yordamchi chulg'am zanjiri uzilgan; d) ishchi chulg'amda o'ramlararo qisqa tutashuv bor.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Yordamchi faza ishlamasa maydon pulsatsiyalanuvchi bo'lib qoladi, uchlar teskari ulanganda yo'nalish o'zgaradi, korpusga teshilish tok urishiga, o'ramlararo tutashuv esa qizishga olib keladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Uch fazali motorni bir fazali tarmoqqa kondensator orqali ulash bosqichlarini to'g'ri tartibda joylashtiring: 1) sinov yurgizib, yuklama ostida chulg'am toklarini o'lchash; 2) pasport ma'lumotlari bo'yicha nominal tok va chulg'amlarning ulanish sxemasini aniqlash; 3) kondensatorni yordamchi faza zanjiriga ulash; 4) ishchi sig'imni hisoblab, mos kuchlanishli kondensator tanlash.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Avval motor ma'lumotlari aniqlanadi, so'ng sig'im hisoblanib kondensator tanlanadi, ulanadi va sinov yurgizishda toklar tekshiriladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Belgilanmagan uchta chiqish uchli bir fazali kompressor motorining chulg'amlarini ohmmetr bilan aniqlash bosqichlarini tartiblang: 1) umumiy uchga nisbatan qarshiligi kichik chulg'amni ishchi, kattasini ishga tushirish chulg'ami deb belgilash; 2) uch chiqish uchi orasidagi qarshiliklarni juft-juft o'lchash; 3) eng katta qarshilikli juftlikka kirmagan uchni umumiy nuqta deb belgilash; 4) eng katta qarshilik ko'rsatgan juftlikni aniqlash.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Eng katta qarshilik ikki chulg'am ketma-ket ulangan uchlar orasida bo'ladi, qolgan uch umumiy nuqta; ishchi chulg'am ishga tushirish chulg'amidan kichik qarshilikka ega."
+  },
+  {
+   "b": "Uy ro'zg'or elektrotexnik buyumlarida ishlatiladigan elektr motorlar",
+   "q": "Universal motor kollektorini tiklash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) cho'tkalarni kollektor sirtiga ishqalab moslash; 2) kollektorni tokarlik dastgohida yo'nib, ovallikni yo'qotish; 3) plastinalar orasidagi mikanitni sirtdan chuqurroq kesib tushirish; 4) plastina qirralaridan faska olib, sirtni mayda abraziv bilan sayqallash.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "1, 2, 3, 4"
+   ],
+   "e": "Avval geometriya tiklanadi, keyin mikanit chuqurlashtiriladi, qirralar tozalanib sayqallanadi va oxirida cho'tkalar yangi sirtga moslanadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Elektr qizdirish uskunalari tasnifida qarshilik bilan bevosita qizdirish qolgan usullardan nimasi bilan farqlanadi?",
+   "a": [
+    "Elektr toki qizdirilayotgan jism yoki muhitning o'zi orqali o'tadi",
+    "Issiqlik maxsus qizdirish elementida ajralib, jismga nurlanish orqali uzatiladi",
+    "Jismda o'zgaruvchan magnit maydon induksiyalagan uyurma toklar issiqlik hosil qiladi",
+    "Issiqlik dielektrik molekulalarining yuqori chastotali maydonda qutblanishidan hosil bo'ladi"
+   ],
+   "e": "Bevosita qizdirishda Joul issiqligi qizdirilayotgan jismning o'zida ajraladi, bilvosita usulda esa avval qizdirgich qiziydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Quyidagi maishiy qurilmalardan qaysi birida qarshilik bilan bevosita qizdirish usuli qo'llaniladi?",
+   "a": [
+    "Elektrodli suv isitish qozonida",
+    "TENli jamg'arma (nakopitel) suv isitgichda",
+    "Termostatli elektr dazmolda",
+    "Induksion oshxona plitasida"
+   ],
+   "e": "Elektrodli qozonda tok elektrodlar orasidagi suvning o'zidan o'tib, uni qizdiradi; TEN va dazmolda bilvosita, plitada induksion qizdirish ishlatiladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Mikroto'lqinli pechda oziq-ovqat qaysi fizik jarayon hisobiga qiziydi?",
+   "a": [
+    "Taxminan 2450 MHz chastotali maydonda qutbli molekulalar (asosan suv) qayta qutblanib, dielektrik isroflar issiqlikka aylanadi",
+    "Magnetron hosil qilgan infraqizil nurlar oziq-ovqat sirtini qizdirib, issiqlik ichkariga issiqlik o'tkazuvchanlik orqali o'tadi",
+    "Kamera devorlarida induksiyalangan uyurma toklar ularni qizdirib, issiqlik oziq-ovqatga konveksiya orqali uzatiladi",
+    "Oziq-ovqat orqali o'tayotgan yuqori chastotali o'tkazuvchanlik toki Joul issiqligini bevosita ajratib chiqaradi"
+   ],
+   "e": "Mikroto'lqinli isitish dielektrik isitish turi bo'lib, o'ta yuqori chastotali maydon suv dipollarini tebrantiradi va energiya hajm bo'yicha issiqlikka aylanadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Induksion plitaga qo'yilgan oddiy alyuminiy kastryul deyarli qizimaydi, cho'yan kastryul esa tez qiziydi. Buni qanday izohlash mumkin?",
+   "a": [
+    "Alyuminiy magnitlanmaydi va qarshiligi kichik, shuning uchun unda uyurma toklardan ajraladigan issiqlik juda kam bo'ladi",
+    "Alyuminiyning issiqlik o'tkazuvchanligi juda yuqori bo'lgani uchun hosil bo'lgan issiqlik darhol atrofdagi havoga tarqalib ketadi",
+    "Alyuminiy infraqizil nurlarni yaxshi qaytaradi, cho'yan esa ularni deyarli to'liq yutadi",
+    "Alyuminiyda dielektrik isroflar bo'lmaydi, cho'yanda esa ular yuqori chastotada keskin ortadi"
+   ],
+   "e": "Induksion qizdirishda issiqlik idish tubidagi uyurma toklar va gisterezis hisobiga ajraladi; ferromagnit material bunga mos, magnitlanmaydigan alyuminiy esa samarasiz."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Qizdirish spirallari uchun mis emas, balki nixrom qotishmasi ishlatilishining asosiy sababi nima?",
+   "a": [
+    "Nixromning solishtirma qarshiligi misnikidan qariyb 60 marta katta va u yuqori haroratda himoya oksid pardasi hosil qiladi",
+    "Nixromning issiqlik o'tkazuvchanligi misnikidan katta bo'lgani uchun issiqlikni tezroq uzatadi",
+    "Nixromning qarshiligi harorat ortishi bilan keskin kamayib, isitgich quvvatini o'z-o'zidan barqarorlashtiradi",
+    "Nixrom magnit material bo'lgani uchun spiral ichida qo'shimcha induksion isitish hosil bo'ladi"
+   ],
+   "e": "Yuqori solishtirma qarshilik spiralni ixcham qilish, oksid pardasi esa 1000 °C dan yuqori haroratda ham uzoq ishlash imkonini beradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "220 V tarmoq uchun nominal quvvati 2000 W bo'lgan isitgich elementining ish holatidagi qarshiligi qancha?",
+   "a": [
+    "24,2 Ω",
+    "9,1 Ω",
+    "110 Ω",
+    "48,4 Ω"
+   ],
+   "e": "R = U²/P = 220²/2000 = 24,2 Ω; 9,1 qiymati tok (A) bo'lib, 48,4 Ω esa 1000 W li isitgichga tegishli."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Kuygan joyini olib tashlash uchun nominal quvvati 1000 W bo'lgan spiral uzunligi 10% ga qisqartirildi. Shu kuchlanishda isitgich quvvati taxminan qancha bo'ladi?",
+   "a": [
+    "≈ 1111 W",
+    "≈ 1100 W",
+    "≈ 900 W",
+    "≈ 1235 W"
+   ],
+   "e": "Qarshilik uzunlikka proporsional (0,9R), P = U²/R bo'lgani uchun quvvat 1/0,9 ≈ 1,11 marta ortadi; bu spiralning qizib ketishiga olib keladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Nominal ma'lumotlari 220 V, 2000 W bo'lgan isitgich 200 V kuchlanishda ishlamoqda. Qarshilik o'zgarmas deb hisoblansa, uning quvvati qancha bo'ladi?",
+   "a": [
+    "≈ 1653 W",
+    "≈ 1818 W",
+    "≈ 1503 W",
+    "2000 W"
+   ],
+   "e": "P = Pnom·(U/Unom)² = 2000·(200/220)² ≈ 1653 W; quvvatni kuchlanishga chiziqli proporsional deb olish 1818 W xatosiga olib keladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Quvvati 2 kW, FIK 0,9 bo'lgan elektr choynakda 1,5 l suvni 20 °C dan 100 °C gacha isitish uchun qancha vaqt kerak (c = 4190 J/(kg·°C))?",
+   "a": [
+    "≈ 4,7 min",
+    "≈ 4,2 min",
+    "≈ 3,8 min",
+    "≈ 5,8 min"
+   ],
+   "e": "Q = 4190·1,5·80 ≈ 503 kJ, foydali quvvat 1800 W, t ≈ 279 s ≈ 4,7 min; FIK ni hisobga olmaslik 4,2 min xatosini beradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Quvurchali elektr qizdirgich (TEN) ichidagi spiral va metall quvur orasidagi bo'shliq nima bilan to'ldiriladi va nima uchun?",
+   "a": [
+    "Zichlangan periklaz (MgO) kukuni bilan: u elektr izolyatsiyasini va spiraldan quvurga yaxshi issiqlik uzatilishini ta'minlaydi",
+    "Transformator moyi bilan: u spiralni sovitib, quvur ichida konveksion issiqlik almashinuvini ta'minlaydi",
+    "Kvars qumi bilan: u spiralni tebranishdan himoyalaydi, ammo issiqlikni yomon o'tkazgani uchun haroratni pasaytiradi",
+    "Inert gaz bilan: u spiralni oksidlanishdan himoyalab, issiqlikni faqat nurlanish orqali uzatadi"
+   ],
+   "e": "Periklaz yuqori haroratda yaxshi dielektrik va nisbatan yaxshi issiqlik o'tkazgich bo'lib, TENning germetik va xavfsiz ishlashini ta'minlaydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Jamg'arma (nakopitel) suv isitgich bakiga o'rnatilgan magniy anodning vazifasi nima?",
+   "a": [
+    "U bakka nisbatan faolroq metall sifatida o'zi yemirilib, po'lat bakni elektrokimyoviy korroziyadan himoyalaydi",
+    "U suvdagi kalsiy va magniy tuzlarini o'ziga cho'ktirib, TEN sirtida quyqa hosil bo'lishini butunlay to'xtatadi",
+    "U termostat uchun harorat datchigi bo'lib, suv harorati ortganda qarshiligi o'zgaradi",
+    "U bak ichidagi suvga ulanib, himoya yerga ulash o'tkazgichi vazifasini bajaradi"
+   ],
+   "e": "Magniy anod protektor bo'lib, galvanik juftlikda o'zi eriydi va bak devorini himoyalaydi, shuning uchun uni vaqti-vaqti bilan almashtirish kerak."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Jamg'arma suv isitgichni suv quvuriga ulashda sovuq suv kirishiga himoya (qaytarmas-saqlovchi) klapan o'rnatiladi. Uning asosiy vazifasi qaysi?",
+   "a": [
+    "Isitishda suv kengayganda bakdagi ortiqcha bosimni chiqarish va bakdagi suvning quvurga qaytib oqishiga yo'l qo'ymaslik",
+    "Bakka kirayotgan suvning bosimini kamaytirib, isitgich ichida doimiy past bosimni ushlab turish",
+    "Bakdagi suv harorati berilgan qiymatga yetganda sovuq suv berilishini avtomatik to'xtatish",
+    "Bakka kirayotgan suvdan qattiqlik tuzlarini ajratib, TEN sirtida quyqa hosil bo'lishini kamaytirish"
+   ],
+   "e": "Qizdirilganda suv hajmi ortadi; klapan bosimni xavfsiz qiymatda cheklaydi va teskari oqimni bartaraf etadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Elektr dazmol tanlangan haroratga yetgach ham o'chmayapti va taglik haddan ortiq qizib ketmoqda. Eng ehtimolli nosozlik qaysi?",
+   "a": [
+    "Bimetall termoregulyator kontaktlari kuyib, yopishib qolgan",
+    "Qizdirish elementi spiralida uzilish paydo bo'lib, tok o'tmayapti",
+    "Tarmoq shnuridagi o'tkazgichlardan biri uzilgan",
+    "Termosaqlagich ishlab, zanjirni uzib qo'ygan"
+   ],
+   "e": "Termoregulyator kontaktlari payvandlanib qolsa, bimetall egilganda ham zanjir uzilmaydi va qizdirgich uzluksiz ishlayveradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Elektr choynak suv qaynab tursa ham avtomatik o'chmayapti. Bimetall disk butun bo'lsa, buning ehtimolli sababi qaysi?",
+   "a": [
+    "Qopqoq zich yopilmagan yoki bug' kanali quyqa bilan bekilib, bug' bimetall disk joylashgan bo'shliqqa yetib bormayapti",
+    "Qizdirish elementi qalin quyqa bilan qoplangan, shuning uchun suv to'liq qaynash haroratiga yetmayapti",
+    "Tarmoq kuchlanishi pasaygan, shuning uchun isitgich quvvati bimetallni egishga yetarli bo'lmayapti",
+    "Quruq qaynashdan himoyalovchi termosaqlagich ishlab ketgan va avtomatika zanjirini shuntlab qo'ygan"
+   ],
+   "e": "Choynakning avtomatik o'chishi bug' oqimi bimetall diskni qizdirishiga asoslangan; bug' yo'li buzilsa, disk qizimaydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Moyli radiatorni yotqizilgan (gorizontal) holatda ishlatish taqiqlanishining sababi nima?",
+   "a": [
+    "Moy va havo bo'shlig'ining joylashuvi o'zgarib, TEN moydan chiqib qolishi va qizib kuyishi mumkin",
+    "Gorizontal holatda moy zichligi ortib, radiator quvvati nominaldan bir necha marta kamayib ketadi",
+    "Gorizontal holatda termostat moyga botib qoladi va u radiatorni umuman yoqmay qo'yadi",
+    "Gorizontal holatda radiator qovurg'alari orqali havo konveksiyasi kuchayib, xona haddan ortiq qiziydi"
+   ],
+   "e": "Radiator ichida moy ustida havo yostig'i qoldiriladi; TEN pastda moyga to'liq botgan bo'lishi kerak, aks holda u qizib ishdan chiqadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Ochiq ayvon yoki baland shiftli ustaxonada odamlar ishlaydigan joyni mahalliy isitish uchun qaysi isitgich samaraliroq va nima uchun?",
+   "a": [
+    "Infraqizil isitgich, chunki u havoni emas, nurlanish tushgan jism va odamlarni bevosita isitadi",
+    "Moyli radiator, chunki u havoni sekin isitib, butun hajmda bir xil va barqaror harorat hosil qiladi",
+    "Konvektor, chunki iliq havo shiftga ko'tarilib, xona yuqori qismida issiqlik to'planadi",
+    "Isitgich-ventilyator, chunki kuchli havo oqimi issiqlikni ochiq joyda ham ushlab turadi"
+   ],
+   "e": "Nurli isitishda energiya havo orqali emas, to'g'ridan-to'g'ri yuzalarga uzatiladi, shuning uchun ochiq yoki baland xonalarda zonaviy isitish samarali bo'ladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Isitgich-ventilyatorda (teploventilyatorda) ventilyator motori to'xtab qolsa, termouzgich qizdirish elementini darhol uzib qo'yishi kerak. Bu talab nimaga asoslangan?",
+   "a": [
+    "Havo oqimisiz spiral va korpus issiqlikni olib keta olmay, ruxsat etilganidan ancha yuqori haroratgacha qizib ketadi",
+    "Ventilyator to'xtaganda tarmoqdan olinadigan tok ikki baravar ortib, avtomat o'chirgich ishlab ketadi",
+    "Ventilyator to'xtaganda motor chulg'amida o'zinduksiya EYuK hosil bo'lib, spiral izolyatsiyasini teshadi",
+    "Havo oqimi to'xtaganda spiralning qarshiligi kamayib, iste'mol quvvati keskin pasayadi"
+   ],
+   "e": "Teploventilyator spirali majburiy havo sovutishiga hisoblangan, sovutish yo'qolsa u tez qizib, yong'in xavfini tug'diradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Kir yuvish mashinasi TENi qalin quyqa (tuz) qatlami bilan qoplangan. Bu holat qanday oqibatlarga olib keladi?",
+   "a": [
+    "Suvga issiqlik uzatilishi yomonlashib, spiral harorati ko'tariladi, suv isishi sekinlashadi va TEN tezroq kuyadi",
+    "TEN qarshiligi ortib, iste'mol quvvati kamayadi, natijada u qizimaydi va xizmat muddati uzayadi",
+    "Quyqa qo'shimcha izolyatsiya bo'lgani uchun TEN korpusga teshilishi ehtimoli butunlay yo'qoladi",
+    "Quyqa issiqlikni yaxshi o'tkazgani sababli suv tezroq isiydi, lekin elektr energiya sarfi oshadi"
+   ],
+   "e": "Quyqa issiqlik o'tkazuvchanligi past qatlam bo'lib, element ichidagi haroratni oshiradi va uning ishdan chiqishini tezlashtiradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Elektr plitaning konforkasida ikkita bir xil spiral bor, har biri alohida 220 V ga ulanganda 500 W quvvat beradi. Spirallar ketma-ket va parallel ulanganda konforka quvvatlari mos ravishda qancha bo'ladi?",
+   "a": [
+    "250 W va 1000 W",
+    "500 W va 1000 W",
+    "1000 W va 250 W",
+    "250 W va 500 W"
+   ],
+   "e": "Ketma-ket ulanganda qarshilik 2R bo'lib, quvvat U²/2R = 250 W, parallel ulanganda R/2 bo'lib, quvvat 1000 W bo'ladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Qaysi maishiy qurilmalarda qarshilik bilan bilvosita qizdirish qo'llaniladi: 1) TENli jamg'arma suv isitgich; 2) mikroto'lqinli pech; 3) elektr dazmol; 4) induksion plita; 5) moyli radiator; 6) elektrodli qozon?",
+   "a": [
+    "1, 3, 5",
+    "1, 3, 6",
+    "1, 2, 5",
+    "3, 4, 5"
+   ],
+   "e": "TEN, dazmol va radiatorda issiqlik qizdirish elementida ajralib jismga uzatiladi; pech dielektrik, plita induksion, elektrodli qozon esa bevosita qizdirishga misol."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Qizdirish elementlari materialiga qo'yiladigan talablarni aniqlang: 1) yuqori solishtirma qarshilik; 2) yuqori haroratda oksidlanishga chidamlilik; 3) qarshilikning kichik harorat koeffitsiyenti; 4) yuqori magnit singdiruvchanlik; 5) past erish harorati.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "e": "Qizdirgich materiali ixchamlik uchun katta qarshilikka, uzoq ishlash uchun issiqbardoshlikka, barqaror quvvat uchun kichik harorat koeffitsiyentiga ega bo'lishi kerak."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Jamg'arma suv isitgich TENining muddatidan oldin kuyishiga nimalar sabab bo'ladi: 1) bakni suv bilan to'ldirmasdan yoqish; 2) TEN sirtida qalin quyqa to'planishi; 3) termostat ishdan chiqib, isitgichning uzluksiz ishlashi; 4) magniy anodning o'z vaqtida almashtirilishi; 5) tarmoq kuchlanishining 5% ga pasayishi?",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Quruq yoqish, quyqa va nazoratsiz qizish TENni qizdirib yuboradi; anodni almashtirish va kuchlanish pasayishi esa uning yuklamasini oshirmaydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Induksion plitada ishlatish uchun qaysi idishlar yaroqli: 1) cho'yan qozon; 2) tubi magnit tortadigan zanglamaydigan po'lat kastryul; 3) maxsus ferromagnit diskisiz alyuminiy tova; 4) emallangan po'lat choynak; 5) issiqqa chidamli shisha idish?",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 4, 5"
+   ],
+   "e": "Induksion plita faqat ferromagnit tubli idishlarni samarali qizdiradi; alyuminiy va shisha bunga yaramaydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Qizdirish usullarini ularga mos maishiy qurilma bilan moslashtiring: 1) qarshilik bilan bilvosita qizdirish; 2) induksion qizdirish; 3) dielektrik qizdirish; 4) infraqizil nurli qizdirish va a) mikroto'lqinli pech; b) karbon tolali nurli isitgich; c) TENli elektr choynak; d) shisha-keramik induksion plita.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Choynak TENi bilvosita, induksion plita uyurma toklar, mikroto'lqinli pech dielektrik isroflar, karbon isitgich esa nurlanish orqali qizdiradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Jamg'arma suv isitgich elementlarini ularning vazifasi bilan moslashtiring: 1) termostat; 2) avariya termouzgichi; 3) magniy anod; 4) himoya klapani va a) bakni elektrokimyoviy korroziyadan himoyalash; b) bakdagi bosimni ruxsat etilgan qiymatda cheklash; c) suv haroratini berilgan qiymatda ushlab turish; d) termostat ishdan chiqqanda isitgichni qaytarilmas uzish.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Termostat ish rejimini, avariya termouzgichi xavfsizlikni, anod korroziyadan himoyani, klapan bosimni boshqaradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Materiallarni qizdirish asboblaridagi vazifasi yoki xossasi bilan moslashtiring: 1) nixrom; 2) fexral; 3) periklaz (MgO); 4) mis va a) TEN ichidagi izolyatsiyalovchi va issiqlik o'tkazuvchi to'ldirgich; b) Fe-Cr-Al asosli, issiqbardosh va arzonroq, lekin mo'rt qotishma; c) Ni-Cr asosli, plastik, yuqori solishtirma qarshilikli qotishma; d) kichik solishtirma qarshilikli ulovchi o'tkazgich materiali.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Nixrom va fexral qizdirgich qotishmalari, periklaz TEN to'ldirgichi, mis esa ulovchi o'tkazgich materiali sifatida ishlatiladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Jamg'arma suv isitgichning TENini almashtirish bosqichlarini to'g'ri tartibda joylashtiring: 1) bakni suv bilan to'ldirib, issiq suv jo'mragidan havoni chiqarish; 2) qurilmani tarmoqdan uzib, bakdagi suvni to'kish; 3) eski TENni chiqarib, yangisini zichlagich bilan o'rnatish; 4) tarmoqqa ulab, isitish va zichlik (oqib chiqmaslik)ni tekshirish.",
+   "a": [
+    "2, 3, 1, 4",
+    "2, 3, 4, 1",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4"
+   ],
+   "e": "Kuchlanish faqat bak suvga to'lgandan keyin beriladi, aks holda yangi TEN quruq holda kuyib qoladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Mikroto'lqinli pechda energiyaning uzatilish va o'zgarish ketma-ketligini tartiblang: 1) magnetron o'ta yuqori chastotali tebranishlar hosil qiladi; 2) yuqori kuchlanishli transformator va kuchlanish ikkilantirgichi magnetron anod kuchlanishini beradi; 3) to'lqin o'tkazgich energiyani ishchi kameraga uzatadi; 4) oziq-ovqatdagi qutbli molekulalar tebranib, energiya issiqlikka aylanadi.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval magnetronni ta'minlovchi yuqori kuchlanish hosil qilinadi, keyin generatsiya, uzatish va oziq-ovqatda yutilish sodir bo'ladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Elektr choynakning avtomatik o'chish jarayonidagi hodisalarni ketma-ketlikda joylashtiring: 1) bimetall disk keskin egilib, kontakt guruhini ochadi; 2) suv qaynab, bug' hosil bo'ladi; 3) isitgich zanjiri uzilib, indikator o'chadi; 4) bug' kanal orqali bimetall disk joylashgan bo'shliqqa yetadi.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Bug' disk joylashgan bo'shliqqa yetib uni qizdiradi, disk egilib kontaktlarni ochadi va isitgich o'chadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr qizdirish buyumlari",
+   "q": "Qizimayotgan isitgichning elektr zanjirini manbadan iste'molchi tomon tekshirish tartibini tiklang: 1) termostat va termosaqlagich kontaktlarining butunligini tekshirish; 2) rozetkada kuchlanish borligini tekshirish; 3) qizdirish elementi qarshiligini o'lchash; 4) tarmoq shnuri va vilkaning butunligini tekshirish.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "3, 1, 4, 2"
+   ],
+   "e": "Zanjir tok yo'li bo'yicha tekshiriladi: rozetka, shnur, boshqaruv-himoya elementlari va oxirida qizdirgichning o'zi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Elektr uskunani tanlashning umumiy tamoyili qaysi javobda to'liqroq ifodalangan?",
+   "a": [
+    "Uskuna ish mashinasi talablariga, ta'minot tarmog'i parametrlariga va muhit sharoitiga birdaniga mos kelishi kerak",
+    "Uskuna eng avvalo nominal quvvati bo'yicha, ish mashinasi quvvatidan kamida ikki baravar zaxira bilan tanlanishi kerak",
+    "Uskuna eng avvalo narxi bo'yicha tanlanadi, texnik ko'rsatkichlar esa o'rnatilgandan so'ng sozlash orqali moslashtiriladi",
+    "Uskuna ishlab chiqaruvchining tavsiyasiga ko'ra tanlanadi, tarmoq kuchlanishi va muhit sharoiti esa hisobga olinmaydi"
+   ],
+   "e": "Tanlash texnik (yuklama, rejim), elektr (kuchlanish, tok, himoya) va ekspluatatsion (muhit) talablarning birgalikdagi bajarilishiga asoslanadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Yuklamasi 1 kW bo'lgan nasos uchun nominal quvvati 3 kW bo'lgan asinxron motor tanlandi. Bunday tanlov qanday oqibatga olib keladi?",
+   "a": [
+    "Motor kam yuklanib, cosφ va FIK pasayadi, tarmoqdan nisbatan ko'p reaktiv quvvat olinadi",
+    "Motor ortiqcha yuklanib, chulg'amlari qizib ketadi va issiqlik relesi tez-tez ishlaydi",
+    "Motorning sirpanishi nominaldan ortib, nasos validagi aylanish chastotasi keskin kamayadi",
+    "Motorning ishga tushirish toki kamayadi, energetik ko'rsatkichlari esa o'zgarmaydi"
+   ],
+   "e": "Asinxron motorning cosφ va FIK nominalga yaqin yuklamada eng yuqori bo'ladi; kam yuklanishda magnitlovchi tok ulushi ortadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Asinxron motorning qisqichlaridagi kuchlanish nominaldan 10% ga pasaydi. Uning ishga tushirish (va maksimal) momenti taxminan qanday o'zgaradi?",
+   "a": [
+    "≈ 0,81·M (19% ga kamayadi)",
+    "≈ 0,90·M (10% ga kamayadi)",
+    "≈ 0,73·M (27% ga kamayadi)",
+    "≈ 1,00·M (deyarli o'zgarmaydi)"
+   ],
+   "e": "Asinxron motor momenti kuchlanish kvadratiga proporsional: 0,9² = 0,81."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Pasportida \"220/380 V, Δ/Y\" deb ko'rsatilgan uch fazali motor liniya kuchlanishi 380 V bo'lgan tarmoqqa ulanmoqda. Chulg'amlar qanday ulanadi?",
+   "a": [
+    "Yulduz sxemasida",
+    "Uchburchak sxemasida",
+    "Ishga tushirishda yulduz, ish rejimida uchburchak",
+    "Ikki parallel yulduz sxemasida"
+   ],
+   "e": "Har bir faza chulg'ami 220 V ga hisoblangan; 380 V tarmoqda yulduz ulanganda faza kuchlanishi 380/√3 ≈ 220 V bo'ladi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Yengil sharoitda ishga tushadigan kichik asinxron motorlar ulangan aralash yuklamali zanjir uchun avtomat o'chirgichning qaysi vaqt-tok tavsifi odatda tanlanadi?",
+   "a": [
+    "C (5–10·In)",
+    "B (3–5·In)",
+    "D (10–20·In)",
+    "Z (2–3·In)"
+   ],
+   "e": "C tavsifi motorlarning qisqa muddatli ishga tushirish toklarida yolg'on ishlamaydi, ammo qisqa tutashuvni ishonchli uzadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Xonadondagi rozetkalar guruhini odamni bevosita tegishdan qo'shimcha himoyalash uchun differensial himoya qurilmasining (UZO) qaysi nominal differensial toki tanlanadi?",
+   "a": [
+    "30 mA",
+    "100 mA",
+    "300 mA",
+    "500 mA"
+   ],
+   "e": "30 mA gacha bo'lgan qochqin tokda uzish odam hayoti uchun xavfli fibrillyatsiyaning oldini oladi; 100–300 mA qurilmalari yong'indan himoya uchun ishlatiladi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Faqat differensial tokka ta'sir qiluvchi UZO (avtomat ajratgichsiz) qaysi holatda zanjirni o'chirmaydi?",
+   "a": [
+    "Faza va nol o'rtasidagi ortiqcha yuklama va qisqa tutashuvda",
+    "Faza o'tkazgichi korpusga tegib, himoya o'tkazgichi orqali qochqin tok o'tganda",
+    "Odam faza o'tkazgichiga tegib, tok uning tanasi orqali yerga o'tganda",
+    "Namlangan izolyatsiya orqali yerga 30 mA dan ortiq qochqin tok o'tganda"
+   ],
+   "e": "Faza–nol tutashuvida kiruvchi va chiquvchi toklar teng bo'lib qoladi, shuning uchun UZO bilan birga ortiqcha tokdan himoya apparati o'rnatilishi shart."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Nominal toki 10 A, ishga tushirish toki karraligi 6 bo'lgan motor yengil sharoitda ishga tushadi (α = 2,5). Uni qisqa tutashuvdan himoyalovchi saqlagich eruvchan qo'yilmasining toki qanday tanlanadi?",
+   "a": [
+    "25 A",
+    "10 A",
+    "16 A",
+    "63 A"
+   ],
+   "e": "Iqo'y ≥ Iish.t/α = 60/2,5 = 24 A, standart qatordan 25 A tanlanadi; 10 yoki 16 A qo'yilma ishga tushishda kuyib ketadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Motorni ortiqcha yuklamadan himoyalovchi issiqlik relesi qanday sozlanadi?",
+   "a": [
+    "Relening ishlash toki motorning nominal tokiga teng (yoki biroz katta) qilib o'rnatiladi",
+    "Relening ishlash toki motorning ishga tushirish tokiga teng qilib o'rnatiladi",
+    "Relening ishlash toki motor nominal tokining yarmiga teng qilib o'rnatiladi",
+    "Relening ishlash toki ta'minot liniyasidagi qisqa tutashuv tokiga teng qilib o'rnatiladi"
+   ],
+   "e": "Issiqlik relesi motorning uzoq muddatli ortiqcha yuklanishiga ta'sir qilishi kerak, shuning uchun uning sozlanishi nominal tok bo'yicha bajariladi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Elektr uskunaning qobig'ida \"IP44\" belgisi bor. Bu himoya darajasi nimani bildiradi?",
+   "a": [
+    "Diametri 1 mm dan katta qattiq jismlardan va har tomondan sachrayotgan suvdan himoya",
+    "Changning to'liq kirmasligidan va qisqa muddat suvga botirishdan himoya",
+    "Qo'l kattaligidagi (50 mm dan katta) jismlar kirishidan va yomg'ir ko'rinishidagi suvdan himoya",
+    "Barmoq o'tmaydigan to'siq mavjudligi va 15° gacha qiya tushayotgan tomchilardan himoya"
+   ],
+   "e": "Birinchi raqam 4 — 1 mm dan katta jismlardan, ikkinchi raqam 4 — har tomondan sachrayotgan suvdan himoyani bildiradi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Vanna xonasida dush kabinasi yonida, suv sachrashi mumkin bo'lgan joyda o'rnatiladigan suv isitgich uchun minimal himoya darajasi qaysi?",
+   "a": [
+    "IPX4",
+    "IPX1",
+    "IPX2",
+    "IP20"
+   ],
+   "e": "Sachrovchi suv ta'siridagi joylarda kamida IPX4 talab qilinadi; IPX1 va IPX2 faqat tomchilardan, IP20 esa namlikdan umuman himoyalamaydi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Elektr toki urishidan himoyalash bo'yicha II sinfga mansub maishiy asbobning o'ziga xos belgisi qaysi?",
+   "a": [
+    "Ikki qavat yoki kuchaytirilgan izolyatsiya, himoya o'tkazgichi ulanmaydi",
+    "Asosiy izolyatsiya, ochiq o'tkazuvchan qismlar himoya o'tkazgichiga ulanadi",
+    "Faqat xavfsiz o'ta past kuchlanishli manbadan ta'minlanadi",
+    "Faqat asosiy izolyatsiyaga ega, himoya o'tkazgichini ulash ko'zda tutilmagan"
+   ],
+   "e": "II sinf asboblarda xavfsizlik qo'shimcha izolyatsiya bilan ta'minlanadi va ular \"kvadrat ichida kvadrat\" belgisi bilan belgilanadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "I sinfga mansub kir yuvish mashinasi yerga ulash kontaktisiz ikki simli rozetkaga ulangan. Bunday ulanishning xavfi nimada?",
+   "a": [
+    "Izolyatsiya korpusga teshilganda korpus kuchlanish ostida qoladi va himoya apparati ishlamaydi",
+    "Mashina iste'mol qiladigan quvvat kamayib, isitgich suvni yetarli haroratgacha qizdira olmaydi",
+    "Kuchlanish pasayib, boshqaruv moduli ishga tushmaydi, ammo xavfsizlikka ta'sir qilmaydi",
+    "Faza va nol o'rin almashib qolishi natijasida motor teskari tomonga aylana boshlaydi"
+   ],
+   "e": "I sinf himoyasi korpusni himoya o'tkazgichi orqali yerga ulashga asoslanadi; usiz shikastlanishda korpusga tegish xavfli bo'ladi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Qobig'ida \"U2\" iqlimiy bajarilish belgisi bo'lgan elektr uskuna qanday sharoitda ishlatishga mo'ljallangan?",
+   "a": [
+    "Mo''tadil iqlimda, ayvon (soyabon) ostida yoki tashqi sharoitga yaqin yopiq joyda",
+    "Mo''tadil iqlimda, faqat isitiladigan va havosi sun'iy konditsiyalanadigan yopiq xonalarda",
+    "Sovuq iqlimda, ochiq havoda quyosh va yomg'ir bevosita ta'sirida",
+    "Tropik iqlimda, namligi yuqori bo'lgan yopiq xonalarda"
+   ],
+   "e": "Harf iqlim turini (U — mo''tadil), raqam joylashtirish toifasini (2 — soyabon ostida yoki shunga o'xshash joy) bildiradi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Ketma-ket (asosiy) ishonchlilik sxemasidagi uch element buzilish intensivliklari 2·10⁻⁵, 3·10⁻⁵ va 5·10⁻⁵ 1/soat. Tizimning 1000 soat davomida bexato ishlash ehtimoli taxminan qancha?",
+   "a": [
+    "≈ 0,905",
+    "≈ 0,951",
+    "≈ 0,970",
+    "≈ 0,990"
+   ],
+   "e": "λ = 10·10⁻⁵ = 10⁻⁴ 1/soat, P = e^(−λt) = e^(−0,1) ≈ 0,905; 0,951 natijasi faqat eng katta intensivlikni hisobga olishdan chiqadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Har birining bexato ishlash ehtimoli 0,9 bo'lgan ikkita bir xil nasos agregati parallel (biri ishchi, biri yuklangan zaxira) ulangan. Nasos stansiyasining bexato ishlash ehtimoli qancha?",
+   "a": [
+    "0,99",
+    "0,81",
+    "0,90",
+    "0,95"
+   ],
+   "e": "P = 1 − (1 − 0,9)² = 0,99; 0,81 ketma-ket sxemaga tegishli natija."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Uskunalar buzilish intensivligining vaqt bo'yicha o'zgarishi (vanna shaklidagi egri chiziq) tahlilidan qaysi amaliy xulosa kelib chiqadi?",
+   "a": [
+    "Eskirish davrida buzilishlar ortgani sababli elementlarni rejali almashtirish yoki ta'mirlash kerak bo'ladi",
+    "Ishga tushirishdan keyingi dastlabki davrda buzilishlar eng kam bo'lgani uchun nazoratni kamaytirish mumkin",
+    "Normal ishlash davrida buzilishlar asosan yeyilish natijasi bo'lgani uchun profilaktika ularni butunlay yo'qotadi",
+    "Buzilish intensivligi butun xizmat muddatida o'zgarmas bo'lgani sababli almashtirish muddatlari ahamiyatsiz"
+   ],
+   "e": "Egri chiziqda erta buzilishlar, normal ishlash (tasodifiy buzilishlar) va yeyilish davrlari ajratiladi; oxirgi davrda profilaktik almashtirish samarali."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Ko'targich mexanizmi motori sikl davomida qisqa ishlab, qisqa to'xtaydi, to'xtash vaqtida to'liq soviy olmaydi. Motor qaysi ish rejimi uchun tanlanishi kerak?",
+   "a": [
+    "S3 — takroriy-qisqa muddatli rejim",
+    "S1 — uzoq muddatli uzluksiz rejim",
+    "S2 — qisqa muddatli rejim",
+    "S1 — o'zgaruvchan yuklamali uzoq rejim"
+   ],
+   "e": "S3 rejimida ish va pauza davriy almashinadi, bunda ulanish davomiyligi (ulanish davomiyligi, %) asosiy ko'rsatkich hisoblanadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Quvvati 3 kW bo'lgan jamg'arma suv isitgich alohida liniya bilan ulanmoqda (220 V, mis kabel, yashirin o'tkazish). Qaysi kabel kesimi va avtomat o'chirgich jufti to'g'ri tanlangan?",
+   "a": [
+    "2,5 mm² / 16 A",
+    "1,5 mm² / 25 A",
+    "0,75 mm² / 16 A",
+    "1,5 mm² / 6 A"
+   ],
+   "e": "Hisobiy tok ≈ 13,6 A; 16 A avtomat yuklamani o'tkazadi va 2,5 mm² mis kabelni ortiqcha tokdan himoyalaydi, avtomat toki kabelga ruxsat etilgan tokdan oshmasligi shart."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Elektr motorni ekspluatatsiya sharoitlari bo'yicha tanlashda qaysi omillar hisobga olinadi: 1) atrof-muhit harorati; 2) namlik va kimyoviy faol muhit; 3) changlanganlik darajasi; 4) motor korpusining rangi; 5) o'rnatish joyining dengiz sathidan balandligi; 6) ishlab chiqarilgan mamlakat?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "2, 3, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Harorat, namlik, kimyoviy muhit, chang va balandlik sovutish hamda izolyatsiya holatiga bevosita ta'sir qiladi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Elektr uskunalar ishonchliligini oshirishga qaratilgan choralarni tanlang: 1) uskunani sharoitga mos tanlash va sifatli montaj qilish; 2) zamonaviy himoya apparatlarini qo'llash; 3) rejali texnik xizmat ko'rsatish; 4) uskunani muntazam nominaldan ortiq yuklama bilan ishlatish; 5) muhim agregatlarni zaxiralash; 6) profilaktik sinovlar oralig'ini cheksiz uzaytirish.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "To'g'ri tanlash, himoya, TXK va zaxiralash buzilishlar ehtimolini kamaytiradi; ortiqcha yuklama va nazoratni kamaytirish esa ishonchlilikni pasaytiradi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Qaysi qurilmalar asinxron motorni uzoq muddatli ortiqcha yuklamadan himoyalaydi: 1) avtomat o'chirgichning issiqlik ajratgichi; 2) chulg'amga o'rnatilgan termistorli himoya; 3) issiqlik relesi; 4) o'ta kuchlanishni cheklagich; 5) ishga tushirish toki bo'yicha tanlangan eruvchan saqlagich?",
+   "a": [
+    "1, 2, 3",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Issiqlik relesi, avtomatning issiqlik ajratgichi va termistor qizishga ta'sir qiladi; motor uchun tanlangan saqlagich faqat qisqa tutashuvdan himoyalaydi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "I himoya sinfiga mansub maishiy asbob uchun qaysi belgilar xos: 1) ochiq o'tkazuvchan qismlar himoya o'tkazgichiga ulanadi; 2) ikki qavat izolyatsiya majburiy; 3) vilkada himoya yerga ulash kontakti bor; 4) faqat 50 V dan past kuchlanishda ishlaydi; 5) toklanuvchi qismlar asosiy izolyatsiyaga ega?",
+   "a": [
+    "1, 3, 5",
+    "1, 2, 5",
+    "1, 3, 4",
+    "2, 3, 5"
+   ],
+   "e": "I sinfda asosiy izolyatsiya va korpusni himoya o'tkazgichi orqali yerga ulash birgalikda xavfsizlikni ta'minlaydi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Himoya darajasining ikkinchi raqamini uning ma'nosi bilan moslashtiring: 1) IPX1; 2) IPX4; 3) IPX5; 4) IPX7 va a) har tomondan sachrayotgan suv; b) vertikal tushayotgan tomchilar; c) qisqa muddat suvga botirish; d) har tomondan yo'naltirilgan suv oqimi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Ikkinchi raqam ortgan sari suvdan himoya kuchayadi: tomchi, sachrash, oqim va botirish."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Elektr toki urishidan himoya sinflarini ularning belgisi bilan moslashtiring: 1) 0 sinf; 2) I sinf; 3) II sinf; 4) III sinf va a) xavfsiz o'ta past kuchlanishli manbadan ta'minlanadi; b) ikki qavat yoki kuchaytirilgan izolyatsiyaga ega; c) asosiy izolyatsiya va himoya o'tkazgichiga ulanish qismi bor; d) faqat asosiy izolyatsiyaga ega, yerga ulash ko'zda tutilmagan.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Sinflar himoya usuli bilan farqlanadi: 0 — faqat asosiy izolyatsiya, I — yerga ulash, II — qo'shimcha izolyatsiya, III — xavfsiz past kuchlanish."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Himoya apparatlarini ularning tavsifi va qo'llanish sohasi bilan moslashtiring: 1) B tavsifli avtomat; 2) C tavsifli avtomat; 3) D tavsifli avtomat; 4) 30 mA li UZO va a) 10–20·In da uzadi, og'ir ishga tushadigan motorlar uchun; b) 3–5·In da uzadi, yoritish va faol yuklamali uzun liniyalar uchun; c) 5–10·In da uzadi, aralash yuklama va kichik motorlar uchun; d) odamni bevosita tegishdan qo'shimcha himoyalash uchun.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Avtomat tavsifi elektromagnit ajratgichning ishlash karraligini, UZO esa differensial tok bo'yicha himoyani belgilaydi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Iqlimiy bajarilish va joylashtirish toifasi belgilarini ma'nosi bilan moslashtiring: 1) U; 2) XL; 3) T; 4) 4-toifa va a) sovuq iqlim uchun; b) mo''tadil iqlim uchun; c) tropik iqlim uchun; d) isitiladigan yopiq xonalarda ishlatish uchun.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Harflar iqlim mintaqasini, raqam esa uskunaning joylashtirish sharoitini bildiradi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Elektr iste'molchi liniyasi uchun avtomat o'chirgich tanlash bosqichlarini tartiblang: 1) avtomatning nominal tokini hisobiy tokdan kichik bo'lmagan standart qiymatdan tanlash; 2) yuklamaning hisobiy tokini aniqlash; 3) avtomat nominal tokini o'tkazgichning ruxsat etilgan toki bilan moslikka tekshirish; 4) iste'molchining ishga tushirish toklariga ko'ra vaqt-tok tavsifini tanlash.",
+   "a": [
+    "2, 1, 4, 3",
+    "2, 4, 1, 3",
+    "1, 2, 4, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval hisobiy tok topiladi, so'ng nominal tok va tavsif tanlanib, oxirida o'tkazgich bilan moslik tekshiriladi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Uskuna buzilish intensivligi egri chizig'idagi davrlarni xizmat muddati bo'yicha tartiblang: 1) normal ishlash, asosan tasodifiy buzilishlar davri; 2) moslashish (erta buzilishlar) davri; 3) yeyilish va eskirish natijasidagi buzilishlar davri; 4) kapital ta'mirlash yoki hisobdan chiqarish haqida qaror qabul qilish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Uskuna avval moslashish davridan o'tadi, so'ng uzoq normal ishlash va yeyilish davri keladi, oxirida uning keyingi taqdiri hal qilinadi."
+  },
+  {
+   "b": "Elektr uskunalarni tanlash",
+   "q": "Motorni ortiqcha yuklamadan himoyalash uchun issiqlik relesini tanlash va sozlash bosqichlarini tartiblang: 1) sozlash diapazoni nominal tokni qamrab oladigan rele tanlash; 2) sinov yurgizishda tokni o'lchab, rele ishlamasligini tekshirish; 3) motor pasportidan nominal tokni aniqlash; 4) sozlash dastagini motorning nominal tokiga o'rnatish.",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Rele motor nominal tokiga qarab tanlanadi, shu tokka sozlanadi va ish rejimida tekshiriladi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Elektr uskunalarining texnik diagnostikasi asosiy maqsadi qanday ifodalanadi?",
+   "a": [
+    "Uskunani qismlarga ajratmasdan texnik holatini aniqlash, nosozlik joyini topish va qoldiq resursni prognozlash",
+    "Uskunani to'liq qismlarga ajratib, barcha detallarni yangilari bilan almashtirish orqali uning resursini tiklash",
+    "Uskunaning faqat ishlab chiqarilgan paytdagi pasport ko'rsatkichlarini hujjatlar asosida rasmiylashtirish",
+    "Buzilgan uskunani ta'mirlash narxini aniqlab, uni hisobdan chiqarish haqida buxgalteriya hujjatini tuzish"
+   ],
+   "e": "Diagnostika uskuna holatini bilvosita parametrlar orqali baholab, ta'mirlash ehtiyoji va muddatini asoslash imkonini beradi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Texnik diagnostikada \"diagnostik parametr\" deganda nima tushuniladi?",
+   "a": [
+    "Tuzilmaviy parametr holatini bilvosita aks ettiruvchi, uskunani ajratmasdan o'lchanadigan kattalik",
+    "Uskuna detalining chizmada ko'rsatilgan nominal o'lchami va unga ruxsat etilgan chetlanish (dopusk)",
+    "Uskuna ta'mirlanganda almashtiriladigan detallarning ro'yxati va ularning narxi",
+    "Uskunani ishlab chiqargan zavod tomonidan belgilangan kafolat muddati"
+   ],
+   "e": "Masalan, izolyatsiya qarshiligi izolyatsiya holatini, tebranish esa podshipnik holatini bilvosita ko'rsatadi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Nominal kuchlanishi 380 V bo'lgan asinxron motor stator chulg'ami izolyatsiyasining qarshiligi qanday o'lchanadi?",
+   "a": [
+    "500–1000 V kuchlanishli megaommetr bilan",
+    "Multimetrning ommetr rejimida",
+    "2500 V dan yuqori kuchlanishli megaommetr bilan",
+    "Ampermetr-voltmetr usulida 12 V manbadan"
+   ],
+   "e": "1000 V gacha bo'lgan uskunalar izolyatsiyasi 500–1000 V li megaommetr bilan o'lchanadi; multimetr kuchlanishi izolyatsiya nuqsonlarini aniqlashga yetmaydi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Uzoq vaqt nam omborda saqlangan 380 V li motor chulg'ami izolyatsiyasining qarshiligi 0,2 MΩ chiqdi. To'g'ri qaror qaysi?",
+   "a": [
+    "Motorni yoqmasdan quritish va izolyatsiyani qayta o'lchash",
+    "Motorni yoqib, ishlash davomida o'zi qurishini kutish",
+    "Chulg'amni darhol olib tashlab, qayta o'rash",
+    "Motorni yoqib, faqat issiqlik relesi sozlamasini kamaytirish"
+   ],
+   "e": "1000 V gacha motorlar uchun izolyatsiya qarshiligi kamida 0,5 MΩ bo'lishi kerak; past qiymat ko'pincha namlanish oqibati bo'lib, quritish bilan tiklanadi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Motor chulg'ami izolyatsiyasini o'lchashda R15 = 300 MΩ, R60 = 360 MΩ olindi. Absorbsiya koeffitsiyenti va izolyatsiya holati haqidagi xulosa qaysi?",
+   "a": [
+    "kabs = 1,2; izolyatsiya namlangan, quritish tavsiya etiladi",
+    "kabs = 1,2; izolyatsiya quruq, foydalanish mumkin",
+    "kabs = 0,83; izolyatsiya teshilgan, chulg'am almashtiriladi",
+    "kabs = 60; izolyatsiya a'lo holatda"
+   ],
+   "e": "kabs = R60/R15 = 1,2 < 1,3, bu izolyatsiyada namlik borligini ko'rsatadi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Nima uchun quruq izolyatsiyada absorbsiya koeffitsiyenti katta, namlangan izolyatsiyada esa 1 ga yaqin bo'ladi?",
+   "a": [
+    "Namlangan izolyatsiyada o'tkazuvchanlik (qochqin) toki ustun bo'lib, absorbsiya toki tez so'nadi va qarshilik vaqt bilan deyarli o'zgarmaydi",
+    "Namlangan izolyatsiyaning sig'imi kamayib, absorbsiya toki vaqt o'tishi bilan sekin ortib boradi",
+    "Quruq izolyatsiyada qochqin toki katta bo'lgani sababli qarshilik vaqt o'tishi bilan kamayib boradi",
+    "Quruq izolyatsiyada megaommetr kuchlanishi vaqt o'tishi bilan ortib, qarshilikni sun'iy oshiradi"
+   ],
+   "e": "Quruq izolyatsiyada absorbsiya toki sekin kamayib, qarshilik vaqt bilan sezilarli ortadi; namlikda esa o'tkazuvchanlik toki bu jarayonni niqoblaydi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Megaommetr bilan katta quvvatli motor chulg'amini yoki uzun kabelni o'lchab bo'lgach, o'tkazgichni ushlashdan oldin nima qilish shart?",
+   "a": [
+    "Uni yerga ulab, to'plangan qoldiq zaryadni olib tashlash",
+    "Megaommetr dastagini teskari tomonga aylantirib, kuchlanishni o'chirish",
+    "Chulg'am uchlarini izolyatsiyalovchi lenta bilan o'rab qo'yish",
+    "Kamida bir soat kutib, chulg'am o'z-o'zidan zaryadsizlanishini ta'minlash"
+   ],
+   "e": "Chulg'am va kabel sig'im sifatida zaryad to'playdi, uni yerga ulash orqali olib tashlash elektr xavfsizligi talabidir."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Megaommetr bilan o'lchash qoniqarli natija bergan bo'lsa ham, profilaktik sinovlarda yuqori kuchlanish bilan sinash zarurligini qanday asoslash mumkin?",
+   "a": [
+    "U megaommetr sezmaydigan mahalliy nuqsonlarni (yoriq, havo qo'shilmasi) teshilish orqali aniqlab, izolyatsiyaning elektr mustahkamligini tekshiradi",
+    "U izolyatsiyani qo'shimcha qizdirib quritadi, shuning uchun sinovdan so'ng izolyatsiya qarshiligi doimo oshadi",
+    "U chulg'am o'tkazgichlarining doimiy tokdagi qarshiligini aniqroq o'lchab, kontaktlar holatini baholaydi",
+    "U izolyatsiyaning issiqlik sinfini aniqlab, motorni qaysi haroratda ishlatish mumkinligini belgilaydi"
+   ],
+   "e": "Megaommetr izolyatsiyaning umumiy holatini (namlik, ifloslanish) ko'rsatadi, oshirilgan kuchlanish esa uning zaif joylarini aniqlaydi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Uch fazali motor chulg'amlarining doimiy tokdagi qarshiligi o'lchandi: 4,2 Ω; 4,2 Ω; 3,6 Ω. Qanday xulosa chiqarish mumkin?",
+   "a": [
+    "Uchinchi faza chulg'amida o'ramlararo qisqa tutashuv bor",
+    "Uchinchi faza chulg'amida uzilish bor",
+    "Birinchi va ikkinchi faza chulg'amlari namlangan",
+    "Barcha chulg'amlar me'yorda, farq faqat o'lchash xatoligidan"
+   ],
+   "e": "Bir fazaning qarshiligi boshqalaridan sezilarli (bu yerda ~14%) kam bo'lishi o'ramlarning bir qismi tutashganini bildiradi; uzilishda qarshilik cheksiz bo'ladi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Ishlab turgan taqsimlash shkafida yomon kontaktni kuchlanishni o'chirmasdan va masofadan aniqlash uchun qaysi usul qulay?",
+   "a": [
+    "Infraqizil termografiya (teplovizor bilan tekshirish)",
+    "Megaommetr bilan kabellar izolyatsiya qarshiligini o'lchash",
+    "Mikroommetr bilan o'tish qarshiligini o'lchash",
+    "Oshirilgan kuchlanish bilan izolyatsiyani sinash"
+   ],
+   "e": "Yomon kontaktda I²R issiqlik ajralib, u qiziydi; teplovizor buni yuklama ostida xavfsiz masofadan qayd etadi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Kontakt qismlarini siquvchi kuch oshirilsa, kontaktning o'tish qarshiligi qanday o'zgaradi?",
+   "a": [
+    "Kamayadi, chunki haqiqiy tegish nuqtalari soni va yuzasi ortadi",
+    "Ortadi, chunki sirtdagi oksid pardasi qalinlashadi",
+    "O'zgarmaydi, chunki u faqat material turiga bog'liq",
+    "Ortadi, chunki kontakt sirtlari plastik deformatsiyalanib, yuzasi buziladi"
+   ],
+   "e": "Kontakt faqat mikro-do'ngliklarda tegadi; bosim ortganda tegish yuzasi kattalashib, o'tish qarshiligi kamayadi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "O'tish qarshiligi 0,01 Ω bo'lgan kontakt orqali 25 A tok o'tmoqda. Kontaktda ajraladigan quvvat qancha?",
+   "a": [
+    "6,25 W",
+    "0,25 W",
+    "2,5 W",
+    "62,5 W"
+   ],
+   "e": "P = I²·R = 25²·0,01 = 6,25 W; 0,25 W natijasi tokni kvadratga oshirmaslik xatosidan chiqadi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Elektr montajchi alyuminiy va mis o'tkazgichlarni to'g'ridan-to'g'ri burab ulamoqchi. Bunday ulanishning salbiy oqibati nimada?",
+   "a": [
+    "Galvanik juftlik hosil bo'lib, korroziya va oksidlanish natijasida o'tish qarshiligi ortadi, ulanish qiziydi",
+    "Mis va alyuminiy qotishma hosil qilib, ulanish joyining qarshiligi vaqt o'tishi bilan kamayib boradi",
+    "Alyuminiy misni magnitlab, ulanish joyida qo'shimcha induktiv qarshilik va sezilarli kuchlanish tushuvi paydo bo'ladi",
+    "Ulanish joyidagi termo-EYuK zanjirda doimiy tok hosil qilib, iste'molchini ishdan chiqaradi"
+   ],
+   "e": "Cu–Al juftligi namlikda elektrokimyoviy korroziyaga uchraydi, shuning uchun maxsus qisqichlar yoki oraliq shaybalar ishlatiladi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Kuchlanish tushuvi usulida kontakt orqali 20 A tok o'tganda unda 40 mV kuchlanish tushuvi o'lchandi. Kontaktning o'tish qarshiligi qancha?",
+   "a": [
+    "2 mΩ",
+    "0,5 mΩ",
+    "20 mΩ",
+    "800 mΩ"
+   ],
+   "e": "R = ΔU/I = 0,04/20 = 0,002 Ω = 2 mΩ."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Turli vaqtlarda o'lchangan izolyatsiya qarshiligi qiymatlarini solishtirishda ularni bir xil haroratga keltirish nima uchun zarur?",
+   "a": [
+    "Izolyatsiya qarshiligi harorat ortishi bilan keskin kamayadi, aks holda xulosa noto'g'ri bo'ladi",
+    "Megaommetrning ichki kuchlanishi havo haroratiga qarab bir necha marta o'zgaradi",
+    "Harorat ortishi bilan izolyatsiya qarshiligi ortadi, shuning uchun sovuq holat eng yomon natija beradi",
+    "Harorat faqat mis chulg'am qarshiligiga ta'sir qiladi, izolyatsiyaga esa ta'sir qilmaydi"
+   ],
+   "e": "Izolyatsiya qarshiligi haroratga kuchli bog'liq, shu sababli dinamikani baholash uchun natijalar bitta haroratga keltiriladi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "1000 V gacha bo'lgan motorni profilaktik sinashda qaysi tekshiruvlar bajariladi: 1) korpus bo'yog'ining rangini tekshirish; 2) himoya yerga ulash zanjirining butunligini tekshirish; 3) salt ishlash tokini tekshirish; 4) chulg'amlarning doimiy tokdagi qarshiligini o'lchash; 5) chulg'am izolyatsiyasining qarshiligini o'lchash?",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 3, 4, 5",
+    "1, 2, 3, 5",
+    "2, 3, 4"
+   ],
+   "e": "Izolyatsiya, chulg'am qarshiligi, salt ishlash toki va yerga ulash xavfsiz va ishonchli ishlashni bevosita belgilaydi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Qaysi belgilar yomon (qiziyotgan) kontakt borligidan dalolat beradi: 1) kuyish hidi va chirsillash; 2) kontaktdagi kuchlanish tushuvining ortishi; 3) kontakt atrofidagi izolyatsiyaning qorayishi yoki erishi; 4) liniya boshidagi kuchlanishning ortishi; 5) vilka yoki rozetkaning sezilarli qizishi?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 3, 4, 5",
+    "1, 2, 4",
+    "2, 3, 4, 5"
+   ],
+   "e": "O'tish qarshiligi ortgan kontakt qiziydi, uchqun chiqaradi va undagi kuchlanish tushuvi ortadi; liniya boshidagi kuchlanish bunga bog'liq emas."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Qaysi omillar elektr uskuna izolyatsiyasining qarshiligini kamaytiradi: 1) chulg'amni lak bilan shimdirib quritish; 2) namlanish; 3) harorat ortishi; 4) chang va moy bilan ifloslanish; 5) izolyatsiyaning termik eskirishi?",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 4, 5",
+    "1, 2, 3",
+    "1, 3, 4, 5"
+   ],
+   "e": "Namlik, ifloslanish, qizish va eskirish izolyatsiya qarshiligini pasaytiradi; shimdirish va quritish esa uni tiklaydi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Diagnostika vositalarini ular aniqlaydigan nosozlik bilan moslashtiring: 1) megaommetr; 2) teplovizor; 3) mikroommetr; 4) vibroakustik asbob va a) podshipnikning yeyilishi; b) izolyatsiyaning namlanishi; c) yuklama ostida qiziyotgan kontaktni masofadan topish; d) kontaktning o'tish qarshiligi qiymatini o'lchash.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Har bir asbob o'z diagnostik parametrini o'lchaydi: izolyatsiya qarshiligi, harorat, kichik qarshilik va tebranish."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Diagnostik ko'rsatkichlarni ularning ifodasi bilan moslashtiring: 1) absorbsiya koeffitsiyenti; 2) qutblanish indeksi; 3) kontaktda ajraladigan quvvat; 4) kuchlanish tushuvi usulidagi o'tish qarshiligi va a) R600/R60; b) R60/R15; c) I²·R; d) ΔU/I.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "kabs 60 va 15 soniyadagi, qutblanish indeksi 600 va 60 soniyadagi qarshiliklar nisbati; kontakt uchun Joul qonuni va Om qonuni qo'llanadi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Motor chulg'ami izolyatsiyasini megaommetr bilan o'lchash bosqichlarini tartiblang: 1) megaommetr qisqichlarini chulg'am chiqishi va korpusga ulash; 2) o'lchangan chulg'amni yerga ulab, qoldiq zaryadni olib tashlash; 3) motorni tarmoqdan uzib, kuchlanish yo'qligini tekshirish; 4) R15 va R60 qiymatlarini qayd etib, absorbsiya koeffitsiyentini hisoblash.",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 1, 2, 4",
+    "3, 4, 1, 2"
+   ],
+   "e": "Xavfsizlik uchun avval kuchlanish olinadi, so'ng o'lchanadi, hisoblanadi va oxirida chulg'am zaryadsizlantiriladi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Yuklama ostida qiziyotgan kontaktni aniqlash va bartaraf etish bosqichlarini tartiblang: 1) teplovizor yordamida qizigan kontaktni aniqlash; 2) uskunani o'chirib, kuchlanish yo'qligini tekshirgach kontaktni ochish; 3) kontaktni me'yoriy momentda tortib, yuklama ostida qayta tekshirish; 4) kontakt sirtlarini oksid va kuyindidan tozalash.",
+   "a": [
+    "1, 2, 4, 3",
+    "2, 1, 4, 3",
+    "1, 4, 2, 3",
+    "1, 2, 3, 4"
+   ],
+   "e": "Nosoz kontakt ish rejimida aniqlanadi, so'ng kuchlanish olinib ta'mirlanadi va natija yuklama ostida tekshiriladi."
+  },
+  {
+   "b": "Texnik diagnostika asoslari",
+   "q": "Texnik diagnostika jarayonining bosqichlarini tartiblang: 1) diagnostik parametrlarni o'lchash; 2) olingan qiymatlarni me'yoriy va oldingi qiymatlar bilan solishtirish; 3) texnik holat haqida xulosa chiqarish va qoldiq resursni prognozlash; 4) diagnostika obyekti va tekshiriladigan parametrlarni tanlash.",
+   "a": [
+    "4, 1, 2, 3",
+    "1, 4, 2, 3",
+    "4, 2, 1, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Diagnostika obyekt va parametrlarni tanlashdan boshlanib, o'lchash, solishtirish va xulosa bilan yakunlanadi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Rejali-ogohlantiruvchi ta'mirlash tizimining mohiyati nimada?",
+   "a": [
+    "Texnik xizmat va ta'mirlar me'yorlarda belgilangan davriylikda, buzilishni kutmasdan oldindan rejalashtirib bajariladi",
+    "Uskuna faqat to'liq ishdan chiqqandan keyin ta'mirlanadi, oraliq davrda unga profilaktik xizmat ko'rsatilmaydi",
+    "Uskuna har yili majburiy ravishda yangisiga almashtiriladi, eskisi esa zaxira sifatida omborda saqlanadi",
+    "Ta'mirlash muddatlari faqat ishlab chiqaruvchi kafolat muddati tugagandan so'ng foydalanuvchi xohishiga ko'ra belgilanadi"
+   ],
+   "e": "Tizim buzilishlarning oldini olishga qaratilgan bo'lib, TXK, joriy va kapital ta'mirlar jadval asosida o'tkaziladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Quyidagi ishlardan qaysi biri asinxron motorni kapital ta'mirlashga xos?",
+   "a": [
+    "Stator chulg'amini to'liq almashtirish",
+    "Podshipnik moyini tekshirish va qo'shish",
+    "Qisqich qutisidagi kontaktlarni tortish",
+    "Korpusni changdan tozalash"
+   ],
+   "e": "Kapital ta'mirda uskuna to'liq qismlarga ajratilib, chulg'am kabi asosiy qismlar tiklanadi; qolgan ishlar TXK yoki joriy ta'mirga kiradi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Ta'mirlash sikli deganda nima tushuniladi?",
+   "a": [
+    "Ikki ketma-ket kapital ta'mir (yoki ishga tushirishdan birinchi kapital ta'mirgacha) orasidagi ishlash davri",
+    "Bitta joriy ta'mirni boshlashdan tugatishgacha ketgan kalendar vaqt",
+    "Uskuna ta'mirda turgan barcha kunlarning bir yil davomidagi yig'indisi",
+    "Ikki ketma-ket texnik xizmat ko'rsatish o'rtasidagi soatlar soni"
+   ],
+   "e": "Ta'mirlash sikli kapital ta'mirlar oralig'i bo'lib, uning ichida belgilangan sondagi joriy ta'mir va TXK bajariladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Agregat (almashtirish) usulida ta'mirlashning asosiy afzalligi nimada?",
+   "a": [
+    "Nosoz agregat oldindan ta'mirlangan zaxiradagi agregat bilan almashtiriladi, uskunaning to'xtab turish vaqti keskin qisqaradi",
+    "Har bir detal ta'mir joyida alohida tiklangani uchun ehtiyot qismlarga umuman ehtiyoj qolmaydi",
+    "Ta'mirni malakasiz xodim ham bajara oladi, chunki agregat ichidagi nosozlik aniqlanmaydi",
+    "Agregatni almashtirish uskunaning nominal quvvatini ham oshiradi"
+   ],
+   "e": "Usul ta'mirni ishlab turgan uskunadan ajratadi: nosoz agregat ustaxonada ta'mirlanadi, uskuna esa tez ishga tushiriladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Elektr uskunalarni ta'mirlashda material sarflash me'yori qanday tushuniladi?",
+   "a": [
+    "Ma'lum turdagi uskunani belgilangan turdagi bir marta ta'mirlash uchun texnik asoslangan material miqdori",
+    "Ta'mirlash ustaxonasi omborida bir yil davomida saqlanishi mumkin bo'lgan eng ko'p material miqdori",
+    "Ta'mirlash jarayonida haqiqatda sarflangan material miqdori bo'lib, u har bir ta'mirdan keyin jurnalda qayd etiladi",
+    "Material yetkazib beruvchi tomonidan bir buyurtma uchun belgilangan eng kam partiya hajmi"
+   ],
+   "e": "Me'yorlar rejalashtirish, buyurtma berish va ta'mir qiymatini hisoblash uchun asos bo'ladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Xo'jalikda ehtiyot qismlar zaxirasini belgilashda qaysi yondashuv to'g'ri?",
+   "a": [
+    "Zaxira detallarning buzilish intensivligi, uskunalar soni va yetkazib berish muddatiga qarab hisoblanadi",
+    "Har bir uskuna uchun uning barcha detallaridan kamida bittadan zaxira saqlanadi",
+    "Zaxira faqat oldingi yili sarflangan qismlar soniga teng qilib, o'zgartirmasdan olinadi",
+    "Zaxira faqat eng qimmat detallar uchun saqlanadi, arzonlari buzilganda sotib olinadi"
+   ],
+   "e": "Asoslangan zaxira tez-tez buziladigan detallarni qamrab, ortiqcha mablag' muzlab qolishining oldini oladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Bitta motorni qayta o'rash uchun chulg'am simi sarfi me'yori 1,2 kg. Yil davomida 25 ta shunday motor qayta o'ralishi rejalashtirilgan, chiqindi koeffitsiyenti 1,05. Sim buyurtmasi qancha bo'lishi kerak?",
+   "a": [
+    "31,5 kg",
+    "30,0 kg",
+    "26,25 kg",
+    "28,6 kg"
+   ],
+   "e": "1,2·25·1,05 = 31,5 kg; 30 kg chiqindi hisobga olinmagan, 28,6 kg esa koeffitsiyentga bo'lish xatosidan chiqadi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Motorni qismlarga ajratishdan oldin podshipnik qalqonlari va stator korpusiga kerner bilan belgi qo'yilishining maqsadi nima?",
+   "a": [
+    "Yig'ishda qalqonlarni avvalgi holatiga aniq o'rnatib, rotor va stator o'qdoshligini saqlash",
+    "Qalqonlarning metall markasini va qattiqligini keyinchalik aniqlash",
+    "Ta'mirlash ustaxonasida motorning inventar raqamini belgilash",
+    "Qalqonlarni yechishda ularni zarb bilan bo'shatish joyini ko'rsatish"
+   ],
+   "e": "Qalqonlar korpusga moslab ishlangan bo'ladi, ularni boshqa holatda o'rnatish havo oralig'i notekisligi va podshipnik qizishiga olib kelishi mumkin."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Yangi dumalash podshipnigini motor valiga o'rnatishning to'g'ri usuli qaysi?",
+   "a": [
+    "Moy vannasida 80–100 °C gacha qizdirib, ichki halqa orqali kiygizish",
+    "Gaz gorelkasida qizarguncha qizdirib, tez kiygizish",
+    "Tashqi halqasiga bolg'a bilan urib, valga qoqib kiritish",
+    "Val bo'yni tokarlik dastgohida yo'nib kichraytirilib, podshipnik erkin kiygiziladi"
+   ],
+   "e": "Bir tekis qizdirilgan ichki halqa kengayib valga oson kiradi; kuch faqat o'tqaziladigan halqaga qo'yilishi kerak, aks holda yo'lak va sharchalar shikastlanadi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Motor stator chulg'amini qayta o'rashdan oldin eski chulg'amning qaysi ma'lumotlari albatta qayd etiladi?",
+   "a": [
+    "O'ramlar soni, sim diametri va markasi, qadami va ulanish sxemasi",
+    "Faqat motor korpusidagi pasport jadvalidagi quvvat, kuchlanish va tok",
+    "Faqat eski chulg'am og'irligi va izolyatsiya rangi",
+    "Faqat podshipniklar turi va valning diametri"
+   ],
+   "e": "Chulg'am ma'lumotlari motorning magnit va elektr parametrlarini belgilaydi, ularni aniq takrorlash pasport tavsiflarini tiklaydi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Qayta o'ralgan chulg'amni lak bilan shimdirish va quritish nima uchun zarur?",
+   "a": [
+    "Chulg'amning elektr mustahkamligi, namlikka chidamliligi, issiqlik o'tkazuvchanligi va mexanik yaxlitligi ortadi",
+    "Chulg'am simining solishtirma qarshiligi kamayib, motorning mis isroflari ikki baravar kamayadi",
+    "Lak magnit o'tkazuvchanlikni oshirib, motorning magnitlovchi tokini sezilarli kamaytiradi",
+    "Lak qatlami chulg'amni vaqtincha himoyalaydi, birinchi ishga tushirishda esa bug'lanib ketadi"
+   ],
+   "e": "Shimdirish o'ramlar orasidagi bo'shliqlarni to'ldirib, ularni yaxlit qiladi va izolyatsiya xossalarini yaxshilaydi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Namlangan motor chulg'amini tok usulida quritishda qanday yo'l tutiladi?",
+   "a": [
+    "Rotor tormozlanib, statorga nominaldan ancha past kuchlanish beriladi va chulg'am o'z toki bilan qiziydi",
+    "Motor nominal kuchlanishda salt ishlatilib, chulg'am faqat ventilyator havosi bilan quritiladi",
+    "Statorga nominaldan 20–30% yuqori kuchlanish berilib, qizish tezlashtiriladi",
+    "Chulg'am uchlari qisqa tutashtirilib, motor tarmoqqa to'liq kuchlanishda ulanadi"
+   ],
+   "e": "Pasaytirilgan kuchlanishda tok nominal atrofida bo'ladi, chulg'am ichkaridan bir tekis qizib quriydi va izolyatsiya teshilish xavfi kamayadi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Motorni qayta o'rashda diametri 1,0 mm li sim yo'q. Uni ko'ndalang kesimi teng bo'lgan ikkita parallel sim bilan almashtirish uchun har bir simning diametri taxminan qancha bo'lishi kerak?",
+   "a": [
+    "≈ 0,71 mm",
+    "≈ 0,50 mm",
+    "≈ 0,85 mm",
+    "≈ 1,41 mm"
+   ],
+   "e": "Kesim d² ga proporsional, shuning uchun d1 = d/√2 = 1,0/1,414 ≈ 0,71 mm; 0,5 mm olinsa umumiy kesim ikki marta kichik bo'ladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Ta'mirdan chiqqan uch fazali motorning salt ishlash toklari fazalarda 30% ga farq qilmoqda, ta'minot kuchlanishi simmetrik. Bu nimani ko'rsatadi?",
+   "a": [
+    "Chulg'amni o'rash yoki ulashda xatolik (o'ramlar soni yoki g'altak guruhining teskari ulanishi)",
+    "Motor podshipniklari yangi bo'lgani uchun dastlabki moslashish davri o'tmoqda",
+    "Motor yuklamasiz ishlagani uchun toklar farqi tabiiy holat hisoblanadi",
+    "Laklangan chulg'am hali to'liq qurimagani sababli izolyatsiya qarshiligi yuqori"
+   ],
+   "e": "Simmetrik kuchlanishda toklarning sezilarli nosimmetriyasi faza chulg'amlari bir xil emasligini, ya'ni o'rash yoki ulash xatosini bildiradi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "O'zgaruvchan tok magnit ishga tushirgichi yoqilgan holatda kuchli g'uvillamoqda va titramoqda. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Magnit o'zakdagi qisqa tutashtirilgan halqa uzilgan yoki o'zak yuzalari iflos",
+    "Issiqlik relesining sozlash toki motor nominal tokidan katta",
+    "Asosiy kontaktlarning kumush qoplamasi qisman yeyilgan",
+    "Blok-kontaktlar soni sxemada talab qilinganidan ko'p"
+   ],
+   "e": "Qisqa tutashtirilgan halqa oqim nolga o'tganda yakorni ushlab turadi; u uzilsa yoki yuzalar zich tegmasa, yakor 100 Hz da titraydi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Kontaktorning kumush qoplamali kontaktlarini ta'mirlashda egov yoki qo'pol jilvir qog'oz ishlatish nima uchun tavsiya etilmaydi?",
+   "a": [
+    "Yupqa kumush qatlam olib tashlanib, kontakt tez kuyadi va o'tish qarshiligi ortadi",
+    "Kumush egov ta'sirida magnitlanib, kontaktlarning yopishib qolishiga sabab bo'ladi",
+    "Egovlangan kontaktda uchqun so'ndirish kamerasi ishlamay qoladi",
+    "Kumush oksidi o'tkazmaydi, egov esa uni sirtda qalinlashtiradi"
+   ],
+   "e": "Kumush kontaktlar faqat yumshoq tozalanadi; kumush oksidi tok o'tkazuvchan bo'lgani uchun uni egovlash shart emas."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Ta'mirlangan kontaktor g'altagini sinashda u ishonchli tortib olishi kerak bo'lgan eng kichik kuchlanish odatda nominalning qancha qismiga teng deb olinadi?",
+   "a": [
+    "0,85·Unom",
+    "0,50·Unom",
+    "1,10·Unom",
+    "0,65·Unom"
+   ],
+   "e": "Tarmoq kuchlanishi pasayganda ham apparat ishonchli ishlashi uchun 85% kuchlanishda yakorning to'liq tortilishi tekshiriladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Ta'mirlangan issiqlik relesi ishga yaroqliligi qanday tekshiriladi?",
+   "a": [
+    "Sinov stendida berilgan karralikdagi tok o'tkazilib, uning ishlash vaqti tavsif bilan solishtiriladi",
+    "Megaommetr bilan bimetall plastinka izolyatsiya qarshiligi o'lchanadi va 0,5 MΩ dan katta bo'lsa yaroqli deyiladi",
+    "Rele g'altagiga nominal kuchlanish berilib, yakorning tortilishi kuzatiladi",
+    "Rele kontaktlari ohmmetr bilan tekshirilib, ularning tutashganligi aniqlanadi"
+   ],
+   "e": "Issiqlik relesining asosiy tavsifi tok–vaqt bog'lanishi bo'lib, u faqat tok o'tkazib tekshiriladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Ta'mirlashdagi \"defektatsiya\" bosqichida nima bajariladi?",
+   "a": [
+    "Detallar holati aniqlanib, yaroqli, ta'mirlanadigan va yaroqsizlarga ajratiladi",
+    "Uskuna mijozdan qabul qilinib, uning tashqi ko'rinishi va komplektligi hujjatlashtiriladi",
+    "Yig'ilgan uskuna yuklama ostida sinab ko'riladi va tavsiflari o'lchanadi",
+    "Ta'mirlangan uskunaga kafolat muddati belgilanib, mijozga topshiriladi"
+   ],
+   "e": "Defektatsiya qismlarga ajratish va tozalashdan keyin bajariladi, uning natijasida ta'mir hajmi va kerakli ehtiyot qismlar aniqlanadi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Qaysi ishlar motorga texnik xizmat ko'rsatish (TXK) tarkibiga kiradi: 1) mahkamlash va kontakt ulanishlarini tekshirib tortish; 2) tashqi sirtni changdan tozalash; 3) podshipnik moylashini tekshirish; 4) yeyilgan val bo'ynini payvandlab tiklash; 5) izolyatsiya qarshiligini o'lchash; 6) stator chulg'amini qayta o'rash?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 6",
+    "2, 3, 4, 5",
+    "1, 4, 5, 6"
+   ],
+   "e": "TXK qismlarga ajratmasdan bajariladigan profilaktik ishlarni o'z ichiga oladi; qayta o'rash va valni tiklash ta'mirga kiradi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Motor chulg'amini olib tashlashdan oldin qaysi ma'lumotlar qayd etilishi kerak: 1) sim diametri va markasi; 2) g'altaklarning o'lchamlari (chiqib turgan qismlari bilan); 3) korpus bo'yog'ining rangi; 4) g'altakdagi o'ramlar soni; 5) podshipnik surkov moyining markasi; 6) chulg'am qadami va ulanish sxemasi?",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 4, 5, 6",
+    "1, 2, 3, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Chulg'amning elektr va geometrik ma'lumotlari uni aniq takrorlash uchun zarur; bo'yoq va moy markasi chulg'amga aloqador emas."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "O'zgaruvchan tok kontaktorining g'uvillashi yoki to'liq yopilmasligiga nimalar sabab bo'ladi: 1) yakor harakatiga mexanik to'siq; 2) magnit o'zak yuzalarining iflos yoki zanglanganligi; 3) g'altakka pasaygan kuchlanish berilishi; 4) issiqlik relesining noto'g'ri sozlanishi; 5) qisqa tutashtirilgan halqaning uzilishi?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "3, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "e": "Magnit tizimning zich yopilmasligi va tortish kuchining kamayishi g'uvillashga sabab bo'ladi; issiqlik relesi magnit tizimga ta'sir qilmaydi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Ta'mirlash turlarini ularga xos ishlar bilan moslashtiring: 1) texnik xizmat ko'rsatish; 2) joriy ta'mir; 3) kapital ta'mir; 4) rejadan tashqari (avariyaviy) ta'mir va a) to'liq qismlarga ajratish va chulg'amni almashtirish; b) tozalash, moylash va nazorat o'lchovlari; c) podshipnik, cho'tka kabi alohida detallarni almashtirish; d) kutilmagan buzilishdan keyin ishga yaroqlilikni tiklash.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Ta'mir turlari ishlar hajmi va rejaliligi bilan farqlanadi: TXK — profilaktika, joriy — alohida detallar, kapital — to'liq tiklash."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Chulg'amni quritish usullarini ularning mohiyati bilan moslashtiring: 1) tashqi issiq havo bilan quritish; 2) infraqizil nurlash; 3) tok usuli; 4) induksion usul va a) chulg'amdan pasaytirilgan kuchlanishda tok o'tkaziladi; b) korpusga o'ralgan magnitlovchi chulg'am po'latda uyurma toklar hosil qiladi; c) motor kalorifer yoki isitgichli kamerada qizdiriladi; d) chulg'am maxsus lampalar nurlanishi bilan qizdiriladi.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Issiqlik tashqaridan (havo, nurlanish) yoki ichkaridan (chulg'am toki, po'latdagi isroflar) beriladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Ta'mirlash asboblarini ularning vazifasi bilan moslashtiring: 1) s'yomnik; 2) megaommetr; 3) mikrometr; 4) indikator soat va a) izolyatsiya qarshiligini o'lchash; b) val bo'yni yoki sim diametrini o'lchash; c) podshipnikni valdan yechish; d) val yoki kollektorning radial urishini o'lchash.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Har bir asbob ta'mir texnologiyasidagi o'z operatsiyasi uchun mo'ljallangan."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Avtomatika elementlarining nosozligini bartaraf etish usuli bilan moslashtiring: 1) kontaktorning kuchli g'uvillashi; 2) kontaktlar kuygan va qoplamasi yeyilgan; 3) issiqlik relesi kechikib ishlaydi; 4) g'altak chulg'ami uzilgan va a) kontaktlarni almashtirish; b) releni tok bo'yicha qayta kalibrlash; c) qisqa tutashtirilgan halqani tiklash va o'zak yuzalarini tozalash; d) g'altakni almashtirish yoki qayta o'rash.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Har bir nosozlik o'z sababiga qarab bartaraf etiladi: magnit tizim, kontakt tizimi, kalibrlash yoki g'altak."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Elektr motorni ta'mirlash texnologik jarayoni bosqichlarini tartiblang: 1) qismlarga ajratish va tozalash; 2) sinov va topshirish; 3) yig'ish; 4) defektatsiya.",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Detallar holatini baholash uchun uskuna avval ajratilib tozalanadi, keyin defektatsiya, ta'mir bilan yig'ish va sinov bajariladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Stator chulg'amini qayta o'rash bosqichlarini tartiblang: 1) chulg'amni lak bilan shimdirib quritish; 2) pazlarga paz izolyatsiyasini joylash; 3) eski chulg'amni olib tashlab, pazlarni tozalash; 4) g'altaklarni pazlarga joylab, sxema bo'yicha ulash.",
+   "a": [
+    "3, 2, 4, 1",
+    "3, 4, 2, 1",
+    "2, 3, 4, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Tozalangan pazlarga avval izolyatsiya qo'yiladi, so'ng g'altaklar joylanib ulanadi va oxirida shimdiriladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Motor podshipnigini almashtirish bosqichlarini tartiblang: 1) val bo'ynini tozalab, diametrini o'lchash; 2) podshipnikni ichki halqa orqali valga tirakkacha kiygizish; 3) eski podshipnikni s'yomnik bilan yechish; 4) yangi podshipnikni moy vannasida 80–100 °C gacha qizdirish.",
+   "a": [
+    "3, 1, 4, 2",
+    "3, 4, 1, 2",
+    "1, 3, 4, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Eski podshipnik yechilgach, val bo'yni tekshiriladi, so'ng yangi podshipnik qizdirilib o'rnatiladi."
+  },
+  {
+   "b": "Elektr uskunalarni ta'mirlash",
+   "q": "Chulg'amni lak bilan shimdirish operatsiyalarini tartiblang: 1) chulg'amni oldindan quritish; 2) pechda quritish va lakni qotirish; 3) statorni lak vannasiga botirish; 4) ortiqcha lakni oqizib tushirish.",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 3, 2, 4",
+    "1, 4, 3, 2"
+   ],
+   "e": "Namlik lak ostida qolmasligi uchun chulg'am oldindan quritiladi, so'ng shimdirib, oqizib va qotirib quritiladi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Devorga o'rnatiladigan split-konditsioner ichki blokida va \"minora\" shaklidagi ventilyatorlarda ko'pincha qaysi turdagi ventilyator qo'llaniladi?",
+   "a": [
+    "Tangensial (diametral) ventilyator",
+    "O'qiy (aksial) parrakli ventilyator",
+    "Markazdan qochma (radial) ventilyator",
+    "Ikki pog'onali o'qiy ventilyator"
+   ],
+   "e": "Tangensial ventilyator uzun silindrsimon g'ildirak bo'lib, tor va keng bir tekis havo oqimini hosil qiladi, shuning uchun cho'zinchoq bloklarga qulay."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Isitadigan ventilyator (teploventilyator) tasodifan ag'darilib ketganda uni avtomatik o'chiruvchi element qaysi?",
+   "a": [
+    "Ag'darilish (holat) datchigi",
+    "Bimetall termostat",
+    "Eruvchan termosaqlagich",
+    "Simistorli tezlik regulyatori"
+   ],
+   "e": "Holat datchigi asbob ag'darilganda kontaktlarni ochadi; termostat va termosaqlagich esa faqat qizishga ta'sir qiladi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Ultratovushli havo namlagichda suv tumanga qanday aylantiriladi?",
+   "a": [
+    "Yuqori chastotada tebranuvchi pyezoelektrik membrana suv sirtidan mayda tomchilarni ajratadi",
+    "Suv TEN yordamida qaynatiladi va bug' ventilyator bilan xonaga chiqariladi",
+    "Ventilyator havoni suv bilan namlangan g'ovak filtr orqali haydaydi",
+    "Kompressor suvni forsunka orqali yuqori bosimda purkaydi"
+   ],
+   "e": "Pyezoelement megagerts chastotalarda tebranib, suvni isitmasdan mayda aerozol tumanga aylantiradi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Ultratovushli namlagich ishlatilayotgan xonada mebellarda oq chang paydo bo'lmoqda. Buni bartaraf etish uchun nima tavsiya etiladi?",
+   "a": [
+    "Distillangan (yoki tuzsizlantirilgan) suv yoki demineralizatsiya kartrijidan foydalanish",
+    "Namlagichni xonaning eng issiq joyiga, isitish radiatori yoniga ko'chirish",
+    "Namlagich ish rejimini maksimal quvvatga o'tkazib, ish vaqtini qisqartirish",
+    "Suv idishiga ozgina osh tuzi qo'shib, tuman zarralarini yiriklashtirish"
+   ],
+   "e": "Oq chang qattiq suvdagi tuzlar bo'lib, ular tuman bilan birga purkaladi va suv bug'langach cho'kadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "An'anaviy (sovuq bug'lantiruvchi) namlagich nima uchun xonani \"ortiqcha namlab yubormaydi\" deyiladi?",
+   "a": [
+    "Havo namligi ortgan sari namlangan filtrdan bug'lanish tezligi o'z-o'zidan kamayadi",
+    "Unda o'rnatilgan namlik datchigi bo'lib, u 40% namlikda ventilyatorni majburan o'chirib qo'yadi",
+    "U suvni faqat 100 °C da bug'lantirgani uchun bug' miqdori doimiy bo'ladi",
+    "Unda suv tomchilari juda yirik bo'lgani uchun ular havoga ko'tarilmaydi"
+   ],
+   "e": "Tabiiy bug'lanish tezligi havoning to'yinmaganlik darajasiga bog'liq, shuning uchun namlik ortganda jarayon sekinlashadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Bug'li namlagichni ultratovushli namlagich bilan solishtirganda qaysi xulosa to'g'ri?",
+   "a": [
+    "Bug'li namlagich ko'proq elektr energiya sarflaydi, lekin uning bug'i tuz va mikroblardan deyarli xoli bo'ladi",
+    "Bug'li namlagich deyarli energiya sarflamaydi, lekin uning tumani tuzli oq chang hosil qiladi",
+    "Ultratovushli namlagich suvni qaynatgani uchun undan kuyish xavfi ko'proq bo'ladi",
+    "Ikkala namlagichning energiya sarfi va chiqaradigan namligining tarkibi bir xil bo'ladi"
+   ],
+   "e": "Bug'li namlagichda suvni qaynatishga ko'p energiya ketadi, ammo bug'lanishda tuzlar idishda qoladi va harorat mikroblarni yo'qotadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Turar joy xonalari uchun qulay hisoblangan nisbiy havo namligi oralig'i qaysi?",
+   "a": [
+    "40–60%",
+    "10–20%",
+    "70–90%",
+    "25–35%"
+   ],
+   "e": "40–60% namlikda nafas yo'llari shilliq qavati qurimaydi va mog'or rivojlanishi uchun sharoit yaratilmaydi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Havo tozalagichdagi HEPA filtr asosan nimani ushlab qoladi?",
+   "a": [
+    "0,3 mkm atrofidagi mayda zarralarni (chang, gulchang, tutun) juda yuqori samaradorlikda",
+    "Formaldegid va boshqa gazsimon ifloslantiruvchilarni adsorbsiya orqali",
+    "Havo tarkibidagi suv bug'ini kondensatsiya orqali",
+    "Faqat 100 mkm dan katta yirik chang va hayvon tuklarini"
+   ],
+   "e": "HEPA tolali filtr bo'lib, ushlash eng qiyin bo'lgan ~0,3 mkm o'lchamdagi zarralarga nisbatan ham 99,9% dan yuqori samaradorlikka ega."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Oshxonadagi va tamaki hidlarini yo'qotish uchun havo tozalagichning qaysi bosqichi javob beradi?",
+   "a": [
+    "Faollashtirilgan ko'mir filtri",
+    "Dastlabki to'rli filtr",
+    "HEPA filtri",
+    "Elektrostatik cho'ktirgich (ionizator)"
+   ],
+   "e": "Hidlar gaz molekulalaridan iborat bo'lib, ular faollashtirilgan ko'mirning g'ovaklarida adsorbsiyalanadi; mexanik filtrlar gazlarni ushlamaydi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Split-konditsioner sovitish rejimida ishlaganda ichki blokdagi bug'latkich qanday vazifani bajaradi?",
+   "a": [
+    "Undagi past bosimli sovituvchi agent qaynab, xona havosidan issiqlik oladi",
+    "Unda yuqori bosimli bug' kondensatsiyalanib, xona havosiga issiqlik beradi",
+    "U sovituvchi agentni siqib, uning bosimi va haroratini oshiradi",
+    "U sovituvchi agent bosimini pasaytirib, uni drossellaydi"
+   ],
+   "e": "Bug'latkichda agent past bosimda qaynab bug'lanadi va bunga zarur issiqlikni xona havosidan olib, uni sovitadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Konditsioner isitish (issiqlik nasosi) rejimiga o'tganda sovituvchi agent oqimi yo'nalishini nima o'zgartiradi?",
+   "a": [
+    "To'rt yo'lli (revers) klapan",
+    "Kapillyar trubka",
+    "Termostatik (termoregulyatsion) ventil",
+    "Drenaj nasosi"
+   ],
+   "e": "Revers klapan kompressor chiqishini ichki blokka yo'naltiradi, natijada ichki issiqlik almashtirgich kondensator, tashqisi bug'latkich vazifasini bajaradi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Invertorli konditsionerning odatiy (on/off) konditsionerga nisbatan afzalligi nimada?",
+   "a": [
+    "Kompressor tezligi silliq rostlanib, tez-tez yoqilib-o'chishlar yo'qoladi va energiya tejaladi",
+    "Kompressor doim maksimal tezlikda ishlab, xonani eng qisqa vaqtda sovitadi",
+    "Unda sovituvchi agent ishlatilmaydi, sovitish termoelektrik usulda bajariladi",
+    "U faqat o'zgarmas tok tarmog'ida ishlagani uchun reaktiv quvvat iste'mol qilmaydi"
+   ],
+   "e": "Chastota o'zgartkich kompressor quvvatini issiqlik yuklamasiga moslaydi, bu haroratni barqaror ushlab, ishga tushirish isroflarini kamaytiradi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Konditsionerning sovitish quvvati 3,5 kW, shu rejimda iste'mol qilinadigan elektr quvvati 1,1 kW. Energiya samaradorligi koeffitsiyenti (EER) qancha?",
+   "a": [
+    "≈ 3,2",
+    "≈ 0,31",
+    "≈ 4,6",
+    "≈ 2,4"
+   ],
+   "e": "EER = Qsovitish/Pel = 3,5/1,1 ≈ 3,2; 4,6 va 2,4 qiymatlar quvvatlarni qo'shish va ayirish xatolaridan kelib chiqadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Shifti odatiy balandlikdagi, maydoni 25 m² bo'lgan yashash xonasi uchun konditsionerning sovitish quvvatini \"har 10 m² ga taxminan 1 kW\" tajribaviy qoidasi bo'yicha tanlang.",
+   "a": [
+    "≈ 2,5 kW",
+    "≈ 25 kW",
+    "≈ 0,25 kW",
+    "≈ 10 kW"
+   ],
+   "e": "25 m² · (1 kW / 10 m²) ≈ 2,5 kW; aniq tanlashda deraza, quyosh va odamlar soni ham hisobga olinadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Split-konditsioner ichki blokining bug'latkichi muz bilan qoplanib, havo oqimi sustlashgan. Avvalo nimani tekshirish kerak?",
+   "a": [
+    "Ichki blok filtrlari ifloslanishini va ventilyator ishlashini",
+    "Tashqi blokdagi to'rt yo'lli klapan g'altagini",
+    "Pult batareyalarini va ichki blokdagi infraqizil qabul qilgichni",
+    "Tarmoq kabeli kesimini va avtomat nominalini"
+   ],
+   "e": "Iflos filtr yoki sust ventilyator bug'latkich orqali havo sarfini kamaytiradi, natijada uning harorati pasayib, sirt muzlaydi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Maishiy havo tozalagich tarkibiga odatda qaysi elementlar kiradi: 1) quvurchali qizdirgich (TEN); 2) dastlabki mexanik filtr; 3) ventilyator; 4) faollashtirilgan ko'mir filtri; 5) sovituvchi kompressor; 6) HEPA filtr?",
+   "a": [
+    "2, 3, 4, 6",
+    "1, 2, 3, 6",
+    "3, 4, 5, 6",
+    "1, 2, 4, 5"
+   ],
+   "e": "Havo ventilyator yordamida ketma-ket filtrlardan o'tkaziladi; qizdirish va sovitish tozalagich vazifasiga kirmaydi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Konditsioner xonani yetarlicha sovitmayotganining sabablarini aniqlang: 1) pult batareyalari yangi almashtirilgan; 2) sovituvchi agent oqib, miqdori kamaygan; 3) tashqi blok kondensatori chang va tuk bilan qoplangan; 4) xona eshik va derazalari ochiq qolgan; 5) ichki blok filtrlari iflos.",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 3, 4, 5",
+    "1, 2, 3",
+    "1, 2, 4, 5"
+   ],
+   "e": "Havo sarfi, issiqlik chiqarish, agent miqdori va xonaning issiqlik yuklamasi sovitish samarasini belgilaydi; pult batareyasi bunga ta'sir qilmaydi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Havo namlagich turlarini ishlash prinsipi bilan moslashtiring: 1) ultratovushli; 2) bug'li; 3) an'anaviy (sovuq bug'lantirish); 4) havo yuvgich va a) suv qaynatilib, bug' chiqariladi; b) pyezoelement suvni tumanga aylantiradi; c) ventilyator havoni namlangan filtr orqali haydaydi; d) aylanuvchi disklar suv bilan namlanib, havoni ham tozalaydi, ham namlaydi.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Namlagichlar suvni zarralarga aylantirish usuli bilan farqlanadi: ultratovush, qaynatish yoki tabiiy bug'lanish."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Havo tozalagich filtrlarini ular ushlaydigan ifloslantiruvchi bilan moslashtiring: 1) dastlabki to'rli filtr; 2) HEPA filtr; 3) ko'mir filtri; 4) fotokatalitik filtr va a) mayda chang, gulchang va allergenlar; b) yirik chang va hayvon tuklari; c) hid va gazsimon moddalar adsorbsiyasi; d) ultrabinafsha nurlanishda katalizator sirtida organik moddalarni parchalash.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Filtrlar ketma-ket joylashib, avval yirik, keyin mayda zarralarni, so'ng gazlarni ushlaydi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Konditsioner sovitish konturi elementlarini vazifasi bilan moslashtiring: 1) kompressor; 2) kondensator; 3) kapillyar trubka; 4) bug'latkich va a) agent qaynab, xona havosidan issiqlik oladi; b) agent bug'ini siqib, bosimi va haroratini oshiradi; c) agent issiqlik berib, suyuqlikka aylanadi; d) agent bosimini pasaytiradi (drossellaydi).",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Bug'-kompressorli siklda siqish, kondensatsiya, drossellash va bug'lanish ketma-ket takrorlanadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Sovitish rejimida konditsioner konturida sovituvchi agent harakati ketma-ketligini kompressordan boshlab tartiblang: 1) bug'latkich (ichki blok); 2) kondensator (tashqi blok); 3) kompressor; 4) kapillyar trubka (drossel).",
+   "a": [
+    "3, 2, 4, 1",
+    "3, 4, 2, 1",
+    "3, 1, 4, 2",
+    "3, 2, 1, 4"
+   ],
+   "e": "Siqilgan issiq bug' kondensatorda suyuqlanadi, drosselda bosimi pasayadi va bug'latkichda qaynab yana kompressorga qaytadi."
+  },
+  {
+   "b": "Mikroiqlimli sog'lomlashtiruvchi elektr asboblar",
+   "q": "Split-konditsioner ichki blokiga mavsumiy xizmat ko'rsatish bosqichlarini tartiblang: 1) filtrlarni joyiga qo'yib, barcha rejimlarda ishlashini tekshirish; 2) ichki blok filtrlarini yechib, yuvish va quritish; 3) konditsionerni tarmoqdan uzish; 4) bug'latkich va drenaj tarnovini maxsus vosita bilan tozalash.",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Xavfsizlik uchun avval kuchlanish uziladi, keyin filtrlar va issiqlik almashtirgich tozalanib, yig'ilgach ishlash tekshiriladi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Markazdan qochma nasosda suv bosimi qanday hosil bo'ladi?",
+   "a": [
+    "Aylanayotgan ishchi g'ildirak suvni chetga uloqtiradi, spiral korpusda uning kinetik energiyasi bosimga aylanadi",
+    "Porshen silindrda ilgarilanma-qaytma harakat qilib, suvni klapanlar orqali bosim bilan siqib chiqaradi",
+    "Elektromagnit membranani tebratib, suvni sharsimon klapanlar orqali navbatma-navbat haydaydi",
+    "Vint (shnek) suvni o'q bo'ylab siljitib, berk bo'shliqlar hajmini kamaytirish hisobiga siqadi"
+   ],
+   "e": "Markazdan qochma nasos dinamik turdagi nasos bo'lib, g'ildirak suvga tezlik beradi, korpus esa tezlikni bosimga aylantiradi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Yangi o'rnatilgan sirtqi markazdan qochma nasos yoqilganda suv bermayapti. Birinchi navbatda nima qilish kerak?",
+   "a": [
+    "Nasos korpusi va so'rish quvurini suv bilan to'ldirish",
+    "Bosim relesining o'chirish bosimini oshirish",
+    "Gidroakkumulyatordagi havo bosimini nolgacha tushirish",
+    "Motor chulg'amlarini yulduzdan uchburchakka qayta ulash"
+   ],
+   "e": "Markazdan qochma nasos havoni so'ra olmaydi, shuning uchun ishga tushirishdan oldin u suv bilan to'ldiriladi; quruq ishlash salnik yoki zichlagichni buzadi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Quduqdagi suv sathi yer sirtidan 12 m chuqurlikda. Sirtqi markazdan qochma nasos bu suvni ko'tara olmasligining sababi va yechimi qaysi?",
+   "a": [
+    "So'rish balandligi atmosfera bosimi bilan chegaralangan (amalda 7–8 m), shuning uchun cho'ktiriladigan yoki ejektorli nasos kerak",
+    "Nasos napori 12 m dan kam bo'lgani uchun, motor quvvatini ikki baravar oshirish yetarli bo'ladi",
+    "Uzun so'rish quvurida suv qizib ketadi, shuning uchun quvur diametrini kichraytirish kerak",
+    "Quvurdagi suvning og'irligi motor podshipniklarini ortiqcha yuklaydi, shuning uchun motor almashtiriladi"
+   ],
+   "e": "Nasos so'rish tomonida vakuum hosil qiladi, suvni esa atmosfera bosimi ko'taradi; nazariy chegara ~10 m, amalda kavitatsiya sababli kamroq."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Elektromagnit tebranma (\"vibratsion\") nasosning yakori 50 Hz tarmoqda sekundiga necha marta tortiladi?",
+   "a": [
+    "100 marta",
+    "50 marta",
+    "25 marta",
+    "3000 marta"
+   ],
+   "e": "Elektromagnit tok yo'nalishidan qat'i nazar har yarim davrda yakorni tortadi, shuning uchun tebranish chastotasi 2·50 = 100 Hz."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Isitish tizimining \"ho'l rotorli\" sirkulyatsion nasosi qanday xususiyatga ega?",
+   "a": [
+    "Rotor haydalayotgan suv ichida aylanadi, suv podshipniklarni moylaydi va motorni sovitadi",
+    "Rotor suvdan germetik ajratilgan bo'lib, motor faqat havo bilan sovitiladi",
+    "Rotor doimo suvga botirilgani uchun u faqat kollektorli o'zgarmas tok motori bo'lishi shart",
+    "Rotor suvni bevosita qizdirib, isitish qozoni vazifasini ham bajaradi"
+   ],
+   "e": "Ho'l rotorli nasosda salnik yo'q, rotor va stator yupqa gilza bilan ajratilgan, shuning uchun u kam shovqinli va qo'shimcha xizmat talab qilmaydi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Nasos sarfi Q = 3,6 m³/soat, napori H = 30 m, FIK η = 0,5. Nasos validagi zarur quvvat taxminan qancha (ρ = 1000 kg/m³, g = 9,81 m/s²)?",
+   "a": [
+    "≈ 0,59 kW",
+    "≈ 0,29 kW",
+    "≈ 0,15 kW",
+    "≈ 35,3 kW"
+   ],
+   "e": "Q = 0,001 m³/s, P = ρgQH/η = 1000·9,81·0,001·30/0,5 ≈ 589 W; 0,29 kW FIK hisobga olinmagan, 35,3 kW sarfni m³/min ga o'tkazish xatosidan chiqadi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Chastota o'zgartkich yordamida markazdan qochma nasos aylanish chastotasi 20% ga kamaytirildi. O'xshashlik qonunlariga ko'ra iste'mol quvvati taxminan qancha bo'ladi?",
+   "a": [
+    "Oldingisining ≈ 51% i",
+    "Oldingisining ≈ 80% i",
+    "Oldingisining ≈ 64% i",
+    "Oldingisining ≈ 40% i"
+   ],
+   "e": "Quvvat tezlik kubiga proporsional: 0,8³ ≈ 0,51; 0,64 napor uchun (n²), 0,8 sarf uchun (n) xos."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Maishiy nasos stansiyasidagi membranali gidroakkumulyator asosan qanday vazifani bajaradi?",
+   "a": [
+    "Suv zaxirasini bosim ostida saqlab, nasosning yoqilish sonini kamaytiradi va gidravlik zarbalarni yumshatadi",
+    "Quduqdan kelayotgan suvni mexanik aralashmalardan tozalab, nasos g'ildiragini yeyilishdan saqlaydi",
+    "Suvni isitib, qishda quvurlar muzlab qolishining oldini oladi va bosimni oshiradi",
+    "Nasos motorini ortiqcha tokdan himoyalab, qisqa tutashuvda uni tarmoqdan uzadi"
+   ],
+   "e": "Akkumulyator membranasi orqasidagi siqilgan havo suvni bosim ostida ushlab turadi, kichik sarflarni nasos yoqilmasdan qoplaydi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Nasos stansiyasining bosim relesi 1,5 bar da yoqish va 3,0 bar da o'chirishga sozlangan. Bo'sh (suvsiz) gidroakkumulyator havo kamerasidagi bosim taxminan qancha qilib o'rnatiladi?",
+   "a": [
+    "≈ 1,3–1,4 bar",
+    "≈ 3,0 bar (o'chirish bosimiga teng)",
+    "≈ 0,5 bar",
+    "≈ 2,2 bar"
+   ],
+   "e": "Havo bosimi yoqish bosimidan taxminan 10% (0,1–0,2 bar) past olinadi; shunda nasos yoqilguncha akkumulyatordagi suvdan to'liq foydalaniladi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Nasos uchun ishchi nuqtani tanlashda qaysi tamoyil to'g'ri?",
+   "a": [
+    "Ishchi nuqta nasosning Q–H tavsifi bilan quvur tarmog'i tavsifining kesishish nuqtasida bo'lib, u FIK eng yuqori sohaga yaqin bo'lishi kerak",
+    "Ishchi nuqta nasos pasportidagi eng katta napor nuqtasida bo'lishi kerak, chunki bunda iste'mol quvvati eng kichik bo'ladi",
+    "Ishchi nuqta faqat motor quvvati bilan aniqlanadi, quvur tarmog'ining qarshiligi esa hisobga olinmaydi",
+    "Ishchi nuqta nasosning eng katta sarfi nuqtasida tanlanadi, chunki bunda FIK har doim maksimal bo'ladi"
+   ],
+   "e": "Nasos haqiqatda ishlaydigan rejim nasos va tarmoq tavsiflari muvozanati bilan belgilanadi; energiya tejash uchun u eng yuqori FIK atrofida bo'lishi kerak."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Nasosning asosiy texnik ko'rsatkichlariga qaysilar kiradi: 1) ta'minot kabelining uzunligi; 2) sarf (unumdorlik); 3) napor; 4) iste'mol quvvati va FIK; 5) korpusning rangi va massasi; 6) ruxsat etilgan so'rish balandligi (kavitatsiya zaxirasi)?",
+   "a": [
+    "2, 3, 4, 6",
+    "2, 3, 5, 6",
+    "1, 2, 4, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Sarf, napor, quvvat, FIK va kavitatsiya ko'rsatkichlari nasos tanlash va ishlatish shartlarini belgilaydi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Sirtqi nasos ishlayapti, lekin suv bermayapti yoki sust bermoqda. Qaysilar sabab bo'lishi mumkin: 1) so'rish quvuri ulanishlari germetik emas va havo so'rilmoqda; 2) nasos ishga tushirishdan oldin suv bilan to'ldirilmagan; 3) so'rish quvuridagi filtr yoki teskari klapan tiqilgan; 4) suv sathi ruxsat etilgan so'rish balandligidan pastga tushgan; 5) bosim relesining o'chirish bosimi pasportdagidan 0,2 bar yuqori sozlangan?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "So'rish tomonidagi havo, to'ldirilmagan korpus, tiqilish va ortiqcha so'rish balandligi suv berilishini to'xtatadi; rele sozlamasi bunga sabab bo'lmaydi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Nasos turlarini ularning odatiy qo'llanish sohasi bilan moslashtiring: 1) sirtqi markazdan qochma nasos; 2) chuqur quduq cho'ktiriladigan nasosi; 3) tebranma nasos; 4) ho'l rotorli sirkulyatsion nasos va a) 8 m dan chuqur quduqdan suv olish; b) isitish tizimida suvni aylantirish; c) sathi 7–8 m gacha bo'lgan manbadan suv olish; d) kichik quduqdan vaqtincha arzon suv olish.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Nasos turi suv sathi chuqurligi, sarf va tizim vazifasiga qarab tanlanadi."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Markazdan qochma nasos ko'rsatkichlarini ularning bog'lanishi bilan moslashtiring: 1) sarf; 2) napor; 3) validagi quvvat; 4) foydali gidravlik quvvat va a) aylanish chastotasi kvadratiga proporsional; b) aylanish chastotasiga proporsional; c) aylanish chastotasi kubiga proporsional; d) ρ·g·Q·H ifoda bilan hisoblanadi.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "O'xshashlik qonunlari Q ~ n, H ~ n², P ~ n³ ni beradi; foydali quvvat esa ρgQH ga teng."
+  },
+  {
+   "b": "Elektr nasoslar",
+   "q": "Sirtqi nasos stansiyasini birinchi marta ishga tushirish bosqichlarini tartiblang: 1) nasosni yoqib, suv chiqishi va bosim ortishini kuzatish; 2) quvurlarni ulab, ulanishlar germetikligini tekshirish; 3) to'ldirish teshigi orqali nasos korpusi va so'rish quvurini suv bilan to'ldirish; 4) bosim relesining yoqish va o'chirish bosimlarini sozlash.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Germetik tizim suv bilan to'ldirilgandan keyingina nasos yoqiladi, rele esa ishlayotgan stansiyada real bosimlar bo'yicha sozlanadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Zamonaviy maishiy texnikani ta'mirlashda modul-blok almashtirish usuli tobora ko'p qo'llanilishining asosiy sababi nima?",
+   "a": [
+    "Elektron boshqaruv bloklari murakkablashib, element darajasida ta'mirlash uzoq va qimmatga tushadi, blokni almashtirish esa tez",
+    "Modul-blok usulida diagnostika umuman o'tkazilmaydi, shuning uchun malakali xodimlarga ehtiyoj qolmaydi",
+    "Ishlab chiqaruvchilar ehtiyot qismlar sifatida faqat to'liq yangi buyumlarni yetkazib beradi",
+    "Bloklarni almashtirish natijasida buyumning nominal quvvati va FIK sezilarli ortadi"
+   ],
+   "e": "Zich montajli platalar va dasturiy ta'minotli bloklarda nosoz elementni topish ko'p vaqt oladi, shuning uchun nosoz modulni almashtirish tejamkorroq."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Kir yuvish mashinasi displeyida suvni to'kish bilan bog'liq xato kodi chiqdi. Ta'mirchi birinchi navbatda nimani tekshiradi?",
+   "a": [
+    "Drenaj nasosi filtri va to'kish shlangining tiqilmaganini",
+    "Qizdirish elementining qarshiligini va harorat datchigini",
+    "Motor cho'tkalari va taxogenerator chiqishini",
+    "Eshik qulfi (UBL) va tarmoq filtrini"
+   ],
+   "e": "Xato kodi nosozlik turini ko'rsatadi; to'kish xatosida eng ko'p uchraydigan sabab filtr yoki shlangning tiqilishi, so'ng nasosning o'zi tekshiriladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Muzlatkich va kir yuvish mashinasi kabi yirik buyumlarni ta'mirlash odatda qanday tashkil etiladi?",
+   "a": [
+    "Usta mijoz uyiga chiqib, joyida diagnostika va ta'mir qiladi",
+    "Buyum faqat zavod ta'mirlash sexiga jo'natiladi",
+    "Buyum doimo yangi buyumga almashtirib beriladi",
+    "Mijoz buyumni o'zi qismlarga ajratib, nosoz qismni olib keladi"
+   ],
+   "e": "Yirik va og'ir buyumlarni tashish qiyin va ularni shikastlashi mumkin, shu sababli ko'p ta'mir uyda bajariladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Ta'mirga qabul qilishda kvitansiyada buyumning tashqi shikastlari va komplektligi qayd etilishining asosiy maqsadi nima?",
+   "a": [
+    "Keyinchalik buyum holati bo'yicha mijoz bilan nizolarning oldini olish",
+    "Ta'mir uchun zarur ehtiyot qismlar ro'yxatini aniqlash",
+    "Buyumning qoldiq bozor narxini hisoblab chiqish",
+    "Ta'mirchining ish haqini belgilash"
+   ],
+   "e": "Qabul paytidagi holatni hujjatlashtirish servis markazi va mijoz manfaatlarini himoya qiladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Kafolat muddatidagi buyum ta'mirga keltirildi, ammo uning ichida suyuqlik to'kilganligi izlari topildi. Servis markazining asosli harakati qaysi?",
+   "a": [
+    "Nosozlik foydalanish qoidalari buzilishi oqibati ekanini dalolatnoma bilan qayd etib, pullik ta'mirni taklif qilish",
+    "Kafolat muddati tugamagani uchun ta'mirni har qanday holatda bepul bajarish",
+    "Buyumni dalolatnomasiz mijozga qaytarib, ta'mirdan bosh tortish",
+    "Buyumni yangisiga almashtirib, xarajatni ishlab chiqaruvchiga yuklash"
+   ],
+   "e": "Kafolat ishlab chiqarish nuqsonlariga tatbiq etiladi; foydalanish qoidalari buzilganda bu dalillar bilan qayd etilib, ta'mir umumiy asosda bajariladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "I himoya sinfidagi ta'mirlangan elektr isitgichni mijozga topshirishdan oldin xavfsizlik bo'yicha qaysi tekshiruv majburiy?",
+   "a": [
+    "Izolyatsiya qarshiligini va himoya o'tkazgichi zanjirining butunligini o'lchash",
+    "Faqat tashqi ko'rik va korpus tozaligini tekshirish",
+    "Faqat isitgichning qizish tezligini o'lchash",
+    "Vilka shnurini uzunroq shnur bilan almashtirish"
+   ],
+   "e": "Ta'mirdan keyin korpusga teshilish yo'qligi va himoya yerga ulash ishonchliligi tasdiqlanishi kerak."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Mikroto'lqinli pechni ta'mirlashda vilkani rozetkadan chiqargandan keyin ham qaysi element xavfli bo'lib qoladi?",
+   "a": [
+    "Yuqori kuchlanishli kondensator",
+    "Likopchani aylantiruvchi motor",
+    "Kamera yoritish lampasi",
+    "Eshik blokirovka mikroo'chirgichi"
+   ],
+   "e": "YuK kondensatori bir necha kilovoltgacha zaryadlangan holda qolishi mumkin, shuning uchun u izolyatsiyalangan asbob bilan majburan zaryadsizlantiriladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Maishiy elektron boshqaruv platalarini ta'mirlash ish joyida antistatik bilaguzuk va yerga ulangan gilamcha ishlatilishining sababi nima?",
+   "a": [
+    "Statik elektr razryadi mikrosxemalarni ko'zga ko'rinmas tarzda shikastlashi mumkin",
+    "Ular ustani tarmoq kuchlanishi ta'siridan to'liq himoyalaydi",
+    "Ular kavsharlagich haroratini barqarorlashtiradi",
+    "Ular plata izlarini oksidlanishdan himoya qiladi"
+   ],
+   "e": "Kiyim va tana to'playdigan bir necha kilovoltlik statik zaryad yarimo'tkazgich elementlarini teshishi mumkin."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Ta'mir stolida impulsli manbaga ega buyumlarni tarmoqqa ajratuvchi (izolyatsiyalovchi) transformator orqali ulab tekshirishning afzalligi nimada?",
+   "a": [
+    "Ikkilamchi zanjir yerdan galvanik ajratilgani sababli bitta tok o'tkazuvchi nuqtaga tegish xavfi keskin kamayadi",
+    "Transformator tarmoq kuchlanishini oshirib, nosozlikni tezroq namoyon qiladi",
+    "Transformator buyum iste'mol qiladigan quvvatni kamaytirib, ta'mirlash narxini pasaytiradi",
+    "Transformator buyumdagi yuqori chastotali shovqinlarni yo'qotib, osillograf talab etilmaydigan qiladi"
+   ],
+   "e": "Ajratuvchi transformatorda yer bilan tok yo'li bo'lmaydi, shuning uchun bitta qismga tasodifan tegish xavfli tok zanjirini hosil qilmaydi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Kir yuvish mashinasi suvni isitmayapti. Quvvati 2000 W bo'lgan TEN qisqichlari orasida ohmmetr cheksiz katta qarshilik ko'rsatdi. Xulosa qaysi?",
+   "a": [
+    "TEN spirali uzilgan, uni almashtirish kerak",
+    "TEN soz, cheksiz qarshilik izolyatsiyasi a'loligini bildiradi",
+    "TEN korpusga qisqa tutashgan",
+    "TEN soz, nosozlik faqat harorat datchigida"
+   ],
+   "e": "Soz 2000 W li TEN ~24 Ω qarshilikka ega; cheksiz qarshilik spiral uzilganini bildiradi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Changyutgich motori odatdagidek aylanmoqda, ammo so'rish kuchi keskin kamaygan. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Chang xalta to'lgan yoki filtrlar va shlang tiqilgan",
+    "Motor cho'tkalari to'liq yeyilgan",
+    "Tarmoq kuchlanishi nominaldan 2–3% ga oshib ketgan",
+    "Tezlik regulyatori simistori teshilgan"
+   ],
+   "e": "Motor ishlab turgan bo'lsa, so'rish kuchining kamayishi asosan havo yo'lining aerodinamik qarshiligi ortganidan bo'ladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "\"No Frost\" tizimli muzlatkichning muzlatish kamerasi sovuq, lekin sovitish kamerasi iliq; bug'latkich qalin muz bilan qoplangan. Qaysi tizim nosozligi ehtimoli katta?",
+   "a": [
+    "Avtomatik eritish tizimi (isitgich, taymer yoki datchik)",
+    "Kompressor ishga tushirish relesi",
+    "Eshik yoritish o'chirgichi",
+    "Kondensator ventilyatori"
+   ],
+   "e": "Bug'latkich muz bilan qoplanib qolsa, havo kanallari to'siladi va sovuq havo sovitish kamerasiga yetmaydi; bunga eritish tizimi nosozligi sabab bo'ladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Ta'mirlash ustaxonasida nosozlik aniqlangandan keyin, ta'mir boshlanishidan oldin mijoz bilan nima kelishib olinadi?",
+   "a": [
+    "Ta'mir qiymati va bajarilish muddati",
+    "Buyumning keyingi texnik xizmat jadvali",
+    "Ustaxona ish tartibi",
+    "Buyumni utilizatsiya qilish usuli"
+   ],
+   "e": "Kelishilgan qiymat va muddat ta'mir shartnomasining asosiy shartlari bo'lib, kutilmagan xarajat bo'yicha nizolarning oldini oladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Ta'mirda original bo'lmagan ehtiyot qismlarni qo'llashda qaysi talab muhim?",
+   "a": [
+    "Ularning parametrlari va xavfsizlik ko'rsatkichlari originalnikidan past bo'lmasligi kerak",
+    "Ular faqat originaldan arzonroq bo'lishi kerak",
+    "Ular faqat tashqi ko'rinishi bo'yicha mos kelishi yetarli",
+    "Ular original qismdan albatta kattaroq quvvatli bo'lishi kerak"
+   ],
+   "e": "Analog qism buyumning xavfsizligi va ishonchliligini pasaytirmasligi, ya'ni nominal parametrlari bo'yicha mos bo'lishi kerak."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Uy ro'zg'or elektr buyumlarini ta'mirlashni rivojlantirishning asosiy yo'nalishlarini tanlang: 1) servis markazlari tarmog'ini kengaytirish; 2) ta'mirni hujjatlashtirishdan voz kechish; 3) kompyuterli diagnostika va xato kodlaridan foydalanish; 4) modul-blok almashtirish usulini qo'llash; 5) xodimlar malakasini muntazam oshirish; 6) ehtiyot qismlarni faqat qo'lda yasash.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "3, 4, 5, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "Ta'mir sohasi servis tarmog'i, zamonaviy diagnostika, agregat usuli va kadrlar malakasi hisobiga rivojlanadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Buyumni ta'mirga qabul qilish kvitansiyasida nimalar qayd etiladi: 1) buyumning nomi, modeli va seriya raqami; 2) ishlab chiqaruvchi zavodning texnologik jarayoni; 3) mijoz bayon qilgan nosozlik belgilari; 4) tashqi shikastlar va komplektlik; 5) qabul qilingan sana?",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 4"
+   ],
+   "e": "Kvitansiya buyumni identifikatsiya qilish, uning holati va mijoz shikoyatini qayd etish uchun xizmat qiladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Ta'mirlangan buyumni mijozga topshirishdan oldin qaysilar bajariladi: 1) tashqi korpusni majburan qayta bo'yash; 2) izolyatsiya qarshiligini o'lchash; 3) barcha ish rejimlarida sinash; 4) buyumni boshqa model bilan solishtirish; 5) bajarilgan ishlar va kafolatni hujjatda qayd etish?",
+   "a": [
+    "2, 3, 5",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 5"
+   ],
+   "e": "Xavfsizlik va ishlash qobiliyati tekshirilib, ishlar va kafolat hujjatlashtiriladi; bo'yash va boshqa model bilan solishtirish shart emas."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Maishiy buyum nosozligi belgisini ehtimolli nosoz qism bilan moslashtiring: 1) kir yuvish mashinasi suvni to'kmaydi; 2) choynak qizimaydi, indikator esa yonadi; 3) changyutgich motori kuchli uchqun chiqaradi, quvvati past; 4) mikroto'lqinli pech ishlaydi, lekin qizdirmaydi va a) motor cho'tkalari yeyilgan; b) drenaj nasosi yoki uning filtri; c) qizdirish elementi uzilgan; d) magnetron yoki yuqori kuchlanish zanjiri.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Belgilar nosozlik joyini ko'rsatadi: to'kish — nasos, qizimaslik — TEN, uchqun — cho'tkalar, pechning qizdirmasligi — magnetron zanjiri."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Ta'mirni tashkil etish shakllarini ularning xususiyati bilan moslashtiring: 1) statsionar ustaxona; 2) uyga chiqib xizmat ko'rsatish; 3) vakolatli kafolat servis markazi; 4) almashtirish fondi bo'yicha xizmat va a) ishlab chiqaruvchi vakolati bilan kafolat muddatida ta'mirlash; b) yirik buyumlarni joyida ta'mirlash; c) jihozlangan ish joylarida keltirilgan kichik buyumlarni ta'mirlash; d) nosoz blok o'rniga oldindan ta'mirlangan blok berish.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Tashkiliy shakllar buyum turi, kafolat holati va ta'mir tezligiga qo'yiladigan talablarga qarab tanlanadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Ta'mir buyurtmasini bajarish bosqichlarini tartiblang: 1) diagnostika va nosozlikni aniqlash; 2) ta'mirlash va sinash; 3) buyumni kvitansiya bilan qabul qilish; 4) ta'mir qiymati va muddatini mijoz bilan kelishish.",
+   "a": [
+    "3, 1, 4, 2",
+    "3, 4, 1, 2",
+    "1, 3, 4, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Qiymatni kelishish uchun avval nosozlik aniqlanishi kerak, ta'mir esa kelishuvdan keyin boshlanadi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Mikroto'lqinli pechni xavfsiz ta'mirlash bosqichlarini tartiblang: 1) korpus qopqog'ini yechish; 2) yuqori kuchlanish kondensatorini izolyatsiyalangan asbob bilan zaryadsizlantirish; 3) vilkani rozetkadan chiqarish; 4) magnetron va yuqori kuchlanish diodini asbob bilan tekshirish.",
+   "a": [
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "1, 3, 2, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Tarmoqdan uzib, qopqoq ochilgach, avval kondensator zaryadsizlantiriladi, shundan keyingina elementlar tekshiriladi."
+  },
+  {
+   "b": "Uy ro'zg'or elektr buyumlarini ta'mirlash",
+   "q": "Changyutgich motori cho'tkalarini almashtirish bosqichlarini tartiblang: 1) changyutgichni tarmoqdan uzib, korpusni ochish; 2) yig'ib, cho'tkalarni moslash uchun qisqa muddat pasaytirilgan tezlikda ishlatish; 3) yangi cho'tkalarni tutqichlarga o'rnatish; 4) motor blokini chiqarib, eski cho'tkalarni yechish.",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Kuchlanish uzilgach motorga yetib boriladi, cho'tkalar almashtiriladi va yig'ilgach ular kollektorga moslanadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Ishonchlilikning tarkibiy xossalaridan biri bo'lgan \"ta'mirbopliq\" nimani ifodalaydi?",
+   "a": [
+    "Buzilish va shikastlanishlarni oldini olish, aniqlash va texnik xizmat hamda ta'mir orqali bartaraf etishga moslashganlikni",
+    "Uskunaning belgilangan vaqt davomida uzluksiz, buzilishsiz ishlash xossasini",
+    "Uskunaning chegaraviy holatga yetguncha ishlash qobiliyatini saqlash xossasini",
+    "Uskunaning saqlash va tashish davomida va undan keyin ko'rsatkichlarini saqlash xossasini"
+   ],
+   "e": "Ta'mirbopliq o'rtacha tiklash vaqti va ta'mir mehnat sarfi kabi ko'rsatkichlar bilan baholanadi; qolgan ta'riflar bezotkazlik, uzoq muddatlilik va saqlanuvchanlikka tegishli."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Elektr uskunaning uzoq muddatliligi qaysi ko'rsatkich bilan baholanadi?",
+   "a": [
+    "Resurs va xizmat muddati",
+    "O'rtacha tiklash vaqti",
+    "Bexato ishlash ehtimoli",
+    "Tayyorlik koeffitsiyenti"
+   ],
+   "e": "Uzoq muddatlilik chegaraviy holatgacha bo'lgan ishlash (resurs) yoki kalendar muddat (xizmat muddati) bilan tavsiflanadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Quyidagi buzilishlardan qaysi biri asta-sekin (tadrijiy) buzilishga misol bo'ladi?",
+   "a": [
+    "Ko'p yillik qizish natijasida izolyatsiyaning eskirib teshilishi",
+    "Momaqaldiroq o'ta kuchlanishidan liniyadagi izolyatsiyaning teshilishi",
+    "Begona jism tushib, ventilyator parragining sinishi",
+    "Tarmoqda faza uzilishi sababli motorning to'xtashi"
+   ],
+   "e": "Asta-sekin buzilish parametrlarning vaqt bo'yicha bir tekis yomonlashuvi natijasida yuz beradi va uni diagnostika orqali oldindan aniqlash mumkin."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Kuzatuv davomida bir xil 5 ta motorning umumiy ishlash vaqti 40 000 soatni tashkil etdi va bu davrda 8 ta buzilish qayd etildi. Buzilishgacha o'rtacha ishlash vaqti qancha?",
+   "a": [
+    "5000 soat",
+    "8000 soat",
+    "1000 soat",
+    "320 000 soat"
+   ],
+   "e": "T0 = Σt/n = 40 000/8 = 5000 soat; 8000 soat natijasi umumiy vaqtni motorlar soniga bo'lishdan chiqadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "200 ta motordan iborat guruh 5000 soat ishlash davomida 10 marta buzildi (buzilganlari darhol tiklangan). Buzilish intensivligi qancha?",
+   "a": [
+    "1·10⁻⁵ 1/soat",
+    "1·10⁻³ 1/soat",
+    "2·10⁻⁶ 1/soat",
+    "5·10⁻² 1/soat"
+   ],
+   "e": "λ = n/(N·Δt) = 10/(200·5000) = 10⁻⁵ 1/soat."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Nasos agregatining buzilishgacha o'rtacha ishlash vaqti 950 soat, o'rtacha tiklash vaqti 50 soat. Tayyorlik koeffitsiyenti qancha?",
+   "a": [
+    "0,95",
+    "0,053",
+    "0,947",
+    "1,053"
+   ],
+   "e": "Kt = T0/(T0 + Tt) = 950/1000 = 0,95."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Motor validagi foydali quvvat 4 kW, tarmoqdan olinadigan aktiv quvvat 4,7 kW. Motorning FIK qancha?",
+   "a": [
+    "≈ 85%",
+    "≈ 117%",
+    "≈ 15%",
+    "≈ 70%"
+   ],
+   "e": "η = P2/P1 = 4/4,7 ≈ 0,85; teskari nisbat 117% bo'lib, u fizik ma'noga ega emas."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Bir fazali iste'molchi 220 V kuchlanishda 5 A tok oladi, cosφ = 0,8. Iste'mol qilinadigan aktiv quvvat qancha?",
+   "a": [
+    "880 W",
+    "1100 W",
+    "660 W",
+    "1375 W"
+   ],
+   "e": "P = U·I·cosφ = 220·5·0,8 = 880 W; 1100 VA to'la quvvat, 660 var reaktiv quvvat."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Nominal quvvati 7,5 kW bo'lgan motor validagi haqiqiy yuklama 4,5 kW. Yuklanish koeffitsiyenti qancha va bu qanday baholanadi?",
+   "a": [
+    "0,6; motor yetarlicha yuklanmagan",
+    "1,67; motor ortiqcha yuklangan holatda",
+    "0,6; motor optimal yuklangan",
+    "0,4; motor salt ishlamoqda"
+   ],
+   "e": "kyu = Pfakt/Pnom = 4,5/7,5 = 0,6; past yuklanishda cosφ va FIK nominaldan pasayadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Quvvati 2 kW bo'lgan elektr choynak har kuni jami 0,5 soat ishlaydi. 30 kunda u qancha elektr energiya sarflaydi?",
+   "a": [
+    "30 kW·soat",
+    "60 kW·soat",
+    "15 kW·soat",
+    "1 kW·soat"
+   ],
+   "e": "W = P·t = 2·0,5·30 = 30 kW·soat."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Elektr uskunalarning texnik ekspluatatsiyasi tushunchasiga nimalar kiradi?",
+   "a": [
+    "Qabul qilish, montaj, sozlash, ishlatish, texnik xizmat, ta'mir, saqlash va hisobdan chiqarish",
+    "Faqat uskunani loyihalash va ishlab chiqarish zavodida sinovdan o'tkazish",
+    "Faqat buzilgan uskunani ta'mirlash va ehtiyot qismlar bilan ta'minlash",
+    "Faqat uskunadan foydalanib, undan olinadigan iqtisodiy samarani hisoblash"
+   ],
+   "e": "Texnik ekspluatatsiya uskunaning xo'jalikka kelganidan hisobdan chiqarilgunga qadar bo'lgan barcha bosqichlarni qamraydi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Ishga tushirish-sozlash ishlarining asosiy vazifasi nima?",
+   "a": [
+    "Montaj qilingan uskunaning parametrlarini tekshirib sozlash va uni ish rejimida sinab, foydalanishga tayyorlash",
+    "Uskunani zavoddan olib kelib, uning qadoqlarini ochish va omborga joylash",
+    "Uskunani hisobdan chiqarishdan oldin uning qoldiq qiymatini aniqlash",
+    "Uskunaning kafolat muddati tugaganidan keyin uni kapital ta'mirlash"
+   ],
+   "e": "Ishga tushirish-sozlash bosqichida himoya, avtomatika va uskuna rejimlari loyihaga muvofiq sozlanib, sinovlar o'tkaziladi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Texnik xizmatni qat'iy belgilangan davriylik bilan emas, balki texnik holatga qarab (diagnostika natijasiga ko'ra) o'tkazishning afzalligi nimada?",
+   "a": [
+    "Ishlar haqiqiy ehtiyojga qarab bajariladi, ortiqcha ta'mir kamayadi va yaqinlashayotgan buzilish o'z vaqtida aniqlanadi",
+    "Diagnostika talab etilmaydi, chunki ishlar faqat uskuna to'liq buzilganda boshlanadi",
+    "Xizmat ko'rsatish davriyligi barcha uskunalar uchun bir xil bo'lib, rejalashtirish soddalashadi",
+    "Uskunaning resursi chegarasiz uzayadi, chunki u hech qachon chegaraviy holatga yetmaydi"
+   ],
+   "e": "Holatga qarab xizmat ko'rsatish diagnostik parametrlarning me'yordan chetlanishiga asoslanadi va resursdan to'liqroq foydalanish imkonini beradi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Texnik xizmat ko'rsatishning optimal davriyligi qanday mezon asosida aniqlanadi?",
+   "a": [
+    "TXK xarajatlari va buzilishlardan ko'rilgan zararning yig'indisi minimal bo'lishi",
+    "TXK imkon qadar tez-tez, har kuni o'tkazilishi",
+    "TXK faqat ishlab chiqaruvchi kafolat muddati tugagach boshlanishi",
+    "Buzilishlar soni nolga teng bo'lishi, xarajatlardan qat'i nazar"
+   ],
+   "e": "Davriylik kamaysa TXK xarajati ortadi, ko'paysa buzilish zarari ortadi; optimum umumiy xarajat minimumida bo'ladi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Uskunaning ekspluatatsiya jurnali (pasporti)da buzilishlar, ta'mirlar va o'lchov natijalarini muntazam qayd etib borish nima uchun muhim?",
+   "a": [
+    "Bu ma'lumotlar ishonchlilikni tahlil qilish, nosozlik tendensiyasini aniqlash va TXK ni rejalashtirish uchun asos bo'ladi",
+    "Jurnal faqat soliq organlari uchun yuritiladi va texnik qarorlarga ta'sir qilmaydi",
+    "Jurnal yuritilsa, uskunaga kafolat muddati avtomatik ravishda ikki baravar uzayadi",
+    "Qayd etilgan o'lchovlar uskunaning nominal parametrlarini o'zgartirish uchun ishlatiladi"
+   ],
+   "e": "Hujjatlashtirilgan ma'lumotlar statistik tahlil, diagnostik dinamikani kuzatish va asoslangan qaror qabul qilish imkonini beradi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Parrandaxona ventilyatsiya motorlariga nisbatan ishonchlilik talablari nima uchun yuqoriroq qo'yiladi?",
+   "a": [
+    "Ularning buzilishi qisqa vaqtda parrandalarning ommaviy nobud bo'lishiga, ya'ni ta'mir xarajatidan ko'p marta katta zararga olib keladi",
+    "Ular boshqa motorlarga nisbatan yuqori kuchlanishda ishlagani uchun elektr xavfsizligi talablari kuchliroq",
+    "Ularning quvvati katta bo'lgani sababli ta'mirlash narxi motor narxidan doim yuqori bo'ladi",
+    "Ular faqat qishda ishlatilgani uchun yozda saqlash sharoitiga qo'shimcha talablar qo'yiladi"
+   ],
+   "e": "Texnologik jarayonga bog'liq zarar (mahsulot yo'qotilishi) ko'pincha bevosita ta'mir xarajatidan katta bo'lib, ishonchlilik talablarini belgilaydi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Uskunaning \"ma'naviy eskirishi\" deganda nima tushuniladi?",
+   "a": [
+    "Texnik jihatdan soz bo'lsa ham, yangi samaraliroq uskunalar paydo bo'lishi sababli iqtisodiy qiymatini yo'qotishi",
+    "Uskuna detallarining ishqalanish va korroziya natijasida yeyilishi",
+    "Izolyatsiyaning issiqlik ta'sirida qarishi",
+    "Uskunani noto'g'ri ishlatish natijasida paydo bo'lgan shikastlanishlar"
+   ],
+   "e": "Jismoniy eskirish detallarning yeyilishi, ma'naviy eskirish esa texnik taraqqiyot natijasida qadrsizlanishdir."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Uzoq muddat omborda saqlangan elektr motorni ishga tushirishdan oldin nima qilinishi shart?",
+   "a": [
+    "Tashqi ko'rik, val erkin aylanishini va izolyatsiya qarshiligini tekshirish",
+    "Darhol nominal yuklama bilan ishga tushirib, qizdirib quritish",
+    "Faqat ta'minot kabelini yangisiga almashtirish",
+    "Chulg'amlarni qayta o'rab, keyin ishga tushirish"
+   ],
+   "e": "Saqlash vaqtida izolyatsiya namlanishi va moylash qurishi mumkin, shuning uchun ishga tushirish oldidan holat tekshiriladi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Nominal ma'lumotlari P = 5,5 kW, U = 380 V, η = 0,87, cosφ = 0,85 bo'lgan uch fazali motorning nominal toki taxminan qancha?",
+   "a": [
+    "≈ 11,3 A",
+    "≈ 8,4 A",
+    "≈ 19,6 A",
+    "≈ 9,8 A"
+   ],
+   "e": "I = P/(√3·U·η·cosφ) = 5500/(1,73·380·0,87·0,85) ≈ 11,3 A; 19,6 A natijasi √3 ni tushirib qoldirish, 8,4 A esa η va cosφ ni hisobga olmaslikdan chiqadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Elektr uskunalarning ekspluatatsiyadagi ishonchliligi ko'pincha loyihaviy ishonchlilikdan past bo'lishiga nima sabab bo'ladi?",
+   "a": [
+    "Ishlatish qoidalarining buzilishi, sifatsiz TXK, noqulay muhit va elektr ta'minot sifatining pastligi",
+    "Uskunalarning zavodda faqat ortiqcha zaxira bilan ishlab chiqarilishi va loyihaviy hisoblarning ehtiyotkorligi",
+    "Ishlab chiqaruvchilarning uskunani faqat ideal laboratoriya sharoitida sinashi va kafolat bermasligi",
+    "Uskuna ko'rsatkichlarining vaqt o'tishi bilan o'z-o'zidan yaxshilanishi va yuklamaning kamayishi"
+   ],
+   "e": "Real sharoitdagi omillar — muhit, kuchlanish sifati, ortiqcha yuklama, xizmatning sifati — buzilish intensivligini oshiradi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Ishonchlilikni tashkil etuvchi xossalarni tanlang: 1) uzoq muddatlilik; 2) energiya samaradorligi; 3) saqlanuvchanlik; 4) bezotkazlik; 5) arzonlik; 6) ta'mirbopliq.",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Ishonchlilik kompleks xossa bo'lib, bezotkazlik, uzoq muddatlilik, ta'mirbopliq va saqlanuvchanlikdan iborat."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Elektr uskunalarning texnik ekspluatatsiyasi bosqichlarini aniqlang: 1) qabul qilish va montaj; 2) ishga tushirish-sozlash; 3) maqsadga muvofiq ishlatish; 4) konstruktorlik loyihalash; 5) texnik xizmat va ta'mir; 6) hisobdan chiqarish.",
+   "a": [
+    "1, 2, 3, 5, 6",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Loyihalash uskuna yaratish bosqichiga tegishli, ekspluatatsiya esa uskuna iste'molchiga kelganidan boshlanadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Qaysi buzilishlar asta-sekin rivojlanuvchi buzilishlarga misol bo'ladi: 1) chaqmoq o'ta kuchlanishidan izolyatsiyaning teshilishi; 2) izolyatsiyaning termik eskirishi; 3) mexanik zarbadan korpusning sinishi; 4) podshipnikning yeyilishi; 5) cho'tkalarning yeyilishi?",
+   "a": [
+    "2, 4, 5",
+    "1, 4, 5",
+    "1, 2, 3",
+    "2, 3, 4"
+   ],
+   "e": "Yeyilish va eskirish vaqt bo'yicha to'planib boradi, o'ta kuchlanish va zarba esa to'satdan buzilishga olib keladi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Ishonchlilik xossalarini ularning ko'rsatkichlari bilan moslashtiring: 1) bezotkazlik; 2) uzoq muddatlilik; 3) ta'mirbopliq; 4) saqlanuvchanlik va a) o'rtacha tiklash vaqti; b) bexato ishlash ehtimoli; c) o'rtacha saqlanish muddati; d) resurs va xizmat muddati.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir xossaning o'z miqdoriy ko'rsatkichi bor: ehtimol, resurs, tiklash vaqti va saqlanish muddati."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Ekspluatatsiya ko'rsatkichlarini ularning hisoblash ifodasi bilan moslashtiring: 1) FIK; 2) quvvat koeffitsiyenti; 3) yuklanish koeffitsiyenti; 4) tayyorlik koeffitsiyenti va a) P2/P1; b) T0/(T0 + Tt); c) P/S; d) Pfakt/Pnom.",
+   "a": [
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "e": "FIK — foydali va iste'mol quvvatlar nisbati, cosφ — aktiv va to'la quvvat nisbati, yuklanish — haqiqiy va nominal quvvat nisbati, tayyorlik — ishlash va umumiy vaqt nisbati."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Texnik ekspluatatsiya bosqichlarini ularning mazmuni bilan moslashtiring: 1) qabul qilish; 2) ishga tushirish-sozlash; 3) texnik xizmat ko'rsatish; 4) hisobdan chiqarish va a) parametrlarni sozlash va sinov yurgizish; b) komplektlik, hujjatlar va tashqi holatni tekshirish; c) profilaktik tozalash, moylash va o'lchovlar; d) tiklash iqtisodiy jihatdan o'zini oqlamaganda foydalanishdan chiqarish.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir bosqich uskunaning hayot siklida o'z vazifasini bajaradi: qabul, tayyorlash, saqlab turish va chiqarish."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Buzilish turlarini misollar bilan moslashtiring: 1) to'satdan buzilish; 2) asta-sekin buzilish; 3) erta (moslashish davridagi) buzilish; 4) foydalanish qoidalari buzilishi tufayli buzilish va a) montaj nuqsoni sababli birinchi haftadagi buzilish; b) momaqaldiroq o'ta kuchlanishidan teshilish; c) izolyatsiyaning yillar davomida eskirishi; d) motorning uzoq vaqt ortiqcha yuklama bilan ishlatilib kuyishi.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "e": "Buzilishlar paydo bo'lish xarakteri, vaqti va sababiga ko'ra tasniflanadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Elektr uskunaning hayot siklidagi ekspluatatsiya bosqichlarini tartiblang: 1) ishga tushirish-sozlash ishlari; 2) maqsadga muvofiq ishlatish va texnik xizmat; 3) qabul qilish va montaj; 4) hisobdan chiqarish va utilizatsiya.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Uskuna qabul qilinib o'rnatiladi, sozlanadi, ishlatiladi va resursi tugagach hisobdan chiqariladi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "TXK ning optimal davriyligini aniqlash bosqichlarini tartiblang: 1) buzilishlar statistikasini yig'ish; 2) buzilish intensivligi va bexato ishlash ehtimolini hisoblash; 3) umumiy xarajat minimal bo'lgan davriylikni tanlash; 4) TXK xarajati va buzilish zararining davriylikka bog'liqligini aniqlash.",
+   "a": [
+    "1, 2, 4, 3",
+    "1, 4, 2, 3",
+    "2, 1, 4, 3",
+    "1, 2, 3, 4"
+   ],
+   "e": "Statistik ma'lumotlar asosida ishonchlilik ko'rsatkichlari, so'ng xarajat funksiyalari topilib, ularning minimumi bo'yicha davriylik tanlanadi."
+  },
+  {
+   "b": "Elektr uskunalar ekspluatatsiyasining umumiy muammolari",
+   "q": "Yangi motorni foydalanishga qabul qilish bosqichlarini tartiblang: 1) izolyatsiya qarshiligini o'lchash; 2) yuklama ostida sinash; 3) tashqi ko'rik va pasport ma'lumotlarini tekshirish; 4) salt yurgizib, tok, shovqin va tebranishni tekshirish.",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Kuchlanish berishdan oldin ko'rik va izolyatsiya tekshiriladi, so'ng salt, oxirida yuklama ostida sinov o'tkaziladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Chorvachilik binolaridagi elektr uskunalar uchun muhitning qaysi xususiyati eng og'ir ekspluatatsiya sharoitini yaratadi?",
+   "a": [
+    "Yuqori namlik bilan birga ammiak va vodorod sulfid kabi kimyoviy faol gazlar",
+    "Havo haroratining doimo 0 °C dan past bo'lishi",
+    "Elektromagnit maydonlarning yuqori darajasi",
+    "Yorug'lik darajasining past bo'lishi"
+   ],
+   "e": "Namlik va agressiv gazlar birgalikda izolyatsiya va metall qismlarni tez yemiradi, shuning uchun bunday binolarda maxsus bajarilishdagi uskuna qo'llanadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Dengiz sathidan 2000 m balandlikda o'rnatiladigan motorning ruxsat etilgan yuklamasi nima uchun kamaytiriladi?",
+   "a": [
+    "Siyrak havo issiqlikni yomonroq olib ketadi, sovutish samaradorligi pasayadi",
+    "Balandlikda tarmoq chastotasi kamayib, motor tezligi pasayadi",
+    "Atmosfera bosimi kamayganda chulg'am qarshiligi keskin ortadi",
+    "Balandlikda havo namligi ortib, izolyatsiya tez namlanadi"
+   ],
+   "e": "Havo zichligi kamayishi bilan konvektiv sovutish yomonlashadi, shu sababli 1000 m dan yuqorida quvvat kamaytiriladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Standart asinxron motor atrof-muhit harorati 50 °C bo'lgan sexda ishlatilishi kerak. To'g'ri qaror qaysi?",
+   "a": [
+    "Motor yuklamasini nominaldan kamaytirish yoki issiqbardosh bajarilishdagi motor tanlash",
+    "Motorni nominal yuklama bilan ishlatish, chunki pasport qiymatlari har qanday haroratga mos",
+    "Motorni nominaldan 10–15% ortiq yuklash, chunki issiq havoda moy suyuqlashib ishqalanish kamayadi",
+    "Motor chulg'amlarini uchburchakdan yulduzga qayta ulab, nominal yuklama bilan ishlatish"
+   ],
+   "e": "Standart motorlar odatda +40 °C muhitga hisoblanadi; yuqori haroratda chulg'am ruxsat etilganidan ortiq qizimasligi uchun yuklama kamaytiriladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "F issiqbardoshlik sinfidagi izolyatsiya uchun ruxsat etilgan eng yuqori harorat qancha?",
+   "a": [
+    "155 °C",
+    "130 °C",
+    "180 °C",
+    "120 °C"
+   ],
+   "e": "Izolyatsiya sinflari: A — 105, E — 120, B — 130, F — 155, H — 180 °C."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Motor uzoq vaqt ruxsat etilgan haroratdan 8–10 °C yuqori haroratda ishlatildi. Izolyatsiya xizmat muddatiga bu qanday ta'sir qiladi?",
+   "a": [
+    "Taxminan ikki baravar qisqaradi",
+    "Taxminan 8–10% ga qisqaradi",
+    "Amalda o'zgarmaydi",
+    "Xizmat muddati o'n martadan ko'proq kamayadi"
+   ],
+   "e": "Izolyatsiyaning termik eskirishi eksponensial xarakterga ega: har 8–10 °C ortiqcha qizish uning xizmat muddatini taxminan ikki marta kamaytiradi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Nisbiy havo namligi deyarli 100% bo'lgan, devor va pollari namlik bilan qoplangan bino elektr toki urishi xavfi bo'yicha qanday tasniflanadi?",
+   "a": [
+    "O'ta xavfli",
+    "Xavfi oshmagan",
+    "Xavfi oshgan",
+    "Yong'in xavfli"
+   ],
+   "e": "Juda nam (~100%) yoki kimyoviy faol muhitli binolar o'ta xavfli hisoblanadi; nisbiy namlik uzoq vaqt 75% dan ortiq bo'lgan binolar esa xavfi oshganlarga kiradi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Metall qozon ichida ishlayotgan elektromontyorning qo'l chirog'i qanday kuchlanishda bo'lishi kerak?",
+   "a": [
+    "12 V dan ortiq bo'lmagan",
+    "42 V",
+    "127 V",
+    "220 V, ammo II sinf korpusli"
+   ],
+   "e": "Tor joy va o'tkazuvchan devorlar bilan o'ralgan o'ta noqulay sharoitda qo'l chiroqlari uchun 12 V dan oshmaydigan kuchlanish qo'llanadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Yem tayyorlash sexida motorlar ustida qalin chang qatlami to'planmoqda. Bu qanday xavf tug'diradi?",
+   "a": [
+    "Sovutish yomonlashib motor qiziydi, organik chang esa yong'in yoki portlash xavfini oshiradi",
+    "Chang motor chulg'amini qo'shimcha izolyatsiya qilib, uning ishonchliligi va namlikka chidamliligini oshiradi",
+    "Chang faqat motor tashqi ko'rinishini buzadi, uning ishlashiga ta'sir qilmaydi",
+    "Chang tarmoq kuchlanishini pasaytirib, motor momentini kamaytiradi"
+   ],
+   "e": "Chang issiqlik izolyatsiyasi vazifasini o'tab, korpusdan issiqlik chiqishini kamaytiradi, qizigan sirtdagi organik chang esa yonuvchan."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Yuklama momenti o'zgarmas bo'lgan asinxron motor qisqichlarida kuchlanish 15% ga pasaydi. Motor holati qanday o'zgaradi?",
+   "a": [
+    "Sirpanish va stator toki ortib, chulg'amlar qizib ketadi",
+    "Tok kamayib, motor sovuqroq ishlaydi",
+    "Tezlik ortib, motor sinxron tezlikdan oshadi",
+    "Faqat yoritish chiroqlari xiraladi, motorga ta'siri yo'q"
+   ],
+   "e": "Moment U² ga proporsional kamayadi, yuklamani yengish uchun sirpanish ortadi va rotor hamda stator toklari ko'payadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Asinxron motor qisqichlaridagi kuchlanish nominaldan sezilarli oshib ketsa, qanday salbiy hodisa kuzatiladi?",
+   "a": [
+    "Magnitlovchi tok va po'latdagi isroflar ortadi, cosφ pasayadi",
+    "Motor aylanish chastotasi kuchlanishga proporsional ravishda oshib ketadi",
+    "Ishga tushirish momenti kamayib, motor yurib keta olmaydi",
+    "Rotor toki kamayib, motor sirpanishi manfiy bo'lib qoladi"
+   ],
+   "e": "Magnit tizim to'yinishga yaqinlashadi, natijada magnitlovchi tok keskin ortadi va po'lat qiziydi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Ishlab turgan uch fazali motorning bitta fazasidagi saqlagich kuyib ketdi. Motor bilan nima sodir bo'ladi?",
+   "a": [
+    "Motor aylanishda davom etadi, lekin qolgan fazalardagi tok ortib, u qizib ketadi",
+    "Motor darhol to'xtaydi va qayta ishga tushirilganda normal ishlaydi",
+    "Motor tezligi ikki baravar oshadi, toki esa kamayadi",
+    "Motor teskari tomonga aylana boshlaydi"
+   ],
+   "e": "Aylanib turgan motor bir fazali rejimda ishlashni davom ettiradi, lekin yuklama saqlangani sababli tok keskin ortadi; to'xtagan motor esa ishga tushmaydi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Tarmoq kuchlanishining nisbatan kichik nosimmetriyasi ham asinxron motorni sezilarli qizdirishini qanday tushuntirish mumkin?",
+   "a": [
+    "Teskari ketma-ketlik kuchlanishiga motorning qarshiligi kichik, u katta teskari toklar hosil qilib, rotorni qo'shimcha qizdiradi",
+    "Nosimmetriyada motor sinxron tezlikdan oshib aylanadi va ishqalanish isroflari ortadi",
+    "Nosimmetriya faqat neytral o'tkazgichni qizdiradi, motor chulg'amlari esa o'zgarishsiz qoladi",
+    "Nosimmetriyada tarmoq chastotasi o'zgarib, po'lat isroflari bir necha baravar ortadi"
+   ],
+   "e": "Teskari ketma-ketlik maydoni rotorga nisbatan qariyb ikki baravar sinxron tezlikda aylanadi, shuning uchun kichik kuchlanish katta tok va isroflar hosil qiladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Uzunligi 50 m bo'lgan bir fazali liniya kesimi 2,5 mm² li mis simdan (ρ = 0,0175 Ω·mm²/m) bajarilgan, yuklama toki 10 A. 220 V ga nisbatan kuchlanish yo'qotishi qancha?",
+   "a": [
+    "≈ 3,2%",
+    "≈ 1,6%",
+    "≈ 0,32%",
+    "≈ 6,4%"
+   ],
+   "e": "Ikki sim qarshiligi 2·0,0175·50/2,5 = 0,7 Ω, ΔU = 7 V ≈ 3,2%; 1,6% natijasi faqat bitta simni hisobga olishdan chiqadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Qishloqdagi uzun 0,38 kV havo liniyasining oxirida kuchlanish doimiy past. Qaysi chora eng to'g'ri yo'nalish hisoblanadi?",
+   "a": [
+    "O'tkazgich kesimini oshirish yoki iste'molchilar yaqiniga qo'shimcha transformator o'rnatish",
+    "Liniya oxiridagi iste'molchilarda saqlagichlar nominalini oshirish",
+    "Liniyaning neytral o'tkazgichini uzib, faqat faza simlarini qoldirish",
+    "Iste'molchilarni kechasi ishlashga o'tkazib, kunduzi tarmoqni o'chirish"
+   ],
+   "e": "Kuchlanish yo'qotishi liniya qarshiligi va uzunligiga bog'liq; kesimni oshirish yoki manbani yuklamaga yaqinlashtirish uni kamaytiradi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Quyidagilardan qaysi biri elektr energiya sifati ko'rsatkichi hisoblanadi?",
+   "a": [
+    "Kuchlanishning sinusoidallikdan chetlanishi",
+    "Iste'molchining o'rnatilgan quvvati",
+    "Elektr energiya hisoblagichining aniqlik sinfi",
+    "Kabel izolyatsiyasining qarshiligi"
+   ],
+   "e": "Sifat ko'rsatkichlariga kuchlanish og'ishi, chastota og'ishi, nosimmetriya, nosinusoidallik, kuchlanish tushishlari va tebranishlari kiradi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Ko'p kompyuter va LED yoritgichlar ulangan ofisning uch fazali to'rt simli tarmog'ida neytral o'tkazgich qizimoqda, ammo fazalar yuklamasi teng. Buning sababi nima?",
+   "a": [
+    "Nochiziqli yuklamalarning uchinchi garmonika toklari neytralda qo'shilib, uni ortiqcha yuklaydi",
+    "Teng yuklamada neytral toki doimo faza tokidan uch marta katta bo'ladi",
+    "LED yoritgichlar reaktiv quvvatni tarmoqqa qaytarib, faqat neytralni qizdiradi",
+    "Kompyuterlar o'zgarmas tok iste'mol qilgani uchun neytralda doimiy tok hosil bo'ladi"
+   ],
+   "e": "Uchinchi karrali garmonikalar uch fazada bir xil fazada bo'lib, neytralda o'zaro yo'qolmaydi, aksincha qo'shiladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Muzlatkichni kuchlanish stabilizatori orqali ulashda stabilizator quvvati qanday tanlanadi?",
+   "a": [
+    "Kompressor ishga tushirish toki hisobga olinib, nominal quvvatdan bir necha baravar zaxira bilan",
+    "Muzlatkich pasportidagi nominal quvvatga aniq teng qilib",
+    "Muzlatkich nominal quvvatining yarmiga teng qilib",
+    "Faqat stabilizator narxiga qarab, quvvatdan qat'i nazar"
+   ],
+   "e": "Kompressor ishga tushishda nominaldan 3–5 baravar ko'p tok oladi; stabilizator bu impulsni o'ta yuklanishsiz o'tkazishi kerak."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Motor havo almashinmaydigan tor yopiq qutiga joylashtirildi. Qanday oqibat kutiladi?",
+   "a": [
+    "Sovutish buzilib, nominal yuklamada ham chulg'am ruxsat etilgan haroratdan oshib qiziydi",
+    "Motor changdan himoyalangani sababli uning resursi bir necha baravar ortadi",
+    "Motorning cosφ ortib, tarmoqdan reaktiv quvvat olinmay qo'yadi",
+    "Motor shovqini kamayadi, boshqa ko'rsatkichlari o'zgarmaydi"
+   ],
+   "e": "Motor sovutishi atrofdagi havoga issiqlik berishga asoslangan; yopiq hajmda havo harorati ko'tarilib, chulg'am qizib ketadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Nima uchun asinxron motorni qisqa vaqt ichida ko'p marta ketma-ket ishga tushirish tavsiya etilmaydi?",
+   "a": [
+    "Har bir ishga tushirishda nominaldan bir necha baravar katta tok chulg'amlarni qo'shimcha qizdiradi",
+    "Har bir ishga tushirishda motor qutblari soni o'zgarib, chulg'am ulanishi buziladi",
+    "Ishga tushirishda tarmoq chastotasi pasayib, boshqa iste'molchilar o'chib qoladi",
+    "Ishga tushirishda rotor magnitsizlanib, motor sinxron tezlikka yetolmaydi"
+   ],
+   "e": "Ishga tushirish toki 5–7·Inom bo'lib, tez-tez takrorlanganda issiqlik to'planadi va izolyatsiya eskirishi tezlashadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Motor va nasos vallari o'qdosh qilib markazlanmagan. Bu qanday oqibatga olib keladi?",
+   "a": [
+    "Tebranish kuchayib, podshipniklar va ulash muftasi tez yeyiladi",
+    "Nasos napori oshib, motor quvvati kamayadi",
+    "Motorning cosφ ortib, energiya tejaladi",
+    "Faqat nasos korpusi bo'yog'i tez ko'chadi"
+   ],
+   "e": "Vallar noto'g'ri markazlanganda muftada qo'shimcha radial va o'q kuchlari paydo bo'lib, tebranish va yeyilish ortadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Tasmali uzatmada tasma haddan tashqari tortib qo'yilgan. Bu motor ekspluatatsiyasiga qanday ta'sir qiladi?",
+   "a": [
+    "Podshipniklar va val ortiqcha radial yuklanib, podshipnik qizishi va yeyilishi tezlashadi",
+    "Tasma kasnakda sirpanib, motor yuklamasi kamayadi",
+    "Motorning aylanish chastotasi sinxron tezlikdan oshib ketadi",
+    "Motorning ishga tushirish toki kamayib, ishga tushish yengillashadi"
+   ],
+   "e": "Ortiqcha taranglik podshipniklarga qo'shimcha yuk beradi; yetarli bo'lmagan taranglik esa sirpanish va tasma qizishiga olib keladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "TN-C-S tizimida xonadon kirishida PEN o'tkazgich PE va N o'tkazgichlarga ajratilgan. Shundan keyin qaysi qoida bajarilishi shart?",
+   "a": [
+    "Ajratish nuqtasidan keyin PE va N o'tkazgichlarni qayta birlashtirish taqiqlanadi",
+    "PE va N o'tkazgichlar har bir rozetkada o'zaro ulanishi kerak",
+    "PE o'tkazgichga avtomat o'chirgich o'rnatilishi shart",
+    "N o'tkazgich PE bilan birga yerga ulanmasligi uchun izolyatsiyalanmaydi"
+   ],
+   "e": "Qayta birlashtirish UZO ishini buzadi va PE o'tkazgichda ish tokini paydo qiladi, shuning uchun ajratilgandan keyin ular alohida yuritiladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Harorati yuqori bo'lgan, quyosh tushadigan shkafga o'rnatilgan (haroratga kompensatsiyalanmagan) issiqlik relesi qanday ishlaydi?",
+   "a": [
+    "Motor ortiqcha yuklanmagan bo'lsa ham, belgilanganidan erta ishlab, yolg'on o'chirishlar beradi",
+    "Atrof harorati issiqlik relesi ishlashiga mutlaqo ta'sir qilmaydi",
+    "Rele kechikib ishlaydi va motor ortiqcha yuklamadan himoyasiz qoladi",
+    "Rele faqat qisqa tutashuv tokida ishlaydigan bo'lib qoladi"
+   ],
+   "e": "Bimetall plastinka atrof harorati hisobiga oldindan qizigan bo'ladi, shuning uchun u kichikroq tokda egilib, motorni erta o'chiradi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Qishda sovuq ombordan isitiladigan xonaga olib kirilgan kir yuvish mashinasini darhol tarmoqqa ulash nima uchun tavsiya etilmaydi?",
+   "a": [
+    "Sovuq sirtlarda kondensat hosil bo'lib, elektr qismlarda qisqa tutashuv yoki izolyatsiya teshilishi mumkin",
+    "Sovuq mashina tarmoqdan nominaldan bir necha baravar kam tok oladi va ishlamaydi",
+    "Sovuqda dasturiy ta'minot o'chib ketadi va uni zavodda qayta yuklash kerak bo'ladi",
+    "Sovuq havo tarmoq chastotasini pasaytirib, motor tezligini kamaytiradi"
+   ],
+   "e": "Iliq nam havo sovuq qismlarda shudring hosil qiladi; uskuna xona haroratiga kelib, namlik bug'langach yoqiladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Xususiy uy elektr kirishida o'ta kuchlanishdan himoyalash qurilmasi (UZIP) qanday vazifani bajaradi?",
+   "a": [
+    "Momaqaldiroq yoki kommutatsiya natijasidagi qisqa impuls o'ta kuchlanishlarni yerga yo'naltirib cheklaydi",
+    "Tarmoqdagi uzoq muddatli past kuchlanishni nominal qiymatgacha ko'tarib turadi",
+    "Odam tok o'tkazuvchi qismga tekkanida qochqin tokni sezib, zanjirni uzadi",
+    "Ortiqcha yuklama tokida bimetall plastinka yordamida zanjirni uzadi"
+   ],
+   "e": "UZIP impuls o'ta kuchlanishni cheklovchi qurilma bo'lib, qochqin tok yoki uzoq muddatli kuchlanish og'ishidan himoya qilmaydi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Qaysi muhit omillari elektr uskunalar izolyatsiyasiga salbiy ta'sir ko'rsatadi: 1) yuqori nisbiy namlik; 2) ammiak va boshqa agressiv gazlar; 3) to'g'ri tanlangan himoya darajasi; 4) o'tkazuvchan chang; 5) harorat keskin o'zgarishi natijasidagi kondensat?",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 5"
+   ],
+   "e": "Namlik, agressiv gazlar, chang va kondensat izolyatsiyani yemiradi; to'g'ri tanlangan IP darajasi esa uni himoyalaydi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "O'zgarmas yuklama momentida asinxron motor kuchlanishi pasaysa, qanday oqibatlar kuzatiladi: 1) aylanish chastotasi sinxron tezlikdan oshadi; 2) stator toki ortadi; 3) sirpanish ortadi; 4) maksimal moment kamayadi; 5) chulg'amlar qiziydi?",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5",
+    "2, 3, 5"
+   ],
+   "e": "Moment U² ga proporsional kamayadi, yuklamani yengish uchun sirpanish va tok ortadi, natijada chulg'am qiziydi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Elektr energiya sifatining ko'rsatkichlarini aniqlang: 1) kuchlanishning og'ishi; 2) iste'molchining o'rnatilgan quvvati; 3) chastotaning og'ishi; 4) uch fazali tizimda kuchlanish nosimmetriyasi; 5) kuchlanish egri chizig'ining nosinusoidalligi; 6) kabel ko'ndalang kesimi.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 5, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "Sifat ko'rsatkichlari tarmoqdagi kuchlanish va chastota parametrlarini tavsiflaydi; quvvat va kabel kesimi iste'molchi va tarmoq tavsiflaridir."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Qishloq 0,38 kV tarmog'ida kuchlanish yo'qotishini kamaytirish choralarini tanlang: 1) o'tkazgich kesimini oshirish; 2) liniyani uzaytirib, iste'molchilarni bitta liniyaga ulash; 3) transformator kuchlanish tarmoqlantirgichini to'g'ri tanlash; 4) transformatorni yuklama markaziga yaqinlashtirish; 5) reaktiv quvvatni kompensatsiyalash.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Liniya qarshiligi va reaktiv tok kamaysa yoki manba kuchlanishi to'g'rilansa, iste'molchidagi kuchlanish yaxshilanadi; liniyani uzaytirish esa yo'qotishni oshiradi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Motorning texnik ekspluatatsiya sharoitlariga qo'yiladigan talablarni tanlang: 1) motor bir soatda iloji boricha ko'p marta ishga tushiriladi; 2) sovituvchi havoning erkin o'tishi ta'minlanadi; 3) motor va ish mashinasi vallari markazlanadi; 4) himoya sifatida faqat ishga tushirish toki bo'yicha tanlangan saqlagich yetarli; 5) himoya apparatlari motor parametrlariga mos sozlanadi.",
+   "a": [
+    "2, 3, 5",
+    "1, 2, 3",
+    "3, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Sovutish, markazlash va to'g'ri sozlangan himoya ishonchli ishlash shartlari; tez-tez ishga tushirish va faqat saqlagich bilan himoya esa xavfli."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Izolyatsiyaning issiqbardoshlik sinflarini ruxsat etilgan harorat bilan moslashtiring: 1) A; 2) B; 3) F; 4) H va a) 155 °C; b) 105 °C; c) 180 °C; d) 130 °C.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Issiqbardoshlik sinfi izolyatsiya materiallari uzoq muddat chidaydigan eng yuqori haroratni bildiradi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Ekspluatatsiya sharoitini tavsiya etiladigan uskuna bajarilishi bilan moslashtiring: 1) quruq isitiladigan turar joy; 2) chorvachilik binosi (namlik, ammiak); 3) yem tayyorlash sexi (organik chang); 4) soyabonsiz ochiq havo va a) oddiy bajarilish, masalan IP20; b) IP54 va undan yuqori, 1-joylashtirish toifasi; c) kimyoviy chidamli qishloq xo'jalik bajarilishi, IP54 va undan yuqori; d) changdan himoyalangan, yong'in xavfi hisobga olingan bajarilish.",
+   "a": [
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "e": "Uskuna bajarilishi muhitning namligi, kimyoviy faolligi, changliligi va ochiq havo ta'siriga mos tanlanadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Ta'minot sharoiti buzilishini uning motorga ta'siri bilan moslashtiring: 1) yuklama ostida kuchlanish pasayishi; 2) kuchlanish oshishi; 3) kuchlanish nosimmetriyasi; 4) to'xtagan motorda faza uzilishi va a) teskari ketma-ketlik toklari rotorni qo'shimcha qizdiradi; b) magnitlovchi tok va po'lat isroflari ortib, cosφ pasayadi; c) sirpanish va tok ortib, chulg'am qiziydi; d) motor ishga tushmay g'uvillaydi.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Har bir kuchlanish buzilishi motorning elektromagnit jarayonlariga o'ziga xos ta'sir ko'rsatadi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Himoya qurilmasini u himoyalaydigan holat bilan moslashtiring: 1) UZO; 2) UZIP; 3) kuchlanish nazorati relesi; 4) faza nazorati relesi va a) impuls (momaqaldiroq) o'ta kuchlanishi; b) qochqin tok va bevosita tegish; c) faza uzilishi va fazalar ketma-ketligining buzilishi; d) uzoq muddatli kuchlanish og'ishi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Har bir himoya qurilmasi o'z parametriga ta'sir qiladi: differensial tok, impuls kuchlanish, kuchlanish darajasi yoki fazalar holati."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Motorni nasos bilan birga o'rnatishning texnik bosqichlarini tartiblang: 1) motor va nasos vallarini markazlash; 2) agregatni poydevorga o'rnatib, mahkamlash; 3) sinov yurgizib, tok va tebranishni tekshirish; 4) ta'minot kabeli, himoya va yerga ulashni ulash.",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval mexanik o'rnatish va markazlash bajariladi, so'ng elektr ulanishlar qilinib, sinov yurgiziladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Sovuqdan olib kirilgan maishiy elektr uskunani ishga tushirish bosqichlarini tartiblang: 1) tarmoqqa ulab, ishlashini tekshirish; 2) qadoqni ochib, sirtda kondensat qolmaganini ko'zdan kechirish; 3) uskunani bir necha soat xona haroratida saqlash; 4) uskunani isitiladigan xonaga olib kirish.",
+   "a": [
+    "4, 3, 2, 1",
+    "4, 2, 3, 1",
+    "3, 4, 2, 1",
+    "4, 3, 1, 2"
+   ],
+   "e": "Uskuna harorati tenglashib, kondensat bug'langandan keyingina kuchlanish beriladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Bir fazali liniyada kuchlanish yo'qotishini aniqlash bosqichlarini tartiblang: 1) liniya uzunligi, o'tkazgich materiali va kesimini aniqlash; 2) ΔU = 2·I·R ifoda bo'yicha kuchlanish yo'qotishini topish; 3) natijani foizda ifodalab, me'yoriy qiymat bilan solishtirish; 4) bitta o'tkazgich qarshiligini R = ρ·L/S bo'yicha hisoblash.",
+   "a": [
+    "1, 4, 2, 3",
+    "1, 2, 4, 3",
+    "4, 1, 2, 3",
+    "1, 4, 3, 2"
+   ],
+   "e": "Boshlang'ich ma'lumotlardan qarshilik, so'ng kuchlanish yo'qotishi topilib, me'yor bilan solishtiriladi."
+  },
+  {
+   "b": "Elektr uskunalarning ekspluatatsiya sharoitlari",
+   "q": "Ishlab turgan uch fazali motorda faza uzilishi aniqlanganda harakatlar ketma-ketligini tartiblang: 1) motorni darhol tarmoqdan uzish; 2) uchala fazada kuchlanish borligini tekshirib, motorni qayta yoqish; 3) nosoz saqlagich yoki kontaktni almashtirish; 4) fazalardagi saqlagich va kontaktlarni tekshirib, uzilish joyini topish.",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Motor qizib ketmasligi uchun avval o'chiriladi, so'ng uzilish topilib bartaraf etiladi va kuchlanish tekshirilgach qayta ishga tushiriladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "10 kV havo elektr uzatish liniyasining navbatdan tashqari ko'rigi qaysi holatda o'tkaziladi?",
+   "a": [
+    "Bo'ron, muzlash, yong'in kabi hodisalardan keyin yoki liniya himoya bilan o'chganda",
+    "Har oyning birinchi kunida, ob-havodan qat'i nazar, oldindan tuzilgan jadval bo'yicha",
+    "Faqat liniya ishlab chiqarilgan zavod kafolati muddati tugagandan keyin",
+    "Faqat iste'molchilar elektr energiya uchun to'lovni kechiktirganda"
+   ],
+   "e": "Navbatdan tashqari ko'riklar shikastlanish ehtimoli bo'lgan hodisalardan keyin nosozliklarni tez aniqlash uchun o'tkaziladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Havo liniyalarining tungi ko'rigi qanday maqsadda o'tkaziladi?",
+   "a": [
+    "Izolyatorlar va kontakt ulanishlardagi korona razryadi va uchqunlanishni aniqlash uchun",
+    "Tayanchlardagi raqamlar va ogohlantiruvchi plakatlarni tekshirish uchun",
+    "Liniya ostidagi daraxtlar balandligini o'lchash uchun",
+    "Simlarning osilish o'qini (strelasini) aniqroq o'lchash uchun"
+   ],
+   "e": "Korona va uchqunlanish kunduzi deyarli ko'rinmaydi, qorong'ida esa ular nosoz izolyator yoki qizigan kontaktni ko'rsatadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Havo liniyalarida shisha izolyatorlar chinni izolyatorlarga nisbatan ekspluatatsiyada qanday afzallikka ega?",
+   "a": [
+    "Shikastlangan shisha izolyator sochilib ketadi, nosozlik ko'rikda yaqqol ko'rinadi",
+    "Shisha izolyatorni hech qachon tozalash talab etilmaydi",
+    "Shisha izolyatorning mexanik mustahkamligi cheksiz bo'ladi",
+    "Shisha izolyator korona razryadini butunlay yo'q qiladi"
+   ],
+   "e": "Toblangan shisha teshilganda yoki yorilganda parchalanadi, chinni izolyatorlarda esa \"nol\" izolyatorlarni topish uchun maxsus o'lchov kerak."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Yog'och tayanchni chirishga tekshirishda asosiy e'tibor qaysi qismiga qaratiladi va nima uchun?",
+   "a": [
+    "Yer sathi atrofidagi qismiga, chunki u yerda namlik va havo birgalikda chirishni kuchaytiradi",
+    "Tayanch tepasidagi traversaga, chunki u yerda quyosh nuri yog'ochni tez yemiradi",
+    "Tayanchning yer ostidagi eng chuqur qismiga, chunki u yerda harorat va bosim eng yuqori bo'ladi",
+    "Tayanchning o'rta qismiga, chunki u yerda shamol yuklamasi eng katta bo'ladi"
+   ],
+   "e": "Yer bilan havo chegarasidagi zona doimiy nam va kislorodga ega bo'lib, chirish uchun eng qulay sharoit yaratadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Neytrali izolyatsiyalangan 10 kV tarmoqda bir fazaning yerga tutashuvi sodir bo'ldi. Shikastlanmagan fazalarning yerga nisbatan kuchlanishi qanday o'zgaradi?",
+   "a": [
+    "Liniya kuchlanishigacha (√3 marta) oshadi",
+    "Nolgacha kamayadi",
+    "O'zgarmaydi",
+    "Ikki baravar kamayadi"
+   ],
+   "e": "Tutashgan faza yer potensialini oladi, shuning uchun qolgan fazalar yerga nisbatan liniya kuchlanishi ostida qoladi; bu izolyatsiyaga qo'shimcha yuklama beradi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Ochiq joyda yerga uzilib tushgan yuqori kuchlanishli sim yonidan o'tib ketayotgan odam qanday harakat qilishi kerak?",
+   "a": [
+    "Simga 8 m dan yaqin kelmasdan, xavfli zonadan oyoqlarni yerdan uzmay kichik qadamlar bilan chiqishi",
+    "Simni quruq tayoq bilan yo'ldan surib, keyin yo'lini davom ettirishi",
+    "Simdan uzoqlashish uchun keng qadamlar bilan yugurib ketishi",
+    "Simning yonida qimirlamay turib, liniya o'chirilishini kutishi"
+   ],
+   "e": "Sim tushgan joy atrofida yer potensiali taqsimlanadi; kichik qadamlar qadam kuchlanishini kamaytiradi, 8 m masofa esa xavfsiz chegaradir."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Yerga ulash qurilmasining qarshiligini nima uchun yozda eng quruq davrda yoki qishda yer eng ko'p muzlagan davrda o'lchash tavsiya etiladi?",
+   "a": [
+    "Bu davrlarda grunt qarshiligi eng katta bo'lib, eng noqulay qiymat aniqlanadi",
+    "Bu davrlarda yerga ulash qarshiligi eng kichik bo'lgani uchun o'lchov aniqroq bo'ladi",
+    "Bu davrlarda tarmoq yuklamasi minimal bo'lgani uchun liniyani uzish talab qilinmaydi",
+    "Bu davrlarda o'lchov asboblarining aniqligi atrof harorati hisobiga ortadi"
+   ],
+   "e": "Grunt qarshiligi namlik va muzlashga bog'liq; eng yomon sharoitda ham me'yor bajarilishi kerak, shuning uchun aynan shu davrda o'lchanadi yoki mavsumiy koeffitsiyent qo'llanadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Yerga ulash qurilmasining qarshiligi qaysi usulda o'lchanadi?",
+   "a": [
+    "Yordamchi tok va potensial elektrodlari bilan maxsus o'lchagich yordamida",
+    "Megaommetr bilan faza o'tkazgichi va yerga ulagich orasida",
+    "Multimetr bilan yerga ulagich va eng yaqin quvur orasida",
+    "Ampermetr bilan yerga ulash o'tkazgichidagi ish tokini o'lchab"
+   ],
+   "e": "Tok elektrodi orqali o'lchov toki o'tkaziladi, potensial elektrodi esa yerga ulagichdagi kuchlanish tushuvini o'lchab, qarshilikni aniqlaydi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Havo liniyasi trassasi bo'ylab daraxt va butalar muntazam kesilishining asosiy sababi nima?",
+   "a": [
+    "Shoxlar simlarga tegib yoki daraxt yiqilib, yerga tutashuv va liniya o'chishiga sabab bo'lmasligi",
+    "Daraxtlar ildizi tayanch yerga ulagichlarining qarshiligini kamaytirishi",
+    "Daraxt soyasi simlarni sovitib, ularning o'tkazuvchanligini pasaytirishi",
+    "Daraxt barglari korona razryadini kuchaytirib, radioshovqin hosil qilishi"
+   ],
+   "e": "Trassani tozalash yerga tutashuvlar, simlarning uzilishi va yong'inlarning oldini oladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Issiq yoz kunlarida havo liniyasi simlarining yerdan balandligi tekshirilishi nima uchun muhim?",
+   "a": [
+    "Qizigan sim uzayib osilish o'qi ortadi, sim bilan yer yoki inshootlar orasidagi masofa kamayadi",
+    "Issiqda sim qisqarib, tayanchlarga ortiqcha tortish kuchi tushadi va ular egiladi",
+    "Issiqda simning elektr qarshiligi kamayib, iste'molchilardagi kuchlanish ortib ketadi",
+    "Issiqda izolyatorlar kengayib, sim ulardan sirg'anib chiqib ketishi mumkin"
+   ],
+   "e": "Harorat ortganda sim uzunligi ortadi, osilish o'qi ko'payadi va ruxsat etilgan gabarit buzilishi mumkin."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Qishloq xo'jaligidagi asinxron motorlar buzilishining eng ko'p uchraydigan sabablaridan biri qaysi?",
+   "a": [
+    "Ta'minot tarmog'idagi faza uzilishi rejimlari va himoyaning yetarli emasligi",
+    "Motorlarning nominal kuchlanishdan past kuchlanishga mo'ljallab ishlab chiqarilishi",
+    "Motorlarning faqat sinxron tezlikda ishlashga majburlanishi",
+    "Motor podshipniklarining zavodda ortiqcha moylanishi"
+   ],
+   "e": "Qishloq tarmoqlarida saqlagich kuyishi va kontakt uzilishi natijasida to'liqsiz fazali rejimlar tez-tez uchraydi, oddiy himoya esa ularni har doim sezmaydi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Chulg'amga o'rnatilgan termistorli (harorat bo'yicha) himoya tok bo'yicha himoyadan nimasi bilan afzal?",
+   "a": [
+    "U chulg'amning haqiqiy qizishiga ta'sir qiladi va sovutish buzilganda ham motorni himoyalaydi",
+    "U faqat qisqa tutashuv tokida ishlaydi va issiqlik relesidan arzon bo'ladi",
+    "U motorning ishga tushirish tokini kamaytirib, ishga tushishni yengillashtiradi",
+    "U tarmoqdagi kuchlanish pasayganda motorni avtomatik ravishda uchburchakka o'tkazadi"
+   ],
+   "e": "Tok normal bo'lsa ham sovutish yomonlashganda chulg'am qizishi mumkin; termistor himoyasi aynan haroratni nazorat qiladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Mavsumiy ishlaydigan sug'orish nasos stansiyasi motorlarini mavsum oldidan ishga tushirishda nimaga alohida e'tibor beriladi?",
+   "a": [
+    "Izolyatsiya qarshiligini o'lchash, zarur bo'lsa quritish va podshipnik moylashini tekshirish",
+    "Motorlarni darhol to'liq yuklama bilan uzoq vaqt ishlatib, ishlashini kuzatish",
+    "Faqat motor korpusini bo'yab, pasport jadvalini yangilash",
+    "Chulg'amlarni qayta o'rab, yangi podshipnik o'rnatish"
+   ],
+   "e": "Uzoq turib qolishda izolyatsiya namlanadi va moy quriydi, shuning uchun mavsum oldidan profilaktik tekshiruv o'tkaziladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Quduqdagi suv sathi pasayib, cho'ktiriladigan nasos vaqti-vaqti bilan havoni tortmoqda. Bu nima uchun xavfli va qanday himoya qo'llanadi?",
+   "a": [
+    "Motor suv oqimi bilan sovitiladi va quruq ishlashda qiziydi; quruq ishlashdan himoya (sath datchigi yoki rele) qo'llanadi",
+    "Motor havoni so'rganda uning quvvati ikki baravar oshadi; bunga qarshi kuchlanish stabilizatori o'rnatiladi",
+    "Suv sathi pasayganda nasos napori cheksiz ortadi; bunga qarshi saqlagich nominali oshiriladi",
+    "Havo nasos ichida yonib ketadi; bunga qarshi UZIP o'rnatiladi"
+   ],
+   "e": "Cho'ktiriladigan motorning sovutilishi va ishqalanuvchi qismlarning moylanishi suvga bog'liq, shuning uchun suvsiz ishlash ularni tez ishdan chiqaradi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Sug'orish nasos stansiyasidagi katta markazdan qochma nasos nima uchun bosim zadvijkasi yopiq holda ishga tushiriladi?",
+   "a": [
+    "Nol sarfda nasos validagi quvvat eng kichik bo'lib, motorning ishga tushishi yengillashadi",
+    "Zadvijka yopiqligida nasos napori nolga teng bo'lib, quvurlar gidravlik zarba va bosimdan himoyalanadi",
+    "Zadvijka yopiq bo'lsa nasos havoni so'rib, korpusni o'zi suv bilan to'ldiradi",
+    "Zadvijka yopiq holda ishga tushirilsa motor sinxron tezlikdan oshib aylanadi"
+   ],
+   "e": "Markazdan qochma nasos quvvati sarf ortishi bilan ortadi, shuning uchun yopiq zadvijkada ishga tushirish motor yuklamasini kamaytiradi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Sut sog'ish zallarida potensiallarni tenglashtirish tizimi o'rnatilishining asosiy sababi nima?",
+   "a": [
+    "Hayvonlar kichik kuchlanishlarga ham juda sezgir, hatto bir necha voltlik potensiallar farqi ularga ta'sir qiladi",
+    "Tizim sog'ish apparatlari motorlarining quvvat koeffitsiyentini oshiradi",
+    "Tizim sutni elektrostatik usulda sovitib, uning sifatini saqlaydi",
+    "Tizim faqat momaqaldiroq paytida binoni yong'indan himoyalash uchun xizmat qiladi"
+   ],
+   "e": "Hayvonlar tanasi qarshiligi kichik va ular to'rt oyoqda turadi; potensiallar farqi stressga, mahsuldorlik pasayishi va shikastlanishga olib keladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Sug'orish nasosining sarfini zadvijka bilan drossellash o'rniga chastota o'zgartkich orqali rostlash qanday natija beradi?",
+   "a": [
+    "Quvvat tezlik kubiga proporsional kamaygani sababli sezilarli energiya tejaladi",
+    "Iste'mol quvvati o'zgarmaydi, faqat motor shovqini kamayadi",
+    "Nasos napori oshadi, sarf esa doimiy qoladi",
+    "Motor toki ortadi, lekin quvurlardagi bosim yo'qotishi kamayadi"
+   ],
+   "e": "Drossellashda ortiqcha napor zadvijkada so'ndiriladi, tezlikni kamaytirishda esa nasos faqat kerakli energiyani iste'mol qiladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "TN tizimidagi 0,38 kV qishloq tarmog'ida faza–nol sirtmog'i qarshiligi nima maqsadda o'lchanadi?",
+   "a": [
+    "Korpusga tutashuvda tok himoya apparatini belgilangan vaqtda ishga tushirishga yetarliligini tekshirish uchun",
+    "Faza o'tkazgichlar izolyatsiyasining namlanganligini aniqlash uchun",
+    "Transformatorning salt ishlash isroflarini aniqlash uchun",
+    "Iste'molchilarning reaktiv quvvatini hisoblash uchun"
+   ],
+   "e": "Sirtmoq qarshiligi qisqa tutashuv tokini belgilaydi; u kichik bo'lsa avtomat yoki saqlagich nosoz zanjirni tez uzadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "0,38 kV havo liniyalarida PEN o'tkazgichni liniya bo'ylab va tarmoqlanishlarda takroriy yerga ulashning maqsadi nima?",
+   "a": [
+    "PEN uzilganda iste'molchilar korpuslaridagi xavfli kuchlanishni kamaytirish",
+    "Liniyadagi faza simlarining elektr qarshiligini kamaytirish",
+    "Momaqaldiroqda liniyaning avtomatik qayta ulanishini ta'minlash",
+    "Liniyadagi reaktiv quvvatni yerga yo'naltirib kompensatsiyalash"
+   ],
+   "e": "Takroriy yerga ulash PEN uzilishida korpuslarni yer potensialiga yaqin ushlab, odam va hayvonlar xavfsizligini oshiradi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "10/0,4 kV transformator podstansiyasining profilaktik sinovlarida transformator moyidan namuna olib nima aniqlanadi?",
+   "a": [
+    "Moyning teshilish kuchlanishi (elektr mustahkamligi)",
+    "Moyning yonish harorati va rangi bo'yicha narxi",
+    "Moyning magnit singdiruvchanligi",
+    "Moyning o'zgarmas tokdagi o'tkazuvchanligi bo'yicha transformator quvvati"
+   ],
+   "e": "Namlik va ifloslanish moyning elektr mustahkamligini kamaytiradi; teshilish kuchlanishi uning izolyatsion xossasining asosiy ko'rsatkichi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Yuqori kuchlanishli havo liniyalarining qaysi ko'rik turlari mavjud: 1) davriy ko'rik; 2) kuchlanish olingan holda tayanchga ko'tarilib yuqoridan ko'rik; 3) tungi ko'rik; 4) simlarni kuchlanish ostida qo'l bilan ushlab tekshirish; 5) navbatdan tashqari ko'rik?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 3, 4, 5",
+    "2, 3, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "e": "Ko'riklar jadval bo'yicha, hodisalardan keyin, qorong'ida va yuqoridan o'tkaziladi; kuchlanish ostidagi simni ushlash taqiqlanadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "0,38 kV elektr qurilmalarida qaysi profilaktik o'lchovlar o'tkaziladi: 1) hisoblagich ko'rsatkichini yozib olish; 2) faza–nol sirtmog'i qarshiligi; 3) izolyatsiya qarshiligi; 4) UZO ishlash toki va vaqti; 5) yerga ulash qurilmasining qarshiligi?",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "e": "Izolyatsiya, yerga ulash, sirtmoq va UZO tekshiruvi xavfsizlikni ta'minlovchi o'lchovlardir; hisoblagich ko'rsatkichi esa tijorat hisobiga tegishli."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Qishloq xo'jaligida motorlar buzilishining sabablarini tanlang: 1) himoya apparatlarining to'g'ri sozlanishi; 2) faza uzilishi rejimlari; 3) namlik va agressiv muhit ta'siri; 4) ortiqcha yuklama; 5) podshipniklarning yeyilishi.",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5",
+    "2, 3, 5"
+   ],
+   "e": "To'liqsiz fazali rejimlar, muhit, yuklama va podshipniklar motor buzilishlarining asosiy sabablari; to'g'ri sozlangan himoya esa buzilishlarni kamaytiradi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Chorvachilik binolarida elektr xavfsizligini ta'minlash choralarini tanlang: 1) himoya o'tkazgichini ulamasdan uskuna korpusini yog'och tagliklarga o'rnatish; 2) 30 mA li UZO qo'llash; 3) kabellarni hayvonlar yeta oladigan joyda ochiq yotqizish; 4) IP54 va undan yuqori himoya darajali uskuna; 5) potensiallarni tenglashtirish.",
+   "a": [
+    "2, 4, 5",
+    "2, 3, 5",
+    "1, 2, 4",
+    "1, 4, 5"
+   ],
+   "e": "Tenglashtirish, differensial himoya va mos IP darajasi xavfli kuchlanishdan himoya qiladi; ochiq kabellar va yerga ulanmagan korpuslar xavfni oshiradi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Havo liniyasi ko'riklari turini ularning maqsadi bilan moslashtiring: 1) davriy ko'rik; 2) navbatdan tashqari ko'rik; 3) tungi ko'rik; 4) yuqoridan ko'rik va a) jadval bo'yicha liniyaning umumiy holatini baholash; b) izolyator, armatura va mahkamlashlarni yaqindan ko'rish; c) korona va uchqunlanishni aniqlash; d) bo'ron, muzlash yoki avtomatik o'chishdan keyin shikastni aniqlash.",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Ko'rik turlari o'tkazilish sababi va aniqlanadigan nosozlik turiga ko'ra farqlanadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Profilaktik o'lchovni unda ishlatiladigan asbob bilan moslashtiring: 1) yerga ulash qurilmasining qarshiligi; 2) kabel izolyatsiyasining qarshiligi; 3) transformator moyining teshilish kuchlanishi; 4) faza–nol sirtmog'i qarshiligi va a) megaommetr; b) yerga ulash qarshiligi o'lchagichi; c) moy sinash apparati; d) sirtmoq qarshiligi o'lchagichi.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Har bir parametr uchun o'lchov prinsipi va diapazoni mos keladigan maxsus asbob ishlatiladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Uskunani uning ekspluatatsiya xususiyati bilan moslashtiring: 1) chuqur quduq cho'ktiriladigan motori; 2) sug'orish stansiyasining katta markazdan qochma nasosi; 3) sut sog'ish zali elektr jihozlari; 4) mavsumiy ishlaydigan uskunalar va a) quruq ishlash taqiqlanadi, suv oqimi bilan sovitiladi; b) mavsum oldidan izolyatsiya va moylash tekshiriladi; c) potensiallarni tenglashtirish talab qilinadi; d) bosim zadvijkasi yopiq holda ishga tushiriladi.",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Ekspluatatsiya talablari uskunaning sovitilish usuli, yuklama tavsifi, muhit va ishlash rejimidan kelib chiqadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Yerga ulash qurilmasi qarshiligini o'lchash bosqichlarini tartiblang: 1) o'lchagichni yerga ulagich va yordamchi elektrodlarga ulash; 2) natijani me'yoriy qiymat bilan solishtirish; 3) yordamchi tok va potensial elektrodlarini belgilangan masofada yerga qoqish; 4) o'lchab, natijani mavsumiy koeffitsiyent bilan tuzatish.",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Avval elektrodlar o'rnatiladi va asbob ulanadi, so'ng o'lchanib, tuzatilgan natija me'yor bilan solishtiriladi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Sug'orish stansiyasining markazdan qochma nasos agregatini ishga tushirish bosqichlarini tartiblang: 1) yopiq zadvijka holatida motorni yoqish; 2) motor nominal tezlikka chiqqach bosim zadvijkasini asta ochish; 3) nasos korpusi va so'rish quvurini suv bilan to'ldirish; 4) manometr va ampermetr bo'yicha ish rejimini nazorat qilish.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "To'ldirilgan nasos yopiq zadvijkada yengil ishga tushiriladi, so'ng zadvijka ochilib, rejim asboblar bo'yicha nazorat qilinadi."
+  },
+  {
+   "b": "Qishloq va suv xo'jaligi elektr uskunalari ekspluatatsiyasi",
+   "q": "Havo liniyasining yog'och tayanchini chirishga tekshirish bosqichlarini tartiblang: 1) tayanchni tashqi ko'rikdan o'tkazish; 2) qoldiq sog'lom diametrni hisoblab, almashtirish zarurligini baholash; 3) yer sathi atrofida tuproqni ma'lum chuqurlikkacha ochish; 4) chirish chuqurligini burg'u yoki shchup bilan aniqlash.",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 4, 3, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Tashqi ko'rikdan keyin eng xavfli zona ochilib, chirish chuqurligi o'lchanadi va mustahkamlik baholanadi."
+  }
+ ]
+}

@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Muqobil energiya manbalari",
+ "turi": "maxsus",
+ "manba": "Muqobil energiya manbalari fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: Muqobil energiya turlari (42,5%), Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar (10%), Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar (5%), Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari (10%), Quyosh energiyasi (27,5%), Quyosh elektr stansiyalari va avtonom elektr ta'minoti (5%); test turlari: Y1 (yagona javob), Y2 (bir nechta to'g'ri javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: S.Q. Qahhorov \"Muqobil energiya manbalari\" (2022); T. Majidov \"Noana'naviy va qayta tiklanuvchi energiya manbalari\" (2014); B. Sa'dullayev va boshq. \"Elektr ta'minoti tizimida muqobil energiya manbalari\" (2022); A.G. G'aniyev va boshq. \"Fizika, I qism\" (2005); S.Q. Qahhorov, H.O. Jo'rayev \"Fizika ta'limida geliotexnologiya\" (2009)",
+ "kalit": "muqobil energiya quyosh shamol biogaz geotermal fotoelektr invertor piranometr kollektor qayta tiklanuvchi",
+ "savollar": [
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol energiyasini bilvosita quyosh energiyasining bir ko'rinishi deb hisoblashga asos bo'ladigan jarayon qaysi?",
+   "a": [
+    "Yer sirti va atmosferaning notekis isishi natijasida bosimlar farqining yuzaga kelishi",
+    "Yerning o'z o'qi atrofida aylanishi tufayli havo massalarining og'ishi (Koriolis kuchi)",
+    "Oy va Quyosh tortishish kuchlarining atmosferadagi davriy ta'siri",
+    "Yer qa'ridan chiqadigan issiqlik oqimining havo qatlamlarini qizdirishi"
+   ],
+   "e": "Shamol Quyosh nurlanishi Yer sirtini turlicha qizdirishi sababli hosil bo'ladigan bosim farqidan kelib chiqadi, Koriolis kuchi esa faqat yo'nalishini og'diradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol oqimining quvvati havo tezligiga qanday bog'liq?",
+   "a": [
+    "Tezlikning kubiga to'g'ri proporsional",
+    "Tezlikning kvadratiga to'g'ri proporsional",
+    "Tezlikka chiziqli to'g'ri proporsional",
+    "Tezlikning kvadrat ildiziga proporsional"
+   ],
+   "e": "P = 0,5·ρ·A·v³ formulasiga ko'ra shamol oqimining quvvati tezlikning kubiga proporsional."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol tezligi 5 m/s dan 10 m/s gacha oshganda, boshqa shartlar o'zgarmasa, shamol g'ildiragi o'zlashtirishi mumkin bo'lgan quvvat necha marta ortadi?",
+   "a": [
+    "8 marta",
+    "2 marta",
+    "4 marta",
+    "6 marta"
+   ],
+   "e": "Quvvat v³ ga proporsional bo'lgani uchun tezlik 2 marta ortsa, quvvat 2³ = 8 marta ortadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Rotor diametri 40 m bo'lgan shamol qurilmasida shamol tezligi 8 m/s, havo zichligi 1,225 kg/m³, quvvat koeffitsiyenti Cp = 0,4 bo'lsa, rotor validagi quvvat taxminan qancha bo'ladi?",
+   "a": [
+    "158 kVt",
+    "394 kVt",
+    "39 kVt",
+    "630 kVt"
+   ],
+   "e": "P = 0,5·1,225·π·20²·8³·0,4 ≈ 157,6 kVt; 394 kVt Cp hisobga olinmagan, 630 kVt esa radius o'rniga diametr olingan holatga mos keladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Rotor diametri ikki marta kattalashtirilsa, shamol qurilmasining quvvati (shamol tezligi o'zgarmaganda) qanday o'zgaradi?",
+   "a": [
+    "4 marta ortadi",
+    "Ikki baravarga oshadi",
+    "8 hissa ko'payadi",
+    "O'zgarmaydi, chunki quvvat faqat tezlikka bog'liq"
+   ],
+   "e": "Quvvat supuriladigan yuzaga (A = πD²/4) proporsional, diametr 2 marta ortsa yuza 4 marta ortadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Betts (Betz) chegarasiga ko'ra ideal shamol g'ildiragi oqim kinetik energiyasining ko'pi bilan qancha qismini mexanik energiyaga aylantira oladi?",
+   "a": [
+    "Taxminan 59,3% (16/27)",
+    "Taxminan 29,6% (8/27)",
+    "Taxminan 66,7% (2/3)",
+    "Taxminan 50% (1/2)"
+   ],
+   "e": "Betts nazariyasida g'ildirak ortidagi tezlik nolga tushmasligi sababli maksimal quvvat koeffitsiyenti 16/27 ≈ 0,593 ga teng."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol g'ildiragi oqimning butun kinetik energiyasini ola olmasligining fizik sababi nimada?",
+   "a": [
+    "Havo g'ildirak ortidan oqib ketishi uchun uning tezligi nolga teng bo'lmasligi kerak",
+    "Parraklar sirtidagi ishqalanish energiyaning yarmidan ko'pini issiqlikka aylantiradi",
+    "Generator va multiplikatordagi isroflar nazariy jihatdan 40% dan kam bo'lmaydi",
+    "Havo zichligi g'ildirak oldida va ortida bir xil bo'lishi energiya almashinuvini cheklaydi"
+   ],
+   "e": "Agar g'ildirak oqimni to'liq to'xtatganda havo undan o'ta olmas edi, shuning uchun chiqish tezligi saqlanib qoladi va energiyaning bir qismi olib ketiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Gorizontal o'qli shamol elektr qurilmalarida eng ko'p uch parrakli rotor qo'llanilishining asosiy sababi nima?",
+   "a": [
+    "Yuqori FIK, aylanishning bir tekisligi va dinamik muvozanat o'rtasidagi maqbul nisbat",
+    "Uch parrakli rotorning ishga tushirish momenti ko'p parrakli rotornikidan katta bo'lishi",
+    "Uch parrakli rotor shamol yo'nalishiga burilish mexanizmini talab qilmasligi",
+    "Parraklar soni ortgani sari Betts chegarasidan yuqori FIK olish mumkinligi"
+   ],
+   "e": "Bir va ikki parrakli rotorlar tebranish va notekislik beradi, ko'p parrakli rotorlar sekin aylanadi, uch parrak esa samaradorlik va muvozanatning eng yaxshi murosasi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fermer xo'jaligida quduqdan suv chiqarish uchun past shamol tezligida ham ishga tushadigan mexanik nasos kerak. Qaysi turdagi shamol g'ildiragi bu vazifaga eng mos?",
+   "a": [
+    "Ishga tushirish momenti katta, sekin aylanuvchi ko'p parrakli g'ildirak",
+    "Tez aylanuvchi uch parrakli gorizontal o'qli rotor",
+    "Ko'tarish kuchiga asoslangan ikki parrakli Darye rotori",
+    "Tezlik moduli yuqori bo'lgan bir parrakli rotor"
+   ],
+   "e": "Ko'p parrakli sekin aylanuvchi g'ildiraklar kichik tezlikda katta moment hosil qiladi, bu porshenli nasosni harakatlantirish uchun qulay."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Savonius rotorining ishlash prinsipi qaysi kuchga asoslangan?",
+   "a": [
+    "Botiq va qavariq kurakchalarga ta'sir qiluvchi peshona qarshilik kuchlarining farqiga",
+    "Aerodinamik profil atrofida hosil bo'ladigan ko'tarish kuchiga",
+    "Rotor aylanganda yuzaga keladigan giroskopik momentga",
+    "Havo oqimidagi bosimning Magnus effekti bilan o'zgarishiga"
+   ],
+   "e": "Savonius rotori qarshilik (drag) tipidagi qurilma bo'lib, botiq tomonga ta'sir etuvchi qarshilik qavariq tomondagidan katta bo'lgani uchun aylanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Vertikal o'qli shamol qurilmalarining gorizontal o'qli qurilmalarga nisbatan afzalligi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Shamol yo'nalishiga burish mexanizmi talab qilinmaydi, generatorni yer sathiga joylashtirish mumkin",
+    "Quvvat koeffitsiyenti Betts chegarasidan yuqori bo'lib, katta quvvatlarda tejamkor",
+    "Baland minorada joylashgani uchun kuchli va barqaror shamoldan foydalanadi",
+    "Ishga tushirish uchun tashqi manba kerak emas va FIK 50% dan oshadi"
+   ],
+   "e": "Vertikal o'qli rotorlar har qanday yo'nalishdagi shamolni qabul qiladi va og'ir qismlarni pastga joylashtirish imkonini beradi, ammo FIK odatda pastroq."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol elektr qurilmasida \"ishga tushish tezligi\" (cut-in) va \"to'xtatish tezligi\" (cut-out) qiymatlari uchun eng tipik juftlik qaysi?",
+   "a": [
+    "Taxminan 3–4 m/s va 25 m/s",
+    "Taxminan 1 m/s va 12 m/s",
+    "Taxminan 8–10 m/s va 40 m/s",
+    "Taxminan 12–15 m/s va 60 m/s"
+   ],
+   "e": "Zamonaviy turbinalar odatda 3–4 m/s da ishlay boshlaydi, 25 m/s atrofida esa bo'ron xavfi tufayli to'xtatiladi; 12–15 m/s nominal tezlik oralig'i."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Nominal tezlikdan yuqori shamolda turbina quvvatini cheklash uchun parraklarni o'z o'qi atrofida burish tizimi qanday ataladi?",
+   "a": [
+    "Parrak qiyalik burchagini rostlash (pitch) tizimi",
+    "Gondolani burish (yaw) tizimi",
+    "Multiplikator uzatish sonini pog'onali o'zgartirish tizimi",
+    "Generator qo'zg'atish tokini o'chirish tizimi"
+   ],
+   "e": "Pitch tizimi parraklarning hujum burchagini o'zgartirib, kuchli shamolda olinadigan aerodinamik quvvatni kamaytiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Tezlik moduli (tip speed ratio) λ qanday aniqlanadi?",
+   "a": [
+    "Parrak uchining chiziqli tezligining shamol tezligiga nisbati",
+    "Rotor aylanish chastotasining generator aylanish chastotasiga nisbati",
+    "Shamolning maksimal tezligining o'rtacha tezligiga nisbati",
+    "Rotor quvvatining shamol oqimi quvvatiga nisbati"
+   ],
+   "e": "λ = ωR/v bo'lib, parrak uchi tezligi shamol tezligidan necha marta kattaligini ko'rsatadi; quvvatlar nisbati esa Cp dir."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Radiusi 20 m bo'lgan rotor 30 ayl/min chastota bilan aylanmoqda, shamol tezligi 9 m/s. Tezlik moduli taxminan nechaga teng?",
+   "a": [
+    "7",
+    "3,3",
+    "14",
+    "0,7"
+   ],
+   "e": "ω = 2π·30/60 ≈ 3,14 rad/s, parrak uchi tezligi 62,8 m/s, λ = 62,8/9 ≈ 7; diametr olinsa 14 chiqadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yer sathidan 10 m balandlikda shamol tezligi 5 m/s. Darajali qonun ko'rsatkichi α = 1/7 bo'lsa, 80 m balandlikdagi tezlik taxminan qancha?",
+   "a": [
+    "6,7 m/s",
+    "40 m/s",
+    "5,7 m/s",
+    "14,1 m/s"
+   ],
+   "e": "v₂ = v₁·(h₂/h₁)^α = 5·8^(1/7) ≈ 6,73 m/s; balandlikka chiziqli proporsiya qo'llash 40 m/s degan xatoga olib keladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol elektr stansiyasida turbinalar shamol yo'nalishi bo'ylab bir-biridan rotor diametrining bir necha (odatda 5–9) baravari masofasida joylashtirilishining sababi nima?",
+   "a": [
+    "Oldingi turbina ortidagi iz (turbulent va sekinlashgan oqim) keyingisining unumini kamaytirmasligi uchun",
+    "Turbinalar orasidagi elektromagnit maydonlar bir-biriga xalaqit bermasligi uchun",
+    "Yer maydonidan foydalanish me'yorlari faqat shu masofani ruxsat etgani uchun",
+    "Parraklarning shovqini oldingi turbinaning shamol datchigiga ta'sir qilmasligi uchun"
+   ],
+   "e": "Turbina ortidagi iz zonasida shamol sekinlashib, turbulentlik ortadi; masofa yetarli bo'lmasa keyingi turbinalar quvvati va resursi kamayadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Dengizdagi (offshor) shamol stansiyalarining quruqlikdagilarga nisbatan asosiy energetik afzalligi nimada?",
+   "a": [
+    "Sirt g'adir-budurligi kichik bo'lgani sababli shamol kuchliroq va barqarorroq",
+    "Dengiz ustida havo zichligi ikki baravar katta bo'lgani sababli quvvat ham ikki baravar ortadi",
+    "Suv turbinalarni sovutib, generator FIKini Betts chegarasidan oshiradi",
+    "Qurilish va xizmat ko'rsatish xarajatlari quruqlikdagiga nisbatan ancha arzon"
+   ],
+   "e": "Dengiz sirti silliq bo'lgani uchun shamol kam sekinlashadi va turbulentligi past, ammo qurilish va xizmat ko'rsatish qimmatroq."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Aynan bir xil shamol tezligida tog'li hududda (dengiz sathidan 2000 m balandda) o'rnatilgan turbina tekislikdagi xuddi shunday turbinadan kamroq quvvat beradi. Buning asosiy sababi nima?",
+   "a": [
+    "Balandlik ortishi bilan havo zichligi kamayadi, quvvat esa zichlikka proporsional",
+    "Balandlikda havo harorati past bo'lgani uchun generator chulg'amlari qarshiligi ortadi",
+    "Tog'li hududda shamol tezligi vaqt bo'yicha o'zgarmas bo'lgani uchun Cp kamayadi",
+    "Balandda quyosh radiatsiyasi kuchli bo'lib, parraklar qizib ketadi"
+   ],
+   "e": "P = 0,5·ρ·A·v³ ga ko'ra quvvat havo zichligiga to'g'ri proporsional, zichlik esa balandlik bilan kamayadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Gorizontal o'qli zamonaviy shamol turbinasining gondolasida (nasellasida) odatda joylashadigan qismlarni tanlang: 1) multiplikator (reduktor); 2) generator; 3) poydevor; 4) gondolani shamolga burish mexanizmi; 5) yuqori kuchlanishli podstansiya transformatori; 6) mexanik tormoz",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 5",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Multiplikator, generator, burilish mexanizmi va tormoz gondolada joylashadi, poydevor va podstansiya esa yer sathida bo'ladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Ko'tarish kuchiga asoslangan (lift tipidagi) shamol rotorlarini tanlang: 1) uch parrakli gorizontal o'qli rotor; 2) Savonius rotori; 3) Darye rotori; 4) kosachali anemometr; 5) H-shaklidagi vertikal o'qli rotor",
+   "a": [
+    "1, 3, 5",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Gorizontal o'qli rotor, Darye va H-rotor aerodinamik profil ko'tarish kuchi hisobiga, Savonius va kosachali anemometr esa qarshilik kuchi hisobiga aylanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol qurilmasi qurish uchun joy tanlashda dastlab o'rganiladigan ko'rsatkichlarni tanlang: 1) yil davomidagi o'rtacha shamol tezligi va uning taqsimoti; 2) shamollar guli (yo'nalishlar takrorlanuvchanligi); 3) tuproqning sho'rlanish darajasi; 4) elektr tarmog'iga yaqinlik; 5) hududning yillik yog'in miqdori; 6) yaqin atrofdagi to'siqlar va relyef",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "Joy tanlashda shamol tezligi va yo'nalishi, relyef va to'siqlar hamda tarmoqqa ulanish imkoniyati hal qiluvchi omillardir."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol energetikasidagi asbob va tushunchalarni ularning vazifasi bilan moslashtiring: 1) kosachali anemometr; 2) flyuger; 3) shamollar guli; 4) Bofort shkalasi va a) shamol yo'nalishini ko'rsatadi; b) shamol tezligini o'lchaydi; c) shamol kuchini ballarda tashqi belgilar bo'yicha baholaydi; d) yo'nalishlar bo'yicha shamol takrorlanuvchanligini grafik ifodalaydi",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Anemometr tezlikni, flyuger yo'nalishni o'lchaydi, shamollar guli yo'nalishlar chastotasini, Bofort shkalasi esa kuchni ballarda ifodalaydi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol turbinasi qismlarini vazifasi bilan moslashtiring: 1) multiplikator; 2) pitch mexanizmi; 3) yaw mexanizmi; 4) anemometr va flyuger bloki va a) gondolani shamol yo'nalishiga buradi; b) boshqaruv tizimiga shamol ma'lumotini uzatadi; c) rotor aylanish chastotasini generator uchun oshiradi; d) parraklarning hujum burchagini o'zgartiradi",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Multiplikator chastotani oshiradi, pitch parrak burchagini, yaw gondola yo'nalishini rostlaydi, datchiklar esa boshqaruvga ma'lumot beradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol elektr qurilmasida energiyaning o'zgarish ketma-ketligini to'g'ri tartiblang: 1) generatorda mexanik energiyaning elektr energiyasiga aylanishi; 2) havo oqimining parraklarda aerodinamik kuch hosil qilishi; 3) transformator orqali kuchlanishni oshirib tarmoqqa uzatish; 4) multiplikator yordamida valning aylanish chastotasini oshirish",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval parraklarda kuch hosil bo'ladi, so'ng multiplikator chastotani oshiradi, generator elektr hosil qiladi va transformator uni tarmoqqa uzatadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol tezligi oshib borganda turbinaning ish rejimlari ketma-ketligini tartiblang: 1) nominal quvvatga yetishi va pitch tizimi orqali quvvatni cheklash; 2) ishga tushish tezligiga yetib, generatorni tarmoqqa ulash; 3) to'xtatish tezligidan oshganda parraklarni flyuger holatiga keltirib to'xtatish; 4) quvvatning tezlik kubiga mos ravishda keskin ortishi",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Turbina cut-in tezlikda ishga tushadi, so'ng quvvat v³ bo'yicha ortadi, nominalda cheklanadi va cut-out tezlikda to'xtatiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "To'g'ridan-to'g'ri uzatmali (multiplikatorsiz) shamol turbinalarida qanday generator qo'llaniladi?",
+   "a": [
+    "Ko'p qutbli, doimiy magnitli sekin aylanuvchi sinxron generator",
+    "Ikki qutbli, tez aylanuvchi qisqa tutashtirilgan asinxron generator",
+    "Kollektorli parallel qo'zg'atishli o'zgarmas tok generatori",
+    "Bir fazali, kondensator yordamida ishga tushiriladigan asinxron mashina"
+   ],
+   "e": "Multiplikator bo'lmaganda rotorning past aylanish chastotasida kerakli chastotani olish uchun ko'p qutbli doimiy magnitli generator ishlatiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "1,5 MVt quvvatli shamol turbinasining quvvatdan foydalanish koeffitsiyenti 0,25 bo'lsa, u bir yilda (8760 soat) qancha elektr energiya ishlab chiqaradi?",
+   "a": [
+    "3285 MVt·soat",
+    "13140 MVt·soat",
+    "2190 MVt·soat",
+    "375 MVt·soat"
+   ],
+   "e": "W = 1,5 MVt · 8760 soat · 0,25 = 3285 MVt·soat."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Avtonom ta'minotda kichik shamol generatori va quyosh panellarini birgalikda (gibrid) ishlatish nima uchun samarali hisoblanadi?",
+   "a": [
+    "Ko'p hududlarda shamol ko'pincha quyosh kam bo'lgan davrlarda (kechasi, qishda) kuchayib, ular bir-birini to'ldiradi",
+    "Shamol generatori quyosh panellarining kuchlanishini oshirib, invertor talab qilinmaydi",
+    "Quyosh panellari shamol generatorini ishga tushirish uchun magnit maydon hosil qiladi",
+    "Ikkala manba bir xil vaqtda maksimal quvvat bergani uchun akkumulyator kerak bo'lmaydi"
+   ],
+   "e": "Quyosh va shamol resurslarining kun va mavsum bo'yicha bir-birini to'ldirishi akkumulyator hajmini kamaytirib, ta'minot ishonchliligini oshiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Shamol tezligining yil davomidagi taqsimotini statistik tavsiflash uchun shamol energetikasida eng ko'p qo'llaniladigan taqsimot qaysi?",
+   "a": [
+    "Veybull taqsimoti",
+    "Puasson taqsimoti",
+    "Normal (Gauss) taqsimoti",
+    "Tekis (uniform) taqsimot"
+   ],
+   "e": "Shamol tezliklari asimmetrik taqsimlanadi va Veybull taqsimoti (xususan Reley holati) ularni yaxshi tavsiflaydi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "O'rtacha yillik shamol tezligi bir xil (6 m/s) bo'lgan ikki hududdan birida shamol tezligi doim 6 m/s atrofida, ikkinchisida esa sokin va kuchli shamollar almashinib turadi. Shamol oqimining o'rtacha energiyasi haqida qanday xulosa to'g'ri?",
+   "a": [
+    "Ikkinchi hududda o'rtacha energiya katta, chunki quvvat tezlik kubiga bog'liq va kuchli shamollar hissasi katta",
+    "Ikkala hududda o'rtacha energiya teng, chunki o'rtacha tezliklar bir xil",
+    "Birinchi hududda o'rtacha energiya katta, chunki tezlik o'zgarmas bo'lsa kubik bog'lanish kuchayadi",
+    "Ikkinchi hududda energiya kam, chunki sokin davrlar kubik qonun bo'yicha energiyani ko'proq kamaytiradi"
+   ],
+   "e": "v³ ning o'rtachasi o'rtacha tezlik kubidan katta bo'ladi, tezlik tarqoqligi qancha katta bo'lsa, bu farq shuncha ortadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Kichik shamol generatori o'quv ustaxonasining tomida emas, balki atrofdagi binolardan ancha baland machtaga o'rnatildi. Bu qarorning asosiy texnik asosi qaysi?",
+   "a": [
+    "Binolar atrofida shamol sekinlashib, kuchli turbulentlik hosil bo'ladi, balandda esa oqim tezroq va bir tekisroq",
+    "Tomga o'rnatilgan generator bino elektr tarmog'iga ulanishi texnik jihatdan mumkin emas",
+    "Balandda havo zichligi katta bo'lgani uchun generator quvvati oshadi",
+    "Machtadagi generatorga chaqmoqdan himoya talab qilinmaydi"
+   ],
+   "e": "To'siqlar ortida va tomlar ustida turbulent iz zonasi bo'lib, bu ham unumni, ham qurilma resursini kamaytiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Dengiz suvining ko'tarilishi va qaytishi (qalqish) hodisasini asosan qaysi omil vujudga keltiradi?",
+   "a": [
+    "Oy va qisman Quyoshning tortishish kuchlarining Yer sirtidagi turli nuqtalarda farq qilishi",
+    "Quyosh radiatsiyasi ta'sirida okean suvining kunduzi kengayib, kechasi siqilishi",
+    "Okean tubidagi geotermal manbalar ta'sirida suv sathining davriy o'zgarishi",
+    "Passat shamollari ta'sirida suv massalarining qirg'oqqa haydalishi"
+   ],
+   "e": "Qalqish kuchi tortishish kuchining Yer o'lchamlari bo'yicha farqidan kelib chiqadi va Oyning hissasi Quyoshnikidan taxminan ikki baravar katta."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Ko'pchilik qirg'oqlarda kuzatiladigan yarim sutkalik qalqishda ikki ketma-ket to'liq suv (eng yuqori sath) orasidagi vaqt taxminan qancha?",
+   "a": [
+    "12 soat 25 daqiqa",
+    "24 soat",
+    "6 soat 12,5 daqiqa",
+    "12 soat"
+   ],
+   "e": "Oy sutkasi taxminan 24 soat 50 daqiqa bo'lib, unda ikki marta to'liq suv bo'lgani uchun davr 12 soat 25 daqiqa atrofida."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qalqish amplitudasi eng katta bo'ladigan sizigiya davri Oyning qaysi fazalariga to'g'ri keladi?",
+   "a": [
+    "Yangi oy va to'lin oy davrlariga",
+    "Birinchi va oxirgi chorak davrlariga",
+    "Faqat to'lin oy davriga",
+    "Oy Yerdan eng uzoq nuqtada (apogeyda) bo'lgan davrga"
+   ],
+   "e": "Yangi oy va to'lin oyda Quyosh, Yer va Oy bir chiziqda joylashib, ularning qalqish ta'sirlari qo'shiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qalqish elektr stansiyasi (QaES) basseynida bir siklda to'planadigan potensial energiya E = 0,5·ρ·g·S·h² formulasi bilan baholanadi. Agar qalqish amplitudasi h ikki marta ortsa, energiya qanday o'zgaradi?",
+   "a": [
+    "4 marta ortadi",
+    "Ikki baravar ko'payadi",
+    "8 hissa oshadi",
+    "16 marta ortadi"
+   ],
+   "e": "Energiya amplitudaning kvadratiga proporsional, shuning uchun h ikki marta ortsa E to'rt marta ortadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yuzasi 10 km² bo'lgan qalqish basseynida suv sathi farqi 5 m. Dengiz suvi zichligi 1025 kg/m³, g = 9,81 m/s² bo'lsa, bir to'lish-bo'shash siklida to'planadigan nazariy energiya taxminan qancha?",
+   "a": [
+    "349 MVt·soat",
+    "698 MVt·soat",
+    "70 MVt·soat",
+    "1257 MVt·soat"
+   ],
+   "e": "E = 0,5·1025·9,81·10⁷·25 ≈ 1,26·10¹² J ≈ 349 MVt·soat; 0,5 koeffitsiyent tushirib qoldirilsa 698, h kvadratga oshirilmasa 70 chiqadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fransiyadagi Rans (La Rance) daryosi estuariyasida 1966-yilda ishga tushirilgan inshoot energetika tarixida qanday ahamiyatga ega?",
+   "a": [
+    "Dunyodagi birinchi yirik sanoat qalqish elektr stansiyasi bo'lgan",
+    "Dunyodagi birinchi sanoat miqyosidagi geotermal elektr stansiyasi bo'lgan",
+    "Birinchi dengiz to'lqin energiyasi stansiyasi bo'lgan",
+    "Birinchi offshor shamol elektr stansiyasi bo'lgan"
+   ],
+   "e": "Rans QaESi (taxminan 240 MVt) uzoq yillar dunyodagi eng yirik va birinchi sanoat miqyosidagi qalqish stansiyasi bo'lib keldi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qalqish energiyasining shamol va quyosh energiyasidan farq qiluvchi muhim afzalligi qaysi?",
+   "a": [
+    "Uning vaqt bo'yicha o'zgarishini ko'p yillar oldindan aniq bashorat qilish mumkin",
+    "U istalgan qirg'oqda bir xil quvvat bilan ishlatilishi mumkin",
+    "Qalqish stansiyalari iste'molchi talabiga mos ravishda uzluksiz bir xil quvvat beradi",
+    "Qalqish stansiyalari qurilishi estuariya ekotizimiga hech qanday ta'sir ko'rsatmaydi"
+   ],
+   "e": "Qalqish astronomik sabablarga bog'liq bo'lgani uchun uning jadvali yuqori aniqlikda oldindan hisoblanadi, ammo quvvat sutka davomida o'zgarib turadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qalqish elektr stansiyalarida ko'pincha ikki tomonlama ishlay oladigan kapsulali (bulb) gidroagregatlar o'rnatilishining sababi nima?",
+   "a": [
+    "Suv basseyndan dengizga va dengizdan basseynga oqqanda ham elektr ishlab chiqarish imkonini beradi",
+    "Bunday agregatlar faqat sho'r suvda ishlay oladigan yagona turbina turi hisoblanadi",
+    "Kapsulali agregatlar katta bosimlarda (100 m dan ortiq) ishlash uchun mo'ljallangan",
+    "Ular qalqish amplitudasini sun'iy ravishda oshirish uchun nasos rejimida ishlamaydi"
+   ],
+   "e": "Kapsulali agregatlar past bosimda katta suv sarfi uchun mos va reversiv rejimda ikkala yo'nalishdagi oqimdan foydalanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Suv ostiga o'rnatiladigan qalqish oqimi turbinalari xuddi shunday quvvatli shamol turbinalariga qaraganda ancha kichik rotor diametriga ega bo'lishining asosiy sababi qaysi?",
+   "a": [
+    "Suvning zichligi havonikidan taxminan 800 marta katta bo'lgani uchun past tezlikda ham katta quvvat oladi",
+    "Suv ostida Betts chegarasi amal qilmagani uchun FIK 90% ga yetadi",
+    "Qalqish oqimi tezligi odatda shamol tezligidan 10 baravar katta bo'ladi",
+    "Suvning qovushqoqligi parraklar sirtida qo'shimcha ko'tarish kuchi hosil qiladi"
+   ],
+   "e": "Oqim quvvati ρ·v³ ga proporsional, suv zichligi katta bo'lgani uchun 2–3 m/s oqimda ham katta solishtirma quvvat olinadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qalqish energiyasining manbai energiyaning saqlanish qonuni nuqtai nazaridan nima hisoblanadi?",
+   "a": [
+    "Yer–Oy tizimining tortishish o'zaro ta'siri va Yer aylanishining kinetik energiyasi",
+    "Quyosh nurlanishining okean suvini isitishidan yil davomida to'plangan issiqlik energiyasi",
+    "Okean tubidagi tektonik harakatlar energiyasi",
+    "Okeandagi sho'rlik farqidan yuzaga keladigan osmotik energiya"
+   ],
+   "e": "Qalqish ishqalanishi Yer aylanishini juda sekin susaytiradi, demak qalqish energiyasi Yer–Oy tizimining mexanik energiyasi hisobiga olinadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qalqish elektr stansiyasiga xos xususiyatlarni tanlang: 1) qurilishi uchun amplitudasi katta bo'lgan qo'ltiq yoki estuariya kerak; 2) ish rejimi Oy sutkasiga bog'liq bo'lib, iste'mol grafigiga mos kelmasligi mumkin; 3) dengiz suvi korroziyasiga chidamli jihozlar talab etiladi; 4) yonilg'i sifatida dengiz suvidan olinadigan vodorod ishlatiladi; 5) quvvati yil davomida o'zgarmas bo'ladi",
+   "a": [
+    "1, 2, 3",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "QaES maxsus geografik joy, korroziyabardosh jihozlar talab qiladi va uning grafigi Oy ritmiga bog'liq; yonilg'i ishlatmaydi va quvvati o'zgarib turadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qalqish hodisasiga oid tushunchalarni ta'rifi bilan moslashtiring: 1) sizigiya qalqishi; 2) kvadratura qalqishi; 3) to'liq suv; 4) qaytish (otliv) va a) suv sathining pasayish jarayoni; b) Oy chorak fazalarida kuzatiladigan eng kichik amplitudali qalqish; c) suv sathining eng yuqori holati; d) yangi va to'lin oyda kuzatiladigan eng katta amplitudali qalqish",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Sizigiyada amplituda eng katta, kvadraturada eng kichik bo'ladi; to'liq suv eng yuqori sath, otliv esa sathning pasayishi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Bir tomonlama (qaytish rejimida) ishlovchi qalqish stansiyasining ish siklini to'g'ri tartiblang: 1) dengiz sathi yetarlicha pasayganda suvni turbinalar orqali dengizga chiqarish; 2) suv ko'tarilayotganda shlyuzlar orqali basseynni to'ldirish; 3) to'liq suv paytida shlyuzlarni yopish; 4) sathlar farqi minimal qiymatga tushganda turbinalarni to'xtatish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Basseyn ko'tarilishda to'ldiriladi, to'liq suvda yopiladi, dengiz sathi pasayganda suv turbinalar orqali chiqariladi va bosim kamayganda to'xtatiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yer qobig'ining yuqori qatlamlarida chuqurlik bo'yicha o'rtacha geotermik gradiyent taxminan qancha?",
+   "a": [
+    "Har 100 m da taxminan 3 °C",
+    "Har 100 m da taxminan 30 °C",
+    "Har 1 km da taxminan 3 °C",
+    "Har 10 m da taxminan 3 °C"
+   ],
+   "e": "O'rtacha geotermik gradiyent 25–30 °C/km, ya'ni har 100 m chuqurlikda taxminan 3 °C ni tashkil qiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yer sirtidagi o'rtacha harorat 15 °C, geotermik gradiyent 3 °C/100 m bo'lgan hududda 2500 m chuqurlikdagi jinslar harorati taxminan qancha bo'ladi?",
+   "a": [
+    "90 °C",
+    "75 °C",
+    "765 °C",
+    "105 °C"
+   ],
+   "e": "T = 15 + 0,03·2500 = 90 °C; 75 °C sirt haroratini qo'shmaslik, 765 °C esa gradiyentni 3 °C/10 m deb olish xatosidir."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yer qobig'idagi geotermal issiqlik oqimining asosiy manbalaridan biri qaysi?",
+   "a": [
+    "Qobiq va mantiyadagi uran, toriy va kaliy izotoplarining radioaktiv yemirilishi",
+    "Quyosh nurlarining tuproq orqali chuqur qatlamlarga o'tib to'planishi",
+    "Yer osti suvlarining jinslar bilan uzoq muddatli ishqalanishidan ajraladigan issiqlik",
+    "Neft va gaz konlarida uglevodorodlarning sekin oksidlanishi"
+   ],
+   "e": "Geotermal issiqlik Yerning birlamchi issiqligi va radioaktiv izotoplar yemirilishi hisobiga hosil bo'ladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Sanoat miqyosida geotermal bug'dan birinchi marta elektr energiyasi olingan joy qaysi?",
+   "a": [
+    "Italiyadagi Larderello",
+    "Islandiyadagi Reykyavik",
+    "AQShdagi Geyzers",
+    "Yangi Zelandiyadagi Vayrakey"
+   ],
+   "e": "1904-yilda Larderelloda geotermal bug' yordamida birinchi elektr energiyasi olingan va keyinchalik u yerda sanoat stansiyasi qurilgan."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Harorati 110–150 °C bo'lgan geotermal suvdan elektr energiyasi olish uchun eng maqbul texnologiya qaysi?",
+   "a": [
+    "Past haroratda qaynaydigan organik ishchi jismli binar sikl",
+    "Quruq bug'ni bevosita turbinaga beruvchi sikl",
+    "Suvni bir bosqichda bug'ga aylantiruvchi flash-sikl",
+    "Issiq suvni bosim ostida to'g'ridan-to'g'ri gaz turbinasiga yuborish"
+   ],
+   "e": "O'rtacha haroratli suv issiqligini issiqlik almashtirgich orqali izobutan, pentan kabi past qaynash haroratli jismga berib bug'latish binar siklda amalga oshiriladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Geotermal elektr stansiyalarida ishlatilgan suvni qayta qatlamga haydash (reinyeksiya) qilishdan asosiy maqsad qaysi?",
+   "a": [
+    "Qatlam bosimini saqlash va tarkibida tuz hamda zararli moddalar bo'lgan suvni yer yuzasiga tashlamaslik",
+    "Suvni qayta qizdirib, turbinaga beriladigan bug' haroratini 600 °C gacha oshirish",
+    "Qatlamdagi jinslarni sovutib, zilzila xavfini butunlay bartaraf etish",
+    "Stansiyani sovutish minorasiga ehtiyojdan to'liq ozod qilish"
+   ],
+   "e": "Reinyeksiya suv zaxirasi va bosimni saqlaydi hamda minerallashgan suvning atrof-muhitni ifloslantirishining oldini oladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Geotermal energiyaning quyosh va shamol energiyasiga nisbatan asosiy afzalligi qaysi?",
+   "a": [
+    "Sutka va mavsumga bog'liq bo'lmay, bazaviy yuklamada uzluksiz ishlay olishi",
+    "Har qanday hududda kichik chuqurlikda yuqori haroratli bug' zaxiralari mavjudligi",
+    "Ishlatiladigan suvda hech qanday erigan gaz va tuzlar bo'lmasligi",
+    "Stansiya qurilishi uchun burg'ilash ishlari talab qilinmasligi"
+   ],
+   "e": "Geotermal stansiyalar ob-havoga bog'liq emas va quvvatdan foydalanish koeffitsiyenti yuqori bo'lgani uchun bazaviy manba bo'la oladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Petrotermal (issiq quruq jinslar) energiyasidan foydalanish texnologiyasining mohiyati nimada?",
+   "a": [
+    "Chuqur quduq orqali issiq jinslarga suv haydab, yoriqlarda isigan suvni ikkinchi quduqdan chiqarib olish",
+    "Yer yuzasiga tabiiy otilib chiquvchi geyzer bug'ini turbinaga yo'naltirish",
+    "Vulqon magmasidan issiqlik almashtirgich orqali bevosita bug' olish",
+    "Sayoz qatlamdagi 10–15 °C li grunt issiqligini issiqlik nasosi bilan o'zlashtirish"
+   ],
+   "e": "Issiq quruq jinslarda tabiiy suv yo'q, shuning uchun sun'iy aylanma tizim (injeksion va ekspluatatsion quduqlar) yaratiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Grunt issiqlik nasosi 3 kVt elektr quvvat iste'mol qilib, binoga 12 kVt issiqlik quvvati bermoqda. Uning issiqlik o'zgartirish koeffitsiyenti (COP) qancha va issiqlikning qolgan qismi qayerdan olinadi?",
+   "a": [
+    "COP = 4; 9 kVt grunt issiqligidan olinadi",
+    "COP = 0,25; 9 kVt elektr isitgichdan olinadi",
+    "COP = 4; 12 kVt grunt issiqligidan olinadi",
+    "COP = 3; 9 kVt kompressor ishqalanishidan olinadi"
+   ],
+   "e": "COP = 12/3 = 4, energiya balansi bo'yicha 12 − 3 = 9 kVt issiqlik past potensialli grunt manbaidan olinadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Geotermal manbalardan foydalanishda uchraydigan muammolarni tanlang: 1) suvdagi tuzlarning quvurlarda cho'kishi va korroziya; 2) vodorod sulfid kabi gazlarning ajralishi; 3) sutkalik quyosh nurlanishiga bog'liqlik; 4) qatlam bosimining asta-sekin pasayishi; 5) shamol tezligining o'zgaruvchanligi; 6) chuqur burg'ilashning yuqori narxi",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5, 6",
+    "1, 2, 3, 6"
+   ],
+   "e": "Geotermal manbalarda minerallashuv, gazlar, qatlam bosimining pasayishi va burg'ilash xarajatlari asosiy muammolar, quyosh va shamolga bog'liqlik esa ularga xos emas."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Geotermal elektr stansiyasi turlarini ishchi jismi bilan moslashtiring: 1) quruq bug'li stansiya; 2) flash (separatsiyali) stansiya; 3) binar sikldagi stansiya; 4) issiqlik nasosli tizim va a) bosim pasaytirilganda qisman bug'lanadigan yuqori haroratli suv; b) qatlamdan chiqadigan o'ta qizigan bug'; c) past haroratda qaynovchi organik suyuqlik; d) yopiq konturda aylanuvchi sovituvchi agent (freon) va past potensialli grunt issiqligi",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Quruq bug'li stansiya bug'ni to'g'ridan-to'g'ri, flash stansiya qisman bug'lanuvchi suvni, binar sikl organik jismni, issiqlik nasosi esa sovituvchi agentni ishlatadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Geotermal suv haroratini uning eng maqsadga muvofiq qo'llanish sohasi bilan moslashtiring: 1) 180 °C dan yuqori; 2) 110–150 °C; 3) 50–90 °C; 4) 10–20 °C (sayoz grunt) va a) issiqlik nasosi yordamida isitish va sovitish; b) flash siklda elektr energiyasi ishlab chiqarish; c) binar siklda elektr energiyasi ishlab chiqarish; d) bevosita isitish, issiqxonalar va balneologiya",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Yuqori haroratli suv flash siklda, o'rtacha haroratli binar siklda, past haroratli bevosita isitishda, grunt issiqligi esa issiqlik nasosida ishlatiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Binar sikldagi geotermal stansiyada energiya o'zgarishi ketma-ketligini tartiblang: 1) organik ishchi jism bug'ining turbinada kengayishi; 2) quduqdan chiqqan geotermal suvning issiqlik almashtirgichda ishchi jismni bug'latishi; 3) bug'ning kondensatorda suyuqlikka aylanib, nasos bilan qaytarilishi; 4) sovigan geotermal suvning qatlamga qayta haydalishi",
+   "a": [
+    "2, 1, 3, 4",
+    "2, 4, 1, 3",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval issiqlik almashtirgichda ishchi jism bug'lanadi, turbinada kengayadi va kondensatsiyalanadi, sovigan geotermal suv esa qatlamga qaytariladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Petrotermal (issiq quruq jinslar) tizimini yaratish bosqichlarini tartiblang: 1) jinslarni gidravlik yorish orqali sun'iy yoriqlar tizimini hosil qilish; 2) issiq jinslar zonasini razvedka qilish va injeksion quduqni burg'ilash; 3) ekspluatatsion quduq orqali isigan suvni chiqarib, issiqligidan foydalanish; 4) ikkinchi (ekspluatatsion) quduqni yoriqlar zonasiga burg'ilash",
+   "a": [
+    "2, 1, 4, 3",
+    "2, 4, 1, 3",
+    "1, 2, 4, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval zona razvedka qilinib injeksion quduq burg'ilanadi, gidravlik yorish bilan rezervuar yaratiladi, so'ng ekspluatatsion quduq orqali issiq suv olinadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yer yuzasidan 10–15 m chuqurlikda grunt harorati yil davomida deyarli o'zgarmasligi qaysi texnologiyada asosiy fizik asos bo'lib xizmat qiladi?",
+   "a": [
+    "Binolarni isitish va sovitish uchun grunt issiqlik nasoslarida",
+    "Flash siklli geotermal elektr stansiyalarida",
+    "Quyosh hovuzlarida tuz gradiyentini saqlashda",
+    "Petrotermal tizimlarda gidravlik yorishda"
+   ],
+   "e": "Grunt harorati qishda havodan iliq, yozda salqin bo'lgani uchun issiqlik nasosi uni barqaror past potensialli manba sifatida ishlatadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Muqobil energiya turlarini ularning birlamchi energiya manbai bilan moslashtiring: 1) shamol energiyasi; 2) qalqish energiyasi; 3) geotermal energiya; 4) biomassa energiyasi va a) Yer ichki issiqligi va radioaktiv yemirilish; b) fotosintez orqali to'plangan quyosh energiyasi; c) Yer sirtining Quyosh tomonidan notekis isitilishi; d) Oy va Quyoshning tortishish ta'siri",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Shamol va biomassa oxir-oqibat Quyosh energiyasining hosilasi, qalqish gravitatsion, geotermal energiya esa Yer ichki issiqligi hisobiga yuzaga keladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qaysi energiya turi Quyosh nurlanishiga bilvosita ham bog'liq bo'lmagan manbaga kiradi?",
+   "a": [
+    "Geotermal energiya",
+    "To'lqin energiyasi",
+    "Daryolar gidroenergiyasi",
+    "Biogaz energiyasi"
+   ],
+   "e": "To'lqin, gidro va biogaz energiyalari oxir-oqibat Quyosh hisobiga yuzaga keladi, geotermal energiya esa Yerning ichki issiqligidir."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Dengiz to'lqinlari energiyasi qalqish energiyasidan kelib chiqishi jihatidan qanday farq qiladi?",
+   "a": [
+    "To'lqinlar shamol ta'sirida hosil bo'ladi, ya'ni ularning energiyasi oxir-oqibat Quyosh energiyasining hosilasi",
+    "To'lqinlar Oy tortishishi ta'sirida hosil bo'lib, faqat amplitudasi bilan farq qiladi",
+    "To'lqinlar okean tubidagi geotermal faollik natijasida yuzaga keladi",
+    "To'lqin va qalqish energiyasi bir xil manbaga ega, faqat davri bilan farqlanadi"
+   ],
+   "e": "Shamol to'lqinlari atmosfera harakati, ya'ni quyosh energiyasi hosilasi, qalqish esa gravitatsion o'zaro ta'sir natijasidir."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Organik chiqindilarning anaerob bijg'ishidan olinadigan biogazning odatiy tarkibi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "50–70% metan, 30–45% karbonat angidrid, oz miqdorda vodorod sulfid va suv bug'i",
+    "50–70% vodorod, 30–45% metan, oz miqdorda azot va kislorod",
+    "50–70% karbonat angidrid, 30–45% metan, oz miqdorda ammiak",
+    "90–98% metan, 2–10% etan va propan, oz miqdorda azot"
+   ],
+   "e": "Biogazning asosiy yonuvchi komponenti metan, ikkinchi asosiy komponenti CO2; 90% dan ortiq metan tabiiy gazga xos."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogazning yonish issiqligi tabiiy gaznikidan past bo'lishining asosiy sababi nima?",
+   "a": [
+    "Tarkibining katta qismini yonmaydigan karbonat angidrid tashkil etadi",
+    "Biogazdagi metanning yonish issiqligi tabiiy gazdagi metannikidan kam",
+    "Biogaz tarkibidagi vodorod sulfid yonish haroratini keskin pasaytiradi",
+    "Biogaz faqat kislorod yetishmagan sharoitda yonadi"
+   ],
+   "e": "Metanning solishtirma yonish issiqligi o'zgarmas, ammo biogazdagi 30–45% CO2 hajm birligidagi issiqlikni kamaytiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Metanogenez bosqichini amalga oshiruvchi mikroorganizmlar uchun quyidagilardan qaysi biri eng kuchli salbiy omil hisoblanadi?",
+   "a": [
+    "Reaktorga havo (kislorod) kirishi",
+    "Muhit pH ining 7,0 atrofida bo'lishi",
+    "Haroratning 35–37 °C da barqaror saqlanishi",
+    "Xomashyoning muntazam aralashtirib turilishi"
+   ],
+   "e": "Metan hosil qiluvchi arxeylar qat'iy anaeroblar bo'lib, kislorod ular faoliyatini to'xtatadi; qolgan sharoitlar ular uchun qulay."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz qurilmasida eng ko'p qo'llaniladigan mezofil rejimning harorat oralig'i qaysi?",
+   "a": [
+    "30–40 °C",
+    "10–20 °C",
+    "50–57 °C",
+    "60–70 °C"
+   ],
+   "e": "Mezofil bakteriyalar 30–40 °C da (optimal 35–37 °C) faol, 50–57 °C termofil rejimga to'g'ri keladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Termofil rejimning (50–55 °C) mezofil rejimga nisbatan afzalligi qaysi?",
+   "a": [
+    "Bijg'ish tez boradi, xomashyoning reaktorda turish vaqti qisqaradi va patogenlar yaxshiroq zararsizlanadi",
+    "Reaktorni isitishga issiqlik sarfi kamayadi va jarayon harorat o'zgarishiga chidamliroq bo'ladi",
+    "Metan bakteriyalari ammiak va pH o'zgarishlariga sezgir bo'lmay qoladi",
+    "Biogaz tarkibidagi metan ulushi 95% gacha ortadi"
+   ],
+   "e": "Termofil rejim tezroq va gigiyenik jihatdan samarali, lekin ko'proq issiqlik talab qiladi va o'zgarishlarga sezgirroq."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz reaktorida optimal hisoblangan muhit pH oralig'i qaysi?",
+   "a": [
+    "6,8–7,5",
+    "4,5–5,5",
+    "8,5–9,5",
+    "5,5–6,0"
+   ],
+   "e": "Metanogen bakteriyalar neytralga yaqin muhitda (6,8–7,5) faol, kislotali muhitda jarayon to'xtaydi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz qurilmasiga birdaniga ko'p miqdorda oson parchalanadigan oziq-ovqat chiqindisi solindi. Bir necha kundan so'ng gaz chiqishi keskin kamaydi va pH 5,8 ga tushdi. Buning sababi nima?",
+   "a": [
+    "Kislota hosil qiluvchi bakteriyalar uchuvchan yog' kislotalarini metanogenlar ularni o'zlashtirishidan tezroq to'plagan",
+    "Oziq-ovqat chiqindisida azot ko'pligi sababli muhit ishqoriylashib, metan bakteriyalari nobud bo'lgan",
+    "Oziq-ovqat chiqindisi tarkibidagi suv reaktordagi haroratni termofil darajaga ko'targan",
+    "Reaktorda metan ko'payib ketgani bijg'ish jarayonini teskari yo'nalishga burgan"
+   ],
+   "e": "Yuklama keskin oshirilganda kislotali bosqich metanogenezdan tezlashib, yog' kislotalari to'planadi va pH pasayadi (\"kislotali to'xtash\")."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz olish uchun xomashyodagi uglerod va azot nisbatining (C:N) maqbul qiymati qaysi?",
+   "a": [
+    "20:1 – 30:1",
+    "2:1 – 5:1",
+    "60:1 – 80:1",
+    "100:1 – 150:1"
+   ],
+   "e": "C:N nisbati 20–30 bo'lganda bakteriyalar uchun ozuqa muvozanatli bo'ladi; azot ko'p bo'lsa ammiak, kam bo'lsa sekin bijg'ish kuzatiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Faqat parranda go'ngi bilan ishlaydigan biogaz qurilmasida gaz chiqishi kamaydi. Tahlil ammoniy azoti juda ko'pligini ko'rsatdi. Muammoni texnologik jihatdan to'g'ri hal qilish yo'li qaysi?",
+   "a": [
+    "Uglerodga boy xomashyo (masalan, maydalangan somon yoki makkapoya) qo'shib, C:N nisbatini oshirish",
+    "Reaktorga ko'proq parranda go'ngi solib, bakteriyalar sonini oshirish",
+    "Reaktorga havo purkab, ammiakni oksidlantirish",
+    "Haroratni termofil rejimgacha ko'tarib, ammiak hosil bo'lishini tezlashtirish"
+   ],
+   "e": "Parranda go'ngida azot ko'p, uglerodga boy chiqindi qo'shish C:N ni muvozanatlaydi va ammiak ingibitsiyasini kamaytiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Ho'l usulda ishlovchi biogaz qurilmasi uchun xomashyoning maqbul quruq modda miqdori va uni ta'minlash usuli qaysi javobda to'g'ri?",
+   "a": [
+    "Taxminan 8–12%; go'ngni suv bilan suyultirib tayyorlash",
+    "Taxminan 30–40%; go'ngni quyoshda quritib solish",
+    "Taxminan 1–2%; go'ngni ko'p miqdorda suv bilan yuvib solish",
+    "Taxminan 50–60%; go'ngni somon bilan presslab solish"
+   ],
+   "e": "Ho'l bijg'ishda massani nasos bilan uzatish va aralashtirish uchun quruq modda 8–12% atrofida bo'lishi kerak."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fermer xo'jaligida 20 bosh qoramol bor, har biridan kuniga 50 kg go'ng olinadi. Go'ng 1:1 nisbatda suv bilan suyultiriladi (zichlik ≈ 1 t/m³), xomashyoning reaktorda turish muddati 25 kun. Reaktorning ishchi hajmi qancha bo'lishi kerak?",
+   "a": [
+    "50 m³",
+    "25 m³",
+    "100 m³",
+    "2 m³"
+   ],
+   "e": "Kunlik yuklama 1 t go'ng + 1 t suv = 2 m³, ishchi hajm V = 2·25 = 50 m³; suyultirish hisobga olinmasa 25 m³ chiqadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Kuniga 500 kg go'ng solinadi, unda quruq organik modda 10%. Har kg quruq organik moddadan 0,3 m³ biogaz olinsa va biogazdagi metan 60% bo'lsa, kunlik metan miqdori qancha?",
+   "a": [
+    "9 m³",
+    "15 m³",
+    "90 m³",
+    "150 m³"
+   ],
+   "e": "Quruq organik modda 50 kg, biogaz 50·0,3 = 15 m³, metan 15·0,6 = 9 m³."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yonish issiqligi 22 MJ/m³ bo'lgan 20 m³ biogaz FIK 35% bo'lgan kogeneratsion qurilmada yoqilsa, taxminan qancha elektr energiyasi olinadi?",
+   "a": [
+    "43 kVt·soat",
+    "122 kVt·soat",
+    "154 kVt·soat",
+    "7,7 kVt·soat"
+   ],
+   "e": "Issiqlik 20·22 = 440 MJ ≈ 122 kVt·soat, elektr energiya 122·0,35 ≈ 43 kVt·soat."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz qurilmasida reaktor ichidagi massani muntazam aralashtirishdan asosiy maqsad nima?",
+   "a": [
+    "Sirtda qobiq hosil bo'lishi va qatlamlanishning oldini olish, harorat va bakteriyalarni bir tekis taqsimlash",
+    "Massaga kislorod kiritib, aerob bakteriyalar faoliyatini kuchaytirish",
+    "Massani tezroq sovitib, metan bakteriyalarini termik zarardan himoya qilish",
+    "Karbonat angidridni massadan siqib chiqarib, uni reaktorda to'plash"
+   ],
+   "e": "Aralashtirish gaz pufakchalarining chiqishini yengillashtiradi, qobiq va cho'kma hosil bo'lishiga yo'l qo'ymaydi va sharoitni bir xillashtiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogazni maishiy gaz plitasiga yoki generatorga uzatishdan oldin undagi vodorod sulfidni tozalash nima uchun zarur?",
+   "a": [
+    "H2S yonganda kislota hosil qilib, metall qismlar korroziyasiga sabab bo'ladi va zaharli hisoblanadi",
+    "H2S biogazning yonish issiqligini nolga tushiradi",
+    "H2S metanni karbonat angidridga aylantirib yuboradi",
+    "H2S biogazni havodan og'ir qilib, quvurlarda harakatlanishiga to'sqinlik qiladi"
+   ],
+   "e": "Vodorod sulfid zaharli va yonganda sulfat va sulfit kislotalari hosil qilib, dvigatel va quvurlarni yemiradi; uni temir oksidi filtri bilan tozalash mumkin."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Bioo'g'itning (biogaz qurilmasidan chiqqan qoldiqning) yangi go'ngga nisbatan agrokimyoviy afzalligi qaysi?",
+   "a": [
+    "Azotning ko'p qismi o'simlik oson o'zlashtiradigan ammoniy shaklida saqlanadi, begona o't urug'lari va patogenlar kamayadi",
+    "Bijg'ish davomida azot, fosfor va kaliy miqdori ikki-uch baravar ko'payadi",
+    "Bioo'g'it tarkibida organik modda qolmagani uchun tuproq tuzilishiga ta'sir qilmaydi",
+    "Bioo'g'it kislotali muhitga ega bo'lib, sho'rlangan tuproqlarni yuvadi"
+   ],
+   "e": "Anaerob bijg'ishda ozuqa elementlari yo'qolmaydi, azot mineral shaklga o'tadi, hid va patogenlar esa kamayadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz hosil bo'lishining biokimyoviy bosqichlarini to'g'ri tartiblang: 1) asetogenez — sirka kislotasi va vodorod hosil bo'lishi; 2) gidroliz — murakkab polimerlarning oddiy moddalarga parchalanishi; 3) metanogenez — metan va karbonat angidrid hosil bo'lishi; 4) asidogenez — uchuvchan yog' kislotalari hosil bo'lishi",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval polimerlar gidrolizlanadi, so'ng kislotalar, keyin asetat va vodorod, oxirida metan hosil bo'ladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fermer xo'jaligidagi biogaz qurilmasining texnologik zanjirini tartiblang: 1) biogazni namlik va vodorod sulfiddan tozalash; 2) go'ngni suv bilan aralashtirib, yuklash idishida tayyorlash; 3) reaktorda anaerob bijg'itish; 4) biogazni gazgolderda yig'ish; 5) tozalangan gazni iste'molchiga uzatish",
+   "a": [
+    "2, 3, 4, 1, 5",
+    "2, 3, 1, 5, 4",
+    "3, 2, 4, 1, 5",
+    "2, 4, 3, 1, 5"
+   ],
+   "e": "Xomashyo tayyorlanib reaktorga yuklanadi, hosil bo'lgan gaz gazgolderga yig'iladi, tozalanadi va iste'molchiga beriladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yangi qurilgan biogaz qurilmasini ishga tushirish bosqichlarini tartiblang: 1) reaktorni yuklab, ishlab turgan qurilmadan olingan faol massa (inokulyum) qo'shish; 2) reaktor va gaz quvurlarining germetikligini sinash; 3) dastlabki gazni (havo aralashgan) chiqarib yuborish; 4) kunlik yuklamani pH va gaz chiqishini kuzatgan holda asta-sekin oshirish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 1, 4, 3",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval germetiklik tekshiriladi, keyin yuklab inokulyum qo'shiladi, havo aralash portlash xavfli gaz chiqarib yuboriladi va yuklama asta-sekin oshiriladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogazni kogeneratsion qurilmada ishlatishda energiya o'zgarishlari ketma-ketligini tartiblang: 1) ichki yonuv dvigatelida biogazning yonishi; 2) organik moddadagi kimyoviy energiyaning bijg'ish natijasida metanga o'tishi; 3) dvigatel validagi mexanik energiyaning generatorda elektr energiyaga aylanishi; 4) dvigatel sovitish tizimidan issiqlikni reaktorni isitishga qaytarish",
+   "a": [
+    "2, 1, 3, 4",
+    "2, 3, 1, 4",
+    "1, 2, 3, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Kimyoviy energiya metanga o'tadi, dvigatelda yonib mexanik ishga, generatorda elektrga aylanadi, chiqindi issiqlik esa reaktorni isitadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Somon, go'ng va qamish aralashmasidan quruq (qattiq fazali) usulda biogaz olish ketma-ketligini tartiblang: 1) xomashyoni maydalash va inokulyum bilan aralashtirish; 2) germetik kameraga yuklab, perkolyat (suyuqlik) bilan sug'orib turish; 3) bijg'ish tugagach kamerani shamollatib, qoldiqni bo'shatish; 4) hosil bo'lgan gazni yig'ish va tozalash",
+   "a": [
+    "1, 2, 4, 3",
+    "2, 1, 4, 3",
+    "1, 2, 3, 4",
+    "1, 4, 2, 3"
+   ],
+   "e": "Xomashyo maydalanib inokulyum bilan aralashtiriladi, kamerada bijg'itiladi, gaz yig'iladi, so'ng kamera ochilib qoldiq chiqariladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz tarkibidagi moddalarni ularning texnik ahamiyati bilan moslashtiring: 1) metan; 2) karbonat angidrid; 3) vodorod sulfid; 4) suv bug'i va a) yonmaydigan ballast, issiqlik qiymatini kamaytiradi; b) quvurlarda kondensatlanib, tiqilma hosil qiladi; c) asosiy yonuvchi komponent; d) zaharli va korroziyaga sabab bo'ladigan aralashma",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Metan yonadi, CO2 ballast, H2S zaharli va korrozion, suv bug'i esa kondensat hosil qiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Anaerob bijg'ish rejimlarini ularga xos harorat va turish muddati bilan moslashtiring: 1) psixrofil; 2) mezofil; 3) termofil; 4) mezofil rejim uchun kunlik yuklama oshirilgan holat va a) 30–40 °C, 20–30 kun; b) 50–55 °C, 10–15 kun; c) 20 °C gacha, 40 kundan ortiq; d) turish muddati qisqarib, bijg'imagan organik modda chiqib ketish xavfi",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Harorat oshgani sari jarayon tezlashadi va turish muddati qisqaradi; yuklama oshirilsa turish muddati kamayib, xomashyo to'liq bijg'imay qoladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biomassani qayta ishlash usullarini olinadigan asosiy mahsulot bilan moslashtiring: 1) anaerob bijg'itish; 2) spirtli bijg'itish; 3) transesterifikatsiya; 4) gazlashtirish va a) biodizel; b) biogaz; c) sintez-gaz (CO va H2 aralashmasi); d) bioetanol",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Anaerob bijg'ish biogaz, spirtli bijg'ish etanol, moylarni transesterifikatsiyalash biodizel, gazlashtirish esa sintez-gaz beradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz qurilmalari turlarini ularning konstruktiv xususiyati bilan moslashtiring: 1) qo'zg'almas gumbazli (xitoy tipidagi); 2) suzuvchi gazgolderli (hind tipidagi); 3) qopsimon (polietilen) qurilma; 4) sanoat tipidagi uzluksiz qurilma va a) gaz bosimi qopqoq og'irligi hisobiga deyarli o'zgarmas, qopqoq gaz hajmiga qarab ko'tariladi; b) gaz yig'ilgan sari bosim ortib, massa kompensatsion idishga siqib chiqariladi; c) arzon, yengil, ammo xizmat muddati qisqa; d) isitish, mexanik aralashtirish va avtomatik nazorat tizimlari bilan jihozlangan",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Gumbazli qurilmada bosim o'zgaruvchan, suzuvchi qopqoqli qurilmada o'zgarmas; qopsimon qurilma arzon, sanoat qurilmasi esa to'liq avtomatlashtirilgan."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz olish uchun yaxshi xomashyo hisoblanadigan materiallarni tanlang: 1) qoramol go'ngi; 2) oziq-ovqat va oshxona chiqindilari; 3) polietilen qoplar; 4) o'rmon daraxtlarining yirik qipig'i (lignin ko'p); 5) parranda go'ngi (uglerodga boy chiqindi bilan aralashtirilgan); 6) so'ndirilmagan ohak",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 4",
+    "2, 4, 6",
+    "1, 2, 4"
+   ],
+   "e": "Go'ng va oziq-ovqat chiqindilari oson parchalanadi; lignin ko'p yog'och va sintetik materiallar bakteriyalar tomonidan deyarli parchalanmaydi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz qurilmasida metan hosil bo'lishini susaytiradigan (ingibitsiya qiladigan) omillarni tanlang: 1) xomashyoda antibiotik va dezinfeksiya vositalari qoldiqlari; 2) haroratning sutka davomida keskin o'zgarishi; 3) pH ning 7,0–7,2 da saqlanishi; 4) ammiakning yuqori konsentratsiyasi; 5) reaktorga kislorod kirishi; 6) xomashyoni bir tekis yuklash",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 3, 4, 6",
+    "2, 3, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "Toksik moddalar, harorat tebranishi, ammiak va kislorod metanogenlarni ingibitsiya qiladi; neytral pH va bir tekis yuklash esa jarayonni barqarorlashtiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Biogaz qurilmasiga xizmat ko'rsatishda xavfsizlik talablarini tanlang: 1) reaktor yaqinida ochiq olovdan foydalanmaslik; 2) reaktor ichiga ta'mirlash uchun tushishdan oldin uni to'liq shamollatish; 3) gaz quvurlarida kondensat yig'gich va olov to'sgich o'rnatish; 4) gazgolderni yopiq, shamollatilmaydigan xonaga joylashtirish; 5) gaz chiqishini tekshirish uchun gugurt yoqib ko'rish",
+   "a": [
+    "1, 2, 3",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 4"
+   ],
+   "e": "Metan havo bilan 5–15% oraliqda portlovchi aralashma, H2S esa zaharli, shuning uchun ochiq olov va yopiq xonalarda gaz to'planishiga yo'l qo'yilmaydi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Bioo'g'itning yangi go'ngdan afzalliklarini tanlang: 1) noxush hid sezilarli kamaygan; 2) begona o't urug'larining unuvchanligi pasaygan; 3) tarkibidagi azot to'liq yo'qolgan; 4) ozuqa elementlari o'simlik o'zlashtira oladigan shaklga o'tgan; 5) organik moddaning hammasi metanga aylanib ketgan",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 4, 5"
+   ],
+   "e": "Bijg'ishda hid va begona o't urug'lari kamayadi, azot saqlanib mineral shaklga o'tadi, organik moddaning bir qismi esa gumusga aylanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qishda tashqi harorat pasayganda isitilmaydigan biogaz qurilmasida gaz chiqishi keskin kamaydi. Eng to'g'ri texnik yechim qaysi?",
+   "a": [
+    "Reaktorni issiqlik izolyatsiyalash va qisman biogaz yoki quyosh kollektori hisobiga isitish",
+    "Kunlik yuklamani ikki baravar oshirib, bakteriyalar sonini ko'paytirish",
+    "Reaktor qopqog'ini ochib, massani quyosh nuri bilan to'g'ridan-to'g'ri isitish",
+    "Xomashyoga sovuq suv qo'shib, massani suyultirish"
+   ],
+   "e": "Metanogenlar haroratga sezgir, izolyatsiya va isitish mezofil rejimni saqlaydi; qopqoqni ochish anaerob sharoitni buzadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Quyosh suv isitgich kollektori va fotoelektrik panel o'rtasidagi asosiy farq qaysi javobda to'g'ri ifodalangan?",
+   "a": [
+    "Kollektor nurlanishni issiqlik tashuvchining ichki energiyasiga, panel esa bevosita elektr energiyasiga aylantiradi",
+    "Kollektor faqat to'g'ri nurlanishdan, panel esa faqat sochilgan nurlanishdan foydalanadi",
+    "Kollektor elektr energiyasini akkumulyatorda, panel esa issiqlikni bakda to'playdi",
+    "Kollektor yarim o'tkazgichli p-n o'tish asosida, panel esa issiqxona effekti asosida ishlaydi"
+   ],
+   "e": "Quyosh kollektori fototermik, fotoelektrik panel esa fotovoltaik o'zgartirgich bo'lib, ularning chiqish mahsuloti turlicha."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Tabiiy (termosifon) aylanishli quyosh suv isitgichida bak kollektordan yuqorida joylashtirilishining sababi nima?",
+   "a": [
+    "Isigan suv zichligi kamayib yuqoriga, bakdagi sovuq suv esa pastga, kollektorga oqib tushishi uchun",
+    "Bak quyosh nurini kollektorga qaytarib, uning qizishini tezlashtirishi uchun",
+    "Nasos suvni pastdan yuqoriga uzatganda kam energiya sarflashi uchun",
+    "Bakdagi suvning og'irligi kollektor shishasini shamoldan himoya qilishi uchun"
+   ],
+   "e": "Termosifon tizimida aylanish zichliklar farqi hisobiga nasossiz amalga oshadi, buning uchun bak kollektordan balandda bo'lishi shart."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Ko'p qavatli binoning tomida kollektorlar, yerto'lada esa issiq suv baki joylashgan. Bunday tizimda issiqlik tashuvchining aylanishi qanday ta'minlanishi kerak?",
+   "a": [
+    "Harorat datchiklari bo'yicha boshqariladigan sirkulyatsion nasos yordamida majburiy aylanish orqali",
+    "Termosifon effekti hisobiga, chunki issiq suv har doim pastga qarab harakatlanadi",
+    "Bakni kollektordan pastga qo'yish termosifon aylanishni kuchaytirgani uchun qo'shimcha qurilma kerak emas",
+    "Suv quvuri tarmog'idagi bosim hisobiga, kollektor va bak o'rtasida klapan o'rnatib"
+   ],
+   "e": "Bak kollektordan pastda bo'lsa tabiiy aylanish ishlamaydi, shuning uchun differensial termostat boshqaradigan nasos qo'llaniladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qishda harorat noldan pastga tushadigan hududda quyosh suv isitgichini yil bo'yi ishlatish uchun eng to'g'ri yechim qaysi?",
+   "a": [
+    "Kollektor konturida antifriz (propilenglikol eritmasi) ishlatib, issiqlikni bakdagi suvga issiqlik almashtirgich orqali berish",
+    "Kollektor konturini oddiy suv bilan to'ldirib, kechasi shishasini qora mato bilan yopish",
+    "Kollektorni gorizontal holatga keltirib, suvni tunda ham aylantirib turish",
+    "Kollektor quvurlari diametrini kattalashtirib, suv hajmini oshirish"
+   ],
+   "e": "Ikki konturli tizimda muzlamaydigan suyuqlik kollektorni yorilishdan saqlaydi, issiqlik esa almashtirgich orqali iste'mol suviga uzatiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Vakuumli quvurli kollektorlarning yassi kollektorlarga nisbatan sovuq va bulutli sharoitda samaraliroq bo'lishining sababi qaysi?",
+   "a": [
+    "Shisha qobiqlar orasidagi vakuum konveksiya va issiqlik o'tkazuvchanlik orqali yo'qotishlarni deyarli yo'qotadi",
+    "Vakuum quvurlar quyosh radiatsiyasini kuchaytirib, uning intensivligini oshiradi",
+    "Vakuumda suvning qaynash harorati oshgani uchun suv tezroq isiydi",
+    "Vakuum quvurlarda issiqlik tashuvchi sifatida faqat havo ishlatiladi"
+   ],
+   "e": "Vakuum izolyatsiya issiqlik yo'qotishlarini keskin kamaytiradi, shu sababli tashqi harorat past bo'lganda ham FIK yuqori saqlanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Quyosh suv isitgichi kollektorining asosiy qismlarini tanlang: 1) selektiv qoplamali absorber; 2) issiqlik tashuvchi kanallar yoki quvurlar; 3) shaffof qoplama (shisha); 4) invertor; 5) orqa va yon tomonlardagi issiqlik izolyatsiyasi; 6) zaryad kontrolleri",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Yassi kollektor absorber, kanallar, shaffof qoplama va izolyatsiyadan iborat; invertor va zaryad kontrolleri fotoelektrik tizimga tegishli."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yassi quyosh kollektori qismlarini vazifasi bilan moslashtiring: 1) selektiv qoplamali absorber; 2) shisha qoplama; 3) issiqlik izolyatsiyasi; 4) issiqlik tashuvchi quvurlar va a) qisqa to'lqinli nurni o'tkazib, uzun to'lqinli nurlanish va konveksiya yo'qotishini kamaytiradi; b) yutilgan issiqlikni bakka olib ketadi; c) nurlanishni yutib, o'zi kam nur sochadi; d) korpus orqali issiqlik yo'qolishini kamaytiradi",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Absorber nurni yutadi, shisha issiqxona effekti hosil qiladi, izolyatsiya yo'qotishni kamaytiradi, quvurlar esa issiqlikni olib ketadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Termosifon quyosh suv isitgichida suv aylanishi bosqichlarini tartiblang: 1) isigan suvning zichligi kamayib, yuqori quvur orqali bakka ko'tarilishi; 2) absorberning quyosh nurini yutib qizishi; 3) bakning pastki qismidagi sovuq suvning kollektorga tushishi; 4) kanallardagi suvning absorberdan issiqlik olishi",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Absorber qiziydi, issiqlikni suvga beradi, suv yengillashib bakka ko'tariladi, o'rniga bakdan sovuq suv kollektorga tushadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Yassi quyosh suv isitgichini o'rnatish ketma-ketligini tartiblang: 1) tizimni suv bilan to'ldirib, germetiklikni tekshirish; 2) joyni tanlab, soyalanish va janubga yo'nalishni aniqlash; 3) kollektor va bakni tayanch konstruksiyaga mahkamlash; 4) quvurlarni ulab, issiqlik izolyatsiyasini qoplash",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval joy va yo'nalish tanlanadi, so'ng jihozlar o'rnatilib quvurlar ulanadi, oxirida tizim to'ldirilib sinovdan o'tkaziladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Uy xo'jaligidagi tarmoqqa ulanmagan fotoelektrik tizimda energiya oqimi ketma-ketligini tartiblang: 1) invertorda o'zgarmas tokning 220 V o'zgaruvchan tokka aylanishi; 2) fotoelektrik modullarda o'zgarmas tok hosil bo'lishi; 3) zaryad kontrolleri orqali akkumulyatorni zaryadlash; 4) maishiy iste'molchilarni elektr bilan ta'minlash",
+   "a": [
+    "2, 3, 1, 4",
+    "2, 1, 3, 4",
+    "3, 2, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Modul o'zgarmas tok hosil qiladi, kontroller orqali akkumulyatorga yo'naltiriladi, invertor o'zgaruvchan tokka aylantiradi va iste'molchiga beradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Avtonom fotoelektrik tizimning qismlarini vazifasi bilan moslashtiring: 1) fotoelektrik modul; 2) zaryad kontrolleri; 3) akkumulyator batareyasi; 4) invertor va a) energiyani tunda va bulutli kunlar uchun to'playdi; b) o'zgarmas tokni o'zgaruvchan tokka aylantiradi; c) quyosh nurlanishini o'zgarmas tok energiyasiga aylantiradi; d) akkumulyatorni ortiqcha zaryadlanish va chuqur razryaddan himoya qiladi",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Modul elektr hosil qiladi, kontroller zaryadni boshqaradi, akkumulyator to'playdi, invertor esa tok turini o'zgartiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Respublikamizning qayta tiklanuvchi energiya manbalari yalpi salohiyati tarkibida qaysi manba eng katta ulushga ega?",
+   "a": [
+    "Quyosh energiyasi",
+    "Shamol energiyasi",
+    "Kichik daryolar gidroenergiyasi",
+    "Biomassa energiyasi"
+   ],
+   "e": "O'zbekistonda yiliga 300 kundan ortiq quyoshli kun bo'lib, qayta tiklanuvchi manbalar salohiyatining asosiy qismi quyosh energiyasiga to'g'ri keladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "O'zbekiston hududida quyosh nurining yillik davomiyligi taxminan qancha soatni tashkil etadi?",
+   "a": [
+    "2800–3000 soatdan ortiq",
+    "800–1000 soat",
+    "1500–1700 soat atrofida",
+    "5000–6000 soat"
+   ],
+   "e": "Respublikamizda yillik quyoshli soatlar 2800–3000 dan ortiq bo'lib, bu Yevropaning ko'pgina mamlakatlaridan ancha yuqori."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Toshkent viloyati Parkent tumanidagi \"Katta quyosh pechi\" qanday maqsadda qurilgan?",
+   "a": [
+    "Yuqori haroratda materiallarni sintez qilish va sinash uchun quyosh nurini konsentratsiyalash",
+    "Viloyat aholisini markazlashgan issiqlik bilan ta'minlash uchun",
+    "Fotoelektrik modullarni sanoat miqyosida ishlab chiqarish uchun",
+    "Quyosh nurlanishi yordamida dengiz suvini chuchuklashtirish uchun"
+   ],
+   "e": "Geliostatlar maydoni va parabolik konsentratordan iborat pech fokusda juda yuqori harorat hosil qilib, materialshunoslik tadqiqotlarida qo'llaniladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Parkentdagi Katta quyosh pechida nurlanish qanday yo'l bilan fokusga yig'iladi?",
+   "a": [
+    "Geliostatlar quyosh nurini qo'zg'almas parabolik konsentratorga qaytaradi, u esa nurni fokusdagi pechga yig'adi",
+    "Minora tepasidagi qabul qilgichga atrofdagi yassi kollektorlar issiq suv uzatadi",
+    "Fotoelektrik modullar elektr energiyasini pechdagi qizdirgich elementlarga beradi",
+    "Katta Frenel linzasi nurni bevosita pech kamerasiga sindiradi"
+   ],
+   "e": "Pech tizimida ko'plab geliostatlar Quyoshni kuzatib, nurni ko'p ko'zgudan iborat parabolik konsentratorga yo'naltiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "2019-yilda qabul qilingan \"Qayta tiklanuvchi energiya manbalaridan foydalanish to'g'risida\"gi O'zbekiston Respublikasi qonunining asosiy maqsadi qaysi?",
+   "a": [
+    "Qayta tiklanuvchi manbalardan energiya ishlab chiqarish va foydalanish sohasidagi munosabatlarni tartibga solish",
+    "Neft va gaz konlarini qidirish va qazib olish tartibini belgilash",
+    "Elektr energiyasi tariflarini barcha iste'molchilar uchun bekor qilish",
+    "Atom elektr stansiyasi qurilishini tartibga solish"
+   ],
+   "e": "Mazkur qonun qayta tiklanuvchi energetika sohasidagi huquqiy munosabatlarni tartibga solish va uni rivojlantirishni rag'batlantirishga qaratilgan."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Respublikamizda shamol energiyasidan foydalanish uchun eng istiqbolli hududlar qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Qoraqalpog'iston Respublikasi va Navoiy viloyatining ochiq cho'l hududlari",
+    "Farg'ona vodiysining tog'lar bilan o'ralgan markaziy qismi",
+    "Toshkent shahri va unga tutash zich qurilgan hududlar",
+    "Surxondaryo viloyatining tog' oldi bog'zorlari"
+   ],
+   "e": "Ochiq tekis cho'l hududlarida to'siqlar kam va shamol tezligi yuqori, shuning uchun yirik shamol stansiyalari aynan shu hududlarda rejalashtiriladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "O'zbekistonda chorvachilik fermalarida biogaz qurilmalarini rivojlantirishning asosiy afzalliklarini tanlang: 1) go'ng hisobiga mahalliy yoqilg'i olish; 2) yuqori sifatli organik o'g'it olish; 3) qishloq joylarda gaz ta'minotini to'ldirish; 4) fermada elektr energiyasiga ehtiyojni butunlay yo'qotish; 5) atmosferaga metan chiqishini kamaytirish; 6) chorva mollari sonini ko'paytirish",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6"
+   ],
+   "e": "Biogaz qurilmasi yoqilg'i va o'g'it beradi, gaz ta'minotini to'ldiradi va metan chiqindisini kamaytiradi, ammo elektr ehtiyojini butunlay yo'qotmaydi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Qayta tiklanuvchi energiya manbalarini tanlang: 1) quyosh nurlanishi; 2) toshko'mir; 3) shamol; 4) uran rudasi; 5) biomassa; 6) geotermal issiqlik",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 2, 3, 5",
+    "3, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Quyosh, shamol, biomassa va geotermal issiqlik tabiatda doimiy tiklanib turadi, ko'mir va uran esa tugaydigan zaxiralardir."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Muqobil energiya manbalarining ana'naviy issiqlik elektr stansiyalariga nisbatan kamchiliklarini tanlang: 1) quvvatining ob-havo va sutka vaqtiga bog'liqligi; 2) energiya oqimi zichligining pastligi va katta maydon talab qilishi; 3) yonilg'i tashish xarajatlarining yuqoriligi; 4) energiyani to'plash qurilmalariga ehtiyoj; 5) atmosferaga ko'p miqdorda oltingugurt oksidlari chiqarishi",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Quyosh va shamol manbalari o'zgaruvchan, tarqoq va akkumulyatsiya talab qiladi, ammo yonilg'i tashish va SO2 chiqindisi ularga xos emas."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Energiya o'zgartirish qurilmalarini ularda sodir bo'ladigan asosiy o'zgarish bilan moslashtiring: 1) fotoelektrik modul; 2) quyosh kollektori; 3) shamol generatori; 4) biogaz qurilmasi va a) organik moddaning kimyoviy energiyasi → yonuvchi gaz; b) nurlanish energiyasi → issiqlik; c) nurlanish energiyasi → elektr energiyasi; d) havo oqimining kinetik energiyasi → elektr energiyasi",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Har bir qurilma muayyan birlamchi energiya shaklini foydalanishga qulay shaklga o'zgartiradi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "O'zbekiston hududlarini u yerda eng istiqbolli muqobil manba bilan moslashtiring: 1) Qoraqalpog'istonning ochiq cho'l hududlari; 2) Toshkent viloyatining tog'li daryolari; 3) chorvachilik rivojlangan qishloq tumanlari; 4) Surxondaryo va Qashqadaryoning quyoshli tekisliklari va a) kichik GESlar; b) biogaz qurilmalari; c) shamol elektr stansiyalari; d) yirik fotoelektrik stansiyalar",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "e": "Cho'llarda shamol, tog' daryolarida gidro, chorvachilik hududlarida biomassa, janubiy tekisliklarda esa quyosh resursi ustunlik qiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fotoelektr energetikasi rivojidagi voqealarni xronologik tartibda joylashtiring: 1) A. Eynshteynning fotoeffekt nazariyasini yaratishi; 2) A. Bekkerelning elektrolitda fotovoltaik effektni kashf etishi; 3) Bell laboratoriyasida amaliy kremniy quyosh elementining yaratilishi; 4) G. Gerts tomonidan tashqi fotoeffektning kuzatilishi",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Bekkerel 1839, Gerts 1887, Eynshteyn 1905, Bell laboratoriyasidagi kremniy elementi esa 1954-yilga to'g'ri keladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fermer xo'jaligi uchun muqobil energiya manbaini tanlash bo'yicha ish bosqichlarini tartiblang: 1) mahalliy resurslarni (quyosh, shamol, go'ng) o'lchash va baholash; 2) xo'jalikning energiya iste'moli va yuklama grafigini aniqlash; 3) variantlarni texnik-iqtisodiy jihatdan solishtirib, optimalini tanlash; 4) tanlangan tizimni loyihalash va o'rnatish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 3, 2, 4",
+    "1, 2, 4, 3",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval ehtiyoj, so'ng resurs aniqlanadi, variantlar solishtirilib tanlanadi va keyin loyihalanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Muqobil energiya manbalarini birlamchi energiya oqimi zichligi bo'yicha solishtirganda qaysi xulosa to'g'ri?",
+   "a": [
+    "Quyosh va shamol energiyasi oqimi tarqoq bo'lgani uchun bir xil quvvat olishda yoqilg'i stansiyalariga qaraganda ancha katta maydon talab etiladi",
+    "Quyosh nurlanishi zichligi ko'mir yonish zichligidan yuqori bo'lgani uchun quyosh stansiyalari ixcham bo'ladi",
+    "Shamol energiyasi oqimi zichligi barcha manbalardan yuqori bo'lgani uchun maydon muammosi mavjud emas",
+    "Barcha qayta tiklanuvchi manbalarning energiya zichligi bir xil bo'lib, faqat narxi bilan farq qiladi"
+   ],
+   "e": "Yer sirtida quyosh nurlanishi ko'pi bilan taxminan 1 kVt/m², shuning uchun muqobil manbalar katta maydon talab qiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Nima uchun quyosh va shamol energiyasidan foydalanadigan tizimlarda energiya to'plagichlar (akkumulyatorlar, issiqlik akkumulyatorlari) muhim o'rin tutadi?",
+   "a": [
+    "Energiya kelishi va iste'mol qilinishi vaqt bo'yicha mos kelmagani uchun ortiqcha energiyani keyinroq ishlatish kerak bo'ladi",
+    "To'plagichlar quyosh va shamol qurilmalarining nominal quvvatini ikki baravar oshiradi",
+    "To'plagichsiz fotoelektrik modul va shamol generatori umuman elektr energiyasi hosil qilmaydi",
+    "To'plagichlar o'zgaruvchan tokni o'zgarmas tokka aylantirish uchun zarur"
+   ],
+   "e": "Quyosh kunduzi, iste'mol ko'pincha kechqurun bo'lgani sababli energiya to'planib, kerakli vaqtda beriladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Selektiv qoplamaning optik xususiyatlari qanday bo'lishi kerak?",
+   "a": [
+    "Quyosh spektrining ko'rinadigan va yaqin infraqizil qismini yaxshi yutib, uzun to'lqinli issiqlik nurlanishini kam chiqarishi",
+    "Quyosh nurlarini to'liq qaytarib, absorberni qizib ketishdan saqlashi",
+    "Uzun to'lqinli issiqlik nurlanishini kuchli chiqarib, ko'rinadigan nurni qaytarishi",
+    "Barcha to'lqin uzunliklarida yutish va nurlanish koeffitsiyentlari 0,5 ga teng bo'lishi"
+   ],
+   "e": "Yaxshi selektiv qoplama uchun quyosh nurini yutish koeffitsiyenti α ≈ 0,9–0,95, issiqlik nurlanish koeffitsiyenti ε ≈ 0,1 atrofida."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Quyosh energiyasidan foydalanib maishiy issiq suv olish bilan ta'minlashda kombinatsiyalangan (dublyor) isitgich nima uchun kerak?",
+   "a": [
+    "Bulutli kunlarda va qishda quyosh energiyasi yetmaganda issiq suv ta'minotini uzluksiz saqlash uchun",
+    "Yozda kollektorni sovitib, uning qizib ketishining oldini olish uchun",
+    "Kollektordagi suvni kechasi bakka qaytarib, issiqlikni saqlash uchun",
+    "Quyosh kollektorining FIKini 100% ga yaqinlashtirish uchun"
+   ],
+   "e": "Quyosh resursi o'zgaruvchan, shuning uchun elektr yoki gaz isitgich zaxira manba sifatida tizimga qo'shiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fotoelektrik modul sirtiga chang qatlami o'tirishi uning ishiga qanday ta'sir ko'rsatadi?",
+   "a": [
+    "Panelga tushadigan nurlanish kamayib, ishlab chiqariladigan quvvat pasayadi, notekis ifloslanishda esa qizib ketgan nuqtalar paydo bo'lishi mumkin",
+    "Chang qatlami infraqizil nurlarni ushlab qolib, modul haroratini pasaytirgani uchun quvvat ortadi",
+    "Chang modul kuchlanishini oshirib, tok kuchini kamaytiradi, natijada quvvat o'zgarmaydi",
+    "Chang faqat sochilgan nurlanishni to'sadi, to'g'ri nurlanishga ta'sir qilmaydi"
+   ],
+   "e": "Ifloslanish yorug'lik oqimini kamaytiradi va qisman soyalanishga o'xshab ishlaydi, shuning uchun cho'l hududlarida modullar muntazam tozalanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Quyosh energiyasidan qishloq xo'jaligida foydalanish usullarini tanlang: 1) quyosh quritgichlarida meva va sabzavotlarni quritish; 2) quyosh fotoelektrik nasoslari bilan suv chiqarish; 3) quyosh issiqxonalari; 4) quyosh panellari yordamida tuproqni sho'rsizlantirish; 5) chorva fermalarini issiq suv bilan ta'minlash",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Quritish, sug'orish, issiqxona va issiq suv ta'minoti quyosh energiyasining keng tarqalgan qishloq xo'jaligi qo'llanishlari, sho'rsizlantirish esa yuvish orqali amalga oshiriladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Muqobil energiya bo'yicha mashg'ulotda talaba \"Shamol energiyasi qayta tiklanuvchi, chunki shamol qurilmasi hech qanday energiya sarflamaydi\" deb javob berdi. O'qituvchi bu fikrni qanday to'g'rilashi kerak?",
+   "a": [
+    "Manbaning qayta tiklanuvchanligi qurilmaning energiya sarfi bilan emas, balki shamolning Quyosh hisobiga uzluksiz qayta hosil bo'lib turishi bilan belgilanadi",
+    "Talaba to'g'ri aytgan, chunki qayta tiklanuvchanlik qurilmaning o'z ehtiyojiga energiya sarflamasligini bildiradi",
+    "Shamol energiyasi aslida qayta tiklanmaydi, chunki atmosfera zaxirasi chegaralangan",
+    "Qayta tiklanuvchanlik faqat manbaning bepul bo'lishi bilan belgilanadi"
+   ],
+   "e": "Qayta tiklanuvchi manba deb tabiiy jarayonlar hisobiga inson foydalanish sur'atidan tezroq tiklanadigan manbaga aytiladi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Quyosh energiyasidan bevosita foydalanish usullarini tanlang: 1) fototermik o'zgartirish (kollektorlar); 2) fotoelektrik o'zgartirish (quyosh elementlari); 3) gidroelektr stansiyalari; 4) quyosh konsentratorli issiqlik elektr stansiyalari; 5) shamol elektr stansiyalari",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Kollektor, fotoelement va konsentratorli stansiyalar nurlanishni bevosita o'zgartiradi, GES va shamol esa Quyoshdan bilvosita foydalanadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fotoelektrik modulni o'rnatishda uning yo'nalishi va qiyaligini tanlash nima uchun muhim?",
+   "a": [
+    "Modul sirtiga tushadigan to'g'ri nurlanish tushish burchagi kosinusiga proporsional bo'lgani uchun yillik ishlab chiqarish shunga bog'liq",
+    "Modulning nominal kuchlanishi faqat qiyalik burchagi bilan belgilanadi",
+    "Qiyalik burchagi modulning p-n o'tish kengligini o'zgartiradi",
+    "Yo'nalish faqat estetik ahamiyatga ega, ishlab chiqarishga ta'sir qilmaydi"
+   ],
+   "e": "Nur sirtga tik tushganda energiya oqimi maksimal, og'ma tushganda esa kosinus qonuniga ko'ra kamayadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Fotoelektrik-issiqlik (PVT) gibrid kollektorida modul ostidan suv oqizilishi elektr ishlab chiqarishga qanday ta'sir ko'rsatadi?",
+   "a": [
+    "Modul sovib, uning FIKi va quvvati ortadi",
+    "Suv qatlami nurni sindirib, modulga tushadigan nurlanishni oshiradi",
+    "Modul isib, uning salt ishlash kuchlanishi ortadi",
+    "Suv modul tokini o'zgaruvchan tokka aylantiradi"
+   ],
+   "e": "Kremniy elementlarining quvvati harorat ortishi bilan kamayadi, PVT tizimida issiqlik suvga olinib, modul harorati pasayadi."
+  },
+  {
+   "b": "Muqobil energiya turlari",
+   "q": "Muqobil energiya obyektlarini ularning turi bilan moslashtiring: 1) Rans (Fransiya); 2) Larderello (Italiya); 3) Parkent (O'zbekiston); 4) Navoiy viloyatidagi 100 MVt quvvatli stansiya va a) fotoelektrik stansiya; b) geotermal stansiya; c) qalqish stansiyasi; d) quyosh pechi (konsentrator)",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Rans qalqish, Larderello geotermal, Parkent quyosh pechi, Navoiydagi 100 MVt obyekt esa fotoelektrik stansiyadir."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Fotoelektrik stansiya hosil qilayotgan o'zgarmas tok zanjirida tok kuchini o'lchash uchun ampermetr qanday ulanadi?",
+   "a": [
+    "Zanjirga ketma-ket",
+    "Yuklamaga parallel",
+    "Modul qisqichlariga parallel",
+    "Yerga ulash simiga ketma-ket"
+   ],
+   "e": "Ampermetr o'zidan o'lchanayotgan tokning o'tishi uchun zanjirga ketma-ket ulanadi, uning ichki qarshiligi juda kichik bo'ladi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Voltmetrning ichki qarshiligi juda katta bo'lishi nima uchun zarur?",
+   "a": [
+    "Parallel ulanganda o'lchanayotgan zanjirdan deyarli tok olmasligi uchun",
+    "Ketma-ket ulanganda zanjirdagi tokni oshirishi uchun",
+    "Yuqori kuchlanishda o'zi qizib, sezgirligi ortishi uchun",
+    "O'lchash chegarasini kamaytirib, o'lchash aniqligini ancha oshirishi uchun"
+   ],
+   "e": "Voltmetr parallel ulanadi, katta ichki qarshilik uning zanjir rejimiga ta'sirini minimal qiladi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Ruxsat etilgan chegarasi 75 mV / 100 A bo'lgan shunt orqali o'lchashda millivoltmetr 45 mV ni ko'rsatdi. Zanjirdagi tok qancha?",
+   "a": [
+    "60 A",
+    "45 A",
+    "75 A",
+    "167 A"
+   ],
+   "e": "Shunt chiziqli element: I = 100·45/75 = 60 A; teskari nisbat olinsa 167 A degan xato chiqadi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Bir fazali tarmoqda kuchlanish 220 V, tok 5 A, quvvat koeffitsiyenti cos φ = 0,8. Iste'molchining aktiv quvvati qancha?",
+   "a": [
+    "880 W",
+    "1100 W",
+    "1375 W",
+    "176 W"
+   ],
+   "e": "P = U·I·cos φ = 220·5·0,8 = 880 W; 1100 V·A bu to'liq quvvat."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Uch fazali tarmoqda liniya kuchlanishi 380 V, liniya toki 10 A, cos φ = 0,9 bo'lsa, aktiv quvvat taxminan qancha?",
+   "a": [
+    "5,9 kVt",
+    "3,4 kVt",
+    "10,3 kVt",
+    "6,6 kVt"
+   ],
+   "e": "P = √3·U·I·cos φ = 1,732·380·10·0,9 ≈ 5,92 kVt; √3 o'rniga 3 olinsa 10,3 kVt chiqadi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Elektron hisoblagich doimiysi 1600 imp/(kVt·soat). Bir daqiqa davomida indikator 80 marta yondi. Iste'mol qilinayotgan quvvat qancha?",
+   "a": [
+    "3 kVt",
+    "0,05 kVt",
+    "1,3 kVt",
+    "4,8 kVt"
+   ],
+   "e": "Bir daqiqada 80/1600 = 0,05 kVt·soat sarflangan, quvvat 0,05·60 = 3 kVt."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Vattmetr o'zgaruvchan tok zanjiriga qanday ulanadi?",
+   "a": [
+    "Tok chulg'ami ketma-ket, kuchlanish chulg'ami parallel",
+    "Tok chulg'ami parallel, kuchlanish chulg'ami ketma-ket",
+    "Ikkala chulg'am ham ketma-ket",
+    "Ikkala chulg'am ham parallel"
+   ],
+   "e": "Vattmetr tok va kuchlanish ko'paytmasini o'lchaydi, shuning uchun tok chulg'ami ketma-ket, kuchlanish chulg'ami parallel ulanadi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Fotoelektrik qurilmani ishdan uzmay, simni uzmasdan uning tok kuchini tezkor o'lchash uchun qaysi asbob qulay?",
+   "a": [
+    "Tok o'lchash kleshchisi (Hall datchikli)",
+    "Megaommetr",
+    "Shunt bilan ketma-ket ulangan magnitoelektrik ampermetr",
+    "Chastota o'lchagich"
+   ],
+   "e": "Hall datchikli kleshchi sim atrofidagi magnit maydon bo'yicha o'zgarmas va o'zgaruvchan tokni zanjirni uzmasdan o'lchaydi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Fotoelektrik tizimdagi invertorning asosiy vazifasi nima?",
+   "a": [
+    "Modullar yoki akkumulyatorning o'zgarmas tokini tarmoq parametrlariga mos o'zgaruvchan tokka aylantirish",
+    "O'zgaruvchan tokni o'zgarmas tokka aylantirib, akkumulyatorni zaryadlash",
+    "Modullarning kuchlanishini kamaytirib, tok kuchini o'zgarmas saqlash",
+    "Tarmoq chastotasini 50 Gs dan 400 Gs gacha oshirish"
+   ],
+   "e": "Invertor o'zgarmas tokni kerakli kuchlanish va chastotadagi o'zgaruvchan tokka aylantiradi; teskari jarayon to'g'rilagichda bo'ladi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Invertorga 5 kVt o'zgarmas tok quvvati kirib, undan 4,8 kVt o'zgaruvchan tok quvvati chiqmoqda. Invertorning FIKi va issiqlikka aylanayotgan quvvat qancha?",
+   "a": [
+    "96%; 200 W",
+    "96%; 4,8 kVt",
+    "104%; 200 W",
+    "4%; 200 W"
+   ],
+   "e": "FIK = 4,8/5 = 0,96, isrof = 5 − 4,8 = 0,2 kVt."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Tarmoqqa ulangan invertorlardagi \"orolcha rejimiga qarshi himoya\" (anti-islanding) nima uchun kerak?",
+   "a": [
+    "Tarmoqda kuchlanish yo'qolganda invertorni avtomatik uzib, ta'mirlovchilarni elektr shikastidan saqlash uchun",
+    "Kechasi modullardan akkumulyatorga teskari tok o'tishining oldini olish uchun",
+    "Invertorni chaqmoq urishidan himoyalash uchun",
+    "Modullarni qisman soyalanishda qizib ketishdan saqlash uchun"
+   ],
+   "e": "Tarmoq o'chirilganda invertor uni energiya bilan ta'minlashda davom etsa, liniyada ishlayotgan elektrchilar uchun xavf tug'iladi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Invertordagi MPPT (maksimal quvvat nuqtasini kuzatish) tizimi qanday ishlaydi?",
+   "a": [
+    "Yoritilganlik va haroratga qarab modullarning ish kuchlanishini quvvat maksimal bo'ladigan nuqtaga moslab turadi",
+    "Modullarni Quyosh ortidan burib, nurlarni perpendikulyar tushishini ta'minlaydi",
+    "Tarmoq kuchlanishini modulning salt ishlash kuchlanishiga tenglashtiradi",
+    "Akkumulyatorni faqat to'liq zaryadlanganda modullardan uzadi"
+   ],
+   "e": "MPPT algoritmi volt-amper xarakteristikasidagi U·I ko'paytmasi maksimal bo'lgan nuqtani doimiy izlaydi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Kompressorli muzlatkich va nasos ulangan avtonom tizim uchun qaysi invertor turini tanlash to'g'ri?",
+   "a": [
+    "Sof sinusoidal chiqishli, ishga tushirish tokiga zaxirasi bor invertor",
+    "Modifikatsiyalangan sinusoidal (pog'onali) chiqishli eng arzon invertor",
+    "Faqat nominal quvvati yuklamaning o'rtacha quvvatiga teng invertor",
+    "Chiqishi to'g'ri burchakli impulslardan iborat invertor"
+   ],
+   "e": "Elektr dvigatellar sof sinusoidada qizimay va shovqinsiz ishlaydi, ishga tushishda esa nominaldan bir necha marta katta tok oladi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Tarmoqqa ulangan (grid-tie) invertor tarmoqqa energiya berishdan oldin qaysi shartni bajarishi kerak?",
+   "a": [
+    "Chiqish kuchlanishining chastotasi, fazasi va amplitudasini tarmoqnikiga sinxronlashi",
+    "Tarmoqdagi kuchlanishni o'zining kuchlanishi darajasiga tushirishi",
+    "Akkumulyatorni to'liq zaryadlab bo'lishi",
+    "Modullarni bir-biriga parallel qayta ulashi"
+   ],
+   "e": "Tarmoqqa parallel ishlash uchun invertor chastota, faza va kuchlanish bo'yicha tarmoq bilan sinxronlashadi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "100 kVt quvvatli fotoelektrik stansiya yiliga har bir kVt quvvatga 1500 kVt·soat energiya ishlab chiqaradi. Tarmoqning emissiya koeffitsiyenti 0,55 kg CO2/(kVt·soat) bo'lsa, yiliga qancha CO2 chiqishining oldi olinadi?",
+   "a": [
+    "82,5 t",
+    "150 t",
+    "8,25 t",
+    "55 t"
+   ],
+   "e": "Yillik ishlab chiqarish 150 000 kVt·soat, 150 000·0,55 = 82 500 kg = 82,5 t CO2."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Quyosh suv isitgichiga 6000 AQSh dollari sarflandi, u yiliga 800 dollarlik yoqilg'ini tejaydi. Oddiy (diskontsiz) o'zini oqlash muddati qancha?",
+   "a": [
+    "7,5 yil",
+    "4,8 yil",
+    "13,3 yil",
+    "0,13 yil"
+   ],
+   "e": "Oddiy o'zini oqlash muddati = investitsiya / yillik tejam = 6000/800 = 7,5 yil."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Quvvati 2 MVt bo'lgan shamol stansiyasi bir yilda 5256 MVt·soat energiya ishlab chiqardi. Uning quvvatdan foydalanish koeffitsiyenti qancha?",
+   "a": [
+    "30%",
+    "26%",
+    "60%",
+    "3%"
+   ],
+   "e": "KIUM = 5256 / (2·8760) = 0,30."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Qurilish xarajati 1 mln dollar bo'lgan stansiya 25 yil davomida har yili 200 MVt·soat energiya beradi. Ekspluatatsiya xarajatlari va diskontni hisobga olmaganda, energiyaning keltirilgan tannarxi qancha?",
+   "a": [
+    "0,20 $/(kVt·soat)",
+    "0,04 $/(kVt·soat)",
+    "5,0 $/(kVt·soat)",
+    "0,008 $/(kVt·soat)"
+   ],
+   "e": "25 yilda 5 000 000 kVt·soat ishlab chiqariladi, 1 000 000/5 000 000 = 0,2 $/(kVt·soat)."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Xonadonda 5 kVt quvvatli fotoelektrik tizim yiliga har bir kVt ga 1600 kVt·soat energiya beradi, elektr tarifi 1000 so'm/(kVt·soat). Tizimga 40 mln so'm sarflangan bo'lsa, oddiy o'zini oqlash muddati qancha?",
+   "a": [
+    "5 yil",
+    "8 yil",
+    "25 yil",
+    "0,2 yil"
+   ],
+   "e": "Yillik ishlab chiqarish 8000 kVt·soat, tejam 8 mln so'm, 40/8 = 5 yil."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Qayta tiklanuvchi energiya manbalarining ekologik samaradorligini baholashda \"hayot sikli\" yondashuvi nimani hisobga oladi?",
+   "a": [
+    "Qurilmani ishlab chiqarish, tashish, ishlatish va utilizatsiya qilish bosqichlaridagi barcha chiqindilarni",
+    "Faqat qurilma ishlayotgan davrdagi atmosferaga chiqindilarni",
+    "Faqat qurilmaning sotib olish narxi va xizmat muddatini",
+    "Faqat qurilma egallagan yer maydonini"
+   ],
+   "e": "Ishlash davrida chiqindi bo'lmasa ham, materiallar ishlab chiqarish va utilizatsiyada energiya sarflanadi, shuning uchun to'liq sikl baholanadi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Xonadonda iste'mol qilinadigan quvvatni nazorat qilish va kamaytirishga qaratilgan choralarni tanlang: 1) cho'g'lanma lampalarni LED lampalarga almashtirish; 2) energiya samaradorlik sinfi yuqori maishiy texnikadan foydalanish; 3) quvvatli iste'molchilarni quyosh energiyasi ko'p soatlarga o'tkazish; 4) invertor quvvatini yuklamadan 5 baravar katta tanlash; 5) kutish rejimidagi qurilmalarni o'chirib qo'yish; 6) simlar kesimini kichraytirish",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6"
+   ],
+   "e": "Samarali yoritish va texnika, yuklamani vaqt bo'yicha boshqarish va kutish rejimini o'chirish iste'molni kamaytiradi; ingichka simlar isrofni oshiradi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Quyosh fotoelektrik stansiyalarining atrof-muhitga ijobiy ta'sirlarini tanlang: 1) ishlash jarayonida issiqxona gazlari chiqmasligi; 2) sovitish uchun ko'p suv talab qilmasligi; 3) shovqin va tebranish deyarli yo'qligi; 4) katta maydonlarni egallashi; 5) eskirgan modullarni utilizatsiya qilish zarurati",
+   "a": [
+    "1, 2, 3",
+    "1, 4, 5",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Fotoelektrik stansiyalar ishlashda chiqindi, shovqin va suv sarfisiz, ammo maydon egallashi va utilizatsiya masalasi ularning salbiy jihatlaridir."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Shamol elektr stansiyalarining atrof-muhitga mumkin bo'lgan salbiy ta'sirlarini tanlang: 1) qushlar va ko'rshapalaklar uchun xavf; 2) past chastotali shovqin; 3) atmosferaga oltingugurt dioksidi chiqarish; 4) landshaftning vizual o'zgarishi; 5) parraklar soyasining miltillashi; 6) radioaktiv chiqindilar",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 3, 4, 6",
+    "2, 3, 5, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Shamol stansiyalari yoqilg'i yoqmaydi, ammo shovqin, qushlarga xavf, vizual ta'sir va soya miltillashi bilan bog'liq."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Tarmoqqa ulangan quyosh tizimining iqtisodiy samarasini oshiruvchi omillarni tanlang: 1) ortiqcha energiyani tarmoqqa sotish imkoniyati; 2) modullarni muntazam tozalab turish; 3) modullarni soyali tomonga o'rnatish; 4) yuqori FIKli invertor tanlash; 5) modul qiyaligini kenglikka mos tanlash",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 3, 4, 5",
+    "2, 3, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "e": "Energiyani sotish, tozalash, yuqori FIK va to'g'ri qiyalik yillik daromadni oshiradi, soyalanish esa uni kamaytiradi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "O'lchov asboblarini ular o'lchaydigan kattalik bilan moslashtiring: 1) vattmetr; 2) elektr energiyasi hisoblagichi; 3) fazometr; 4) megaommetr va a) izolyatsiya qarshiligi; b) quvvat koeffitsiyenti (cos φ); c) aktiv quvvat; d) ma'lum vaqtda iste'mol qilingan energiya",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Vattmetr quvvatni, hisoblagich energiyani, fazometr cos φ ni, megaommetr esa izolyatsiya qarshiligini o'lchaydi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Invertor turlarini ularning xususiyati bilan moslashtiring: 1) tarmoqqa ulangan (grid-tie); 2) avtonom (off-grid); 3) gibrid; 4) mikroinvertor va a) har bir modulga alohida o'rnatilib, soyalanish ta'sirini kamaytiradi; b) akkumulyatorsiz ishlaydi, tarmoq o'chganda to'xtaydi; c) tarmoqsiz faqat akkumulyator bilan ishlaydi; d) tarmoq, modul va akkumulyator bilan birga ishlay oladi",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Grid-tie tarmoqqa bog'liq, off-grid avtonom, gibrid ikkalasini birlashtiradi, mikroinvertor esa modul darajasida ishlaydi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Iqtisodiy ko'rsatkichlarni ta'rifi bilan moslashtiring: 1) oddiy o'zini oqlash muddati; 2) quvvatdan foydalanish koeffitsiyenti; 3) energiyaning keltirilgan tannarxi (LCOE); 4) yashil tarif va a) haqiqiy yillik ishlab chiqarishning nominal quvvatda uzluksiz ishlaganda olinadigan energiyaga nisbati; b) qayta tiklanuvchi manbadan energiya sotib olishning kafolatlangan narxi; c) investitsiyaning yillik tejamga nisbati; d) butun xizmat muddatidagi xarajatlarning ishlab chiqarilgan energiyaga nisbati",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Har bir ko'rsatkich loyihaning iqtisodiy samaradorligini turli jihatdan tavsiflaydi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Tarmoqqa ulangan invertorda o'zgarmas tokning o'zgaruvchan tokka aylanish bosqichlarini tartiblang: 1) ko'prik sxemasidagi tranzistorlarning yuqori chastotali kalitlanishi (KIM); 2) modullardan kelgan kuchlanishni MPPT bilan rostlab, o'zgarmas tok shinasiga uzatish; 3) chiqishdagi filtr yordamida sinusoidal shakl hosil qilish; 4) tarmoq bilan sinxronlashib, energiyani uzatish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval kirish kuchlanishi rostlanadi, so'ng KIM orqali impulslar hosil qilinib filtrlanadi va sinxronlangan holda tarmoqqa beriladi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Muqobil energiya qurilmasini o'rnatishning oddiy o'zini oqlash muddatini hisoblash bosqichlarini tartiblang: 1) yillik energiya ishlab chiqarishni hisoblash; 2) investitsiyani yillik tejamga bo'lish; 3) yillik ishlab chiqarishni tarifga ko'paytirib, tejamni topish; 4) qurilma quvvati va hududning resurs ko'rsatkichlarini aniqlash",
+   "a": [
+    "4, 1, 3, 2",
+    "1, 4, 3, 2",
+    "4, 3, 1, 2",
+    "4, 1, 2, 3"
+   ],
+   "e": "Quvvat va resursdan yillik energiya, undan tejam, so'ng investitsiyani tejamga bo'lib muddat topiladi."
+  },
+  {
+   "b": "Qayta tiklanadigan energiya manbalaridan olinadigan iqtisodiy, ekologik samaralar",
+   "q": "Ko'chma vattmetr yordamida quyosh tizimi iste'molchisining quvvatini o'lchash ketma-ketligini tartiblang: 1) o'lchash chegaralarini kutilayotgan tok va kuchlanishdan katta qilib tanlash; 2) zanjirni kuchlanishsiz holatga keltirish; 3) tok va kuchlanish chulg'amlarini sxema bo'yicha ulash; 4) zanjirga kuchlanish berib, ko'rsatkichni yozib olish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 3, 2, 4",
+    "2, 3, 4, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Xavfsizlik uchun avval zanjir o'chiriladi, chegara tanlanadi, asbob ulanadi va keyin kuchlanish berilib o'lchanadi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Piranometrning sezgir elementi sifatida ko'pincha qaysi o'zgartirgich ishlatiladi?",
+   "a": [
+    "Qora sirtli termobatareya",
+    "Kremniyli fotorezistor",
+    "Simobli termometr",
+    "Elektrolitik kondensatorlar bloki"
+   ],
+   "e": "Qora qabul qiluvchi sirt nurlanishni yutib qiziydi, termobatareya esa harorat farqini nurlanishga proporsional termo-EYuKga aylantiradi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Sezgirligi 10 mkV/(W/m²) bo'lgan piranometr chiqishida 8,5 mV kuchlanish o'lchandi. Gorizontal sirtga tushayotgan yig'indi radiatsiya qancha?",
+   "a": [
+    "850 W/m²",
+    "85 W/m²",
+    "8500 W/m²",
+    "0,85 W/m²"
+   ],
+   "e": "E = U/k = 8,5·10⁻³ / 10·10⁻⁶ = 850 W/m²."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Piranometr yordamida sochilgan radiatsiyani o'lchash uchun qanday usul qo'llaniladi?",
+   "a": [
+    "Qabul qiluvchi sirtga to'g'ri nurlar tushishini soya halqasi yoki disk bilan to'sish",
+    "Piranometrni Quyoshga tik yo'naltirib, quvur ichiga joylashtirish",
+    "Piranometrni teskari ag'darib, yerdan qaytgan nurlarni o'lchash",
+    "Piranometr shisha gumbazini qora mato bilan to'liq yopish"
+   ],
+   "e": "Soya to'sig'i faqat Quyosh diskini to'sadi, shuning uchun asbob faqat osmon gumbazidan kelayotgan sochilgan nurlanishni qayd etadi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Gorizontal piranometr yig'indi radiatsiyani 800 W/m², soya halqasi bilan sochilgan radiatsiyani 200 W/m² ko'rsatdi. Quyoshning gorizontdan balandligi 60° bo'lsa, nurga perpendikulyar sirtdagi to'g'ri radiatsiya qancha?",
+   "a": [
+    "693 W/m²",
+    "600 W/m²",
+    "1200 W/m²",
+    "520 W/m²"
+   ],
+   "e": "Gorizontal sirtdagi to'g'ri radiatsiya 800 − 200 = 600 W/m², perpendikulyar sirtda 600/sin 60° ≈ 693 W/m²."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Talaba piranometr bilan o'lchashda asbobni qiya tomga qo'yib, ma'lumotni gorizontal sirt uchun yozdi. Bu qanday xatoga olib keladi?",
+   "a": [
+    "Qabul qiluvchi sirtga nur tushish burchagi o'zgargani uchun o'lchangan qiymat gorizontal sirtga tegishli bo'lmaydi",
+    "Termobatareya qiya holatda umuman kuchlanish hosil qilmaydi",
+    "Faqat sochilgan radiatsiya o'zgaradi, yig'indi radiatsiya qiymati saqlanadi",
+    "Asbob sezgirligi ikki baravar ortib ketadi"
+   ],
+   "e": "Piranometr o'zi turgan tekislikka tushgan oqimni o'lchaydi, shuning uchun gorizontal o'lchash uchun u adilak (suv sathi) bo'yicha tekislanadi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Yuzasi 2 m² bo'lgan kollektorga 5 soat davomida o'rtacha 700 W/m² radiatsiya tushdi. Kollektorga tushgan energiya qancha?",
+   "a": [
+    "25,2 MJ",
+    "7,0 MJ",
+    "1,4 MJ",
+    "12,6 MJ"
+   ],
+   "e": "W = 700·2·5·3600 = 25,2·10⁶ J = 7 kVt·soat."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Quyosh suv isitgichining bakidagi 100 kg suv kun davomida 36 °C ga isidi. Kollektor yuzasi 2 m², kun davomida 1 m² ga 21 MJ radiatsiya tushgan (c = 4,2 kJ/(kg·K)). Qurilmaning FIKi qancha?",
+   "a": [
+    "36%",
+    "72%",
+    "18%",
+    "51%"
+   ],
+   "e": "Foydali issiqlik 4,2·100·36 = 15 120 kJ, tushgan energiya 2·21 = 42 MJ, η = 15,12/42 = 0,36."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Oqimli kollektorda issiqlik tashuvchi sarfi 0,02 kg/s, kirish va chiqishdagi harorat farqi 10 °C (c = 4200 J/(kg·K)). Kollektor yuzasi 2 m², radiatsiya 800 W/m². Kollektorning lahzaviy FIKi qancha?",
+   "a": [
+    "52,5%",
+    "26,3%",
+    "84%",
+    "105%"
+   ],
+   "e": "Foydali quvvat 0,02·4200·10 = 840 W, tushgan quvvat 2·800 = 1600 W, η = 840/1600 = 0,525."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Quyosh suv isitgichining FIKini tajribada aniqlashda qaysi kattaliklarni o'lchash shart?",
+   "a": [
+    "Suv massasi, boshlang'ich va oxirgi harorat, kollektor yuzasi va unga tushgan radiatsiya",
+    "Kollektor shishasi qalinligi, bak rangi va quvurlar uzunligi",
+    "Faqat suvning oxirgi harorati va tajriba davomiyligi",
+    "Atrofdagi havo namligi va shamol yo'nalishi"
+   ],
+   "e": "η = m·c·ΔT / (A·H) formulasi uchun suvning olgan issiqligi va kollektorga tushgan energiya aniqlanishi kerak."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Quyosh radiatsiyasini o'lchash asboblarini vazifasi bilan moslashtiring: 1) piranometr; 2) pirgeliometr; 3) albedometr; 4) geliograf va a) Quyoshni kuzatib, nurga perpendikulyar to'g'ri radiatsiyani o'lchaydi; b) yig'indi va qaytgan radiatsiyani o'lchab, sirtning qaytarish qobiliyatini aniqlaydi; c) quyoshli soatlar davomiyligini qayd etadi; d) gorizontal sirtga tushayotgan yig'indi yoki sochilgan radiatsiyani o'lchaydi",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Piranometr yarim sferadan keluvchi, pirgeliometr faqat Quyosh diskidan keluvchi nurlanishni o'lchaydi; albedometr qaytarishni, geliograf quyoshli soatlarni aniqlaydi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Amaliy mashg'ulotdagi o'lchov natijalarini hisoblanadigan kattalik bilan moslashtiring: 1) yig'indi va sochilgan radiatsiya farqi; 2) qaytgan va yig'indi radiatsiya nisbati; 3) suv olgan issiqlikning kollektorga tushgan energiyaga nisbati; 4) radiatsiya intensivligi, yuza va vaqt ko'paytmasi va a) sirt albedosi; b) gorizontal sirtdagi to'g'ri radiatsiya; c) qurilmaga tushgan nurlanish energiyasi; d) suv isitgichning FIKi",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "G − D to'g'ri radiatsiyani, R/G albedoni, Q/W FIKni, E·A·t esa tushgan energiyani beradi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Piranometr yordamida to'g'ri radiatsiyani aniqlash ketma-ketligini tartiblang: 1) asbobni adilak bo'yicha gorizontal holatga keltirish; 2) soya diskini qo'yib, sochilgan radiatsiyani o'lchash; 3) ochiq holatda yig'indi radiatsiyani o'lchash; 4) yig'indidan sochilganini ayirib, gorizontal sirtdagi to'g'ri radiatsiyani hisoblash",
+   "a": [
+    "1, 3, 2, 4",
+    "3, 1, 2, 4",
+    "1, 2, 4, 3",
+    "1, 3, 4, 2"
+   ],
+   "e": "Avval asbob tekislanadi, yig'indi va sochilgan radiatsiya o'lchanadi, so'ng farqi hisoblanadi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Quyosh suv isitgichining sutkalik FIKini aniqlash tajribasi bosqichlarini tartiblang: 1) bakdagi suvning oxirgi haroratini o'lchash; 2) bakdagi suv massasi va boshlang'ich haroratini aniqlash; 3) tajriba davomida piranometr bilan kollektor tekisligidagi radiatsiyani muntazam qayd etish; 4) foydali issiqlik va tushgan energiyani hisoblab, FIKni topish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Boshlang'ich holat qayd etilgach, radiatsiya kuzatiladi, oxirgi harorat o'lchanadi va FIK hisoblanadi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Suv isitgichning FIKini aniqlashda olingan natija haqiqiy qiymatdan katta chiqishiga olib keladigan xatolarni tanlang: 1) radiatsiyani kollektor tekisligida emas, gorizontal sirtda o'lchab, kamroq qiymat olish; 2) suv massasini haqiqiydan ko'p deb olish; 3) bakdan issiqlik yo'qotilishini hisobga olmaslik; 4) oxirgi haroratni bakning eng issiq yuqori qismidan o'lchash; 5) tajriba vaqtini qisqa yozib, tushgan energiyani kamaytirish",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Tushgan energiyani kamaytiruvchi yoki foydali issiqlikni oshiruvchi xatolar FIKni oshiradi, yo'qotishlarni hisobga olmaslik esa foydali issiqlikni o'zgartirmaydi."
+  },
+  {
+   "b": "Muqobil energiya qurilmalarida bajariladigan amaliy mashg'ulotlar",
+   "q": "Kollektor sirtiga 60° tushish burchagi bilan (sirt normaliga nisbatan) 900 W/m² intensivlikdagi to'g'ri nurlanish tushmoqda. Sirtning 1 m² yuzasiga to'g'ri keladigan to'g'ri radiatsiya oqimi qancha?",
+   "a": [
+    "450 W/m²",
+    "779 W/m²",
+    "900 W/m²",
+    "1800 W/m²"
+   ],
+   "e": "E = E₀·cos θ = 900·cos 60° = 450 W/m²; sinus olinsa 779 W/m² chiqadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Energiya manbalarini \"qaytalanuvchi\" va \"qaytalanmaydigan\"ga ajratishda asosiy mezon nima?",
+   "a": [
+    "Manbaning tabiiy jarayonlar hisobiga insoniyat foydalanish sur'atiga mos ravishda tiklanib turishi",
+    "Manbadan elektr energiyasi olish texnologiyasining yangi yoki eskiligi",
+    "Manbaning yonuvchi yoki yonmaydigan bo'lishi",
+    "Manbadan olinadigan energiya narxining past yoki yuqoriligi"
+   ],
+   "e": "Qaytalanuvchi manbalar tabiiy oqimlar hisobiga tiklanadi, qazilma yoqilg'ilar esa million yillar davomida hosil bo'lib, sarflangan sari kamayadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Yirik gidroelektr stansiyalari qaysi guruhga kiritiladi?",
+   "a": [
+    "Qaytalanuvchi, ammo ana'naviy energetikaga",
+    "Qaytalanmaydigan va ana'naviy energetikaga",
+    "Qaytalanuvchi va noana'naviy energetikaga",
+    "Qaytalanmaydigan, ammo noana'naviy energetikaga"
+   ],
+   "e": "Daryo oqimi qaytalanuvchi manba, lekin yirik GESlar uzoq vaqtdan beri keng qo'llanib kelgani uchun ana'naviy energetikaga kiradi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Atom elektr stansiyalarida ishlatiladigan uran yoqilg'isi manba sifatida qanday tasniflanadi?",
+   "a": [
+    "Qaytalanmaydigan, ana'naviy manba",
+    "Qaytalanuvchi, noana'naviy manba",
+    "Qaytalanuvchi, ana'naviy manba",
+    "Qaytalanmaydigan, noana'naviy manba"
+   ],
+   "e": "Uran zaxiralari chegaralangan, atom energetikasi esa XX asr o'rtalaridan beri sanoat miqyosida keng qo'llanadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Vodorod energetikada qanday rol o'ynaydi?",
+   "a": [
+    "U birlamchi manba emas, balki boshqa manbalar energiyasi hisobiga olinadigan energiya tashuvchi",
+    "U Yer qa'rida katta zaxiralari mavjud bo'lgan qaytalanmaydigan birlamchi yoqilg'i",
+    "U quyosh energiyasining bevosita shakli bo'lib, atmosferadan yig'ib olinadi",
+    "U faqat atom reaktorlarida hosil bo'ladigan ikkilamchi radioaktiv yoqilg'i"
+   ],
+   "e": "Erkin vodorod tabiatda deyarli uchramaydi, uni suvni elektroliz qilish yoki tabiiy gazni qayta ishlash orqali olishga energiya sarflanadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Okean termal energiyasini o'zgartirish (OTEC) stansiyalari qaysi fizik farqdan foydalanadi?",
+   "a": [
+    "Okean sirtidagi iliq suv va chuqurlikdagi sovuq suv harorati farqidan",
+    "Okeandagi sho'r suv va daryolardagi chuchuk suv tuz konsentratsiyalari farqidan",
+    "Qalqish va qaytish paytidagi suv sathlari farqidan",
+    "Okean ustidagi havo va suv bosimlari farqidan"
+   ],
+   "e": "OTEC uchun sirt va 800–1000 m chuqurlikdagi suv harorati farqi kamida 20 °C atrofida bo'lishi kerak, shuning uchun tropik hududlarda istiqbolli."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Suv sarfi 2 m³/s, bosim (napor) 15 m bo'lgan kichik GESning umumiy FIKi 0,8. Uning elektr quvvati taxminan qancha?",
+   "a": [
+    "235 kVt",
+    "294 kVt",
+    "24 kVt",
+    "2,35 MVt"
+   ],
+   "e": "P = 9,81·Q·H·η = 9,81·2·15·0,8 ≈ 235 kVt; FIK hisobga olinmasa 294 kVt chiqadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Kichik daryodagi derivatsion GESda bosim qanday hosil qilinadi?",
+   "a": [
+    "Suvni nishabligi daryodan kichik kanal yoki quvur orqali olib borib, stansiyada balandliklar farqini to'plash bilan",
+    "Daryoni baland to'g'on bilan to'sib, katta suv omborini hosil qilish bilan",
+    "Suvni nasos yordamida yuqori rezervuarga haydash bilan",
+    "Turbinani daryo oqimi ichiga to'g'onsiz botirib qo'yish bilan"
+   ],
+   "e": "Derivatsiya kanali daryoga nisbatan kam nishab bilan o'tgani uchun uning oxirida daryo sathiga nisbatan bosim to'planadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Gidroakkumulyatsion elektr stansiyasi (GAES) energetika tizimida qanday vazifani bajaradi?",
+   "a": [
+    "Kam yuklama paytida suvni yuqori havzaga haydab, yuqori yuklama paytida uni turbinalardan o'tkazib energiya qaytaradi",
+    "Daryo oqimidan uzluksiz ravishda bazaviy quvvat ishlab chiqaradi",
+    "Suvni bug'latib, bug' turbinasini harakatga keltiradi",
+    "Dengiz suvini chuchuklashtirib, qishloq xo'jaligini suv bilan ta'minlaydi"
+   ],
+   "e": "GAES energiyani potensial energiya shaklida to'playdi va quyosh, shamol kabi o'zgaruvchan manbalarni tizimga integratsiyalashda muhim."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Ko'mirda ishlaydigan IES 1 kVt·soat elektr energiyasi uchun 320 g shartli yoqilg'i sarflaydi. 1 mln kVt·soat energiyani quyosh stansiyasi ishlab chiqarsa, qancha shartli yoqilg'i tejaladi?",
+   "a": [
+    "320 t",
+    "32 t",
+    "3200 t",
+    "0,32 t"
+   ],
+   "e": "10⁶ kVt·soat · 0,32 kg = 320 000 kg = 320 t shartli yoqilg'i."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Bitta tonna shartli yoqilg'ining yonish issiqligi qanchaga teng deb qabul qilingan?",
+   "a": [
+    "29,3 GJ (7000 kkal/kg)",
+    "41,9 GJ (10 000 kkal/kg)",
+    "3,6 GJ (860 kkal/kg)",
+    "8,4 GJ (2000 kkal/kg)"
+   ],
+   "e": "Shartli yoqilg'i birligi 7000 kkal/kg ≈ 29,3 MJ/kg, 41,9 GJ esa bir tonna neft ekvivalentiga to'g'ri keladi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Ana'naviy kondensatsion issiqlik elektr stansiyasining FIKi odatda 35–40% dan oshmasligining asosiy sababi nima?",
+   "a": [
+    "Termodinamikaning ikkinchi qonuniga ko'ra issiqlikning katta qismi kondensatorda sovituvchi suvga berilishi",
+    "Yoqilg'ining yarmidan ko'pi qozonda yonmay qolishi",
+    "Generatorlarning FIKi 50% dan past bo'lishi",
+    "Elektr uzatish liniyalaridagi isroflar stansiya FIKiga kiritilishi"
+   ],
+   "e": "Bug' turbinasi siklida ish jismining issiqligi to'liq ishga aylana olmaydi, uning katta qismi kondensatorda chiqarib yuboriladi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Quyosh minorali issiqlik elektr stansiyasining ishlash prinsipi qaysi javobda to'g'ri tavsiflangan?",
+   "a": [
+    "Ko'plab geliostatlar quyosh nurini minora tepasidagi qabul qilgichga yo'naltirib, issiqlik tashuvchini qizdiradi va bug' turbinasi harakatga keladi",
+    "Minora tepasidagi fotoelektrik modullar shamol ta'sirida sovib, yuqori FIK bilan ishlaydi",
+    "Minora ichida qizigan havo yuqoriga ko'tarilib, faqat shamol turbinasini aylantiradi",
+    "Geliostatlar fotoelektrik modullardan iborat bo'lib, elektr energiyasini minoradagi akkumulyatorga uzatadi"
+   ],
+   "e": "Minorali stansiyada nurlanish konsentratsiyalanib yuqori haroratli issiqlik olinadi va an'anaviy bug' sikli orqali elektrga aylantiriladi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Konsentratorli quyosh issiqlik elektr stansiyalarining fotoelektrik stansiyalarga nisbatan muhim afzalligi qaysi?",
+   "a": [
+    "Issiqlikni erigan tuz akkumulyatorlarida arzonroq saqlab, quyosh botgandan keyin ham elektr ishlab chiqarish mumkinligi",
+    "Ular sochilgan radiatsiyadan ham to'liq foydalangani uchun bulutli hududlarda samarali",
+    "Ular hech qanday harakatlanuvchi qismlarsiz ishlaydi",
+    "Ularning solishtirma narxi barcha hududlarda fotoelektrik stansiyalardan arzon"
+   ],
+   "e": "Konsentratorlar faqat to'g'ri nurlanishdan foydalanadi, ammo issiqlik akkumulyatsiyasi kechki soatlarda ham ishlash imkonini beradi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Nima uchun konsentratorli quyosh stansiyalari asosan bulutsiz kunlar ko'p bo'lgan cho'l hududlarida quriladi?",
+   "a": [
+    "Ular faqat to'g'ri nurlanishni fokuslay oladi, sochilgan nurlanishni konsentratsiyalab bo'lmaydi",
+    "Ularning ko'zgulari past haroratda yorilib ketadi",
+    "Cho'lda havo zichligi past bo'lgani uchun turbinalar tezroq aylanadi",
+    "Ular faqat yer osti suvlari bilan sovitilishi kerak"
+   ],
+   "e": "Optik konsentrator Quyosh diskidan keladigan parallel nurlarni yig'adi, turli yo'nalishdagi sochilgan nurni esa fokuslay olmaydi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Parabolik-silindrik (tarnovsimon) konsentratorda nurlanish qayerga yig'iladi?",
+   "a": [
+    "Fokal chiziq bo'ylab joylashgan qabul qiluvchi quvurga",
+    "Bitta nuqtadagi Stirling dvigateliga",
+    "Minora tepasidagi markaziy qabul qilgich va bug' generatoriga",
+    "Ko'zgu orqasidagi fotoelektrik modulga"
+   ],
+   "e": "Parabolik tarnov nurni chiziq bo'ylab fokuslaydi, quvur ichida esa issiqlik tashuvchi moy 300–400 °C gacha qiziydi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Fotoelektrik elektr stansiyasi va quyosh issiqlik elektr stansiyasi o'rtasidagi asosiy farq qaysi?",
+   "a": [
+    "Fotoelektrik stansiyada nurlanish bevosita elektrga, issiqlik stansiyasida avval issiqlikka, so'ng mexanik va elektr energiyaga aylanadi",
+    "Fotoelektrik stansiya faqat sochilgan, issiqlik stansiyasi faqat qaytgan nurlanishdan foydalanadi",
+    "Fotoelektrik stansiya o'zgaruvchan tok, issiqlik stansiyasi faqat o'zgarmas tok ishlab chiqaradi",
+    "Ularning farqi faqat o'rnatilgan quvvatida bo'lib, ishlash prinsipi bir xil"
+   ],
+   "e": "Fotoelektrik o'zgartirish bir bosqichli, issiqlik stansiyasida esa bug' yoki gaz sikli orqali ko'p bosqichli o'zgartirish bo'ladi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Biomassa energetik manba sifatida qanday tavsiflanadi?",
+   "a": [
+    "Fotosintez orqali to'plangan quyosh energiyasi; qayta ekilsa qaytalanuvchi va uglerod jihatdan neytralga yaqin",
+    "Millionlab yillar davomida hosil bo'lgan qaytalanmaydigan qazilma yoqilg'i",
+    "Faqat sanoat chiqindilaridan olinadigan sintetik yoqilg'i",
+    "Yoqilganda karbonat angidrid chiqarmaydigan noana'naviy manba"
+   ],
+   "e": "Biomassa yoqilganda chiqadigan CO2 o'simlik o'sishida yutilgan CO2 ga yaqin, shuning uchun barqaror foydalanilganda uglerod balansi neytralga yaqin."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Energiya manbalarining qaysi tasnifi noto'g'ri berilgan?",
+   "a": [
+    "Tabiiy gaz — qaytalanuvchi, noana'naviy manba",
+    "Quyosh nurlanishi — qaytalanuvchi, noana'naviy manba",
+    "Toshko'mir — qaytalanmaydigan, ana'naviy manba",
+    "Geotermal issiqlik — amalda qaytalanuvchi, noana'naviy manba"
+   ],
+   "e": "Tabiiy gaz qazilma yoqilg'i bo'lib, qaytalanmaydigan va ana'naviy manba hisoblanadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Issiqlik nasosi qanday energiya manbaidan foydalanadi?",
+   "a": [
+    "Atrof-muhit (havo, suv, grunt)ning past potensialli issiqligini elektr energiyasi sarflab yuqori haroratga ko'tarishdan",
+    "Elektr energiyasini to'liq issiqlikka aylantirib, FIKi 100% dan oshmaydigan qizdirish elementidan",
+    "Tabiiy gazni yuqori bosimda yoqib, issiqlikni bevosita xonaga berishdan",
+    "Quyosh nurlarini linza orqali konsentratsiyalab, sovituvchi agentni qizdirishdan"
+   ],
+   "e": "Issiqlik nasosi teskari termodinamik sikl bo'yicha ishlab, sarflangan elektrdan bir necha baravar ko'p issiqlik beradi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Yer sharida qazilma yoqilg'ilardan foydalanishni qisqartirish zarurligining asosiy sabablari qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Zaxiralarning cheklanganligi va yoqilganda issiqxona gazlari hamda zararli moddalarning chiqishi",
+    "Ularni yoqishda faqat suv bug'i hosil bo'lishi va iqlimning namlanishi",
+    "Qazilma yoqilg'ilarning yonish issiqligi quyosh energiyasidan past bo'lishi",
+    "Ularni qazib olish texnologiyalarining mavjud emasligi"
+   ],
+   "e": "Ko'mir, neft va gaz zaxiralari tugaydigan bo'lib, ularning yonishi CO2, SO2, NOx va qattiq zarrachalar chiqaradi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Qaytalanmaydigan energiya manbalarini tanlang: 1) neft; 2) torf; 3) shamol; 4) tabiiy gaz; 5) daryo oqimi; 6) uran",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5, 6",
+    "1, 2, 4, 5"
+   ],
+   "e": "Neft, torf, gaz va uran inson hayoti vaqt o'lchovlarida tiklanmaydi, shamol va daryo oqimi esa Quyosh hisobiga tiklanib turadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Noana'naviy energiya manbalarini tanlang: 1) quyosh fotoelektrik stansiyasi; 2) ko'mirda ishlaydigan IES; 3) qalqish elektr stansiyasi; 4) yirik to'g'onli GES; 5) geotermal elektr stansiyasi; 6) biogaz qurilmasi",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Quyosh, qalqish, geotermal va biogaz qurilmalari noana'naviy, IES va yirik GES esa ana'naviy energetikaga tegishli."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Quyosh issiqlik elektr stansiyalari turlariga tegishli konsentratorlarni tanlang: 1) parabolik-silindrik tarnov; 2) parabolik tarelka (Stirling dvigateli bilan); 3) yassi suv isitgich kollektori; 4) geliostatli minora tizimi; 5) chiziqli Frenel reflektori; 6) monokristall fotoelektrik modul",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 3, 4, 6",
+    "2, 3, 5, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Tarnov, tarelka, minora va Frenel reflektori konsentratorli stansiyalarda ishlatiladi; yassi kollektor va modul konsentratsiyasiz qurilmalar."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Energiya manbalarini tasnif guruhi bilan moslashtiring: 1) toshko'mir; 2) shamol; 3) yirik GES; 4) uran va a) qaytalanuvchi, noana'naviy; b) qaytalanmaydigan, ana'naviy (organik); c) qaytalanmaydigan, yadroviy; d) qaytalanuvchi, ana'naviy",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Ko'mir organik qazilma, shamol noana'naviy qaytalanuvchi, GES ana'naviy qaytalanuvchi, uran esa yadroviy qaytalanmaydigan manba."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Quyosh issiqlik stansiyasi konsentratorlarini fokus turi bilan moslashtiring: 1) parabolik-silindrik tarnov; 2) parabolik tarelka; 3) geliostatli minora; 4) chiziqli Frenel reflektori va a) nuqtaviy fokus, qabul qilgich konsentrator bilan birga harakatlanadi; b) markaziy qo'zg'almas qabul qilgichga ko'plab ko'zgulardan nur yig'iladi; c) egilgan ko'zgu nurni o'zi bilan birga aylanuvchi quvurga yig'adi; d) qatorlarga ajratilgan yassi ko'zgular nurni qo'zg'almas chiziqli qabul qilgichga yo'naltiradi",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Tarnov va Frenel chiziqli fokusli, tarelka va minora esa nuqtaviy fokusli konsentratorlar."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Energiya birliklarini ularning ekvivalenti bilan moslashtiring: 1) 1 kVt·soat; 2) 1 t shartli yoqilg'i; 3) 1 t neft ekvivalenti; 4) 1 kkal va a) taxminan 41,9 GJ; b) 3,6 MJ; c) taxminan 4,19 kJ; d) taxminan 29,3 GJ",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "1 kVt·soat = 3,6 MJ, 1 t sh.y. ≈ 29,3 GJ, 1 t n.e. ≈ 41,9 GJ, 1 kkal ≈ 4,19 kJ."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Elektr stansiyalarini o'zlashtirilgan va sanoatda keng qo'llanila boshlagan davri bo'yicha tartiblang (eng qadimgisidan boshlab): 1) atom elektr stansiyalari; 2) bug' turbinali ko'mir IESlari; 3) yirik fotoelektrik stansiyalar; 4) birinchi geotermal elektr stansiyasi (Larderello)",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Bug' turbinali IESlar XIX asr oxirida, Larderello 1904–1913-yillarda, AES 1950-yillarda, yirik FES esa XXI asrda keng tarqaldi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Minorali quyosh issiqlik elektr stansiyasida energiya o'zgarish ketma-ketligini tartiblang: 1) qabul qilgichda issiqlik tashuvchining (erigan tuz) qizishi; 2) geliostatlarning nurlanishni minoraga yo'naltirishi; 3) issiqlik almashtirgichda bug' hosil bo'lishi; 4) bug' turbinasi va generatorda elektr energiyasi ishlab chiqarish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Nurlanish geliostatlar orqali yig'iladi, tuzni qizdiradi, bug' hosil qiladi va turbina-generator elektr beradi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Kichik GESda energiya o'zgarishi ketma-ketligini tartiblang: 1) generatorda elektr energiyasi hosil bo'lishi; 2) suvning potensial energiyasining quvurda kinetik energiyaga aylanishi; 3) turbinada suv energiyasining val aylanishiga o'tishi; 4) to'g'on yoki derivatsiya hisobiga bosim to'planishi",
+   "a": [
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "Avval bosim (potensial energiya) to'planadi, quvurda kinetikka, turbinada mexanikka va generatorda elektrga aylanadi."
+  },
+  {
+   "b": "Noana'naviy va qaytalanuvchi hamda qaytalanmaydigan va ana'naviy energiya manbalari",
+   "q": "Ikkita alternativ loyiha solishtirilmoqda: 10 MVt FES (KIUM 20%) va 10 MVt geotermal stansiya (KIUM 85%). Yillik ishlab chiqarish haqida qanday xulosa to'g'ri?",
+   "a": [
+    "Geotermal stansiya FESdan taxminan 4,25 marta ko'p energiya beradi",
+    "Quvvatlar teng bo'lgani uchun ikkala stansiya bir xil energiya beradi",
+    "FES ko'proq energiya beradi, chunki quyosh energiyasi bepul",
+    "Geotermal stansiya 65% ko'p energiya beradi"
+   ],
+   "e": "Yillik energiya KIUMga proporsional: 0,85/0,20 = 4,25; foiz punktlar farqi (65%) nisbat emas."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh energiyasining manbai qaysi jarayon hisoblanadi?",
+   "a": [
+    "Yadrodagi vodorodning geliyga aylanishidagi termoyadro sintezi",
+    "Og'ir elementlar yadrolarining bo'linishi natijasidagi zanjir reaksiyasi",
+    "Quyosh moddasining gravitatsion siqilishi natijasida qizishi",
+    "Quyosh sirtida vodorodning kislorod bilan kimyoviy yonishi"
+   ],
+   "e": "Quyosh yadrosida proton-proton sikli orqali vodorod geliyga aylanadi va massa defekti energiyaga o'tadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh fotosferasining harorati taxminan 5800 K. Vin siljish qonuniga ko'ra (b = 2898 mkm·K) Quyosh nurlanishi spektrining maksimumi qaysi to'lqin uzunligiga to'g'ri keladi?",
+   "a": [
+    "Taxminan 0,5 mkm",
+    "Taxminan 5 mkm",
+    "Taxminan 0,05 mkm",
+    "Taxminan 2 mkm"
+   ],
+   "e": "λmax = 2898/5800 ≈ 0,5 mkm, bu spektrning ko'rinadigan (yashil-ko'k) sohasiga to'g'ri keladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh doimiysi deganda nima tushuniladi?",
+   "a": [
+    "Yer atmosferasi chegarasida nurga perpendikulyar 1 m² yuzaga o'rtacha masofada tushadigan nurlanish quvvati",
+    "Yer sirtida tushda gorizontal 1 m² yuzaga tushadigan nurlanish quvvati",
+    "Quyoshning butun sirtidan bir soniyada chiqadigan to'liq energiya",
+    "Yil davomida 1 m² gorizontal yuzaga tushadigan nurlanish energiyasi"
+   ],
+   "e": "Quyosh doimiysi atmosferadan tashqarida o'lchanadi va taxminan 1360–1367 W/m² ga teng."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh doimiysining qiymati taxminan qancha?",
+   "a": [
+    "1,36–1,37 kVt/m²",
+    "0,8–1,0 kVt/m²",
+    "3,6–3,7 kVt/m²",
+    "13,6–13,7 kVt/m²"
+   ],
+   "e": "Zamonaviy o'lchovlar bo'yicha atmosfera chegarasidagi nurlanish taxminan 1361–1367 W/m²."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyoshdan o'rtacha masofasi 1,52 a.b. bo'lgan Mars orbitasida Quyosh doimiysiga o'xshash kattalik taxminan qancha bo'ladi (Yer uchun 1367 W/m²)?",
+   "a": [
+    "592 W/m²",
+    "899 W/m²",
+    "2078 W/m²",
+    "1367 W/m²"
+   ],
+   "e": "Nurlanish intensivligi masofa kvadratiga teskari proporsional: 1367/1,52² ≈ 592 W/m²; kvadratga oshirmaslik 899 W/m² beradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh nurlanishi energiyasining spektral sohalar bo'yicha taqsimoti haqida qaysi fikr to'g'ri?",
+   "a": [
+    "Energiyaning taxminan yarmiga yaqini infraqizil, qariyb yarmi ko'rinadigan va kichik qismi ultrabinafsha sohaga to'g'ri keladi",
+    "Energiyaning 90% dan ortig'i ultrabinafsha sohaga to'g'ri keladi",
+    "Energiya ko'rinadigan va infraqizil sohalar o'rtasida teng, ultrabinafsha esa umuman yo'q",
+    "Energiyaning asosiy qismi radioto'lqinlar sohasiga to'g'ri keladi"
+   ],
+   "e": "Atmosferadan tashqarida UB nurlanish taxminan 7–9%, ko'rinadigan 43–47%, infraqizil esa 45–50% ni tashkil etadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Ochiq osmon ostida tushda Yer sirtiga tushadigan nurlanish quvvati Quyosh doimiysidan kichik (ko'pi bilan ~1000 W/m²) bo'lishining sababi qaysi?",
+   "a": [
+    "Atmosferada yutilish va sochilish tufayli nurlanish susayadi",
+    "Yer sirti nurlanishning yarmini darhol qaytaradi",
+    "Yer magnit maydoni zaryadsiz fotonlarni og'diradi",
+    "Yer o'z o'qi atrofida aylangani uchun nur sirtga tarqoq holda tushadi"
+   ],
+   "e": "Ozon, suv bug'i va CO2 yutilishi hamda molekulyar va aerozol sochilish nurlanishni susaytiradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Osmonning havorang ko'rinishi va sochilgan radiatsiyaning qisqa to'lqinlarga boy bo'lishi qaysi hodisa bilan tushuntiriladi?",
+   "a": [
+    "Reley sochilishi — intensivlik to'lqin uzunligining to'rtinchi darajasiga teskari proporsional",
+    "Nurning suv tomchilarida to'liq ichki qaytishi",
+    "Ozon qatlamining qizil nurlarni yutishi",
+    "Atmosfera tomonidan infraqizil nurlarning yutilib, qayta chiqarilishi"
+   ],
+   "e": "Molekulalarda sochilish λ⁻⁴ ga proporsional, shuning uchun ko'k nurlar qizil nurlarga qaraganda ancha kuchli sochiladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Havo massasi (AM) qanday aniqlanadi?",
+   "a": [
+    "Nurning atmosferada bosib o'tgan yo'lining zenitdan tushganda bosib o'tadigan yo'liga nisbati",
+    "Atmosferadagi havo massasining Yer massasiga nisbati",
+    "1 m³ havoning dengiz sathidagi massasi",
+    "Quyosh nurining atmosfera qalinligiga ko'paytmasi"
+   ],
+   "e": "Tekis atmosfera yaqinlashuvida AM = 1/cos θz, bu yerda θz — Quyoshning zenit burchagi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyoshning zenit burchagi 60° bo'lganda havo massasi (AM) qancha bo'ladi?",
+   "a": [
+    "2",
+    "1,15",
+    "0,5",
+    "1,5"
+   ],
+   "e": "AM = 1/cos 60° = 2; 1,15 qiymati 1/sin 60° ga mos keladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik modullarni sinashning standart sharoitlarida (STC) qaysi parametrlar qabul qilingan?",
+   "a": [
+    "1000 W/m²; element 25 °C; AM 1,5",
+    "1367 W/m²; havo 20 °C; AM 0",
+    "800 W/m²; element 45 °C; AM 1",
+    "500 W/m²; havo 25 °C; AM 2"
+   ],
+   "e": "STC sharoitida modulning nominal (pik) quvvati 1000 W/m², 25 °C va AM 1,5 da aniqlanadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Toshkent (φ ≈ 41,3° sh.k.) uchun yozgi quyosh turishi kuni (δ = +23,45°) tush paytidagi Quyosh balandligi qancha bo'ladi?",
+   "a": [
+    "72,2°",
+    "25,3°",
+    "48,7°",
+    "64,8°"
+   ],
+   "e": "h = 90° − φ + δ = 90 − 41,3 + 23,45 ≈ 72,2°; δ ayirilsa qishki qiymat 25,3° chiqadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Kunduzgi va tungi teng kunlar (bahorgi va kuzgi) Quyosh og'ish burchagi δ qanday qiymatga ega bo'ladi?",
+   "a": [
+    "0°",
+    "+23,45°",
+    "−23,45°",
+    "90°"
+   ],
+   "e": "Tengkunlik kunlarida Quyosh ekvator tekisligida bo'ladi, shuning uchun og'ish burchagi nolga teng."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yerda fasllar almashinishining asosiy sababi nima?",
+   "a": [
+    "Yer aylanish o'qining orbita tekisligiga nisbatan og'maligi",
+    "Yer va Quyosh orasidagi masofaning yil davomida sezilarli o'zgarishi",
+    "Quyosh nurlanish quvvatining mavsumiy o'zgarishi",
+    "Oy tortishishining Yer orbitasini o'zgartirishi"
+   ],
+   "e": "O'q og'maligi tufayli nurning tushish burchagi va kunduz davomiyligi o'zgaradi; masofa o'zgarishi ta'siri kichik va Shimoliy yarimsharda qish perigeliyga to'g'ri keladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh vaqti bo'yicha soat 15:00 dagi soat burchagi qanchaga teng?",
+   "a": [
+    "45°",
+    "15°",
+    "30°",
+    "225°"
+   ],
+   "e": "Soat burchagi har soatda 15° ga o'zgaradi: (15 − 12)·15° = 45°."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yil bo'yi ishlatiladigan qo'zg'almas fotoelektrik modulning optimal qiyalik burchagi Shimoliy yarimsharda qanday tanlanadi?",
+   "a": [
+    "Joyning geografik kengligiga yaqin, janubga qaratib",
+    "Geografik kenglikdan taxminan 30° katta, shimolga qaratib",
+    "Doim 0° (gorizontal), yo'nalishdan qat'i nazar",
+    "Doim 90° (vertikal), sharqqa qaratib"
+   ],
+   "e": "Qiyalik kenglikka teng bo'lganda yil davomida o'rtacha nur tushish burchagi normalga yaqin bo'ladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Faqat qish mavsumida isitish uchun ishlatiladigan quyosh kollektorini o'rnatishda qiyalik qanday tanlanadi?",
+   "a": [
+    "Kenglikdan taxminan 10–15° katta",
+    "Kenglikdan taxminan 10–15° kichik",
+    "Aynan 0°, ya'ni gorizontal",
+    "Kenglikka teng, ammo shimolga qaratilgan"
+   ],
+   "e": "Qishda Quyosh past bo'lgani uchun kollektor tikroq o'rnatilsa nur normalga yaqin tushadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Qatorlar orasidagi masofani hisoblashda balandligi 1 m bo'lgan modul qatorining qishki tushdagi soyasi (Quyosh balandligi 25,25°) qancha bo'ladi?",
+   "a": [
+    "Taxminan 2,1 m",
+    "Taxminan 0,47 m",
+    "Taxminan 1,1 m",
+    "Taxminan 0,43 m"
+   ],
+   "e": "Soya uzunligi L = H / tg h = 1 / tg 25,25° ≈ 2,12 m; sinus yoki kosinus bilan hisoblash xato natija beradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Kun davomida sutkalik insolyatsiya 5,5 kVt·soat/m² bo'lgan joyda \"pik quyosh soatlari\" soni nechaga teng?",
+   "a": [
+    "5,5 soat",
+    "12 soat",
+    "1,0 soat",
+    "4,4 soat"
+   ],
+   "e": "Pik quyosh soati 1000 W/m² intensivlikka keltirilgan soatlar soni bo'lib, 5,5 kVt·soat/m² ÷ 1 kVt/m² = 5,5 soat."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yer sirtiga tushadigan quyosh radiatsiyasining tashkil etuvchilarini tanlang: 1) to'g'ri radiatsiya; 2) sochilgan radiatsiya; 3) qaytgan (albedo) radiatsiya; 4) geotermal nurlanish; 5) kosmik nurlar",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Qiya sirtga to'g'ri, sochilgan va yerdan qaytgan radiatsiya tushadi; geotermal va kosmik nurlar quyosh radiatsiyasiga kirmaydi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yer sirtiga yetib keladigan quyosh radiatsiyasi miqdorini kamaytiruvchi omillarni tanlang: 1) bulutlilik; 2) havodagi chang va aerozollar; 3) Quyoshning gorizontdan baland bo'lishi; 4) havo massasining ortishi; 5) suv bug'i miqdorining ko'payishi; 6) joyning dengiz sathidan balandligi ortishi",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 3, 4, 6",
+    "2, 3, 5, 6",
+    "1, 2, 3, 6"
+   ],
+   "e": "Bulut, aerozol, suv bug'i va uzun yo'l nurlanishni susaytiradi; Quyosh balandligi va joy balandligining ortishi esa nurlanishni oshiradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh energiyasining afzalliklarini tanlang: 1) amalda tuganmasligi; 2) ishlatishda chiqindisizligi; 3) energiya oqimi zichligining yuqoriligi; 4) sutka va ob-havoga bog'liq emasligi; 5) deyarli hamma joyda mavjudligi",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 4, 5"
+   ],
+   "e": "Quyosh energiyasi tuganmas, toza va keng tarqalgan, ammo oqim zichligi past va sutka hamda ob-havoga bog'liq."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Atmosferadagi moddalarni ular asosan yutadigan quyosh nurlanishi sohasi bilan moslashtiring: 1) ozon (O3); 2) suv bug'i (H2O); 3) azot va kislorod molekulalari; 4) aerozol va chang va a) qisqa to'lqinlarni kuchli sochadi (Reley sochilishi); b) ultrabinafsha nurlanishni yutadi; c) barcha to'lqin uzunliklarida nurni sochib, osmonni oqartiradi; d) infraqizil sohada kuchli yutilish chiziqlariga ega",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Ozon UB ni, suv bug'i IQ ni yutadi, molekulalar Reley, aerozollar esa Mi sochilishini hosil qiladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh geometriyasi tushunchalarini ta'rifi bilan moslashtiring: 1) og'ish burchagi (δ); 2) soat burchagi (ω); 3) zenit burchagi (θz); 4) azimut burchagi va a) Quyosh nuri va vertikal orasidagi burchak; b) Quyosh nuri gorizontal proyeksiyasining janub yo'nalishidan og'ishi; c) Quyosh nuri va ekvator tekisligi orasidagi burchak; d) haqiqiy quyosh tushidan o'tgan vaqtga mos burchak (15°/soat)",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "δ ekvator tekisligiga, θz vertikalga, azimut janubga nisbatan, ω esa vaqtga mos burchakdir."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Sirtlarni ularning tipik albedosi bilan moslashtiring: 1) yangi yoqqan qor; 2) yashil o't qoplami; 3) qora asfalt; 4) quruq och rangli qum (cho'l) va a) 0,05–0,10; b) 0,80–0,90; c) 0,20–0,25; d) 0,30–0,40",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Yangi qor nurni eng ko'p qaytaradi, quruq qum o't qoplamidan ko'proq, qora asfalt esa eng kam qaytaradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Ertalabdan tushgacha bo'lgan vaqt oralig'idagi o'zgarishlarni Quyosh balandligi ortishi bilan sodir bo'lish tartibida joylashtiring: 1) gorizontal sirtdagi to'g'ri radiatsiya maksimumga yetadi; 2) Quyosh chiqadi, havo massasi juda katta; 3) havo massasi kamayib, nurlanish tez ortadi; 4) Quyosh meridiandan o'tadi (haqiqiy quyosh tushi)",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 3, 1, 4",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1"
+   ],
+   "e": "Quyosh chiqqach havo massasi kamayib nurlanish ortadi, meridian o'tishida Quyosh eng baland bo'ladi va to'g'ri radiatsiya maksimumga yetadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik qatorlar orasidagi minimal masofani hisoblash bosqichlarini tartiblang: 1) joyning kengligi va qishki quyosh turishi kunidagi og'ish burchagini aniqlash; 2) soya uzunligini L = H/tg h formula bilan hisoblash; 3) tush paytidagi Quyosh balandligini h = 90° − φ + δ orqali topish; 4) modul qatorining vertikal balandligini H aniqlash",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 4, 2, 3",
+    "4, 1, 2, 3"
+   ],
+   "e": "Avval kenglik va og'ish, so'ng Quyosh balandligi, keyin qator balandligi aniqlanib soya uzunligi hisoblanadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh nurlanishining Quyosh yadrosidan qiya modul sirtigacha bo'lgan yo'lini tartiblang: 1) atmosferada qisman yutilish va sochilish; 2) yadroda termoyadro reaksiyasida energiya ajralishi; 3) fotosferadan nurlanish shaklida fazoga tarqalish; 4) qiya sirtga to'g'ri, sochilgan va qaytgan radiatsiya sifatida tushish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Energiya yadroda ajraladi, fotosferadan nurlanadi, atmosferada susayadi va sirtga turli tashkil etuvchilar shaklida tushadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yassi kollektorda shisha qoplamaning \"issiqxona effekti\" hosil qilishi qaysi xossaga asoslangan?",
+   "a": [
+    "Shisha qisqa to'lqinli quyosh nurini o'tkazadi, absorberning uzun to'lqinli issiqlik nurlanishini esa deyarli o'tkazmaydi",
+    "Shisha infraqizil nurlarni kuchaytirib, absorberga ikki baravar ko'p energiya yo'naltiradi",
+    "Shisha ultrabinafsha nurlarni issiqlikka aylantirib, absorberni qo'shimcha isitadi",
+    "Shisha absorberdan chiqqan issiqlikni elektr toki ko'rinishida qaytaradi"
+   ],
+   "e": "Absorber 50–100 °C da asosan 3 mkm dan uzun to'lqinlar chiqaradi, oddiy shisha esa bu sohada shaffof emas."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Kollektorning lahzaviy FIKi η = F·(τα) − F·U·(Tk − Th)/G formulasi bilan ifodalanadi. F·(τα) = 0,75, F·U = 5 W/(m²·K), kirishdagi suyuqlik harorati 50 °C, havo harorati 20 °C, G = 800 W/m² bo'lsa, FIK qancha?",
+   "a": [
+    "0,56",
+    "0,75",
+    "0,19",
+    "0,94"
+   ],
+   "e": "η = 0,75 − 5·(50 − 20)/800 = 0,75 − 0,1875 ≈ 0,56."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yuqoridagi kollektor (F·(τα) = 0,75; F·U = 5 W/(m²·K)) G = 800 W/m² va havo harorati 20 °C da suyuqlik oqimisiz qolsa (stagnatsiya), absorber taxminan qanday haroratgacha qiziydi?",
+   "a": [
+    "140 °C",
+    "120 °C",
+    "160 °C",
+    "80 °C"
+   ],
+   "e": "Stagnatsiyada η = 0, ya'ni Tk − Th = 0,75·800/5 = 120 K, demak Tk ≈ 140 °C; 120 °C faqat harorat farqidir."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Kollektorga kiruvchi suyuqlik harorati oshirilsa, uning FIKi qanday o'zgaradi va nima uchun?",
+   "a": [
+    "Kamayadi, chunki absorber va atrof-muhit harorat farqi ortib, issiqlik yo'qotishlari ko'payadi",
+    "Ortadi, chunki issiq suyuqlik nurlanishni yaxshiroq yutadi",
+    "O'zgarmaydi, chunki FIK faqat shisha shaffofligiga bog'liq",
+    "Ortadi, chunki suyuqlik qovushqoqligi kamayib, sarf ko'payadi"
+   ],
+   "e": "FIK tenglamasidagi ikkinchi had (Tk − Th) ga proporsional, shuning uchun suyuqlik qanchalik issiq bo'lsa, FIK shuncha past."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Bir xil sharoitda qora bo'yoq bilan qoplangan absorber va selektiv qoplamali absorber solishtirilmoqda. Selektiv qoplamaning afzalligi qanday tushuntiriladi?",
+   "a": [
+    "Ikkalasi ham nurni yaxshi yutadi, lekin selektiv qoplama uzun to'lqinli sohada kam nurlantirib, issiqlikni kamroq yo'qotadi",
+    "Selektiv qoplama quyosh nurini qora bo'yoqdan ikki baravar ko'p yutadi",
+    "Qora bo'yoq nurni umuman yutmaydi, selektiv qoplama esa to'liq yutadi",
+    "Selektiv qoplama issiqlikni elektr energiyasiga aylantirib, kollektorni sovitadi"
+   ],
+   "e": "Qora bo'yoqda yutish va nurlanish koeffitsiyentlari ikkalasi ham ~0,9, selektiv qoplamada esa α ≈ 0,95, ε ≈ 0,1."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Kunlik 15 MJ foydali issiqlik kerak. Kollektor tekisligiga sutkalik insolyatsiya 18 MJ/m², o'rtacha sutkalik FIK 45%. Kollektorning kerakli yuzasi taxminan qancha?",
+   "a": [
+    "1,85 m²",
+    "0,83 m²",
+    "3,7 m²",
+    "0,37 m²"
+   ],
+   "e": "A = Q/(H·η) = 15/(18·0,45) ≈ 1,85 m²; FIK hisobga olinmasa 0,83 m² chiqadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "200 kg suvni 15 °C dan 55 °C gacha isitish uchun qancha issiqlik kerak (c = 4,19 kJ/(kg·K))?",
+   "a": [
+    "33,5 MJ (≈ 9,3 kVt·soat)",
+    "46,1 MJ (≈ 12,8 kVt·soat)",
+    "8,4 MJ (≈ 2,3 kVt·soat)",
+    "33,5 kJ (≈ 9,3 Vt·soat)"
+   ],
+   "e": "Q = 4,19·200·40 = 33 520 kJ ≈ 33,5 MJ; oxirgi haroratni ΔT deb olish 46,1 MJ beradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh suv isitgichi bakida issiq suv yuqoriga, sovuq suv pastga to'planishi (stratifikatsiya) tizim samaradorligiga qanday ta'sir qiladi?",
+   "a": [
+    "Iste'molchi yuqoridan eng issiq suvni oladi, kollektorga esa pastdan sovuq suv boradi va uning FIKi ortadi",
+    "Stratifikatsiya bakda issiqlik yo'qotishini oshirgani uchun uni doimiy aralashtirish kerak",
+    "Stratifikatsiya faqat majburiy aylanishli tizimlarda kuzatiladi va FIKga ta'sir qilmaydi",
+    "Stratifikatsiya natijasida kollektorga eng issiq suv borib, uning harorati ortadi"
+   ],
+   "e": "Haroratlar qatlamlanishi saqlansa, kollektorga past haroratli suyuqlik borib, issiqlik yo'qotishi kamayadi va FIK ortadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Konsentratsiya darajasi qanday aniqlanadi?",
+   "a": [
+    "Konsentrator apertura yuzasining qabul qilgich yuzasiga nisbati",
+    "Fokusdagi haroratning atrof-muhit haroratiga nisbati",
+    "Ko'zgu qaytarish koeffitsiyentining shisha o'tkazish koeffitsiyentiga nisbati",
+    "Qabul qilgich yuzasining konsentrator apertura yuzasiga nisbati"
+   ],
+   "e": "C = Aap/Aqab; konsentratsiya qanchalik katta bo'lsa, qabul qilgichda shunchalik yuqori harorat olish mumkin."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Apertura yuzasi 5 m² bo'lgan parabolik konsentrator nurlanishni yuzasi 0,05 m² bo'lgan qabul qilgichga yig'adi. Geometrik konsentratsiya darajasi qancha?",
+   "a": [
+    "100",
+    "0,01",
+    "250",
+    "10"
+   ],
+   "e": "C = 5/0,05 = 100."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Qutisimon quyosh oshxonasi (pechi) va parabolik konsentratorli quyosh oshxonasini solishtiring. Qaysi xulosa to'g'ri?",
+   "a": [
+    "Qutisimon pech sochilgan nurdan ham foydalanib sekin pishiradi, parabolik oshxona yuqori harorat beradi, lekin uni Quyosh ortidan burib turish kerak",
+    "Qutisimon pech fokusda 500 °C dan yuqori harorat beradi, parabolik oshxona esa faqat suv isitadi",
+    "Ikkalasi ham faqat sochilgan nurlanishda ishlaydi va Quyoshga yo'naltirishni talab qilmaydi",
+    "Parabolik oshxona bulutli kunda qutisimon pechdan samaraliroq ishlaydi"
+   ],
+   "e": "Qutisimon pech issiqxona effekti hisobiga 100–150 °C, parabolik konsentrator esa to'g'ri nurni fokuslab ancha yuqori harorat beradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Havzali quyosh chuchuklashtirgichining ishlash prinsipi qaysi?",
+   "a": [
+    "Sho'r suv quyosh nurida bug'lanib, qiya shisha qopqoqda kondensatlanadi va toza suv tarnovga oqib tushadi",
+    "Sho'r suv quyosh panellaridan olingan tok bilan elektroliz qilinib, tuzdan ajratiladi",
+    "Sho'r suv qora membrana orqali bosim ostida filtrlanib, tuzi ushlab qolinadi",
+    "Sho'r suv muzlatilib, toza muz kristallari ajratib olinadi"
+   ],
+   "e": "Havzali distillyatorda bug'lanish va kondensatsiya hisobiga tuzlar havzada qoladi, kondensat esa toza suv sifatida yig'iladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Sutkalik insolyatsiya 20 MJ/m², havzali chuchuklashtirgichning FIKi 30%, suvning bug'lanish issiqligi 2,4 MJ/kg bo'lsa, 1 m² yuzadan sutkada qancha toza suv olinadi?",
+   "a": [
+    "2,5 kg",
+    "8,3 kg",
+    "0,4 kg",
+    "25 kg"
+   ],
+   "e": "m = H·η/r = 20·0,3/2,4 = 2,5 kg; FIK hisobga olinmasa 8,3 kg chiqadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "O'rik va uzumni quritishda bilvosita (havo kollektorli) quyosh quritgichining ochiq havoda quritishga nisbatan afzalligi qaysi?",
+   "a": [
+    "Mahsulot to'g'ri quyosh nuridan himoyalanib, rangi va vitaminlari yaxshi saqlanadi, chang va hasharotlardan himoyalanadi",
+    "Mahsulot faqat ultrabinafsha nurlar ta'sirida tezroq quriydi",
+    "Quritgich ichida havo namligi oshib, mahsulot vazni ortadi",
+    "Mahsulotni quritish uchun quyosh energiyasi umuman talab qilinmaydi"
+   ],
+   "e": "Bilvosita quritgichda havo kollektorda isitilib, soyadagi mahsulot ustidan o'tadi, bu sifat va gigiyena jihatidan afzal."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh hovuzida (sho'r gradiyentli hovuzda) tubdagi suv 70–90 °C gacha qizib, sirtga ko'tarilmasligining sababi nima?",
+   "a": [
+    "Pastki qatlam tuz konsentratsiyasi yuqori bo'lgani uchun qizigan holda ham ustki qatlamlardan og'irroq qoladi",
+    "Hovuz sirti shisha bilan qoplangani uchun konveksiya to'xtaydi",
+    "Tubdagi suv muzlagani uchun issiqlik pastda to'planadi",
+    "Hovuz suvida erigan gazlar issiqlikni pastga qaytaradi"
+   ],
+   "e": "Tuz gradiyenti konveksiyani to'xtatadi, o'rta qatlam izolyator vazifasini bajarib, tubdagi issiqlik saqlanadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Trombe devori qaysi turdagi quyosh isitish tizimiga misol bo'ladi?",
+   "a": [
+    "Massiv qora devor va oldidagi shisha orqali issiqlikni to'plab beruvchi passiv tizim",
+    "Nasos va kollektorlar yordamida issiq suv aylantiruvchi aktiv tizim",
+    "Fotoelektrik modullar bilan elektr isitgichlarni ta'minlovchi tizim",
+    "Issiqlik nasosi yordamida grunt issiqligini oluvchi tizim"
+   ],
+   "e": "Trombe devori kunduzi isib, issiqlikni kechqurun xonaga beradi, unda mexanik qurilmalar qo'llanmaydi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Janubiy deraza ustidagi soyabon (karniz) uzunligini to'g'ri tanlash passiv quyosh arxitekturasida qanday samara beradi?",
+   "a": [
+    "Yozda baland Quyosh nurini to'sib, qishda past Quyosh nurini xonaga o'tkazadi",
+    "Qishda past Quyosh nurini to'sib, yozda baland Quyosh nurini o'tkazadi",
+    "Yil bo'yi barcha to'g'ri nurlarni to'sib, faqat sochilgan nurni o'tkazadi",
+    "Shimoliy derazalarga tushadigan nurni janubga qaytaradi"
+   ],
+   "e": "Quyosh balandligining mavsumiy farqi tufayli to'g'ri hisoblangan soyabon yozda soya beradi, qishda esa nurni o'tkazadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fazaviy o'tishli materiallar (masalan, parafin) issiqlik akkumulyatori sifatida suvga nisbatan qanday afzallikka ega?",
+   "a": [
+    "Erish haroratida katta yashirin issiqlikni o'zgarmas harorat atrofida, kichik hajmda to'playdi",
+    "Ularning solishtirma issiqlik sig'imi suvnikidan 10 baravar katta",
+    "Ular issiqlikni elektr energiyasiga aylantirib saqlaydi",
+    "Ular hech qachon issiqlik yo'qotmaydi va izolyatsiya talab qilmaydi"
+   ],
+   "e": "Erish-qotish jarayonida yutilgan yashirin issiqlik tufayli hajm birligiga to'g'ri keladigan energiya zichligi yuqori bo'ladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yassi kollektorlar bir necha dona qilib ketma-ket ulanganda, parallel ulanganga nisbatan qanday natija olinadi?",
+   "a": [
+    "Chiqishdagi suyuqlik harorati yuqoriroq, ammo keyingi kollektorlarning FIKi pastroq bo'ladi",
+    "Chiqish harorati pasayib, umumiy FIK keskin ortadi",
+    "Har bir kollektordan o'tadigan suyuqlik sarfi kamayib, harorat o'zgarmaydi",
+    "Ulanish usuli harorat va FIKga hech qanday ta'sir ko'rsatmaydi"
+   ],
+   "e": "Ketma-ket ulanishda suyuqlik bosqichma-bosqich isiydi, issiqroq suyuqlik bilan ishlagan kollektorlarda yo'qotish ortadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh issiqlik tizimlarida issiqlik akkumulyatori sifatida ishlatiladigan materiallarni tanlang: 1) suv; 2) shag'al va tosh to'shamasi; 3) parafin; 4) kremniy plastinalar; 5) erigan tuzlar; 6) mis simlar",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6"
+   ],
+   "e": "Suv, tosh to'shamasi, fazaviy o'tishli moddalar va erigan tuzlar issiqlik to'plashda keng qo'llaniladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Passiv quyosh isitish usullarini tanlang: 1) janubga qaragan katta derazalar; 2) Trombe devori; 3) nasosli kollektor tizimi; 4) quyoshli verandalar (oranjereya); 5) issiqlik nasosi; 6) massiv qavatli pol va devorlar",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Passiv tizimlar binoning o'z elementlari orqali energiya to'playdi; nasos va issiqlik nasosi aktiv tizimlarga kiradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh energiyasidan issiqlik olish qurilmalarini tanlang: 1) quyosh suv isitgichi; 2) quyosh quritgichi; 3) quyosh chuchuklashtirgichi; 4) fotoelektrik modul; 5) quyosh oshxonasi; 6) zaryad kontrolleri",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6"
+   ],
+   "e": "Suv isitgich, quritgich, chuchuklashtirgich va oshxona fototermik qurilmalar; modul va kontroller fotoelektrik tizim qismlaridir."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh issiqlik qurilmalarini erishiladigan tipik ish harorati bilan moslashtiring: 1) yassi kollektor; 2) vakuumli quvurli kollektor; 3) parabolik-silindrik konsentrator; 4) parabolik tarelka konsentratori va a) 300–400 °C; b) 30–80 °C; c) 700 °C va undan yuqori; d) 80–150 °C",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Konsentratsiya darajasi va issiqlik izolyatsiyasi ortgan sari erishiladigan harorat ham ortadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh quritgichlari turlarini xususiyati bilan moslashtiring: 1) bevosita (to'g'ri) quritgich; 2) bilvosita quritgich; 3) aralash quritgich; 4) gibrid quritgich va a) mahsulotga ham to'g'ri nur, ham kollektorda isitilgan havo ta'sir etadi; b) mahsulot shisha ostida to'g'ri nur bilan isitiladi; c) quyosh yetishmaganda gaz yoki elektr qizdirgich qo'shiladi; d) mahsulot soyada, alohida kollektorda isitilgan havo bilan quritiladi",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Quritgichlar mahsulotga nurning qanday ta'sir etishi va qo'shimcha manba bor-yo'qligiga qarab farqlanadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh oshxonalari turlarini moslashtiring: 1) qutisimon oshxona; 2) parabolik konsentratorli oshxona; 3) panelli (yassi qaytargichli) oshxona; 4) vakuum quvurli oshxona va a) shaffof idishga solingan qozonga bir nechta yassi qaytargichdan nur yo'naltiriladi; b) issiqlik izolyatsiyali qora quti va shisha qopqoq; c) qozon nuqtaviy fokusga o'rnatiladi va Quyosh ortidan buriladi; d) taom vakuum izolyatsiyali shisha quvur ichida pishiriladi",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Oshxonalar nurni yig'ish usuli va issiqlikni saqlash usuli bo'yicha farqlanadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Havzali quyosh chuchuklashtirgichida jarayon ketma-ketligini tartiblang: 1) bug'ning shisha qopqoq ichki sirtida kondensatlanishi; 2) qora havzadagi sho'r suvning nurlanishni yutib qizishi; 3) kondensat tomchilarining qiya shisha bo'ylab tarnovga oqishi; 4) suvning bug'lanib, havo bilan qopqoqqa ko'tarilishi",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Suv isiydi, bug'lanadi, sovuqroq shishada kondensatlanadi va tomchilar tarnovga oqib tushadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Bilvosita quyosh quritgichida havo harakati ketma-ketligini tartiblang: 1) havoning mahsulot qatlamlari orqali o'tib, namlikni olishi; 2) atrof-muhit havosining kollektorga kirishi; 3) nam havoning mo'ri orqali chiqib ketishi; 4) havoning kollektor absorberida isishi",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Havo kollektorga kiradi, isiydi, mahsulotdan namlikni oladi va mo'ri orqali chiqadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Ikki konturli majburiy aylanishli quyosh issiq suv tizimida issiqlik uzatilishi ketma-ketligini tartiblang: 1) bakdagi issiqlik almashtirgichda issiqlikning suvga o'tishi; 2) absorberda antifrizning qizishi; 3) differensial termostat kollektor bakdan issiqroq bo'lganini aniqlab, nasosni ishga tushirishi; 4) issiq suvning bakning yuqori qismidan iste'molchiga berilishi",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Antifriz qiziydi, termostat nasosni yoqadi, issiqlik almashtirgich orqali suvga uzatiladi va issiq suv iste'molchiga beriladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh elementining to'ldirish koeffitsiyenti (FF) qanday aniqlanadi?",
+   "a": [
+    "Maksimal quvvatning salt ishlash kuchlanishi va qisqa tutashuv toki ko'paytmasiga nisbati",
+    "Qisqa tutashuv tokining maksimal quvvat nuqtasidagi tokka nisbati",
+    "Element yuzasining modul umumiy yuzasiga nisbati",
+    "Maksimal quvvatning elementga tushgan nurlanish quvvatiga nisbati"
+   ],
+   "e": "FF = Pmax/(Uxx·Iqt) volt-amper xarakteristikasining \"to'rtburchakligini\" ko'rsatadi; nurlanishga nisbat esa FIK dir."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh elementida Uxx = 0,6 V, Iqt = 3 A, maksimal quvvat nuqtasida Um = 0,5 V, Im = 2,8 A. To'ldirish koeffitsiyenti qancha?",
+   "a": [
+    "0,78",
+    "0,83",
+    "0,93",
+    "0,70"
+   ],
+   "e": "FF = (0,5·2,8)/(0,6·3) = 1,4/1,8 ≈ 0,78."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yuzasi 100 sm² bo'lgan quyosh elementida Uxx = 0,6 V, Iqt = 3 A, FF = 0,75. STC sharoitida (1000 W/m²) uning FIKi qancha?",
+   "a": [
+    "13,5%",
+    "18,0%",
+    "1,35%",
+    "10,1%"
+   ],
+   "e": "Pmax = 0,6·3·0,75 = 1,35 W, tushgan quvvat 0,01 m²·1000 = 10 W, η = 13,5%; FF unutilsa 18% chiqadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Yuzasi 1,7 m² bo'lgan modulning STC dagi nominal quvvati 340 W. Modulning FIKi qancha?",
+   "a": [
+    "20%",
+    "34%",
+    "17%",
+    "5%"
+   ],
+   "e": "η = 340 / (1,7·1000) = 0,20."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Nominal quvvati 300 W, quvvatning harorat koeffitsiyenti −0,4 %/°C bo'lgan modulning elementlari 55 °C gacha qizigan. Uning quvvati taxminan qancha bo'ladi (nurlanish 1000 W/m²)?",
+   "a": [
+    "264 W",
+    "234 W",
+    "336 W",
+    "288 W"
+   ],
+   "e": "P = 300·(1 − 0,004·(55 − 25)) = 264 W; 25 °C hisobga olinmasa 234 W chiqadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Havo harorati 30 °C, nurlanish 1000 W/m², modulning NOCT qiymati 45 °C. Element harorati Tel = Th + (NOCT − 20)·G/800 formula bo'yicha taxminan qancha?",
+   "a": [
+    "61 °C",
+    "75 °C",
+    "56 °C",
+    "45 °C"
+   ],
+   "e": "Tel = 30 + 25·1000/800 ≈ 61,3 °C; formula havo haroratiga qo'shimcha qizishni beradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh elementi harorati ortganda uning parametrlari qanday o'zgaradi?",
+   "a": [
+    "Salt ishlash kuchlanishi sezilarli kamayadi, qisqa tutashuv toki biroz ortadi, quvvat kamayadi",
+    "Salt ishlash kuchlanishi ortadi, tok kamayadi, quvvat o'zgarmaydi",
+    "Kuchlanish ham, tok ham keskin ortib, quvvat oshadi",
+    "Faqat qisqa tutashuv toki kamayadi, kuchlanish o'zgarmaydi"
+   ],
+   "e": "Harorat ortishi bilan taqiqlangan zona torayib, to'yinish toki ortadi, natijada Uxx va quvvat kamayadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Nurlanish intensivligi ikki marta kamayganda quyosh elementining qisqa tutashuv toki va salt ishlash kuchlanishi qanday o'zgaradi?",
+   "a": [
+    "Tok taxminan ikki marta kamayadi, kuchlanish esa biroz (logarifmik) kamayadi",
+    "Uxx ikki baravar pasayib, Iqt deyarli saqlanadi",
+    "Har ikkala parametr to'rt hissa kamayadi",
+    "Iqt o'zgarmay, Uxx esa ortib ketadi"
+   ],
+   "e": "Fototok nurlanishga proporsional, Uxx esa fototokning logarifmiga bog'liq bo'lgani uchun kam o'zgaradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Tijorat modullarining tipik FIKlari to'g'ri ko'rsatilgan javobni toping (tartib: monokristall / polikristall / amorf kremniy).",
+   "a": [
+    "19–22% / 15–18% / 6–10%",
+    "15–18% / 19–22% / 6–10%",
+    "6–10% / 15–18% / 19–22%",
+    "19–22% / 6–10% / 15–18%"
+   ],
+   "e": "Tijorat modullarida monokristall ~19–22%, polikristall ~15–18%, amorf kremniy ~6–10% FIKga ega."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Modulning bir elementi barg bilan to'liq soyalansa, butun modul quvvati keskin kamayishining sababi nima?",
+   "a": [
+    "Elementlar ketma-ket ulangani uchun eng kam tok beruvchi element butun zanjir tokini cheklaydi",
+    "Soyalangan element boshqa elementlarning kuchlanishini ikki baravar oshiradi",
+    "Soyada qolgan element o'zgaruvchan tok hosil qilib, invertorni o'chiradi",
+    "Barg modul shishasining sindirish ko'rsatkichini o'zgartiradi"
+   ],
+   "e": "Ketma-ket zanjirda tok bir xil, soyalangan element esa teskari kuchlanish ostida qolib, iste'molchiga aylanadi va qizishi mumkin."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik modulda shuntlovchi (bypass) diodlarning vazifasi qaysi?",
+   "a": [
+    "Soyalangan element guruhini chetlab o'tadigan tok yo'li yaratib, quvvat yo'qotilishi va qizib ketishni kamaytirish",
+    "Kechasi akkumulyatordan modulga teskari tok oqishini to'sish",
+    "Modul kuchlanishini invertor uchun ikki baravar oshirish",
+    "Modulni chaqmoq urishidan himoya qilish"
+   ],
+   "e": "Bypass diod soyalangan element guruhiga parallel ulanib, \"qizigan nuqta\" hosil bo'lishining oldini oladi; teskari tokni blokirovka diodi to'sadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Ikki o'qli quyosh kuzatish tizimi (treker) qo'zg'almas modulga nisbatan qanday natija beradi?",
+   "a": [
+    "Nur doim normalga yaqin tushib, yillik ishlab chiqarish taxminan 25–40% ga ortadi",
+    "Modul FIKi Betts chegarasidan oshib, 60% ga yetadi",
+    "Sochilgan nurlanish to'liq to'g'ri nurlanishga aylanadi",
+    "Modul harorati pasayib, quvvat ikki baravar ortadi"
+   ],
+   "e": "Treker kosinus yo'qotishini kamaytiradi, ammo mexanik murakkablik va narx ortadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Termoelektrik quyosh generatorining ishlash prinsipi qaysi effektga asoslanadi?",
+   "a": [
+    "Zeebek effekti — turli o'tkazgichlar kavsharlari orasidagi harorat farqida EYuK hosil bo'lishi",
+    "Pelte effekti — tok o'tganda kavsharlardan birining sovishi",
+    "Fotoeffekt — yorug'lik ta'sirida elektronlar chiqishi",
+    "Xoll effekti — magnit maydonda ko'ndalang kuchlanish hosil bo'lishi"
+   ],
+   "e": "Termoelektrik generatorlar issiq va sovuq kavsharlar orasidagi harorat farqini Zeebek effekti orqali elektrga aylantiradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh havo minorasi (aerodinamik quyosh stansiyasi) qanday ishlaydi?",
+   "a": [
+    "Katta shaffof qoplama ostida qizigan havo baland mo'riga ko'tarilib, uning asosidagi turbinani aylantiradi",
+    "Minora tepasidagi geliostatlar suvni bug'ga aylantiradi",
+    "Minoradagi fotoelektrik modullar havoni sovitib, shamol hosil qiladi",
+    "Minora ichida havo siqilib, gaz turbinasida yondiriladi"
+   ],
+   "e": "Issiqxona effekti va mo'ri tortishi hisobiga hosil bo'lgan havo oqimi shamol turbinasini harakatga keltiradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik modulning I–V xarakteristikasida maksimal quvvat nuqtasi qayerda joylashadi?",
+   "a": [
+    "Xarakteristikaning \"tirsak\" qismida, Uxx dan kichikroq kuchlanishda",
+    "Qisqa tutashuv nuqtasida, kuchlanish nolga teng bo'lganda",
+    "Salt ishlash nuqtasida, tok nolga teng bo'lganda",
+    "Xarakteristikaning tok va kuchlanish son jihatdan teng bo'lgan nuqtasida"
+   ],
+   "e": "Qisqa tutashuv va salt ishlashda quvvat nolga teng, maksimum esa egri chiziqning burilish qismida, odatda Uxx ning 75–85% ida bo'ladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "5 kVt quvvatli fotoelektrik tizimni FIKi 20% bo'lgan modullardan yig'ish uchun taxminan qancha modul yuzasi kerak (STC)?",
+   "a": [
+    "25 m²",
+    "50 m²",
+    "1 m²",
+    "10 m²"
+   ],
+   "e": "A = P/(η·G) = 5000/(0,2·1000) = 25 m²."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh elektrostansiyasining qaysi turlari nurlanishni avval issiqlikka aylantiradi? 1) minorali stansiya; 2) parabolik-silindrik stansiya; 3) monokristall modulli FES; 4) Stirling dvigatelli tarelka; 5) yupqa plyonkali modulli FES; 6) quyosh havo minorasi",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5, 6",
+    "1, 2, 3, 6"
+   ],
+   "e": "Minora, tarnov, tarelka va havo minorasi issiqlik orqali ishlaydi, modulli FESlar esa nurni bevosita elektrga aylantiradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik modul quvvatini kamaytiradigan omillarni tanlang: 1) element haroratining ortishi; 2) qisman soyalanish; 3) sirtning changlanishi; 4) nurning sirtga perpendikulyar tushishi; 5) modullarning parametrlari bo'yicha nomuvofiqligi; 6) yuqori FIKli MPPT invertor",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6"
+   ],
+   "e": "Qizish, soya, chang va nomuvofiqlik yo'qotish beradi; perpendikulyar nur va MPPT esa ishlab chiqarishni oshiradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh elementlari uchun ishlatiladigan yarim o'tkazgich materiallarni tanlang: 1) kremniy; 2) galliy arsenidi; 3) kadmiy telluridi; 4) mis; 5) mis-indiy-galliy selenidi (CIGS); 6) alyuminiy",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6"
+   ],
+   "e": "Si, GaAs, CdTe va CIGS fotoaktiv yarim o'tkazgichlar, mis va alyuminiy esa kontakt va o'tkazgich sifatida ishlatiladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Quyosh modulining konstruktiv qatlamlarini vazifasi bilan moslashtiring: 1) chiniqtirilgan shisha; 2) EVA plyonka; 3) orqa qoplama (backsheet); 4) alyuminiy rama va a) elementlarni germetik yopishtirib, namlikdan himoyalaydi; b) mexanik mustahkamlik va o'rnatish uchun asos beradi; c) nurni o'tkazib, do'l va mexanik ta'sirdan himoyalaydi; d) orqa tomondan elektr izolyatsiya va namlikdan himoya qiladi",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Shisha old himoya, EVA kapsulyatsiya, backsheet orqa izolyatsiya, rama esa mexanik tayanch vazifasini bajaradi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik element parametrlarini ta'rifi bilan moslashtiring: 1) Iqt; 2) Uxx; 3) Pmax; 4) FIK va a) tashqi zanjir uzilganda element qisqichlaridagi kuchlanish; b) maksimal quvvatning elementga tushgan nurlanish quvvatiga nisbati; c) qisqichlar qisqa tutashtirilganda oqadigan tok; d) I–V xarakteristikadagi U·I ko'paytmasining eng katta qiymati",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Iqt va Uxx xarakteristikaning chekka nuqtalari, Pmax uning eng katta quvvat nuqtasi, FIK esa o'zgartirish samaradorligidir."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik modul turlarini tashqi ko'rinish va xususiyati bilan moslashtiring: 1) monokristall; 2) polikristall; 3) amorf kremniy; 4) ikki tomonlama (bifacial) va a) ko'k rangli, \"muz naqshli\" kristallar ko'rinadi; b) bir jinsli to'q rangli, burchaklari kesilgan elementlar; c) orqa tomondan ham qaytgan nurni qabul qiladi; d) bir jinsli plyonka, sochilgan nurda nisbatan yaxshi ishlaydi, FIKi past",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Monokristall bir jinsli, polikristall ko'p donali, amorf kremniy plyonkali, bifacial esa ikki tomondan nur qabul qiluvchi moduldir."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Kremniy quyosh elementini tayyorlash bosqichlarini tartiblang: 1) kontakt to'rlari va aks ettirishga qarshi qoplamani surtish; 2) kvarts qumidan metallurgik va so'ng yuqori tozalikdagi kremniy olish; 3) kristall quymani yupqa plastinalarga kesish; 4) plastinaga fosfor diffuziyasi orqali p-n o'tish hosil qilish",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval toza kremniy va quyma olinadi, kesiladi, p-n o'tish hosil qilinadi va oxirida kontaktlar hamda qoplamalar qo'yiladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik modulda energiya o'zgarishi va yo'qotishlar ketma-ketligini nur yo'li bo'yicha tartiblang: 1) p-n o'tish maydonida elektron va kovaklarning ajralishi; 2) shisha va qoplamadan qisman qaytish; 3) fotonlarning kremniyda yutilib, elektron-kovak juftlari hosil qilishi; 4) tashuvchilarning kontaktlar orqali tashqi zanjirga o'tishi",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Nurning bir qismi qaytadi, qolgani yutilib juftlar hosil qiladi, ular p-n o'tishda ajralib, kontaktlar orqali zanjirga o'tadi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Fotoelektrik stansiyaning ishga tushirish oldidan tekshirish bosqichlarini tartiblang: 1) har bir qatorning Uxx va Iqt qiymatlarini o'lchab, loyiha bilan solishtirish; 2) mexanik mahkamlanish va kabellar ulanishini ko'zdan kechirish; 3) izolyatsiya qarshiligini megaommetr bilan tekshirish; 4) invertorni yoqib, tarmoqqa ulanish va ishlab chiqarishni nazorat qilish",
+   "a": [
+    "2, 3, 1, 4",
+    "1, 2, 3, 4",
+    "2, 1, 4, 3",
+    "3, 2, 1, 4"
+   ],
+   "e": "Avval vizual tekshiruv, so'ng izolyatsiya, keyin qatorlar parametrlari o'lchanadi va oxirida invertor ishga tushiriladi."
+  },
+  {
+   "b": "Quyosh energiyasi",
+   "q": "Ikki o'qli kuzatish tizimiga ega parabolik tarelka konsentratori va Stirling dvigatelidan iborat qurilmada energiya o'zgarishi ketma-ketligini tartiblang: 1) Stirling dvigateli ish jismining qizib kengayishi; 2) tarelkaning nurni fokusdagi qabul qilgichga yig'ishi; 3) generatorda elektr energiyasi hosil bo'lishi; 4) porshenlarning val aylanishini hosil qilishi",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Nur yig'iladi, ish jismi qiziydi, porshenlar valni aylantiradi va generator elektr hosil qiladi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Chiqish ishi 2,0 eV bo'lgan metall sirtiga energiyasi 3,1 eV bo'lgan fotonlar tushmoqda. Fotoelektronlarni to'liq to'xtatuvchi (tormozlovchi) kuchlanish qancha?",
+   "a": [
+    "1,1 V",
+    "5,1 V",
+    "2,0 V",
+    "3,1 V"
+   ],
+   "e": "Eynshteyn tenglamasiga ko'ra Ek max = hν − A = 1,1 eV, demak eUt = 1,1 eV va Ut = 1,1 V."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Chiqish ishi 2,0 eV bo'lgan metall uchun fotoeffektning qizil chegarasi (hc ≈ 1240 eV·nm) qancha?",
+   "a": [
+    "620 nm",
+    "2480 nm",
+    "310 nm",
+    "1240 nm"
+   ],
+   "e": "λ0 = hc/A = 1240/2,0 = 620 nm; bundan uzun to'lqinli nur fotoeffekt hosil qilmaydi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Metall sirtiga tushayotgan monoxromatik nur intensivligi oshirilganda (chastota o'zgarmasa) tashqi fotoeffektda nima o'zgaradi?",
+   "a": [
+    "Vaqt birligida chiqadigan fotoelektronlar soni va to'yinish toki ortadi",
+    "Fotoelektronlarning maksimal kinetik energiyasi ortadi",
+    "Fotoeffektning qizil chegarasi qisqa to'lqinlar tomon sezilarli darajada siljiydi",
+    "Metallning chiqish ishi kamayadi"
+   ],
+   "e": "Stoletov qonuniga ko'ra to'yinish toki nur intensivligiga proporsional, fotoelektronlar energiyasi esa faqat chastotaga bog'liq."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Taqiqlangan zona kengligi 1,12 eV bo'lgan kremniy uchun ichki fotoeffekt yuzaga keladigan eng katta to'lqin uzunligi taxminan qancha?",
+   "a": [
+    "1,1 mkm",
+    "0,55 mkm",
+    "2,2 mkm",
+    "0,11 mkm"
+   ],
+   "e": "λmax = 1240/1,12 ≈ 1107 nm; bundan uzun to'lqinli fotonlar elektron-kovak jufti hosil qila olmaydi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Yoritilgan p-n o'tishli quyosh elementida tashqi zanjir uzilgan holatda qaysi soha musbat qutbga ega bo'ladi va nima uchun?",
+   "a": [
+    "p-soha, chunki o'tishning ichki maydoni kovaklarni p-sohaga, elektronlarni n-sohaga haydaydi",
+    "n-soha, chunki elektronlar n-sohadan p-sohaga o'tib to'planadi",
+    "Ikkala soha ham neytral qoladi, chunki fotoeffekt faqat metallarda bo'ladi",
+    "p-soha, chunki yorug'lik ta'sirida undan elektronlar tashqi muhitga uchib chiqadi"
+   ],
+   "e": "Ichki maydon asosiy bo'lmagan tashuvchilarni o'tish orqali o'tkazadi: kovaklar p-sohada, elektronlar n-sohada to'planib, fotoEYuK hosil qiladi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Avtonom tizimning kunlik iste'moli 2,4 kVt·soat, avtonomlik 2 kun, akkumulyator batareyasi kuchlanishi 24 V, ruxsat etilgan razryad chuqurligi 50%. Batareyaning kerakli sig'imi qancha?",
+   "a": [
+    "400 A·soat",
+    "200 A·soat",
+    "100 A·soat",
+    "800 A·soat"
+   ],
+   "e": "C = 2400·2/(24·0,5) = 400 A·soat; razryad chuqurligi yoki avtonomlik hisobga olinmasa 200 A·soat chiqadi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Kunlik ehtiyoj 6 kVt·soat, pik quyosh soatlari 5, tizimning umumiy FIKi 0,8. Quvvati 300 W bo'lgan modullardan nechta kerak?",
+   "a": [
+    "5 ta",
+    "4 ta",
+    "20 ta",
+    "7 ta"
+   ],
+   "e": "Kerakli quvvat 6/(5·0,8) = 1,5 kVt, 1500/300 = 5 ta; FIK hisobga olinmasa 4 ta chiqadi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Invertorning ruxsat etilgan maksimal kirish kuchlanishi 500 V, modulning STC dagi Uxx = 45 V. Qishki sovuqda Uxx 10% ga ortishini hisobga olsak, bitta ketma-ket qatorga ko'pi bilan nechta modul ulash mumkin?",
+   "a": [
+    "10 ta",
+    "11 ta",
+    "12 ta",
+    "9 ta"
+   ],
+   "e": "Sovuqdagi Uxx = 49,5 V, 500/49,5 ≈ 10,1, ya'ni 10 ta; sovuq hisobga olinmasa 11 ta deb xato qilinadi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Yarim o'tkazgichda ichki fotoeffekt yuzaga kelib, quyosh elementida foydali tok hosil bo'lishi uchun zarur shartlarni tanlang: 1) foton energiyasi taqiqlangan zona kengligidan katta yoki teng bo'lishi; 2) element ichida p-n o'tish (ichki elektr maydon) mavjudligi; 3) element harorati 100 °C dan yuqori bo'lishi; 4) hosil bo'lgan tashuvchilar rekombinatsiyalanmasdan o'tishgacha yetib borishi; 5) elementga tashqi o'zgaruvchan kuchlanish berilishi",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Fotonning yetarli energiyasi, ajratuvchi maydon va tashuvchilarning yashash vaqti yetarli bo'lishi fotoEYuK hosil bo'lishining shartlaridir."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Tunda o'zgaruvchan tokli maishiy iste'molchilarni quyosh energiyasi bilan ta'minlaydigan avtonom tizimda albatta bo'lishi kerak bo'lgan qismlarni tanlang: 1) fotoelektrik modullar; 2) akkumulyator batareyasi; 3) zaryad kontrolleri; 4) invertor; 5) tarmoq hisoblagichi (ikki tomonlama); 6) yuqori kuchlanishli transformator",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 5, 6",
+    "1, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Avtonom tizimda energiya modullarda hosil bo'lib, kontroller orqali akkumulyatorga to'planadi va invertor orqali iste'molchiga beriladi; tarmoq jihozlari kerak emas."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Fotoeffektga oid tushunchalarni ta'rifi bilan moslashtiring: 1) chiqish ishi; 2) qizil chegara; 3) to'yinish toki; 4) tormozlovchi kuchlanish va a) barcha fotoelektronlar anodga yetib borganda o'rnatiladigan maksimal tok; b) elektronni metalldan chiqarish uchun zarur minimal energiya; c) eng tez fotoelektronlarni ham to'xtatadigan teskari kuchlanish; d) fotoeffekt hali kuzatiladigan maksimal to'lqin uzunligi",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Chiqish ishi va qizil chegara materialga, to'yinish toki intensivlikka, tormozlovchi kuchlanish esa nur chastotasiga bog'liq."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Kremniyga kiritiladigan aralashmalarni hosil bo'ladigan o'tkazuvchanlik turi bilan moslashtiring: 1) fosfor (V guruh); 2) bor (III guruh); 3) margimush (V guruh); 4) aralashmasiz toza kremniy va a) xususiy o'tkazuvchanlik; b) n-tip (donor aralashma); c) p-tip (akseptor aralashma); d) n-tip (donor aralashma, fosfordan boshqa element)",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "V guruh elementlari ortiqcha elektron berib n-tip, III guruh elementlari kovak hosil qilib p-tip o'tkazuvchanlik beradi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Avtonom fotoelektrik tizimni hisoblashdagi kattaliklarni formula bilan moslashtiring: 1) modullar quvvati; 2) akkumulyator sig'imi; 3) invertor quvvati; 4) ketma-ket modullar soni va a) bir vaqtda ishlaydigan yuklamalar quvvati yig'indisi zaxira bilan; b) kunlik energiya / (pik quyosh soatlari · tizim FIKi); c) tizim kuchlanishi / bitta modul kuchlanishi; d) kunlik energiya · avtonomlik kunlari / (batareya kuchlanishi · razryad chuqurligi)",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir komponent o'z mezoni bo'yicha tanlanadi: modullar energiya bo'yicha, batareya avtonomlik bo'yicha, invertor esa cho'qqi quvvat bo'yicha."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "Avtonom fotoelektrik tizimni loyihalash bosqichlarini tartiblang: 1) akkumulyator sig'imi va zaryad kontrollerini tanlash; 2) iste'molchilar ro'yxati asosida kunlik energiya ehtiyojini hisoblash; 3) hududning pik quyosh soatlari bo'yicha modullar quvvati va sonini aniqlash; 4) cho'qqi yuklama bo'yicha invertor quvvatini tanlash",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval ehtiyoj aniqlanadi, so'ng uni qoplaydigan modullar, keyin to'plovchi batareya va oxirida invertor tanlanadi."
+  },
+  {
+   "b": "Quyosh elektr stansiyalari va avtonom elektr ta'minoti",
+   "q": "p-n o'tishli quyosh elementida fotoEYuK hosil bo'lish ketma-ketligini tartiblang: 1) o'tishning ichki elektr maydoni elektron va kovaklarni qarama-qarshi sohalarga ajratadi; 2) foton yarim o'tkazgichda yutiladi; 3) p va n sohalarda zaryadlar to'planib, potensiallar farqi hosil bo'ladi; 4) elektron-kovak jufti hosil bo'ladi",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Foton yutiladi, juft hosil bo'ladi, maydon ularni ajratadi va natijada sohalar zaryadlanib fotoEYuK paydo bo'ladi."
+  }
+ ]
+}
