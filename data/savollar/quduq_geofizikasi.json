@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Burg'ilash quduqlarida geofizik tadqiqot usullari",
+ "turi": "maxsus",
+ "manba": "Burg'ilash quduqlarida geofizik tadqiqot usullari fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: asosiy tushunchalar (12,5%), Yer qobig'ining geologik tuzilishi — neftning kimyoviy tarkibi va fizik xossalari (25%), cho'kindi jinslar — neft hosil bo'lish nazariyalari (7,5%), neft va gaz konlarining shakllanishi — ona jinslar (10%), kollektor va qoplovchi jinslar (15%), neft va gaz uyumlari — migratsiya va qidirish usullari (12,5%), neft va gaz qidiruvi — uyumlar (7,5%), geofizik qidiruv usullari — tuzoqlar va zahiralar (10%); test turlari: Y1 (yagona javob), Y2 (bir nechta to'g'ri javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: Y.Ergashev va boshq. \"Neft va gaz konlari geologiyasi\" (2009); L.X.Sattorov va boshq. \"Neft va gaz geologiyasi\" (2023); Sh.S.Radjiboyev, A.B.Goipov \"Burg'u quduqlarida amaliy geofizika\" (2022); B.Sh.Akramov, R.K.Siddiqxo'jayev \"Neft va gaz ishi asoslari\" (2007); A.A.Zakirov \"Neft va gazni qayta ishlash texnologiyasi\" (2020)",
+ "kalit": "quduq geofizikasi karotaj GIS neft gaz geologiyasi kollektor uyum tuzoq ona jins zahira seysmik migratsiya",
+ "savollar": [
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Neft va gaz geologiyasining fan sifatidagi asosiy o'rganish predmeti nima?",
+   "a": [
+    "Uglevodorodlarning hosil bo'lishi, migratsiyasi, to'planishi va uyumlarining joylashish qonuniyatlari",
+    "Neftni qayta ishlash jarayonlari hamda olinadigan mahsulotlarning sifat ko'rsatkichlarini baholash",
+    "Quduqlarni burg'ilash texnologiyasi va burg'ilash rejimi parametrlarini tanlashning ilmiy asoslari",
+    "Konni ishlatish davrida qatlam bosimini saqlash usullari va ularning texnologik samaradorligi"
+   ],
+   "e": "Neft va gaz geologiyasi uglevodorodlarning tabiatda hosil bo'lishi, harakati, to'planishi va konlarning joylashish qonuniyatlarini o'rganadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Qaysi ta'rif \"uyum\" tushunchasiga to'liq mos keladi?",
+   "a": [
+    "Tuzoqda to'plangan va yagona gidrodinamik tizimni tashkil etuvchi uglevodorodlarning tabiiy to'plami",
+    "Bitta lokal struktura bilan bog'liq bo'lgan, turli qatlamlardagi uglevodorod to'plamlarining majmuasi",
+    "Umumiy geologik tuzilishga ega bo'lgan va bir-biriga yaqin joylashgan konlarning hududiy guruhi",
+    "Kollektor qatlamining o'tkazmas jinslar bilan chegaralangan va flyuidlar aylanib yuradigan qismi"
+   ],
+   "e": "Uyum — tuzoqda joylashgan, yagona bosim tizimiga ega uglevodorodlarning elementar tabiiy to'plamidir."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Bitta antiklinal burmada uchta qumtosh qatlami neftga to'yingan bo'lib, ularning har biri o'z suv-neft kontakti va qatlam bosimiga ega. Bu obyektni qanday tasniflash to'g'ri?",
+   "a": [
+    "Uchta uyumdan tashkil topgan bitta neft koni",
+    "Uch qavatli tuzilishga ega yagona neft uyumi",
+    "Bitta strukturadagi uchta mustaqil neft koni",
+    "Uch qatlamli mahalliy neft to'planish zonasi"
+   ],
+   "e": "Har qatlamning alohida SNK va bosim tizimi alohida uyumni bildiradi, bitta lokal strukturadagi uyumlar majmuasi esa bitta konni tashkil etadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Neftgazli hududiy birliklarni kichigidan kattasiga qarab tartiblang: 1) neftgazli viloyat; 2) neftgazli provinsiya; 3) neft-gaz to'planish zonasi; 4) kon; 5) uyum",
+   "a": [
+    "5, 4, 3, 1, 2",
+    "5, 4, 1, 3, 2",
+    "4, 5, 3, 1, 2",
+    "5, 3, 4, 1, 2"
+   ],
+   "e": "Uyumlar konni, konlar to'planish zonasini, zonalar viloyatni, viloyatlar esa neftgazli provinsiyani tashkil etadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Neft, yonuvchi gazlar, toshko'mir va yonuvchi slanetslar umumiy kelib chiqishi bo'yicha qaysi guruhga birlashtiriladi?",
+   "a": [
+    "Kaustobiolitlar — organik kelib chiqishli yonuvchi qazilmalar",
+    "Evaporitlar — suv havzalarida bug'lanish natijasida cho'kkan jinslar",
+    "Metasomatitlar — issiq eritmalar ta'sirida o'zgargan yonuvchi jinslar",
+    "Gidrotermalitlar — chuqur eritmalardan ajralgan uglerodli birikmalar"
+   ],
+   "e": "Kaustobiolitlar organik moddadan hosil bo'lgan yonuvchi foydali qazilmalar bo'lib, neft ham shu guruhga kiradi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Quduq kesimida 2140–2160 m oralig'i gazga, 2160–2195 m oralig'i neftga, undan pastki qism suvga to'yingan. 2160 m sathi uyumning qaysi elementi hisoblanadi?",
+   "a": [
+    "Gaz-neft kontakti (GNK)",
+    "Suv-neft kontakti (SNK)",
+    "Tuzoqning to'kilish nuqtasi",
+    "Uyumning ichki neftlilik konturi"
+   ],
+   "e": "Gazga to'yingan va neftga to'yingan qismlarni ajratuvchi sath gaz-neft kontakti deyiladi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Kon razvedkasi natijasida gaz qismidagi zahira (neft ekvivalentida) neft qismidagidan olti marta ko'p ekani, neft esa gaz uyumining tagida yupqa halqa shaklida joylashgani aniqlandi. Bu uyumni qanday atash to'g'ri?",
+   "a": [
+    "Neft hoshiyali gaz uyumi",
+    "Gaz qalpoqli neft uyumi",
+    "Erigan gazli neft uyumi",
+    "Quruq gazning massiv uyumi"
+   ],
+   "e": "Zahiraning asosiy qismi gazda bo'lib, neft uning ostida yupqa hoshiya hosil qilsa, uyum neft hoshiyali gaz uyumi deb ataladi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Struktura gumbazidagi vertikal quduqda kollektor tomi 1850 m da, GNK 1870 m da, SNK 1932 m da aniqlangan. Uyumning neftli qismi balandligi qancha?",
+   "a": [
+    "62 m",
+    "82 m",
+    "20 m",
+    "31 m"
+   ],
+   "e": "Neftli qism GNK va SNK oralig'ida joylashgan: 1932 − 1870 = 62 m."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Konlarni ular joylashgan neftgazli regionlarga moslang: 1) Gazli; 2) Mingbuloq; 3) Surg'il; 4) Xovdag' va a) Farg'ona; b) Buxoro-Xiva; c) Surxondaryo; d) Ustyurt",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Gazli — Buxoro-Xiva, Mingbuloq — Farg'ona, Surg'il — Ustyurt, Xovdag' — Surxondaryo neftgazli regionida joylashgan."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Uglevodorod uyumi shakllanishi uchun zarur bo'lgan shartlarni tanlang: 1) tuzoqning migratsiyadan oldin yoki u bilan bir vaqtda shakllanishi; 2) qoplovchi jins; 3) qatlamga yorib kirgan magmatik intruziya; 4) tuzoq; 5) yetilgan ona jins; 6) kollektor jins",
+   "a": [
+    "1, 2, 4, 5, 6",
+    "2, 3, 4, 5, 6",
+    "1, 3, 4, 5, 6",
+    "1, 2, 3, 4, 5"
+   ],
+   "e": "Uyum hosil bo'lishi uchun ona jins, kollektor, qoplovchi, tuzoq va ularning vaqt bo'yicha mosligi zarur, magmatik intruziya esa majburiy shart emas."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Struktura burg'ilanganda kollektor va qoplovchi jinslar mavjudligi tasdiqlandi, hududdagi ona jinslar yetilgan, biroq quduq faqat qatlam suvi berdi. Eng ehtimolli geologik sabab qaysi?",
+   "a": [
+    "Tuzoq uglevodorodlar migratsiyasi tugagandan keyin shakllangan",
+    "Kollektorning g'ovakligi va o'tkazuvchanligi juda yuqori bo'lgan",
+    "Qoplovchi jinsning qalinligi kollektor qalinligidan ancha katta",
+    "Ona jinslar organik moddaga boy dengiz sharoitida to'plangan"
+   ],
+   "e": "Agar tuzoq migratsiyadan kech hosil bo'lsa, uglevodorodlar undan o'tib ketadi va struktura bo'sh (suvli) qoladi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Quduqlarda geofizik tadqiqotlarning (GIS) asosiy geologik vazifasi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Kesimni litologik ajratish, kollektorlarni aniqlash va ularning to'yinish xarakterini baholash",
+    "Burg'ilash eritmasining reologik parametrlarini uzluksiz nazorat qilish va boshqarish",
+    "Quduqqa tushirilgan mustahkamlovchi quvurlarning mustahkamlik zaxirasini hisoblash",
+    "Neftning fraksion va guruhiy tarkibini quduq tubida bevosita aniqlab berish"
+   ],
+   "e": "GIS ma'lumotlari bo'yicha kesim litologiyasi, kollektorlar va ularning neft, gaz yoki suvga to'yinganligi aniqlanadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Zichligi 0,85 t/m³ bo'lgan 1 tonna neft taxminan necha barrelga teng (1 barrel ≈ 0,159 m³)?",
+   "a": [
+    "7,4",
+    "6,3",
+    "5,3",
+    "1,2"
+   ],
+   "e": "1 t neft hajmi 1/0,85 ≈ 1,18 m³, bu esa 1,18/0,159 ≈ 7,4 barrelni tashkil etadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Geologik-qidiruv ishlari bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) konni ishlatish; 2) konni razvedka qilish va zahiralarni hisoblash; 3) regional geologik-geofizik o'rganish; 4) izlov quduqlarini burg'ilash; 5) seysmik razvedka bilan strukturani burg'ilashga tayyorlash",
+   "a": [
+    "3, 5, 4, 2, 1",
+    "3, 4, 5, 2, 1",
+    "5, 3, 4, 2, 1",
+    "3, 5, 2, 4, 1"
+   ],
+   "e": "Avval hudud regional o'rganiladi, so'ng struktura tayyorlanadi, izlov qudug'i bilan kon ochiladi, razvedka qilinadi va keyin ishlatiladi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Quduq toifalarini ularning asosiy vazifasiga moslang: 1) tayanch quduq; 2) parametrik quduq; 3) izlov qudug'i; 4) razvedka qudug'i va a) istiqbolli hudud kesimi parametrlarini aniqlash va geofizik ma'lumotlarni bog'lash; b) yangi maydonda uyum mavjudligini aniqlash; c) ochilgan konning chegaralari va zahiralarini aniqlash; d) kam o'rganilgan yirik hududning umumiy geologik kesimini o'rganish",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Tayanch quduqlar regional kesimni, parametrik quduqlar istiqbolli hudud parametrlarini, izlov quduqlari uyumni, razvedka quduqlari esa kon chegaralarini o'rganadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Kollektor qatlamining uglevodorodlar migratsiyasi to'xtab, ular to'planishi mumkin bo'lgan va o'tkazmas jinslar yoki suv bilan chegaralangan qismi qanday ataladi?",
+   "a": [
+    "Tuzoq",
+    "Tabiiy rezervuar",
+    "Uyum",
+    "Neftgazli kompleks"
+   ],
+   "e": "Tuzoq — tabiiy rezervuarning uglevodorodlar to'planishi uchun qulay, harakati to'xtaydigan qismidir."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Har tomondan o'tkazmas gilli jinslar bilan o'ralgan linza shaklidagi qumtosh tanasi I.O.Brod tasnifi bo'yicha qaysi tabiiy rezervuar turiga kiradi?",
+   "a": [
+    "Litologik cheklangan rezervuar",
+    "Plastli (qatlamli) rezervuar",
+    "Massiv rezervuar",
+    "Tektonik ekranlangan rezervuar"
+   ],
+   "e": "Har tomondan o'tkazmas jinslar bilan chegaralangan kollektor tanasi litologik cheklangan tabiiy rezervuarni tashkil qiladi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Bir maydondagi ikki quduq kesimini o'zaro korrelyatsiya qilishda asosan nimaga tayaniladi?",
+   "a": [
+    "Keng tarqalgan va karotaj diagrammalarida aniq ajraladigan reper qatlamlarga",
+    "Har ikki quduqda bir xil chuqurlikda yotgan qatlamlarning tengligiga",
+    "Burg'ilash davomida qayd etilgan mexanik tezlikning mutlaq qiymatiga",
+    "Quduq og'zi altitudasi va quduq tubining chuqurligi orasidagi farqqa"
+   ],
+   "e": "Korrelyatsiya litologik va geofizik jihatdan barqaror, keng tarqalgan reper (marker) qatlamlar bo'yicha bajariladi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Quduq og'zining altitudasi +245 m. Vertikal quduqda qatlam tomi 2180 m chuqurlikda ochildi. Qatlam tomining absolyut otmetkasi qancha?",
+   "a": [
+    "−1935 m",
+    "−2425 m",
+    "+1935 m",
+    "−2180 m"
+   ],
+   "e": "Absolyut otmetka altituda bilan chuqurlik farqiga teng: 245 − 2180 = −1935 m."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Geologik xarita turlarini ular tasvirlaydigan ma'lumotga moslang: 1) struktura xaritasi; 2) izopaxit xaritasi; 3) izobar xaritasi; 4) litofatsial xarita va a) qatlamning bir xil qalinlikdagi nuqtalarini tutashtiruvchi chiziqlar; b) qatlam tomining bir xil absolyut otmetkalarini tutashtiruvchi izogipslar; c) bir xil qatlam bosimidagi nuqtalarni tutashtiruvchi chiziqlar; d) jinslar tarkibi va cho'kish sharoitlarining maydon bo'yicha o'zgarishi",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Struktura xaritasi izogipslar, izopaxit — qalinliklar, izobar — bosimlar, litofatsial xarita esa jins va fatsiyalar tarqalishini ko'rsatadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Zahiralarni hisoblashda gaz hajmlari qanday sharoitga keltiriladi?",
+   "a": [
+    "Standart sharoitga: 0,1013 MPa bosim va 20 °C harorat",
+    "Qatlam sharoitiga: dastlabki bosim va haroratga",
+    "Normal sharoitga: 1,0 MPa bosim va 0 °C harorat",
+    "Quduq og'zi sharoitiga: bufer bosimi va havo harorati"
+   ],
+   "e": "Gaz zahiralari va qazib olinadigan gaz hajmlari standart sharoitga (0,1013 MPa, 20 °C) keltirib ifodalanadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Talabalarga \"tuzoq\" tushunchasini oddiy model orqali ko'rsatish uchun qaysi tajriba eng mos keladi?",
+   "a": [
+    "Suvli idishga to'nkarib botirilgan stakan ostida havo pufakchalarining yig'ilishini kuzatish",
+    "Qum to'ldirilgan quvurdan suvni bosim ostida o'tkazib, uning sarfini vaqt bo'yicha o'lchash",
+    "Probirkada neft va suvni chayqatib, hosil bo'lgan emulsiyaning qatlamlanishini kuzatish",
+    "Qumtosh namunasini kerosinga botirib, uning og'irligi qanchalik ortishini aniqlash"
+   ],
+   "e": "To'nkarilgan stakan o'tkazmas qopqoq vazifasini o'tab, suvdan yengil flyuid uning ostida to'planadi — bu tuzoq mohiyatini ko'rsatadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "\"Neftgazli provinsiya\" deganda nima tushuniladi?",
+   "a": [
+    "Yirik geostrukturaviy element bilan bog'liq, umumiy rivojlanish tarixiga ega neftgazli viloyatlar majmuasi",
+    "Bitta lokal struktura doirasida joylashgan, umumiy SNK ga ega bo'lgan uyumlar majmuasi",
+    "Bir xil litologik tarkibdagi kollektorlarda joylashgan, bir-biriga yaqin konlar guruhi",
+    "Bitta qoplovchi qatlam ostida joylashgan va yagona bosim tizimiga ega uyumlar to'plami"
+   ],
+   "e": "Neftgazli provinsiya platforma yoki burmali o'lka kabi yirik geostruktura bilan bog'liq neftgazli viloyatlarni birlashtiradi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Qaysi holatda yangi kon ochilgan deb hisoblanadi?",
+   "a": [
+    "Izlov qudug'ida sanoat ahamiyatiga ega uglevodorod oqimi olinganda",
+    "Seysmik razvedka natijasida yopiq antiklinal struktura aniqlanganda",
+    "Quduq kesimida GIS bo'yicha qalin kollektor qatlamlar ajratilganda",
+    "Burg'ilash eritmasida uglevodorod gazlari miqdori ortishi qayd etilganda"
+   ],
+   "e": "Kon ochilishi quduqdan sanoat ahamiyatiga ega uglevodorod oqimi olinishi bilan tasdiqlanadi, boshqa belgilar faqat istiqbolni ko'rsatadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Qatlam sharoitida bir fazali gaz holatida bo'lib, bosim pasayganda undan suyuq uglevodorodlar ajralib chiqadigan uyum qanday ataladi?",
+   "a": [
+    "Gaz-kondensat uyumi",
+    "Gaz qalpoqli neft uyumi",
+    "Neft hoshiyali gaz uyumi",
+    "Erigan gazli neft uyumi"
+   ],
+   "e": "Gaz-kondensat uyumida suyuq uglevodorodlar qatlamda gazda erigan bo'lib, bosim tushganda retrograd kondensatsiya tufayli ajraladi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "\"Neftgazli kompleks\" tushunchasining to'g'ri ta'rifini ko'rsating.",
+   "a": [
+    "Regional flyuidotirg'ich bilan qoplangan, kollektor qatlamlar ustunlik qiladigan litologik-stratigrafik majmua",
+    "Bitta tuzoqda joylashgan, umumiy SNK va GNK ga ega bo'lgan neft va gaz uyumlarining to'plami",
+    "Neft hosil qiluvchi ona jinslar, ularni qoplovchi gillar va tagidagi fundament jinslari majmuasi",
+    "Bitta tektonik buzilish bo'ylab joylashgan, turli yoshdagi tuzoqlarning hududiy guruhi"
+   ],
+   "e": "Neftgazli kompleks — regional qoplovchi ostida joylashgan, flyuidlar uchun umumiy tizimni tashkil etuvchi kollektor qatlamlar majmuasi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Kon ishlatish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) yakuniy (kech) bosqich; 2) qazib olishning keskin pasayishi; 3) qazib olishning maksimal barqaror darajasi; 4) qazib olishning o'sishi va quduqlar fondini burg'ilash",
+   "a": [
+    "4, 3, 2, 1",
+    "4, 2, 3, 1",
+    "3, 4, 2, 1",
+    "4, 3, 1, 2"
+   ],
+   "e": "Konni ishlatish qazib olishning o'sishi, maksimal barqaror daraja, keskin pasayish va yakuniy bosqichdan iborat."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Uglevodorod tizimidagi jarayonlarni vaqt bo'yicha ketma-ketlikda joylashtiring: 1) uyumning shakllanishi va saqlanishi; 2) cho'kindida organik moddaning to'planishi; 3) ikkilamchi migratsiya; 4) kerogenning termal yetilib uglevodorod hosil qilishi; 5) birlamchi migratsiya",
+   "a": [
+    "2, 4, 5, 3, 1",
+    "2, 5, 4, 3, 1",
+    "4, 2, 5, 3, 1",
+    "2, 4, 3, 5, 1"
+   ],
+   "e": "Organik modda to'planadi, yetilib uglevodorod hosil qiladi, ona jinsdan chiqadi, kollektor bo'ylab harakatlanadi va tuzoqda to'planadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Uyum elementlarini ularning mazmuniga moslang: 1) to'kilish nuqtasi; 2) tuzoq amplitudasi; 3) tashqi neftlilik konturi; 4) uyum balandligi va a) gumbazdan SNK gacha bo'lgan vertikal masofa; b) SNK ning qatlam tomi bilan kesishish chizig'i; c) gumbaz va eng pastki yopiq izogipsa orasidagi vertikal masofa; d) eng pastki yopiq izogipsa sathidagi nuqta, undan uglevodorodlar tuzoqdan chiqib ketadi",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "To'kilish nuqtasi tuzoqning to'lish chegarasini, amplituda — tuzoq balandligini, tashqi kontur — SNK ning tom bilan kesishishini, uyum balandligi esa gumbazdan SNK gacha masofani bildiradi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Uyumlarni fazaviy tarkibi bo'yicha ularning belgisiga moslang: 1) neft uyumi; 2) gaz qalpoqli neft uyumi; 3) gaz-kondensat uyumi; 4) neft hoshiyali gaz uyumi va a) barcha gaz neftda erigan, erkin gaz yo'q; b) qatlamda bir fazali gaz, bosim tushganda suyuq fraksiya ajraladi; c) gaz zahirasi asosiy, ostida yupqa neft zonasi bor; d) asosiy zahira neftda, gumbazda erkin gaz to'plangan",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Uyumlar zahiraning qaysi fazada ustunligi va erkin gaz mavjudligiga ko'ra tasniflanadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Tuzoqni tavsiflovchi geometrik tushunchalarni tanlang: 1) tuzoq amplitudasi; 2) eng pastki yopiq izogipsa; 3) neftning qovushqoqligi; 4) gaz omili; 5) to'kilish nuqtasi",
+   "a": [
+    "1, 2, 5",
+    "1, 4, 5",
+    "1, 2, 3",
+    "2, 4, 5"
+   ],
+   "e": "Qovushqoqlik va gaz omili flyuid xossalari bo'lib, tuzoq geometriyasini emas, uglevodorodlarni tavsiflaydi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Quyidagilardan qaysilari quduq kesimida GIS ma'lumotlari bo'yicha aniqlanadi: 1) quduq diametrining o'zgarishi; 2) neftning fraksion tarkibi; 3) jinslar litologiyasi; 4) qatlamning to'yinish xarakteri; 5) kollektorlarning g'ovakligi; 6) neftning guruhiy kimyoviy tarkibi",
+   "a": [
+    "1, 3, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6",
+    "1, 2, 4, 5"
+   ],
+   "e": "Fraksion va guruhiy tarkib laboratoriyada aniqlanadi, litologiya, g'ovaklik, to'yinish va quduq diametri esa GIS bilan baholanadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Gaz-kondensat uyumiga xos belgilarni tanlang: 1) asfalten va smolalar miqdorining yuqoriligi; 2) qatlam sharoitida bir fazali gaz holati; 3) qatlamda yuqori qovushqoq og'ir neft mavjudligi; 4) bosim kamayganda retrograd kondensatsiya; 5) separatorda och rangli yengil suyuqlik ajralishi",
+   "a": [
+    "2, 4, 5",
+    "2, 3, 4",
+    "1, 4, 5",
+    "2, 3, 5"
+   ],
+   "e": "Gaz-kondensat qatlamda gaz holida bo'lib, bosim tushganda yengil, kam smolali suyuqlik ajratadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Nima sababdan neft qidiruvida uzoq vaqt asosiy e'tibor antiklinal strukturalarga qaratilgan?",
+   "a": [
+    "Uglevodorodlar suvdan yengil bo'lgani uchun qatlam bo'ylab ko'tarilib, burmaning gumbaz qismida to'planadi",
+    "Antiklinallarda jinslar kuchli siqilib, kollektorlarning g'ovakligi boshqa joylarga nisbatan keskin ortadi",
+    "Antiklinal yadrosidagi qadimgi jinslar organik moddaga eng boy va eng yetilgan ona jinslar hisoblanadi",
+    "Antiklinal qanotlarida yer osti suvlari harakati to'xtagani sababli neft u yerda cho'kib to'planadi"
+   ],
+   "e": "Antiklinal nazariyasiga ko'ra suzish kuchi uglevodorodlarni qatlam bo'ylab yuqoriga ko'taradi va ular gumbazda to'planadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Burg'ilash jarayonida mexanik tezlik keskin oshdi va burg'ilash eritmasida uglevodorod gazlari miqdori ortdi. Bu holat ko'proq nimadan dalolat beradi?",
+   "a": [
+    "G'ovak, uglevodorodga to'yingan kollektor qatlam ochilganidan",
+    "Zich, o'tkazuvchanligi past gilli qatlam ochilganidan",
+    "Burg'ilash eritmasining zichligi ortiqcha tanlanganidan",
+    "Quduq stvolining og'ish burchagi oshib ketganidan"
+   ],
+   "e": "G'ovak jinslar oson burg'ilanadi, eritmadagi gaz ortishi esa ochilgan qatlamda uglevodorodlar borligini ko'rsatadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "\"Olinadigan zahira\" tushunchasining to'g'ri ta'rifini ko'rsating.",
+   "a": [
+    "Geologik zahiraning mavjud texnika va texnologiya bilan iqtisodiy samarali qazib olinishi mumkin bo'lgan qismi",
+    "Uyumdagi barcha uglevodorodlarning standart sharoitga keltirilgan umumiy miqdori",
+    "Razvedka quduqlari bilan o'rganilmagan, taxminiy baholangan uyum qismlaridagi uglevodorodlar",
+    "Kon ishlatish boshlanganidan beri qazib olingan uglevodorodlarning jamlangan miqdori"
+   ],
+   "e": "Olinadigan zahira geologik zahiraning neft beraolish koeffitsientiga ko'paytmasi sifatida aniqlanadi."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Konda GNK −1612 m, SNK −1655 m absolyut otmetkada aniqlangan. Altitudasi +188 m bo'lgan yangi vertikal quduqda SNK qaysi chuqurlikda ochiladi?",
+   "a": [
+    "1843 m",
+    "1467 m",
+    "1655 m",
+    "1800 m"
+   ],
+   "e": "Chuqurlik altituda va absolyut otmetka modulining yig'indisiga teng: 188 + 1655 = 1843 m."
+  },
+  {
+   "b": "Asosiy tushunchalar",
+   "q": "Dunyoda ochilgan neft va gaz konlarining deyarli barchasi qaysi geologik obyektlar bilan bog'liq?",
+   "a": [
+    "Uzoq vaqt cho'kish natijasida qalin cho'kindi qatlamlar to'plangan havzalar",
+    "Kristall fundament yer yuzasiga chiqib qolgan qalqon va massivlar",
+    "Faol vulqonizm rivojlangan okean o'rta tizmalari va rift zonalari",
+    "Metamorfik jinslardan tashkil topgan burmali tog'larning yadrolari"
+   ],
+   "e": "Uglevodorodlarning hosil bo'lishi va to'planishi uchun zarur ona jins, kollektor va qoplovchilar cho'kindi havzalarda mavjud bo'ladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neftning element tarkibida uglerod va vodorodning taxminiy massaviy ulushlari qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "C — 83–87 %, H — 11–14 %",
+    "C — 70–75 %, H — 20–25 %",
+    "C — 60–65 %, H — 5–8 %",
+    "C — 90–95 %, H — 2–4 %"
+   ],
+   "e": "Neft asosan uglerod (83–87 %) va vodoroddan (11–14 %) iborat, qolgan qismi oltingugurt, azot va kislorod birikmalariga to'g'ri keladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Normal sharoitda suyuq holatda bo'ladigan normal alkanlar qaysi oraliqqa to'g'ri keladi?",
+   "a": [
+    "C5–C16",
+    "C1–C4",
+    "C17–C35",
+    "C2–C8"
+   ],
+   "e": "C1–C4 alkanlar gaz, C5–C16 suyuq, C17 va undan og'irlari esa qattiq (parafinlar) holatda bo'ladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Tabiiy neftda deyarli uchramaydigan, ammo neftni krekinglashda ko'p miqdorda hosil bo'ladigan uglevodorodlar sinfini ko'rsating.",
+   "a": [
+    "Alkenlar (olefinlar)",
+    "Sikloalkanlar (naftenlar)",
+    "Arenlar (aromatik uglevodorodlar)",
+    "Izoalkanlar (tarmoqlangan parafinlar)"
+   ],
+   "e": "To'yinmagan alkenlar qatlam sharoitida barqaror emas, shuning uchun tabiiy neftda deyarli bo'lmaydi va asosan krekingda hosil bo'ladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Nisbiy zichligi 0,85 bo'lgan neftning API darajasi va unga mos sinf qaysi javobda to'g'ri berilgan (API = 141,5/γ − 131,5)?",
+   "a": [
+    "≈35 °API; yengil neft",
+    "≈35 °API; o'rta zichlikdagi neft",
+    "≈166 °API; yengil neft",
+    "≈30 °API; o'rtacha sinfga mansub"
+   ],
+   "e": "141,5/0,85 − 131,5 ≈ 35 °API, bu qiymat 31,1 °API dan yuqori bo'lgani uchun neft yengil sinfga kiradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neftning dinamik qovushqoqligi 8,5 mPa·s, zichligi 850 kg/m³. Uning kinematik qovushqoqligi qancha?",
+   "a": [
+    "10 mm²/s",
+    "7,2 mm²/s",
+    "0,01 mm²/s",
+    "100 mm²/s"
+   ],
+   "e": "ν = μ/ρ = 0,0085/850 = 1·10⁻⁵ m²/s = 10 mm²/s."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Laboratoriya tahlilida neft tarkibida 1,4 % oltingugurt aniqlandi. Oltingugurt miqdori bo'yicha bu neft qaysi sinfga kiradi?",
+   "a": [
+    "Oltingugurtli",
+    "Kam oltingugurtli",
+    "Yuqori oltingugurtli",
+    "Oltingugurtsiz (shirin)"
+   ],
+   "e": "Oltingugurt miqdori 0,5–2 % oralig'ida bo'lgan neft oltingugurtli neft sinfiga kiritiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neft namunasida qattiq parafinlar miqdori 7,5 % ni tashkil etdi. Bu neft parafin miqdori bo'yicha qanday tasniflanadi?",
+   "a": [
+    "Yuqori parafinli",
+    "Parafinli",
+    "Kam parafinli",
+    "Smolali-asfaltenli"
+   ],
+   "e": "Parafin miqdori 6 % dan ortiq bo'lgan neftlar yuqori parafinli hisoblanadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Qatlam neftining hajmiy koeffitsienti 1,2 ga teng. Neftning yer yuzasidagi kirishish (usadka) koeffitsienti qancha?",
+   "a": [
+    "16,7 %",
+    "20,0 %",
+    "83,3 %",
+    "1,2 %"
+   ],
+   "e": "Kirishish (b − 1)/b = (1,2 − 1)/1,2 ≈ 0,167, ya'ni 16,7 % ni tashkil etadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Separatorda 15 m³ (zichligi 0,8 t/m³) neftdan 1500 m³ gaz ajraldi (standart sharoitda). Gaz omili m³/t da qancha?",
+   "a": [
+    "125 m³/t",
+    "100 m³/t",
+    "80 m³/t",
+    "150 m³/t"
+   ],
+   "e": "Neft massasi 15·0,8 = 12 t, gaz omili 1500/12 = 125 m³/t."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Gaz tarkibi (mol ulushlarda): metan 90 %, etan 6 %, propan 4 %. Gazning havoga nisbatan nisbiy zichligi taxminan qancha (havoning molyar massasi 28,97 g/mol)?",
+   "a": [
+    "0,62",
+    "0,55",
+    "0,72",
+    "1,61"
+   ],
+   "e": "Molyar massa 0,9·16,04 + 0,06·30,07 + 0,04·44,1 ≈ 18,0 g/mol, nisbiy zichlik 18,0/28,97 ≈ 0,62."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Qatlam bosimi 20 MPa, harorati 353 K, o'ta siqiluvchanlik koeffitsienti Z = 0,9. Qatlam sharoitidagi 1 m³ gaz standart sharoitda (0,1013 MPa; 293 K) taxminan qancha hajm egallaydi?",
+   "a": [
+    "182 m³",
+    "164 m³",
+    "147 m³",
+    "197 m³"
+   ],
+   "e": "V = P·T₀/(P₀·T·Z) = 20·293/(0,1013·353·0,9) ≈ 182 m³."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Uyumda qatlam bosimi 25 MPa, neftning gaz bilan to'yinish bosimi esa 18 MPa ekani aniqlandi. Qanday xulosa chiqarish to'g'ri?",
+   "a": [
+    "Neft gaz bilan to'yinmagan, uyumda boshlang'ich gaz qalpog'i bo'lishi ehtimoli kam",
+    "Neft gaz bilan o'ta to'yingan, uyumda katta gaz qalpog'i mavjud bo'lishi shart",
+    "Uyum gaz-kondensat turiga mansub, qatlamda suyuq neft fazasi umuman yo'q",
+    "Qatlamda erkin gaz harakatlanmoqda, gaz omili qazib olishning boshidanoq ortadi"
+   ],
+   "e": "Qatlam bosimi to'yinish bosimidan yuqori bo'lsa, butun gaz neftda erigan bo'ladi va erkin gaz fazasi hosil bo'lmaydi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Quduq tubi bosimi to'yinish bosimidan pastga tushganda quduq atrofidagi zonada qanday o'zgarish ro'y beradi?",
+   "a": [
+    "Erigan gaz ajralib, neftning qovushqoqligi ortadi va neft uchun fazaviy o'tkazuvchanlik kamayadi",
+    "Neftga qo'shimcha gaz eriydi, uning qovushqoqligi va zichligi esa sezilarli darajada kamayadi",
+    "Neftning hajmiy koeffitsienti ortib, quduq debiti uzoq muddat barqaror holda ko'payib boradi",
+    "Qatlam suvining minerallashuvi ortib, quduq atrofida faqat tuz cho'kmalari hosil bo'ladi"
+   ],
+   "e": "To'yinish bosimidan past bosimda gaz ajralib, neft og'irlashadi, g'ovaklarda erkin gaz paydo bo'lib, neftning harakatini qiyinlashtiradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Ko'pgina konlarda yer yuzasiga yaqin (1 km gacha) yotgan uyumlarda neft chuqurroq uyumlardagiga nisbatan og'irroq va smolaliroq. Buning asosiy sababi nima?",
+   "a": [
+    "Sayoz uyumlarda neftning biodegradatsiyasi, oksidlanishi va yengil fraksiyalarning yo'qolishi",
+    "Sayoz uyumlarda yuqori harorat ta'sirida neftning kreking jarayoni intensiv kechishi",
+    "Chuqur uyumlarda neftga yer osti suvlaridan og'ir metallarning faol qo'shilib borishi",
+    "Sayoz uyumlarda neftning yetilmagan ona jinslardan hosil bo'lib, kam o'zgarishga uchrashi"
+   ],
+   "e": "Yuzaga yaqin zonada bakteriyalar va kislorodli suvlar yengil uglevodorodlarni parchalaydi, neft og'irlashib, smolalar ulushi ortadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Qatlam suvining zichligi 1100 kg/m³ bo'lsa, 2500 m chuqurlikdagi gidrostatik bosim taxminan qancha bo'ladi (g = 9,81 m/s²)?",
+   "a": [
+    "27,0 MPa",
+    "24,5 MPa",
+    "2,7 MPa",
+    "30,0 MPa"
+   ],
+   "e": "P = ρgH = 1100·9,81·2500 ≈ 27,0·10⁶ Pa = 27,0 MPa."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "3000 m chuqurlikda qatlam bosimi 36 MPa ga teng. Shartli gidrostatik bosim gradientini 0,01 MPa/m deb olib, anomallik koeffitsienti va bosim turini aniqlang.",
+   "a": [
+    "1,2; anomal yuqori qatlam bosimi",
+    "0,83; bosim gidrostatikdan past",
+    "1,2; bosim normal gidrostatik",
+    "0,012; anomal yuqori"
+   ],
+   "e": "Gidrostatik bosim 0,01·3000 = 30 MPa, Ka = 36/30 = 1,2 > 1, demak bosim anomal yuqori."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neytral qatlam harorati 15 °C, geotermik gradient 3 °C/100 m. Neytral qatlamdan 2800 m chuqurlikdagi qatlam harorati taxminan qancha?",
+   "a": [
+    "99 °C",
+    "84 °C",
+    "108 °C",
+    "57 °C"
+   ],
+   "e": "T = 15 + 2800·0,03 = 15 + 84 = 99 °C."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "30 m chuqurlikdagi neytral qatlamda harorat 20 °C, 2010 m chuqurlikda esa 86 °C. Geotermik bosqich qancha?",
+   "a": [
+    "30 m/°C",
+    "23 m/°C",
+    "33 m/°C",
+    "3 m/°C"
+   ],
+   "e": "Geotermik bosqich (2010 − 30)/(86 − 20) = 1980/66 = 30 m/°C."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Nima uchun neftga to'yingan kollektor xuddi shu g'ovaklikdagi suvga to'yingan kollektorga nisbatan ancha yuqori solishtirma elektr qarshilikka ega bo'ladi?",
+   "a": [
+    "Neft tokni deyarli o'tkazmaydi va tok faqat g'ovaklarda qolgan oz miqdordagi minerallashgan suv orqali o'tadi",
+    "Neft tarkibidagi oltingugurt va metall birikmalari g'ovaklarda yupqa dielektrik plyonka hosil qilib, tokni to'sadi",
+    "Neftga to'yingan jinslarda skelet donalari kuchliroq sementlangan bo'lib, ularning g'ovakligi keskin kamayadi",
+    "Neftli qatlamlarda harorat suvli qatlamlarga nisbatan yuqori bo'lgani uchun jins qarshiligi sezilarli ortadi"
+   ],
+   "e": "Jinsning elektr o'tkazuvchanligi g'ovaklardagi minerallashgan suvga bog'liq, neft esa amalda dielektrik."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Burg'ilash shlamida neft izlarini tezkor aniqlashda ultrabinafsha nurlar ta'sirida neftning qaysi xossasidan foydalaniladi?",
+   "a": [
+    "Lyuminessensiya (nurlanish) xossasidan",
+    "Optik faollik xossasidan",
+    "Nur sindirish ko'rsatkichidan",
+    "Tabiiy radioaktivlik xossasidan"
+   ],
+   "e": "Neftdagi bitumoidlar ultrabinafsha nurda yorug'lanadi, lyuminessent-bitumenologik tahlil shunga asoslangan."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neft kulida eng ko'p uchraydigan va porfirin komplekslari tarkibiga kiradigan metallar juftini ko'rsating.",
+   "a": [
+    "Vanadiy va nikel",
+    "Temir va mis",
+    "Natriy va kaliy",
+    "Qo'rg'oshin va rux"
+   ],
+   "e": "Neft porfirinlari asosan vanadiy va nikel bilan komplekslar hosil qiladi, shuning uchun ular neft kulida ustunlik qiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Gaz quvurida past harorat va yuqori bosim sharoitida qorsimon-muzsimon qattiq birikmalar hosil bo'lib, quvur kesimini toraytirdi. Bu qanday hodisa va unga qarshi qanday chora ko'riladi?",
+   "a": [
+    "Gaz gidratlari hosil bo'lgan; gaz oqimiga metanol kabi ingibitor kiritiladi",
+    "Parafin cho'kmalari hosil bo'lgan; quvurga issiq neft bilan ishlov beriladi",
+    "Tuz cho'kmalari hosil bo'lgan; quvur chuchuk suv bilan davriy yuviladi",
+    "Asfalten cho'kmalari hosil bo'lgan; quvurga aromatik erituvchi yuboriladi"
+   ],
+   "e": "Gaz gidratlari suv va gaz molekulalaridan past harorat va yuqori bosimda hosil bo'ladi, metanol ularning hosil bo'lish haroratini pasaytiradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Tarkibida metan 97 %, uning og'ir gomologlari esa 2 % dan kam bo'lgan tabiiy gaz qanday ataladi?",
+   "a": [
+    "Quruq gaz",
+    "Yog'li gaz",
+    "Yo'ldosh neft gazi",
+    "Kondensatli gaz"
+   ],
+   "e": "Og'ir gomologlari juda kam, deyarli to'liq metandan iborat gaz quruq gaz deyiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neft uyumidan ajratilgan yo'ldosh gaz sof gaz konlarining gaziga nisbatan qanday farqlanadi?",
+   "a": [
+    "Etan, propan va butan kabi og'ir gomologlarga boyroq bo'ladi",
+    "Metanga boyroq bo'lib, og'ir gomologlari deyarli bo'lmaydi",
+    "Azot va geliy kabi inert gazlarning ulushi doimo yuqori bo'ladi",
+    "Vodorod sulfid uchramaydi va issiqlik berish qobiliyati pastroq"
+   ],
+   "e": "Yo'ldosh gaz neft bilan birga hosil bo'lgani va unda erigan holda bo'lgani uchun og'ir gomologlarga boy (yog'li) bo'ladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neft tarkibidagi geteroatomli birikmalarni tanlang: 1) izoalkanlar; 2) porfirinlar; 3) siklopentan; 4) tiofenlar; 5) merkaptanlar; 6) naften kislotalar",
+   "a": [
+    "2, 4, 5, 6",
+    "1, 2, 4, 5",
+    "2, 3, 4, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Merkaptanlar va tiofenlar oltingugurtli, porfirinlar azotli, naften kislotalar kislorodli birikmalar, izoalkan va siklopentan esa sof uglevodorodlardir."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Qatlam neftining qovushqoqligini kamaytiruvchi omillarni tanlang: 1) asfalten va smolalar miqdorining ortishi; 2) to'yinish bosimidan pastda gazning ajralib chiqishi; 3) haroratning ortishi; 4) neftda erigan gaz miqdorining ortishi; 5) yengil fraksiyalar ulushining ortishi",
+   "a": [
+    "3, 4, 5",
+    "1, 3, 5",
+    "2, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Harorat, erigan gaz va yengil fraksiyalar qovushqoqlikni kamaytiradi, smola-asfaltenlar va gazsizlanish esa uni oshiradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Tabiiy gazning nouglevodorod komponentlarini tanlang: 1) geliy; 2) etan; 3) azot; 4) karbonat angidrid; 5) vodorod sulfid; 6) izobutan",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "Etan va izobutan uglevodorodlar, azot, CO₂, H₂S va geliy esa nouglevodorod komponentlardir."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Gaz gidratlari hosil bo'lishiga qulay sharoitlarni tanlang: 1) gaz oqimida erkin suv mavjudligi; 2) past harorat; 3) oqimga metanol qo'shilishi; 4) yuqori harorat; 5) yuqori bosim",
+   "a": [
+    "1, 2, 5",
+    "2, 3, 5",
+    "1, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Gidratlar suv ishtirokida past harorat va yuqori bosimda hosil bo'ladi, metanol esa ularning hosil bo'lishiga to'sqinlik qiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Qatlam suvining solishtirma elektr qarshiligini kamaytiruvchi omillarni tanlang: 1) eritmadagi ionlar harakatchanligining ortishi; 2) minerallashuvning ortishi; 3) suvning chuchuklashishi; 4) haroratning ortishi; 5) haroratning pasayishi",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 5",
+    "1, 3, 4",
+    "2, 3, 4"
+   ],
+   "e": "Ionlar soni va harakatchanligi ortishi, shuningdek harorat ko'tarilishi suvning elektr o'tkazuvchanligini oshirib, qarshiligini kamaytiradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Uglevodorodlar sinflari va birikmalarni ularning umumiy formulasiga moslang: 1) alkanlar; 2) naftenlar (monosiklik); 3) arenlar (monosiklik); 4) merkaptanlar va a) CnH2n; b) RSH; c) CnH2n+2; d) CnH2n−6",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Alkanlar CnH2n+2, monosiklik naftenlar CnH2n, benzol qatori arenlari CnH2n−6, merkaptanlar esa RSH formulaga ega."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neft fraksiyalarini ularning asosiy qo'llanilish sohasiga moslang: 1) benzin; 2) kerosin; 3) dizel fraksiyasi; 4) mazut va a) siqilishdan o'z-o'zidan alangalanuvchi dvigatellar yoqilg'isi; b) reaktiv aviatsiya dvigatellari yoqilg'isi; c) qozonxona yoqilg'isi va vakuum haydash xomashyosi; d) uchqundan alangalanuvchi (karbyuratorli) dvigatellar yoqilg'isi",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Benzin uchqundan, dizel yoqilg'isi siqilishdan alangalanadigan dvigatellarda, kerosin aviatsiyada, mazut esa qozonxonalarda va vakuum haydashda ishlatiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Tabiiy gaz komponentlarini ularning xususiyatiga moslang: 1) vodorod sulfid; 2) geliy; 3) karbonat angidrid; 4) azot va a) kam miqdorda bo'lsa ham ajratib olinadigan qimmatbaho inert gaz; b) zaharli, kuchli korroziya keltirib chiqaradi, oltingugurt olish xomashyosi; c) suvda erib kislotali muhit hosil qiladi va uskunalar korroziyasini kuchaytiradi; d) yonmaydigan, gazning issiqlik berish qobiliyatini kamaytiruvchi asosiy ballast komponent",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "H₂S zaharli va korroziyaga sabab bo'ladi, geliy qimmatbaho gaz, CO₂ kislotali korroziya keltiradi, azot esa yonmaydigan ballastdir."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "V.A.Sulin tasnifi bo'yicha qatlam suvlari turlarini ularning tavsifiga moslang: 1) sulfat-natriyli; 2) gidrokarbonat-natriyli; 3) xlor-magniyli; 4) xlor-kalsiyli va a) chuqur, yopiq gidrogeologik zonalar suvlari, neft konlari uchun eng xos; b) kontinental, yer usti suvlariga yaqin, uyumlar saqlanishi uchun noqulay; c) kontinental genezisli, neft konlari bilan ham tez-tez bog'liq ishqoriy suvlar; d) dengiz genezisli suvlar",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Sulfat-natriyli suvlar uyum saqlanishi uchun noqulay, gidrokarbonat-natriyli va ayniqsa xlor-kalsiyli suvlar esa neft konlari bilan bog'liq bo'ladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Fizik kattaliklarni ularning SI dagi o'lchov birligiga moslang: 1) dinamik qovushqoqlik; 2) kinematik qovushqoqlik; 3) o'tkazuvchanlik; 4) hajmiy gaz omili va a) m³/m³; b) m²/s; c) Pa·s; d) m²",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Dinamik qovushqoqlik Pa·s, kinematik qovushqoqlik m²/s, o'tkazuvchanlik m², hajmiy gaz omili esa m³/m³ da o'lchanadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neft fraksiyalarini qaynash haroratining ortib borishi tartibida joylashtiring: 1) dizel fraksiyasi; 2) kerosin; 3) gudron; 4) benzin; 5) mazut",
+   "a": [
+    "4, 2, 1, 5, 3",
+    "4, 1, 2, 5, 3",
+    "2, 4, 1, 5, 3",
+    "4, 2, 1, 3, 5"
+   ],
+   "e": "Benzin eng past, keyin kerosin, dizel fraksiyasi qaynaydi, mazut 350 °C dan yuqori qoldiq, gudron esa mazutni vakuumda haydashdan qolgan qoldiqdir."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Qatlam bosimi pasayib borganda neft uyumida kechadigan holatlarni ketma-ketlikda joylashtiring: 1) bosim to'yinish bosimiga tenglashadi; 2) birinchi gaz pufakchalari ajraladi; 3) gaz omili keskin ortadi; 4) neft bir fazali holatda bo'ladi; 5) erkin gaz to'yinganligi kritik qiymatdan oshib, gaz harakatlana boshlaydi",
+   "a": [
+    "4, 1, 2, 5, 3",
+    "4, 2, 1, 5, 3",
+    "1, 4, 2, 5, 3",
+    "4, 1, 5, 2, 3"
+   ],
+   "e": "Avval neft bir fazali, so'ng to'yinish bosimida gaz ajrala boshlaydi, gaz to'yinganligi kritik qiymatdan oshgach harakatlanib, gaz omili ortadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Alkanlarni normal sharoitdagi qaynash haroratining ortib borishi tartibida joylashtiring: 1) n-butan; 2) metan; 3) n-geksan; 4) propan; 5) n-pentan",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Gomologik qatorda molekulyar massa ortishi bilan qaynash harorati ko'tariladi: metan, propan, butan, pentan, geksan."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Kontinental Yer qobig'i qatlamlarini yuqoridan pastga qarab tartiblang: 1) Moxorovichich chegarasi; 2) cho'kindi qatlam; 3) bazalt (granulit-bazit) qatlami; 4) granit-metamorfik qatlam",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Kontinental qobiq yuqoridan cho'kindi, granit-metamorfik va bazalt qatlamlaridan iborat bo'lib, Moxo chegarasi bilan mantiyadan ajraladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neftning \"chaqnash harorati\" deganda nima tushuniladi?",
+   "a": [
+    "Neft bug'larining havo bilan aralashmasi olov yaqinlashtirilganda qisqa muddat alangalanadigan eng past harorat",
+    "Neft tashqi olov manbaisiz, faqat qizish hisobiga o'z-o'zidan alangalanib yona boshlaydigan harorat",
+    "Sinov idishi qiyalatilganda neft sathi bir daqiqa davomida qimirlamay qoladigan eng yuqori harorat",
+    "Neftdan birinchi tomchi distillyat ajralib chiqadigan, fraksion haydashning boshlanish harorati"
+   ],
+   "e": "Chaqnash harorati neft bug'larining havo bilan aralashmasi olovdan qisqa alangalanadigan eng past harorat bo'lib, yong'in xavfini baholashda ishlatiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Konda olingan neft yuqori qotish haroratiga ega bo'lib, quvurlarda tez quyuqlashadi. Buning eng ehtimolli sababi qaysi?",
+   "a": [
+    "Neft tarkibida qattiq parafinlar miqdorining yuqoriligi",
+    "Neft tarkibida yengil benzin fraksiyalarining ko'pligi",
+    "Neftda erigan yo'ldosh gaz miqdorining juda yuqoriligi",
+    "Neft tarkibida aromatik uglevodorodlarning ustunligi"
+   ],
+   "e": "Harorat pasayganda qattiq parafinlar kristallanib, neftning qotish harorati va qovushqoqligini oshiradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neftning massaviy yonish issiqligi taxminan qaysi oraliqda bo'ladi?",
+   "a": [
+    "43–46 MJ/kg",
+    "20–25 MJ/kg",
+    "8–10 MJ/kg",
+    "120–140 MJ/kg"
+   ],
+   "e": "Uglerod va vodorodga boy bo'lgani uchun neftning yonish issiqligi 43–46 MJ/kg atrofida bo'lib, toshko'mirnikidan yuqori."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Yuqori qovushqoq neft uyumlariga qatlamga bug' haydash usulining asosiy maqsadi nima?",
+   "a": [
+    "Neftni qizdirib, uning qovushqoqligini keskin kamaytirish va harakatchanligini oshirish",
+    "Qatlamda neftni kimyoviy oksidlab, undagi parafinlarni to'liq gazga aylantirish",
+    "Kollektor g'ovaklarini kengaytirib, jinsning mutlaq g'ovakligini bir necha marta oshirish",
+    "Qatlam suvini bug'latib, neftga to'yinganlikni yer osti sharoitida bevosita oshirish"
+   ],
+   "e": "Neft qovushqoqligi haroratga kuchli bog'liq, qizdirilganda u keskin kamayadi va neft quduq tomon osonroq oqadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Quyidagi neft namunalaridan qaysi biri eng yengil?",
+   "a": [
+    "42 °API",
+    "Nisbiy zichligi 0,88",
+    "Zichligi 910 kg/m³",
+    "25 °API"
+   ],
+   "e": "42 °API nisbiy zichlik 141,5/(42 + 131,5) ≈ 0,82 ga mos keladi va bu boshqa namunalardan kichik."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Neftning hajmiy koeffitsienti qanday aniqlanadi?",
+   "a": [
+    "Qatlam sharoitidagi neft hajmining standart sharoitdagi gazsizlantirilgan neft hajmiga nisbati",
+    "Standart sharoitdagi gazsizlantirilgan neft hajmining qatlam sharoitidagi neft hajmiga nisbati",
+    "Separatorda ajralgan gaz hajmining yer yuzasidagi neft massasiga bo'lgan nisbati",
+    "Qatlamdagi neft hajmining kollektorning umumiy g'ovaklar hajmiga bo'lgan nisbati"
+   ],
+   "e": "Hajmiy koeffitsient qatlamdagi gazga to'yingan neft hajmining yer yuzasidagi gazsiz neft hajmidan necha marta katta ekanini ko'rsatadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Real gazning holat tenglamasida uning ideal gazdan chetlanishini hisobga oluvchi kattalik qanday ataladi?",
+   "a": [
+    "O'ta siqiluvchanlik koeffitsienti (Z)",
+    "Gazning hajmiy koeffitsienti (Bg)",
+    "Joul-Tomson koeffitsienti",
+    "Adiabata ko'rsatkichi (k)"
+   ],
+   "e": "PV = ZnRT tenglamasidagi Z koeffitsienti real gaz xossalarining ideal gazdan farqini hisobga oladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Gaz qudug'ining shtutseridan keyin gaz harorati keskin pasayib, shtutser atrofida gidrat hosil bo'ldi. Haroratning pasayishi qaysi hodisa bilan bog'liq?",
+   "a": [
+    "Joul-Tomson (drossellanish) effekti",
+    "Retrograd kondensatsiya hodisasi",
+    "Gazning izotermik kengayishi",
+    "Klinkenberg (sirpanish) effekti"
+   ],
+   "e": "Gaz toraygan joydan o'tib bosimi keskin tushganda Joul-Tomson effekti tufayli soviydi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Yer qobig'ini mantiyadan ajratuvchi va seysmik to'lqinlar tezligi keskin ortadigan chegara qanday ataladi?",
+   "a": [
+    "Moxorovichich chegarasi",
+    "Gutenberg chegarasi",
+    "Konrad chegarasi",
+    "Leman chegarasi"
+   ],
+   "e": "Moxorovichich (Moxo) chegarasida bo'ylama to'lqinlar tezligi taxminan 8 km/s gacha keskin ortadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Okean tipidagi Yer qobig'ining kontinental qobiqdan asosiy farqi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Granit-metamorfik qatlami bo'lmaydi va qalinligi odatda 5–10 km atrofida bo'ladi",
+    "Bazalt qatlami bo'lmaydi va qalinligi odatda 35–40 km atrofida bo'ladi",
+    "Cho'kindi qatlami bo'lmaydi va qalinligi odatda 70–80 km gacha yetadi",
+    "Granit qatlami juda qalin bo'lib, uning ostida bazalt qatlami uchramaydi"
+   ],
+   "e": "Okean qobig'i yupqa bo'lib, asosan cho'kindi va bazalt qatlamlaridan iborat, granit-metamorfik qatlam unda yo'q."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Buxoro-Xiva va Ustyurt neftgazli regionlari qaysi yirik tektonik element doirasida joylashgan?",
+   "a": [
+    "Turon plitasi — yosh (epipaleozoy) platforma",
+    "Rus platformasi — qadimgi (epikarel) platforma",
+    "Janubiy Tyan-Shan burmali tog' tizimi",
+    "Pomir-Himolay alp burmalanish o'lkasi"
+   ],
+   "e": "Buxoro-Xiva va Ustyurt regionlari paleozoy fundamenti ustida mezozoy-kaynozoy g'ilofi rivojlangan Turon plitasida joylashgan."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Farg'ona neftgazli regioni tektonik jihatdan qanday struktura hisoblanadi?",
+   "a": [
+    "Tog' tizmalari bilan o'ralgan tog'lararo botiqlik",
+    "Qadimgi platformaning kristall qalqoni",
+    "Okean qobig'idagi chuqur suv osti novi",
+    "Yosh platformadagi yirik gumbazsimon ko'tarma"
+   ],
+   "e": "Farg'ona botig'i Tyan-Shan tog' tizmalari orasida joylashgan, qalin cho'kindi qatlamlar bilan to'lgan tog'lararo botiqlikdir."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Geologik xaritada burmaning markaziy qismida eng qadimgi jinslar, chetlariga qarab esa yoshroq jinslar simmetrik ravishda joylashgan. Bu qanday struktura?",
+   "a": [
+    "Eroziyalangan antiklinal burma",
+    "Eroziyalangan sinklinal burma",
+    "Monoklinal yotgan qatlamlar",
+    "Normal uzilma bilan kesilgan blok"
+   ],
+   "e": "Antiklinal yadrosida qadimiyroq jinslar bo'lgani uchun eroziyalangan yuzada markazdan chetga qarab jinslar yosharib boradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Quduq kesimida paleontologik ma'lumotlarga ko'ra yura davri jinslari bo'r davri jinslari ustida yotgani aniqlandi. Bu nimadan dalolat beradi?",
+   "a": [
+    "Qatlamlarning ag'darilgan yotishi yoki surilma (nadvig) mavjudligidan",
+    "Bo'r davrida dengiz transgressiyasi kuchli bo'lganidan",
+    "Kesimda stratigrafik parallel nomuvofiqlik borligidan",
+    "Yura jinslari fatsial jihatdan almashinib ketganidan"
+   ],
+   "e": "Normal yotishda yosh qatlamlar qadimgilar ustida bo'ladi, teskari tartib qatlamlar ag'darilgani yoki surilganini ko'rsatadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Quduq kesimida bir xil stratigrafik qatlamlar ketma-ket ikki marta qayd etildi. Bu holatning eng ehtimolli sababi qaysi?",
+   "a": [
+    "Quduq teskari uzilma (vzbros) yoki surilmani kesib o'tgan",
+    "Quduq normal uzilma (sbros) tekisligini kesib o'tgan",
+    "Kesimda burchakli stratigrafik nomuvofiqlik mavjud",
+    "Qatlamlar quduq atrofida fatsial almashinuvga uchragan"
+   ],
+   "e": "Teskari uzilma va surilmalarda osilgan qanot ko'tarilib, quduq kesimida qatlamlar takrorlanadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Vertikal quduq 30° burchak ostida yotgan qatlamni kesib o'tdi, kesimdagi ko'rinma qalinlik 40 m. Qatlamning haqiqiy qalinligi qancha?",
+   "a": [
+    "34,6 m",
+    "20,0 m",
+    "46,2 m",
+    "40,0 m"
+   ],
+   "e": "Haqiqiy qalinlik h = H·cos α = 40·cos 30° ≈ 34,6 m."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Rejada aylanaga yaqin shaklga ega bo'lib, qatlamlari markazdan barcha tomonlarga deyarli bir xil qiyalikda yotgan ko'tarma qanday ataladi?",
+   "a": [
+    "Gumbaz (kupol)",
+    "Braxiantiklinal",
+    "Chiziqli antiklinal",
+    "Struktura burni"
+   ],
+   "e": "Uzunligi va kengligi deyarli teng, qanotlari har tomonga yotgan ko'tarma gumbaz deyiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Kesimda burmalangan va eroziyaga uchragan paleozoy qatlamlarini yura davri qatlamlari gorizontal holda qoplagan. Bu ikki kompleks o'rtasidagi munosabat qanday ataladi?",
+   "a": [
+    "Burchakli nomuvofiqlik",
+    "Parallel nomuvofiqlik",
+    "Moslashgan yotish",
+    "Ingressiv yotish"
+   ],
+   "e": "Pastki qatlamlar burmalanib yemirilgan va ustki qatlamlar ularni burchak ostida qoplagan bo'lsa, burchakli nomuvofiqlik deyiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Quduq kesimida pastdan yuqoriga qarab qumtosh, alevrolit va gil ketma-ket almashinib, donalar o'lchami kichrayib boradi. Bu qanday sharoit haqida xulosa chiqarishga asos bo'ladi?",
+   "a": [
+    "Dengiz transgressiyasi — havza chuqurlashib, qirg'oq chizig'i quruqlik tomon siljigan",
+    "Dengiz regressiyasi — havza sayozlashib, qirg'oq chizig'i dengiz tomon siljigan",
+    "Tektonik ko'tarilish — havza qurib, kontinental qumli cho'llar sharoiti vujudga kelgan",
+    "Vulqonizm faollashishi — havzaga piroklastik material ko'p miqdorda kelib tushgan"
+   ],
+   "e": "Transgressiyada bir nuqtada sayoz qumli cho'kindilar ustiga chuqurroq suvning mayda donali gilli cho'kindilari yotadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Ikki uzilma bilan chegaralangan va atrofdagi bloklarga nisbatan ko'tarilgan tektonik blok qanday ataladi?",
+   "a": [
+    "Gorst",
+    "Graben",
+    "Sinekliza",
+    "Monoklinal"
+   ],
+   "e": "Gorst — uzilmalar bilan chegaralangan ko'tarilgan blok, graben esa aksincha pastga tushgan blokdir."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Tuz qatlamining plastik oqib, ustidagi jinslarni yorib yuqoriga ko'tarilishi natijasida hosil bo'lgan struktura qanday ataladi?",
+   "a": [
+    "Tuz diapiri (tuz gumbazi)",
+    "Rif massivi",
+    "Loy vulqoni",
+    "Erozion qoldiq tepalik"
+   ],
+   "e": "Zichligi kichik va plastik tuz bosim ostida oqib ko'tarilib, ustidagi qatlamlarni yorib o'tadi va diapir hosil qiladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Qatlamlarning nisbiy yoshini aniqlash va quduq kesimlarini stratigrafik bog'lashda qanday organizm qoldiqlari eng qimmatli hisoblanadi?",
+   "a": [
+    "Keng tarqalgan, qisqa geologik vaqt yashagan va tez evolyutsiyalashgan organizmlar qoldiqlari",
+    "Uzoq geologik davrlar davomida o'zgarmasdan yashab kelgan organizmlar qoldiqlari",
+    "Faqat bitta kichik havzada uchraydigan, endemik turlarga mansub organizmlar qoldiqlari",
+    "Yirik o'lchamli, qalin chig'anoqli, sayoz suvda yashagan organizmlar qoldiqlari"
+   ],
+   "e": "Rahbar qoldiqlar keng tarqalgan va qisqa vaqt yashagani uchun aniq stratigrafik oraliqni belgilaydi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "3000 m chuqurlikda ustidagi jinslarning o'rtacha zichligi 2,4 g/cm³ bo'lsa, geostatik (litostatik) bosim taxminan qancha bo'ladi (g = 9,81 m/s²)?",
+   "a": [
+    "70,6 MPa",
+    "29,4 MPa",
+    "7,1 MPa",
+    "58,9 MPa"
+   ],
+   "e": "Pgeost = ρgH = 2400·9,81·3000 ≈ 70,6·10⁶ Pa = 70,6 MPa."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Gaz-kondensat konini qatlam bosimini saqlamasdan ishlatishda kondensatning katta qismi yo'qotilishining sababi nima?",
+   "a": [
+    "Bosim boshlang'ich kondensatsiya bosimidan pastga tushganda kondensat qatlamda suyuq holda ajralib, g'ovaklarda qolib ketadi",
+    "Bosim pasayganda kondensat qatlamdagi suvda erib, qatlam suvi bilan birga uyum chegarasidan chiqib ketadi",
+    "Bosim pasayganda kondensat kollektor jinsi bilan kimyoviy reaksiyaga kirishib, qattiq cho'kmaga aylanadi",
+    "Bosim pasayganda gazning hajmiy koeffitsienti kamayib, kondensat to'liq gaz fazasiga o'tib, quduqqa keladi"
+   ],
+   "e": "Retrograd kondensatsiya tufayli ajralgan suyuq kondensat g'ovaklarda kam harakatchan bo'lib qoladi va qazib olinmaydi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Antiklinal burmaga xos belgilarni tanlang: 1) qavariqligi yuqoriga qaragan; 2) yadrosida qadimiyroq jinslar joylashadi; 3) qanotlari qarama-qarshi tomonlarga yotadi; 4) yadrosida yoshroq jinslar joylashadi; 5) eroziyalangan yuzada markazdan chetga qarab jinslar yosharib boradi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Antiklinal yuqoriga qavariq bo'lib, yadrosida qadimgi jinslar joylashadi va qanotlari tomon yoshroq qatlamlar chiqadi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Platformalarga xos belgilarni tanlang: 1) ikki qavatli tuzilish — fundament va cho'kindi g'ilof; 2) kuchli magmatizm va regional metamorfizm; 3) nisbatan past tektonik faollik; 4) cho'kindi g'ilofda qatlamlarning yotiq yoki kam qiya yotishi; 5) chiziqli burmalar va katta amplitudali tog' hosil bo'lishi",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 3",
+    "3, 4, 5",
+    "1, 4, 5"
+   ],
+   "e": "Platformalar barqaror, past faollikdagi hududlar bo'lib, fundament ustida yotiq yotgan cho'kindi g'ilofdan iborat."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Anomal yuqori qatlam bosimi (AYuQB) hosil bo'lishiga olib keluvchi omillarni tanlang: 1) kerogendan uglevodorodlar hosil bo'lishi; 2) uyumdan uzoq muddat qazib olish; 3) gilli qatlamlarning tez cho'kib, suvini siqib chiqara olmasligi; 4) tektonik siqilish; 5) harorat ortishi natijasida g'ovak flyuidlarining kengayishi; 6) qatlamning yer yuzasiga chiqib, yog'in suvlari bilan erkin ta'minlanishi",
+   "a": [
+    "1, 3, 4, 5",
+    "3, 4, 5, 6",
+    "1, 2, 3, 4",
+    "1, 2, 5, 6"
+   ],
+   "e": "Zichlanish nomuvozanati, flyuidlarning issiqlikdan kengayishi, uglevodorod generatsiyasi va tektonik siqilish bosimni gidrostatikdan oshiradi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Sbros (normal uzilma)ga xos belgilarni tanlang: 1) osilgan qanot pastga siljigan; 2) uni kesib o'tgan quduq kesimida qatlamlarning bir qismi tushib qoladi; 3) quduq kesimida qatlamlar takrorlanadi; 4) siqilish kuchlari ta'sirida hosil bo'ladi; 5) cho'zilish kuchlari ta'sirida hosil bo'ladi",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 5",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Normal uzilmada osilgan qanot cho'zilish natijasida pastga tushadi va quduq kesimida qatlamlar qisqarib (tushib) qoladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Geoxronologik birliklarni ularga mos stratigrafik birliklarga moslang: 1) era; 2) davr; 3) epoxa; 4) asr va a) sistema; b) yarus; c) bo'lim; d) guruh (eratema)",
+   "a": [
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Eraga guruh, davrga sistema, epoxaga bo'lim, asrga esa yarus mos keladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Burma elementlarini ularning ta'rifiga moslang: 1) qanot; 2) svod (qulf); 3) sharnir; 4) o'q tekisligi va a) burmani ikkiga bo'luvchi, ketma-ket qatlamlar sharnirlaridan o'tuvchi sirt; b) qatlamning eng katta egilish nuqtalarini tutashtiruvchi chiziq; c) burmaning qanotlari tutashgan egilish qismi; d) burmaning svoddan ikki tomonga yotgan yon qismlari",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "Qanotlar burmaning yon qismlari, svod ularning tutashgan joyi, sharnir egilish chizig'i, o'q tekisligi esa sharnirlardan o'tuvchi sirtdir."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Uzilma turlarini ularning tavsifiga moslang: 1) sbros (normal uzilma); 2) vzbros (teskari uzilma); 3) nadvig (surilma); 4) sdvig (siljima) va a) osilgan qanot yotiq uzilma tekisligi bo'ylab ko'tarilib, ostki qanot ustiga chiqqan; b) osilgan qanot pastga tushgan, cho'zilishda hosil bo'ladi; c) bloklar uzilma yo'nalishi bo'ylab gorizontal siljigan; d) osilgan qanot tik uzilma tekisligi bo'ylab yuqoriga ko'tarilgan",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Sbrosda osilgan qanot tushadi, vzbrosda ko'tariladi, nadvig yotiq tekislikli teskari uzilma, sdvigda esa siljish gorizontal bo'ladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Tog' jinslarini ularning genetik turiga moslang: 1) granit; 2) bazalt; 3) marmar; 4) gips va a) intruziv magmatik jins; b) xemogen cho'kindi jins; c) metamorfik jins; d) effuziv magmatik jins",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Granit chuqurlikda, bazalt yer yuzasida qotgan magmatik jins, marmar ohaktoshning metamorfizmidan, gips esa bug'lanishdan hosil bo'ladi."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Geologik eralarni qadimgisidan yoshiga qarab tartiblang: 1) arxey; 2) proterozoy; 3) mezozoy; 4) paleozoy; 5) kaynozoy",
+   "a": [
+    "1, 2, 4, 3, 5",
+    "2, 1, 4, 3, 5",
+    "1, 2, 3, 4, 5",
+    "1, 4, 2, 3, 5"
+   ],
+   "e": "Eralar ketma-ketligi: arxey, proterozoy, paleozoy, mezozoy, kaynozoy."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Davrlarni qadimgisidan yoshiga qarab tartiblang: 1) bo'r; 2) neogen; 3) yura; 4) paleogen; 5) trias",
+   "a": [
+    "5, 3, 1, 4, 2",
+    "3, 5, 1, 4, 2",
+    "5, 1, 3, 4, 2",
+    "5, 3, 1, 2, 4"
+   ],
+   "e": "Mezozoy trias, yura, bo'r davrlaridan, kaynozoy esa paleogen, neogen va to'rtlamchi davrlardan iborat."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Paleozoy erasi davrlarini qadimgisidan yoshiga qarab tartiblang: 1) silur; 2) perm; 3) karbon; 4) devon; 5) kembriy; 6) ordovik",
+   "a": [
+    "5, 6, 1, 4, 3, 2",
+    "5, 1, 6, 4, 3, 2",
+    "6, 5, 1, 4, 3, 2",
+    "5, 6, 1, 3, 4, 2"
+   ],
+   "e": "Paleozoy davrlari: kembriy, ordovik, silur, devon, karbon (toshko'mir), perm."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Yerning ichki geosferalarini yer yuzasidan markazga qarab tartiblang: 1) astenosfera; 2) quyi mantiya; 3) ichki yadro; 4) Yer qobig'i; 5) tashqi yadro",
+   "a": [
+    "4, 1, 2, 5, 3",
+    "4, 2, 1, 5, 3",
+    "1, 4, 2, 5, 3",
+    "4, 1, 2, 3, 5"
+   ],
+   "e": "Qobiq ostida yuqori mantiyaning astenosfera qatlami, so'ng quyi mantiya, suyuq tashqi yadro va qattiq ichki yadro joylashgan."
+  },
+  {
+   "b": "Yer qobig'ining geologik tuzilishi",
+   "q": "Kesimda qiya yotgan A qatlamlari ustida nomuvofiqlik yuzasi orqali gorizontal B qatlamlari yotadi, ikkala kompleksni esa dayka kesib o'tgan. Hodisalarni sodir bo'lish tartibida joylashtiring: 1) B qatlamlarining to'planishi; 2) eroziya va nomuvofiqlik yuzasining hosil bo'lishi; 3) A qatlamlarining burmalanib qiyalanishi; 4) daykaning yorib kirishi; 5) A qatlamlarining to'planishi",
+   "a": [
+    "5, 3, 2, 1, 4",
+    "5, 2, 3, 1, 4",
+    "5, 3, 2, 4, 1",
+    "3, 5, 2, 1, 4"
+   ],
+   "e": "A qatlamlari to'planib burmalanadi, yemiriladi, ustidan B qatlamlari yotadi, ikkalasini kesgan dayka esa eng yosh hodisadir."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Neft o'simlik qoldiqlaridan yer osti issiqligi ta'sirida hosil bo'lgan degan fikrni dastlabki olimlardan biri sifatida XVIII asrda bildirgan olim kim?",
+   "a": [
+    "M.V.Lomonosov",
+    "D.I.Mendeleyev",
+    "I.M.Gubkin",
+    "V.D.Sokolov"
+   ],
+   "e": "M.V.Lomonosov 1763-yilda \"Yer qatlamlari haqida\" asarida neftning organik qoldiqlardan issiqlik ta'sirida hosil bo'lishi haqidagi g'oyani bildirgan."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "\"Neft hosil bo'lishining bosh fazasi\" tushunchasini ilmiy asoslab, cho'kindi-migratsion nazariyani rivojlantirgan olim kim?",
+   "a": [
+    "N.B.Vassoyevich",
+    "N.A.Kudryavtsev",
+    "V.D.Sokolov",
+    "D.I.Mendeleyev"
+   ],
+   "e": "N.B.Vassoyevich organik moddaning katagenezda ma'lum chuqurlik oralig'ida intensiv neft hosil qilishini — bosh fazani asoslagan."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Neftda xlorofill va gemin hosilalari bo'lgan porfirinlarning topilishi qaysi xulosaga asos bo'ladi?",
+   "a": [
+    "Neftning boshlang'ich materiali tirik organizmlar qoldiqlari bo'lgan va u nisbatan past haroratda hosil bo'lgan",
+    "Neft Yer mantiyasidagi uglerod va vodoroddan yuqori harorat va bosimda sintez qilingan",
+    "Neft Yer paydo bo'lish davrida kosmik gaz-chang bulutidagi uglevodorodlardan to'plangan",
+    "Neft temir va boshqa metallar karbidlarining yer osti suvlari bilan reaksiyasida hosil bo'lgan"
+   ],
+   "e": "Porfirinlar o'simlik xlorofilli va qon geminidan kelib chiqadi hamda yuqori haroratda parchalanadi, bu organik va past haroratli genezisni ko'rsatadi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Neftning optik faolligi (qutblangan nur tekisligini burishi) organik nazariya foydasiga dalil hisoblanishining sababi nima?",
+   "a": [
+    "Optik faol moddalar tabiatda asosan tirik organizmlar faoliyati natijasida hosil bo'ladi",
+    "Optik faollik faqat yuqori harorat va bosimda sintez qilingan moddalarga xos bo'ladi",
+    "Optik faol moddalar magmatik eritmalardan kristallanish jarayonida paydo bo'ladi",
+    "Optik faollik neftga kollektor jinsining minerallari bilan ta'sirlashuvidan o'tadi"
+   ],
+   "e": "Optik faol (xiral) birikmalar biologik jarayonlar mahsuli bo'lib, ularning neftda bo'lishi organik manbani ko'rsatadi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Kristall fundamentning yoriqli jinslarida sanoat ahamiyatiga ega neft uyumi topildi. Organik nazariya tarafdorlari bu faktni qanday izohlaydi?",
+   "a": [
+    "Neft fundamentga yondosh yoki uni qoplagan cho'kindi qatlamlardagi ona jinslardan migratsiya qilib kelgan",
+    "Neft fundament jinslaridagi magmatik minerallarning parchalanishidan joyida hosil bo'lgan",
+    "Neft mantiyadan chuqur yoriqlar bo'ylab ko'tarilgan abiogen uglevodorodlardan iborat",
+    "Neft fundament jinslari hosil bo'lgan vaqtda ular bilan bir vaqtda kristallangan"
+   ],
+   "e": "Organik nazariyaga ko'ra fundament faqat tuzoq va kollektor vazifasini bajaradi, neft esa qo'shni cho'kindi ona jinslardan migratsiya qiladi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Qidiruv amaliyotida organik (cho'kindi-migratsion) nazariyaning asosiy ustunligi nimada?",
+   "a": [
+    "Neftgazlilikni cho'kindi havzalar, ona jinslar va ularning yetilganligi bilan bog'lab, oldindan prognoz qilish imkonini beradi",
+    "Neft va gaz uyumlarini faqat chuqur yoriqlar va magmatik o'choqlar bo'ylab izlash zarurligini asoslab beradi",
+    "Kristall fundamentning har qanday qismida chuqurlikdan qat'i nazar uyum bo'lishini ko'rsatadi",
+    "Qidiruv ishlarida seysmik razvedka va quduq geofizikasidan foydalanish zaruratini bekor qiladi"
+   ],
+   "e": "Organik nazariya qidiruvni ona jins, uning yetilganligi, migratsiya yo'llari va tuzoqlarni tahlil qilishga asoslab, prognozni ilmiy asosli qiladi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Kern namunasiga sovuq suyultirilgan xlorid kislota tomizilganda qaynash kuzatilmadi, uning kukuniga tomizilganda esa sust qaynash boshlandi. Bu qaysi jins?",
+   "a": [
+    "Dolomit",
+    "Ohaktosh",
+    "Angidrit",
+    "Kvarsli qumtosh"
+   ],
+   "e": "Ohaktosh sovuq HCl bilan kuchli qaynaydi, dolomit esa faqat kukun holida yoki qizdirilgan kislotada sust reaksiyaga kirishadi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Donalari 0,1–1 mm o'lchamdagi kvars bo'laklaridan iborat va karbonat sement bilan sementlangan jins qanday ataladi?",
+   "a": [
+    "Qumtosh",
+    "Alevrolit",
+    "Argillit",
+    "Konglomerat"
+   ],
+   "e": "Psammit o'lchamidagi (0,1–1 mm) bo'laklardan tashkil topgan sementlangan jins qumtosh deyiladi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Yopiq lagunada kuchli bug'lanish sharoitida asosan qaysi jinslar to'planadi?",
+   "a": [
+    "Gips, angidrit va tosh tuz",
+    "Kvarsli qumtosh va konglomerat",
+    "Rifogen ohaktosh va yozuv bo'ri",
+    "Diatomit va radiolyarit"
+   ],
+   "e": "Bug'lanish natijasida suvdagi tuzlar konsentratsiyasi oshib, sulfat va xlorid tuzlari — gips, angidrit, tosh tuz cho'kadi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Ohaktoshning dolomitlanishi natijasida jins g'ovakligi ortishi mumkin. Buning sababi nima?",
+   "a": [
+    "Dolomitning molyar hajmi kalsitnikidan kichik bo'lgani uchun almashinishda bo'shliqlar hosil bo'ladi",
+    "Dolomit kalsitdan yumshoqroq bo'lgani uchun tektonik kuchlar ta'sirida osonroq yoriladi",
+    "Dolomitlanishda magniy ionlari g'ovak devorlarini eritib, jins zichligini oshiradi",
+    "Dolomitlanish faqat yer yuzasida kechib, nurash jarayonlari bilan birga davom etadi"
+   ],
+   "e": "Kalsitning dolomit bilan almashinishida qattiq faza hajmi taxminan 12–13 % ga kamayib, ikkilamchi g'ovaklik paydo bo'ladi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Qumtosh donalari yaxshi dumaloqlangan va yaxshi saralangan. Bu nimani ko'rsatadi?",
+   "a": [
+    "Material uzoq masofaga tashilgan va uzoq vaqt qayta ishlangan",
+    "Material ona jins yonida, deyarli tashilmasdan to'plangan",
+    "Cho'kindi muzlik ta'sirida tez va saralanmasdan to'plangan",
+    "Cho'kindi faqat kimyoviy yo'l bilan eritmadan cho'kkan"
+   ],
+   "e": "Uzoq tashilish va to'lqinlar ta'sirida donalar silliqlanadi va o'lchami bo'yicha saralanadi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "\"Fatsiya\" tushunchasining to'g'ri ta'rifini ko'rsating.",
+   "a": [
+    "Ma'lum sharoitda to'plangan, o'ziga xos litologik va paleontologik belgilarga ega bo'lgan cho'kindi majmuasi",
+    "Bir xil geologik yoshga ega bo'lgan, butun havza bo'ylab tarqalgan jinslar qatlamlarining majmuasi",
+    "Tektonik harakatlar natijasida burmalangan va metamorfizmga uchragan qatlamlar to'plami",
+    "Quduq kesimida GIS diagrammalari bo'yicha ajratilgan bir xil qarshilikka ega intervallar to'plami"
+   ],
+   "e": "Fatsiya cho'kindi to'plangan fizik-geografik sharoitni aks ettiruvchi litologik va paleontologik belgilar majmuasidir."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Diagenez bosqichida cho'kindida qanday jarayonlar ustunlik qiladi?",
+   "a": [
+    "Cho'kindining zichlanishi, suvsizlanishi, sementlanishi va bakteriyalar ishtirokidagi o'zgarishlar",
+    "Jinslarning to'liq qayta kristallanishi va yangi metamorfik minerallarning hosil bo'lishi",
+    "Ona jinslarning nurashi, bo'laklarning tashilishi va havza tubida saralanishi",
+    "Kerogenning yuqori haroratda termik destruksiyalanib, quruq gaz hosil qilishi"
+   ],
+   "e": "Diagenezda cho'kindi jinsga aylanadi: zichlanadi, suvsizlanadi, sementlanadi va organik modda bakterial o'zgaradi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Neft hosil bo'lishining organik nazariyasi foydasiga dalillarni tanlang: 1) neftda porfirinlar mavjudligi; 2) uyumlarning deyarli barchasi cho'kindi jinslarda joylashgani; 3) neftda steran va gopan kabi biomarkerlar uchrashi; 4) metall karbidlarining suv bilan reaksiyasida uglevodorod hosil bo'lishi; 5) kosmik jismlarda uglevodorodlar topilishi; 6) neftning optik faolligi",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 4, 6",
+    "1, 2, 3, 5",
+    "3, 4, 5, 6"
+   ],
+   "e": "Optik faollik, porfirinlar, biomarkerlar va cho'kindi havzalar bilan bog'liqlik organik nazariyani, karbid va kosmik faktlar esa anorganik qarashlarni qo'llab-quvvatlaydi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Organogen (biogen) jinslarni tanlang: 1) diatomit; 2) argillit; 3) toshko'mir; 4) tosh tuz; 5) kvarsli qumtosh; 6) rifogen ohaktosh",
+   "a": [
+    "1, 3, 6",
+    "1, 4, 6",
+    "1, 3, 5",
+    "2, 3, 6"
+   ],
+   "e": "Rif ohaktoshi, diatomit va toshko'mir organizmlar qoldiqlaridan hosil bo'ladi, qumtosh va argillit bo'lakli, tosh tuz esa xemogen jinsdir."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Diagenez bosqichiga xos jarayonlarni tanlang: 1) donalar orasining sementlanishi; 2) jinslarning to'liq qayta kristallanib, slanetsga aylanishi; 3) cho'kindining zichlanishi va suvsizlanishi; 4) bakteriyalar ta'sirida organik moddaning o'zgarishi; 5) jinslarning qisman erib, magma hosil qilishi",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 3",
+    "1, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Qayta kristallanib slanetsga aylanish metamorfizmga, erish esa magmatizmga xos, diagenez esa zichlanish, sementlanish va bakterial jarayonlarni o'z ichiga oladi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Neftning kelib chiqishi haqidagi gipotezalarni ularning mualliflariga moslang: 1) karbid gipotezasi; 2) kosmik gipoteza; 3) \"Neft haqida ta'limot\" va cho'kindi-migratsion nazariya; 4) magmatik gipoteza va a) D.I.Mendeleyev; b) I.M.Gubkin; c) N.A.Kudryavtsev; d) V.D.Sokolov",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Karbid gipotezasi Mendeleyevga, kosmik gipoteza Sokolovga, \"Neft haqida ta'limot\" Gubkinga, magmatik gipoteza Kudryavtsevga tegishli."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Bo'lakli jinslarni ularni tashkil etuvchi bo'laklar o'lchamiga moslang: 1) konglomerat; 2) qumtosh; 3) alevrolit; 4) argillit va a) bir necha millimetrdan yirik dumaloqlangan bo'laklar; b) 0,01–0,1 mm; c) 0,01 mm dan mayda; d) 0,1–1 mm",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Konglomerat yirik dumaloq bo'laklardan, qumtosh psammit, alevrolit alevrit, argillit esa pelit o'lchamidagi zarralardan iborat."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Minerallarni ularning kimyoviy formulasiga moslang: 1) kalsit; 2) dolomit; 3) angidrit; 4) gips va a) CaSO₄·2H₂O; b) CaMg(CO₃)₂; c) CaCO₃; d) CaSO₄",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Kalsit CaCO₃, dolomit CaMg(CO₃)₂, angidrit suvsiz CaSO₄, gips esa suvli CaSO₄·2H₂O dir."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Litogenez bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) diagenez; 2) katagenez; 3) metagenez; 4) sedimentogenez (nurash, tashilish, cho'kish)",
+   "a": [
+    "4, 1, 2, 3",
+    "4, 2, 1, 3",
+    "1, 4, 2, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Cho'kindi avval hosil bo'ladi (sedimentogenez), so'ng jinsga aylanadi (diagenez), chuqurlikda o'zgaradi (katagenez) va metagenezga o'tadi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Neftning kelib chiqishi haqidagi g'oyalarni ular ilgari surilgan vaqt tartibida joylashtiring: 1) I.M.Gubkinning \"Neft haqida ta'limot\" asari; 2) D.I.Mendeleyevning karbid gipotezasi; 3) V.D.Sokolovning kosmik gipotezasi; 4) M.V.Lomonosovning o'simlik qoldiqlaridan hosil bo'lish g'oyasi",
+   "a": [
+    "4, 2, 3, 1",
+    "4, 3, 2, 1",
+    "2, 4, 3, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "Lomonosov g'oyasi XVIII asrda (1763), Mendeleyev gipotezasi 1877-yilda, Sokolov gipotezasi 1889-yilda, Gubkin asari esa 1932-yilda e'lon qilingan."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "\"Ona jins\" tushunchasining to'g'ri ta'rifini ko'rsating.",
+   "a": [
+    "Uglevodorodlar hosil qilgan va ularni chiqarib bergan yoki bera oladigan, organik moddaga boy mayda donali jins",
+    "Uglevodorodlarni o'z g'ovaklarida saqlay oladigan va ularni bosim farqida o'tkaza oladigan g'ovak jins",
+    "Uyum ustida joylashib, uglevodorodlarning yuqoriga harakatlanishiga to'sqinlik qiluvchi o'tkazmas jins",
+    "Cho'kindi havza tagida yotgan, metamorfizmga uchragan kristall fundament jinslari majmuasi"
+   ],
+   "e": "Ona jins dispers organik moddaga boy bo'lib, katagenezda uglevodorod hosil qiladi va ularni kollektorlarga chiqarib beradi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Gilli ona jinslarda organik uglerodning (Corg) neft-gaz hosil qilish uchun odatda qabul qilinadigan minimal miqdori qancha?",
+   "a": [
+    "0,5 %",
+    "5 %",
+    "0,05 %",
+    "20 %"
+   ],
+   "e": "Gilli jinslar uchun Corg ≈ 0,5 % ona jins sifatidagi minimal chegara hisoblanadi, 1–2 % dan yuqori qiymat esa yaxshi potensialni bildiradi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Cho'kindi jinsdagi organik erituvchilarda erimaydigan dispers organik modda qanday ataladi?",
+   "a": [
+    "Kerogen",
+    "Bitumoid",
+    "Asfalten",
+    "Gumin kislotasi"
+   ],
+   "e": "Kerogen organik erituvchilarda erimaydi, bitumoidlar esa erituvchilar (masalan, xloroform) bilan ajratib olinadi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Ona jins kerogenida H/C ≈ 1,6, O/C ≈ 0,05 bo'lib, u asosan ko'l suvo'tlari qoldiqlaridan hosil bo'lgan. Bu kerogen qaysi tipga mansub va asosan nima hosil qiladi?",
+   "a": [
+    "I tip; asosan neft hosil qiladi",
+    "III tip; asosan gaz hosil qiladi",
+    "II tip; faqat quruq gaz hosil qiladi",
+    "IV tip; uglevodorod hosil qilmaydi"
+   ],
+   "e": "Vodorodga boy, kislorodi kam, suvo'tlaridan hosil bo'lgan kerogen I tip (sapropel) bo'lib, yuqori neft potensialiga ega."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Kontinental yuksak o'simliklar qoldiqlaridan hosil bo'lgan gumus tipidagi kerogen katagenezda asosan nimani generatsiya qiladi?",
+   "a": [
+    "Asosan gaz",
+    "Asosan yengil neft",
+    "Asosan og'ir neft",
+    "Faqat bitum va asfalt"
+   ],
+   "e": "III tip (gumus) kerogen vodorodga kambag'al bo'lib, asosan gaz hosil qiladi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Kerogen tiplarini ajratishda qo'llaniladigan Van Krevelen diagrammasi qaysi parametrlar asosida quriladi?",
+   "a": [
+    "Atom nisbatlari H/C va O/C",
+    "Corg va bitumoid miqdori",
+    "Ro va Tmax qiymatlari",
+    "S1 va S3 piroliz cho'qqilari"
+   ],
+   "e": "Van Krevelen diagrammasi H/C va O/C atom nisbatlari bo'yicha kerogen tipi va uning yetilish yo'nalishini ko'rsatadi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Ona jins namunasida vitrinitning nur qaytarish ko'rsatkichi Ro = 0,9 % ekani aniqlandi. Ona jins katagenezning qaysi zonasida joylashgan?",
+   "a": [
+    "Neft hosil bo'lish zonasi (neft darchasi)",
+    "Yetilmagan, diagenetik zona",
+    "Quruq gaz hosil bo'lish zonasi",
+    "Uglevodorod potensiali tugagan metagenez zonasi"
+   ],
+   "e": "Ro ning taxminan 0,5–1,3 % oralig'i neft hosil bo'lishining asosiy zonasiga to'g'ri keladi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Havzada yer yuzasidagi o'rtacha harorat 15 °C, geotermik gradient 3 °C/100 m. Neft darchasini 60–150 °C deb hisoblasak, ona jins qaysi chuqurlik oralig'ida neft generatsiya qiladi?",
+   "a": [
+    "1,5–4,5 km",
+    "2,0–5,0 km",
+    "0,5–1,5 km",
+    "4,5–7,5 km"
+   ],
+   "e": "(60 − 15)/0,03 = 1500 m va (150 − 15)/0,03 = 4500 m, demak neft darchasi 1,5–4,5 km chuqurlikka to'g'ri keladi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Piroliz natijasida S2 = 12 mg UV/g jins, Corg = 3 % aniqlandi. Vodorod indeksi (HI) qancha?",
+   "a": [
+    "400 mg UV/g Corg",
+    "4 mg UV/g Corg",
+    "36 mg UV/g Corg",
+    "250 mg UV/g Corg"
+   ],
+   "e": "HI = S2/Corg·100 = 12/3·100 = 400 mg UV/g Corg."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Rock-Eval pirolizida ona jins namunasi uchun Tmax = 445 °C olindi. Bu qiymat organik moddaning qanday holatini bildiradi?",
+   "a": [
+    "Organik modda yetilgan, neft darchasida",
+    "Organik modda yetilmagan, diagenez bosqichida",
+    "Organik modda o'ta yetilgan, quruq gaz zonasida",
+    "Organik modda faqat biogen gaz hosil qiluvchi bosqichda"
+   ],
+   "e": "Tmax ning taxminan 435–465 °C oralig'i neft generatsiyasining asosiy zonasiga mos keladi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Organik moddaning cho'kindida saqlanib qolishi uchun eng qulay sharoit qaysi?",
+   "a": [
+    "Kislorodsiz tub suvlari, sust suv almashinuvi va mayda donali gilli cho'kindining to'planishi",
+    "Kuchli to'lqinlar, kislorodga boy suvlar va yirik donali qumli cho'kindining tez to'planishi",
+    "Yuqori haroratli quruq iqlim, qizil rangli oksidlangan kontinental cho'kindilar to'planishi",
+    "Faol daryo oqimlari, doimiy eroziya va cho'kindining qayta yuvilib turishi sharoiti"
+   ],
+   "e": "Qaytaruvchi muhitda organik modda oksidlanmaydi, mayda donali gilli cho'kindi esa uni tez ko'mib saqlaydi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Ona jinslar odatda to'q kulrang yoki qora rangda bo'lishining asosiy sababi nima?",
+   "a": [
+    "Organik modda va qaytaruvchi muhitda hosil bo'lgan mayda dispers piritning ko'pligi",
+    "Temir oksidlari va gidroksidlarining yuqori konsentratsiyasi va oksidlovchi muhit",
+    "Kvars va dala shpati donalarining ko'pligi hamda karbonat sementning yo'qligi",
+    "Vulqon kuli va magnetit zarralarining jins tarkibida ustunlik qilishi"
+   ],
+   "e": "Qora rang dispers organik modda va qaytaruvchi sharoitda hosil bo'ladigan pirit bilan bog'liq."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "G'arbiy Sibirdagi yuqori yura davriga mansub, dunyoga mashhur boy ona jins (neftli slanets) svitasi qaysi?",
+   "a": [
+    "Bajenov svitasi",
+    "Domanik gorizonti",
+    "Maykop seriyasi",
+    "Menilit svitasi"
+   ],
+   "e": "Bajenov svitasi G'arbiy Sibirning asosiy ona jinsi bo'lib, yuqori yura yoshiga ega."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Diagenez bosqichida sayoz chuqurlikda bakteriyalar faoliyati natijasida qanday gaz hosil bo'ladi?",
+   "a": [
+    "Biogen metan (quruq gaz)",
+    "Yog'li gaz va kondensat",
+    "Termogen etan va propan",
+    "Vodorod va geliy"
+   ],
+   "e": "Past haroratli sayoz zonada metanogen bakteriyalar organik moddadan asosan metan hosil qiladi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Havzada ona jins qalin va Corg ga boy, ammo vitrinit nur qaytarish ko'rsatkichi Ro = 0,35 %. Qanday xulosa chiqarish to'g'ri?",
+   "a": [
+    "Ona jins hali yetilmagan, unda sezilarli neft generatsiyasi boshlanmagan",
+    "Ona jins o'ta yetilgan, uning neft potensiali to'liq sarflangan",
+    "Ona jins neft darchasining eng intensiv generatsiya qismida joylashgan",
+    "Ona jins quruq gaz zonasida bo'lib, faqat metan generatsiya qiladi"
+   ],
+   "e": "Ro < 0,5 % organik moddaning yetilmaganini ko'rsatadi, termogen neft generatsiyasi hali boshlanmagan."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Havzada ikki ona jins aniqlangan: A — II tip kerogen, Ro = 0,8 %; B — III tip kerogen, Ro = 1,6 %. Ulardan qanday uglevodorodlar kutiladi?",
+   "a": [
+    "A dan asosan neft, B dan asosan gaz",
+    "A dan asosan gaz, B dan asosan neft",
+    "Ikkala jinsdan ham og'ir, smolali neft",
+    "Ikkalasi ham uglevodorod bermaydi"
+   ],
+   "e": "II tip kerogen neft darchasida neft beradi, III tip kerogen esa yuqori yetilganlikda asosan gaz hosil qiladi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Ona jinsdan uglevodorodlarning birlamchi migratsiyasini ta'minlovchi asosiy omil qaysi?",
+   "a": [
+    "Jinsning zichlanishi va generatsiya hisobiga bosim ortib, mikroyoriqlar hosil bo'lishi",
+    "Uglevodorodlarning suvdan yengilligi tufayli kollektor bo'ylab yuqoriga suzib chiqishi",
+    "Kollektordagi kapillyar kuchlarning uglevodorodlarni tuzoqqa tortib olishi",
+    "Qatlam suvlarining gidrodinamik oqimi bilan uglevodorodlarning tuzoqqa olib borilishi"
+   ],
+   "e": "Ona jins o'tkazuvchanligi juda past bo'lgani uchun birlamchi migratsiya zichlanish va generatsiyadan bosim ortib, mikroyoriqlar paydo bo'lishi hisobiga kechadi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Lopatinning vaqt-harorat indeksi (TTI) usuli qanday qonuniyatga asoslangan?",
+   "a": [
+    "Organik moddaning yetilishi harorat va shu haroratda bo'lish vaqtiga bog'liq, har 10 °C da reaksiya tezligi taxminan ikki barobar ortadi",
+    "Organik moddaning yetilishi faqat ona jinsning hozirgi yotish chuqurligiga bog'liq bo'lib, isitilish vaqti uni o'zgartirmaydi",
+    "Organik moddaning yetilishi faqat qatlam bosimiga bog'liq bo'lib, bosim har 10 MPa ga ortganda reaksiya tezligi ikki barobar oshadi",
+    "Organik moddaning yetilishi faqat kerogen tipiga bog'liq, I tip kerogen har qanday haroratda bir xil tezlikda yetiladi"
+   ],
+   "e": "TTI usuli haroratning har 10 °C ga ortishida reaksiya tezligi ikki marta oshishini hisobga olib, vaqt va harorat ta'sirini birgalikda baholaydi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Neft generatsiyasining asosiy qismi litogenezning qaysi bosqichiga to'g'ri keladi?",
+   "a": [
+    "Katagenez",
+    "Diagenez",
+    "Sedimentogenez",
+    "Gipergenez"
+   ],
+   "e": "Kerogenning termik destruksiyasi va neft hosil bo'lishi chuqur cho'kish davridagi katagenezda kechadi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Yaxshi ona jinsga xos ko'rsatkichlarni tanlang: 1) yirik donali yaxshi saralangan qumtosh; 2) Corg miqdorining yuqoriligi (1–2 % dan ortiq); 3) II tip kerogen; 4) vodorod indeksining yuqoriligi; 5) Ro = 0,6–1,3 %; 6) qizil rangli oksidlangan jinslar",
+   "a": [
+    "2, 3, 4, 5",
+    "2, 3, 4, 6",
+    "1, 3, 4, 5",
+    "1, 2, 5, 6"
+   ],
+   "e": "Yaxshi ona jins organik moddaga boy, neftga moyil kerogenli, yetilgan va vodorod indeksi yuqori bo'ladi, oksidlangan va qumli jinslar esa bunday emas."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Organik moddaning to'planishi va saqlanishiga qulay omillarni tanlang: 1) yirik bo'lakli materialning tez cho'kishi; 2) kuchli to'lqinlar va faol oksidlanish; 3) suv havzasining yuqori bioproduktivligi; 4) kislorodsiz tub suvlari; 5) mayda donali cho'kindining to'planishi",
+   "a": [
+    "3, 4, 5",
+    "2, 3, 4",
+    "1, 4, 5",
+    "2, 3, 5"
+   ],
+   "e": "Ko'p organik modda hosil bo'lishi, qaytaruvchi muhit va gilli cho'kindi uning saqlanishini ta'minlaydi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Organik moddaning termik yetilganlik ko'rsatkichlarini tanlang: 1) kollektorning o'tkazuvchanligi; 2) qatlam suvining minerallashuvi; 3) Rock-Eval pirolizidagi Tmax; 4) spora va changlarning rangi (termik o'zgarish indeksi); 5) vitrinitning nur qaytarish ko'rsatkichi",
+   "a": [
+    "3, 4, 5",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Ro, Tmax va spora-chang rangi organik moddaning qizish darajasini aks ettiradi, o'tkazuvchanlik va minerallashuv esa yetilganlik ko'rsatkichi emas."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Birlamchi migratsiya mexanizmlarini tanlang: 1) diffuziya; 2) zichlanish natijasida flyuidlarning siqib chiqarilishi; 3) tuzoqdagi gravitatsion ajralish; 4) generatsiya hisobiga bosim ortib, mikroyoriqlar hosil bo'lishi; 5) suzuvchanlik kuchi bilan kollektor bo'ylab ko'tarilish",
+   "a": [
+    "1, 2, 4",
+    "2, 4, 5",
+    "3, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Suzuvchanlik bilan kollektor bo'ylab harakat ikkilamchi migratsiyaga, gravitatsion ajralish esa uyum ichidagi jarayonga tegishli."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Kerogen tiplarini ularning manbai va asosiy mahsulotiga moslang: 1) I tip; 2) II tip; 3) III tip; 4) IV tip va a) ko'l suvo'tlari, asosan neft; b) quruqlik yuksak o'simliklari, asosan gaz; c) qayta oksidlangan inert organik modda, deyarli uglevodorod bermaydi; d) dengiz planktoni, neft va gaz",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "I tip ko'l suvo'tlaridan, II tip dengiz planktonidan, III tip quruqlik o'simliklaridan hosil bo'ladi, IV tip esa inert moddadir."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Vitrinit nur qaytarish ko'rsatkichi (Ro) oraliqlarini katagenez zonalariga moslang: 1) Ro < 0,5 %; 2) Ro = 0,5–1,3 %; 3) Ro = 1,3–2,0 %; 4) Ro > 2,0 % va a) yetilmagan zona, biogen gaz; b) neft darchasi; c) yog'li gaz va kondensat zonasi; d) quruq gaz (metan) zonasi",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "Yetilganlik ortishi bilan generatsiya biogen gazdan neftga, so'ng kondensat va quruq gazga o'tadi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Rock-Eval piroliz parametrlarini ularning ma'nosiga moslang: 1) S1; 2) S2; 3) S3; 4) Tmax va a) S2 cho'qqisi maksimumiga mos harorat; b) kerogen parchalanishida ajraladigan CO₂ miqdori; c) jinsda mavjud erkin uglevodorodlar; d) kerogen krekingidan hosil bo'ladigan uglevodorodlar miqdori",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "S1 erkin uglevodorodlarni, S2 qoldiq generatsiya potensialini, S3 kislorodli birikmalarni, Tmax esa yetilganlikni ko'rsatadi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Cho'kish chuqurligi va harorat ortib borishi bilan hosil bo'ladigan uglevodorodlarni ketma-ketlikda joylashtiring: 1) termogen quruq metan; 2) biogen metan; 3) neft; 4) yog'li gaz va kondensat",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Sayozda biogen metan, neft darchasida neft, chuqurroqda kondensat va yog'li gaz, eng chuqurda quruq metan hosil bo'ladi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Organik moddaning uglevodorodlarga aylanish yo'lini ketma-ketlikda joylashtiring: 1) organik qoldiqlarning cho'kindi bilan ko'milishi; 2) uglevodorodlarning ona jinsdan chiqishi; 3) katagenezda kerogenning termik destruksiyasi; 4) havzada biomassaning hosil bo'lishi; 5) diagenezda organik moddaning kerogenga aylanishi",
+   "a": [
+    "4, 1, 5, 3, 2",
+    "4, 5, 1, 3, 2",
+    "1, 4, 5, 3, 2",
+    "4, 1, 3, 5, 2"
+   ],
+   "e": "Biomassa hosil bo'ladi, ko'miladi, diagenezda kerogenga aylanadi, katagenezda parchalanadi va hosil bo'lgan uglevodorodlar ona jinsdan chiqadi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Ona jinsni geokimyoviy baholash bosqichlarini mantiqiy ketma-ketlikda joylashtiring: 1) termik yetilganlikni aniqlash (Ro, Tmax); 2) hosil bo'lgan va chiqarilgan uglevodorodlar hajmini havza modeli asosida baholash; 3) kerogen tipini aniqlash (piroliz, H/C); 4) organik uglerod miqdorini aniqlash",
+   "a": [
+    "4, 3, 1, 2",
+    "4, 1, 3, 2",
+    "3, 4, 1, 2",
+    "4, 3, 2, 1"
+   ],
+   "e": "Avval organik modda miqdori, so'ng uning sifati (tipi), keyin yetilganligi aniqlanadi va shular asosida generatsiya hajmi baholanadi."
+  },
+  {
+   "b": "Cho'kindi jinslar",
+   "q": "Neftning kelib chiqishi haqidagi anorganik gipotezalarga ko'ra uglevodorodlarning asosiy manbai nima hisoblanadi?",
+   "a": [
+    "Yer chuqurliklaridagi uglerod va vodoroddan yuqori harorat va bosimda anorganik sintez",
+    "Dengiz planktoni qoldiqlarining qaytaruvchi muhitda to'planib, kerogenga aylanishi",
+    "Quruqlik o'simliklari qoldiqlarining torf va ko'mir bosqichlari orqali o'zgarishi",
+    "Ko'l suvo'tlarining sapropel holida to'planib, katagenezda parchalanishi"
+   ],
+   "e": "Anorganik gipotezalar (karbid, kosmik, magmatik) neftni organik moddaga bog'lamay, chuqurlikdagi uglerod va vodoroddan sintezlangan deb hisoblaydi."
+  },
+  {
+   "b": "Neft va gaz konlarining shakllanishi",
+   "q": "Cho'kish davom etib, neft uyumi 180–200 °C dan yuqori haroratga duchor bo'ldi. Uyumdagi neft bilan qanday o'zgarish ro'y beradi?",
+   "a": [
+    "Neft krekinglanib, gaz va yengil uglevodorodlarga, qoldig'i esa pirobitumga aylanadi",
+    "Neftning zichligi va smolalar miqdori ortib, u og'ir asfaltsimon bitumga aylanadi",
+    "Neft o'zgarmasdan saqlanadi, faqat undagi erigan gaz miqdori kamayib boradi",
+    "Neft yana kerogenga aylanib, ona jins tarkibiga qaytadan biriktiriladi"
+   ],
+   "e": "Yuqori haroratda neft termik krekingga uchrab, gaz va kondensat hosil qiladi, uglerodga boy qoldiq esa pirobitum sifatida qoladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "\"Kollektor jins\" tushunchasining to'g'ri ta'rifini ko'rsating.",
+   "a": [
+    "Neft, gaz va suvni o'z bo'shliqlarida saqlay oladigan hamda bosim farqi ostida ularni o'tkaza oladigan jins",
+    "Organik moddaga boy bo'lib, katagenez jarayonida uglevodorodlar hosil qiladigan mayda donali jins",
+    "Uglevodorodlarning yuqoriga harakatlanishiga to'sqinlik qiluvchi, plastik va zich o'tkazmas jins",
+    "Uyumdagi neftning tarkibiy qismini tashkil etuvchi, organik erituvchilarda eriydigan modda"
+   ],
+   "e": "Kollektor ikki asosiy xossaga ega bo'lishi kerak: sig'imlilik (g'ovaklik) va o'tkazuvchanlik."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Zichlik karotaji bo'yicha qumtosh qatlamining hajmiy zichligi 2,32 g/cm³. Mineral skelet zichligi 2,65 g/cm³, g'ovaklardagi flyuid (filtrat) zichligi 1,0 g/cm³ bo'lsa, g'ovaklik koeffitsienti qancha?",
+   "a": [
+    "20 %",
+    "12,5 %",
+    "14,2 %",
+    "80 %"
+   ],
+   "e": "Kg = (ρsk − ρ)/(ρsk − ρf) = (2,65 − 2,32)/(2,65 − 1,0) = 0,33/1,65 = 0,20."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Akustik karotaj bo'yicha qumtoshda intervalli vaqt Δt = 290 mks/m. Skelet uchun Δtsk = 182 mks/m, suyuqlik uchun Δtf = 620 mks/m. Uayli tenglamasi bo'yicha g'ovaklik qancha?",
+   "a": [
+    "24,7 %",
+    "37,2 %",
+    "46,8 %",
+    "62,8 %"
+   ],
+   "e": "Kg = (Δt − Δtsk)/(Δtf − Δtsk) = (290 − 182)/(620 − 182) = 108/438 ≈ 0,247."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kollektor g'ovakligi 20 %, qatlam suvining solishtirma qarshiligi 0,05 Om·m, qatlamning haqiqiy qarshiligi 20 Om·m. Archi tenglamasi bo'yicha (a = 1, m = 2, n = 2) qatlamning neftga to'yinganligi qancha?",
+   "a": [
+    "75 %",
+    "25 %",
+    "94 %",
+    "6 %"
+   ],
+   "e": "R0 = Rw/Kg² = 0,05/0,04 = 1,25 Om·m, Kv = √(1,25/20) = 0,25, demak Kn = 1 − 0,25 = 0,75."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Suvga to'liq to'yingan qatlamning qarshiligi R0 = 2,0 Om·m, qatlam suvining qarshiligi Rw = 0,08 Om·m. Archi tenglamasi bo'yicha (a = 1, m = 2) g'ovaklik qancha?",
+   "a": [
+    "20 %",
+    "4 %",
+    "25 %",
+    "2,5 %"
+   ],
+   "e": "Rg = R0/Rw = 25, Kg = 1/√25 = 0,20."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Uzunligi 3 sm, kesim yuzasi 5 sm² bo'lgan kern namunasidan qovushqoqligi 1 mPa·s suyuqlik 2 atm bosim farqida 0,5 sm³/s sarf bilan o'tdi. Namunaning o'tkazuvchanligi qancha?",
+   "a": [
+    "150 mD",
+    "15 mD",
+    "1500 mD",
+    "6,7 mD"
+   ],
+   "e": "Darsi qonuni bo'yicha k = QμL/(AΔP) = 0,5·1·3/(5·2) = 0,15 D = 150 mD."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Gamma-karotaj ko'rsatkichi o'rganilayotgan qatlamda 60 birlik, toza qumtoshda 20 birlik, toza gilda 120 birlik. Gamma-karotaj gillilik indeksi qancha?",
+   "a": [
+    "0,40",
+    "0,33",
+    "0,50",
+    "0,60"
+   ],
+   "e": "IGK = (GK − GKmin)/(GKmax − GKmin) = (60 − 20)/(120 − 20) = 0,40."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kapillyar radiusi 1 mkm, sirt tarangligi 0,03 N/m, ho'llanish burchagi 0° bo'lsa, kapillyar bosim qancha bo'ladi (Pk = 2σcosθ/r)?",
+   "a": [
+    "0,06 MPa",
+    "0,03 MPa",
+    "0,6 MPa",
+    "6 MPa"
+   ],
+   "e": "Pk = 2·0,03·1/(1·10⁻⁶) = 60 000 Pa = 0,06 MPa."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Qoplovchi gilning kapillyar kirish bosimi 0,5 MPa, qatlam suvi zichligi 1050 kg/m³, neft zichligi 750 kg/m³. Bu qoplovchi ushlab tura oladigan neft ustunining maksimal balandligi taxminan qancha?",
+   "a": [
+    "170 m",
+    "68 m",
+    "49 m",
+    "17 m"
+   ],
+   "e": "h = Pk/((ρs − ρn)g) = 0,5·10⁶/(300·9,81) ≈ 170 m."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Geliy porozimetrida hajmi 20 sm³ bo'lgan namunaning mineral donalari hajmi 16 sm³ ekani aniqlandi. Namunaning ochiq g'ovakligi qancha?",
+   "a": [
+    "20 %",
+    "25 %",
+    "80 %",
+    "16 %"
+   ],
+   "e": "G'ovaklar hajmi 20 − 16 = 4 sm³, g'ovaklik 4/20 = 0,20."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Qatlam suvining qarshiligi 24 °C da 0,12 Om·m. Arps formulasi R2 = R1(T1 + 21,5)/(T2 + 21,5) bo'yicha 93 °C qatlam haroratidagi qarshiligi qancha?",
+   "a": [
+    "0,048 Om·m",
+    "0,031 Om·m",
+    "0,30 Om·m",
+    "0,12 Om·m"
+   ],
+   "e": "R2 = 0,12·(24 + 21,5)/(93 + 21,5) = 0,12·45,5/114,5 ≈ 0,048 Om·m."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Bir xil sharsimon donalardan iborat va bir xil usulda joylashgan ikki ideal modelda donalar diametri 0,1 mm va 1 mm. Ularning g'ovakligini solishtiring.",
+   "a": [
+    "G'ovakliklar teng, chunki ideal holatda g'ovaklik donalar o'lchamiga bog'liq emas",
+    "Yirik donali modelda g'ovaklik o'n barobar ortiq, chunki har bir bo'shliq hajmi kattaroq",
+    "Mayda donali model g'ovakroq, sababi undagi zarralar va oraliqlar soni ko'proq",
+    "Yirik donali modelda bo'shliq yuzasi diametr kvadratiga proporsional bo'lib, g'ovaklik 100 marta ortiq"
+   ],
+   "e": "G'ovaklik o'lchamsiz nisbat bo'lib, ideal modelda faqat joylashuv usuliga (kubik ≈ 47,6 %, romboedrik ≈ 26 %) bog'liq."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "G'ovakligi bir xil bo'lgan ikki qumtoshdan biri mayda, ikkinchisi yirik donali. Ularning o'tkazuvchanligi haqida qanday xulosa to'g'ri?",
+   "a": [
+    "Mayda donali qumtoshda g'ovak kanallari ingichka bo'lgani uchun o'tkazuvchanlik ancha past bo'ladi",
+    "G'ovaklik teng bo'lgani uchun ikkala qumtoshning o'tkazuvchanligi ham amalda bir xil bo'ladi",
+    "Mayda donali qumtoshda donalar soni ko'p bo'lgani uchun o'tkazuvchanlik yuqoriroq bo'ladi",
+    "O'tkazuvchanlik donalar o'lchamiga emas, faqat flyuidning qovushqoqligiga bog'liq bo'ladi"
+   ],
+   "e": "O'tkazuvchanlik g'ovak kanallari radiusining kvadratiga proporsional, shuning uchun mayda donali jinsda u keskin kamayadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kern namunasining havo bilan o'lchangan o'tkazuvchanligi suyuqlik bilan o'lchanganidan sezilarli yuqori chiqdi. Bu hodisa qanday ataladi va nimaga bog'liq?",
+   "a": [
+    "Klinkenberg effekti; past bosimda gaz molekulalarining g'ovak devorlarida sirpanishiga",
+    "Joul-Tomson effekti; gaz kengayganda uning sovushi va qovushqoqligi pasayishiga",
+    "Kapillyar gisterezis; namunaning bir necha marta to'yintirilib quritilishiga",
+    "Retrograd kondensatsiya; havo tarkibidagi namlikning g'ovaklarda kondensatlanishiga"
+   ],
+   "e": "Klinkenberg effektida past bosimdagi gaz devorlarda sirpanib o'tadi va o'tkazuvchanlik yuqoriroq ko'rinadi, shuning uchun tuzatish kiritiladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Karbonat kollektorda kern bo'yicha o'tkazuvchanlik 0,5 mD, quduqni gidrodinamik sinash bo'yicha esa 200 mD chiqdi. Bu farqning eng ehtimolli sababi nima?",
+   "a": [
+    "Qatlamda yoriqlar tizimi mavjud bo'lib, u kern namunalarida aks etmagan",
+    "Laboratoriyada Klinkenberg tuzatishi kiritilmay qolgani natijasida",
+    "Kern namunalari qatlamning eng yuqori o'tkazuvchan qismidan olingani",
+    "Quduq tubi zonasi burg'ilash eritmasi bilan ifloslanib, skin-effekt ortgani"
+   ],
+   "e": "Kichik kern namunalari yirik yoriqlarni qamrab olmaydi, gidrodinamik sinov esa yoriqlar tizimining umumiy o'tkazuvchanligini aks ettiradi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Nima sababdan tosh tuz eng ishonchli qoplovchi jins hisoblanadi?",
+   "a": [
+    "Yuqori plastikligi tufayli deformatsiyada yoriqlar hosil qilmaydi va amalda o'tkazmas",
+    "Zichligi juda katta bo'lgani uchun ustki qatlamlar bosimini to'liq ushlab turadi",
+    "Neft bilan kimyoviy reaksiyaga kirishib, uning harakatini to'xtatuvchi parda hosil qiladi",
+    "Yuqori g'ovakligi tufayli sizib chiqayotgan uglevodorodlarni o'z ichiga yutib oladi"
+   ],
+   "e": "Tosh tuz plastik oqadi, yoriqlar o'z-o'zidan bitib ketadi va uning o'tkazuvchanligi amalda nolga teng."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Bir xil qoplovchi ostida neft uyumi saqlanishi mumkin bo'lsa-da, gaz uyumi saqlanmasligi mumkin. Buning asosiy sababi nima?",
+   "a": [
+    "Gaz va suv zichliklari farqi katta bo'lgani uchun gaz ustunining suzish bosimi yuqori, gaz esa harakatchanroq",
+    "Gaz qoplovchi jins minerallari bilan kimyoviy reaksiyaga kirishib, ularni eritib yuboradi",
+    "Gaz neftga nisbatan qovushqoqroq bo'lgani uchun qoplovchiga katta bosim bilan ta'sir qiladi",
+    "Gaz uyumlari faqat sayoz chuqurlikda uchragani uchun qoplovchi jinslar yetarlicha zichlashmagan"
+   ],
+   "e": "Bir xil balandlikdagi gaz ustuni neftnikidan katta suzish bosimi hosil qiladi va kapillyar to'siqni osonroq yengadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Qatlam o'tkazuvchanligi pasayishi bilan uyumdagi SNK ustidagi o'tish zonasi qalinligi qanday o'zgaradi?",
+   "a": [
+    "Ortadi, chunki ingichka kanallarda kapillyar bosim yuqori bo'lib, suv balandroqqa ko'tariladi",
+    "Kamayadi, chunki past o'tkazuvchan jinsda suv harakatsiz bo'lib, o'tish zonasi yupqalashadi",
+    "O'zgarmaydi, chunki o'tish zonasi qalinligi faqat neft va suv zichliklari farqiga bog'liq",
+    "Kamayadi, chunki past o'tkazuvchan jinsda neftning qovushqoqligi kamayib, u pastga cho'kadi"
+   ],
+   "e": "Kapillyar bosim kanal radiusiga teskari proporsional, shuning uchun zich jinslarda suv kapillyar ko'tarilishi va o'tish zonasi kattaroq bo'ladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "\"Qoldiq (bog'langan) suv\" deganda nima tushuniladi?",
+   "a": [
+    "Kapillyar va molekulyar kuchlar bilan ushlanib, uyumni ishlatishda harakatlanmaydigan suv",
+    "Uyum ostida joylashgan va qatlam bo'ylab erkin harakatlanadigan kontur suvi",
+    "Qatlamni sun'iy suv bostirish uchun quduqlar orqali haydalgan chuchuk suv",
+    "Burg'ilash jarayonida qatlamga sizib kirgan burg'ilash eritmasi filtrati"
+   ],
+   "e": "Qoldiq suv donalar sirtida va mayda kanallarda ushlanib qoladi va neft bilan birga harakatga kelmaydi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Fazaviy (nisbiy) o'tkazuvchanlik qanday aniqlanadi?",
+   "a": [
+    "Berilgan faza uchun effektiv o'tkazuvchanlikning absolyut o'tkazuvchanlikka nisbati sifatida",
+    "Absolyut o'tkazuvchanlikning berilgan fazaning to'yinganlik koeffitsientiga ko'paytmasi sifatida",
+    "Gaz bilan o'lchangan o'tkazuvchanlikning suv bilan o'lchangan o'tkazuvchanlikka nisbati sifatida",
+    "Vertikal o'tkazuvchanlikning qatlam bo'ylab gorizontal o'tkazuvchanlikka nisbati sifatida"
+   ],
+   "e": "Nisbiy o'tkazuvchanlik bir necha faza mavjud bo'lganda ulardan biri uchun o'tkazuvchanlik absolyut qiymatning qancha qismini tashkil etishini ko'rsatadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Mikrozondlash diagrammasida qatlam qarshisida mikropotensial-zond ko'rsatkichi mikrogradient-zond ko'rsatkichidan yuqori (musbat orttirma). Bu nimani bildiradi?",
+   "a": [
+    "Qatlam qarshisida gil qobig'i hosil bo'lgan, ya'ni qatlam o'tkazuvchan kollektor",
+    "Qatlam zich, o'tkazmas jins bo'lib, quduq devori bo'shliqlarsiz silliq",
+    "Qatlam qarshisida katta kaverna hosil bo'lgan va zond devorga tegmagan",
+    "Qatlam gilli bo'lib, uning qarshiligi burg'ilash eritmasi qarshiligiga teng"
+   ],
+   "e": "Musbat orttirma gil qobig'i va filtrat kirgan zona mavjudligini, ya'ni o'tkazuvchan qatlamni ko'rsatadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kavernometriya bo'yicha qumtosh qatlami qarshisida quduq diametri doloto nominal diametridan kichik. Bu holatni qanday izohlash to'g'ri?",
+   "a": [
+    "Qatlam qarshisida gil qobig'i hosil bo'lgan, bu uning o'tkazuvchan kollektor ekanini ko'rsatadi",
+    "Qatlam zich va qattiq bo'lgani uchun doloto uni to'liq diametrda burg'ilay olmagan",
+    "Qatlam qarshisida quduq devori yemirilib, katta kaverna hosil bo'lgan",
+    "Qatlamdagi gilli minerallar suvni shimib bo'kib, quduqni toraytirgan"
+   ],
+   "e": "O'tkazuvchan qatlamga filtrat sizganda devorda gil qobig'i to'planadi va kavernomer diametri nominaldan kichik ko'rsatadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Qumtosh tarkibida dispers gil minerallari miqdori ortganda uning kollektorlik xossalari qanday o'zgaradi?",
+   "a": [
+    "Samarali g'ovaklik va o'tkazuvchanlik kamayadi, qoldiq suvga to'yinganlik ortadi",
+    "Samarali g'ovaklik va o'tkazuvchanlik ortadi, qoldiq suvga to'yinganlik kamayadi",
+    "Faqat umumiy g'ovaklik kamayadi, o'tkazuvchanlik va qoldiq suv o'zgarmaydi",
+    "Faqat o'tkazuvchanlik ortadi, chunki gil zarralari kanallarni silliqlaydi"
+   ],
+   "e": "Gil minerallari g'ovaklarni to'ldirib, kanallarni toraytiradi va katta miqdorda bog'langan suvni ushlab qoladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Bir xil fatsiyadagi qumtosh qatlamining g'ovakligi 1500 m chuqurlikda 25 %, 3500 m da esa 14 % ekani aniqlandi. Buning asosiy sababi qaysi?",
+   "a": [
+    "Chuqurlik ortishi bilan mexanik zichlanish va sementlanishning kuchayishi",
+    "Chuqurlik ortishi bilan donalar o'lchamining ikki barobar kichrayishi",
+    "Chuqurlikda karbonat sementning erib ketishi va ishqorlanish kuchayishi",
+    "Chuqurlikda qatlam suvining minerallashuvi kamayib, chuchuklashishi"
+   ],
+   "e": "Cho'kish bilan geostatik bosim va harorat ortib, donalar zichroq joylashadi va sementlanadi, natijada g'ovaklik kamayadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Gidrofil kollektorga xos xususiyat qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Jins sirti suv bilan afzal ho'llanadi va suv donalar sirtida yupqa plyonka hosil qiladi",
+    "Jins sirti neft bilan afzal ho'llanadi va neft donalar sirtiga mustahkam yopishadi",
+    "Jins sirti neft ham, suv bilan ham ho'llanmaydi, flyuidlar faqat yoriqlarda bo'ladi",
+    "Jins suvni shimib bo'kadi va o'tkazuvchanligi nolga teng bo'lib qoladi"
+   ],
+   "e": "Gidrofil jinsda ho'llanish burchagi kichik bo'lib, suv donalar sirtini qoplaydi, neft esa g'ovaklar markazida joylashadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Rif massivlari ko'pincha yuqori sifatli kollektor bo'lishining asosiy sababi nima?",
+   "a": [
+    "Organizmlar skeleti karkasi orasidagi birlamchi bo'shliqlar va keyingi ishqorlanish g'ovaklari",
+    "Rif jinslarining asosan yaxshi saralangan kvarsli qumlardan tarkib topganligi",
+    "Rif jinslarida dispers gil minerallarining ko'pligi va ularning bo'kish xususiyati",
+    "Rif massivlarining doimo tuz qatlamlari ostida va ular ichida joylashishi"
+   ],
+   "e": "Rif karkasidagi birlamchi bo'shliqlar va eritmalar ta'sirida hosil bo'lgan ikkilamchi g'ovaklar yuqori sig'im va o'tkazuvchanlik beradi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Yoriqli kollektorlarning o'ziga xos xususiyati qaysi javobda to'g'ri ifodalangan?",
+   "a": [
+    "Yoriqlar g'ovaklikka kam hissa qo'shsa-da, o'tkazuvchanlikni keskin oshiradi",
+    "Yoriqlar g'ovaklikni keskin oshirsa-da, o'tkazuvchanlikka deyarli ta'sir qilmaydi",
+    "Yoriqlar g'ovaklikni ham, o'tkazuvchanlikni ham bir xil darajada kamaytiradi",
+    "Yoriqli kollektorlar faqat qumtoshlarda uchrab, karbonatlarda hosil bo'lmaydi"
+   ],
+   "e": "Yoriqlar jins hajmining oz qismini egallaydi, ammo flyuidlar harakati uchun asosiy kanallarni hosil qiladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Qoplovchi jinsning izolyatsiyalash qobiliyatini baholashda eng muhim ko'rsatkich qaysi?",
+   "a": [
+    "Kapillyar kirish (siljish) bosimi",
+    "Umumiy g'ovaklik koeffitsienti",
+    "Organik uglerod miqdori",
+    "Tabiiy radioaktivlik darajasi"
+   ],
+   "e": "Qoplovchi uglevodorodlarni kapillyar to'siq hisobiga ushlaydi, shuning uchun uning kirish bosimi ushlanadigan ustun balandligini belgilaydi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kesimda o'tkazuvchan kollektorni ko'rsatuvchi geofizik belgilarni tanlang (chuchuk burg'ilash eritmasi): 1) PS egri chizig'ining manfiy anomaliyasi; 2) kavernomerda gil qobig'i belgisi; 3) mikrozondlarda musbat orttirma; 4) gamma-karotajning yuqori qiymatlari; 5) quduq diametrining keskin kattalashishi; 6) turli chuqurlikdagi zondlar qarshiliklarining farqlanishi (radial gradient)",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 3, 4",
+    "2, 3, 5, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "Filtrat kirishi PS anomaliyasi, gil qobig'i, qarshilikning radial o'zgarishi va mikrozond orttirmasini beradi, yuqori GK va kavernalar esa gillarga xos."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kollektorlarda ikkilamchi g'ovaklik hosil qiluvchi jarayonlarni tanlang: 1) dolomitlanish; 2) mexanik zichlanish; 3) tektonik yoriqlanish; 4) kvarsli sementlanish; 5) gil minerallarining g'ovaklarda o'sishi; 6) karbonatlarning ishqorlanishi (erishi)",
+   "a": [
+    "1, 3, 6",
+    "1, 4, 6",
+    "1, 2, 3",
+    "3, 5, 6"
+   ],
+   "e": "Erish, dolomitlanish va yoriqlanish bo'shliqlarni oshiradi, sementlanish, zichlanish va autigen gillar esa g'ovaklikni kamaytiradi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Yaxshi qoplovchi jinsga xos xususiyatlarni tanlang: 1) maydon bo'yicha keng va uzluksiz tarqalganlik; 2) kuchli yoriqlanganlik; 3) kapillyar kirish bosimining yuqoriligi; 4) plastiklik; 5) yuqori o'tkazuvchanlik",
+   "a": [
+    "1, 3, 4",
+    "2, 3, 4",
+    "1, 3, 5",
+    "1, 2, 4"
+   ],
+   "e": "Qoplovchi plastik, kapillyar to'sig'i yuqori va uzluksiz bo'lishi kerak, yoriqlar va o'tkazuvchanlik esa uning sifatini buzadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Bo'lakli kollektorlarning g'ovakligiga ta'sir etuvchi omillarni tanlang: 1) donalarning shakli va dumaloqligi; 2) donalarning joylashish usuli; 3) donalarning saralanganligi; 4) sementlanish darajasi; 5) ideal sharsimon donalarning absolyut o'lchami",
+   "a": [
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "G'ovaklik saralanganlik, joylashuv, sementlanish va donalar shakliga bog'liq, bir xil sharlar uchun esa ularning o'lchamiga bog'liq emas."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Jinsning absolyut o'tkazuvchanligi bog'liq bo'lgan omillarni tanlang: 1) g'ovak kanallarining radiusi; 2) kanallarning egri-bugriligi; 3) o'tayotgan flyuidning qovushqoqligi; 4) donalar o'lchami; 5) qatlamning umumiy qalinligi",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 2, 5"
+   ],
+   "e": "Absolyut o'tkazuvchanlik jinsning g'ovak tuzilishi xossasi bo'lib, flyuid qovushqoqligi va qatlam qalinligiga bog'liq emas."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "G'ovaklik turlarini ularning ta'rifiga moslang: 1) umumiy (absolyut) g'ovaklik; 2) ochiq g'ovaklik; 3) samarali (dinamik) g'ovaklik; 4) ikkilamchi g'ovaklik va a) o'zaro tutashgan bo'shliqlar hajmi; b) jins hosil bo'lgandan keyin erish va yoriqlanishdan paydo bo'lgan bo'shliqlar; c) qatlam sharoitida flyuid harakatlana oladigan, bog'langan suvdan xoli bo'shliqlar; d) jinsdagi barcha bo'shliqlar hajmi, yopiqlari ham",
+   "a": [
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Umumiy g'ovaklik barcha bo'shliqlarni, ochiq — tutashganlarini, samarali — flyuid harakatlana oladiganlarini, ikkilamchi esa keyin hosil bo'lganlarini o'z ichiga oladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kollektor turlarini ularga xos misollarga moslang: 1) donalararo g'ovakli; 2) kavernali; 3) yoriqli; 4) aralash (kavernali-yoriqli) va a) matritsasi zich, tektonik yoriqlar tarmog'i rivojlangan granit; b) yaxshi saralangan, kam sementlangan qumtosh; c) eritmalar ta'sirida bo'shliqlar paydo bo'lgan, ammo ular yoriqlar bilan tutashmagan ohaktosh; d) yoriqlar bilan bog'langan ishqorlanish bo'shliqlari bor dolomit",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Qumtosh donalararo, ishqorlangan ohaktosh kavernali, yoriqlangan zich jins yoriqli, kavernalari yoriqlar bilan tutashgan dolomit esa aralash turdagi kollektordir."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kernni laboratoriyada tadqiq qilish usullarini aniqlanadigan parametrga moslang: 1) Din-Stark apparatida haydash; 2) geliy porozimetri; 3) gaz permeametri; 4) simob siqib kiritish (porometriya) va a) g'ovak kanallarining o'lchamlar bo'yicha taqsimoti va kapillyar egri chiziq; b) ochiq g'ovaklik; c) absolyut o'tkazuvchanlik; d) suvga to'yinganlik",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Din-Stark usuli suvni haydab to'yinganlikni, geliy porozimetri g'ovaklikni, permeametr o'tkazuvchanlikni, simob porometriyasi esa kanallar taqsimotini beradi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Archi tenglamasi parametrlarini ularning ma'nosiga moslang: 1) g'ovaklik parametri F; 2) to'yinganlik parametri I; 3) sementlanish ko'rsatkichi m; 4) to'yinganlik darajasi ko'rsatkichi n va a) I ning suvga to'yinganlikka bog'liqligini ifodalovchi daraja; b) Rt/R0 nisbati; c) R0/Rw nisbati; d) F ning g'ovaklikka bog'liqligini ifodalovchi daraja",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "F = R0/Rw = a/Kg^m, I = Rt/R0 = Kv^(−n), shuning uchun m g'ovaklik, n esa to'yinganlik bilan bog'liq daraja ko'rsatkichlaridir."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Qoplovchi jinslarni ularning xususiyatiga moslang: 1) tosh tuz; 2) angidrit; 3) gil; 4) zich ohaktosh va a) eng keng tarqalgan, plastikligi namlik va zichlanishga bog'liq; b) yuqori plastik, gaz uchun ham eng ishonchli; c) yoriqlar bo'lmagandagina qoplovchi bo'la oladi, karbonat kesimlarda uchraydi; d) zich va o'tkazmas, ammo plastikligi tuzdan past, katta deformatsiyada mo'rt yoriladi",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Tuz eng ishonchli plastik qoplovchi, angidrit zich lekin mo'rtroq, gil eng keng tarqalgan, zich ohaktosh esa yoriqsiz holdagina qoplovchi bo'ladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "To'yinganlik va to'yinganlik bilan bog'liq atamalarni ularning ta'rifiga moslang: 1) qoldiq neftga to'yinganlik; 2) qoldiq suvga to'yinganlik; 3) kritik gazga to'yinganlik; 4) neftga to'yinganlik koeffitsienti va a) gaz harakatlana boshlaydigan minimal gaz ulushi; b) siqib chiqarishdan keyin g'ovaklarda qolgan, harakatsiz neft ulushi; c) g'ovaklar hajmining neft egallagan ulushi; d) neft to'planishida siqib chiqarilmay qolgan, harakatsiz suv ulushi",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Qoldiq to'yinganliklar harakatsiz fazalarni, kritik gaz to'yinganligi gaz harakatining boshlanishini, Kn esa g'ovaklardagi neft ulushini bildiradi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "GIS ma'lumotlarini kollektor bo'yicha talqin qilish bosqichlarini ketma-ketlikda joylashtiring: 1) samarali neftga to'yingan qalinlikni aniqlash; 2) suvga (neftga) to'yinganlikni hisoblash; 3) kollektorlar g'ovakligini aniqlash; 4) zahiralarni hisoblash uchun parametrlarni berish; 5) kesimda kollektor intervallarini ajratish",
+   "a": [
+    "5, 3, 2, 1, 4",
+    "5, 2, 3, 1, 4",
+    "3, 5, 2, 1, 4",
+    "5, 3, 1, 2, 4"
+   ],
+   "e": "Avval kollektorlar ajratiladi, ularning g'ovakligi topiladi, so'ng to'yinganlik hisoblanib, samarali qalinlik aniqlanadi va zahira parametrlari beriladi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "O'tkazuvchan qatlam qarshisida quduq o'qidan qatlam ichkarisiga qarab zonalarni tartiblang: 1) o'tish zonasi; 2) gil qobig'i; 3) quduqdagi burg'ilash eritmasi; 4) qatlamning buzilmagan qismi; 5) burg'ilash filtrati bilan to'liq yuvilgan zona",
+   "a": [
+    "3, 2, 5, 1, 4",
+    "3, 5, 2, 1, 4",
+    "2, 3, 5, 1, 4",
+    "3, 2, 1, 5, 4"
+   ],
+   "e": "Quduqdagi eritmadan keyin devordagi gil qobig'i, yuvilgan zona, o'tish zonasi va nihoyat buzilmagan qatlam joylashadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Neft uyumida qatlam bo'ylab pastdan yuqoriga qarab joylashgan zonalarni tartiblang: 1) neftga to'yingan zona; 2) gaz qalpog'i; 3) qoplovchi jins; 4) o'tish (neft-suv) zonasi; 5) suvga to'liq to'yingan zona",
+   "a": [
+    "5, 4, 1, 2, 3",
+    "5, 1, 4, 2, 3",
+    "4, 5, 1, 2, 3",
+    "5, 4, 2, 1, 3"
+   ],
+   "e": "Gravitatsion ajralish tufayli pastda suv, so'ng o'tish zonasi, neft, gaz joylashadi, uyumni esa qoplovchi jins yopadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Qoplovchi orqali uglevodorodlarning kapillyar sizib chiqish jarayonini ketma-ketlikda joylashtiring: 1) uyum balandligi muvozanat holatigacha kamayadi; 2) suzish bosimi qoplovchining kapillyar kirish bosimidan oshadi; 3) uglevodorodlar qoplovchi orqali sizib chiqa boshlaydi; 4) uyum balandligi ortib, qoplovchiga ta'sir qiluvchi suzish bosimi ko'tariladi",
+   "a": [
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "Uyum to'lib suzish bosimi ortadi, u kirish bosimidan oshganda sizish boshlanadi va ustun balandligi muvozanatgacha kamayadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Kern namunasini laboratoriyada tadqiq qilish ishlarini ketma-ketlikda joylashtiring: 1) quduqdan kern olib, germetik qadoqlash; 2) namunani quritish; 3) kerndan standart silindrik namunalar kesib olish; 4) g'ovaklik va o'tkazuvchanlikni o'lchash; 5) namunani organik erituvchilar bilan ekstraksiyalab, neft va tuzlardan tozalash",
+   "a": [
+    "1, 3, 5, 2, 4",
+    "1, 5, 3, 2, 4",
+    "3, 1, 5, 2, 4",
+    "1, 3, 2, 5, 4"
+   ],
+   "e": "Kern olinib qadoqlanadi, undan namunalar kesiladi, ekstraksiya qilinib quritiladi va shundan keyingina g'ovaklik va o'tkazuvchanlik o'lchanadi."
+  },
+  {
+   "b": "Kollektor va qoplovchi jinslar",
+   "q": "Burg'ilashda kern olish imkoni bo'lmagan intervalda kollektorning neftga to'yinganligini baholash uchun GIS kompleksidan qaysi ma'lumotlar juftligi birinchi navbatda zarur?",
+   "a": [
+    "G'ovaklik (zichlik, neytron yoki akustik karotaj) va qatlamning haqiqiy qarshiligi (chuqur zondlar)",
+    "Quduq diametri (kavernometriya) va quduqning og'ish burchagi (inklinometriya)",
+    "Quduq bo'ylab harorat taqsimoti (termometriya) va eritmaning qarshiligi (rezistivimetriya)",
+    "Quvur ortidagi sement sifati (akustik tsementometriya) va quvur ulanmalarining joylashuvi"
+   ],
+   "e": "Archi tenglamasi bo'yicha to'yinganlikni hisoblash uchun g'ovaklik va buzilmagan qatlam qarshiligi asosiy kirish parametrlaridir."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Uglevodorodlarning kollektor qatlamlar, yoriqlar va uzilmalar bo'ylab tuzoqqa qadar harakati qanday ataladi?",
+   "a": [
+    "Ikkilamchi migratsiya",
+    "Birlamchi migratsiya",
+    "Gravitatsion ajralish",
+    "Retrograd kondensatsiya"
+   ],
+   "e": "Ona jinsdan chiqqan uglevodorodlarning kollektor bo'ylab tuzoqqa harakati ikkilamchi migratsiya deyiladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Kollektor qatlamda ikkilamchi migratsiyaning asosiy harakatlantiruvchi kuchi va unga asosiy qarshilik ko'rsatuvchi kuch qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Suzuvchanlik (Arximed) kuchi; kanallar torayishidagi kapillyar bosim",
+    "Kapillyar bosim; uglevodorodlarning suzuvchanlik (Arximed) kuchi",
+    "Geostatik bosim; qatlam suvining gidrodinamik oqimi",
+    "Ona jinsning zichlanish bosimi; qatlam harorati"
+   ],
+   "e": "Uglevodorodlar suvdan yengil bo'lgani uchun suzuvchanlik ularni yuqoriga ko'taradi, tor kanallardagi kapillyar bosim esa bu harakatga to'sqinlik qiladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Qatlam qiyaligi bo'ylab ketma-ket joylashgan uchta tuzoqdan eng pastkisi gaz, o'rtadagisi neft bilan to'lgan, eng yuqorigisida esa faqat suv bor. Bu taqsimotni qaysi tamoyil tushuntiradi?",
+   "a": [
+    "Differensial tutilish (Gassou) tamoyili",
+    "Uyum ichidagi gravitatsion ajralish",
+    "Gidrodinamik tutilish tamoyili",
+    "Birlamchi migratsiya mexanizmi"
+   ],
+   "e": "Gaz pastki tuzoqni to'ldirib, neftni to'kilish nuqtasi orqali yuqoriroq tuzoqqa siqib chiqaradi, shuning uchun qiyalik bo'ylab gaz-neft-suv tartibi hosil bo'ladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Bir necha stratigrafik gorizontda bir-birining ustida joylashgan uyumlarni yirik uzilma kesib o'tgan, uyumlar esa aynan uzilma yaqinida to'plangan. Bu holat migratsiyaning qaysi turiga ishora qiladi?",
+   "a": [
+    "Uzilma bo'ylab vertikal migratsiyaga",
+    "Qatlam bo'ylab uzoq lateral migratsiyaga",
+    "Faqat ona jins ichidagi birlamchi migratsiyaga",
+    "Diffuziya orqali molekulyar migratsiyaga"
+   ],
+   "e": "Uzilmalar o'tkazuvchan kanal bo'lib xizmat qilganda uglevodorodlar vertikal ko'tarilib, turli gorizontlardagi tuzoqlarni to'ldiradi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Kern tahlilida hozirgi SNK dan 30 m pastda joylashgan qumtoshda qoldiq neft izlari aniqlandi. Bu qanday xulosaga asos bo'ladi?",
+   "a": [
+    "Uyum ilgari kattaroq bo'lgan, keyinchalik qisman buzilgan yoki SNK siljigan",
+    "Qumtosh hozir ham sanoat ahamiyatiga ega neftga to'yingan alohida uyum",
+    "Qoldiq neft burg'ilash eritmasidan kernga o'tib qolgan, uning geologik ma'nosi yo'q",
+    "Neft hozirgi uyumdan pastga qarab migratsiya qilib, yangi uyum hosil qilmoqda"
+   ],
+   "e": "SNK ostidagi qoldiq neft paleo-SNK chuqurroq bo'lganini, ya'ni uyum keyinchalik qisqarganini ko'rsatadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Uyumning SNK si gorizontal emas, qanotlardan biri tomon og'gan. Bunga eng ehtimolli sabab nima?",
+   "a": [
+    "Qatlam suvlarining faol gidrodinamik oqimi",
+    "Neftning qatlam bo'ylab zichligining doimiyligi",
+    "Qoplovchi jinsning qalinligi o'zgarishi",
+    "Uyumning gaz qalpog'iga ega bo'lishi"
+   ],
+   "e": "Qatlam suvi oqimi uglevodorodlarga gidrodinamik kuch bilan ta'sir qilib, SNK ni oqim yo'nalishida og'diradi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Qatlam suvi pyezometrik sathining gradienti 1 m/km, suv zichligi 1000 kg/m³, neft zichligi 800 kg/m³. Gidrodinamik uyumda SNK ning qiyaligi qancha bo'ladi?",
+   "a": [
+    "5 m/km",
+    "4 m/km",
+    "1,25 m/km",
+    "0,2 m/km"
+   ],
+   "e": "SNK qiyaligi = ρs/(ρs − ρn)·dh/dx = 1000/200·1 = 5 m/km."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Gaz-geokimyoviy s'yomkaning asosiy maqsadi nima?",
+   "a": [
+    "Yer yuzasiga yaqin gruntlarda uglevodorod gazlarining anomal konsentratsiyasini aniqlab, chuqurdagi uyumlarni bashorat qilish",
+    "Quduq bo'ylab burg'ilash eritmasidagi gazlar miqdorini uzluksiz o'lchab, neftgazli qatlamlarni ajratish",
+    "Atmosfera havosidagi metan miqdorini o'lchab, gaz quvurlaridagi sizib chiqishlarni aniqlash",
+    "Laboratoriyada kern namunalaridan gaz desorbsiyasini o'lchab, uning g'ovakligini aniqlash"
+   ],
+   "e": "Uyumlardan sizib chiqqan uglevodorodlar yuza gruntlarda anomaliya hosil qiladi va ular uyumning bilvosita belgisi bo'lib xizmat qiladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Neft-gaz qidiruvida strukturalarni aniqlash va burg'ilashga tayyorlashning asosiy geofizik usuli qaysi?",
+   "a": [
+    "Aks etgan to'lqinlar usulidagi seysmorazvedka",
+    "Yuqori aniqlikdagi gravirazvedka",
+    "Aeromagnit s'yomka",
+    "Vertikal elektr zondlash"
+   ],
+   "e": "Seysmorazvedka chuqurdagi qatlamlar chegaralarini yuqori aniqlikda xaritalab, struktura shakli va o'lchamlarini aniqlash imkonini beradi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Gravirazvedka xaritasida chuqur bo'lmagan yaqqol manfiy lokal anomaliya aniqlandi va seysmika uning ostida qatlamlarning ko'tarilganini ko'rsatdi. Bu qanday struktura bo'lishi ehtimoli yuqori?",
+   "a": [
+    "Tuz gumbazi (diapir)",
+    "Zich fundament ko'tarilmasi",
+    "Bazalt intruziyasi",
+    "Zich ohaktosh rifi"
+   ],
+   "e": "Tuzning zichligi atrofdagi jinslarnikidan kichik bo'lgani uchun tuz gumbazlari ustida manfiy gravitatsion anomaliya kuzatiladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Magnitorazvedka neft-gaz qidiruvida asosan qanday masalani hal qiladi?",
+   "a": [
+    "Kristall fundamentning yotish chuqurligi va uning yirik bloklarini xaritalash",
+    "Cho'kindi qatlamlardagi neftga to'yingan kollektorlarni bevosita aniqlash",
+    "Kollektorlarning g'ovakligi va o'tkazuvchanligini maydon bo'yicha baholash",
+    "Qatlam suvlari minerallashuvining maydon bo'yicha o'zgarishini aniqlash"
+   ],
+   "e": "Cho'kindi jinslar deyarli magnitsiz, fundament jinslari esa magnit xossalarga ega, shuning uchun magnit maydoni fundament relyefini aks ettiradi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Seysmik kesimda aks ettiruvchi chegaragacha qayd etilgan ikki tomonlama vaqt 2,4 s, kesimdagi o'rtacha tezlik 2500 m/s. Chegaraning chuqurligi qancha?",
+   "a": [
+    "3000 m",
+    "6000 m",
+    "1500 m",
+    "1042 m"
+   ],
+   "e": "H = V·t/2 = 2500·2,4/2 = 3000 m."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Yangi tayyorlangan antiklinal strukturada birinchi izlov qudug'ini qayerga joylashtirish maqsadga muvofiq?",
+   "a": [
+    "Strukturaning eng ko'tarilgan (gumbaz) qismiga",
+    "Strukturaning eng pastki yopiq izogipsasi tashqarisiga",
+    "Strukturaning tik qanotidagi pastki qismiga",
+    "Struktura bilan qo'shni sinklinal tutashgan joyga"
+   ],
+   "e": "Uglevodorodlar avvalo tuzoqning eng yuqori qismida to'planadi, shuning uchun gumbazdagi quduq uyumni ochish ehtimoli eng yuqori."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Uyum ochilgandan keyin razvedka quduqlari asosan nima maqsadda uyum chekkalari tomon joylashtiriladi?",
+   "a": [
+    "Kontaktlar holati va uyum konturlarini aniqlash uchun",
+    "Gumbazdagi qatlam bosimini qayta o'lchash uchun",
+    "Faqat qatlamdan kern olish hajmini oshirish uchun",
+    "Seysmik ishlar o'tkazish uchun maydon tayyorlash uchun"
+   ],
+   "e": "Chekka quduqlar SNK va GNK holatini, uyum chegaralari va maydonini aniqlab, zahiralarni hisoblashga imkon beradi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Migratsiyalanayotgan neft tomchilari kollektor qatlamida qayerda to'xtab to'plana boshlaydi?",
+   "a": [
+    "Suzuvchanlik kuchi g'ovak kanallari torayishidagi kapillyar qarshilikni yenga olmagan joyda",
+    "Qatlam harorati neftning qaynash haroratidan oshib ketgan har qanday joyda",
+    "Qatlamning eng yirik donali, kapillyar qarshiligi eng kichik bo'lgan qismida",
+    "Qatlam suvining minerallashuvi neft zichligiga teng bo'lgan chuqurlikda"
+   ],
+   "e": "Kapillyar to'siq suzish kuchidan katta bo'lgan joyda neftning harakati to'xtaydi va to'planish boshlanadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Konda olingan neftning qaysi ona jinsdan kelib chiqqanini aniqlash uchun qaysi usul qo'llaniladi?",
+   "a": [
+    "Neft va ona jinslar bitumoidlaridagi biomarkerlar hamda izotop tarkibini solishtirish",
+    "Neft va ona jinslarning tabiiy radioaktivligini gamma-spektrometriya bilan solishtirish",
+    "Neft zichligi va qovushqoqligini ona jinslarning g'ovakligi bilan taqqoslash",
+    "Uyum va ona jinslarning absolyut otmetkalari farqini hisoblab, masofani topish"
+   ],
+   "e": "Biomarkerlar va izotoplar ona jinsning \"barmoq izi\" bo'lib, neft-ona jins korrelyatsiyasini o'tkazishga imkon beradi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Neft uyumi tektonik ko'tarilish natijasida yer yuzasiga yaqinlashib, qoplovchisi qisman yemirildi. Bu uyum bilan qanday o'zgarish ro'y beradi?",
+   "a": [
+    "Yengil fraksiyalar yo'qolib, neft oksidlanadi va biodegradatsiyaga uchrab og'ir neft yoki bitumga aylanadi",
+    "Neft termik krekinglanib, yengil gaz va kondensatga aylanadi, uyum gaz-kondensat uyumiga o'tadi",
+    "Neft o'zgarmaydi, faqat uyumdagi qatlam bosimi gidrostatik bosimdan yuqori bo'lib qoladi",
+    "Neft kerogenga qayta aylanadi va qoplovchi jinsning organik moddasi tarkibiga kiradi"
+   ],
+   "e": "Yuzaga yaqin sharoitda kislorodli suvlar va bakteriyalar ta'sirida neft og'irlashadi, uyum buziladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Platforma sharoitida yirik regional monoklinallar bo'ylab uglevodorodlarning lateral migratsiya masofasi haqida qaysi fikr to'g'ri?",
+   "a": [
+    "Qulay sharoitda u o'nlab va hatto yuzlab kilometrga yetishi mumkin",
+    "U hech qachon bir necha metrdan oshmaydi, uyum doimo ona jins ichida bo'ladi",
+    "U faqat vertikal yo'nalishda kechadi, qatlam bo'ylab harakat bo'lmaydi",
+    "U faqat uzilmalar mavjud bo'lgandagina va ular bo'ylab kechadi"
+   ],
+   "e": "Uzluksiz kollektor va qoplovchi mavjud bo'lgan monoklinallarda uglevodorodlar qatlam bo'ylab juda katta masofaga ko'chishi mumkin."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Seysmik kesimda struktura gumbazi ustida aks ettiruvchi chegaralarning yo'qolishi va xaotik \"gaz bulutlari\" zonasi kuzatildi. Bu nimadan dalolat berishi mumkin?",
+   "a": [
+    "Qoplovchi orqali gazning sizib chiqishidan",
+    "Kollektorning to'liq sementlanganidan",
+    "Tuz qatlamining yo'qligidan",
+    "Kesimda faqat zich ohaktosh borligidan"
+   ],
+   "e": "Sizib chiqqan gaz jinslarda tezlik va amplitudani keskin o'zgartirib, seysmik yozuvni buzadi, bu uglevodorodlar migratsiyasining belgisi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Neft va gazning bevosita (to'g'ridan-to'g'ri) qidiruv belgilarini tanlang: 1) loy vulqonlari; 2) yonuvchi gaz chiqishlari; 3) yer yuzasiga neft chiqishlari; 4) gravitatsion maydonning musbat anomaliyasi; 5) jinslarning bitum bilan shimilganligi; 6) antiklinal struktura mavjudligi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 6",
+    "1, 2, 4, 5",
+    "3, 4, 5, 6"
+   ],
+   "e": "Neft, gaz va bitum chiqishlari hamda loy vulqonlari uglevodorodlar mavjudligini bevosita ko'rsatadi, struktura va anomaliyalar esa bilvosita belgilardir."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Ikkilamchi migratsiyaga ta'sir etuvchi kuchlarni tanlang: 1) suzuvchanlik (Arximed kuchi); 2) Koriolis kuchi; 3) Yerning magnit maydoni; 4) kapillyar kuchlar; 5) qatlam suvining gidrodinamik bosim gradienti",
+   "a": [
+    "1, 4, 5",
+    "1, 2, 5",
+    "3, 4, 5",
+    "1, 2, 4"
+   ],
+   "e": "Ikkilamchi migratsiyani suzuvchanlik va gidrodinamik kuchlar harakatlantiradi, kapillyar kuchlar esa unga qarshilik ko'rsatadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Uyumlarning buzilishiga olib keluvchi omillarni tanlang: 1) gazning qoplovchi orqali diffuziyasi; 2) tuzoqni kesib o'tuvchi ochiq uzilmalarning paydo bo'lishi; 3) biodegradatsiya; 4) qoplovchining eroziya bilan yemirilishi; 5) uyum ustida qalin tuz qatlamining yotishi",
+   "a": [
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "e": "Eroziya, ochiq uzilmalar, biodegradatsiya va diffuziya uyumni buzadi, qalin tuz esa aksincha uni ishonchli saqlaydi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Neft-gaz istiqbolli hududlarning tuzilishini o'rganishda qo'llaniladigan dala (yer usti) geofizik usullarini tanlang: 1) kavernometriya; 2) inklinometriya; 3) elektrorazvedka; 4) seysmorazvedka; 5) gravirazvedka; 6) magnitorazvedka",
+   "a": [
+    "3, 4, 5, 6",
+    "1, 3, 4, 5",
+    "2, 3, 4, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "Kavernometriya va inklinometriya quduq ichida o'tkaziladigan o'lchashlar, qolganlari esa dala geofizik usullaridir."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Migratsiya turlarini ularning ta'rifiga moslang: 1) birlamchi migratsiya; 2) ikkilamchi migratsiya; 3) lateral migratsiya; 4) vertikal migratsiya va a) qatlamlar yotishi bo'ylab, kollektor ichidagi harakat; b) kollektor va o'tkazuvchan yo'llar bo'ylab tuzoqqacha harakat; c) uglevodorodlarning ona jinsdan kollektorga chiqishi; d) uzilma va yoriqlar orqali qatlamlarni kesib o'tuvchi harakat",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Birlamchi migratsiya ona jinsdan chiqish, ikkilamchi — tuzoqqacha harakat, lateral — qatlam bo'ylab, vertikal esa qatlamlarni kesib o'tuvchi harakatdir."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Dala geofizik usullarini ular asoslangan jinslarning fizik xossasiga moslang: 1) seysmorazvedka; 2) gravirazvedka; 3) magnitorazvedka; 4) elektrorazvedka va a) magnit qabul qiluvchanlik va qoldiq magnitlanish; b) solishtirma elektr qarshilik; c) zichlik; d) elastik to'lqinlar tezligi va akustik qattiqlik",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Seysmika elastik xossalarga, gravirazvedka zichlikka, magnitorazvedka magnit xossalarga, elektrorazvedka esa elektr qarshilikka asoslanadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Geokimyoviy qidiruv usullarini ularning o'rganish obyektiga moslang: 1) gaz s'yomkasi; 2) bitumenologik (lyuminessent) s'yomka; 3) gidrogeokimyoviy usul; 4) mikrobiologik usul va a) jinslardagi bitumoidlar va ularning ultrabinafsha nurda yorug'lanishi; b) uglevodorodlarni oksidlovchi bakteriyalar tarqalishi; c) tuproq havosidagi uglevodorod gazlari; d) yer osti suvlarida erigan uglevodorodlar va yod, brom kabi komponentlar",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Har bir geokimyoviy usul uyumdan sizib chiqqan uglevodorodlarning muayyan muhitdagi izlarini o'rganadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Seysmorazvedka usullarini ularning vazifasiga moslang: 1) umumiy chuqurlik nuqtasi (UChN) usuli; 2) vertikal seysmik profillash (VSP); 3) 3D seysmorazvedka; 4) singan to'lqinlar usuli va a) quduqda qabul qilib, seysmik to'lqinlarni geologik kesim bilan bog'lash; b) bir nuqtadan aks etgan to'lqinlarni ko'p marta yig'ib, signal/shovqin nisbatini oshirish; c) maydonda zich tarmoq bo'yicha hajmiy tasvir olish; d) chegaralar bo'ylab sirpanuvchi bosh to'lqinlarni qayd etib, katta tezlikli qatlamlarni o'rganish",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "UChN karrali qoplash, VSP quduq bilan bog'lash, 3D hajmiy tasvir, singan to'lqinlar esa yuqori tezlikli chegaralarni o'rganish uchun qo'llaniladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Aks etgan to'lqinlar usulidagi seysmik ishlar bosqichlarini ketma-ketlikda joylashtiring: 1) talqin va struktura xaritalarini qurish; 2) seysmik migratsiya; 3) UChN bo'yicha yig'ish (summalash); 4) dastlabki ishlov — statik tuzatishlar va filtrlash; 5) dala kuzatuvlari — to'lqinlarni qo'zg'atish va qayd etish",
+   "a": [
+    "5, 4, 3, 2, 1",
+    "5, 3, 4, 2, 1",
+    "4, 5, 3, 2, 1",
+    "5, 4, 2, 3, 1"
+   ],
+   "e": "Dala ma'lumotlari olinadi, dastlabki ishlovdan o'tkaziladi, yig'iladi, migratsiya qilinadi va shundan keyin talqin qilinadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Differensial tutilish jarayonini ketma-ketlikda joylashtiring: 1) siqib chiqarilgan neft qiyalik bo'ylab yuqoridagi tuzoqqa ko'chib, unda to'planadi; 2) gaz kirishda davom etib, neftni to'kilish nuqtasi orqali siqib chiqaradi; 3) pastki tuzoqqa gaz va neft kira boshlaydi; 4) pastki tuzoq to'kilish nuqtasigacha to'ladi",
+   "a": [
+    "3, 4, 2, 1",
+    "3, 2, 4, 1",
+    "4, 3, 2, 1",
+    "3, 4, 1, 2"
+   ],
+   "e": "Pastki tuzoq to'lgach, keyin kelgan gaz neftni siqib chiqaradi va neft yuqoriroq tuzoqda to'planadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Yangi hududda neft-gaz qidiruvi uchun geofizik ishlar ketma-ketligini joylashtiring: 1) regional gravimagnit s'yomka; 2) 2D seysmoprofillar bilan istiqbolli strukturalarni aniqlash; 3) detal (3D) seysmika bilan strukturani burg'ilashga tayyorlash; 4) izlov qudug'ini burg'ilash va unda GIS o'tkazish",
+   "a": [
+    "1, 2, 3, 4",
+    "2, 1, 3, 4",
+    "1, 3, 2, 4",
+    "1, 2, 4, 3"
+   ],
+   "e": "Ishlar regionaldan detalga qarab boradi: gravimagnit s'yomka, 2D seysmika, 3D seysmika va so'ng burg'ilash."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Gaz-geokimyoviy s'yomka ishlarini ketma-ketlikda joylashtiring: 1) profillar bo'yicha tuproq havosi namunalarini olish; 2) namunalarni laboratoriyada xromatografik tahlil qilish; 3) anomaliyalarni xaritalash va geologik ma'lumotlar bilan talqin qilish; 4) fon qiymatlari va anomaliyalarni ajratish",
+   "a": [
+    "1, 2, 4, 3",
+    "1, 4, 2, 3",
+    "2, 1, 4, 3",
+    "1, 2, 3, 4"
+   ],
+   "e": "Namunalar olinib tahlil qilinadi, fon va anomaliyalar ajratiladi, so'ng natijalar xaritalanib talqin qilinadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Uyumning yer yuzasiga yaqinlashib buzilish jarayonini ketma-ketlikda joylashtiring: 1) uglevodorodlarning oksidlanishi va biodegradatsiyasi; 2) hududning tektonik ko'tarilishi; 3) qoplovchining yemirilishi; 4) ustki qatlamlarning eroziyasi; 5) qoldiq og'ir neft va bitum hosil bo'lishi",
+   "a": [
+    "2, 4, 3, 1, 5",
+    "2, 3, 4, 1, 5",
+    "4, 2, 3, 1, 5",
+    "2, 4, 3, 5, 1"
+   ],
+   "e": "Ko'tarilish eroziyani kuchaytiradi, qoplovchi yemiriladi, uglevodorodlar oksidlanib, natijada og'ir neft va bitum qoladi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Tuzoqda uyum shakllanishi bosqichlarini ketma-ketlikda joylashtiring: 1) zichlik farqi bo'yicha gaz, neft va suvning ajralishi; 2) uglevodorodlarning tuzoqqa kirishi; 3) GNK va SNK ning shakllanishi; 4) suzuvchanlik ta'sirida uglevodorodlarning tuzoq gumbaziga ko'tarilishi",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Tuzoqqa kirgan uglevodorodlar gumbazga ko'tariladi, zichlik bo'yicha ajraladi va natijada kontaktlar shakllanadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Magnitotellurik zondlash (MTZ) qaysi sharoitda seysmorazvedkani ayniqsa samarali to'ldiradi?",
+   "a": [
+    "Seysmik to'lqinlarni kuchli ekranlovchi qalin tuz yoki effuziv qatlamlar ostidagi kesimni o'rganishda",
+    "Yer yuzasiga yaqin, 50 m gacha chuqurlikdagi gruntlarning namligini batafsil xaritalashda",
+    "Quduq stvolidagi burg'ilash eritmasining qarshiligini uzluksiz o'lchashda",
+    "Quvur ortidagi sement toshining sifatini quduq bo'ylab baholashda"
+   ],
+   "e": "Elektromagnit maydon tuz va effuzivlar ostidagi o'tkazuvchan cho'kindilarni ham sezadi, seysmik yozuv esa bunday ekranlar ostida keskin yomonlashadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Tektonik uzilma uglevodorodlar uchun ekran (to'siq) bo'lishi yoki aksincha migratsiya yo'li bo'lishini asosan nima belgilaydi?",
+   "a": [
+    "Uzilma bo'ylab kollektor qarshisiga o'tkazmas jinslarning tushishi, gil surtmasi va uzilma zonasining sementlanganligi",
+    "Uzilmaning geologik yoshi va uning yer yuzasidagi relyefda aniq ko'rinib turishi yoki ko'rinmasligi",
+    "Uzilma tekisligi yo'nalishining dunyo tomonlariga nisbatan joylashuvi va uning umumiy uzunligi",
+    "Uzilmaning faqat gravitatsion maydon xaritasida aniq ajralishi va magnit anomaliyasi borligi"
+   ],
+   "e": "Kollektor o'tkazmas jinsga tutashsa yoki uzilma zonasi gil bilan to'lib sementlansa, uzilma ekran bo'ladi, aks holda u o'tkazuvchan kanalga aylanadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Burg'ilash jarayonida neftgazli qatlamlarni tezkor aniqlash uchun burg'ilash eritmasida qanday tadqiqot uzluksiz o'tkaziladi?",
+   "a": [
+    "Gaz karotaji — eritmadagi uglevodorod gazlari miqdori va tarkibini o'lchash",
+    "Rezistivimetriya — eritmaning solishtirma elektr qarshiligini o'lchash",
+    "Inklinometriya — quduq og'ish burchagi va azimutini o'lchash",
+    "Termometriya — quduq bo'ylab harorat taqsimotini o'lchash"
+   ],
+   "e": "Ochilgan qatlamdagi uglevodorodlar eritmaga o'tadi va gaz karotaji ularni real vaqt rejimida qayd etadi."
+  },
+  {
+   "b": "Neft va gaz uyumlari",
+   "q": "Tuzoq qaysi geologik vaqtda shakllanganini aniqlash uchun qaysi usul qo'llaniladi?",
+   "a": [
+    "Qalinliklar tahlili va turli davrlar uchun paleostruktura kesimlarini qurish",
+    "Hozirgi struktura xaritasidagi izogipslar sonini hisoblash",
+    "Uyumdagi neftning hozirgi zichligi va qovushqoqligini o'lchash",
+    "Qatlam suvining hozirgi minerallashuvi va haroratini aniqlash"
+   ],
+   "e": "Strukturani qamrovchi qatlamlar qalinligining o'zgarishi tuzoq qaysi davrda o'sganini ko'rsatadi va uni migratsiya vaqti bilan solishtirishga imkon beradi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Antiklinal burmadagi qumtosh qatlami qoplovchi gil ostida joylashgan, neft uyumi gumbazni egallagan, SNK qatlam tomi va tagi bilan kesishib, suv uyumni chekkadan o'rab turadi. Bu qanday uyum?",
+   "a": [
+    "Plastli gumbazli uyum",
+    "Massiv uyum",
+    "Litologik cheklangan uyum",
+    "Tektonik ekranlangan uyum"
+   ],
+   "e": "Qatlam ko'rinishidagi kollektorning gumbaz qismida joylashgan, kontur suvlari bilan o'ralgan uyum plastli gumbazli uyumdir."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Qalinligi 200 m bo'lgan rif massivining yuqori qismida neft to'plangan, SNK butun uyum tagi bo'ylab gorizontal o'tadi va neft ostida tag suvlari joylashgan. Bu qanday uyum?",
+   "a": [
+    "Massiv uyum",
+    "Plastli gumbazli uyum",
+    "Litologik ekranlangan uyum",
+    "Stratigrafik ekranlangan uyum"
+   ],
+   "e": "Qalin bir jinsli kollektor massivida joylashib, butun maydoni bo'ylab tag suvlariga tayangan uyum massiv uyum deyiladi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Monoklinal yotgan qumtosh qatlami qiyalik yuqorisida gilli jinslarga almashinib, pona shaklida tugaydi va shu joyda neft to'plangan. Bu uyum qanday tasniflanadi?",
+   "a": [
+    "Litologik ekranlangan uyum",
+    "Tektonik ekranlangan uyum",
+    "Stratigrafik ekranlangan uyum",
+    "Plastli gumbazli uyum"
+   ],
+   "e": "Kollektorning fatsial almashinib, o'tkazmas jinsga o'tishi natijasida hosil bo'lgan to'siq litologik ekran hisoblanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Monoklinal qatlamni uzilma kesib o'tib, uning qiyalik yuqorisidagi qismini o'tkazmas jinslar bilan tutashtirgan va uzilma oldida neft to'plangan. Bu uyum turi qaysi?",
+   "a": [
+    "Tektonik ekranlangan uyum",
+    "Litologik ekranlangan uyum",
+    "Stratigrafik ekranlangan uyum",
+    "Massiv gumbazli uyum"
+   ],
+   "e": "Uyumni uzilma bo'ylab o'tkazmas jinslar to'sib turgani uchun u tektonik ekranlangan hisoblanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Qiya yotgan kollektor qatlami eroziya yuzasi bilan kesilgan va uni nomuvofiq ravishda o'tkazmas gillar qoplagan; neft kesilgan qatlam uchida to'plangan. Bu qanday uyum?",
+   "a": [
+    "Stratigrafik ekranlangan uyum",
+    "Litologik ekranlangan uyum",
+    "Tektonik ekranlangan uyum",
+    "Plastli gumbazli uyum"
+   ],
+   "e": "Kollektor nomuvofiqlik yuzasi bilan kesilib, ustidan o'tkazmas jinslar bilan yopilgan bo'lsa, uyum stratigrafik ekranlangan bo'ladi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Uyumni ishlatish rejimlaridan qaysi birida odatda neft beraolish koeffitsienti eng yuqori bo'ladi?",
+   "a": [
+    "Faol suv bosimli rejimda",
+    "Erigan gaz rejimida",
+    "Elastik rejimda",
+    "Gravitatsion rejimda"
+   ],
+   "e": "Faol suv bosimli rejimda qatlam bosimi saqlanib, suv neftni samarali siqib chiqaradi, shuning uchun neft beraolish eng yuqori."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Uyumni ishlatishda qatlam bosimi tez pasaymoqda, gaz omili avval keskin ortib, so'ng kamaymoqda, quduqlar esa deyarli suv bermayapti. Uyum qaysi rejimda ishlamoqda?",
+   "a": [
+    "Erigan gaz rejimida",
+    "Faol suv bosimli rejimda",
+    "Gaz qalpog'i rejimida",
+    "Elastik suv bosimli rejimda"
+   ],
+   "e": "Erigan gaz rejimida neftni ajralayotgan gazning kengayishi siqib chiqaradi, bosim tez tushadi va gaz omili avval ortib, keyin kamayadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Neft uyumining gaz qalpog'i bilan chegarasini (GNK) quduqda aniqlashda qaysi GIS usuli ayniqsa samarali?",
+   "a": [
+    "Neytron karotaji — gazli qatlamda vodorod miqdori kam bo'lgani uchun ko'rsatkich keskin o'zgaradi",
+    "Qarshilik karotaji — gaz va neftli qatlamlar qarshiligi keskin farq qilgani uchun chegara aniq ajraladi",
+    "PS usuli — gazli qatlamda diffuziya-adsorbsiya potensiali ishorasi teskarisiga o'zgaradi",
+    "Kavernometriya — gazli qatlam qarshisida quduq diametri doimo nominaldan katta bo'ladi"
+   ],
+   "e": "Gaz va neft qarshiliklari ikkalasi ham yuqori bo'lgani uchun ularni ajratishda vodorod indeksiga sezgir neytron usullari asosiy hisoblanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Bir jinsli qumtosh qatlamida qarshilik karotaji bo'yicha yuqoridan pastga qarab qarshilik 25 Om·m dan 2 Om·m gacha keskin kamaygan sath aniqlandi. Bu sath nimaga mos keladi?",
+   "a": [
+    "Suv-neft kontaktiga",
+    "Gaz-neft kontaktiga",
+    "Qatlam tomiga",
+    "Qoplovchi jins tagiga"
+   ],
+   "e": "Neftga to'yingan qism yuqori, suvga to'yingan qism esa past qarshilikka ega, shuning uchun qarshilikning keskin pasayishi SNK ni ko'rsatadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Struktura xaritasida tashqi neftlilik konturi ichidagi maydon 12 km², ichki neftlilik konturi ichidagi maydon 7 km². Suv-neft zonasining maydoni qancha?",
+   "a": [
+    "5 km²",
+    "19 km²",
+    "7 km²",
+    "2,5 km²"
+   ],
+   "e": "Suv-neft zonasi tashqi va ichki konturlar orasida joylashgan: 12 − 7 = 5 km²."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Razvedka natijasida uyum balandligi tuzoqning yopiq amplitudasiga teng ekani aniqlandi. Bu nimani bildiradi?",
+   "a": [
+    "Tuzoq to'kilish nuqtasigacha to'liq to'lgan va ortiqcha uglevodorodlar undan chiqib ketgan bo'lishi mumkin",
+    "Tuzoq faqat qisman to'lgan, migratsiya hali boshlanmagan va uyum o'sishda davom etmoqda",
+    "Tuzoqda uglevodorodlar faqat gaz holida bo'lib, neft fazasi mavjud bo'lishi mumkin emas",
+    "Uyum gidrodinamik tuzoqda bo'lib, SNK qatlam suvlari oqimi tomon kuchli og'gan"
+   ],
+   "e": "Uyum balandligi amplitudaga teng bo'lsa, SNK to'kilish nuqtasi sathida bo'lib, tuzoq to'lgan hisoblanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Bitta struktura qatlamida burg'ilangan ikki quduqda bir xil sathga keltirilgan qatlam bosimlari bir-biridan 3 MPa ga farq qildi. Qanday xulosa chiqarish mumkin?",
+   "a": [
+    "Quduqlar gidrodinamik jihatdan ajralgan bloklarda bo'lib, ular orasida uzilma yoki litologik to'siq mavjud",
+    "Quduqlar yagona uyumda joylashgan, farq faqat o'lchov asbobining xatoligi bilan bog'liq",
+    "Quduqlar bitta uyumda, bosim farqi esa SNK ning gorizontal yotishini tasdiqlaydi",
+    "Bosim farqi qatlamning yuqori o'tkazuvchanligi va bir jinsliligini ko'rsatadi"
+   ],
+   "e": "Yagona gidrodinamik tizimda keltirilgan bosimlar teng bo'ladi, sezilarli farq esa to'siq bilan ajralgan bloklarni ko'rsatadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Neft uyumida dastlabki qatlam bosimi neftning gaz bilan to'yinish bosimiga teng ekani aniqlandi. Bu qanday xulosaga asos bo'ladi?",
+   "a": [
+    "Neft gazga to'yingan, uyumda erkin gaz qalpog'i bo'lishi ehtimoli yuqori",
+    "Neft gazga to'yinmagan, uyumda erkin gaz umuman bo'lishi mumkin emas",
+    "Uyum gaz-kondensat turiga mansub va unda suyuq neft fazasi yo'q",
+    "Uyum faqat elastik rejimda ishlaydi va gaz omili o'zgarmaydi"
+   ],
+   "e": "Qatlam bosimi to'yinish bosimiga teng bo'lsa, neft gazga to'yingan bo'lib, ortiqcha gaz erkin holda gaz qalpog'ini hosil qilishi mumkin."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Suv bosimli rejimdagi plastli gumbazli uyumda qaysi quduqlar suvsiz neftni eng uzoq muddat beradi?",
+   "a": [
+    "Ichki neftlilik konturi ichida, gumbazga yaqin joylashgan quduqlar",
+    "Suv-neft zonasida, tashqi konturga yaqin joylashgan quduqlar",
+    "Tashqi neftlilik konturidan tashqarida joylashgan quduqlar",
+    "SNK sathida perforatsiya qilingan chekka quduqlar"
+   ],
+   "e": "Kontur suvi chekkadan bostirib kelgani uchun gumbazga yaqin quduqlar oxirgi navbatda suvlanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Plastli gumbazli uyumga xos belgilarni tanlang: 1) butun uyum maydoni bo'ylab neft ostida tag suvlari joylashgan; 2) SNK qatlam tomi va tagi bilan kesishadi; 3) suv uyumni chekkadan, kontur bo'ylab o'rab turadi; 4) uyum qalinligi kollektor qalinligidan doimo katta; 5) kollektor qatlam ustdan va pastdan o'tkazmas jinslar bilan chegaralangan",
+   "a": [
+    "2, 3, 5",
+    "1, 2, 5",
+    "2, 3, 4",
+    "1, 4, 5"
+   ],
+   "e": "Plastli gumbazli uyumda qatlam ustdan va pastdan izolyatsiyalangan bo'lib, suv uni kontur bo'ylab o'rab turadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Faol suv bosimli rejimga xos belgilarni tanlang: 1) qatlam bosimi deyarli barqaror saqlanadi; 2) suv avval chekka quduqlarda paydo bo'ladi; 3) qatlam bosimi tez pasayib, gaz omili keskin ortadi; 4) gaz omili deyarli o'zgarmaydi; 5) neft beraolish koeffitsienti yuqori bo'ladi",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 5",
+    "1, 3, 4, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Suv bosimli rejimda kelayotgan suv bosimni saqlaydi, gaz ajralmaydi va neft yuqori darajada siqib chiqariladi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Quduqlarda SNK holatini aniqlashga xizmat qiluvchi ma'lumotlarni tanlang: 1) termometriya bo'yicha sement ko'tarilish sathi; 2) kern bo'yicha to'yinganlik tahlili; 3) qatlam sinovchi asbob bilan intervallarni sinash natijalari; 4) qarshilik karotaji ma'lumotlari; 5) inklinometriya ma'lumotlari",
+   "a": [
+    "2, 3, 4",
+    "3, 4, 5",
+    "1, 2, 3",
+    "1, 4, 5"
+   ],
+   "e": "Qarshilik karotaji, sinov natijalari va kern to'yinganligi SNK ni aniqlaydi, inklinometriya va sement sathi esa boshqa masalalar uchun kerak."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Uyumni ishlatish rejimlarini ularning asosiy energiya manbaiga moslang: 1) suv bosimli rejim; 2) elastik rejim; 3) gaz qalpog'i rejimi; 4) gravitatsion rejim va a) kontur yoki tag suvlarining bosimi; b) uyum ustidagi erkin gazning kengayishi; c) jins va qatlam suyuqliklarining elastik kengayishi; d) neftning og'irlik kuchi ta'sirida qatlamning past qismlariga oqishi",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Har bir rejim neftni quduqqa siqib chiqaruvchi asosiy kuch manbaiga ko'ra nomlanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Neft uyumi zonalari va chegaralarini ularning ta'rifiga moslang: 1) ichki neftlilik konturi; 2) suv-neft zonasi; 3) sof neft zonasi; 4) gaz-neft zonasi va a) quduq butun qatlam qalinligida faqat neftni ochadigan zona; b) quduq qatlamning yuqori qismida gazni, pastki qismida neftni ochadigan zona; c) tashqi va ichki konturlar orasidagi, quduq neft ostida suvni ochadigan zona; d) SNK ning qatlam tagi bilan kesishish chizig'i",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Ichki kontur SNK ning qatlam tagi bilan kesishishi, suv-neft zonasi konturlar orasi, sof neft zonasi ichki kontur ichidagi, gaz-neft zonasi esa gaz va neft birga ochiladigan qismdir."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Uyumni ishlatishda uchraydigan muammolarni ularning sababiga moslang: 1) gaz konusi; 2) suv konusi; 3) suv tillari; 4) qatlamda erigan gazning ajralishi va a) gaz qalpog'idan gazning perforatsiya oralig'iga yorib kirishi; b) tag suvining quduq tubiga tomon ko'tarilishi; c) eng o'tkazuvchan qatlamchalar bo'ylab kontur suvining tez oldinga o'tishi; d) qatlam bosimining to'yinish bosimidan pastga tushishi",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "Konuslar kontakt yaqinidagi depressiya ta'sirida, suv tillari qatlam notekisligida, gaz ajralishi esa bosim to'yinish bosimidan pasayganda yuzaga keladi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Yangi ochilgan uyum bo'yicha ishlarni ketma-ketlikda joylashtiring: 1) konni ishlatishning texnologik sxemasini tuzish; 2) izlov qudug'ida sanoat oqimini olish; 3) uyum chegaralarini aniqlash uchun razvedka quduqlarini burg'ilash; 4) zahiralarni hisoblash va tasdiqlash; 5) ishlatish quduqlarini burg'ilash",
+   "a": [
+    "2, 3, 4, 1, 5",
+    "2, 4, 3, 1, 5",
+    "3, 2, 4, 1, 5",
+    "2, 3, 1, 4, 5"
+   ],
+   "e": "Uyum ochilgach razvedka qilinadi, zahirasi hisoblanadi, shular asosida ishlatish loyihasi tuziladi va ishlatish quduqlari burg'ilanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Quduqda SNK ni aniqlash ishlarini ketma-ketlikda joylashtiring: 1) GIS bo'yicha neftga to'yingan va suvli intervallarni ajratish; 2) sinov natijalari asosida SNK ni yakuniy belgilash; 3) tanlangan intervallarni qatlam sinovchi bilan sinash; 4) qarshilik egri chiziqlari bo'yicha SNK ni taxminiy belgilash",
+   "a": [
+    "1, 4, 3, 2",
+    "1, 3, 4, 2",
+    "4, 1, 3, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Avval GIS bo'yicha to'yinish xarakteri va taxminiy SNK aniqlanadi, so'ng sinov bilan tekshirilib, yakuniy SNK belgilanadi."
+  },
+  {
+   "b": "Neft va gaz qidiruvi",
+   "q": "Suv bosimli rejimdagi plastli uyumning suvlanish jarayonini ketma-ketlikda joylashtiring: 1) suv-neft zonasidagi chekka quduqlarda suv paydo bo'ladi; 2) gumbazga yaqin markaziy quduqlar suvlana boshlaydi; 3) uyum ishlatishning yakuniy bosqichiga o'tadi; 4) neftlilik konturlari uyum markazi tomon torayadi",
+   "a": [
+    "1, 4, 2, 3",
+    "4, 1, 2, 3",
+    "1, 2, 4, 3",
+    "1, 4, 3, 2"
+   ],
+   "e": "Kontur suvi chekka quduqlardan boshlab bostirib keladi, konturlar torayib, oxirida markaziy quduqlar ham suvlanadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Antiklinal qanotida qumtosh qatlami qiyalik yuqorisida gillarga almashinib tugaydi, uyum esa ham struktura, ham litologik to'siq bilan cheklangan. Bunday tuzoq qanday ataladi?",
+   "a": [
+    "Kombinatsiyalashgan (struktura-litologik) tuzoq",
+    "Sof strukturaviy antiklinal tuzoq",
+    "Tektonik ekranlangan tuzoq",
+    "Gidrodinamik tuzoq"
+   ],
+   "e": "Bir necha omil — struktura va litologik ekran — birgalikda hosil qilgan tuzoq kombinatsiyalashgan deyiladi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Neft uyumi maydoni 5 km², samarali neftli qalinlik 10 m, ochiq g'ovaklik 0,20, neftga to'yinganlik 0,70, hajmiy koeffitsient 1,25, gazsizlangan neft zichligi 0,85 t/m³. Geologik zahira qancha?",
+   "a": [
+    "4,76 mln t",
+    "5,95 mln t",
+    "6,80 mln t",
+    "5,60 mln t"
+   ],
+   "e": "Q = F·h·m·Kn·ρ/b = 5·10⁶·10·0,2·0,7·0,85/1,25 ≈ 4,76·10⁶ t."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Gaz uyumi maydoni 10 km², samarali qalinlik 8 m, g'ovaklik 0,15, gazga to'yinganlik 0,80. Qatlam sharoitidagi 1 m³ gaz standart sharoitda 182 m³ ni tashkil etsa, gazning geologik zahirasi qancha?",
+   "a": [
+    "1,75 mlrd m³",
+    "9,6 mln m³",
+    "2,18 mlrd m³",
+    "0,96 mlrd m³"
+   ],
+   "e": "V = F·h·m·Kg·(1/Bg) = 10⁷·8·0,15·0,8·182 ≈ 1,75·10⁹ m³."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Qatlam bosimi va qazib olingan neft, gaz, suv hajmlari asosida zahiralarni baholash usuli qanday ataladi?",
+   "a": [
+    "Moddiy balans usuli",
+    "Hajmiy usul",
+    "Statistik o'xshashlik usuli",
+    "Seysmik inversiya usuli"
+   ],
+   "e": "Moddiy balans usuli qazib olish natijasida qatlam bosimining o'zgarishini uyumdagi flyuidlar hajmi bilan bog'lab, zahirani baholaydi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Qatlam sinovchi asbob bilan bir uyumning bir necha nuqtasida o'lchangan bosimlar bo'yicha bosim gradienti 0,0078 MPa/m ekani aniqlandi. Qatlamni to'yintirgan flyuid zichligi va turi qaysi?",
+   "a": [
+    "≈0,80 g/sm³; neft",
+    "≈0,80 g/sm³; gaz",
+    "≈1,05 g/sm³; qatlam suvi",
+    "≈0,08 g/sm³; neft"
+   ],
+   "e": "ρ = (dP/dH)/g = 7800/9,81 ≈ 795 kg/m³, bu neft zichligiga mos keladi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Qatlam sinovchi o'lchovlari: 2000 m da neft zonasida bosim 21,00 MPa (neft gradienti 0,008 MPa/m), 2100 m da suv zonasida bosim 21,90 MPa (suv gradienti 0,010 MPa/m). Erkin suv sathi (SNK) qaysi chuqurlikda?",
+   "a": [
+    "2050 m",
+    "2075 m",
+    "2025 m",
+    "2100 m"
+   ],
+   "e": "21,00 + 0,008(H − 2000) = 21,90 + 0,010(H − 2100) tenglamadan H = 2050 m kelib chiqadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Toza suvli qumtoshda burg'ilash eritmasi filtrati qarshiligining qatlam suvi qarshiligiga nisbati 10 ga teng. Statik PS amplitudasi qancha bo'ladi (K = 70 mV)?",
+   "a": [
+    "−70 mV",
+    "+70 mV",
+    "−7 mV",
+    "−161 mV"
+   ],
+   "e": "Es = −K·lg(Rf/Rw) = −70·lg 10 = −70 mV, ya'ni manfiy anomaliya."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Kollektor qarshisida neytron karotaji bo'yicha g'ovaklik past, zichlik karotaji bo'yicha esa yuqori ko'rsatilib, egri chiziqlar bir-biri bilan kesishdi. Bu nimani bildiradi?",
+   "a": [
+    "Qatlam gazga to'yingan",
+    "Qatlam suvga to'yingan",
+    "Qatlam gilli va zich",
+    "Qatlam og'ir neftga to'yingan"
+   ],
+   "e": "Gazda vodorod kam va zichlik past bo'lgani uchun neytron g'ovakligi kamayib, zichlik g'ovakligi ortadi va \"gaz kesishishi\" hosil bo'ladi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Qumtosh qatlami qarshisida gamma-karotaj ko'rsatkichi yuqori, ammo PS anomaliyasi katta, mikrozondlarda musbat orttirma va gil qobig'i belgilari bor. Bu holatni qanday izohlash va qaysi usulni qo'shimcha qo'llash to'g'ri?",
+   "a": [
+    "Qumtoshda kaliyli dala shpati yoki radioaktiv minerallar ko'p; spektrometrik gamma-karotaj qo'llash kerak",
+    "Qatlam aslida gilli jins bo'lib, kollektor emas; boshqa usullar qo'llash shart emas",
+    "Qatlam gazga to'yingan; gaz gamma-nurlanishni oshirgani uchun neytron karotaj kifoya",
+    "Burg'ilash eritmasi radioaktiv bo'lib qolgan; faqat rezistivimetriya o'tkazish yetarli"
+   ],
+   "e": "Arkozli qumtoshlarda kaliy yuqori bo'lib, GK gillilikni oshirib ko'rsatadi, spektrometrik GK esa K, Th, U ni ajratib bu xatoni bartaraf etadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Chuchuk burg'ilash eritmasi bilan ochilgan qatlamda lateral karotaj zondlash (BKZ) ma'lumotlariga ko'ra yuvilgan zona qarshiligi buzilmagan qatlam qarshiligidan sezilarli yuqori (oshiruvchi kirish). Bu ko'proq nimani bildiradi?",
+   "a": [
+    "Qatlam suvga to'yingan",
+    "Qatlam neftga to'yingan",
+    "Qatlam gazga to'yingan",
+    "Qatlam o'tkazmas va zich"
+   ],
+   "e": "Chuchuk filtrat sho'r qatlam suvini siqib chiqarganda yuvilgan zona qarshiligi oshadi, bu suvli kollektorlarga xos belgidir."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Zichlik karotajida fotoelektrik yutilish indeksi Pe ≈ 5,1 b/e qiymatni ko'rsatdi. Kollektor jinsi qaysi mineral tarkibga ega?",
+   "a": [
+    "Kalsitli (ohaktosh)",
+    "Kvarsli (qumtosh)",
+    "Dolomitli (dolomit)",
+    "Angidritli (sulfat)"
+   ],
+   "e": "Kalsit uchun Pe ≈ 5,08, kvars uchun ≈ 1,81, dolomit uchun ≈ 3,14 b/e."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Mustahkamlovchi quvur ortidagi sement toshining quvur va jins bilan tutashish sifatini baholash uchun qaysi usul qo'llaniladi?",
+   "a": [
+    "Akustik tsementometriya (AKTs)",
+    "Lateral karotaj (BK)",
+    "Mikrozondlash",
+    "Kavernometriya"
+   ],
+   "e": "AKTs quvur va sement bo'ylab tarqalgan akustik to'lqinlar amplitudasi va vaqtiga ko'ra sementlash sifatini baholaydi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Quduq sementlangandan keyin bir sutka ichida o'tkazilgan termometriyada ma'lum chuqurlikdan pastda harorat keskin ortgani qayd etildi. Bu nimani ko'rsatadi?",
+   "a": [
+    "Quvur ortidagi sementning ko'tarilish sathini",
+    "Qatlamdan neftning quduqqa oqib kirishini",
+    "Quduqning og'ish burchagi oshgan nuqtani",
+    "Burg'ilash eritmasining qatlamga yutilish joyini"
+   ],
+   "e": "Qotayotgan sement issiqlik ajratadi, shuning uchun harorat anomaliyasining yuqori chegarasi sement ko'tarilgan sathni ko'rsatadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Seysmik kesimda qatlamlar qiyaligidan qat'i nazar gorizontal yotgan va yuqori amplitudali aks ettiruvchi chegara (\"yassi dog'\") kuzatildi. U nimani ko'rsatishi mumkin?",
+   "a": [
+    "Uyumdagi gaz-suyuqlik kontaktini",
+    "Burchakli stratigrafik nomuvofiqlikni",
+    "Tuz qatlamining tomini",
+    "Qatlamlarning ag'darilgan yotishini"
+   ],
+   "e": "Flyuid kontakti gravitatsion muvozanatda gorizontal bo'lgani uchun qiya qatlamlarni kesib o'tuvchi tekis aks ettirish beradi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Yuqori qatlam zichligi 2,4 g/sm³, tezligi 3000 m/s; pastki qatlam zichligi 2,6 g/sm³, tezligi 4000 m/s. Ular chegarasida normal tushishdagi aks etish koeffitsienti qancha?",
+   "a": [
+    "0,18",
+    "−0,18",
+    "0,31",
+    "0,82"
+   ],
+   "e": "R = (Z2 − Z1)/(Z2 + Z1) = (10 400 − 7200)/(10 400 + 7200) ≈ 0,18."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Neytron-gamma karotaji (NGK) ko'rsatkichi gillar qarshisida past, zich ohaktosh qarshisida esa yuqori. Buning sababi nima?",
+   "a": [
+    "Gillarda bog'langan suv tufayli vodorod ko'p, zich ohaktoshda esa vodorod kam",
+    "Gillarda kaliy ko'p bo'lib, u neytronlarni to'liq aks ettiradi",
+    "Ohaktoshda tabiiy radioaktivlik yuqori bo'lib, u NGK ni oshiradi",
+    "Gillar zich bo'lgani uchun neytronlar ularga umuman kira olmaydi"
+   ],
+   "e": "Neytronlar asosan vodorod yadrolari bilan to'qnashib sekinlashadi, shuning uchun vodorodga boy jinslarda NGK ko'rsatkichi past bo'ladi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Neft beraolish koeffitsienti (KIN) qanday aniqlanadi?",
+   "a": [
+    "Olinadigan zahiraning geologik zahiraga nisbati sifatida",
+    "Geologik zahiraning olinadigan zahiraga nisbati sifatida",
+    "Yillik qazib olishning olinadigan zahiraga nisbati sifatida",
+    "Qoldiq neftga to'yinganlikning boshlang'ich to'yinganlikka nisbati sifatida"
+   ],
+   "e": "KIN geologik zahiraning qancha qismini qazib olish mumkinligini ko'rsatadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Mustahkamlangan quduqda perforatorni kerakli intervalga aniq o'rnatish uchun qaysi o'lchashlar ochiq stvoldagi karotaj bilan bog'lanadi?",
+   "a": [
+    "Gamma-karotaj va quvur muftalari lokatori",
+    "Kavernometriya va inklinometriya",
+    "Mikrozondlash va rezistivimetriya",
+    "Lateral karotaj va potensial-zond"
+   ],
+   "e": "Gamma-karotaj quvur orqali ham o'lchanib, ochiq stvol karotaji bilan chuqurlikni bog'laydi, muftalar lokatori esa quvurdagi aniq joyni belgilaydi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Kesimda gazga to'yingan kollektorni ko'rsatuvchi GIS belgilarini tanlang: 1) neytron va zichlik egri chiziqlarining kesishishi; 2) akustik karotajda intervalli vaqtning ortishi va to'lqinlarning so'nishi; 3) NGK ko'rsatkichining ortishi; 4) kavernomerda katta kavernalar; 5) yuqori solishtirma qarshilik; 6) gamma-karotaj ko'rsatkichining keskin ortishi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 3, 5, 6",
+    "2, 3, 4, 5",
+    "1, 2, 4, 6"
+   ],
+   "e": "Gaz vodorod kamligi va past zichligi tufayli neytron, zichlik va akustik ko'rsatkichlarni o'zgartiradi, qarshilik esa yuqori bo'ladi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Neftning geologik zahirasini hajmiy usulda hisoblash uchun zarur parametrlarni tanlang: 1) neftga to'yinganlik; 2) uyum maydoni; 3) ochiq g'ovaklik; 4) qatlam suvining minerallashuvi; 5) quduq diametri; 6) samarali neftli qalinlik",
+   "a": [
+    "1, 2, 3, 6",
+    "2, 3, 5, 6",
+    "1, 2, 4, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Hajmiy formulaga maydon, samarali qalinlik, g'ovaklik, to'yinganlik, hajmiy koeffitsient va zichlik kiradi, quduq diametri va minerallashuv esa kirmaydi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Mustahkamlovchi quvur tushirilgan quduqda o'tkazish mumkin bo'lgan GIS usullarini tanlang: 1) mikrozondlash; 2) impulsli neytron karotaji; 3) lateral karotaj (BK); 4) akustik tsementometriya; 5) termometriya; 6) gamma-karotaj",
+   "a": [
+    "2, 4, 5, 6",
+    "2, 3, 5, 6",
+    "1, 4, 5, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Radioaktiv, akustik va termik usullar quvur orqali ishlaydi, elektr usullar esa metall quvur sababli qo'llanilmaydi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Strukturaviy tuzoqlarni tanlang: 1) qumtosh linzasi; 2) tuz diapiri bilan ekranlangan qatlam; 3) antiklinal gumbaz; 4) nomuvofiqlik yuzasi bilan kesilgan qatlam; 5) braxiantiklinal; 6) uzilma bilan ekranlangan qatlam",
+   "a": [
+    "2, 3, 5, 6",
+    "1, 3, 5, 6",
+    "2, 3, 4, 5",
+    "1, 2, 4, 6"
+   ],
+   "e": "Qatlamlarning deformatsiyasi (burmalanish, uzilish, diapirizm) bilan bog'liq tuzoqlar strukturaviy, linza va nomuvofiqlik bilan bog'liqlari esa litologik va stratigrafik tuzoqlardir."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "GIS usullarini ular o'lchaydigan kattalikka moslang: 1) PS usuli; 2) gamma-karotaj; 3) gamma-gamma zichlik karotaji; 4) akustik karotaj va a) elastik to'lqinlarning intervalli vaqti; b) gamma-kvantlarning sochilishi bo'yicha hajmiy zichlik; c) jinslarning tabiiy gamma-nurlanishi; d) diffuziya-adsorbsiya va filtratsiya potensiallari",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "PS tabiiy elektr potensiallarini, GK tabiiy radioaktivlikni, GGK-Z zichlikni, AK esa to'lqinlar intervalli vaqtini o'lchaydi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Quduq sharoitlarini ularga eng mos GIS usuliga moslang: 1) neft asosidagi (o'tkazmas) burg'ilash eritmasi; 2) yuqori minerallashgan burg'ilash eritmasi; 3) quvur bilan mustahkamlangan quduqda to'yinganlikni nazorat qilish; 4) gil qobig'i va yupqa qatlamchalarni ajratish va a) impulsli neytron karotaji; b) mikrozondlash; c) boshqariladigan tokli lateral karotaj; d) induksion karotaj",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Induksion usul o'tkazmas eritmada, BK sho'r eritmada, INK quvur orqali, mikrozondlar esa yupqa qatlam va gil qobig'ini ajratishda samarali."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Zahiralar va resurslar kategoriyalarini ularning tavsifiga moslang: 1) A; 2) C1; 3) C2; 4) D1 va a) ishlatishda bo'lgan, batafsil o'rganilgan uyum qismi zahirasi; b) o'rganilgan qismlarga tutash hududlarda geologik-geofizik ma'lumotlar bo'yicha taxminiy baholangan zahira; c) regional neftgazliligi isbotlangan yirik litologik-stratigrafik komplekslar bo'yicha prognoz resurslar; d) quduqlarda sanoat oqimi olingan va geologik-geofizik ma'lumotlar bilan asoslangan zahira",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Kategoriyalar o'rganilganlik darajasi pasayib borishi tartibida A, B, C1, C2 zahiralar, C3 va D resurslarga bo'linadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Quduqni qurish va ishga tushirish bosqichlarini ketma-ketlikda joylashtiring: 1) ochiq stvolda GIS o'tkazish; 2) mustahkamlovchi quvur tushirib sementlash; 3) sement sifatini AKTs bilan tekshirish; 4) quduqni o'zlashtirish (oqim chaqirish); 5) perforatsiya; 6) quduqni loyihaviy chuqurlikkacha burg'ilash",
+   "a": [
+    "6, 1, 2, 3, 5, 4",
+    "6, 2, 1, 3, 5, 4",
+    "1, 6, 2, 3, 5, 4",
+    "6, 1, 2, 5, 3, 4"
+   ],
+   "e": "Quduq burg'ilanadi, ochiq stvolda GIS o'tkaziladi, quvur tushirib sementlanadi, sement sifati tekshiriladi, perforatsiya qilinib, quduq o'zlashtiriladi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Neft zahirasini hajmiy usulda hisoblash bosqichlarini ketma-ketlikda joylashtiring: 1) g'ovaklardagi neft hajmini (·m·Kn) topish; 2) struktura xaritasi va kontaktlar bo'yicha uyum maydonini aniqlash; 3) olinadigan zahirani KIN bo'yicha aniqlash; 4) standart sharoitga keltirib, massaga o'tkazish; 5) neftli jinslar hajmini (F·h) hisoblash",
+   "a": [
+    "2, 5, 1, 4, 3",
+    "5, 2, 1, 4, 3",
+    "2, 1, 5, 4, 3",
+    "2, 5, 1, 3, 4"
+   ],
+   "e": "Maydon aniqlanadi, jins hajmi va undagi neft hajmi hisoblanadi, standart sharoitdagi massaga o'tkaziladi va KIN orqali olinadigan zahira topiladi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "PS usuli bo'yicha qatlam suvi qarshiligini (Rw) aniqlash bosqichlarini ketma-ketlikda joylashtiring: 1) Rf/Rw nisbatini hisoblash; 2) Rf ni bilgan holda Rw ni topish; 3) statik PS amplitudasini aniqlash; 4) kesimda qalin, toza, suvga to'yingan qumtoshni tanlash",
+   "a": [
+    "4, 3, 1, 2",
+    "3, 4, 1, 2",
+    "4, 1, 3, 2",
+    "4, 3, 2, 1"
+   ],
+   "e": "Toza suvli qatlam tanlanadi, statik PS amplitudasi o'lchanadi, undan Rf/Rw nisbati va so'ng Rw hisoblanadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Quduqda qatlam sinovchi asbob bilan ishlash bosqichlarini ketma-ketlikda joylashtiring: 1) asbobni ko'tarib, olingan namunani tahlil qilish; 2) yopiq holatda bosim tiklanishini qayd etish; 3) qatlamdan oqim chaqirish; 4) asbobni intervalga tushirib, paker bilan ajratish",
+   "a": [
+    "4, 3, 2, 1",
+    "4, 2, 3, 1",
+    "3, 4, 2, 1",
+    "4, 3, 1, 2"
+   ],
+   "e": "Interval paker bilan ajratiladi, oqim chaqiriladi, bosim tiklanishi yoziladi va asbob ko'tarilib, namuna tahlil qilinadi."
+  },
+  {
+   "b": "Geofizik qidiruv usullari",
+   "q": "Seysmik ma'lumotlarni quduq kesimi bilan bog'lash uchun sintetik seysmogramma qurishda qaysi GIS ma'lumotlari asosiy hisoblanadi?",
+   "a": [
+    "Akustik va zichlik karotaji ma'lumotlari",
+    "Kavernometriya va inklinometriya ma'lumotlari",
+    "PS va mikrozondlash ma'lumotlari",
+    "Termometriya va rezistivimetriya ma'lumotlari"
+   ],
+   "e": "Akustik qattiqlik tezlik va zichlik ko'paytmasi bo'lgani uchun aks etish koeffitsientlari akustik va zichlik karotaji bo'yicha hisoblanadi."
+  }
+ ]
+}

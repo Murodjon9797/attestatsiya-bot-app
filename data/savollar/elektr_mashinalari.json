@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Elektr mashinalari va transformatorlar",
+ "turi": "maxsus",
+ "manba": "Elektr mashinalari va transformatorlar fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: umumiy tushunchalar 5%, o'zgarmas tok mashinalari 17,5%, transformatorlar va elektromagnit jarayonlar 45%, ulanish guruhlari va parallel ishlash 5%, asinxron mashinalar 20%, sinxron motorlar 7,5%; test turlari: yagona javobli, ko'p javobli, moslashtirish, ketma-ketlik. Adabiyotlar: Salimov J.S., Pirmatov N.B. Elektr mashinalari (2005); Ibragimov U. Elektr mashinalari (2001); Katsman M.M. Elektricheskie mashiny (2000); Majidov S. Elektr mashinalari va elektr yuritmalar (2002)",
+ "kalit": "elektr mashinalari transformator asinxron motor sinxron motor o'zgarmas tok generator yakor reaksiyasi ulanish guruhi sirpanish kollektor",
+ "savollar": [
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Aylanuvchi elektr mashinalarining ishlashi qaysi ikki fizik hodisaga asoslanadi?",
+   "a": [
+    "Elektromagnit induksiya va magnit maydondagi tokli o'tkazgichga ta'sir etuvchi elektromagnit kuch",
+    "Elektrostatik induksiya va zaryadlangan jismlarning Kulon qonuni bo'yicha o'zaro ta'siri",
+    "O'zinduksiya hodisasi va tok o'tganda o'tkazgichning Joul–Lens qonuni bo'yicha qizishi",
+    "Termoelektron emissiya va p-n o'tishning tokni bir tomonlama o'tkazish xossasi"
+   ],
+   "e": "Generator rejimida o'tkazgichda e = Blv EYuK induksiyalanadi, motor rejimida esa tokli o'tkazgichga F = BIl kuch ta'sir qiladi."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Tarmoqqa parallel ishlayotgan o'zgarmas tok generatorining birlamchi motori o'chirildi, ulanish sxemasi o'zgarmadi, ammo mashina to'xtamay, tarmoqdan energiya olib aylanishda davom etdi. Bu hodisa qaysi tamoyilni tasdiqlaydi?",
+   "a": [
+    "Qaytuvchanlik tamoyilini: bitta mashina ham generator, ham motor rejimida ishlay oladi",
+    "Lens qoidasini: induksiyalangan tok o'zini hosil qilgan sababga qarshi ta'sir qiladi",
+    "Superpozitsiya tamoyilini: bir nechta manba ta'siri alohida hisoblanib qo'shiladi",
+    "O'xshashlik tamoyilini: geometrik o'xshash mashinalar bir xil tavsiflarga ega bo'ladi"
+   ],
+   "e": "Mashina EYuK tarmoq kuchlanishidan kichik bo'lib qolgach, yakor toki yo'nalishini o'zgartiradi va mashina motor rejimiga o'tadi — bu qaytuvchanlik tamoyilidir."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Harakatlanuvchi qismlarga ega bo'lmasa-da, elektr mashinalari kursida o'rganiladigan va o'zgaruvchan tok kuchlanishini o'zgartirib energiya uzatuvchi qurilma qaysi?",
+   "a": [
+    "Transformator",
+    "Selsin",
+    "Induksion regulyator",
+    "Elektromashina kuchaytirgichi"
+   ],
+   "e": "Transformator elektromagnit induksiya asosida ishlaydigan statik elektromagnit qurilma bo'lib, nazariyasi elektr mashinalari nazariyasi bilan umumiy."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Elektr mashinalarining magnit o'tkazgichlari yaxlit po'latdan emas, bir-biridan izolyatsiyalangan yupqa elektrotexnik po'lat listlardan yig'ilishining asosiy sababi nima?",
+   "a": [
+    "O'zgaruvchan magnit oqim po'latda hosil qiladigan uyurma toklar va ulardan kelib chiqadigan isroflarni kamaytirish",
+    "Magnit o'tkazgichning qoldiq magnitlanishini oshirib, mashinaning o'z-o'zidan qo'zg'alishini osonlashtirish",
+    "Po'latning magnit singdiruvchanligini to'yinish darajasigacha oshirib, magnitlovchi tokni nolga keltirish",
+    "Gisterezis sirtmog'ini kengaytirib, magnit o'tkazgichning issiqlik barqarorligini oshirish"
+   ],
+   "e": "Listlar orasidagi izolyatsiya uyurma toklar yo'lining qarshiligini oshiradi, shu sababli ular va ulardan hosil bo'ladigan isroflar kamayadi."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Pasportida izolyatsiyaning issiqqa chidamlilik sinfi B ko'rsatilgan motor chulg'amining harorati uzoq vaqt davomida 150 °C ni tashkil etdi. Bu holatni qanday baholash kerak?",
+   "a": [
+    "Ruxsat etilgan 130 °C dan oshgani uchun izolyatsiyaning eskirishi tezlashib, xizmat muddati qisqaradi",
+    "B sinfi uchun ruxsat etilgan 155 °C dan oshmagani sababli rejim me'yoriy hisoblanadi",
+    "B sinfi uchun ruxsat etilgan 180 °C dan ancha past bo'lgani uchun motor zaxira bilan ishlamoqda",
+    "Izolyatsiya sinfi faqat qisqa muddatli ortiqcha yuklamani belgilaydi, uzoq ishlashga ta'sir qilmaydi"
+   ],
+   "e": "B sinfi izolyatsiya uchun eng yuqori ruxsat etilgan harorat 130 °C bo'lib, undan oshganda izolyatsiyaning issiqlikdan eskirishi keskin tezlashadi."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Motor tarmoqdan 12,5 kW quvvat iste'mol qilib, valda 11 kW foydali quvvat bermoqda. Motordagi umumiy isroflar va FIK qanday?",
+   "a": [
+    "1,5 kW va 88 %",
+    "1,5 kW va 86,4 %",
+    "1,5 kW va 12 %",
+    "1,25 kW va 90 %"
+   ],
+   "e": "Isroflar 12,5 − 11 = 1,5 kW, FIK η = P2/P1 = 11/12,5 = 0,88 yoki 88 %."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Elektr mashinasining FIK yuklama koeffitsiyentiga bog'liq ravishda qaysi shartda eng katta qiymatga erishadi?",
+   "a": [
+    "Yuklamaga bog'liq o'zgaruvchan isroflar o'zgarmas isroflarga teng bo'lganda",
+    "Mashina faqat nominal yuklama bilan ishlaganda, yuklamadan qat'i nazar",
+    "O'zgarmas isroflar o'zgaruvchan isroflardan ikki marta katta bo'lganda",
+    "Mexanik isroflar magnit isroflaridan bir necha marta kichik bo'lganda"
+   ],
+   "e": "FIK ning yuklama bo'yicha hosilasini nolga tenglash o'zgaruvchan (elektr) isroflar o'zgarmas (po'lat va mexanik) isroflarga teng bo'lganda maksimum bo'lishini ko'rsatadi."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Suv chiqarish nasos stansiyasi uchun 55 kW li motor tanlanmoqda: tezlikni rostlash talab etilmaydi, ishonchlilik va arzon xizmat muhim. Qaysi motor turi eng maqsadga muvofiq?",
+   "a": [
+    "Uch fazali qisqa tutashtirilgan rotorli asinxron motor",
+    "Parallel qo'zg'atishli o'zgarmas tok motori",
+    "Uch fazali faza rotorli asinxron motor",
+    "Kollektorli universal ketma-ket qo'zg'atishli motor"
+   ],
+   "e": "Qisqa tutashtirilgan rotorli asinxron motorda cho'tka va kollektor yo'q, tuzilishi sodda, arzon va ishonchli bo'lgani uchun o'zgarmas tezlikli yuritmalarda eng ko'p qo'llaniladi."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Ko'prik kranining yuk ko'tarish mexanizmi motorida ish va to'xtash davrlari muntazam almashadi, bunda ish davrida chulg'am harorati turg'un qiymatga yetmaydi, pauzada esa atrof-muhit haroratigacha sovumaydi. Bu qaysi ish rejimi?",
+   "a": [
+    "S3 — takroriy-qisqa muddatli rejim",
+    "S2 — qisqa muddatli rejim",
+    "S1 — uzoq muddatli (davomli) rejim",
+    "S6 — uzluksiz-davriy yuklamali rejim"
+   ],
+   "e": "S3 rejimida bir xil sikllar takrorlanadi, ish davrida harorat turg'unlashmaydi, pauzada esa mashina to'liq sovib ulgurmaydi."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Quvvati bir xil (15 kW) bo'lgan ikki motordan biri 750 ayl/min, ikkinchisi 3000 ayl/min ga mo'ljallangan. Ularning gabarit o'lchamlari haqida qaysi xulosa to'g'ri?",
+   "a": [
+    "750 ayl/min li motor kattaroq bo'ladi, chunki u 4 marta katta moment rivojlantirishi kerak, o'lchamlar esa asosan momentga bog'liq",
+    "3000 ayl/min li motor kattaroq bo'ladi, chunki tezlik ortishi bilan mexanik va po'lat isroflari keskin oshadi",
+    "Quvvatlari teng bo'lgani uchun aktiv qismlarining o'lchamlari va massasi amalda bir xil bo'ladi",
+    "3000 ayl/min li motor kattaroq bo'ladi, chunki markazdan qochma kuchlar uchun rotor diametrini oshirish talab etiladi"
+   ],
+   "e": "Mashinaning asosiy o'lchamlari (D²l) elektromagnit momentga proporsional, bir xil quvvatda sekin aylanuvchi mashina katta moment va katta o'lchamga ega."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Quyidagi isroflardan qaysilari elektr mashinasida yuklamaga deyarli bog'liq bo'lmagan (o'zgarmas) isroflarga kiradi? 1) yakor chulg'amidagi elektr isroflar; 2) po'latdagi gisterezis isroflari; 3) podshipnikdagi ishqalanish va ventilyatsiya isroflari; 4) po'latdagi uyurma tok isroflari; 5) cho'tka kontaktidagi elektr isroflar",
+   "a": [
+    "2, 3, 4",
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 2, 4"
+   ],
+   "e": "Magnit (gisterezis va uyurma tok) hamda mexanik isroflar tezlik va oqim o'zgarmasa yuklamaga bog'liq emas, chulg'am va cho'tka kontaktidagi isroflar esa tokka bog'liq."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Quyidagilardan qaysilari o'zgaruvchan tok mashinalariga kiradi? 1) gidrogenerator; 2) sinxron kompensator; 3) qisqa tutashtirilgan rotorli asinxron motor; 4) unipolyar mashina; 5) parallel qo'zg'atishli kollektorli generator",
+   "a": [
+    "1, 2, 3",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 4"
+   ],
+   "e": "Gidrogenerator va kompensator sinxron mashinalar, asinxron motor ham o'zgaruvchan tok mashinasi, kollektorli va unipolyar mashinalar esa o'zgarmas tok mashinalaridir."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Elektr mashinasini uning asosiy qo'llanish sohasi bilan moslashtiring: 1) turbogenerator; 2) ketma-ket qo'zg'atishli o'zgarmas tok motori; 3) qisqa tutashtirilgan rotorli asinxron motor; 4) sinxron kompensator va a) tarmoqda reaktiv quvvatni rostlash; b) elektr transport (tramvay, elektrovoz) tortish yuritmasi; c) issiqlik va atom elektr stansiyalarida energiya ishlab chiqarish; d) nasos, ventilyator va stanoklar yuritmasi",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Turbogenerator bug' turbinasi bilan aylantiriladi, ketma-ket motor katta ishga tushirish momenti tufayli transportda, asinxron motor umumsanoat yuritmalarida, kompensator esa reaktiv quvvatni rostlashda ishlatiladi."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Isrof turini uning fizik sababi bilan moslashtiring: 1) gisterezis isrofi; 2) uyurma tok isrofi; 3) elektr (chulg'am) isrofi; 4) mexanik isrof va a) podshipnikdagi ishqalanish va havo qarshiligi; b) po'latning davriy qayta magnitlanishi; c) chulg'am qarshiligidan tok o'tishi; d) o'zgaruvchan oqim po'latda induksiyalagan yopiq toklar",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Gisterezis — qayta magnitlanish, uyurma tok — po'latdagi induksion toklar, elektr isrof — I²R, mexanik isrof — ishqalanish va ventilyatsiya natijasidir."
+  },
+  {
+   "b": "Elektr mashinalari to'g'risida umumiy tushunchalar",
+   "q": "Elektr mashinasi chulg'ami izolyatsiyasining qarshiligini megaommetr bilan o'lchash bosqichlarini to'g'ri tartibda joylashtiring: 1) megaommetr qisqichlarini chulg'am chiqishi va korpusga ulash; 2) o'lchangan chulg'amni korpusga ulab, qoldiq zaryadni yo'qotish; 3) megaommetrni ishlatib, 60 s dan keyingi qarshilik qiymatini yozib olish; 4) mashinani tarmoqdan uzib, kuchlanish yo'qligini tekshirish",
+   "a": [
+    "4, 1, 3, 2",
+    "4, 3, 1, 2",
+    "1, 4, 3, 2",
+    "4, 1, 2, 3"
+   ],
+   "e": "Avval xavfsizlik ta'minlanadi, so'ng asbob ulanib o'lchanadi va oxirida chulg'am sig'imida to'plangan zaryad razryadlanadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok generatorida kollektor qanday vazifani bajaradi?",
+   "a": [
+    "Yakor seksiyalarida induksiyalangan o'zgaruvchan EYuKni tashqi zanjirda o'zgarmas kuchlanishga aylantiradi",
+    "Qo'zg'atish chulg'amiga tashqi manbadan tok uzatuvchi sirpanuvchi halqa vazifasini bajaradi",
+    "Yakor reaksiyasi maydonini kompensatsiyalab, fizik neytralni geometrik neytral bilan ustma-ust qiladi",
+    "Yakor chulg'ami seksiyalarini doimo parallel ulab, generator EYuKini qutblar soniga mos oshiradi"
+   ],
+   "e": "Kollektor cho'tkalar bilan birga mexanik to'g'rilagich bo'lib, seksiyalarni tashqi zanjirga EYuK yo'nalishi o'zgarmaydigan tartibda ulaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok motori ishlayotganda kollektor va cho'tkalar qanday vazifani bajaradi?",
+   "a": [
+    "Yakor o'tkazgichlaridagi tok yo'nalishini qutb ostidan o'tish paytida almashtirib, momentni bir yo'nalishda saqlaydi",
+    "Tarmoqdan olinayotgan o'zgarmas tokni filtrlab, yakor chulg'amiga faqat silliqlangan tok uzatadi",
+    "Qo'zg'atish oqimini yakor tokiga proporsional ravishda avtomatik rostlab, tezlikni barqarorlashtiradi",
+    "Yakor chulg'amining aktiv qarshiligini kamaytirib, ishga tushirish tokini nominal qiymatgacha cheklaydi"
+   ],
+   "e": "Motor rejimida kollektor mexanik invertor bo'lib, har bir qutb ostidagi o'tkazgichlarda tok yo'nalishini bir xil saqlaydi va moment ishorasi o'zgarmaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok mashinasi kollektori plastinalari odatda qanday materialdan tayyorlanadi va bir-biridan nima bilan izolyatsiyalanadi?",
+   "a": [
+    "Qattiq tortilgan misdan, plastinalar orasiga mikanit qistirmalar qo'yiladi",
+    "Elektrotexnik po'latdan, plastinalar orasiga lakli qog'oz qo'yiladi",
+    "Alyuminiy qotishmasidan, plastinalar orasiga getinaks qo'yiladi",
+    "Elektrografitdan, plastinalar orasiga elektrokarton qo'yiladi"
+   ],
+   "e": "Kollektor plastinalari yaxshi o'tkazuvchan va yeyilishga chidamli misdan, plastinalararo izolyatsiya esa slyuda asosidagi mikanitdan bajariladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Elektroliz qurilmasini ta'minlovchi 24 V, 2000 A li o'zgarmas tok generatori uchun qaysi cho'tka turi eng maqbul?",
+   "a": [
+    "Metall-grafitli cho'tkalar, chunki o'tish kuchlanishi kichik va katta tok zichligiga chidaydi",
+    "Qattiq ko'mir-grafitli cho'tkalar, chunki o'tish kuchlanishi katta va kommutatsiyani yaxshilaydi",
+    "Elektrografitlangan cho'tkalar, chunki ular faqat yuqori kuchlanishli mashinalarga mo'ljallangan",
+    "Sof grafitli yumshoq cho'tkalar, chunki ular kollektorni silliqlab, uchqunlanishni to'liq yo'qotadi"
+   ],
+   "e": "Past kuchlanishli katta tokli mashinalarda cho'tka kontaktidagi kuchlanish tushuvi kichik bo'lishi kerak, buni mis kukuni qo'shilgan metall-grafitli cho'tkalar ta'minlaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok mashinasida qo'shimcha qutblar qayerga o'rnatiladi va ularning chulg'ami qanday ulanadi?",
+   "a": [
+    "Asosiy qutblar orasida, geometrik neytral chizig'ida; chulg'ami yakor bilan ketma-ket",
+    "Asosiy qutb uchliklaridagi pazlarda; chulg'ami qo'zg'atish chulg'ami bilan parallel",
+    "Asosiy qutblar orasida, geometrik neytralda; chulg'ami qo'zg'atish chulg'ami bilan ketma-ket",
+    "Asosiy qutblar ustida, stanina ichida; chulg'ami yakor qisqichlariga parallel"
+   ],
+   "e": "Qo'shimcha qutblar kommutatsiyalanayotgan seksiyalar joylashgan neytral zonaga ta'sir qiladi, chulg'ami yakor bilan ketma-ket bo'lgani uchun maydoni yakor tokiga proporsional."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Qo'shimcha qutblar chulg'amining yakor zanjiriga ketma-ket ulanishi qaysi maqsadga xizmat qiladi?",
+   "a": [
+    "Qo'shimcha qutb maydoni yakor tokiga proporsional bo'lib, har qanday yuklamada reaktiv EYuKni kompensatsiyalaydi",
+    "Qo'shimcha qutb maydoni qo'zg'atish tokiga proporsional bo'lib, salt ishlashdagi uchqunlanishni yo'qotadi",
+    "Yakor zanjiri qarshiligini oshirib, ishga tushirish tokini reostatsiz cheklaydi",
+    "Asosiy qutblar oqimini kuchaytirib, generator tashqi xarakteristikasini ko'taradi"
+   ],
+   "e": "Kommutatsiyalanayotgan seksiyadagi reaktiv EYuK yakor tokiga proporsional, uni kompensatsiyalovchi EYuK ham shunday bo'lishi uchun chulg'am yakor bilan ketma-ket ulanadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok mashinasida \"yakor reaksiyasi\" deb nimaga aytiladi?",
+   "a": [
+    "Yakor toki hosil qilgan magnit maydonning asosiy qutblar maydoniga ta'siriga",
+    "Kommutatsiyalanayotgan seksiyada o'zinduksiya EYuK paydo bo'lishiga",
+    "Asosiy qutblar maydonining yakor po'latida uyurma toklar hosil qilishiga",
+    "Yakor chulg'ami qizishi natijasida qarshiligining ortishiga"
+   ],
+   "e": "Yuklamada yakor chulg'amidan tok o'tib, o'z MYuKini hosil qiladi va bu MYuK qutblar maydonini buzadi — bu yakor reaksiyasidir."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Cho'tkalar geometrik neytralda turgan generatorda yakor reaksiyasi qanday oqibatlarga olib keladi?",
+   "a": [
+    "Maydon qutb ostida buziladi, fizik neytral siljiydi, po'lat to'yingani uchun natijaviy oqim biroz kamayadi",
+    "Yakor reaksiyasi bo'ylama magnitlovchi bo'lib, qutblar oqimini oshiradi va generator EYuKi ko'tariladi",
+    "Maydon taqsimoti o'zgarmaydi, faqat qutblar ostidagi induksiya bir tekis va bir xil miqdorda kamayadi",
+    "Fizik neytral siljimaydi, lekin qoldiq magnitlanish yo'qolib, generator qayta qo'zg'almay qoladi"
+   ],
+   "e": "Geometrik neytraldagi cho'tkalarda yakor reaksiyasi ko'ndalang bo'lib, qutbning bir chetida maydonni kuchaytiradi, ikkinchisida susaytiradi, to'yinish esa umumiy oqimni kamaytiradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Qo'shimcha qutbsiz o'zgarmas tok generatorida yuklama ostida fizik neytral qaysi tomonga siljiydi va kommutatsiyani yaxshilash uchun cho'tkalar qayoqqa suriladi?",
+   "a": [
+    "Aylanish yo'nalishi bo'yicha siljiydi; cho'tkalar ham shu tomonga suriladi",
+    "Aylanishga qarshi siljiydi; cho'tkalar ham aylanishga qarshi suriladi",
+    "Aylanish yo'nalishi bo'yicha siljiydi; cho'tkalar esa teskari tomonga suriladi",
+    "Neytral siljimaydi; cho'tkalar faqat geometrik neytralda qoldiriladi"
+   ],
+   "e": "Generatorda yakor reaksiyasi fizik neytralni aylanish yo'nalishida suradi, shuning uchun cho'tkalar ham shu tomonga siljitiladi (motorda — teskarisi)."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Qo'shimcha qutblari bo'lmagan kichik quvvatli o'zgarmas tok motorida yuklamada uchqunlanishni kamaytirish uchun cho'tkalarni qanday siljitish kerak?",
+   "a": [
+    "Geometrik neytraldan aylanish yo'nalishiga teskari tomonga",
+    "Geometrik neytraldan aylanish yo'nalishi bo'yicha",
+    "Geometrik neytraldan qutblar o'qi tomon 90° ga",
+    "Ixtiyoriy tomonga, lekin bir qutb bo'linmasidan ko'p emas"
+   ],
+   "e": "Motorda yakor reaksiyasi fizik neytralni aylanishga teskari siljitadi, shuning uchun cho'tkalar ham aylanishga qarshi suriladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Kompensatsion chulg'am haqida to'g'ri fikrni toping.",
+   "a": [
+    "U asosiy qutb uchliklaridagi pazlarga joylashtiriladi, yakor bilan ketma-ket ulanadi va qutb osti zonasidagi yakor reaksiyasini yo'qotadi",
+    "U qo'shimcha qutblar o'zagiga o'raladi, qo'zg'atish chulg'ami bilan parallel ulanadi va qoldiq magnitlanishni tiklaydi",
+    "U yakor pazlariga asosiy chulg'am bilan birga joylashadi va parallel tarmoqlardagi tenglashtiruvchi toklarni yo'qotadi",
+    "U stanina tashqarisiga o'raladi, alohida manbadan ta'minlanadi va salt ishlashdagi EYuKni barqarorlashtiradi"
+   ],
+   "e": "Kompensatsion chulg'am yakor MYuKiga teskari MYuK hosil qilib, og'ir sharoitda ishlaydigan katta mashinalarda maydon buzilishini va doiraviy olov xavfini kamaytiradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Kommutatsiyalanayotgan seksiyada tok o'zgarishini sekinlashtirib, cho'tka ostida uchqunlanishga olib keluvchi asosiy elektromagnit sabab nima?",
+   "a": [
+    "Seksiyaning o'zinduksiya va o'zaro induksiya EYuKlari yig'indisi — reaktiv EYuK",
+    "Qutblar asosiy maydoni seksiyada induksiyalaydigan aylanish EYuKi",
+    "Qo'zg'atish chulg'amidagi tok pulsatsiyasi hosil qilgan transformator EYuKi",
+    "Yakor po'latidagi qoldiq magnitlanish hosil qilgan EYuK"
+   ],
+   "e": "Tok yo'nalishi o'zgarayotgan seksiyada er = eL + eM paydo bo'lib, Lens qoidasiga ko'ra tok o'zgarishiga qarshilik qiladi va kommutatsiya oxirida uchqun hosil bo'ladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Generatorda cho'tkalar ostidagi uchqunlanish yuklamaga bog'liq bo'lmay, salt ishlashda ham kuzatilmoqda va cho'tkalar titramoqda. Eng ehtimoliy sabab nima?",
+   "a": [
+    "Kollektor sirtining notekisligi (tepishi) yoki mikanitning plastinalardan chiqib qolishi",
+    "Qo'shimcha qutblar chulg'ami uchlarining o'zaro almashib ulanib qolishi",
+    "Yuklama toki ortishi bilan yakor reaksiyasining keskin kuchayishi",
+    "Kompensatsion chulg'amning yakor zanjiridan uzilib qolishi"
+   ],
+   "e": "Elektromagnit sabablar yakor tokiga bog'liq, salt ishlashdagi uchqun va titrash esa mexanik sabablar — kollektor tepishi, chiqib turgan mikanit yoki cho'tka nosozligidan dalolat beradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok mashinasining asosiy qutblari (ayniqsa qutb uchliklari) nima uchun yaxlit emas, po'lat listlardan yig'iladi?",
+   "a": [
+    "Yakor tishlari o'tganda qutb uchligi sirtida oqim pulsatsiyalanib, uyurma toklar va sirt isroflari hosil bo'lmasligi uchun",
+    "Qutblardagi asosiy oqim yo'nalishi har yarim davrda o'zgargani uchun qutb po'lati to'liq qayta magnitlanadi",
+    "Qo'zg'atish chulg'amini qutb o'zagidan izolyatsiyalashni osonlashtirish va chulg'am sovishini yaxshilash uchun",
+    "Qutbning magnit qarshiligini oshirib, qoldiq magnitlanishni va o'z-o'zidan qo'zg'alishni yo'qotish uchun"
+   ],
+   "e": "Qutblar oqimi o'zgarmas bo'lsa-da, yakor tishlari va pazlari almashinuvi qutb uchligi sirtida yuqori chastotali oqim pulsatsiyasini hosil qiladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Bir xil yakor va quvvatda 12 V, katta tokli va 440 V, kichik tokli generator loyihalanmoqda. Chulg'am turini tanlash bo'yicha qaysi xulosa to'g'ri?",
+   "a": [
+    "Past kuchlanishli generatorga sirtmoqsimon, yuqori kuchlanishliga to'lqinsimon chulg'am mos keladi",
+    "Past kuchlanishli generatorga to'lqinsimon, yuqori kuchlanishliga sirtmoqsimon chulg'am mos keladi",
+    "Ikkala generatorga ham faqat to'lqinsimon chulg'am mos keladi, chunki u ko'proq parallel tarmoq beradi",
+    "Chulg'am turi kuchlanish va tokka ta'sir qilmaydi, u faqat kollektor plastinalari soniga bog'liq"
+   ],
+   "e": "Sirtmoqsimon chulg'am ko'p parallel tarmoq hosil qilib katta tokka, to'lqinsimon esa kam tarmoqli bo'lib ketma-ket o'tkazgichlar soni ko'pligi tufayli yuqori kuchlanishga mos."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "4 qutbli generator yakorida N = 372 ta aktiv o'tkazgich bor, chulg'am oddiy to'lqinsimon, qutb oqimi 0,011 Vb, aylanish chastotasi 1500 ayl/min. Generator EYuKi qancha?",
+   "a": [
+    "204,6 V",
+    "102,3 V",
+    "409,2 V",
+    "136,4 V"
+   ],
+   "e": "E = pN/(60a)·Φ·n = 2·372/(60·1)·0,011·1500 = 204,6 V; sirtmoqsimon chulg'am deb (a = 2) hisoblash 102,3 V xatoni beradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Mustaqil qo'zg'atishli generatorning aylanish chastotasi 20 % ga oshirildi, bir vaqtda qo'zg'atish oqimi 10 % ga kamaytirildi. Salt ishlash EYuKi qanday o'zgaradi?",
+   "a": [
+    "8 % ga oshadi",
+    "10 % ga oshadi",
+    "30 % ga oshadi",
+    "2 % ga kamayadi"
+   ],
+   "e": "E = ce·Φ·n bo'lgani uchun yangi EYuK 1,2·0,9 = 1,08 marta, ya'ni 8 % ga ortadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli generator nominal tezlikda aylantirildi, qoldiq magnitlanish mavjud, ammo kuchlanish ko'tarilmadi. Qo'zg'atish reostati minimal holatda. Eng ehtimoliy sabab nima?",
+   "a": [
+    "Qo'zg'atish chulg'ami toki qoldiq magnit oqimini kamaytiradigan yo'nalishda ulangan",
+    "Generatorga yuklama ulanmagan, u salt ishlash rejimida aylanmoqda",
+    "Qo'shimcha qutblar chulg'ami yakor bilan ketma-ket ulangan",
+    "Qo'zg'atish zanjiri qarshiligi kritik qiymatdan ancha kichik qilingan"
+   ],
+   "e": "O'z-o'zidan qo'zg'alish uchun qo'zg'atish toki qoldiq oqimni kuchaytirishi shart, teskari ulanganda qoldiq oqim ham yo'qotiladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Nima uchun parallel qo'zg'atishli generatorning tashqi xarakteristikasi mustaqil qo'zg'atishli generatornikiga qaraganda keskinroq pasayadi?",
+   "a": [
+    "Yakor zanjiridagi kuchlanish tushuvi va yakor reaksiyasiga qo'shimcha ravishda, qisqich kuchlanishi pasayishi bilan qo'zg'atish toki ham kamayadi",
+    "Parallel qo'zg'atishli generatorda yakor chulg'ami qarshiligi mustaqil qo'zg'atishlinikidan bir necha marta katta bo'ladi",
+    "Parallel qo'zg'atishli generatorda qo'shimcha qutblar bo'lmaydi va kommutatsiya kuchlanishni tushiradi",
+    "Parallel ulangan qo'zg'atish chulg'ami yuklama tokining bir qismini o'tkazib, yakor tokini oshirib yuboradi"
+   ],
+   "e": "Parallel qo'zg'atishda qo'zg'atish toki generatorning o'z kuchlanishiga bog'liq, kuchlanish tushganda oqim ham kamayib, pasayish kuchayadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Aralash qo'zg'atishli generatorda ketma-ket chulg'am parallel chulg'am bilan moslab (oqimlari qo'shiladigan qilib) ulanadi. Bundan maqsad nima?",
+   "a": [
+    "Yuklama ortganda ketma-ket chulg'am oqimini oshirib, qisqich kuchlanishini deyarli o'zgarmas saqlash",
+    "Yuklama ortganda kuchlanishni keskin pasaytirib, qisqa tutashuv tokini cheklash",
+    "Salt ishlashda qo'zg'atish oqimini nolga keltirib, isroflarni kamaytirish",
+    "Qoldiq magnitlanishni yo'qotib, generatorni teskari qutblanishdan himoyalash"
+   ],
+   "e": "Moslab ulangan ketma-ket chulg'am yuklama toki bilan oqimni oshirib, ichki kuchlanish tushuvi va yakor reaksiyasini kompensatsiyalaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Payvandlash uchun mo'ljallangan o'zgarmas tok generatorida ketma-ket qo'zg'atish chulg'ami parallel chulg'amga qarshi ulanadi. Bu nimani ta'minlaydi?",
+   "a": [
+    "Keskin pasayuvchi tashqi xarakteristika va qisqa tutashuv tokining cheklanishi",
+    "Yuklamadan qat'i nazar qisqich kuchlanishining o'zgarmas saqlanishi",
+    "Yuklama ortishi bilan kuchlanishning ko'tariluvchi xarakteristikasi",
+    "Salt ishlash kuchlanishining nolga yaqin qiymatgacha pasayishi"
+   ],
+   "e": "Qarshi ulangan ketma-ket chulg'am tok ortishi bilan natijaviy oqimni kamaytiradi, bu yoyni barqaror yoqish va elektrod qisqa tutashganda tokni cheklash uchun zarur."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli motor U = 220 V, Ra = 0,25 Om, yakor toki Ia = 40 A bo'lganda n = 1000 ayl/min tezlikda aylanmoqda. Ideal salt ishlash tezligi taxminan qancha (yakor reaksiyasi hisobga olinmasin)?",
+   "a": [
+    "1048 ayl/min",
+    "955 ayl/min",
+    "1040 ayl/min",
+    "1100 ayl/min"
+   ],
+   "e": "E = 220 − 40·0,25 = 210 V; oqim o'zgarmas bo'lganda n0 = n·U/E = 1000·220/210 ≈ 1048 ayl/min."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "220 V li parallel qo'zg'atishli motorda yakor zanjiri qarshiligi 0,2 Om. Ishga tushirish tokini 100 A gacha cheklash uchun yakor zanjiriga qanday reostat qarshiligi kiritilishi kerak?",
+   "a": [
+    "2,0 Om",
+    "2,2 Om",
+    "4,2 Om",
+    "1,1 Om"
+   ],
+   "e": "Ishga tushirish paytida E = 0, shuning uchun Rr = U/Ist − Ra = 220/100 − 0,2 = 2,0 Om."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli motorni ishga tushirishda qo'zg'atish reostati qaysi holatda bo'lishi kerak va nima uchun?",
+   "a": [
+    "Qarshiligi minimal holatda, chunki to'liq oqimda kerakli moment kichikroq yakor toki bilan hosil bo'ladi",
+    "Qarshiligi maksimal holatda, chunki kam oqimda ishga tushirish toki o'z-o'zidan cheklanadi",
+    "Qo'zg'atish zanjiri uzilgan holatda, chunki oqim faqat motor tezlashgandan so'ng kerak bo'ladi",
+    "O'rta holatda, chunki bunda yakor va qo'zg'atish toklari teng taqsimlanadi"
+   ],
+   "e": "M = cM·Φ·Ia bo'lgani uchun oqim maksimal bo'lganda kerakli momentga kichik yakor toki bilan erishiladi va tezlik ham xavfsiz qiymatda chegaralanadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Yengil yuklama bilan ishlayotgan parallel qo'zg'atishli motorda qo'zg'atish zanjiri tasodifan uzilib qoldi. Qanday holat yuz beradi?",
+   "a": [
+    "Oqim qoldiq qiymatgacha kamayib, yakor toki keskin oshadi va tezlik xavfli darajaga ko'tarilishi mumkin",
+    "Oqim yo'qolgani uchun moment ham nolga tushib, motor sekin-asta to'xtab qoladi",
+    "Yakor zanjiri ham avtomatik uziladi va motor dinamik tormozlash rejimiga o'tadi",
+    "Motor teskari yo'nalishda aylanib, generator rejimida tarmoqqa energiya qaytara boshlaydi"
+   ],
+   "e": "n = (U − IaRa)/(ce·Φ) bo'lgani uchun Φ juda kamayganda yengil yuklamada tezlik keskin oshib ketadi — bu «razgon» holatidir."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Ketma-ket qo'zg'atishli o'zgarmas tok motorini ishchi mexanizm bilan tasmali uzatma orqali bog'lash taqiqlanadi. Buning sababi nima?",
+   "a": [
+    "Tasma uzilsa yoki sirpansa motor yuklamasiz qolib, tezligi xavfli darajada oshib ketadi",
+    "Tasmali uzatmada ishqalanish isroflari katta bo'lib, motorning foydali quvvati kamayadi",
+    "Ketma-ket motor tezligi qat'iy o'zgarmas bo'lgani uchun tasma uzatish sonini rostlab bo'lmaydi",
+    "Ketma-ket motorda ishga tushirish momenti juda kichik bo'lib, tasmani taranglashtira olmaydi"
+   ],
+   "e": "Ketma-ket motorda oqim yuklama tokiga bog'liq, yuklama yo'qolsa oqim keskin kamayib, tezlik cheksiz oshishga intiladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Magnit tizimi to'yinmagan ketma-ket qo'zg'atishli motorda yuklama toki 1,5 marta oshdi. Elektromagnit moment necha marta oshadi?",
+   "a": [
+    "2,25 marta",
+    "1,5 marta",
+    "3 marta",
+    "1,22 marta"
+   ],
+   "e": "To'yinmagan holatda Φ ~ Ia, shuning uchun M = cM·Φ·Ia ~ Ia², ya'ni 1,5² = 2,25 marta ortadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli motor tezligini nominal qiymatdan yuqoriga oshirish talab etilmoqda. Qaysi usul qo'llaniladi?",
+   "a": [
+    "Qo'zg'atish zanjiriga qo'shimcha qarshilik kiritib, oqimni kamaytirish",
+    "Yakor zanjiriga ketma-ket qo'shimcha qarshilik kiritish",
+    "Yakorga beriladigan kuchlanishni nominaldan pasaytirish",
+    "Qo'zg'atish tokini nominal qiymatdan oshirish"
+   ],
+   "e": "n ~ 1/Φ bo'lgani uchun oqimni susaytirish tezlikni nominaldan yuqoriga oshiradi, qolgan usullar tezlikni pasaytiradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Yakor zanjiriga reostat kiritib parallel motor tezligini pasaytirish usulining asosiy kamchiliklari nimada?",
+   "a": [
+    "Reostatda katta isroflar hosil bo'lib FIK pasayadi, mexanik xarakteristika yumshab tezlik barqarorligi yomonlashadi",
+    "Tezlik nominaldan faqat yuqoriga rostlanadi, oqim kamaygani uchun kommutatsiya keskin yomonlashadi",
+    "Reostat qo'zg'atish oqimini oshirib yuboradi va motor sinxronizmdan chiqib qolish xavfi tug'iladi",
+    "Rostlash ravon bo'lsa-da, salt ishlashda tezlik nolgacha kamayib, motor to'xtab qoladi"
+   ],
+   "e": "Reostatdagi isrof yakor tokining kvadratiga proporsional, xarakteristikaning qiyaligi Ra + Rr ga bog'liq bo'lib, qarshilik oshganda u yumshaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Yakor kuchlanishini rostlash orqali (masalan, tiristorli o'zgartirgich bilan) mustaqil qo'zg'atishli motor tezligini boshqarishning asosiy afzalligi nimada?",
+   "a": [
+    "Tezlik nominaldan pastga keng diapazonda isrofsiz rostlanadi, mexanik xarakteristikalar qattiqligi saqlanadi",
+    "Tezlik nominaldan faqat yuqoriga rostlanadi, bunda motor momenti ham proporsional oshadi",
+    "Yakor tokini qo'zg'atish toki bilan tenglashtirib, kommutatsiyani butunlay yo'qotadi",
+    "Qo'shimcha manba talab qilmaydi, chunki rostlash yakor zanjiri reostati orqali bajariladi"
+   ],
+   "e": "U o'zgarganda ideal salt tezlik proporsional o'zgaradi, xarakteristika qiyaligi esa faqat Ra ga bog'liq bo'lib, parallel siljigan qattiq chiziqlar olinadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli motorning aylanish yo'nalishini o'zgartirish uchun qaysi amal to'g'ri?",
+   "a": [
+    "Faqat yakor chulg'ami (yoki faqat qo'zg'atish chulg'ami) uchlarini o'zaro almashtirish",
+    "Tarmoqdan keluvchi ikkala simni motor qisqichlarida o'zaro almashtirish",
+    "Yakor va qo'zg'atish chulg'amlari uchlarini bir vaqtda almashtirish",
+    "Cho'tkalarni geometrik neytraldan bir qutb bo'linmasiga surish"
+   ],
+   "e": "Moment yo'nalishi oqim va yakor toki yo'nalishlariga bog'liq; ulardan faqat bittasini o'zgartirish momentni teskari qiladi, ikkalasini — o'zgartirmaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Ko'tarish kranida yuk tushirilayotganda o'zgarmas tok motorining tezligi ideal salt ishlash tezligidan oshib ketdi va motor tarmoqqa energiya qaytara boshladi. Bu qaysi tormozlash turi?",
+   "a": [
+    "Rekuperativ tormozlash",
+    "Dinamik tormozlash",
+    "Qarshi ulash bilan tormozlash",
+    "Elektromagnit mufta bilan tormozlash"
+   ],
+   "e": "Tezlik n0 dan oshganda E > U bo'lib, yakor toki yo'nalishini o'zgartiradi va mashina generator sifatida energiyani tarmoqqa qaytaradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Nima uchun o'zgarmas tok mashinasining yakor o'zagi izolyatsiyalangan po'lat listlardan yig'iladi, stanina esa yaxlit quyma yoki prokat po'latdan tayyorlanishi mumkin?",
+   "a": [
+    "Yakor qutblarga nisbatan aylanib, uning po'lati davriy qayta magnitlanadi, stanina orqali esa o'zgarmas oqim o'tadi",
+    "Staninada yakorga qaraganda magnit induksiya ancha yuqori bo'lgani uchun uni listlarga bo'lish shart emas",
+    "Yakor o'zagi orqali qo'zg'atish toki o'tgani uchun u izolyatsiyalangan bo'lishi kerak, stanina esa yerga ulanadi",
+    "Stanina faqat mexanik tayanch bo'lib, magnit oqim o'tkazmaydi, shuning uchun materialiga talab qo'yilmaydi"
+   ],
+   "e": "Uyurma toklar faqat o'zgaruvchan oqimda paydo bo'ladi; yakor po'latida oqim yo'nalishi davriy o'zgaradi, staninada esa o'zgarmas bo'ladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok mashinalarining yagona seriyalarida (masalan, 2P, 4P) mashinaning gabarit o'lchami asosan qaysi parametr bilan belgilanadi?",
+   "a": [
+    "Valning aylanish o'qi balandligi bilan",
+    "Yakor diametri va kollektor uzunligi nisbati bilan",
+    "Kollektor plastinalari soni bilan",
+    "Qo'zg'atish chulg'ami o'ramlari soni bilan"
+   ],
+   "e": "Seriyalarda gabaritlar o'rnatish asosidan aylanish o'qigacha bo'lgan standart balandlik bo'yicha belgilanadi, bu almashinuvchanlikni ta'minlaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Nominal quvvati 10 kW, nominal aylanish chastotasi 1000 ayl/min bo'lgan motorning valdagi nominal momenti qancha?",
+   "a": [
+    "95,5 N·m",
+    "9,55 N·m",
+    "955 N·m",
+    "10,5 N·m"
+   ],
+   "e": "M = 9550·P/n = 9550·10/1000 = 95,5 N·m (P — kW da, n — ayl/min da)."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Kollektorli universal motor o'zgarmas va o'zgaruvchan tok tarmog'ida ishlay oladi. Buning uchun u qanday qo'zg'atishga ega bo'lishi kerak va nima sababdan?",
+   "a": [
+    "Ketma-ket qo'zg'atish, chunki yakor va qo'zg'atish toklari bir vaqtda ishorasini o'zgartirib, moment yo'nalishi saqlanadi",
+    "Parallel qo'zg'atish, chunki qo'zg'atish chulg'amining katta induktivligi tok fazasini yakor toki bilan moslaydi",
+    "Mustaqil qo'zg'atish, chunki qo'zg'atish oqimi tarmoq turiga bog'liq bo'lmay, doim o'zgarmas qoladi",
+    "Doimiy magnitli qo'zg'atish, chunki magnitlar oqimi tok yo'nalishi o'zgarganda ham bir xil qoladi"
+   ],
+   "e": "Ketma-ket ulanishda bir xil tok oqim va yakor tokini hosil qiladi, ikkalasi bir vaqtda ishora almashtirgani uchun ularning ko'paytmasi — moment — bir yo'nalishda qoladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Katta quvvatli o'zgarmas tok mashinasida yuklama keskin o'zgarganda kollektor bo'ylab \"doiraviy olov\" paydo bo'ldi. Bunga asosiy sabab va uni oldini olish chorasi qaysi?",
+   "a": [
+    "Yakor reaksiyasi maydonni buzib, ayrim qo'shni plastinalar orasidagi kuchlanishni oshiradi; kompensatsion chulg'am qo'llaniladi",
+    "Cho'tkalar bosimi haddan tashqari katta bo'lib, kollektor qiziydi; cho'tka prujinalari bo'shatiladi",
+    "Qo'zg'atish toki nominaldan kichik bo'lib, EYuK pasayadi; qo'zg'atish reostati qisqa tutashtiriladi",
+    "Kollektor plastinalari soni ortiqcha bo'lib, ular orasida sig'im hosil bo'ladi; plastinalar soni kamaytiriladi"
+   ],
+   "e": "Maydon buzilganda maksimal induksiya zonasidagi plastinalararo kuchlanish ruxsat etilgan qiymatdan oshib yoy hosil bo'ladi, kompensatsion chulg'am esa bu buzilishni yo'qotadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok mashinasida uchqunlanishni kamaytirishga qaratilgan choralarni tanlang: 1) kichik mashinalarda cho'tkalarni fizik neytral tomon siljitish; 2) qo'zg'atish tokini oshirib, yakor tokini ko'paytirish; 3) katta mashinalarda kompensatsion chulg'am qo'llash; 4) mos markadagi cho'tka tanlash va kollektorni silliqlash; 5) qo'shimcha qutblar o'rnatish",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "e": "Qo'shimcha qutblar, cho'tkalarni siljitish, kompensatsion chulg'am va to'g'ri cho'tka tanlash kommutatsiyani yaxshilaydi, yakor tokini oshirish esa reaktiv EYuKni kuchaytiradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli generatorning o'z-o'zidan qo'zg'alishi uchun zarur shartlarni tanlang: 1) magnit tizimida qoldiq magnitlanish mavjudligi; 2) qo'zg'atish chulg'ami toki qoldiq oqimni kuchaytiradigan qilib ulanishi; 3) aylanish chastotasi kritik qiymatdan kattaligi; 4) generatorga nominal yuklama ulangan bo'lishi; 5) qo'zg'atish zanjiri qarshiligi kritik qiymatdan kichikligi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Qoldiq oqim, to'g'ri ulanish, kritikdan kichik qarshilik va kritikdan katta tezlik bo'lsa qo'zg'alish jarayoni boshlanadi; yuklama esa qo'zg'alishga xalaqit beradi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok mashinasining qaysi qismlari statorga (qo'zg'almas qismga) tegishli? 1) stanina; 2) kollektor; 3) qo'shimcha qutblar; 4) asosiy qutblar; 5) yakor o'zagi; 6) cho'tka ushlagichlar traversasi",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 4",
+    "3, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Qutblar, stanina va cho'tka traversasi qo'zg'almas, kollektor va yakor o'zagi esa valga o'rnatilgan aylanuvchi qismlardir."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli motor tezligini rostlash uchun qaysi kattaliklarni o'zgartirish mumkin? 1) qutblar juftlari sonini; 2) tarmoq chastotasini; 3) yakor zanjiri qarshiligini; 4) qo'zg'atish oqimini; 5) yakorga berilayotgan kuchlanishni",
+   "a": [
+    "3, 4, 5",
+    "2, 4, 5",
+    "1, 3, 4",
+    "2, 3, 5"
+   ],
+   "e": "n = (U − Ia(Ra + Rr))/(ce·Φ) formulasidan tezlik U, Φ va yakor zanjiri qarshiligi orqali rostlanishi ko'rinadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Ketma-ket qo'zg'atishli o'zgarmas tok motoriga xos xususiyatlarni tanlang: 1) mexanik xarakteristikasi yumshoq; 2) salt ishlashga yo'l qo'yilmaydi; 3) qo'zg'atish chulg'ami ingichka simdan ko'p o'ramli bo'ladi; 4) tezligi yuklamaga deyarli bog'liq emas; 5) ishga tushirishda katta moment rivojlantiradi",
+   "a": [
+    "1, 2, 5",
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Ketma-ket motorda M ~ Ia², tezlik yuklama ortishi bilan keskin kamayadi, salt ishlashda esa «razgon» yuz beradi; chulg'am yo'g'on simdan kam o'ramli bo'ladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Qo'zg'atish turini qo'zg'atish chulg'amining ulanishi bilan moslashtiring: 1) mustaqil; 2) parallel; 3) ketma-ket; 4) aralash va a) yakor bilan ketma-ket, yo'g'on simdan kam o'ramli; b) bitta chulg'am yakorga parallel, ikkinchisi ketma-ket ulanadi; c) yakor qisqichlariga parallel, ingichka simdan ko'p o'ramli; d) alohida manbadan ta'minlanadi",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Qo'zg'atish turi chulg'amning yakorga nisbatan ulanishi va ta'minot manbai bilan aniqlanadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Mashina elementini uning vazifasi bilan moslashtiring: 1) kollektor; 2) qo'shimcha qutb; 3) kompensatsion chulg'am; 4) cho'tka va a) qutb uchliklari ostida yakor reaksiyasi maydonini yo'qotish; b) kommutatsiya zonasida reaktiv EYuKni kompensatsiyalash; c) seksiyalardagi o'zgaruvchan EYuKni tashqi zanjirda to'g'rilash; d) aylanuvchi yakor chulg'amini tashqi zanjir bilan sirpanuvchi kontakt orqali ulash",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Kollektor to'g'rilaydi, qo'shimcha qutb kommutatsiyani yaxshilaydi, kompensatsion chulg'am yakor reaksiyasini yo'qotadi, cho'tka esa sirpanuvchi kontaktni ta'minlaydi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Kattalikni uning ifodasi bilan moslashtiring: 1) yakor EYuKi; 2) elektromagnit moment; 3) motor aylanish chastotasi; 4) motor yakor zanjiri tenglamasi va a) U = E + Ia·Ra; b) E = ce·Φ·n; c) n = (U − Ia·Ra)/(ce·Φ); d) M = cM·Φ·Ia",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "EYuK oqim va tezlikka, moment oqim va yakor tokiga proporsional, tezlik formulasi esa kuchlanish tenglamasidan kelib chiqadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Yakor chulg'ami turini parallel tarmoqlar soni bilan moslashtiring (2p — qutblar soni): 1) oddiy sirtmoqsimon; 2) oddiy to'lqinsimon; 3) ikki karrali sirtmoqsimon; 4) ikki karrali to'lqinsimon va a) 2a = 2; b) 2a = 2p; c) 2a = 4p; d) 2a = 4",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Sirtmoqsimon chulg'amda a = m·p, to'lqinsimon chulg'amda a = m (m — chulg'am karraligi)."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Generator xarakteristikasini u ifodalaydigan bog'lanish bilan moslashtiring: 1) salt ishlash xarakteristikasi; 2) tashqi xarakteristika; 3) rostlash xarakteristikasi; 4) yuklama xarakteristikasi va a) U = f(I) bunda n = const, qo'zg'atish zanjiri qarshiligi const; b) E = f(Iq) bunda I = 0, n = const; c) Iq = f(I) bunda U = const, n = const; d) U = f(Iq) bunda I = const, n = const",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Salt ishlash xarakteristikasi yuklamasiz EYuK ni, tashqi — kuchlanishning yuklama tokiga, rostlash — kerakli qo'zg'atish tokining yuklamaga, yuklama — kuchlanishning qo'zg'atish tokiga bog'liqligini ko'rsatadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli motorni reostat yordamida ishga tushirish bosqichlarini to'g'ri tartibda joylashtiring: 1) ishga tushirish reostatini to'liq kiritilgan holatga qo'yish; 2) tezlik oshgan sari reostat pog'onalarini ketma-ket chiqarish; 3) motorni tarmoqqa ulash; 4) qo'zg'atish reostatini minimal qarshilik holatiga qo'yish; 5) reostatni to'liq chiqarib, kerak bo'lsa tezlikni qo'zg'atish reostati bilan rostlash",
+   "a": [
+    "1, 4, 3, 2, 5",
+    "4, 3, 1, 2, 5",
+    "1, 3, 4, 2, 5",
+    "1, 4, 2, 3, 5"
+   ],
+   "e": "Ulashdan oldin tokni cheklash va to'liq oqimni ta'minlash kerak, so'ng motor ulanib, tezlanish bilan reostat chiqariladi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Parallel qo'zg'atishli generatorning o'z-o'zidan qo'zg'alish jarayonini to'g'ri ketma-ketlikda joylashtiring: 1) qo'zg'atish reostati yordamida nominal kuchlanish o'rnatiladi; 2) yuklama ulanadi; 3) qoldiq magnitlanish hisobiga yakorda kichik EYuK paydo bo'ladi; 4) generator birlamchi motor bilan nominal tezlikka yetkaziladi; 5) qo'zg'atish chulg'amidan tok o'tib, qutblar oqimi kuchayadi",
+   "a": [
+    "4, 3, 5, 1, 2",
+    "3, 4, 5, 1, 2",
+    "4, 5, 3, 1, 2",
+    "4, 3, 5, 2, 1"
+   ],
+   "e": "Aylanayotgan yakorda qoldiq oqim EYuK hosil qiladi, u qo'zg'atish tokini va oqimni kuchaytiradi, kuchlanish o'rnatilgach yuklama ulanadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Yakor reaksiyasining kommutatsiyaga ta'siri zanjirini to'g'ri ketma-ketlikda joylashtiring: 1) yakor chulg'amidan yuklama toki o'tadi; 2) geometrik neytraldagi cho'tka ostidagi seksiyada EYuK induksiyalanadi; 3) natijaviy maydon buziladi va fizik neytral siljiydi; 4) yakor ko'ndalang magnit maydoni hosil bo'ladi; 5) kollektorda uchqunlanish kuchayadi",
+   "a": [
+    "1, 4, 3, 2, 5",
+    "4, 1, 3, 2, 5",
+    "1, 3, 4, 2, 5",
+    "1, 4, 2, 3, 5"
+   ],
+   "e": "Yakor toki ko'ndalang maydon hosil qiladi, u fizik neytralni siljitadi va neytraldagi seksiyada EYuK paydo bo'lib, uchqunlanish kuchayadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "O'zgarmas tok motori energetik diagrammasidagi quvvatlar va isroflarni to'g'ri tartibda joylashtiring: 1) po'lat va mexanik isroflar ayiriladi; 2) qo'zg'atish va yakor zanjiridagi elektr isroflar ayiriladi; 3) elektromagnit quvvat Pem = E·Ia; 4) valdagi foydali quvvat P2; 5) tarmoqdan olingan quvvat P1 = U·I",
+   "a": [
+    "5, 2, 3, 1, 4",
+    "5, 3, 2, 1, 4",
+    "5, 1, 3, 2, 4",
+    "5, 2, 1, 3, 4"
+   ],
+   "e": "Motor iste'mol qilgan quvvatdan avval elektr isroflar chiqib elektromagnit quvvat qoladi, undan po'lat va mexanik isroflar ayirilib foydali quvvat olinadi."
+  },
+  {
+   "b": "O'zgarmas tok mashinalari, kollektorli o'zgarmas tok mashinalari, o'zgarmas tok motorlari",
+   "q": "Mustaqil qo'zg'atishli motorni dinamik tormozlash jarayonini to'g'ri tartibda joylashtiring: 1) inersiya bilan aylanayotgan mashina generator rejimiga o'tib, tok hosil qiladi; 2) yakor tarmoqdan uziladi, qo'zg'atish saqlanadi; 3) yakor tormoz rezistoriga ulanadi; 4) kinetik energiya rezistorda issiqlikka aylanib, tormozlovchi moment hosil bo'ladi; 5) tezlik kamayishi bilan tormozlovchi moment ham kamayadi",
+   "a": [
+    "2, 3, 1, 4, 5",
+    "3, 2, 1, 4, 5",
+    "2, 1, 3, 4, 5",
+    "2, 3, 4, 1, 5"
+   ],
+   "e": "Yakor tarmoqdan uzilib rezistorga ulanadi, qo'zg'atilgan mashina generator bo'lib tok beradi, tormozlovchi moment esa EYuK bilan birga kamayadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nominal kuchlanishi 220 V bo'lgan bir fazali transformatorning birlamchi chulg'ami xato tufayli 220 V li o'zgarmas tok manbaiga ulandi. Nima sodir bo'ladi?",
+   "a": [
+    "Oqim o'zgarmagani uchun qarshi EYuK hosil bo'lmaydi, tok faqat kichik aktiv qarshilik bilan cheklanib, chulg'am kuyadi",
+    "Ikkilamchi chulg'amda transformatsiya koeffitsiyentiga mos o'zgarmas kuchlanish hosil bo'lib, transformator normal ishlaydi",
+    "Magnit o'tkazgich to'yinib, birlamchi tok nominal salt ishlash tokidan bir oz oshadi, ikkilamchi kuchlanish esa nolga teng bo'ladi",
+    "Transformator o'zgarmas tokni o'zgaruvchan tokka aylantirib, ikkilamchi chulg'amda pasaytirilgan o'zgaruvchan kuchlanish beradi"
+   ],
+   "e": "Transformator faqat o'zgaruvchan oqimda ishlaydi; o'zgarmas kuchlanishda induktiv qarshilik va EYuK yo'q, tok I = U/R1 juda katta bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Birlamchi chulg'ami 2000 o'ramli transformator 10 kV tarmoqdan ta'minlanib, salt ishlashda ikkilamchi chulg'amda 400 V beradi. Ikkilamchi chulg'am o'ramlari soni qancha?",
+   "a": [
+    "80",
+    "50 000",
+    "69",
+    "139"
+   ],
+   "e": "k = 10000/400 = 25, shuning uchun w2 = w1/k = 2000/25 = 80 o'ram."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Birlamchi chulg'ami 500 o'ramli transformator 220 V, 50 Hz tarmoqqa ulangan. Magnit o'tkazgichdagi asosiy oqimning amplituda qiymati taxminan qancha?",
+   "a": [
+    "1,98 mVb",
+    "2,80 mVb",
+    "8,80 mVb",
+    "1,40 mVb"
+   ],
+   "e": "U1 ≈ E1 = 4,44·f·w1·Φm dan Φm = 220/(4,44·50·500) ≈ 1,98·10⁻³ Vb."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Zamonaviy kuch transformatorlarining magnit o'tkazgichi uchun qanday material ishlatiladi?",
+   "a": [
+    "Qalinligi 0,27–0,35 mm, sirti izolyatsiyalangan sovuq prokatlangan elektrotexnik po'lat",
+    "Qalinligi 1–2 mm, sirti izolyatsiyasiz issiq prokatlangan konstruksion po'lat",
+    "Qalinligi 0,5 mm, sirti oksidlangan alyuminiy qotishmasi listlari",
+    "Yaxlit quyma, keyin yumshatilgan kam uglerodli po'lat"
+   ],
+   "e": "Yupqa izolyatsiyalangan anizotrop sovuq prokatlangan po'lat uyurma tok va gisterezis isroflarini, shuningdek magnitlovchi tokni kamaytiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Sterjenli va bronli (zirhli) transformatorlarning farqi nimada?",
+   "a": [
+    "Sterjenli turda chulg'amlar sterjenlarni o'rab turadi, bronli turda esa magnit o'tkazgich chulg'amlarni tashqi tomondan qamrab oladi",
+    "Sterjenli turda chulg'amlar disk shaklida bo'ladi, bronli turda esa ular faqat silindrik bo'ladi",
+    "Sterjenli turda magnit o'tkazgich listlardan, bronli turda esa yaxlit po'latdan yig'iladi",
+    "Sterjenli turda faqat bir fazali, bronli turda esa faqat uch fazali transformatorlar tayyorlanadi"
+   ],
+   "e": "Bronli konstruksiyada yarmolar chulg'amni «zirh» kabi o'rab oladi, sterjenli turda esa chulg'amlar ochiq sterjenlarga kiydiriladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Konsentrik chulg'amli transformatorda past kuchlanish chulg'ami odatda sterjenga yaqin, yuqori kuchlanish chulg'ami esa tashqi tomonga joylashtiriladi. Buning asosiy sababi nima?",
+   "a": [
+    "Yerga ulangan sterjendan izolyatsiyalash osonlashadi",
+    "Yuqori kuchlanish chulg'ami yaxshiroq sovishi kerak",
+    "Past kuchlanish chulg'amining o'ramlari soni ko'proq",
+    "Sochilish oqimi va qisqa tutashuv kuchlanishi oshadi"
+   ],
+   "e": "Sterjen yerga ulangan bo'ladi, unga yaqin past kuchlanishli chulg'amni izolyatsiyalash uchun kamroq izolyatsiya talab etiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Magnit o'tkazgich listlarining sterjen va yarmolar tutashgan joyda shixtalab (qatlamma-qatlam bir-biriga kirgizib) yig'ilishi qanday natija beradi?",
+   "a": [
+    "Tutashuvdagi havo tirqishlari kamayadi va salt ishlash toki kamayadi",
+    "Listlar orasidagi izolyatsiya mustahkamlanib, uyurma toklar nolga teng bo'ladi",
+    "Magnit o'tkazgich massasi kamayib, transformatsiya koeffitsiyenti ortadi",
+    "Yarmodagi magnit induksiya sterjendagiga nisbatan ikki marta oshadi"
+   ],
+   "e": "Shixtalashda bo'g'imlar bir-birini qoplaydi, magnit zanjirdagi tirqishlar va ularning magnit qarshiligi kamayadi, bu magnitlovchi tokni kamaytiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Moyli transformator kengaytirgichi (konservatori)ning asosiy vazifasi nima?",
+   "a": [
+    "Harorat o'zgarishida moy hajmi o'zgarishini qoplash va moyning havo bilan tegish yuzasini kamaytirish",
+    "Moyni majburiy aylantirib, uni radiatorlar orqali o'tkazish va sovitish samaradorligini oshirish",
+    "Ichki shikastlanishda ajralgan gazlarni to'plab, rele himoyasini ishga tushirish uchun signal berish",
+    "Bak ichidagi bosimni atmosfera bosimidan yuqori ushlab, chulg'amlarni siqib turish"
+   ],
+   "e": "Kengaytirgich bak ustida joylashib, moy kengayganda uni qabul qiladi, bak esa doimo moy bilan to'la turadi va moy kam oksidlanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Gaz relesi (Buxgolts relesi) transformatorning qaysi qismida o'rnatiladi va qanday shikastlanishlarga ta'sirchan?",
+   "a": [
+    "Bak bilan kengaytirgichni tutashtiruvchi quvurda; moyning parchalanishi bilan kechadigan ichki shikastlarga",
+    "Yuqori kuchlanish kiritmasi (vvod) ustida; tarmoqdagi atmosfera o'ta kuchlanishlariga",
+    "Radiatorlar pastki qismida; moy haroratining nominaldan oshishiga",
+    "Past kuchlanish shinalari chiqishida; iste'molchilar tomonidagi qisqa tutashuvlarga"
+   ],
+   "e": "Ichki yoy yoki qizishda moydan gaz ajraladi, u kengaytirgich tomon ko'tarilib gaz relesida to'planadi va rele signal yoki o'chirish buyrug'ini beradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator kengaytirgichiga ulangan havo quritgichda silikagel rangi o'zgargan (to'yingan). Bu nimani anglatadi va nima qilish kerak?",
+   "a": [
+    "Silikagel namlikni yutish qobiliyatini yo'qotgan; uni almashtirish yoki quritish kerak",
+    "Moyning yonuvchan gazlar bilan to'yinganini bildiradi; transformatorni zudlik bilan o'chirish kerak",
+    "Kengaytirgichdagi moy sathi minimal chegaradan pasayganini bildiradi; moy quyish kerak",
+    "Silikagel moyning kislotaliligini neytrallaganini bildiradi; moyni almashtirish kerak"
+   ],
+   "e": "Havo quritgich kengaytirgichga kiruvchi havodan namlikni yutadi, indikator rangi o'zgarishi silikagel to'yinganini bildiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator pasportida TM-630/10 belgisi berilgan. U nimani anglatadi?",
+   "a": [
+    "Uch fazali, moyli tabiiy sovitiladigan, nominal quvvati 630 kV·A, yuqori kuchlanish sinfi 10 kV",
+    "Bir fazali, moyli majburiy sovitiladigan, nominal quvvati 630 kW, past kuchlanishi 10 kV",
+    "Uch fazali, quruq havo bilan sovitiladigan, nominal toki 630 A, yuqori kuchlanishi 10 kV",
+    "Uch fazali, moyli tabiiy sovitiladigan, nominal quvvati 63 kV·A, transformatsiya koeffitsiyenti 10"
+   ],
+   "e": "T — uch fazali, M — moyning tabiiy aylanishi bilan sovitish, kasrning suratida nominal to'la quvvat kV·A da, maxrajda YuK chulg'ami kuchlanish sinfi kV da."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "TM-630/10 transformatori (10/0,4 kV) past kuchlanish tomonining nominal liniya toki taxminan qancha?",
+   "a": [
+    "909 A",
+    "1575 A",
+    "525 A",
+    "36,4 A"
+   ],
+   "e": "I2n = Sn/(√3·U2n) = 630/(1,732·0,4) ≈ 909 A; √3 ni hisobga olmaslik 1575 A xatoni beradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning salt ishlash tajribasida birlamchi zanjirga ulangan vattmetr ko'rsatishi asosan qaysi isroflarga teng deb olinadi?",
+   "a": [
+    "Magnit o'tkazgich po'latidagi isroflarga",
+    "Ikkala chulg'amdagi nominal elektr isroflarga",
+    "Faqat ikkilamchi chulg'amdagi elektr isroflarga",
+    "Moydagi dielektrik va qo'shimcha isroflarga"
+   ],
+   "e": "Salt ishlashda tok juda kichik, chulg'amdagi isrof amalda nolga teng, oqim esa nominal bo'lgani uchun vattmetr po'latdagi isroflarni ko'rsatadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nima uchun transformator salt ishlash rejimida tarmoqdan kichik tok oladi, garchi birlamchi chulg'am qarshiligi juda kichik bo'lsa ham?",
+   "a": [
+    "Asosiy oqim birlamchi chulg'amda tarmoq kuchlanishini deyarli to'liq muvozanatlovchi qarshi EYuK induksiyalaydi",
+    "Ikkilamchi chulg'am ochiq bo'lgani uchun birlamchi zanjir ham magnit jihatdan uzilgan hisoblanadi",
+    "Birlamchi chulg'amning aktiv qarshiligi salt ishlashda qizish hisobiga ko'p marta oshib ketadi",
+    "Magnit o'tkazgich to'yinish holatida bo'lib, tok o'tishiga katta aktiv qarshilik ko'rsatadi"
+   ],
+   "e": "U1 ≈ E1 bo'lgani uchun birlamchi zanjirdagi tokni faqat magnitlash uchun zarur kichik tok tashkil qiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning salt ishlash quvvat koeffitsiyenti (cos φ0) juda past (0,1–0,3) bo'ladi. Bunga asosiy sabab nima?",
+   "a": [
+    "Salt ishlash tokining asosiy qismi oqim hosil qiluvchi reaktiv magnitlovchi tokdan iborat",
+    "Salt ishlashda chulg'amdagi elektr isroflar po'lat isroflaridan ancha katta bo'ladi",
+    "Ikkilamchi chulg'am ochiq bo'lgani uchun aktiv quvvat umuman iste'mol qilinmaydi",
+    "Transformatsiya koeffitsiyenti salt ishlashda nominal qiymatdan ancha kichik bo'ladi"
+   ],
+   "e": "Salt ishlash tokining aktiv tashkil etuvchisi faqat po'lat isroflarini qoplaydi, uning asosiy qismi esa magnitlovchi reaktiv tokdir."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Bir fazali transformatorning salt ishlash tajribasida U0 = 220 V, I0 = 0,5 A, P0 = 22 W olindi. Salt ishlash quvvat koeffitsiyenti va to'la qarshiligi qancha?",
+   "a": [
+    "0,2 va 440 Om",
+    "0,2 va 88 Om",
+    "0,1 va 440 Om",
+    "0,5 va 220 Om"
+   ],
+   "e": "cos φ0 = P0/(U0·I0) = 22/110 = 0,2; Z0 = U0/I0 = 220/0,5 = 440 Om."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Qisqa tutashuv tajribasida magnit o'tkazgichdagi isroflar hisobga olinmaydi. Buning sababi nima?",
+   "a": [
+    "Birlamchi kuchlanish nominalning bir necha foizini tashkil etadi, oqim ham shuncha kichik bo'lib, po'lat isroflari juda oz",
+    "Ikkilamchi chulg'am qisqa tutashtirilganda magnit o'tkazgichdagi oqim yo'nalishi qarama-qarshi bo'lib, po'lat isroflari bir-birini yo'qotadi",
+    "Tajriba vaqtida tok nominal bo'lgani uchun po'lat isroflari chulg'am isroflariga avtomatik qo'shilib, alohida o'lchanmaydi",
+    "Qisqa tutashuvda magnit o'tkazgich to'yinib, uning magnit singdiruvchanligi va gisterezis isroflari nolga tushadi"
+   ],
+   "e": "Po'lat isroflari taxminan oqim (kuchlanish) kvadratiga proporsional; kuchlanish 5–10 % bo'lsa, ular nominalning ulushlarini tashkil qiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nominal kuchlanishi 10 kV bo'lgan transformatorning qisqa tutashuv kuchlanishi uk = 5,5 %. Qisqa tutashuv tajribasida YuK chulg'amida nominal tok olish uchun qanday kuchlanish berish kerak?",
+   "a": [
+    "550 V",
+    "55 V",
+    "5500 V",
+    "318 V"
+   ],
+   "e": "Uk = uk·U1n/100 = 5,5·10000/100 = 550 V."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "TM-630/10 (10/0,4 kV) transformatorida uk = 5,5 %, PK tomonning nominal toki 909 A. Past kuchlanish qisqichlarida metall qisqa tutashuvning turg'un toki taxminan qancha (tarmoq quvvati cheksiz)?",
+   "a": [
+    "16,5 kA",
+    "5,0 kA",
+    "9,1 kA",
+    "50,0 kA"
+   ],
+   "e": "Ik = In·100/uk = 909·100/5,5 ≈ 16 530 A."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Bir fazali transformatorning qisqa tutashuv tajribasida Uk = 12 V, Ik = 20 A, Pk = 150 W o'lchandi. Qisqa tutashuv qarshiliklari zk, rk va xk qanday?",
+   "a": [
+    "0,6 Om; 0,375 Om; 0,47 Om",
+    "0,6 Om; 0,375 Om; 0,23 Om",
+    "0,6 Om; 7,5 Om; 0,47 Om",
+    "1,67 Om; 0,375 Om; 1,63 Om"
+   ],
+   "e": "zk = 12/20 = 0,6 Om, rk = 150/20² = 0,375 Om, xk = √(0,6² − 0,375²) ≈ 0,47 Om."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Qisqa tutashuv tajribasi nominal tokda emas, 0,8·In tokda o'tkazildi va Pk' = 1,28 kW o'lchandi. Nominal tokdagi qisqa tutashuv isrofi qancha?",
+   "a": [
+    "2,0 kW",
+    "1,6 kW",
+    "1,02 kW",
+    "2,5 kW"
+   ],
+   "e": "Chulg'am isroflari tok kvadratiga proporsional: Pk = 1,28/0,8² = 2,0 kW."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Quvvati 100 kV·A, P0 = 0,33 kW, Pk = 1,97 kW bo'lgan transformator nominal yuklamada cos φ2 = 0,8 bilan ishlamoqda. Uning FIK qancha?",
+   "a": [
+    "≈ 97,2 %",
+    "≈ 97,7 %",
+    "≈ 98,0 %",
+    "≈ 96,6 %"
+   ],
+   "e": "η = 80/(80 + 0,33 + 1,97) ≈ 0,972; bunda P2 = β·Sn·cos φ2 = 80 kW."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "P0 = 0,33 kW, Pk = 1,97 kW bo'lgan transformatorning FIK maksimal bo'ladigan yuklama koeffitsiyenti taxminan qancha?",
+   "a": [
+    "0,41",
+    "0,17",
+    "0,59",
+    "0,84"
+   ],
+   "e": "FIK maksimumi β²·Pk = P0 shartida: β = √(0,33/1,97) ≈ 0,41."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator yuklama koeffitsiyenti β = 0,5 bo'lganda ishlamoqda (P0 = 0,3 kW, Pk = 2 kW). Umumiy isroflar qancha?",
+   "a": [
+    "0,8 kW",
+    "1,3 kW",
+    "2,3 kW",
+    "0,55 kW"
+   ],
+   "e": "ΣP = P0 + β²·Pk = 0,3 + 0,25·2 = 0,8 kW; β ni kvadratga oshirmaslik 1,3 kW xatoni beradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorda ua = 1,97 %, ur = 5,14 %. Nominal yuklama va cos φ2 = 0,8 (induktiv) da ikkilamchi kuchlanishning o'zgarishi taxminan qancha?",
+   "a": [
+    "4,66 %",
+    "5,50 %",
+    "2,80 %",
+    "1,51 %"
+   ],
+   "e": "ΔU = β(ua·cos φ2 + ur·sin φ2) = 1,97·0,8 + 5,14·0,6 ≈ 4,66 %."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Kabel liniyasi kechasi deyarli yuklamasiz qoldi va transformator ikkilamchi kuchlanishi salt ishlash kuchlanishidan ham oshib ketdi. Buni qanday tushuntirish mumkin?",
+   "a": [
+    "Yuklama sig'im xarakteriga o'tgan, bunda ΔU manfiy bo'lib, kuchlanish ko'tariladi",
+    "Yuklama kamaygani uchun po'lat isroflari keskin oshib, EYuK ham ko'payadi",
+    "Kechasi tarmoq chastotasi oshgani uchun transformatsiya koeffitsiyenti kamayadi",
+    "Yuklama aktiv bo'lganda ikkilamchi kuchlanish har doim salt kuchlanishidan katta bo'ladi"
+   ],
+   "e": "Sig'im xarakterli tokda ur·sin φ2 manfiy bo'lib, kuchlanish o'zgarishi manfiy chiqadi va U2 salt ishlash qiymatidan yuqori bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator yuklamasi oshganda birlamchi tok ham avtomatik ravishda ortadi. Bu jarayonni qaysi qonuniyat tushuntiradi?",
+   "a": [
+    "Ikkilamchi MYuK asosiy oqimni kamaytirishga intiladi, U1 o'zgarmas bo'lgani uchun oqimni saqlash maqsadida birlamchi tok ortib, MYuKlar muvozanati tiklanadi",
+    "Ikkilamchi tok ortganda magnit o'tkazgich to'yinib, birlamchi chulg'am induktiv qarshiligi kamayadi va tok nominaldan ortiq qiymatgacha o'sadi",
+    "Yuklama ortganda ikkilamchi chulg'am qiziydi, issiqlik moy orqali birlamchi chulg'amga o'tib, uning qarshiligini kamaytiradi",
+    "Ikkilamchi chulg'amdagi kuchlanish pasayishi transformatsiya koeffitsiyentini oshirib, birlamchi kuchlanishni ko'taradi"
+   ],
+   "e": "I1·w1 + I2·w2 = I0·w1 MYuK muvozanati tenglamasidan ikkilamchi tok ortishi birlamchi tokning mos ortishini talab qiladi, chunki Φm ≈ U1/(4,44·f·w1) ≈ const."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatsiya koeffitsiyenti k = 10 bo'lgan transformatorning ikkilamchi chulg'am qarshiligi R2 = 0,01 Om. Birlamchi chulg'amga keltirilgan qarshilik R2' qancha?",
+   "a": [
+    "1 Om",
+    "0,1 Om",
+    "0,001 Om",
+    "10 Om"
+   ],
+   "e": "Keltirishda isrof saqlanishi uchun R2' = k²·R2 = 100·0,01 = 1 Om."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning T simon almashtirish sxemasidagi magnitlash tarmog'i (Zm) nimani aks ettiradi?",
+   "a": [
+    "Asosiy oqimni hosil qiluvchi magnitlovchi tok va po'latdagi isroflarni",
+    "Birlamchi va ikkilamchi chulg'amlardagi sochilish oqimlarini",
+    "Ikkala chulg'amdagi elektr (mis) isroflarini",
+    "Yuklama qarshiligining birlamchiga keltirilgan qiymatini"
+   ],
+   "e": "Magnitlash tarmog'ining reaktiv qismi magnitlovchi tokni, aktiv qismi esa po'lat isroflarini modellaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorga birlamchi tomondan nominaldan 10 % yuqori kuchlanish berildi. Salt ishlash toki qanday o'zgaradi?",
+   "a": [
+    "Po'lat to'yingani sababli 10 % dan ancha ko'p oshadi",
+    "Kuchlanishga proporsional ravishda aniq 10 % ga oshadi",
+    "Transformatsiya koeffitsiyenti kamaygani uchun 10 % ga kamayadi",
+    "Salt ishlash toki faqat chastotaga bog'liq bo'lib, o'zgarmaydi"
+   ],
+   "e": "Oqim kuchlanishga proporsional oshadi, magnitlanish egri chizig'ining to'yinish qismida esa magnitlovchi tok oqimdan ancha tez o'sadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "60 Hz chastotaga mo'ljallangan transformator o'sha nominal kuchlanishli 50 Hz tarmoqqa ulandi. Qanday oqibat kutiladi?",
+   "a": [
+    "Asosiy oqim taxminan 1,2 marta oshib, po'lat to'yinadi, salt ishlash toki va qizish ortadi",
+    "Asosiy oqim 1,2 marta kamayib, salt ishlash toki va po'lat isroflari ham kamayadi",
+    "Chastota kamaygani uchun ikkilamchi kuchlanish 1,2 marta pasayadi, oqim esa o'zgarmaydi",
+    "Faqat chulg'amlarning induktiv qarshiligi kamayadi, magnit o'tkazgich rejimi o'zgarmaydi"
+   ],
+   "e": "Φm = U/(4,44·f·w) bo'lgani uchun chastota 60 dan 50 Hz ga kamayganda oqim 1,2 marta ortadi va po'lat to'yinish zonasiga kiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Yuklamasiz transformator tarmoqqa ulangan paytda maksimal tok himoyasi bir necha marta asossiz ishlab ketdi, keyingi ulanishda esa ishlamadi. Bunga eng ehtimoliy sabab nima?",
+   "a": [
+    "Ulanish paytidagi magnitlash toki sakrashi (bir necha nominal tokkacha), u kuchlanish fazasi va qoldiq oqimga bog'liq",
+    "Magnit o'tkazgich listlari orasidagi izolyatsiya buzilib, salt ishlash toki doimiy ravishda nominal tokdan oshgan",
+    "Ikkilamchi chulg'amda o'ramlararo qisqa tutashuv bo'lib, u faqat birinchi ulanishlarda namoyon bo'ladi",
+    "Himoya relesi tok transformatorining ikkilamchi zanjiri ochiq qolgani uchun noto'g'ri ishlagan"
+   ],
+   "e": "Kuchlanish nolga yaqin paytda ulanganda oqim ikki baravargacha oshishga intiladi, po'lat to'yinib magnitlovchi tok sakrashi nominaldan bir necha marta oshadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nima uchun sinusoidal kuchlanishga ulangan transformatorning magnitlovchi toki nosinusoidal shaklga ega bo'ladi?",
+   "a": [
+    "Po'lat magnitlanish xarakteristikasi nochiziqli bo'lgani uchun tokda uchinchi garmonika paydo bo'ladi",
+    "Sinusoidal kuchlanish magnit o'tkazgichda to'g'ri burchakli oqim hosil qiladi",
+    "Ikkilamchi chulg'amdagi yuklama birlamchi tok shaklini buzadi",
+    "Chulg'amlar orasidagi sig'im yuqori chastotali tebranishlarni kuchaytiradi"
+   ],
+   "e": "Sinusoidal oqim olish uchun to'yinish sohasida magnitlovchi tok keskin oshishi kerak, natijada tok cho'qqili shaklga va uchinchi garmonikaga ega bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Magnit induksiya amplitudasi o'zgarmas saqlangan holda chastota ikki marta oshirildi. Uyurma tok isroflari qanday o'zgaradi?",
+   "a": [
+    "Taxminan 4 marta oshadi",
+    "Taxminan 2 marta oshadi",
+    "O'zgarmaydi",
+    "Taxminan 2 marta kamayadi"
+   ],
+   "e": "Uyurma tok isroflari f²·Bm² ga, gisterezis isroflari esa f ga proporsional."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Pk = 2 kW bo'lgan transformator β = 0,8 yuklama bilan ishlamoqda. Chulg'amlardagi elektr isroflar qancha?",
+   "a": [
+    "1,28 kW",
+    "1,60 kW",
+    "2,50 kW",
+    "3,13 kW"
+   ],
+   "e": "Chulg'am isroflari yuklama tokining kvadratiga proporsional: β²·Pk = 0,64·2 = 1,28 kW."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nominal quvvati 100 kV·A bo'lgan avtotransformator 220 V dan 180 V ga pasaytiradi. Elektromagnit yo'l bilan uzatiladigan (hisobiy) quvvat qancha?",
+   "a": [
+    "≈ 18,2 kV·A",
+    "≈ 81,8 kV·A",
+    "≈ 22,2 kV·A",
+    "100 kV·A"
+   ],
+   "e": "Hisobiy (tipaviy) quvvat = S·(1 − 1/kA) = 100·(1 − 180/220) ≈ 18,2 kV·A, qolgan quvvat elektr yo'l bilan uzatiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nima uchun 110/10 kV kabi katta transformatsiya koeffitsiyentli tarmoqlarda avtotransformatorlar o'rniga ikki chulg'amli transformatorlar ishlatiladi?",
+   "a": [
+    "k katta bo'lganda tejamkorlik deyarli yo'qoladi, chulg'amlar elektr bog'langanligi sababli esa past tomonga yuqori kuchlanish o'tishi xavfi paydo bo'ladi",
+    "Avtotransformatorlarda chulg'amlar elektr jihatdan ajratilgan bo'lgani uchun katta k da ularni izolyatsiyalash juda qimmatga tushadi",
+    "Avtotransformatorlar faqat bir fazali bajariladi, uch fazali tarmoqlarda esa ulardan foydalanish texnik jihatdan mumkin emas",
+    "Avtotransformatorning FIK transformatsiya koeffitsiyenti ortishi bilan oshib ketadi va ortiqcha issiqlik ajralishiga olib keladi"
+   ],
+   "e": "Avtotransformatorning afzalligi (1 − 1/k) koeffitsiyentiga bog'liq va k ≈ 1–2 da yaqqol bo'ladi; galvanik bog'lanish esa past tomon izolyatsiyasi uchun xavfli."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ishlab turgan tok transformatorining ikkilamchi zanjiridagi ampermetrni almashtirishdan oldin nima qilish kerak?",
+   "a": [
+    "Ikkilamchi chulg'am qisqichlarini qisqa tutashtirish",
+    "Ikkilamchi zanjirdagi saqlagichni olib tashlash",
+    "Ikkilamchi chulg'amni yerdan ajratib qo'yish",
+    "Ampermetrga parallel qo'shimcha rezistor ulash"
+   ],
+   "e": "Ochiq ikkilamchi chulg'amda birlamchi tok to'liq magnitlovchi bo'lib qoladi, po'lat to'yinadi va chulg'amda hayot uchun xavfli yuqori kuchlanish paydo bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatsiya koeffitsiyenti 300/5 A bo'lgan tok transformatorining ikkilamchi zanjiridagi ampermetr 3,5 A ni ko'rsatmoqda. Birlamchi zanjirdagi tok qancha?",
+   "a": [
+    "210 A",
+    "175 A",
+    "60 A",
+    "1050 A"
+   ],
+   "e": "I1 = I2·(300/5) = 3,5·60 = 210 A."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatsiya koeffitsiyenti 10000/100 V bo'lgan kuchlanish transformatoriga ulangan voltmetr 98 V ni ko'rsatmoqda. Tarmoq kuchlanishi qancha?",
+   "a": [
+    "9,8 kV",
+    "10,0 kV",
+    "9,8 V",
+    "98 kV"
+   ],
+   "e": "U1 = U2·(10000/100) = 98·100 = 9800 V."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nima uchun o'lchov transformatorlari ikkilamchi chulg'amining bir uchi albatta yerga ulanadi?",
+   "a": [
+    "Birlamchi va ikkilamchi chulg'amlar orasidagi izolyatsiya teshilganda asboblar va xodimni yuqori kuchlanishdan himoyalash uchun",
+    "O'lchash aniqligini oshirish va asboblarning ichki qarshiligi ta'sirini kamaytirish uchun",
+    "Ikkilamchi zanjirdagi tokni yer orqali qisman o'tkazib, asboblarni ortiqcha yuklanishdan saqlash uchun",
+    "Magnit o'tkazgichdagi qoldiq magnitlanishni yo'qotib, xatolikni nolga keltirish uchun"
+   ],
+   "e": "Himoya yerga ulashi izolyatsiya buzilganda ikkilamchi zanjirda xavfli potensial paydo bo'lishining oldini oladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Payvandlash transformatorida yoyni barqaror yoqish uchun keskin pasayuvchi tashqi xarakteristika qanday yo'l bilan olinadi?",
+   "a": [
+    "Sochilish induktiv qarshiligini oshirish (chulg'amlar orasini kengaytirish, drossel yoki magnit shuntlar qo'llash) orqali",
+    "Magnit o'tkazgich listlarini qalinlashtirib, uyurma toklarni oshirish va ichki aktiv qarshilikni ko'paytirish orqali",
+    "Ikkilamchi chulg'am o'ramlarini kamaytirib, salt ishlash kuchlanishini 12–24 V gacha tushirish orqali",
+    "Birlamchi chulg'amga ketma-ket kondensator ulab, yuklama tokini sig'im xarakteriga o'tkazish orqali"
+   ],
+   "e": "Katta induktiv qarshilik tok ortishi bilan ikkilamchi kuchlanishni keskin pasaytirib, qisqa tutashuv tokini cheklaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Qo'zg'atishsiz (PBV) kuchlanish rostlagich bilan jihozlangan transformatorning tarmoq tomonlari ulanganida rostlagich holatini o'zgartirish mumkinmi?",
+   "a": [
+    "Yo'q, faqat transformator ikki tomondan tarmoqdan uzilgandan keyin",
+    "Ha, lekin faqat yuklama nominalning yarmidan kam bo'lganda",
+    "Ha, ammo faqat past kuchlanish tomoni uzilganda",
+    "Ha, istalgan rejimda, rostlagich tok yoyini so'ndiradi"
+   ],
+   "e": "PBV (pereklyuchenie bez vozbujdeniya) qurilmasi yoyni so'ndira olmaydi, uni faqat transformator tarmoqdan to'liq uzilganda almashtirish mumkin."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nima uchun kuchlanishni rostlash tarmoqlanishlari (otpaykalari) odatda yuqori kuchlanish chulg'amida bajariladi?",
+   "a": [
+    "YuK chulg'ami toki kichik va o'ramlari ko'p bo'lgani uchun kontaktlar yengil, rostlash pog'onasi esa mayda bo'ladi",
+    "YuK chulg'ami sterjenga yaqin joylashgani uchun tarmoqlanishlarni chiqarish va izolyatsiyalash osonroq bo'ladi",
+    "PK chulg'amida o'ramlar soni ko'p bo'lgani uchun u yerda tarmoqlanish qilish rostlashni juda qo'pol qiladi",
+    "YuK chulg'amidagi kuchlanish yuklamaga bog'liq bo'lmagani uchun rostlash natijasi barqaror bo'ladi"
+   ],
+   "e": "Kichik tok kommutatsiyani yengillashtiradi, ko'p o'ramlilik esa har bir pog'ona kuchlanishning kichik foizini (2,5 %) tashkil etishini ta'minlaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "10/0,4 kV transformatordan ta'minlanuvchi iste'molchilarda kuchlanish doimiy ravishda 370 V atrofida. PBV rostlagichini qaysi holatga o'tkazish kerak?",
+   "a": [
+    "−5 % holatiga (YuK chulg'ami o'ramlari kamroq ishlaydigan)",
+    "+5 % holatiga (YuK chulg'ami o'ramlari ko'proq ishlaydigan)",
+    "+2,5 % holatiga, transformatsiya koeffitsiyentini oshirish uchun",
+    "Nominal (0 %) holatda qoldirib, yuklamani kamaytirish"
+   ],
+   "e": "U2 = U1·w2/w1 bo'lgani uchun YuK chulg'ami o'ramlarini kamaytirish transformatsiya koeffitsiyentini kamaytiradi va ikkilamchi kuchlanishni oshiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Uch fazali uch sterjenli transformatorning salt ishlash tajribasida o'rta faza toki chetki fazalar tokidan kichik chiqdi. Bu holat qanday baholanadi?",
+   "a": [
+    "Me'yoriy holat: o'rta fazaning magnit yo'li qisqa bo'lgani uchun uning magnitlovchi toki kichik",
+    "Nosozlik belgisi: o'rta faza chulg'amida o'ramlararo qisqa tutashuv bor",
+    "Nosozlik belgisi: chetki fazalarda magnit o'tkazgich listlari izolyatsiyasi buzilgan",
+    "Me'yoriy holat: o'rta faza chulg'ami kattaroq kesimli simdan o'ralgan"
+   ],
+   "e": "Uch sterjenli magnit o'tkazgich nosimmetrik: o'rta sterjen oqimining yo'li qisqa, shuning uchun salt ishlash toklari ham bir xil emas."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Katta quvvatlarda uch fazali transformator o'rniga uchta bir fazali transformatordan iborat guruh ishlatilishining asosiy sababi qaysi?",
+   "a": [
+    "Transportirovka cheklovlari va zaxira uchun bitta faza transformatorini saqlash qulayligi",
+    "Guruhda po'lat sarfi kam bo'lgani uchun narxi uch fazali transformatornikidan past",
+    "Guruhning FIK uch fazali transformatornikidan sezilarli darajada yuqori",
+    "Guruhda ulanish guruhlarini o'zgartirib bo'lmagani uchun himoya soddalashadi"
+   ],
+   "e": "Uch fazali transformator arzon va ixcham bo'lsa-da, juda katta quvvatlarda o'lcham va massa transport imkoniyatlaridan oshadi, guruhda esa zaxira quvvati faqat bir fazaga teng."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Y/Δ ulangan 10/0,4 kV transformatorda chulg'amlarning faza transformatsiya koeffitsiyenti qancha?",
+   "a": [
+    "≈ 14,43",
+    "25,0",
+    "≈ 43,30",
+    "≈ 8,33"
+   ],
+   "e": "YuK faza kuchlanishi 10000/√3 ≈ 5774 V, PK uchburchakda faza kuchlanishi 400 V: 5774/400 ≈ 14,43."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ko'p qavatli turar joy binosi yerto'lasidagi podstansiya uchun moyli emas, quruq transformator tanlanishining asosiy sababi nima?",
+   "a": [
+    "Yong'in va portlash xavfsizligi",
+    "Quruq transformatorning FIK yuqoriligi",
+    "Ortiqcha yuklanishga chidamliligi katta",
+    "Narxi moyli transformatordan ancha arzon"
+   ],
+   "e": "Yonuvchan moy yo'qligi quruq transformatorlarni binolar ichida va yong'in xavfi yuqori joylarda o'rnatishga imkon beradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorga yuklama β = 1, cos φ2 = 1 va β = 1, cos φ2 = 0,7 holatlarida ishlatilmoqda. FIK bu holatlarda qanday farq qiladi?",
+   "a": [
+    "cos φ2 = 0,7 da FIK pastroq, chunki isroflar o'zgarmagan holda aktiv foydali quvvat kamayadi",
+    "cos φ2 = 0,7 da FIK yuqoriroq, chunki reaktiv yuklamada chulg'am isroflari kamayadi",
+    "FIK bir xil bo'ladi, chunki ikkala holatda ham tok va isroflar bir xil",
+    "cos φ2 = 0,7 da FIK yuqoriroq, chunki po'lat isroflari reaktiv tok bilan kompensatsiyalanadi"
+   ],
+   "e": "Isroflar tokka bog'liq, foydali quvvat esa P2 = β·Sn·cos φ2; cos φ2 kamayganda FIK pasayadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Magnit o'tkazgichning bo'g'imlarida yig'ishdagi nuqson tufayli havo tirqishi kattalashdi. Bu transformator parametrlariga qanday ta'sir qiladi?",
+   "a": [
+    "Magnit zanjir qarshiligi oshib, bir xil oqim uchun salt ishlash toki ortadi",
+    "Asosiy oqim kamayib, ikkilamchi kuchlanish tirqishga proporsional pasayadi",
+    "Uyurma tok isroflari kamayib, transformator FIK sezilarli oshadi",
+    "Sochilish oqimi kamayib, qisqa tutashuv kuchlanishi pasayadi"
+   ],
+   "e": "Magnit zanjir uchun Om qonuniga ko'ra F = Φ·Rm; oqim U1 bilan belgilangani uchun Rm oshsa magnitlovchi MYuK va tok ortadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "6000/230 V bir fazali transformatorning ikkilamchi chulg'amiga 50 A tok iste'mol qiluvchi yuklama ulangan. Birlamchi tok taxminan qancha (salt ishlash toki hisobga olinmasin)?",
+   "a": [
+    "≈ 1,92 A",
+    "≈ 1304 A",
+    "≈ 2,17 A",
+    "≈ 0,77 A"
+   ],
+   "e": "I1 ≈ I2/k = 50·230/6000 ≈ 1,92 A."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Yulduz sxemasida (Y/Yn) ulangan transformator PK tomonida fazalar yuklamasi keskin nosimmetrik bo'lib, neytral siljishi va faza kuchlanishlari farqi kuzatilmoqda. Qanday ulanish sxemasi bu kamchilikni kamaytiradi?",
+   "a": [
+    "Δ/Yn yoki Y/Zn sxemasi",
+    "Y/Y sxemasi neytralsiz",
+    "Y/Yn sxemasi YuK neytrali yerga ulangan holda",
+    "Δ/Δ sxemasi"
+   ],
+   "e": "Δ/Yn yoki zigzag sxemasida nol ketma-ketlik toklari birlamchi tomonda muvozanatlanadi va neytral siljishi kamayadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator chulg'ami izolyatsiyasini sinashda 2500 V li megaommetr bilan R15 = 600 MOm va R60 = 900 MOm o'lchandi. Absorbsiya koeffitsiyenti va izolyatsiya holati qanday?",
+   "a": [
+    "1,5; izolyatsiya quruq deb baholanadi",
+    "0,67; izolyatsiya namlangan deb baholanadi",
+    "1,5; qayta quritish talab etiladi",
+    "300; izolyatsiya quruq deb baholanadi"
+   ],
+   "e": "Kabs = R60/R15 = 900/600 = 1,5; 1,3 dan katta qiymat izolyatsiya quruqligini bildiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator moyining sifatini nazorat qilishda qaysi sinov eng muhimlaridan hisoblanadi?",
+   "a": [
+    "Elektr mustahkamligi (teshilish kuchlanishi)",
+    "Magnit singdiruvchanligini aniqlash",
+    "Moyning qovushqoqligini nolga keltirish",
+    "Moydagi o'zgarmas tok qarshiligi"
+   ],
+   "e": "Moyning asosiy vazifasi izolyatsiya bo'lgani uchun uning standart elektrodlar orasidagi teshilish kuchlanishi muntazam tekshiriladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Yuklama 450 kV·A bo'lgan iste'molchilar 630 kV·A li transformatordan ta'minlanmoqda. Yuklama koeffitsiyenti va shu rejimdagi chulg'am isroflari (Pk = 7,6 kW) qancha?",
+   "a": [
+    "≈ 0,71 va ≈ 3,9 kW",
+    "≈ 0,71 va ≈ 5,4 kW",
+    "≈ 1,40 va ≈ 14,9 kW",
+    "≈ 0,51 va ≈ 2,0 kW"
+   ],
+   "e": "β = 450/630 ≈ 0,714, chulg'am isrofi β²·Pk ≈ 0,51·7,6 ≈ 3,9 kW."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning ish tamoyili Faradey qonuniga asoslanadi. Agar birlamchi kuchlanish va chastota o'zgarmas qolib, birlamchi o'ramlar soni 10 % kamaytirilsa, asosiy oqim qanday o'zgaradi?",
+   "a": [
+    "Taxminan 11 % ga oshadi",
+    "Taxminan 10 % ga kamayadi",
+    "O'zgarmaydi",
+    "Taxminan 21 % ga oshadi"
+   ],
+   "e": "Φm = U1/(4,44·f·w1); w1 0,9 marta bo'lsa Φm 1/0,9 ≈ 1,11 marta ortadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning qisqa tutashuv kuchlanishi uk kattaroq qilib loyihalansa, tarmoq uchun qanday oqibat bo'ladi?",
+   "a": [
+    "Qisqa tutashuv toklari kamayadi, ammo yuklamadagi kuchlanish pasayishi ortadi",
+    "Qisqa tutashuv toklari oshadi, yuklamadagi kuchlanish esa barqaror bo'ladi",
+    "Salt ishlash toki kamayadi va transformatsiya koeffitsiyenti ortadi",
+    "Po'latdagi isroflar kamayib, FIK maksimumi nominal yuklamaga siljiydi"
+   ],
+   "e": "uk transformatorning ichki qarshiligini ifodalaydi: katta uk qisqa tutashuv tokini cheklaydi, lekin ichki kuchlanish tushuvini oshiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Nima uchun transformatorning nominal quvvati kW da emas, kV·A da (to'la quvvatda) ko'rsatiladi?",
+   "a": [
+    "Chulg'amlar qizishi tokka, po'lat qizishi kuchlanishga bog'liq bo'lib, iste'molchi cos φ ga bog'liq emas",
+    "Transformator aktiv quvvatni uzatmaydi, u faqat reaktiv quvvatni bir zanjirdan ikkinchisiga o'tkazadi",
+    "kV·A da ko'rsatilgan quvvat har doim kW dagidan kichik bo'lgani uchun zaxira ta'minlanadi",
+    "Transformatorning FIK birga teng bo'lgani uchun kW va kV·A qiymatlari amalda bir xil bo'ladi"
+   ],
+   "e": "Ruxsat etilgan qizish tok va kuchlanishga, ya'ni S = U·I ga bog'liq; aktiv quvvat esa iste'molchining quvvat koeffitsiyentiga ko'ra o'zgaradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Uch fazali transformator chulg'amlari chiqishlarining standart belgilanishiga ko'ra yuqori kuchlanish chulg'amlarining oxirlari qanday harflar bilan belgilanadi?",
+   "a": [
+    "X, Y, Z",
+    "A, B, C",
+    "x, y, z",
+    "a, b, c"
+   ],
+   "e": "YuK chulg'amlari boshlari A, B, C, oxirlari X, Y, Z; PK chulg'amlari boshlari a, b, c, oxirlari x, y, z bilan belgilanadi, neytral esa 0 (N)."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Bir fazali transformator chiqishlarining bir nomliligini o'zgarmas tok usulida tekshirishda batareyaning musbat qutbi A ga, galvanometrning musbat qisqichi a ga ulandi. Kalit ulanganda galvanometr strelkasi musbat tomonga og'di. Qanday xulosa chiqariladi?",
+   "a": [
+    "A va a bir nomli (bir xil qutbli) chiqishlar",
+    "A va a qarama-qarshi qutbli chiqishlar",
+    "Ikkilamchi chulg'amda uzilish mavjud",
+    "Tajriba natijasi qutblilik haqida ma'lumot bermaydi"
+   ],
+   "e": "Birlamchi tok o'sayotganda ikkilamchi chulg'amda induksiyalangan EYuK bir nomli chiqishda musbat bo'ladi va galvanometr musbat og'adi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning sochilish oqimi asosiy oqimdan nimasi bilan farq qiladi?",
+   "a": [
+    "U faqat bitta chulg'am bilan ilashib, asosan havo yoki moy orqali yopiladi va yuklama tokiga proporsional",
+    "U ikkala chulg'am bilan ilashib, magnit o'tkazgich orqali yopiladi va yuklamaga bog'liq emas",
+    "U faqat salt ishlashda mavjud bo'lib, yuklama ulanishi bilan butunlay yo'qoladi",
+    "U magnit o'tkazgich listlari ichida uyurma toklar ko'rinishida yopilib, po'lat isroflarini hosil qiladi"
+   ],
+   "e": "Sochilish oqimi chulg'amlar orasidagi kanal va bo'shliq orqali yopiladi, uning EYuKi induktiv sochilish qarshiligi orqali hisobga olinadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatsiya koeffitsiyenti k = 25 bo'lgan transformatorning ikkilamchi toki 500 A. Birlamchi chulg'amga keltirilgan ikkilamchi tok I2' qancha?",
+   "a": [
+    "20 A",
+    "12 500 A",
+    "0,8 A",
+    "500 A"
+   ],
+   "e": "Keltirishda MYuK saqlanadi: I2' = I2/k = 500/25 = 20 A."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Salt ishlash tajribasini o'tkazishda odatda qaysi chulg'amga nominal kuchlanish beriladi va nima uchun?",
+   "a": [
+    "Past kuchlanish chulg'amiga, chunki kuchlanishni olish va o'lchash xavfsizroq va qulayroq",
+    "Yuqori kuchlanish chulg'amiga, chunki salt ishlash toki faqat shu chulg'amda o'lchanadi",
+    "Ikkala chulg'amga bir vaqtda, chunki aks holda transformatsiya koeffitsiyentini aniqlab bo'lmaydi",
+    "Past kuchlanish chulg'amiga, chunki unda qisqa tutashuv kuchlanishi to'g'ridan-to'g'ri o'lchanadi"
+   ],
+   "e": "Po'lat isroflari qaysi chulg'amdan ta'minlanishiga bog'liq emas, shuning uchun nominal kuchlanish manbai topish oson bo'lgan PK tomoni tanlanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Yuklama ortganda ventilyatorlar avtomatik ishga tushadigan moyli transformatorda qaysi sovitish tizimi qo'llanilgan?",
+   "a": [
+    "Moyning tabiiy aylanishi va radiatorlarni havo bilan majburiy puflash (D)",
+    "Moyning tabiiy aylanishi va tabiiy havo konveksiyasi (M)",
+    "Moyning nasos bilan majburiy aylanishi va suv bilan sovitish (C)",
+    "Havo bilan tabiiy sovitiladigan quruq transformator (S)"
+   ],
+   "e": "D tizimida radiatorlar ventilyatorlar bilan puflanadi, ular yuklama yoki moy harorati ma'lum qiymatga yetganda ulanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator chulg'amlarining o'zgarmas tokdagi qarshiligini o'lchash asosan qanday maqsadda bajariladi?",
+   "a": [
+    "Kontakt ulanishlari, kavsharlash sifati va o'ramlar uzilmaganligini tekshirish",
+    "Magnit o'tkazgich po'latining sifatini va listlar izolyatsiyasini baholash",
+    "Transformatsiya koeffitsiyenti va ulanish guruhini aniqlash",
+    "Moyning elektr mustahkamligini va namligini nazorat qilish"
+   ],
+   "e": "Fazalar qarshiligining bir-biridan va zavod ma'lumotidan farqi kontakt nuqsoni yoki o'ram uzilishini ko'rsatadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator nominal kuchlanishning yarmiga teng kuchlanishli tarmoqqa ulandi (chastota o'zgarmagan). Po'latdagi isroflar taxminan necha marta kamayadi?",
+   "a": [
+    "4 marta",
+    "2 marta",
+    "1,4 marta",
+    "8 marta"
+   ],
+   "e": "Oqim kuchlanishga proporsional ikki marta kamayadi, po'lat isroflari esa taxminan Bm² ga proporsional."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator 1,3 marta ortiqcha yuklama bilan ishlamoqda. Chulg'am isroflari nominal qiymatga nisbatan necha marta oshadi?",
+   "a": [
+    "1,69",
+    "1,30",
+    "2,60",
+    "1,14"
+   ],
+   "e": "Chulg'am isroflari tok kvadratiga proporsional: 1,3² = 1,69."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Aktiv-induktiv yuklamada ishlayotgan transformatorning tashqi xarakteristikasi U2 = f(I2) qanday ko'rinishga ega?",
+   "a": [
+    "Yuklama toki ortishi bilan kuchlanish biroz pasayadi",
+    "Yuklama toki ortishi bilan kuchlanish ko'tariladi",
+    "Kuchlanish yuklamaga bog'liq bo'lmay, o'zgarmas qoladi",
+    "Kuchlanish yuklama toki bilan avval o'sib, keyin nolga tushadi"
+   ],
+   "e": "Induktiv yuklamada ichki qarshiliklardagi kuchlanish tushuvi qo'shilib, U2 yuklama ortishi bilan kamayadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ajratuvchi transformator (masalan, 220/220 V) elektr xavfsizligini qanday oshiradi?",
+   "a": [
+    "Iste'molchi zanjiri tarmoqdan galvanik ajraladi va yerga nisbatan potensialsiz bo'ladi",
+    "Iste'molchidagi kuchlanish xavfsiz 12 V gacha pasaytiriladi",
+    "Iste'molchi zanjiri yerga ishonchli ulanib, nol o'tkazgich bilan birlashadi",
+    "Iste'molchi zanjiridagi tok chastotasi xavfsiz qiymatgacha oshiriladi"
+   ],
+   "e": "Ajratilgan zanjirning bitta qutbiga tegish yer orqali yopiq kontur hosil qilmaydi, shuning uchun shikastlanish xavfi keskin kamayadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Tok transformatorining aniqlik sinfi 0,5 deb ko'rsatilgan. Bu nimani anglatadi?",
+   "a": [
+    "Nominal birlamchi tokda tok xatoligi ±0,5 % dan oshmaydi",
+    "Ikkilamchi nominal tok 0,5 A ga teng",
+    "Transformator nominal yuklamaning 50 % igacha ishlay oladi",
+    "Burchak xatoligi 0,5 radiandan oshmaydi"
+   ],
+   "e": "Aniqlik sinfi nominal rejimdagi tok bo'yicha ruxsat etilgan nisbiy xatolikni foizda belgilaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Kuchlanish transformatorining ikkilamchi chulg'amini qisqa tutashtirish nima uchun taqiqlanadi?",
+   "a": [
+    "U salt ishlashga yaqin rejimda ishlaydi, qisqa tutashuvda chulg'amlarda katta tok o'tib, ular kuyadi",
+    "Ikkilamchi chulg'amda xavfli yuqori kuchlanish paydo bo'lib, izolyatsiyani teshadi",
+    "Magnit o'tkazgich to'yinib, birlamchi tarmoqda kuchlanish keskin oshib ketadi",
+    "Ikkilamchi zanjirdagi asboblar o'lchash diapazonidan chiqib, aniqlik sinfi yo'qoladi"
+   ],
+   "e": "Kuchlanish transformatori kichik ichki qarshilikli manba kabi ishlaydi, qisqa tutashuvda tok cheklanmaydi va chulg'am shikastlanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorda ikkilamchi tok hosil qilgan MYuK asosiy oqimni kamaytirishga intiladi. Bu qaysi qonuniyatning namoyon bo'lishidir?",
+   "a": [
+    "Lens qoidasi",
+    "Kirxgofning birinchi qonuni",
+    "Joul–Lens qonuni",
+    "Bio–Savar–Laplas qonuni"
+   ],
+   "e": "Induksiyalangan tok o'zini keltirib chiqargan oqim o'zgarishiga qarshi ta'sir qiladi, transformatorda bu ikkilamchi MYuKning teskari yo'nalganligi bilan ifodalanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ideal transformator uchun energiyaning saqlanish qonunidan qaysi munosabat kelib chiqadi?",
+   "a": [
+    "U1·I1 ≈ U2·I2, ya'ni I1/I2 ≈ w2/w1",
+    "U1·I2 ≈ U2·I1, ya'ni I1/I2 ≈ w1/w2",
+    "U1/I1 ≈ U2/I2, ya'ni qarshiliklar teng bo'ladi",
+    "I1 ≈ I2, ya'ni toklar o'ramlar soniga bog'liq emas"
+   ],
+   "e": "Isroflar hisobga olinmasa birlamchi va ikkilamchi to'la quvvatlar teng, demak toklar kuchlanishlarga teskari proporsional."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ikkilamchi chulg'ami 80 o'ramli transformatorda asosiy oqim amplitudasi Φm = 0,025 Vb, chastota 50 Hz. Ikkilamchi EYuK ning ta'sir etuvchi qiymati qancha?",
+   "a": [
+    "444 V",
+    "628 V",
+    "400 V",
+    "8,9 V"
+   ],
+   "e": "E2 = 4,44·f·w2·Φm = 4,44·50·80·0,025 = 444 V; 628 V esa amplituda qiymati."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Uch fazali transformatorning yuqori kuchlanish chulg'ami Y sxemada ulangan, liniya kuchlanishi 10 kV, liniya toki 36,4 A. Chulg'am fazasidagi kuchlanish va tok qancha?",
+   "a": [
+    "≈ 5,77 kV va 36,4 A",
+    "10 kV va 21,0 A",
+    "≈ 5,77 kV va 21,0 A",
+    "10 kV va 63,0 A"
+   ],
+   "e": "Yulduz ulanishda Uf = Ul/√3 ≈ 5,77 kV, faza toki esa liniya tokiga teng."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Y/Δ ulangan transformatorning past kuchlanish tomonida liniya toki 1000 A. Uchburchakda ulangan chulg'am fazasidan qanday tok o'tadi?",
+   "a": [
+    "≈ 577 A",
+    "1000 A",
+    "≈ 1732 A",
+    "≈ 333 A"
+   ],
+   "e": "Uchburchak ulanishda If = Il/√3 = 1000/1,732 ≈ 577 A."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator ishlaganda eshitiladigan bir tekis g'uvillashning asosiy manbai nima?",
+   "a": [
+    "Po'latning magnitostriksiyasi — qayta magnitlanishda listlar o'lchamining davriy o'zgarishi",
+    "Chulg'amlardagi tok o'tganda moyda hosil bo'ladigan gaz pufakchalari",
+    "Kengaytirgichdagi moyning harorat o'zgarishida qaynashi",
+    "Yuqori kuchlanish kiritmalarida doimiy toj razryadi"
+   ],
+   "e": "Magnitostriksiya tufayli listlar 100 Hz chastota bilan tebranadi, listlarning bo'shashishi yoki o'ta kuchlanish bu shovqinni kuchaytiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Avtotransformatorda U1 = 220 V, U2 = 110 V, ikkilamchi yuklama toki I2 = 20 A. Chulg'amning umumiy (birlamchi va ikkilamchi uchun umumiy) qismidan qanday tok o'tadi (isroflar hisobga olinmasin)?",
+   "a": [
+    "10 A",
+    "20 A",
+    "30 A",
+    "40 A"
+   ],
+   "e": "I1 = I2·U2/U1 = 10 A, umumiy qismdagi tok I2 − I1 = 20 − 10 = 10 A."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Laboratoriya avtotransformatori (LATR) bilan ishlashda qanday xavf mavjud?",
+   "a": [
+    "Chiqish chulg'ami tarmoq bilan galvanik bog'langan, past kuchlanish o'rnatilgan bo'lsa ham qisqichlarda yerga nisbatan tarmoq potensiali bo'lishi mumkin",
+    "LATR chiqishida kuchlanish har doim kirish kuchlanishidan yuqori bo'lgani uchun izolyatsiya teshilishi xavfi bor",
+    "LATR o'zgarmas tok chiqaradi, shuning uchun o'zgaruvchan tok asboblarini ulash mumkin emas",
+    "LATR magnit o'tkazgichi yerga ulanmaydi, shuning uchun salt ishlashda u tez qizib ketadi"
+   ],
+   "e": "Avtotransformatorda chulg'amlar umumiy bo'lgani uchun past kuchlanishli chiqishga ham tarmoqning faza potensiali o'tadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Yuklama ostida kuchlanishni rostlash qurilmasi (RPN) qo'zg'atishsiz rostlagichdan (PBV) asosan nimasi bilan farq qiladi?",
+   "a": [
+    "Pog'onalarni transformatorni o'chirmasdan, yuklama toki uzilmagan holda almashtiradi",
+    "Faqat past kuchlanish chulg'amida o'rnatiladi va tokni cheklovchi reaktor talab qilmaydi",
+    "Kuchlanishni pog'onasiz, ravon rostlaydi va hech qanday kontaktga ega emas",
+    "Faqat salt ishlash rejimida ishlaydi, ammo pog'onalar soni ko'proq bo'ladi"
+   ],
+   "e": "RPN tokni cheklovchi rezistor yoki reaktor yordamida pog'onalarni yuklama uzilmasdan almashtiradi, PBV esa faqat o'chirilgan transformatorda almashtiriladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Uch chulg'amli transformator qanday maqsadda qo'llaniladi?",
+   "a": [
+    "Bitta transformator orqali uch xil kuchlanishli tarmoqlarni o'zaro bog'lash uchun",
+    "Uch fazali tizimda har bir faza uchun alohida chulg'am bo'lishi uchun",
+    "Yuklama ostida kuchlanishni uch pog'onada rostlash uchun",
+    "Qisqa tutashuv tokini uch marta kamaytirish uchun"
+   ],
+   "e": "Uch chulg'amli transformator, masalan, 110/35/10 kV podstansiyalarda ikki xil iste'molchi kuchlanishini bitta qurilmada ta'minlaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator yuklamasi P0 = 0,3 kW, Pk = 2,0 kW bo'lgan holatda β = 0,5 va cos φ2 = 1 (Sn = 100 kV·A). FIK qancha?",
+   "a": [
+    "≈ 98,4 %",
+    "≈ 97,5 %",
+    "≈ 99,4 %",
+    "≈ 95,6 %"
+   ],
+   "e": "P2 = 50 kW, ΣP = 0,3 + 0,25·2 = 0,8 kW, η = 50/50,8 ≈ 0,984."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator magnit o'tkazgichi va metall konstruksiyalari nima uchun yerga ulanadi?",
+   "a": [
+    "Elektr maydonida ularda elektrostatik potensial to'planib, razryadlar hosil bo'lishining oldini olish uchun",
+    "Magnit o'tkazgich orqali yuklama tokining bir qismini yerga o'tkazib, chulg'amlarni yengillashtirish uchun",
+    "Magnit o'tkazgichda uyurma toklarni yerga oqizib, po'lat isroflarini kamaytirish uchun",
+    "Asosiy oqimni yer orqali yopib, salt ishlash tokini kamaytirish uchun"
+   ],
+   "e": "Yerga ulanmagan metall qismlar yuqori kuchlanishli chulg'am maydonida zaryadlanib, moyda qisman razryadlar hosil qilishi mumkin."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Moyli transformator bakining yon devorlariga radiatorlar yoki quvurlar o'rnatilishining asosiy maqsadi nima?",
+   "a": [
+    "Sovitish yuzasini oshirib, moydan atrof havoga issiqlik uzatishni yaxshilash",
+    "Bakning mexanik mustahkamligini oshirib, qisqa tutashuvda deformatsiyani oldini olish",
+    "Moy hajmini kengaytirib, kengaytirgichga bo'lgan ehtiyojni yo'qotish",
+    "Sochilish oqimini yutib, bak devorlarining qizishini kamaytirish"
+   ],
+   "e": "Qizigan moy yuqoriga ko'tarilib radiatorlar orqali pastga tushadi va kengaytirilgan yuza orqali havoga issiqlik beradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Salt ishlashdagi bir fazali transformatorning vektor diagrammasida birlamchi EYuK E1 asosiy oqim Φm vektoriga nisbatan qanday joylashadi?",
+   "a": [
+    "Oqimdan 90° orqada qoladi",
+    "Oqim bilan fazada bo'ladi",
+    "Oqimdan 90° oldinda bo'ladi",
+    "Oqimdan 180° siljigan bo'ladi"
+   ],
+   "e": "e = −w·dΦ/dt bo'lgani uchun sinusoidal oqimda induksiyalangan EYuK oqimdan 90° kechikadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Bir fazali transformator: Sn = 2,5 kV·A, U1n = 220 V, U2n = 36 V. Birlamchi va ikkilamchi chulg'amlarning nominal toklari qancha?",
+   "a": [
+    "≈ 11,4 A va ≈ 69,4 A",
+    "≈ 69,4 A va ≈ 11,4 A",
+    "≈ 6,6 A va ≈ 40,1 A",
+    "≈ 11,4 A va ≈ 1,9 A"
+   ],
+   "e": "I1n = 2500/220 ≈ 11,4 A, I2n = 2500/36 ≈ 69,4 A; bir fazali transformatorda √3 ishlatilmaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning qisqa tutashuv tajribasi natijasida qaysi kattaliklar aniqlanadi? 1) qisqa tutashuv kuchlanishi uk; 2) nominal tokdagi chulg'am isroflari Pk; 3) transformatsiya koeffitsiyenti; 4) qisqa tutashuv qarshiliklari zk, rk, xk; 5) po'latdagi isroflar",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 5",
+    "3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Pasaytirilgan kuchlanishda nominal tok o'tkazilganda Uk, Ik va Pk o'lchanadi, ulardan uk, zk, rk, xk hisoblanadi; po'lat isroflari esa juda kichik bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator moyi qanday vazifalarni bajaradi? 1) magnit o'tkazgichning magnit o'tkazuvchanligini oshiradi; 2) magnit o'tkazgichdagi uyurma toklarni so'ndiradi; 3) qattiq izolyatsiyani namlik va havodan himoya qiladi; 4) chulg'amlar va qismlar orasidagi izolyatsiyani mustahkamlaydi; 5) chulg'am va po'latdan issiqlikni bak devorlariga olib chiqadi",
+   "a": [
+    "3, 4, 5",
+    "1, 4, 5",
+    "2, 3, 5",
+    "1, 2, 4"
+   ],
+   "e": "Moy yuqori elektr mustahkamlikka ega izolyatsion va sovituvchi muhit bo'lib, qattiq izolyatsiyani havodan ajratib turadi; u magnit xossalarga ta'sir qilmaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Tok transformatoridan foydalanish qoidalariga mos fikrlarni tanlang: 1) ampermetr va tok g'altaklari ikkilamchi chulg'amga parallel ulanadi; 2) ikkilamchi nominal tok odatda 5 A yoki 1 A bo'ladi; 3) ikkilamchi zanjirga saqlagich o'rnatiladi; 4) ikkilamchi chulg'amning bir uchi yerga ulanadi; 5) ish vaqtida ikkilamchi chulg'amni ochiq qoldirish man etiladi",
+   "a": [
+    "2, 4, 5",
+    "2, 3, 5",
+    "1, 2, 4",
+    "3, 4, 5"
+   ],
+   "e": "Saqlagich kuyishi ikkilamchi zanjirni ochib, xavfli kuchlanish hosil qiladi, shuning uchun u qo'yilmaydi; asboblar esa ketma-ket ulanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Kuchlanish transformatoriga taalluqli to'g'ri fikrlarni tanlang: 1) voltmetr va kuchlanish g'altaklari ikkilamchi chulg'amga parallel ulanadi; 2) ikkilamchi nominal kuchlanish odatda 100 V; 3) ikkilamchi chulg'amni qisqa tutashtirish man etiladi; 4) ikkilamchi zanjirni ochiq qoldirish hayot uchun xavfli; 5) ikkilamchi zanjirda saqlagich yoki avtomat o'rnatiladi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Kuchlanish transformatori salt ishlashga yaqin rejimda ishlaydi, shuning uchun uning ikkilamchi zanjiri ochiq qolishi xavfsiz, qisqa tutashuvdan esa saqlagich himoya qiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning salt ishlash tokini oshiradigan omillarni tanlang: 1) birlamchi o'ramlar sonini oshirish; 2) magnit o'tkazgich bo'g'imlaridagi havo tirqishini kattalashtirish; 3) o'sha kuchlanishda tarmoq chastotasini kamaytirish; 4) ikkilamchi yuklamani oshirish; 5) birlamchi kuchlanishni nominaldan oshirish",
+   "a": [
+    "2, 3, 5",
+    "1, 2, 5",
+    "3, 4, 5",
+    "1, 2, 4"
+   ],
+   "e": "Kuchlanish oshishi va chastota kamayishi oqimni oshirib po'latni to'yintiradi, havo tirqishi magnit qarshilikni oshiradi; o'ramlar sonining ortishi esa oqimni kamaytiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Avtotransformatorning ikki chulg'amli transformatorga nisbatan afzalliklarini tanlang: 1) transformatsiya koeffitsiyenti birga yaqin bo'lganda tejamkorlik katta; 2) FIK yuqoriroq; 3) chulg'amlari elektr jihatdan ajratilgan; 4) qisqa tutashuv toklari kichikroq; 5) aktiv materiallar sarfi kam",
+   "a": [
+    "1, 2, 5",
+    "2, 3, 5",
+    "1, 2, 4",
+    "1, 4, 5"
+   ],
+   "e": "Quvvatning bir qismi elektr yo'l bilan o'tgani uchun material va isroflar kamayadi; ammo chulg'amlar galvanik bog'langan va qisqa tutashuv toklari kattaroq bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Gaz relesi qaysi holatlarda ishlaydi? 1) magnit o'tkazgichda \"po'lat yong'ini\" boshlanganda; 2) bakdagi moy sathi keskin pasayganda; 3) chulg'amda o'ramlararo qisqa tutashuv paydo bo'lganda; 4) past kuchlanish tomonida kuchlanish oshganda; 5) iste'molchi tarmog'ida tashqi qisqa tutashuv yuz berganda",
+   "a": [
+    "1, 2, 3",
+    "2, 3, 5",
+    "1, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Gaz relesi faqat bak ichidagi gaz ajralishi va moy oqimi yoki sathi o'zgarishiga ta'sirchan, tashqi shikastlarga boshqa himoyalar javob beradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Payvandlash transformatoriga qo'yiladigan talablarni tanlang: 1) keskin pasayuvchi tashqi xarakteristika; 2) payvandlash tokini rostlash imkoniyati; 3) ikkilamchi kuchlanish 380 V dan kam bo'lmasligi; 4) sochilish oqimini minimal qilish; 5) salt ishlash kuchlanishi yoyni yoqishga yetarli, ammo xavfsiz chegarada bo'lishi",
+   "a": [
+    "1, 2, 5",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 2, 4"
+   ],
+   "e": "Payvandlash transformatori 60–80 V salt kuchlanish beradi, katta sochilish oqimi hisobiga keskin pasayuvchi xarakteristikaga ega va tok rostlanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator ikkilamchi kuchlanishining yuklama ostida o'zgarishi (ΔU) qaysi omillarga bog'liq? 1) po'latdagi isroflar; 2) yuklama quvvat koeffitsiyenti va xarakteri; 3) qisqa tutashuv kuchlanishining aktiv va reaktiv tashkil etuvchilari; 4) chulg'amlarning ulanish guruhi; 5) yuklama koeffitsiyenti",
+   "a": [
+    "2, 3, 5",
+    "2, 4, 5",
+    "1, 2, 3",
+    "3, 4, 5"
+   ],
+   "e": "ΔU = β(ua·cos φ2 + ur·sin φ2) formulasiga yuklama koeffitsiyenti, yuklama xarakteri va uk tashkil etuvchilari kiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Qisqa tutashuv kuchlanishi uk haqidagi to'g'ri fikrlarni tanlang: 1) uk po'latdagi isroflarga son jihatdan teng; 2) uk salt ishlash tajribasida o'lchanadi; 3) katta quvvatli transformatorlarda uk ning reaktiv tashkil etuvchisi aktiv tashkil etuvchisidan ancha katta; 4) taqsimlovchi transformatorlarda bir necha foizni tashkil etadi; 5) u nominal tokdagi qisqa tutashuv kuchlanishining nominal kuchlanishga foizdagi nisbati",
+   "a": [
+    "3, 4, 5",
+    "2, 3, 5",
+    "1, 3, 4",
+    "2, 4, 5"
+   ],
+   "e": "uk qisqa tutashuv tajribasida aniqlanadi; quvvat ortishi bilan chulg'amlarning nisbiy aktiv qarshiligi kamayib, uk asosan reaktiv tashkil etuvchidan iborat bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorni tarmoqqa ulashdagi magnitlash toki sakrashini kuchaytiruvchi omillarni tanlang: 1) qoldiq oqimning ulanishdagi oqim bilan bir yo'nalishda bo'lishi; 2) po'latning to'yinishga yaqin induksiyada ishlashi; 3) ikkilamchi yuklamaning katta bo'lishi; 4) kuchlanish amplituda qiymatida bo'lgan paytda ulanish; 5) kuchlanish nolga yaqin paytda ulanish",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 5",
+    "1, 2, 4",
+    "2, 4, 5"
+   ],
+   "e": "Nol kuchlanishda ulanganda oqim amplitudasi ikki baravargacha va qoldiq oqim qo'shilib o'sadi, po'lat to'yinib magnitlovchi tok keskin ortadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Magnit o'tkazgichdagi isroflarni kamaytirish choralarini tanlang: 1) list qalinligini kamaytirish; 2) sovuq prokatlangan anizotrop po'lat qo'llash; 3) listlarni bir-biridan izolyatsiyalash; 4) magnit o'tkazgichni yaxlit quyma qilish; 5) chulg'am simi kesimini oshirish",
+   "a": [
+    "1, 2, 3",
+    "2, 3, 5",
+    "1, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Po'lat sifati va yupqa izolyatsiyalangan listlar gisterezis va uyurma tok isroflarini kamaytiradi; sim kesimi esa chulg'am isroflariga ta'sir qiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Uch fazali transformatorning uchta bir fazali transformatordan iborat guruhga nisbatan afzalliklarini tanlang: 1) narxi va egallagan maydoni kichik; 2) FIK biroz yuqori; 3) bitta faza shikastlanganda zaxira bilan almashtirish oson; 4) po'lat sarfi kam; 5) juda katta quvvatlarda tashish oson",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 4, 5"
+   ],
+   "e": "Umumiy magnit o'tkazgich po'lat va maydonni tejaydi, isroflarni kamaytiradi; zaxira va transportirovka qulayligi esa guruhning afzalligidir."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator chulg'amlarini uchburchak (Δ) sxemada ulashning xususiyatlarini tanlang: 1) faza kuchlanishi liniya kuchlanishiga teng; 2) PK tomonidagi nol ketma-ketlik toklarini muvozanatlashga yordam beradi; 3) neytral chiqishini hosil qilish mumkin; 4) magnitlovchi tokning uchinchi garmonikalari uchburchak ichida aylanib, oqim deyarli sinusoidal bo'ladi; 5) faza toki liniya tokidan katta",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "1, 2, 5",
+    "2, 3, 4"
+   ],
+   "e": "Uchburchakda Uf = Ul, If = Il/√3, neytral nuqtasi yo'q, uchinchi garmonik toklar esa yopiq kontur ichida aylanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator yuklama ostida ishlaganda qanday jarayonlar yuz beradi? 1) asosiy oqim yuklama tokiga proporsional oshadi; 2) chulg'amlarning sochilish oqimlari ortadi; 3) transformatsiya koeffitsiyenti yuklamaga proporsional kamayadi; 4) birlamchi tok yuklamaga mos ortadi; 5) ikkilamchi tok asosiy oqimga qarshi yo'nalgan MYuK hosil qiladi",
+   "a": [
+    "2, 4, 5",
+    "1, 2, 5",
+    "1, 3, 4",
+    "3, 4, 5"
+   ],
+   "e": "U1 o'zgarmas bo'lgani uchun asosiy oqim deyarli o'zgarmaydi, yuklama toki esa MYuK muvozanati orqali birlamchi tok va sochilish oqimlarini oshiradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorni ta'mirdan keyin qabul qilishda qaysi o'lchashlar va sinovlar bajariladi? 1) yakor reaksiyasini aniqlash; 2) chulg'am izolyatsiyasi qarshiligini o'lchash; 3) transformatsiya koeffitsiyentini tekshirish; 4) ulanish guruhini tekshirish; 5) cho'tkalar bosimini o'lchash",
+   "a": [
+    "2, 3, 4",
+    "1, 2, 3",
+    "3, 4, 5",
+    "2, 4, 5"
+   ],
+   "e": "Qabul sinovlarida izolyatsiya, chulg'am qarshiligi, transformatsiya koeffitsiyenti, ulanish guruhi va moy tekshiriladi; yakor va cho'tka elektr mashinalariga xos."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning ish rejimini uning tavsifi bilan moslashtiring: 1) salt ishlash; 2) qisqa tutashuv tajribasi; 3) yuklama rejimi; 4) avariyaviy qisqa tutashuv va a) ikkilamchi chulg'am qisqa tutashtirilgan, birlamchiga pasaytirilgan kuchlanish berilgan; b) nominal kuchlanishda ikkilamchi qisqichlar tutashib, tok nominaldan o'nlab marta oshgan; c) ikkilamchi chulg'am ochiq, birlamchiga nominal kuchlanish berilgan; d) ikkilamchi chulg'amga iste'molchi ulangan, birlamchiga nominal kuchlanish berilgan",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Rejimlar ikkilamchi zanjir holati va birlamchi kuchlanish qiymati bilan farqlanadi; tajribaviy qisqa tutashuv pasaytirilgan kuchlanishda o'tkaziladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Moyli transformator elementini uning vazifasi bilan moslashtiring: 1) kengaytirgich; 2) gaz relesi; 3) havo quritgich; 4) termosignalizator va a) kengaytirgichga kiruvchi havodan namlikni yutadi; b) ichki shikastlanishda ajralgan gazga ta'sirlanadi; c) yuqori moy qatlami haroratini nazorat qiladi; d) moy hajmi o'zgarishini qoplab, moyning havo bilan tegishini kamaytiradi",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Har bir yordamchi element moyning holatini saqlash yoki transformatorni himoya qilishda o'z vazifasini bajaradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator turini uning o'ziga xos xususiyati bilan moslashtiring: 1) avtotransformator; 2) tok transformatori; 3) kuchlanish transformatori; 4) zigzag ulangan PK chulg'amli transformator va a) har faza chulg'ami ikki sterjendagi yarim chulg'amlardan tuziladi; b) salt ishlashga yaqin rejimda ishlaydi; c) qisqa tutashuvga yaqin rejimda ishlaydi; d) chulg'amlari elektr jihatdan bog'langan",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "Tok transformatori ikkilamchi zanjiridagi ampermetr qarshiligi juda kichik, kuchlanish transformatoriga ulangan voltmetrniki esa juda katta bo'ladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Kattalikni uning hisoblash ifodasi bilan moslashtiring (β — yuklama koeffitsiyenti): 1) magnit o'tkazgichdagi isrof; 2) chulg'amlardagi isrof; 3) FIK; 4) kuchlanishning nisbiy o'zgarishi va a) taxminan P0, yuklamaga bog'liq emas; b) β(ua·cos φ2 + ur·sin φ2); c) β²·Pk; d) β·Sn·cos φ2/(β·Sn·cos φ2 + P0 + β²·Pk)",
+   "a": [
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Po'lat isrofi oqimga bog'liq va deyarli o'zgarmas, chulg'am isrofi yuklama kvadratiga proporsional, FIK va ΔU formulalari ularga asoslanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ikkilamchi chulg'am kattaligini uning birlamchiga keltirilgan qiymati bilan moslashtiring (k = w1/w2): 1) U2'; 2) I2'; 3) R2'; 4) ikkilamchi to'la quvvat S2' va a) I2/k; b) S2 ga teng (o'zgarmaydi); c) k·U2; d) k²·R2",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Keltirishda energetik munosabatlar saqlanadi: kuchlanish k marta oshadi, tok k marta kamayadi, qarshilik k² marta oshadi, quvvat o'zgarmaydi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Uch fazali ulanishdagi kattalikni uning faza kattaligi orqali ifodasi bilan moslashtiring: 1) yulduzda liniya kuchlanishi; 2) yulduzda liniya toki; 3) uchburchakda liniya kuchlanishi; 4) uchburchakda liniya toki va a) √3·If; b) Uf; c) √3·Uf; d) If",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Yulduzda Ul = √3·Uf, Il = If; uchburchakda Ul = Uf, Il = √3·If."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator chiqishi belgisini uning ma'nosi bilan moslashtiring: 1) A, B, C; 2) x, y, z; 3) X, Y, Z; 4) 0 (N) va a) yuqori kuchlanish chulg'amlari oxirlari; b) yuqori kuchlanish chulg'amlari boshlari; c) neytral chiqishi; d) past kuchlanish chulg'amlari oxirlari",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Katta harflar YuK, kichik harflar PK chulg'amiga tegishli; A, a — boshlar, X, x — oxirlar."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatordagi nosozlik belgisini uning ehtimoliy sababi bilan moslashtiring: 1) gaz relesi o'chirishga ishladi, moyda yoy izlari bor; 2) magnit o'tkazgich bolti atrofida mahalliy qizish, salt ishlash isroflari oshgan; 3) bir faza chulg'amining o'zgarmas tokdagi qarshiligi boshqalardan ancha katta; 4) megaommetr chulg'am va korpus orasidagi izolyatsiya qarshiligini past ko'rsatdi va a) izolyatsiyaning namlanishi; b) chulg'amdagi ichki qisqa tutashuv; c) magnit o'tkazgich listlari izolyatsiyasining buzilishi; d) ulanish kontaktining bo'shashishi yoki o'tkazgich tolalarining uzilishi",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Har bir belgi o'ziga xos nosozlikni ko'rsatadi: gaz va yoy — ichki tutashuv, mahalliy qizish — po'lat, qarshilik farqi — kontakt, past izolyatsiya qarshiligi — namlik."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Qonunni uning transformatordagi ifodasi bilan moslashtiring: 1) Faradey elektromagnit induksiya qonuni; 2) to'la tok qonuni (MYuK muvozanati); 3) Lens qoidasi; 4) energiyaning saqlanish qonuni va a) E = 4,44·f·w·Φm; b) I1·w1 + I2·w2 = I0·w1; c) S1 ≈ S2, ya'ni I1/I2 ≈ w2/w1; d) ikkilamchi tok MYuKi asosiy oqimni kamaytirishga intiladi",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Transformator nazariyasi induksiya qonuni, magnit zanjir uchun to'la tok qonuni, Lens qoidasi va energiya balansiga asoslanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator turini qo'llanish sohasi bilan moslashtiring: 1) kuch transformatori; 2) o'lchov transformatori; 3) ajratuvchi transformator; 4) laboratoriya avtotransformatori va a) elektr energiyani uzatish va taqsimlash; b) yuqori kuchlanish yoki katta tokni asbob o'lchay oladigan qiymatga keltirish; c) kuchlanishni ravon rostlash; d) iste'molchini tarmoqdan galvanik ajratish",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Transformatorlar vazifasiga ko'ra kuch, o'lchov, ajratuvchi va rostlovchi turlarga bo'linadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator qismini u tayyorlanadigan asosiy material bilan moslashtiring: 1) magnit o'tkazgich; 2) chulg'am o'tkazgichi; 3) chulg'amlararo izolyatsiya; 4) bakni to'ldiruvchi muhit va a) elektrotexnik po'lat listlari; b) transformator moyi; c) elektrokarton va kabel qog'ozi; d) mis yoki alyuminiy",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Magnit o'tkazgich po'latdan, chulg'am mis yoki alyuminiydan, qattiq izolyatsiya selluloza materiallaridan, to'ldiruvchi esa moydan iborat."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator pasportidagi parametrni uning ma'nosi bilan moslashtiring: 1) Sn; 2) uk; 3) i0; 4) P0 va a) nominal to'la quvvat, kV·A; b) salt ishlash toki, nominal tokka nisbatan %; c) qisqa tutashuv kuchlanishi, %; d) salt ishlash isrofi, kW",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Pasportda nominal quvvat, kuchlanishlar, uk, i0, P0, Pk va ulanish guruhi ko'rsatiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Sn = 100 kV·A, P0 = 0,3 kW, Pk = 2,0 kW bo'lgan transformator uchun kattalikni uning qiymati bilan moslashtiring: 1) β = 0,5 dagi chulg'am isrofi; 2) nominal yuklamadagi umumiy isrof; 3) FIK maksimal bo'ladigan β; 4) β = 0,5 dagi umumiy isrof va a) 2,3 kW; b) 0,5 kW; c) ≈ 0,39; d) 0,8 kW",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "0,25·2 = 0,5 kW; 0,3 + 2 = 2,3 kW; β = √(0,3/2) ≈ 0,39; 0,3 + 0,5 = 0,8 kW."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Tok transformatori va ampermetr ko'rsatishini birlamchi tok bilan moslashtiring: 1) 100/5 A, ampermetr 4 A; 2) 200/5 A, ampermetr 3 A; 3) 400/5 A, ampermetr 2 A; 4) 600/5 A, ampermetr 1,5 A va a) 120 A; b) 180 A; c) 80 A; d) 160 A",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "I1 = I2·kI: 4·20 = 80 A, 3·40 = 120 A, 2·80 = 160 A, 1,5·120 = 180 A."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "10/0,4 kV transformatorga birlamchi tomondan aniq 10 kV berilgan. PBV holatini salt ishlashdagi ikkilamchi kuchlanish bilan moslashtiring: 1) +5 %; 2) +2,5 %; 3) 0 %; 4) −2,5 % va a) ≈ 390 V; b) 400 V; c) ≈ 410 V; d) ≈ 381 V",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "YuK o'ramlari +5 % ko'p bo'lsa U2 = 400/1,05 ≈ 381 V, −2,5 % da esa U2 = 400/0,975 ≈ 410 V."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ish sharoitining o'zgarishini uning oqibati bilan moslashtiring: 1) birlamchi kuchlanish 10 % ga oshdi; 2) 60 Hz li transformator shu kuchlanishli 50 Hz tarmoqqa ulandi; 3) yuklama toki 1,2 marta oshdi; 4) yuklama sig'im xarakteriga o'tdi va a) oqim 1,1 marta oshib, po'lat isroflari taxminan 1,2 marta ortadi; b) chulg'am isroflari 1,44 marta oshadi; c) oqim 1,2 marta oshib, salt ishlash toki keskin ortadi; d) ikkilamchi kuchlanish salt ishlash qiymatidan oshishi mumkin",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Oqim U/f ga proporsional, po'lat isroflari taxminan Bm² ga, chulg'am isroflari I² ga bog'liq, sig'im yuklama esa kuchlanishni ko'taradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorning salt ishlash tajribasini o'tkazish bosqichlarini to'g'ri tartibda joylashtiring: 1) ampermetr, voltmetr va vattmetrni PK chulg'ami zanjiriga ulab sxemani yig'ish; 2) nominal kuchlanishda asboblar ko'rsatishini yozib olish; 3) P0, i0, cos φ0 va transformatsiya koeffitsiyentini hisoblash; 4) kuchlanishni rostlagich orqali noldan nominal qiymatgacha asta oshirish; 5) YuK chulg'ami chiqishlarining ochiq va xavfsiz holatini tekshirish",
+   "a": [
+    "1, 5, 4, 2, 3",
+    "5, 1, 2, 4, 3",
+    "1, 4, 5, 2, 3",
+    "1, 5, 2, 4, 3"
+   ],
+   "e": "Sxema yig'ilib xavfsizlik tekshirilgach kuchlanish nominalgacha oshiriladi, o'lchashlar yozilib, parametrlar hisoblanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Qisqa tutashuv tajribasini o'tkazish bosqichlarini to'g'ri tartibda joylashtiring: 1) kuchlanishni asta oshirib, tokni nominal qiymatga yetkazish; 2) Uk, Ik va Pk qiymatlarini yozib olish; 3) PK chulg'amini yetarli kesimli o'tkazgich bilan qisqa tutashtirish; 4) uk, zk, rk, xk ni hisoblash; 5) rostlagichni nol holatiga keltirish",
+   "a": [
+    "3, 5, 1, 2, 4",
+    "3, 1, 2, 5, 4",
+    "3, 1, 5, 2, 4",
+    "3, 5, 2, 1, 4"
+   ],
+   "e": "Tajriba nol kuchlanishdan boshlanadi, chunki qisqa tutashgan transformatorga nominal kuchlanish berish avariyaga olib keladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Markirovkasi yo'qolgan uch fazali transformator chiqishlarini aniqlash bosqichlarini to'g'ri tartibda joylashtiring: 1) qarshilik qiymatlari bo'yicha YuK va PK chulg'amlarini ajratish; 2) ohmmetr bilan uzluksizlikni tekshirib, bir chulg'amga tegishli chiqishlarni juftlash; 3) PK chiqishlarini a, b, c va x, y, z bilan markalash; 4) YuK chulg'amining birini A–X deb belgilab, qolganlarini qutblilik tajribasi bilan aniqlash",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval chulg'am juftlari va ularning kuchlanish sinfi aniqlanadi, so'ng YuK chulg'amiga nisbatan qutblilik tekshirilib, PK chiqishlari belgilanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator yuklamasi ortganda yuz beradigan jarayonlarni to'g'ri ketma-ketlikda joylashtiring: 1) E1 biroz kamayib, U1 va E1 orasidagi farq ortadi; 2) tarmoqdan olinayotgan quvvat oshadi; 3) birlamchi tok ortib, asosiy oqim deyarli tiklanadi; 4) ikkilamchi MYuK asosiy oqimni kamaytirishga intiladi; 5) iste'molchi qarshiligi kamayib, ikkilamchi tok oshadi",
+   "a": [
+    "5, 4, 1, 3, 2",
+    "5, 1, 4, 3, 2",
+    "4, 5, 1, 3, 2",
+    "5, 4, 3, 1, 2"
+   ],
+   "e": "Ikkilamchi tok MYuKi oqimni kamaytirishga intilib E1 ni pasaytiradi, natijada birlamchi tok ortadi va MYuK muvozanati tiklanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatordagi energiya oqimini birlamchi tarmoqdan iste'molchigacha to'g'ri tartibda joylashtiring: 1) magnit o'tkazgichdagi po'lat isroflari ayiriladi; 2) elektromagnit quvvat asosiy oqim orqali ikkilamchi chulg'amga uzatiladi; 3) iste'molchiga foydali quvvat beriladi; 4) birlamchi tarmoqdan quvvat olinadi; 5) ikkilamchi chulg'amdagi elektr isroflar ayiriladi; 6) birlamchi chulg'amdagi elektr isroflar ayiriladi",
+   "a": [
+    "4, 6, 1, 2, 5, 3",
+    "4, 2, 6, 1, 5, 3",
+    "4, 6, 2, 1, 5, 3",
+    "4, 6, 1, 5, 2, 3"
+   ],
+   "e": "Energetik diagrammada birlamchi chulg'am va po'lat isroflaridan keyin elektromagnit quvvat ikkilamchiga o'tadi va ikkilamchi chulg'am isrofi ayirilib P2 qoladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Ta'mirdan chiqqan moyli transformatorni ishga tushirish bosqichlarini to'g'ri tartibda joylashtiring: 1) transformatorni salt ishlashda kuchlanish ostiga qo'yib, ovoz va asboblarni kuzatish; 2) yuklamani bosqichma-bosqich ulash; 3) tashqi ko'rik o'tkazib, moy sathi va kranlar holatini tekshirish; 4) chulg'amlar izolyatsiyasi qarshiligini o'lchash",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 1, 3, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Ko'rik va izolyatsiya o'lchovi ijobiy natija bergandan keyingina transformator avval yuklamasiz, so'ng yuklama bilan ishga tushiriladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Iste'molchilarda kuchlanish doimiy past bo'lganda PBV yordamida rostlash bosqichlarini to'g'ri tartibda joylashtiring: 1) PBV ni YuK o'ramlari kamroq bo'lgan holatga o'tkazib qotirish; 2) chulg'am qarshiligini o'lchab, PBV kontaktini tekshirish; 3) transformatorni ikki tomondan uzib, ish joyini tayyorlash; 4) transformatorni ulab, kuchlanishni qayta o'lchash; 5) iste'molchilarda kuchlanishni o'lchab, pasayishning doimiyligini aniqlash",
+   "a": [
+    "5, 3, 1, 2, 4",
+    "3, 5, 1, 2, 4",
+    "5, 3, 2, 1, 4",
+    "5, 1, 3, 2, 4"
+   ],
+   "e": "PBV faqat uzilgan transformatorda almashtiriladi, almashtirishdan keyin kontakt sifati tekshirilib, so'ng transformator ulanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Tabiiy moy aylanishli transformatorda issiqlik uzatish jarayonini to'g'ri ketma-ketlikda joylashtiring: 1) issiqlik chulg'am va po'latga tegib turgan moyga uzatiladi; 2) chulg'am va po'latdagi isroflar issiqlikka aylanadi; 3) sovigan og'irroq moy bakning pastki qismiga qaytadi; 4) moy radiator quvurlariga kirib, devorlar orqali issiqlikni havoga beradi; 5) qizigan moy zichligi kamayib, bakning yuqori qismiga ko'tariladi",
+   "a": [
+    "2, 1, 5, 4, 3",
+    "2, 5, 1, 4, 3",
+    "1, 2, 5, 4, 3",
+    "2, 1, 4, 5, 3"
+   ],
+   "e": "Tabiiy konveksiyada moy issiq qismlardan issiqlik olib yuqoriga ko'tariladi, radiatorlarda soviydi va pastga tushib, sikl takrorlanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator magnit o'tkazgichi va chulg'amlarini yig'ish bosqichlarini to'g'ri tartibda joylashtiring: 1) magnit o'tkazgichni presslab, chulg'am chiqishlarini ulash; 2) pastki yarmo va sterjenlarni shixtalab yig'ish; 3) listlarni kesib, sirtini izolyatsion qoplama bilan qoplash; 4) chulg'amlarni sterjenlarga kiydirish; 5) yuqori yarmo listlarini shixtalab yopish",
+   "a": [
+    "3, 2, 4, 5, 1",
+    "3, 4, 2, 5, 1",
+    "2, 3, 4, 5, 1",
+    "3, 2, 5, 4, 1"
+   ],
+   "e": "Chulg'amlar ochiq sterjenlarga kiydiriladi, keyin yuqori yarmo shixtalab yopiladi va konstruksiya presslanadi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator EYuK formulasini keltirib chiqarish bosqichlarini to'g'ri tartibda joylashtiring: 1) e = −w·dΦ/dt = −ω·w·Φm·cos ωt; 2) ta'sir etuvchi qiymat E = Em/√2 = 4,44·f·w·Φm; 3) asosiy oqim Φ = Φm·sin ωt deb olinadi; 4) EYuK amplitudasi Em = 2π·f·w·Φm",
+   "a": [
+    "3, 1, 4, 2",
+    "3, 4, 1, 2",
+    "1, 3, 4, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Sinusoidal oqimdan hosila olinib EYuK oniy qiymati, so'ng amplituda va ta'sir etuvchi qiymat topiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator chulg'ami izolyatsiyasini sinash bosqichlarini to'g'ri tartibda joylashtiring: 1) absorbsiya koeffitsiyentini R60/R15 hisoblash; 2) o'lchanmaydigan chulg'amlarni korpus bilan birga yerga ulash; 3) megaommetr bilan 15 s va 60 s dagi qarshilikni yozib olish; 4) o'lchangan chulg'amni yana razryadlash; 5) transformatorni o'chirib, kuchlanish yo'qligini tekshirish va chulg'amlarni razryadlash",
+   "a": [
+    "5, 2, 3, 4, 1",
+    "2, 5, 3, 4, 1",
+    "5, 3, 2, 4, 1",
+    "5, 2, 3, 1, 4"
+   ],
+   "e": "Xavfsizlik va to'g'ri ulanishdan keyin o'lchanadi, chulg'am darhol razryadlanadi, hisob esa o'lchov natijalari asosida keyin bajariladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Bir fazali transformator chiqishlarining qutbliligini o'zgaruvchan tok usulida tekshirish bosqichlarini to'g'ri tartibda joylashtiring: 1) A–X chulg'amiga pasaytirilgan o'zgaruvchan kuchlanish berish; 2) X va x qisqichlarini o'zaro ulash; 3) UAa = UAX − Uax bo'lsa, A va a ni bir nomli deb xulosa qilish; 4) UAX, Uax va UAa kuchlanishlarini o'lchash",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "X va x ulanganda bir nomli chiqishlarda kuchlanishlar ayiriladi, qarama-qarshi chiqishlarda esa qo'shiladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator ichida shikast yuz berganda gaz himoyasining ishlash zanjirini to'g'ri ketma-ketlikda joylashtiring: 1) gaz kengaytirgich tomon ko'tarilib, rele kamerasida to'planadi; 2) yoy va qizish moyni parchalab, gaz ajraladi; 3) transformator tarmoqdan uziladi; 4) chulg'amda o'ramlararo qisqa tutashuv paydo bo'ladi; 5) rele kontaktlari signal yoki o'chirish buyrug'ini beradi",
+   "a": [
+    "4, 2, 1, 5, 3",
+    "4, 1, 2, 5, 3",
+    "2, 4, 1, 5, 3",
+    "4, 2, 5, 1, 3"
+   ],
+   "e": "Ichki shikast moydan gaz ajratadi, gaz relega yig'ilib kontaktlarni ishga tushiradi va transformator o'chiriladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformator uzoq muddat ortiqcha yuklanganda yuz beradigan jarayonlarni to'g'ri ketma-ketlikda joylashtiring: 1) yuklama toki nominaldan ortadi; 2) chulg'am va moy harorati ruxsat etilgan qiymatdan oshadi; 3) chulg'am isroflari tok kvadratiga mos ravishda ortadi; 4) izolyatsiyaning issiqlikdan eskirishi tezlashadi",
+   "a": [
+    "1, 3, 2, 4",
+    "1, 2, 3, 4",
+    "3, 1, 2, 4",
+    "1, 3, 4, 2"
+   ],
+   "e": "Tok ortishi I² ga proporsional isroflarni oshiradi, harorat ko'tarilib izolyatsiya xizmat muddati qisqaradi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Yuklama ostidagi transformatorning vektor diagrammasini qurish bosqichlarini to'g'ri tartibda joylashtiring: 1) I1 = I0 + (−I2') ni topib, U1 ni qurish; 2) asosiy oqim Φm vektorini o'tkazish; 3) E1 va E2 ni Φm dan 90° orqada qurish; 4) ikkilamchi tok I2 ni yuklama burchagi bo'yicha qurish; 5) U2 = E2 − I2·(R2 + jX2) ni qurish",
+   "a": [
+    "2, 3, 4, 5, 1",
+    "2, 4, 3, 5, 1",
+    "3, 2, 4, 5, 1",
+    "2, 3, 5, 4, 1"
+   ],
+   "e": "Diagramma oqimdan boshlanib, EYuK, ikkilamchi tok va kuchlanish, so'ng MYuK muvozanati bo'yicha birlamchi tok va kuchlanish quriladi."
+  },
+  {
+   "b": "Transformatorlar, transformatordagi elektromagnit jarayonlar",
+   "q": "Transformatorni salt holatda tarmoqqa ulashdagi tok sakrashi jarayonini to'g'ri ketma-ketlikda joylashtiring: 1) oqim birinchi yarim davrda ikki baravar amplitudaga intiladi; 2) magnitlovchi tok nominal tokdan bir necha marta oshadi; 3) sakrash toki bir necha davr ichida so'nib, salt ishlash tokigacha kamayadi; 4) transformator kuchlanish nolga yaqin paytda ulanadi; 5) po'lat chuqur to'yinadi",
+   "a": [
+    "4, 1, 5, 2, 3",
+    "4, 5, 1, 2, 3",
+    "1, 4, 5, 2, 3",
+    "4, 1, 2, 5, 3"
+   ],
+   "e": "Nol kuchlanishda ulanganda oqimning aperiodik tashkil etuvchisi paydo bo'lib, po'latni to'yintiradi va tok sakraydi, so'ng qarshiliklar hisobiga so'nadi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Bir fazali va uch fazali ikki chulg'amli transformatorlar uchun nazariy jihatdan mumkin bo'lgan ulanish guruhlari soni mos ravishda qancha?",
+   "a": [
+    "2 va 12",
+    "1 va 12",
+    "2 va 6",
+    "12 va 12"
+   ],
+   "e": "Bir fazalida ikkilamchi EYuK birlamchi bilan fazada yoki 180° siljigan (0 va 6 guruh), uch fazalida esa 30° qadam bilan 12 ta guruh bo'ladi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Uch fazali transformatorda PK liniya kuchlanishi vektori YuK ning mos liniya kuchlanishi vektoridan soat mili yo'nalishida 330° ga kechikadi. Ulanish guruhi qaysi?",
+   "a": [
+    "11",
+    "1",
+    "10",
+    "33"
+   ],
+   "e": "Guruh raqami siljish burchagini 30° ga bo'lish bilan topiladi: 330/30 = 11."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Laboratoriya mashg'ulotida Y/Δ ulangan transformatorning ulanish guruhini aniqlashda talaba \"6-guruh\" natijasini oldi. Bu natijani qanday baholash kerak?",
+   "a": [
+    "Xato: Y/Δ ulanishda faqat toq raqamli guruhlar bo'lishi mumkin",
+    "To'g'ri: Y/Δ ulanishda faqat 0 va 6 guruhlar hosil bo'ladi",
+    "To'g'ri: chiqishlar boshlanish va oxirlari almashtirilganda 6-guruh olinadi",
+    "Xato: Y/Δ ulanishda faqat 11-guruh bo'lishi mumkin"
+   ],
+   "e": "Y/Y va Δ/Δ ulanishlar juft guruhlarni, Y/Δ va Δ/Y ulanishlar esa faqat toq guruhlarni beradi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Kuch transformatorlari uchun standartlashtirilgan asosiy ulanish guruhlari qatorini toping.",
+   "a": [
+    "Y/Yn-0, Y/Δ-11, Yn/Δ-11",
+    "Y/Yn-6, Y/Δ-5, Yn/Δ-7",
+    "Y/Y-6, Δ/Δ-6, Y/Δ-1",
+    "Y/Yn-0, Y/Δ-5, Δ/Δ-0"
+   ],
+   "e": "Ishlab chiqarishni unifikatsiya qilish va parallel ishlashni osonlashtirish uchun standartlarda asosan 0 va 11 guruhlar qabul qilingan."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Transformatsiya koeffitsiyentlari 1 % farq qiladigan ikki transformator parallel ulanib, yuklamasiz qoldirildi. Qanday hodisa kuzatiladi?",
+   "a": [
+    "Ikkilamchi EYuKlar farqi tufayli chulg'amlarda tenglashtiruvchi tok aylanadi, qo'shimcha isrof va qizish paydo bo'ladi",
+    "Yuklama yo'qligi sababli ikkala transformator toklari nolga teng bo'ladi va hech qanday ta'sir kuzatilmaydi",
+    "Transformatsiya koeffitsiyenti kichik transformator butun salt ishlash tokini o'z zimmasiga olib, ikkinchisi o'chiriladi",
+    "Ikkilamchi kuchlanishlar fazasi 30° ga siljib, qisqa tutashuv tokiga teng tok hosil bo'ladi"
+   ],
+   "e": "Tenglashtiruvchi tok EYuKlar farqining transformatorlar qisqa tutashuv qarshiliklari yig'indisiga nisbati bilan aniqlanadi va yuklamasiz ham mavjud bo'ladi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Y/Yn-0 va Y/Δ-11 guruhli, boshqa parametrlari bir xil transformatorlar parallel ulansa, ikkilamchi kuchlanishlar vektorlari orasidagi farq qancha bo'ladi?",
+   "a": [
+    "≈ 0,52·U2",
+    "≈ 0,27·U2",
+    "≈ 0,13·U2",
+    "≈ 1,73·U2"
+   ],
+   "e": "Vektorlar 30° ga siljigan: ΔU = 2·U2·sin 15° ≈ 0,52·U2, bu esa qisqa tutashuvdan ham katta tenglashtiruvchi tokka olib keladi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Nominal quvvatlari 1000 kV·A dan bo'lgan ikki transformator parallel ishlamoqda, uk1 = 5 %, uk2 = 6 %. Umumiy yuklama 1800 kV·A. Yuklama ular orasida qanday taqsimlanadi?",
+   "a": [
+    "≈ 982 kV·A va ≈ 818 kV·A",
+    "900 kV·A va 900 kV·A",
+    "≈ 818 kV·A va ≈ 982 kV·A",
+    "≈ 1080 kV·A va ≈ 720 kV·A"
+   ],
+   "e": "Yuklama Sn/uk ga proporsional taqsimlanadi: 1800·200/(200 + 166,7) ≈ 982 kV·A, ya'ni uk kichik transformator ko'proq yuklanadi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Parallel ishlaydigan transformatorlar nominal quvvatlarining nisbati 3:1 dan oshmasligi tavsiya etiladi. Buning sababi nima?",
+   "a": [
+    "Quvvatlari keskin farq qilganda uk va qarshiliklar nisbati ham farqlanib, kichik transformator ortiqcha yuklanadi",
+    "Quvvatlari farq qilganda transformatsiya koeffitsiyenti avtomatik ravishda o'zgarib, tenglashtiruvchi tok paydo bo'ladi",
+    "Katta transformatorning ulanish guruhi kichiginikidan farq qiladi va fazalar siljiydi",
+    "Kichik transformatorning salt ishlash toki katta transformatornikidan oshib, umumiy cos φ pasayadi"
+   ],
+   "e": "Yuklamaning to'g'ri taqsimlanishi uchun qisqa tutashuv uchburchaklari o'xshash bo'lishi kerak, bu quvvatlar yaqin bo'lganda bajariladi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Ikki transformatorni parallel ulashdan oldin fazirovka qilinmoqda. Bir nomli PK qisqichlari orasiga ulangan voltmetr nimani ko'rsatishi kerak?",
+   "a": [
+    "Nolga yaqin qiymatni",
+    "Faza kuchlanishini",
+    "Liniya kuchlanishini",
+    "Tarmoq kuchlanishining ikki baravarini"
+   ],
+   "e": "Bir nomli qisqichlar potensiallari teng bo'lsa (bir xil guruh, k va faza ketma-ketligi) ular orasidagi kuchlanish nolga yaqin bo'ladi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Y/Y-0 ulangan transformatorning PK chulg'amlarida boshlanish va oxirlar o'zaro almashtirilib, neytral qarama-qarshi uchlardan hosil qilindi. Ulanish guruhi qanday bo'ladi?",
+   "a": [
+    "6",
+    "0",
+    "11",
+    "5"
+   ],
+   "e": "Barcha PK faza EYuKlari 180° ga burilib, guruh 0 dan 180/30 = 6 ga o'zgaradi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Transformatorlarni parallel ishlatish shartlarini tanlang: 1) qisqa tutashuv kuchlanishlari teng bo'lishi (farq ±10 % gacha); 2) faza ketma-ketligi bir xil bo'lishi; 3) magnit o'tkazgichlari bir xil konstruksiyada bo'lishi; 4) ulanish guruhlari bir xil bo'lishi; 5) nominal quvvatlari aynan teng bo'lishi; 6) transformatsiya koeffitsiyentlari teng bo'lishi (farq ±0,5 % gacha)",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 4, 5, 6",
+    "2, 3, 4, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "Guruh, k, uk va faza ketma-ketligi mos kelishi zarur; quvvatlarning teng bo'lishi shart emas, faqat 3:1 dan katta farq tavsiya etilmaydi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Transformatorlarni parallel ishlatishning foydali tomonlarini tanlang: 1) yuklama o'sishiga qarab quvvatni bosqichma-bosqich oshirish mumkin; 2) qisqa tutashuv toklari ortadi; 3) rele himoyasi murakkablashadi; 4) iste'molchilarni ta'minlash ishonchliligi oshadi; 5) kam yuklamada bittasini o'chirib, isroflarni kamaytirish mumkin",
+   "a": [
+    "1, 4, 5",
+    "2, 4, 5",
+    "1, 3, 5",
+    "1, 2, 4"
+   ],
+   "e": "Parallel ishlash zaxira, tejamkorlik va moslashuvchanlik beradi, ammo qisqa tutashuv toklari va himoyaning murakkabligi uning salbiy tomonlaridir."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "PK liniya kuchlanishi vektorining YuK ga nisbatan kechikish burchagini ulanish guruhi bilan moslashtiring: 1) 0°; 2) 180°; 3) 330°; 4) 30° va a) 11; b) 1; c) 6; d) 0",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Guruh raqami = burchak/30°, soat siferblati usulida YuK vektori 12 da, PK vektori esa guruh raqamiga mos soatda bo'ladi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Parallel ishlash shartining buzilishini uning oqibati bilan moslashtiring: 1) ulanish guruhlari har xil; 2) transformatsiya koeffitsiyentlari biroz farq qiladi; 3) qisqa tutashuv kuchlanishlari farq qiladi; 4) barcha shartlar bajarilgan va a) qisqa tutashuvdan katta tenglashtiruvchi tok, avariya; b) salt ishlashda ham doimiy tenglashtiruvchi tok aylanadi; c) yuklama nominal quvvatlarga proporsional taqsimlanadi; d) uk kichik transformator ortiqcha yuklanadi",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Guruhlar farqi fazalar siljishini, k farqi EYuK miqdorlari farqini, uk farqi esa yuklamaning noto'g'ri taqsimlanishini keltirib chiqaradi."
+  },
+  {
+   "b": "Transformator chulg'amlarining ulanish guruhlari. Transformatorlarning parallel ishlashi",
+   "q": "Transformatorni ishlab turgan transformatorga parallel ulash bosqichlarini to'g'ri tartibda joylashtiring: 1) PK avtomatini ulab, parallel ishga qo'shish; 2) PK tomonda bir nomli qisqichlar orasida fazirovka qilish; 3) ampermetrlar bo'yicha yuklama taqsimlanishini nazorat qilish; 4) ulanayotgan transformatorni YuK tomondan tarmoqqa ulab, salt ishlatish; 5) pasport ma'lumotlari (guruh, k, uk) mosligini tekshirish",
+   "a": [
+    "5, 4, 2, 1, 3",
+    "5, 2, 4, 1, 3",
+    "4, 5, 2, 1, 3",
+    "5, 4, 1, 2, 3"
+   ],
+   "e": "Pasport mosligidan keyin transformator kuchlanish ostiga qo'yilib fazirovka qilinadi va faqat shundan so'ng PK tomondan parallelga ulanadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "6 qutbli (2p = 6) uch fazali asinxron motor 60 Hz chastotali tarmoqqa ulangan. Stator aylanuvchi magnit maydonining aylanish chastotasi qancha?",
+   "a": [
+    "1200 ayl/min",
+    "1000 ayl/min",
+    "3600 ayl/min",
+    "600 ayl/min"
+   ],
+   "e": "n1 = 60·f/p = 60·60/3 = 1200 ayl/min; 1000 ayl/min esa 50 Hz uchun to'g'ri bo'ladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor maydoni 1000 ayl/min tezlikda aylanmoqda, rotor esa 960 ayl/min tezlikda aylanmoqda. Sirpanish qancha?",
+   "a": [
+    "4 %",
+    "96 %",
+    "4,2 %",
+    "40 %"
+   ],
+   "e": "s = (n1 − n)/n1 = (1000 − 960)/1000 = 0,04; maxrajga rotor tezligini qo'yish 4,2 % xatoni beradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Ikki qutbli (2p = 2) asinxron motor 50 Hz tarmoqda 3 % sirpanish bilan ishlamoqda. Rotorning aylanish chastotasi qancha?",
+   "a": [
+    "2910 ayl/min",
+    "2970 ayl/min",
+    "3090 ayl/min",
+    "1455 ayl/min"
+   ],
+   "e": "n = n1·(1 − s) = 3000·0,97 = 2910 ayl/min."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "50 Hz tarmoqda ishlayotgan asinxron motorning sirpanishi 4 %. Rotor chulg'amidagi tok chastotasi qancha?",
+   "a": [
+    "2 Hz",
+    "48 Hz",
+    "50 Hz",
+    "0,04 Hz"
+   ],
+   "e": "Rotor toki chastotasi f2 = s·f1 = 0,04·50 = 2 Hz."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor pasportida nominal aylanish chastotasi 1440 ayl/min ko'rsatilgan (f = 50 Hz). Motorning qutblar soni (2p) qancha?",
+   "a": [
+    "4",
+    "2",
+    "6",
+    "8"
+   ],
+   "e": "Nominal tezlikka eng yaqin katta sinxron tezlik 1500 ayl/min, bu p = 2, ya'ni 2p = 4 ga mos keladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron mashina rotori tashqi kuch bilan stator maydoniga qarama-qarshi yo'nalishda aylantirilmoqda. Mashina qaysi rejimda ishlaydi va sirpanish qanday?",
+   "a": [
+    "Elektromagnit tormoz rejimida, s > 1",
+    "Generator rejimida, s < 0",
+    "Motor rejimida, 0 < s < 1",
+    "Ideal salt ishlash rejimida, s = 0"
+   ],
+   "e": "Rotor maydonga qarshi aylanganda n manfiy bo'lib, s = (n1 − n)/n1 > 1 bo'ladi va mashina tarmoqdan va valdan energiya olib tormozlaydi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Tarmoqdan ajratilgan joyda asinxron mashinani avtonom generator sifatida ishlatish uchun nima zarur?",
+   "a": [
+    "Statorga ulangan kondensatorlar batareyasi va rotordagi qoldiq magnitlanish",
+    "Rotor chulg'amiga o'zgarmas tok beruvchi qo'zg'atish generatori",
+    "Stator chulg'amini yulduzdan uchburchakka o'tkazuvchi avtomatik qayta ulagich",
+    "Rotor tezligini sinxron tezlikdan pastda ushlab turuvchi tormoz qurilmasi"
+   ],
+   "e": "Asinxron generator magnitlash uchun reaktiv quvvat talab qiladi, tarmoq bo'lmaganda uni kondensatorlar beradi va qoldiq oqim hisobiga o'z-o'zidan qo'zg'alish boshlanadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Faza rotorli asinxron motorni ishga tushirishda rotor zanjiriga reostat kiritilishi ishga tushirish ko'rsatkichlariga qanday ta'sir qiladi?",
+   "a": [
+    "Tok kamayadi, ishga tushirish momenti esa ortadi",
+    "Tok ham, moment ham bir xil nisbatda kamayadi",
+    "Tok ortadi, ishga tushirish momenti esa kamayadi",
+    "Tok o'zgarmaydi, faqat aylanuvchi moment ortadi"
+   ],
+   "e": "Rotor qarshiligi oshishi tokni kamaytiradi va rotor tokining aktiv tashkil etuvchisini oshirib, kritik sirpanishni s = 1 ga yaqinlashtiradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Faza rotorli asinxron motorning rotor zanjiriga qo'shimcha qarshilik kiritilsa, maksimal moment (Mmax) va kritik sirpanish (sk) qanday o'zgaradi?",
+   "a": [
+    "Mmax o'zgarmaydi, sk esa ortadi",
+    "Mmax ortadi, sk esa kamayadi",
+    "Mmax kamayadi, sk esa o'zgarmaydi",
+    "Ikkalasi ham rotor qarshiligiga proporsional ortadi"
+   ],
+   "e": "Mmax rotor aktiv qarshiligiga bog'liq emas, sk esa R2' ga proporsional, shuning uchun mexanik xarakteristika yumshaydi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Tarmoq kuchlanishi nominaldan 10 % pasaydi. Asinxron motorning ishga tushirish momenti necha foizga kamayadi?",
+   "a": [
+    "≈ 19 %",
+    "≈ 10 %",
+    "≈ 5 %",
+    "≈ 27 %"
+   ],
+   "e": "Asinxron motor momenti kuchlanish kvadratiga proporsional: 0,9² = 0,81."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Normal ish rejimida uchburchakda ulanadigan motorni to'g'ridan-to'g'ri ishga tushirishda liniya toki 300 A, ishga tushirish momenti 60 N·m. Yulduz–uchburchak usulida ishga tushirilganda bu qiymatlar qanday bo'ladi?",
+   "a": [
+    "100 A va 20 N·m",
+    "173 A va 34,6 N·m",
+    "100 A va 60 N·m",
+    "173 A va 20 N·m"
+   ],
+   "e": "Yulduzda faza kuchlanishi √3 marta kamayadi, natijada liniya toki va moment 3 marta kamayadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Pasportida 220/380 V, Δ/Y ko'rsatilgan motorni 380 V tarmoqda yulduz–uchburchak usulida ishga tushirish mumkinmi?",
+   "a": [
+    "Yo'q: 380 V tarmoqda bu motor faqat yulduzda ishlaydi, uchburchakka o'tkazilsa fazaga √3 marta yuqori kuchlanish tushadi",
+    "Ha: yulduz–uchburchak usuli istalgan motor uchun ishga tushirish tokini 3 marta kamaytiradi",
+    "Ha: lekin faqat uchburchakdan yulduzga o'tish tartibida, ya'ni teskari ketma-ketlikda",
+    "Yo'q: bu motor faqat 220 V tarmoqda ishlay oladi, 380 V tarmoqqa ulash umuman taqiqlanadi"
+   ],
+   "e": "Yulduz–uchburchak usuli faqat tarmoq kuchlanishida uchburchakda ishlashga mo'ljallangan motorlarga (masalan, 380/660 V, Δ/Y) qo'llaniladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Pasportida 380/660 V, Δ/Y ko'rsatilgan motor 380 V li tarmoqqa ulanmoqda. Stator chulg'amlari qanday ulanadi?",
+   "a": [
+    "Uchburchak sxemasida",
+    "Yulduz sxemasida",
+    "Neytrali chiqarilgan Y sxemada",
+    "Ikki parallel yulduz (YY) sxemada"
+   ],
+   "e": "Chulg'am fazasi 380 V ga mo'ljallangan, 380 V tarmoqda bu kuchlanishni faqat uchburchak ulanish ta'minlaydi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Uch fazali asinxron motorning aylanish yo'nalishini o'zgartirish uchun nima qilish kerak?",
+   "a": [
+    "Statorni ta'minlovchi istalgan ikki faza simining o'rnini almashtirish",
+    "Uchala faza simini aylanma tartibda bir pozitsiyaga surish",
+    "Stator chulg'amini yulduzdan uchburchakka qayta ulash",
+    "Rotor chulg'ami uchlarini almashtirish"
+   ],
+   "e": "Ikki faza almashtirilganda faza ketma-ketligi va aylanuvchi maydon yo'nalishi teskariga o'zgaradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Ishlayotgan asinxron motorni ta'minlovchi bir faza saqlagichi kuyib qoldi. Qanday holat kuzatiladi?",
+   "a": [
+    "Motor aylanishda davom etadi, lekin qolgan fazalarda tok oshib, chulg'amlar qizib ketadi; to'xtatilgach qayta ishga tushmaydi",
+    "Motor bir zumda to'xtaydi va qolgan ikki faza orqali dinamik tormozlash rejimiga o'tadi",
+    "Motor tezligi sinxron tezlikdan oshib, generator rejimida tarmoqqa energiya qaytara boshlaydi",
+    "Motor teskari yo'nalishda aylanadi, chunki faza ketma-ketligi o'zgaradi"
+   ],
+   "e": "Bir faza uzilganda pulsatsiyalanuvchi maydon aylanayotgan rotorni qo'llab-quvvatlaydi, ammo ishga tushirish momenti nolga teng va tok ortiqcha bo'ladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Qaysi holatda qisqa tutashtirilgan rotorli emas, faza rotorli asinxron motor tanlash maqsadga muvofiq?",
+   "a": [
+    "Og'ir ishga tushirish sharoitida: katta ishga tushirish momenti talab etiladi, tarmoq quvvati esa cheklangan",
+    "Tez-tez ishga tushiriladigan kichik quvvatli ventilyatorlar uchun, chunki ularning yuklama momenti kichik",
+    "Changli va portlash xavfi bor muhitlarda, chunki faza rotorda uchqun hosil qiluvchi qismlar yo'q",
+    "Tezlik o'zgarmas va ishga tushirish yengil bo'lgan nasoslar uchun, chunki u eng arzon motor turi"
+   ],
+   "e": "Rotor zanjiriga reostat kiritish katta ishga tushirish momentini kichik tok bilan olishga imkon beradi (kranlar, tegirmonlar, kompressorlar)."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Ko'tarish kranidagi faza rotorli motorning maksimal momenti 2,5·Mn, kritik sirpanishi 0,25. Kloss formulasi bo'yicha ishga tushirish momenti (s = 1) qancha?",
+   "a": [
+    "≈ 1,18·Mn",
+    "≈ 2,50·Mn",
+    "≈ 0,63·Mn",
+    "≈ 1,25·Mn"
+   ],
+   "e": "M = 2·Mmax/(s/sk + sk/s) = 5/(4 + 0,25) ≈ 1,18·Mn."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Nominal quvvati 15 kW, nominal aylanish chastotasi 1460 ayl/min bo'lgan asinxron motorning nominal momenti qancha?",
+   "a": [
+    "≈ 98,1 N·m",
+    "≈ 95,5 N·m",
+    "≈ 10,3 N·m",
+    "≈ 981 N·m"
+   ],
+   "e": "Mn = 9550·Pn/nn = 9550·15/1460 ≈ 98,1 N·m; sinxron tezlik bo'yicha hisoblash 95,5 N·m xatoni beradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motorda elektromagnit quvvat Pem = 20 kW, sirpanish s = 0,04. Rotor chulg'amidagi elektr isrof va to'la mexanik quvvat qancha?",
+   "a": [
+    "0,8 kW va 19,2 kW",
+    "0,8 kW va 20,8 kW",
+    "19,2 kW va 0,8 kW",
+    "0,04 kW va 19,96 kW"
+   ],
+   "e": "Rotordagi elektr isroflar s·Pem = 0,8 kW, mexanik quvvat (1 − s)·Pem = 19,2 kW."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor: P2 = 11 kW, η = 0,88, cos φ = 0,86, liniya kuchlanishi 380 V. Tarmoqdan olinadigan nominal liniya toki taxminan qancha?",
+   "a": [
+    "≈ 22,1 A",
+    "≈ 19,4 A",
+    "≈ 38,2 A",
+    "≈ 16,7 A"
+   ],
+   "e": "I = P2/(√3·U·η·cos φ) = 11000/(1,732·380·0,88·0,86) ≈ 22,1 A."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Chastota o'zgartirgich orqali asinxron motor tezligini pasaytirishda chastota bilan birga kuchlanish ham proporsional kamaytiriladi (U/f = const). Bundan maqsad nima?",
+   "a": [
+    "Magnit oqimni o'zgarmas saqlab, po'lat to'yinishi va magnitlovchi tok oshib ketishining oldini olish",
+    "Kritik sirpanishni chastotaga proporsional oshirib, ishga tushirish momentini maksimal qilish",
+    "Stator chulg'amidagi tok chastotasini rotor toki chastotasiga tenglashtirib, isroflarni yo'qotish",
+    "Motorning sinxron tezligini o'zgartirmasdan faqat sirpanishni oshirish orqali tezlikni kamaytirish"
+   ],
+   "e": "Oqim U/f ga proporsional; faqat chastota kamaytirilsa oqim ortib, po'lat to'yinadi va tok keskin oshadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Ko'p tezlikli asinxron motorda aylanish chastotasi nima uchun faqat pog'onali (masalan, 1500/3000 ayl/min) o'zgaradi?",
+   "a": [
+    "Tezlik qutblar juftlari sonini o'zgartirish orqali rostlanadi, u faqat butun qiymatlar qabul qiladi",
+    "Tezlik tarmoq chastotasini o'zgartirish orqali rostlanadi, chastota esa faqat 50 yoki 100 Hz bo'ladi",
+    "Tezlik rotor reostati orqali rostlanadi, reostat esa faqat pog'onali bajariladi",
+    "Tezlik stator kuchlanishini o'zgartirish orqali rostlanadi, kontaktorlar faqat ikki holatga ega"
+   ],
+   "e": "n1 = 60·f/p bo'lgani uchun p ni o'zgartirish (masalan, Dalander sxemasi) sinxron tezlikni faqat pog'onali o'zgartiradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Faza rotorli motor tezligi rotor reostati yordamida s = 0,3 ga qadar pasaytirildi. Elektromagnit quvvatning qancha qismi rotor zanjirida issiqlikka aylanadi?",
+   "a": [
+    "30 %",
+    "3 %",
+    "70 %",
+    "9 %"
+   ],
+   "e": "Rotor zanjiridagi elektr isroflar s·Pem ga teng, ya'ni 30 %; shu sababli bu usul tejamsiz hisoblanadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Chuqur pazli va ikki katakli rotorli asinxron motorlarda ishga tushirish xususiyatlari yaxshilanishining sababi nima?",
+   "a": [
+    "Ishga tushirishda rotor toki chastotasi yuqori bo'lib, sirt effekti rotor aktiv qarshiligini oshiradi",
+    "Ishga tushirishda rotor chulg'ami avtomatik ravishda tashqi reostatga ulanib, tokni cheklaydi",
+    "Ikki katakli rotorda chulg'amlar ketma-ket ulangani uchun induktiv qarshilik kamayadi",
+    "Chuqur pazlar havo oralig'ini kamaytirib, magnitlovchi tokni ishga tushirishda nolga keltiradi"
+   ],
+   "e": "f2 = f1 bo'lganda tok sterjenning yuqori qismiga siqiladi, effektiv qarshilik ortadi; nominal rejimda f2 kichik bo'lib, qarshilik kamayadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Sexdagi asinxron motorlar uzoq vaqt 30–40 % yuklama bilan ishlaydi va korxonaning quvvat koeffitsiyenti past. Qaysi chora eng to'g'ri?",
+   "a": [
+    "Kam yuklangan motorlarni quvvati mos keladiganiga almashtirish yoki yengil yuklamada Δ dan Y ga o'tkazish",
+    "Motorlar havo oralig'ini kattalashtirib, magnitlovchi tokni kamaytirish va cos φ ni oshirish",
+    "Motorlarni katta quvvatlisiga almashtirib, ularni yanada kam yuklama bilan ishlatish",
+    "Ta'minot kuchlanishini 10–15 % ga oshirib, motorlarning aktiv tokini ko'paytirish"
+   ],
+   "e": "Kam yuklamada magnitlovchi (reaktiv) tok deyarli o'zgarmaydi, aktiv tok esa kichik, shuning uchun cos φ pasayadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor valiga tushgan yuklama momenti maksimal momentdan oshib ketdi. Qanday hodisa yuz beradi?",
+   "a": [
+    "Motor xarakteristikaning turg'unmas qismiga o'tib, tezligi keskin kamayadi va to'xtab qoladi",
+    "Motor tezligi sinxron tezlikka yetib, keyin yana nominal qiymatga qaytadi",
+    "Sirpanish kamayib, motor yanada katta moment bilan ishlashda davom etadi",
+    "Motor avtomatik ravishda generator rejimiga o'tib, yuklamani tarmoqqa uzatadi"
+   ],
+   "e": "s > sk sohasida sirpanish oshgan sari moment kamayadi, shuning uchun motor «ag'darilib» to'xtaydi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Qisqa tutashtirilgan rotorli asinxron motorlar uchun to'g'ridan-to'g'ri ishga tushirishdagi tok karraligining odatiy chegarasi qaysi?",
+   "a": [
+    "5–7 nominal tok",
+    "1,2–1,5 nominal tok",
+    "15–20 nominal tok",
+    "2–3 nominal tok"
+   ],
+   "e": "Ishga tushirishda s = 1 bo'lib rotor EYuK va toki maksimal, katalog ma'lumotlariga ko'ra Ist/In odatda 5–7 ni tashkil etadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Tiristorli yumshoq ishga tushirish qurilmasi (soft starter) asinxron motorni ishga tushirishda qaysi parametrni boshqaradi?",
+   "a": [
+    "Stator kuchlanishini asta oshirib, tok va momentni cheklaydi, chastota o'zgarmaydi",
+    "Tarmoq chastotasini noldan 50 Hz gacha oshirib, motor tezligini ravon oshiradi",
+    "Rotor zanjiriga kiritilgan qarshilikni elektron usulda kamaytirib boradi",
+    "Stator chulg'amini avtomatik ravishda yulduzdan uchburchakka o'tkazadi"
+   ],
+   "e": "Soft starter tiristorlarning ochilish burchagi orqali kuchlanishni boshqaradi, tezlikni rostlash uchun esa chastota o'zgartirgich kerak."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Uch fazali asinxron motorni bir fazali tarmoqda ishlatish uchun stator chulg'amining uchinchi qisqichi qanday ulanadi?",
+   "a": [
+    "Faza siljituvchi kondensator orqali tarmoq simlaridan biriga ulanadi",
+    "Rezistor orqali yerga ulanadi",
+    "Bevosita nol simiga ulanadi",
+    "Ochiq qoldiriladi"
+   ],
+   "e": "Kondensator uchinchi fazadagi tokni siljitib aylanuvchi maydonga yaqin maydon hosil qiladi, ammo motor quvvati nominaldan kamayadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Bir fazali chulg'amli asinxron motorda ishga tushirish momenti yo'qligining sababi nima?",
+   "a": [
+    "Pulsatsiyalanuvchi maydon qarama-qarshi aylanuvchi ikki teng maydonga ajraladi, ularning momentlari muvozanatlashadi",
+    "Bir fazali tarmoqda kuchlanish amplitudasi ishga tushirish uchun yetarli emas",
+    "Bir fazali stator maydoni rotor chulg'amida umuman EYuK induksiyalamaydi",
+    "Bir fazali motorda rotor qarshiligi juda katta bo'lib, kritik sirpanish birdan oshib ketadi"
+   ],
+   "e": "Tinch turgan rotorga teng va qarama-qarshi momentlar ta'sir qiladi, shuning uchun ishga tushirish chulg'ami yoki kondensator kerak."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Nima uchun ishga tushirish paytida asinxron motor tarmoqdan katta tok oladi?",
+   "a": [
+    "Tinch turgan rotor ikkilamchi chulg'ami qisqa tutashgan transformatorga o'xshaydi, rotor EYuKi maksimal bo'ladi",
+    "Ishga tushirishda stator chulg'amining aktiv qarshiligi qizish hisobiga keskin kamayadi",
+    "Ishga tushirishda motor sinxron tezlikda aylanib, maksimal quvvat iste'mol qiladi",
+    "Ishga tushirishda havo oralig'i yopilib, magnitlovchi tok qisqa tutashuv tokigacha oshadi"
+   ],
+   "e": "s = 1 da maydon rotor o'tkazgichlarini maksimal tezlikda kesadi, rotor toki va unga mos stator toki eng katta bo'ladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Tinch turgan faza rotorli motorning rotor EYuKi 200 V. Motor 5 % sirpanish bilan ishlaganda rotor EYuKi qancha?",
+   "a": [
+    "10 V",
+    "190 V",
+    "200 V",
+    "40 V"
+   ],
+   "e": "Aylanuvchi rotordagi EYuK E2s = s·E2 = 0,05·200 = 10 V."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor validagi yuklama momenti oshganda motor yangi turg'un rejimga qanday o'tadi?",
+   "a": [
+    "Tezlik biroz kamayib, sirpanish ortadi, rotor EYuK va toki oshib, moment yuklama momentiga tenglashadi",
+    "Tezlik sinxron qiymatda qoladi, faqat stator kuchlanishi avtomatik ravishda oshadi",
+    "Tezlik oshib, sirpanish kamayadi, natijada rotor toki va moment kamayadi",
+    "Rotor toki o'zgarmay qoladi, faqat magnit oqim yuklama momentiga proporsional ortadi"
+   ],
+   "e": "Ishchi sohada moment sirpanishga deyarli proporsional, shuning uchun yuklama ortganda kichik tezlik pasayishi bilan muvozanat tiklanadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motorning o'ta yuklanish qobiliyati (Mmax/Mn) uchun umumsanoat motorlarida odatiy qiymatlar qaysi?",
+   "a": [
+    "1,7–3,0",
+    "1,05–1,2",
+    "5–7",
+    "0,5–0,9"
+   ],
+   "e": "Motor qisqa muddatli yuklama zarbalarini ko'tarishi uchun maksimal moment nominaldan bir necha marta katta bo'ladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Qisqa tutashtirilgan rotor pazlari nima uchun rotor o'qiga nisbatan qiya qilib bajariladi?",
+   "a": [
+    "Yuqori garmonik maydonlar hosil qiladigan parazit momentlar va shovqinni kamaytirish uchun",
+    "Rotorning aylanish yo'nalishini o'zgarmas saqlash va teskari aylanishga yo'l qo'ymaslik uchun",
+    "Rotor sterjenlarini quyishda alyuminiy oqishini osonlashtirish uchun",
+    "Havo oralig'ini kamaytirib, motorning cos φ ni oshirish uchun"
+   ],
+   "e": "Qiyalik pazlar tufayli paydo bo'ladigan tish garmonikalari ta'sirini susaytirib, ishga tushirishda «yopishib qolish» va shovqinni kamaytiradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motorni dinamik tormozlash qanday amalga oshiriladi?",
+   "a": [
+    "Stator tarmoqdan uzilib, uning chulg'amiga o'zgarmas tok beriladi",
+    "Ikki faza o'rni almashtirilib, stator qayta tarmoqqa ulanadi",
+    "Rotor tezligi sinxrondan oshirilib, energiya tarmoqqa qaytariladi",
+    "Stator chulg'ami uchburchakdan yulduzga o'tkaziladi"
+   ],
+   "e": "O'zgarmas tok statorda qo'zg'almas maydon hosil qiladi, aylanayotgan rotorda induksiyalangan tok tormozlovchi moment beradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Ko'tarish kranida yuk tushirilganda asinxron motor rotori sinxron tezlikdan tezroq aylana boshladi. Bu qanday rejim?",
+   "a": [
+    "Rekuperativ tormozlash, s < 0",
+    "Qarshi ulash, s > 1",
+    "Dinamik tormozlash, s = 0",
+    "Motor rejimi, s = 1"
+   ],
+   "e": "n > n1 bo'lganda sirpanish manfiy bo'lib, mashina generator rejimiga o'tib energiyani tarmoqqa qaytaradi va tezlikni cheklaydi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Qarshi ulash bilan tormozlashda motor tezligi nolga yetganda nima uchun uni tarmoqdan darhol uzish kerak?",
+   "a": [
+    "Aks holda motor teskari yo'nalishda tezlanib ketadi",
+    "Aks holda stator chulg'ami qisqa tutashib qoladi",
+    "Aks holda rotor magnitsizlanib, qayta ishga tushmaydi",
+    "Aks holda motor sinxron tezlikda qotib qoladi"
+   ],
+   "e": "Qarshi ulashda maydon teskari aylanadi, rotor to'xtagach motor teskari tomonga motor rejimida aylana boshlaydi, shuning uchun tezlik relesi ishlatiladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Nominal quvvati 7,5 kW, nominal tezligi 1455 ayl/min bo'lgan motor uchun nominal sirpanish qancha (f = 50 Hz)?",
+   "a": [
+    "3 %",
+    "1,5 %",
+    "4,5 %",
+    "97 %"
+   ],
+   "e": "n1 = 1500 ayl/min, s = (1500 − 1455)/1500 = 0,03."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Elektr tarmog'ida kuchlanish 10 % ga pasaydi, asinxron motorning valdagi yuklama momenti esa o'zgarmadi. Motorning ishlashi qanday o'zgaradi?",
+   "a": [
+    "Sirpanish va rotor toki ortib, chulg'amlar ko'proq qiziydi",
+    "Tok kamayib, motor sovuqroq ishlay boshlaydi",
+    "Tezlik sinxron tezlikka tenglashib, sirpanish nolga intiladi",
+    "Maksimal moment o'zgarmaydi va hech qanday o'zgarish bo'lmaydi"
+   ],
+   "e": "Moment U² ga proporsional bo'lgani uchun o'sha momentni olish uchun sirpanish va tok ortadi, natijada elektr isroflar ko'payadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Qisqa tutashtirilgan rotorli asinxron motorning ishga tushirish tokini kamaytirish usullarini tanlang: 1) yumshoq ishga tushirish qurilmasini qo'llash; 2) to'g'ridan-to'g'ri tarmoqqa ulash; 3) yulduz–uchburchak usulida ishga tushirish; 4) rotor zanjiriga reostat kiritish; 5) avtotransformator orqali pasaytirilgan kuchlanishda ishga tushirish; 6) stator zanjiriga reaktor kiritish",
+   "a": [
+    "1, 3, 5, 6",
+    "3, 4, 5, 6",
+    "1, 4, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "Qisqa tutashtirilgan rotorga reostat ulab bo'lmaydi, shuning uchun tok stator kuchlanishini pasaytirish orqali cheklanadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Qisqa tutashtirilgan rotorli asinxron motor tezligini rostlash usullarini tanlang: 1) qo'zg'atish tokini o'zgartirish; 2) qutblar juftlari sonini o'zgartirish; 3) stator kuchlanishini o'zgartirish (cheklangan diapazonda); 4) rotor zanjiriga reostat kiritish; 5) ta'minot chastotasini o'zgartirish",
+   "a": [
+    "2, 3, 5",
+    "2, 4, 5",
+    "1, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Qisqa tutashtirilgan rotorda tezlik f, p va kuchlanish orqali rostlanadi; rotor reostati faqat faza rotorli motorga, qo'zg'atish esa sinxron va o'zgarmas tok mashinalariga xos."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor havo oralig'i kattalashganda qanday oqibatlar yuz beradi? 1) stator chulg'amidagi elektr isroflar ortadi; 2) quvvat koeffitsiyenti pasayadi; 3) sinxron tezlik kamayadi; 4) magnitlovchi tok ortadi; 5) ishga tushirish momenti ikki marta ortadi",
+   "a": [
+    "1, 2, 4",
+    "2, 3, 4",
+    "1, 2, 5",
+    "1, 3, 4"
+   ],
+   "e": "Katta havo oralig'i katta magnitlovchi tok talab qiladi, bu reaktiv quvvat va stator toki ortishiga, cos φ va FIK pasayishiga olib keladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor nominal yuklamadan salt ishlashga o'tganda qaysi kattaliklar kamayadi? 1) stator toki; 2) rotor toki; 3) quvvat koeffitsiyenti; 4) sirpanish; 5) magnitlovchi tok",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "e": "Yuklama kamayganda sirpanish, rotor toki va stator tokining aktiv qismi kamayadi, magnitlovchi tok esa deyarli o'zgarmay qolgani uchun cos φ pasayadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Faza rotorli asinxron motorga xos konstruktiv elementlarni tanlang: 1) tashqi ishga tushirish reostati; 2) cho'tkalar; 3) kollektor; 4) quyma alyuminiy qisqa tutashtiruvchi halqalar; 5) kontakt halqalar; 6) yulduzda ulangan uch fazali rotor chulg'ami",
+   "a": [
+    "1, 2, 5, 6",
+    "2, 3, 5, 6",
+    "1, 2, 4, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Faza rotor chulg'ami halqalar va cho'tkalar orqali tashqi reostatga ulanadi; kollektor o'zgarmas tok mashinalariga, quyma halqalar esa qisqa tutashtirilgan rotorga xos."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motorning maksimal momentini oshiradigan omillarni tanlang: 1) rotor zanjiri aktiv qarshiligini oshirish; 2) chulg'amlarning sochilish induktiv qarshiligini kamaytirish; 3) val yuklamasini kamaytirish; 4) rotor zanjiri aktiv qarshiligini kamaytirish; 5) ta'minot kuchlanishini oshirish",
+   "a": [
+    "2, 5",
+    "1, 2, 5",
+    "1, 2",
+    "2, 4, 5"
+   ],
+   "e": "Mmax ≈ U²/(2·ω1·(X1 + X2')) ifodasiga rotor aktiv qarshiligi kirmaydi, u faqat kritik sirpanishni belgilaydi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor energetik diagrammasida elektromagnit quvvat (Pem) hosil bo'lgunga qadar ayiriladigan isroflarni tanlang: 1) podshipnik va ventilyatsiya isroflari; 2) rotor chulg'amidagi elektr isrof; 3) stator po'latidagi magnit isrof; 4) qo'shimcha isroflar; 5) stator chulg'amidagi elektr isrof",
+   "a": [
+    "3, 5",
+    "2, 3, 5",
+    "2, 5",
+    "1, 2, 3"
+   ],
+   "e": "Statordagi elektr va magnit isroflar ayirilgach qolgan quvvat havo oralig'i orqali rotorga uzatiladi — bu elektromagnit quvvatdir."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron mashina ish rejimini sirpanish qiymati bilan moslashtiring: 1) motor; 2) generator; 3) elektromagnit tormoz; 4) ideal salt ishlash va a) 0 < s < 1; b) s < 0; c) s = 0; d) s > 1",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Rotor maydondan sekin aylanganda motor, tezroq aylanganda generator, maydonga qarshi aylanganda tormoz rejimi bo'ladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Ishga tushirish usulini uning xususiyati bilan moslashtiring: 1) to'g'ridan-to'g'ri ulash; 2) yulduz–uchburchak; 3) rotor zanjiriga reostat kiritish; 4) chastota o'zgartirgich va a) liniya toki va ishga tushirish momenti 3 marta kamayadi; b) tok nominaldan 5–7 marta katta bo'ladi; c) tok nominalga yaqin bo'lib, moment ravon rostlanadi; d) tok kamayadi, ishga tushirish momenti ortadi",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Har bir usul tok va momentga turlicha ta'sir qiladi: reostat momentni oshiradi, Y/Δ esa ikkalasini kamaytiradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "50 Hz tarmoqda qutblar sonini sinxron tezlik bilan moslashtiring: 1) 2p = 2; 2) 2p = 4; 3) 2p = 6; 4) 2p = 8 va a) 3000 ayl/min; b) 1000 ayl/min; c) 1500 ayl/min; d) 750 ayl/min",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "n1 = 3000/p: p = 1, 2, 3, 4 uchun mos ravishda 3000, 1500, 1000, 750 ayl/min."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor elementini uning materiali yoki vazifasi bilan moslashtiring: 1) stator o'zagi; 2) qisqa tutashtirilgan rotor sterjenlari; 3) kontakt halqalar; 4) rotor pazlarining qiyaligi va a) faza rotor chulg'amini tashqi reostat bilan ulaydi; b) parazit momentlar va shovqinni kamaytiradi; c) elektrotexnik po'lat listlari, aylanuvchi maydon oqimini o'tkazadi; d) quyma alyuminiy, induksiyalangan tok o'tadi",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Stator o'zagi listlardan yig'iladi, rotor sterjenlari alyuminiydan quyiladi, halqalar faza rotorga xos, qiya pazlar esa garmonikalarni susaytiradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Tezlikni rostlash usulini uning tavsifi bilan moslashtiring: 1) chastotali rostlash; 2) qutblar sonini o'zgartirish; 3) rotor reostati bilan rostlash; 4) stator kuchlanishini o'zgartirish va a) tor diapazonli, asosan ventilyator yuklamali kichik motorlarda; b) pog'onali, tejamli, maxsus chulg'amli motor talab etiladi; c) ravon, tejamsiz, faqat faza rotorli motorlarda; d) ravon, keng diapazonli va tejamli",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Chastotali rostlash eng mukammal usul, qutb almashtirish pog'onali, rotor reostati isrofli, kuchlanish bilan rostlash esa cheklangan."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motordagi nosozlik belgisini uning sababi bilan moslashtiring: 1) motor g'uvillaydi, lekin aylanmaydi; 2) motor teskari yo'nalishda aylanmoqda; 3) yuklamada tezlik pasaygan, stator toki davriy tebranmoqda; 4) tarmoq kuchlanishi past, yuklama nominal, motor qizib ketmoqda va a) qisqa tutashtirilgan rotor sterjenlari uzilgan; b) ta'minlovchi ikki faza o'rni almashgan; c) bir faza uzilgan; d) moment saqlanishi uchun sirpanish va tok oshgan",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Har bir belgi o'ziga xos sababni ko'rsatadi: faza uzilishi ishga tushirishni, faza almashuvi yo'nalishni, sterjen uzilishi tok tebranishini keltirib chiqaradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Kattalikni uning formulasi bilan moslashtiring: 1) sinxron tezlik; 2) sirpanish; 3) rotor toki chastotasi; 4) rotor chulg'amidagi elektr isrof va a) s·f1; b) 60·f1/p; c) (n1 − n)/n1; d) s·Pem",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Asinxron mashina nazariyasining asosiy munosabatlari sirpanish orqali bog'langan."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motorni yulduz–uchburchak usulida ishga tushirish bosqichlarini to'g'ri tartibda joylashtiring: 1) rotor nominalga yaqin tezlikka erishadi; 2) chulg'amlar uchburchak sxemasiga qayta ulanadi; 3) yulduz sxemasi uziladi; 4) stator chulg'amlari yulduz sxemasida tarmoqqa ulanadi",
+   "a": [
+    "4, 1, 3, 2",
+    "4, 1, 2, 3",
+    "1, 4, 3, 2",
+    "4, 3, 1, 2"
+   ],
+   "e": "Uchburchakka faqat yulduz sxemasi uzilgandan keyin o'tiladi, aks holda fazalararo qisqa tutashuv yuz beradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Faza rotorli asinxron motorni ishga tushirish bosqichlarini to'g'ri tartibda joylashtiring: 1) tezlik oshgan sari reostat pog'onalarini chiqarish; 2) halqalarni qisqa tutashtirib, cho'tkalarni ko'tarish; 3) statorni tarmoqqa ulash; 4) rotor reostatini to'liq kiritilgan holatga qo'yish",
+   "a": [
+    "4, 3, 1, 2",
+    "3, 4, 1, 2",
+    "4, 1, 3, 2",
+    "4, 3, 2, 1"
+   ],
+   "e": "Ishga tushirish to'liq reostat bilan boshlanadi, tezlanish bilan reostat chiqariladi va oxirida rotor chulg'ami qisqa tutashtiriladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motorda moment hosil bo'lish jarayonini to'g'ri ketma-ketlikda joylashtiring: 1) uch fazali simmetrik toklar fazoda siljitilgan stator chulg'amlaridan o'tadi; 2) yopiq rotor zanjirida tok o'tadi; 3) rotor tokining maydon bilan o'zaro ta'siridan elektromagnit moment hosil bo'ladi; 4) maydon rotor o'tkazgichlarini kesib, ularda EYuK induksiyalaydi; 5) aylanuvchi magnit maydon hosil bo'ladi",
+   "a": [
+    "1, 5, 4, 2, 3",
+    "5, 1, 4, 2, 3",
+    "1, 5, 2, 4, 3",
+    "1, 4, 5, 2, 3"
+   ],
+   "e": "Aylanuvchi maydon rotorda EYuK va tok induksiyalaydi, tokning maydon bilan ta'siri rotorni maydon yo'nalishida aylantiradi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motor energetik diagrammasini to'g'ri tartibda joylashtiring: 1) tarmoqdan P1 quvvat olinadi; 2) mexanik va qo'shimcha isroflar ayirilib, valdagi foydali quvvat P2 qoladi; 3) rotor chulg'amidagi elektr isrof s·Pem ayirilib, to'la mexanik quvvat qoladi; 4) stator chulg'ami va po'lat isroflari ayirilib, elektromagnit quvvat Pem qoladi",
+   "a": [
+    "1, 4, 3, 2",
+    "1, 3, 4, 2",
+    "4, 1, 3, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Energiya statordan havo oralig'i orqali rotorga o'tadi, rotor isroflaridan keyin mexanik quvvatga aylanadi, so'ng mexanik isroflar ayiriladi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Markirovkasi yo'qolgan stator chulg'amlarining boshlanish va oxirlarini aniqlash bosqichlarini to'g'ri tartibda joylashtiring: 1) kuchlanish mavjud bo'lsa \"oxir–bosh\", nolga yaqin bo'lsa \"bosh–bosh\" ulangan deb markalash; 2) ikki fazani ketma-ket ulab, uchinchi fazaga pasaytirilgan o'zgaruvchan kuchlanish berish; 3) ohmmetr bilan oltita chiqishdan har bir fazaga tegishli juftlarni topish; 4) ketma-ket ulangan ikki fazaning chetki uchlaridagi kuchlanishni o'lchash",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Moslab ketma-ket ulangan fazalarda induksiyalangan EYuKlar qo'shiladi, qarshi ulanganda esa bir-birini yo'qotadi."
+  },
+  {
+   "b": "Asinxron mashinalar, asinxron motorlarni ishga tushirish va aylanish chastotasini rostlash",
+   "q": "Asinxron motorni qarshi ulash bilan tormozlash jarayonini to'g'ri ketma-ketlikda joylashtiring: 1) tezlik nolgacha kamayadi; 2) ikki faza o'rni almashtirilgan holda stator tarmoqqa ulanadi; 3) maydon teskari aylanib, s > 1 rejimda tormozlovchi moment hosil bo'ladi; 4) tezlik relesi motorni tarmoqdan uzadi",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Faza ketma-ketligi o'zgarishi maydonni teskariga aylantiradi, tormozlovchi moment tezlikni nolga keltiradi va rele motorni uzadi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "8 qutbli (2p = 8) sinxron motor 50 Hz tarmoqda ishlamoqda. Val yuklamasi nominalning 50 % idan 100 % igacha oshirilganda aylanish chastotasi qanday bo'ladi?",
+   "a": [
+    "750 ayl/min, o'zgarmaydi",
+    "750 ayl/min dan 720 ayl/min gacha kamayadi",
+    "375 ayl/min, o'zgarmaydi",
+    "1500 ayl/min, yuklamaga bog'liq emas"
+   ],
+   "e": "Sinxron motor tezligi n = 60·f/p = 750 ayl/min bo'lib, yuklama maksimal momentdan oshmaguncha o'zgarmaydi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Qo'zg'atilgan sinxron motor tarmoqqa bevosita ulanganda nima uchun o'z-o'zidan ishga tushmaydi?",
+   "a": [
+    "Inersiyali rotor tez aylanayotgan maydon ortidan ulgurmaydi, har yarim davrda moment ishorasi o'zgarib, o'rtacha moment nolga teng bo'ladi",
+    "Qo'zg'atish chulg'amidagi o'zgarmas tok stator maydonini butunlay yo'qotib, aylanuvchi maydon hosil bo'lishiga yo'l qo'ymaydi",
+    "Ishga tushirishda sirpanish nolga teng bo'lgani uchun rotorda EYuK va tok induksiyalanmaydi va moment hosil bo'lmaydi",
+    "Sinxron motor statorida aylanuvchi emas, faqat pulsatsiyalanuvchi maydon hosil bo'lgani uchun moment yuzaga kelmaydi"
+   ],
+   "e": "Qutblar va maydon orasidagi o'zaro holat juda tez o'zgaradi, natijada tortuvchi va itaruvchi momentlar navbatlashib, rotor siljimaydi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motorni asinxron usulda ishga tushirishda qo'zg'atish chulg'amini ochiq qoldirish nima uchun taqiqlanadi?",
+   "a": [
+    "Ko'p o'ramli chulg'amda aylanuvchi maydon xavfli yuqori EYuK induksiyalab, izolyatsiyani teshishi mumkin",
+    "Ochiq qo'zg'atish chulg'ami dempfer chulg'amni qisqa tutashtirib, ishga tushirish momentini nolga keltiradi",
+    "Qo'zg'atish chulg'ami ochiq bo'lsa, stator toki nolga tushib, motor tarmoqdan quvvat olmaydi",
+    "Ochiq chulg'amda qoldiq magnitlanish yo'qolib, keyinchalik qo'zg'atish berib bo'lmay qoladi"
+   ],
+   "e": "Ishga tushirishda sirpanish katta, qo'zg'atish chulg'amining o'ramlari ko'p, shuning uchun u so'ndiruvchi rezistorga ulab qo'yiladi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Asinxron ishga tushirilgan sinxron motorga qo'zg'atish toki qaysi paytda beriladi?",
+   "a": [
+    "Rotor sinxron tezlikning taxminan 95 % iga yetganda",
+    "Stator tarmoqqa ulanishi bilan bir vaqtda",
+    "Rotor sinxron tezlikdan 5 % oshib ketgandan keyin",
+    "Rotor tezligi sinxron tezlikning yarmiga yetganda"
+   ],
+   "e": "Subsinxron tezlikda qo'zg'atish berilganda hosil bo'lgan sinxronlovchi moment rotorni sinxronizmga tortadi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Korxonada asinxron motorlar ko'pligi sababli quvvat koeffitsiyenti past. Ishlab turgan katta sinxron motorning qo'zg'atishini qanday rostlash maqsadga muvofiq?",
+   "a": [
+    "O'ta qo'zg'atish rejimiga o'tkazish",
+    "Kam qo'zg'atish rejimiga o'tkazish",
+    "Qo'zg'atishni butunlay o'chirish",
+    "Qo'zg'atishni cos φ = 1 holatida saqlash"
+   ],
+   "e": "O'ta qo'zg'atilgan sinxron motor tokining sig'im tashkil etuvchisi tarmoqqa reaktiv quvvat berib, asinxron motorlarning induktiv tokini kompensatsiyalaydi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motorning U simon xarakteristikasida stator toki minimal bo'lgan nuqta qaysi rejimga mos keladi?",
+   "a": [
+    "cos φ = 1, stator toki faqat aktiv tashkil etuvchidan iborat",
+    "O'ta qo'zg'atish, motor maksimal reaktiv quvvat beradi",
+    "Kam qo'zg'atish, motor tarmoqdan reaktiv quvvat oladi",
+    "Salt ishlash, motor faqat po'lat isroflarini qoplaydi"
+   ],
+   "e": "U simon egri chiziq I = f(Iq) bo'lib, minimum nuqtasida reaktiv tok nolga teng va cos φ = 1 bo'ladi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Tunda yuklama kamayganda uzun liniya oxirida kuchlanish nominaldan oshib ketmoqda. Bu yerda o'rnatilgan sinxron kompensator qanday rejimga o'tkaziladi?",
+   "a": [
+    "Kam qo'zg'atish rejimiga, u tarmoqdan induktiv reaktiv quvvat iste'mol qiladi",
+    "O'ta qo'zg'atish rejimiga, u tarmoqqa ko'proq reaktiv quvvat beradi",
+    "Generator rejimiga, u tarmoqqa aktiv quvvat beradi",
+    "Asinxron rejimga, qo'zg'atish to'liq o'chiriladi"
+   ],
+   "e": "Kam qo'zg'atilgan kompensator induktiv yuklama kabi ishlab, liniyaning sig'im quvvatini kompensatsiyalaydi va kuchlanishni pasaytiradi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motor validagi yuklama momenti asta oshirilmoqda. Rotor bunga qanday javob beradi?",
+   "a": [
+    "Tezlik o'zgarmaydi, yuklama burchagi θ oshadi; θ kritik qiymatdan oshsa, motor sinxronizmdan chiqadi",
+    "Tezlik yuklamaga proporsional kamayadi, sirpanish esa oshib, moment muvozanatlashadi",
+    "Yuklama burchagi o'zgarmaydi, faqat qo'zg'atish toki avtomatik ravishda kamayadi",
+    "Tezlik va yuklama burchagi o'zgarmaydi, faqat stator kuchlanishi pasayadi"
+   ],
+   "e": "Burchak xarakteristikasi M = Mmax·sin θ ga ko'ra moment θ orqali muvozanatlashadi, θ > 90° da (yashirin qutbsiz mashinada) turg'unlik yo'qoladi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Tarmoq kuchlanishi keskin pasayganda sinxron motorning sinxronizmdan chiqmasligi uchun qanday chora ko'riladi?",
+   "a": [
+    "Qo'zg'atish tokini forsirovka qilish (tez oshirish)",
+    "Qo'zg'atish tokini kamaytirish",
+    "Stator chulg'amini uchburchakdan yulduzga o'tkazish",
+    "Dempfer chulg'amini uzib qo'yish"
+   ],
+   "e": "Maksimal moment E0·U ga proporsional, qo'zg'atishni oshirish E0 ni ko'tarib, o'ta yuklanish qobiliyatini tiklaydi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Tarmoq kuchlanishi 10 % ga pasayganda (qo'zg'atish o'zgarmas) sinxron va asinxron motorlarning maksimal momentlari qanday o'zgaradi?",
+   "a": [
+    "Sinxronniki ≈ 10 %, asinxronniki ≈ 19 % ga kamayadi",
+    "Ikkalasiniki ham ≈ 19 % ga kamayadi",
+    "Sinxronniki ≈ 19 %, asinxronniki ≈ 10 % ga kamayadi",
+    "Sinxronnikiga ta'sir qilmaydi, asinxronniki ≈ 10 % ga tushadi"
+   ],
+   "e": "Sinxron motorda Mmax kuchlanishga birinchi darajada, asinxron motorda esa kuchlanish kvadratiga proporsional."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Reaktiv sinxron motor qanday tamoyil asosida ishlaydi?",
+   "a": [
+    "Qo'zg'atish chulg'amisiz rotorning bo'ylama va ko'ndalang o'qlar bo'yicha magnit qarshiliklari farqi hisobiga",
+    "Qattiq magnit materialdan tayyorlangan rotorda gisterezis isrofi hisobiga hosil bo'ladigan moment asosida",
+    "Rotordagi doimiy magnitlar va stator aylanuvchi maydonining o'zaro tortishishi asosida",
+    "Rotordagi qisqa tutashtirilgan chulg'amda sirpanish hisobiga induksiyalangan tok asosida"
+   ],
+   "e": "Aylanuvchi maydon magnit qarshiligi eng kichik bo'lgan o'q bo'yicha rotorni o'ziga tortadi va sinxron aylantiradi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Qadamli motor bir qadamda 1,8° ga buriladi va unga sekundiga 400 ta boshqaruv impulsi berilmoqda. Valning aylanish chastotasi qancha?",
+   "a": [
+    "120 ayl/min",
+    "720 ayl/min",
+    "2 ayl/min",
+    "200 ayl/min"
+   ],
+   "e": "Bir aylanish 360/1,8 = 200 qadam, 400 impuls/s esa 2 ayl/s, ya'ni 120 ayl/min."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motorning rotor qutb uchliklariga joylashtirilgan dempfer (ishga tushirish) chulg'ami normal ish rejimida qanday vazifani bajaradi?",
+   "a": [
+    "Yuklama keskin o'zgarganda rotor tebranishlarini so'ndiradi",
+    "Rotor qutblarining asosiy magnit oqimini hosil qiladi",
+    "Qo'zg'atish chulg'amiga o'zgarmas tok uzatadi",
+    "Stator chulg'amining reaktiv quvvatini kompensatsiyalaydi"
+   ],
+   "e": "Sinxron tezlikda dempfer chulg'amida tok bo'lmaydi, rotor tebranganda esa unda tok induksiyalanib, tebranishga qarshi moment hosil qiladi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Quvvati 800 kW li porshenli kompressor uchun sinxron motor tanlandi. Bu tanlovning asosiy afzalligini ko'rsating.",
+   "a": [
+    "Tezlik o'zgarmas, FIK yuqori va qo'zg'atish orqali reaktiv quvvatni rostlash mumkin",
+    "Ishga tushirish oddiy, qo'shimcha qo'zg'atish manbai va boshqaruv talab etilmaydi",
+    "Tezlikni qo'zg'atish toki orqali keng diapazonda ravon rostlash mumkin",
+    "Narxi bir xil quvvatli qisqa tutashtirilgan asinxron motornikidan arzon"
+   ],
+   "e": "Katta quvvatli o'zgarmas tezlikli yuritmalarda sinxron motorlar yuqori FIK va tarmoq cos φ ni yaxshilash imkoniyati tufayli afzal."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Aktiv quvvati 1000 kW bo'lgan sinxron motor o'ta qo'zg'atish rejimida cos φ = 0,9 (oldinda) bilan ishlamoqda. U tarmoqqa qancha reaktiv quvvat beradi?",
+   "a": [
+    "≈ 484 kvar",
+    "≈ 436 kvar",
+    "≈ 900 kvar",
+    "≈ 1111 kvar"
+   ],
+   "e": "Q = P·tg φ = 1000·tg(arccos 0,9) ≈ 1000·0,484 ≈ 484 kvar."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motorning asinxron motorga nisbatan afzalliklarini tanlang: 1) qo'zg'atish orqali quvvat koeffitsiyentini rostlash mumkin; 2) maksimal moment kuchlanishga chiziqli bog'liq; 3) ishga tushirish qo'shimcha qurilmalarsiz oddiy amalga oshadi; 4) qo'zg'atish uchun o'zgarmas tok manbai talab etilmaydi; 5) aylanish chastotasi yuklamaga bog'liq emas",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 5",
+    "1, 2, 4",
+    "2, 3, 5"
+   ],
+   "e": "Sinxron motor o'zgarmas tezlik, rostlanuvchi cos φ va kuchlanish pasayishiga chidamlilik beradi, ammo ishga tushirish murakkab va qo'zg'atish manbai kerak."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron kompensatorga xos xususiyatlarni tanlang: 1) tarmoqqa asosan aktiv quvvat beradi; 2) validan mexanik yuklama olinmaydi; 3) o'ta qo'zg'atish rejimida tarmoqqa reaktiv quvvat beradi; 4) vali sinxron motornikiga nisbatan yengilroq bajariladi; 5) asinxron usulda ishga tushirilishi mumkin",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Kompensator — salt ishlaydigan sinxron mashina, u faqat reaktiv quvvatni rostlaydi, mexanik moment uzatmagani uchun vali yengil bo'ladi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motorni asinxron usulda ishga tushirish uchun zarur bo'lgan elementlar va amallarni tanlang: 1) rotor qutb uchliklaridagi dempfer chulg'am; 2) subsinxron tezlikda qo'zg'atish berish; 3) rotor tezligini sinxron tezlikdan oshirib, so'ng qo'zg'atish berish; 4) qo'zg'atish chulg'amini so'ndiruvchi rezistorga ulash; 5) stator chulg'amini o'zgarmas tok manbaiga ulash",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Dempfer chulg'am asinxron moment beradi, so'ndiruvchi rezistor qo'zg'atish chulg'amini himoyalaydi, subsinxron tezlikda qo'zg'atish esa sinxronizmga tortadi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motor qo'zg'atish rejimini stator tokining xarakteri bilan moslashtiring: 1) normal qo'zg'atish; 2) o'ta qo'zg'atish; 3) kam qo'zg'atish; 4) qo'zg'atish toki nolga teng va a) magnit oqim to'liq tarmoqdan olinadigan katta magnitlovchi tok hisobiga hosil bo'ladi; b) tok kuchlanishdan oldinda, tarmoqqa reaktiv quvvat beriladi; c) tok kuchlanishdan orqada, tarmoqdan reaktiv quvvat olinadi; d) tok kuchlanish bilan fazada va minimal",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Qo'zg'atish toki stator tokining reaktiv tashkil etuvchisini boshqaradi, bu U simon xarakteristikalarda yaqqol ko'rinadi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Avtomatika qurilmalarida qo'llaniladigan sinxron motor turini uning ishlash xususiyati bilan moslashtiring: 1) gisterezisli motor; 2) reaktiv motor; 3) qadamli motor; 4) doimiy magnitli motor va a) rotor qo'zg'atishsiz, moment o'qlar bo'yicha magnit qarshiliklar farqi hisobiga; b) qutblar doimiy magnitlardan, qo'zg'atish chulg'ami va cho'tkalar yo'q; c) rotor qattiq magnit materialdan, moment qayta magnitlanish gisterezisi hisobiga hosil bo'ladi; d) har bir boshqaruv impulsiga diskret burchakka buriladi",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Kichik quvvatli sinxron motorlar rotor konstruksiyasi va moment hosil bo'lish tamoyili bilan farqlanadi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motor elementini uning vazifasi bilan moslashtiring: 1) qo'zg'atish chulg'ami; 2) dempfer chulg'am; 3) kontakt halqalar; 4) tiristorli qo'zg'atkich va a) aylanuvchi qo'zg'atish chulg'amiga tok uzatish; b) o'zgaruvchan tokni to'g'rilab, qo'zg'atish tokini rostlash; c) rotorning asosiy magnit oqimini hosil qilish; d) asinxron ishga tushirish momenti va tebranishlarni so'ndirish",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Qo'zg'atish chulg'ami oqim hosil qiladi, dempfer chulg'am ishga tushirish va tebranishni so'ndiradi, halqalar tok uzatadi, qo'zg'atkich esa tokni rostlaydi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Sinxron motorni asinxron usulda ishga tushirish bosqichlarini to'g'ri tartibda joylashtiring: 1) qo'zg'atish toki cos φ talabiga mos rostlanadi; 2) qo'zg'atish chulg'ami so'ndiruvchi rezistorga ulanadi; 3) stator tarmoqqa ulanib, motor dempfer chulg'am hisobiga tezlanadi; 4) taxminan 0,95·n1 tezlikda rezistor uzilib, qo'zg'atish beriladi; 5) rotor sinxronizmga tortiladi",
+   "a": [
+    "2, 3, 4, 5, 1",
+    "3, 2, 4, 5, 1",
+    "2, 3, 5, 4, 1",
+    "2, 4, 3, 5, 1"
+   ],
+   "e": "Qo'zg'atish chulg'ami avval himoyalanadi, motor asinxron tezlanadi, subsinxron tezlikda qo'zg'atish berilib sinxronizmga kiradi."
+  },
+  {
+   "b": "Sinxron motorlar",
+   "q": "Ortiqcha yuklama tufayli sinxron motorning sinxronizmdan chiqish jarayonini to'g'ri ketma-ketlikda joylashtiring: 1) rotor sirpanib, sinxronizmdan chiqadi; 2) yuklama burchagi θ kritik qiymatdan oshib, elektromagnit moment kamaya boshlaydi; 3) yuklama burchagi θ ortadi; 4) himoya motorni tarmoqdan uzadi yoki qo'zg'atishni forsirovka qiladi; 5) yuklama momenti keskin oshadi",
+   "a": [
+    "5, 3, 2, 1, 4",
+    "3, 5, 2, 1, 4",
+    "5, 2, 3, 1, 4",
+    "5, 3, 1, 2, 4"
+   ],
+   "e": "Moment muvozanati θ orqali tiklanadi, θ kritikdan oshganda moment kamayadi va rotor sinxronizmdan chiqadi."
+  }
+ ]
+}

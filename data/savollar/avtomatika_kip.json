@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Avtomatika vositalari va nazorat o'lchov asboblarini ishlatish, xizmat ko'rsatish va ta'mirlash",
+ "turi": "maxsus",
+ "manba": "Avtomatika vositalari va nazorat o'lchov asboblarini ishlatish, xizmat ko'rsatish va ta'mirlash fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: 4 mazmun sohasi (Avtomatikaning texnik vositalari, Nazorat o'lchov asboblarini ishlatish, Texnik xizmat ko'rsatish, Ta'mirlash — har biri 25%), kognitiv darajalar 20/60/20%, Y1–Y4 test turlari. Adabiyotlar: Bozorov E.O. «Avtomatik tizimlarning montaji, sozlash va ekspluatatsiyasi» (2024); Rahmatov A.D. va b. «Elektr uskunalar ekspluatatsiyasi va ta'mirlash» (2009); Ismailov M.I., Raxmatov A.D. «Avtomatik tizimlarning va elektr qurilmalarning montaji, sozlash va ekspluatatsiyasi» (2009); Gazieva R.T. va b. «Avtomatikaning texnik vositalari va raqamli avtomatika» (2014); Bozorov E.O. «Sohaning texnologik o'lchashlari va asboblari» (2025)",
+ "kalit": "avtomatika KIP nazorat o'lchov asboblari datchik rele rostlagich kontroller metrologiya aniqlik klassi xatolik texnik xizmat ta'mirlash diagnostika",
+ "savollar": [
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Pt100 tipidagi platina termoqarshiligining 0 °C dagi nominal qarshiligi qancha?",
+   "a": [
+    "100 Om",
+    "50 Om",
+    "10 Om",
+    "1000 Om"
+   ],
+   "e": "\"Pt100\" belgisidagi 100 raqami 0 °C haroratdagi nominal qarshilikni (100 Om) bildiradi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Haroratni o'lchashda termoqarshilik (TS) bilan termojuft (TP) o'rtasidagi asosiy farq nimada?",
+   "a": [
+    "Termoqarshilik qarshiligi o'zgarishidan, termojuft esa ikki xil o'tkazgich ulangan joyda hosil bo'ladigan termo-EYuK dan foydalanadi",
+    "Termoqarshilik faqat yuqori haroratlarda, termojuft esa faqat manfiy haroratlarda ishlatiladigan o'zgartkich hisoblanadi",
+    "Termoqarshilik chiqishda kuchlanish beradi, termojuft esa harorat o'zgarganda induktivligini o'zgartiradi",
+    "Ikkalasi ham termo-EYuK hosil qiladi, faqat termoqarshilikning sezgirligi taxminan o'n marta yuqori bo'ladi"
+   ],
+   "e": "Termorezistiv o'zgartkich metall qarshiligining haroratga bog'liqligiga, termojuft esa Zeebek effektiga asoslanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Termoqarshilikni ikkilamchi asbobga uch simli sxema bo'yicha ulashdan asosiy maqsad nima?",
+   "a": [
+    "Ulovchi simlar qarshiligi va uning harorat bilan o'zgarishi ta'sirini kompensatsiyalash",
+    "Datchikdan o'tadigan o'lchov tokini kamaytirib, o'z-o'zini qizdirishni butunlay yo'qotish",
+    "Elektromagnit xalaqitlarni ekranlash uchun uchinchi simni yerga ulash imkonini yaratish",
+    "Termoqarshilikka parallel ulangan zaxira o'lchov kanalini hosil qilish"
+   ],
+   "e": "Uch simli sxemada ulovchi simlar ko'prikning qo'shni yelkalariga tushadi va ularning qarshiligi o'zaro kompensatsiyalanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Termojuftli o'lchash kanalida sovuq (erkin) uchlar harorati ko'tarilib, kompensatsiya qurilmasi ishlamay qolsa, asbob ko'rsatishi qanday o'zgaradi?",
+   "a": [
+    "Haqiqiy haroratdan past ko'rsatadi, chunki termo-EYuK issiq va sovuq uchlar harorati farqiga bog'liq",
+    "Haqiqiy haroratdan yuqori ko'rsatadi, chunki erkin uchlardagi qizish qo'shimcha EYuK beradi",
+    "Ko'rsatish o'zgarmaydi, chunki termo-EYuK faqat ishchi uch haroratiga bog'liq bo'ladi",
+    "Asbob shkala boshiga tushib qoladi, chunki zanjir uzilgandek qabul qilinadi"
+   ],
+   "e": "Termo-EYuK issiq va sovuq uchlar haroratlari farqiga proporsional, shu sababli sovuq uch qizisa EYuK va ko'rsatish kamayadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Induktiv yaqinlik datchigi (proximity sensor) qaysi obyektni ishonchli aniqlaydi?",
+   "a": [
+    "Sezgir yuzasi oldiga ish masofasi chegarasida yaqinlashgan metall buyumni",
+    "Ish masofasidagi istalgan materialdan, jumladan plastmassa va yog'ochdan yasalgan buyumni",
+    "Faqat doimiy magnit o'rnatilgan va qutblari to'g'ri yo'naltirilgan buyumni",
+    "Faqat nur qaytaruvchi (reflektor) yopishtirilgan va yorug'lik o'tkazmaydigan buyumni"
+   ],
+   "e": "Induktiv datchik o'zgaruvchan magnit maydon hosil qiladi va metallda paydo bo'ladigan uyurma toklar tufayli ishga tushadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Konveyerda plastik idishlar ichidagi suyuqlik sathini idish devori orqali kontaktsiz aniqlash kerak. Qaysi datchik maqsadga eng mos?",
+   "a": [
+    "Sig'imli datchik",
+    "Induktiv datchik",
+    "Gerkonli datchik",
+    "Xoll datchigi"
+   ],
+   "e": "Sig'imli datchik dielektrik singdiruvchanlik o'zgarishini sezadi va metall bo'lmagan devor ortidagi suyuqlikni ham aniqlay oladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Chiqishi PNP turidagi uch simli diskret datchik ishga tushganda yuklamaga qanday ulanadi?",
+   "a": [
+    "Datchik chiqishi yuklamani manbaning musbat qutbiga ulaydi, yuklamaning ikkinchi uchi esa umumiy simga ulangan bo'ladi",
+    "Datchik chiqishi yuklamani umumiy (0 V) simga ulaydi, yuklamaning ikkinchi uchi esa musbat qutbga ulangan bo'ladi",
+    "Datchik ichidagi rele kontakti yuklamani manbadan galvanik ajratilgan holda tutashtiradi",
+    "Datchik yuklamaga tok emas, balki 4–20 mA oralig'idagi proporsional signal uzatadi"
+   ],
+   "e": "PNP chiqishli datchik \"musbatni kommutatsiya qiladi\" (sourcing), shuning uchun yuklama chiqish bilan 0 V orasiga ulanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "O'lchov o'zgartkichida 4–20 mA unifikatsiyalangan signalning boshlang'ich qiymati nolga emas, 4 mA ga teng qilib olinishining amaliy afzalligi nimada?",
+   "a": [
+    "Signal zanjiri uzilishini o'lchanayotgan kattalikning nol qiymatidan ajratish va ikki simli o'zgartkichni shu tok bilan ta'minlash mumkin",
+    "4 mA dan boshlangan signal liniyadagi kuchlanish tushuvini to'liq yo'qotadi va har qanday uzunlikdagi kabelni qo'llash imkonini beradi",
+    "Signalning boshlang'ich qiymati qanchalik katta bo'lsa, o'zgartkichning keltirilgan xatoligi shunchalik kichik bo'ladi",
+    "4 mA dan kichik toklarni analog-raqamli o'zgartkich umuman qabul qila olmagani uchun shunday tanlangan"
+   ],
+   "e": "\"Jonli nol\" tufayli 0 mA holati nosozlik (uzilish) sifatida aniqlanadi, 4 mA esa ikki simli o'zgartkich elektronikasini ta'minlashga yetadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "O'lchash diapazoni 0–16 bar bo'lgan bosim o'zgartkichining chiqish toki 10 mA. Bosim qancha (chiqish chiziqli, 4–20 mA)?",
+   "a": [
+    "6 bar",
+    "10 bar",
+    "8 bar",
+    "6,4 bar"
+   ],
+   "e": "P = (10 − 4)/(20 − 4) · 16 = 6 bar; 10 bar tokni to'g'ridan-to'g'ri o'qish, 6,4 bar esa 4 mA ni hisobga olmagan holda 0–25 mA deb olish xatosidir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Diapazoni −50…+150 °C bo'lgan harorat o'zgartkichi 4–20 mA chiqishga ega. Chiqish toki 14 mA bo'lsa, harorat qancha?",
+   "a": [
+    "75 °C",
+    "125 °C",
+    "100 °C",
+    "87,5 °C"
+   ],
+   "e": "t = −50 + (14 − 4)/16 · 200 = −50 + 125 = 75 °C; 125 °C javobi boshlang'ich −50 °C ni qo'shmaslik xatosidir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Elektromagnit sarf o'lchagichni qaysi muhitda ishlatib bo'lmaydi?",
+   "a": [
+    "Distillangan suv va neft mahsulotlari kabi elektr o'tkazmaydigan suyuqliklarda",
+    "Qattiq zarrachalar aralashgan elektr o'tkazuvchan suspenziya va pulpalarda",
+    "Agressiv kislota va ishqor eritmalarida, agar futerovka mos tanlangan bo'lsa",
+    "Quvurda oqim tezligi yuqori va bosim pasayishi cheklangan suvda"
+   ],
+   "e": "Elektromagnit sarf o'lchagich Faradey qonuniga asoslanadi, shuning uchun o'lchanadigan suyuqlik minimal elektr o'tkazuvchanlikka ega bo'lishi shart."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Torayish qurilmasi (diafragma) va differensial manometr yordamida sarfni o'lchashda bosimlar farqi 4 marta ortdi. Hajmiy sarf qanday o'zgaradi?",
+   "a": [
+    "2 marta ortadi",
+    "4 marta ortadi",
+    "16 baravar ko'payadi",
+    "2 marta kamayadi"
+   ],
+   "e": "Torayish qurilmasida sarf bosimlar farqining kvadrat ildiziga proporsional: √4 = 2."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Inkremental enkoderni absolyut enkoderdan ajratib turadigan xususiyat qaysi?",
+   "a": [
+    "Ta'minot uzilib qayta tiklanganda u valning joriy holatini bilmaydi va boshlang'ich nuqtani qayta izlashni talab etadi",
+    "U har bir burilish burchagiga mos keladigan noyob raqamli kodni Grey kodida bevosita chiqarib beradi",
+    "U faqat chiziqli siljishni o'lchaydi va aylanish burchagini o'lchashga mo'ljallanmagan bo'ladi",
+    "U impuls emas, balki burchakka proporsional analog kuchlanish ishlab chiqaradi"
+   ],
+   "e": "Inkremental enkoder faqat impulslar hisobini beradi, absolyut holat esa referens belgidan hisoblanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Tenzorezistorli datchiklarda o'lchash ko'prigi to'liq (to'rt aktiv tenzorezistorli) sxemada yig'ilishining afzalligi qaysi?",
+   "a": [
+    "Sezgirlik ortadi va tenzorezistorlar haroratining ta'siri o'zaro kompensatsiyalanadi",
+    "Ko'prik ta'minot kuchlanishiga umuman bog'liq bo'lmay qoladi va stabilizator kerak bo'lmaydi",
+    "Ko'prik chiqishi raqamli signalga aylanadi va kuchaytirgich talab etilmaydi",
+    "Tenzorezistorlarning yopishtirilish sifati ko'rsatishga hech ta'sir qilmaydi"
+   ],
+   "e": "To'liq ko'prikda deformatsiya signallari qo'shiladi, bir xil harorat o'zgarishlari esa qo'shni yelkalarda bir-birini yo'qotadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Piezoelektrik bosim datchigi asosan qanday bosimlarni o'lchash uchun qo'llaniladi?",
+   "a": [
+    "Tez o'zgaruvchan, impulsli va pulsatsiyalanuvchi bosimlarni",
+    "Uzoq vaqt o'zgarmay turadigan statik bosimlarni",
+    "Faqat atmosfera bosimidan past bo'lgan vakuumni",
+    "Rezervuardagi suyuqlikning gidrostatik bosimini"
+   ],
+   "e": "Piezoelement zaryadi vaqt o'tishi bilan oqib ketadi, shuning uchun u dinamik jarayonlarni o'lchashga mos."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Radar (mikroto'lqinli) sath o'lchagichning ultratovushli sath o'lchagichga nisbatan afzalligi qaysi?",
+   "a": [
+    "Bug', chang va gaz muhiti haroratining o'zgarishi o'lchash natijasiga deyarli ta'sir qilmaydi",
+    "U suyuqlik bilan bevosita kontaktda ishlaydi va shuning uchun ko'pik qatlamini aniq o'lchaydi",
+    "U faqat elektr o'tkazuvchan suyuqliklarda ishlaydi va o'lchash chegarasi cheklanmagan",
+    "Uning ishlash prinsipi gidrostatik bosimga asoslangani uchun zichlik ta'sir qiladi"
+   ],
+   "e": "Elektromagnit to'lqin tezligi muhit harorati va bug'ga deyarli bog'liq emas, tovush tezligi esa ularga kuchli bog'liq."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Koriolis sarf o'lchagichi bevosita qaysi kattalikni o'lchaydi?",
+   "a": [
+    "Massaviy sarfni va qo'shimcha ravishda muhit zichligini",
+    "Faqat hajmiy sarfni va oqimning o'rtacha tezligini",
+    "Quvurdagi statik bosim va bosimlar farqini",
+    "Oqimdagi uyurmalar ajralib chiqish chastotasini"
+   ],
+   "e": "Tebranuvchi quvurlarda Koriolis kuchi hosil qiladigan faza siljishi massaviy sarfga proporsional bo'ladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Quyidagi datchiklardan qaysilari kontaktsiz (sezgir elementi obyektga tegmaydigan) datchiklarga kiradi: 1) potensiometrik siljish datchigi; 2) induktiv yaqinlik datchigi; 3) sig'imli datchik; 4) ultratovushli masofa datchigi; 5) chekli o'chirgich (konechnik); 6) optik to'siqli datchik?",
+   "a": [
+    "2, 3, 4, 6",
+    "1, 2, 4, 6",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Chekli o'chirgich va potensiometrik datchik mexanik kontakt (surilgich) orqali ishlaydi, qolganlari esa kontaktsiz."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Termojuftlarga oid to'g'ri fikrlarni tanlang: 1) termojuftni ikkilamchi asbobga oddiy mis sim bilan uzoq masofaga ulash xatolik keltirmaydi; 2) uzaytiruvchi (kompensatsion) simlar erkin uchlarni harorati barqaror joyga ko'chiradi; 3) K tipidagi termojuft xromel–alyumel juftligidan iborat; 4) termojuft ishlashi uchun tashqi ta'minot manbai zarur; 5) termo-EYuK ishchi va erkin uchlar harorati farqiga bog'liq.",
+   "a": [
+    "2, 3, 5",
+    "1, 3, 5",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Termojuft o'zi EYuK hosil qiladi (generator datchik) va uni ulashda mis emas, termoelektrik xossasi mos kompensatsion sim ishlatiladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "4–20 mA signalli ikki simli o'zgartkichlarga xos belgilarni tanlang: 1) liniya qarshiligi ortishi o'lchov tokini o'zgartirmaydi, agar manba kuchlanishi yetarli bo'lsa; 2) signal faqat 1 km dan oshmaydigan masofaga kuchlanish shaklida uzatiladi; 3) har bir o'zgartkichga alohida 220 V tarmoq kabeli tortiladi; 4) ta'minot va signal bitta juft sim orqali uzatiladi; 5) o'zgartkich ichki iste'moli 4 mA dan kam bo'lishi kerak; 6) zanjirga ketma-ket bir nechta qabul qiluvchi asbob ulash mumkin.",
+   "a": [
+    "1, 4, 5, 6",
+    "3, 4, 5, 6",
+    "1, 2, 4, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "Ikki simli o'zgartkich tok manbai kabi ishlaydi: tok liniya qarshiligiga bog'liq emas, ketma-ket ulangan qabul qiluvchilar orqali bir xil tok oqadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Datchik turini uning ishlash prinsipiga moslashtiring: 1) termojuft; 2) termoqarshilik; 3) Xoll datchigi; 4) tenzorezistor; va a) Zeebek effekti — termo-EYuK hosil bo'lishi; b) magnit maydonda tokli plastinada ko'ndalang kuchlanish paydo bo'lishi; c) deformatsiyada o'tkazgich qarshiligining o'zgarishi; d) metall qarshiligining haroratga bog'liqligi.",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Termojuft Zeebek effektiga, termoqarshilik R(t) bog'liqlikka, Xoll datchigi Xoll effektiga, tenzorezistor esa tenzoeffektga asoslanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Termojuft tipini termoelektrod materiallariga moslashtiring: 1) K; 2) J; 3) T; 4) S; va a) temir–konstantan; b) platinarodiy (10 % Rh)–platina; c) xromel–alyumel; d) mis–konstantan.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Xalqaro belgilashda K — xromel–alyumel, J — temir–konstantan, T — mis–konstantan, S — platinarodiy–platina termojuftidir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Sarf o'lchagich turini qo'llanish xususiyatiga moslashtiring: 1) elektromagnit; 2) Koriolis; 3) vorteks; 4) torayish qurilmali; va a) muhit elektr o'tkazuvchan bo'lishi shart; b) massaviy sarf va zichlik bevosita o'lchanadi; c) to'siq jism ortida uyurmalar ajralish chastotasi o'lchanadi; d) bosimlar farqi bo'yicha, sarf √Δp ga proporsional.",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "Har bir sarf o'lchagich o'z fizik prinsipiga ko'ra muhitga turli talab qo'yadi va turli kattalikni bevosita o'lchaydi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Termoqarshilikni o'rnatish va ishga tushirishning to'g'ri ketma-ketligini belgilang: 1) termoqarshilikni g'ilofga joylab, kabelni uch simli sxemada ulash; 2) ikkilamchi asbobda kanal turini (Pt100, uch simli) sozlash; 3) haroratni nazorat termometri bilan solishtirib ko'rsatishni tekshirish; 4) himoya g'ilofini (gilza) quvurga o'rnatish va zichligini tekshirish.",
+   "a": [
+    "4, 1, 2, 3",
+    "1, 4, 2, 3",
+    "4, 2, 1, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Avval mexanik montaj (g'ilof), so'ng elektr ulanish, keyin asbobni konfiguratsiyalash va oxirida ko'rsatishni nazorat qilish bajariladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Diafragmali sarf o'lchash tizimida bosimlar farqi o'zgartkichini ulashning to'g'ri ketma-ketligini belgilang: 1) o'zgartkichning nol nuqtasini tenglashtiruvchi ventil ochiq holatda tekshirish; 2) torayish qurilmasi oldi va ortidan bosim olish nuqtalarini o'rnatish; 3) impuls quvurlarini nishab bilan yotqizib, ventil bloki orqali o'zgartkichga ulash; 4) impuls quvurlarini yuvib, havo va kondensatdan tozalash.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Bosim olish nuqtalari va quvurlar montajidan so'ng ular tozalanadi, nol nuqtasi esa tizim to'lib, bosimlar tenglashganda tekshiriladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Ultratovushli sath o'lchagichni rezervuarga o'rnatib sozlash ketma-ketligini belgilang: 1) datchikni o'lik zona hisobga olingan balandlikda, devordan uzoqroq o'rnatish; 2) haqiqiy sathni qo'lda o'lchash natijasi bilan solishtirish; 3) soxta aks-sadolarni (aralash, ichki konstruksiyalar) yozib olish va bostirish; 4) bo'sh rezervuar masofasi va o'lchash diapazonini parametrlash.",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Avval to'g'ri o'rnatish, so'ng geometrik parametrlarni kiritish, keyin xalaqit aks-sadolarni bostirish va oxirida nazorat o'lchovi bajariladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Elektromagnit relening qaytish koeffitsienti qanday aniqlanadi?",
+   "a": [
+    "Qo'yib yuborish tokining (kuchlanishining) tortish tokiga (kuchlanishiga) nisbati sifatida",
+    "Tortish tokining relening nominal tokiga nisbati sifatida",
+    "Kontaktlar kommutatsiya qila oladigan tokning g'altak tokiga nisbati sifatida",
+    "Relening ishga tushish vaqtining qaytish vaqtiga nisbati sifatida"
+   ],
+   "e": "Qaytish koeffitsienti Kq = Iqayt/Itort; maksimal relelar uchun u birdan kichik bo'ladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Maksimal tok relesining tortish toki 5 A, qaytish koeffitsienti 0,85. Rele qanday tokda qaytadi?",
+   "a": [
+    "4,25 A",
+    "5,88 A",
+    "0,75 A",
+    "4,15 A"
+   ],
+   "e": "Iqayt = Kq · Itort = 0,85 · 5 = 4,25 A; 5,88 A javobi bo'lish amalini teskari bajarish xatosidir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Bimetall plastinali issiqlik relesi elektr dvigatel zanjirida asosan qaysi vazifani bajaradi?",
+   "a": [
+    "Uzoq davom etadigan o'ta yuklanishdan himoya qilish",
+    "Qisqa tutashuv tokidan bir zumda himoya qilish",
+    "Tarmoq kuchlanishi pasayganda dvigatelni o'chirish",
+    "Dvigatel aylanish yo'nalishini avtomatik o'zgartirish"
+   ],
+   "e": "Bimetall sekin qiziydi, shuning uchun issiqlik relesi qisqa tutashuvga emas, davomli o'ta yuklanishga ta'sir qiladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Vaqt relesi \"yoqilishda kechikish\" (on-delay) rejimida ishlaydi. G'altakka kuchlanish berilgach va keyin olingach kontaktlar qanday harakat qiladi?",
+   "a": [
+    "Kuchlanish berilgach sozlangan vaqt o'tgach ulanadi, kuchlanish olingach esa darhol dastlabki holatga qaytadi",
+    "Kuchlanish berilganda darhol ulanadi, kuchlanish olingach esa sozlangan vaqt o'tgach dastlabki holatga qaytadi",
+    "Kuchlanish berilganda ham, olinganda ham sozlangan vaqt kechikishi bilan qayta ulanadi",
+    "Kuchlanish berilganda sozlangan vaqt davomida davriy ravishda ulanib-uziladi"
+   ],
+   "e": "On-delay relesida kechikish faqat yoqilishda bo'ladi; ikkinchi variant off-delay relesiga xos."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Magnit ishga tushirgich sxemasida \"Pusk\" tugmasiga parallel ravishda kontaktorning ochiq yordamchi kontakti ulanadi. Bu nimaga xizmat qiladi?",
+   "a": [
+    "Tugma qo'yib yuborilgandan keyin ham kontaktor g'altagi zanjirini ulangan holda ushlab turishga",
+    "Kontaktor g'altagini qisqa tutashuvdan himoyalash va saqlagich vazifasini bajarishga",
+    "Bir vaqtda ikkita kontaktor ulanib qolishining oldini olish uchun blokirovka hosil qilishga",
+    "\"Stop\" tugmasi bosilganda g'altakni tezroq magnitsizlantirishga"
+   ],
+   "e": "Bu o'z-o'zini ushlab qolish (blokirovka) kontakti bo'lib, \"Pusk\" tugmasini shuntlaydi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Reversiv magnit ishga tushirgichda har bir kontaktor g'altagi zanjiriga ikkinchi kontaktorning yopiq yordamchi kontakti ketma-ket ulangan. Bu choraning maqsadi nima?",
+   "a": [
+    "Ikkala kontaktor bir vaqtda ulanib, fazalararo qisqa tutashuv hosil bo'lishining oldini olish",
+    "Dvigatel o'ta yuklanganda ikkala kontaktorni bir vaqtda o'chirib qo'yishni ta'minlash",
+    "Har bir yo'nalishda dvigatelning ishga tushish tokini kamaytirish",
+    "\"Pusk\" tugmasi qo'yib yuborilganda kontaktorni ulangan holda ushlab turish"
+   ],
+   "e": "Elektr blokirovka bir kontaktor ulangan paytda ikkinchisining g'altagi zanjirini uzib qo'yadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Qattiq jismli (yarim o'tkazgichli) relening elektromagnit relega nisbatan afzalligi qaysi?",
+   "a": [
+    "Harakatlanuvchi kontaktlari yo'qligi sababli kommutatsiyalar soni bo'yicha resursi katta va uchqunsiz ishlaydi",
+    "Ulangan holatda kommutatsiya elementida deyarli kuchlanish tushuvi va issiqlik ajralmaydi",
+    "U doimiy va o'zgaruvchan tokni bitta chiqish orqali bir xil kommutatsiya qila oladi",
+    "Uning kirish va chiqish zanjirlari o'rtasida galvanik ajratish bo'lmaydi va bu xavfsizlikni oshiradi"
+   ],
+   "e": "Tiristor yoki simistor asosidagi rele mexanik eskirishsiz ishlaydi, ammo ulangan holatda qizishi sababli sovutish talab etadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Gerkon (germetik kontakt) qanday ta'sir ostida ishga tushadi?",
+   "a": [
+    "Tashqi magnit maydon ta'sirida ferromagnit kontakt plastinalari tutashadi",
+    "Kolbadagi gaz harorati ko'tarilib, kontaktlar kengayib tutashadi",
+    "Kontaktlarga bevosita bosim berilganda mexanik ravishda tutashadi",
+    "Kolba yoritilganda fotoeffekt tufayli kontaktlar o'tkazuvchan bo'ladi"
+   ],
+   "e": "Gerkon plastinalari magnit maydonda magnitlanib o'zaro tortiladi va zanjirni ulaydi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Pnevmatik membranali ijrochi mexanizm \"havo yopadi\" (NO — normal ochiq) turida bo'lsa, boshqaruv havosi bosimi yo'qolganda rostlovchi klapan qanday holatga o'tadi?",
+   "a": [
+    "Prujina ta'sirida to'liq ochiladi",
+    "Prujina ta'sirida to'liq yopiladi",
+    "Oxirgi holatida qotib qoladi",
+    "O'rta holatga (50 %) o'rnatiladi"
+   ],
+   "e": "\"Havo yopadi\" mexanizmda klapanni havo bosimi yopadi, bosim yo'qolsa prujina uni ochiq holatga qaytaradi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Bug' qozoni ta'minot suvi liniyasidagi rostlovchi klapan uchun pnevmatik ijrochi mexanizmning qaysi turini tanlash to'g'ri?",
+   "a": [
+    "\"Havo yopadi\" turi, chunki havo yo'qolganda klapan ochilib, qozonga suv berilishi to'xtamaydi",
+    "\"Havo ochadi\" turi, chunki havo yo'qolganda klapan yopilib, qozon ortiqcha suv bilan to'lmaydi",
+    "Ikki tomonlama porshenli turi, chunki havo yo'qolganda klapan oxirgi holatida qotib qoladi",
+    "Elektr ijrochi mexanizm, chunki qozon bo'limida pnevmatik mexanizmlar qo'llanilmaydi"
+   ],
+   "e": "Qozonda suv yetishmasligi quvurlarning kuyishi va avariyaga olib keladi, shuning uchun ta'minot klapani energiya yo'qolganda ochiladigan qilib tanlanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rostlovchi klapan bilan birga pozitsioner o'rnatilishidan asosiy maqsad nima?",
+   "a": [
+    "Shtok holatini boshqaruv signaliga aniq moslash, ishqalanish va muhit bosimi ta'sirini kompensatsiyalash",
+    "Klapan orqali o'tayotgan muhit sarfini bevosita o'lchash va rostlagichga yuborish",
+    "Boshqaruv havosini quritib, tarkibidagi moy va changdan tozalash",
+    "Klapan korpusini germetiklab, salnik orqali sizishni butunlay yo'qotish"
+   ],
+   "e": "Pozitsioner shtok holati bo'yicha teskari aloqaga ega bo'lib, mexanizmga kerakli bosimni beradi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rostlovchi klapanning teng foizli (ekvi-protsentli) o'tkazish xarakteristikasi qanday ma'noni anglatadi?",
+   "a": [
+    "Shtokning har bir teng siljishi sarfni joriy qiymatiga nisbatan bir xil foizga o'zgartiradi",
+    "Shtok siljishi sarfni to'g'ri proporsional ravishda, teng qadamlar bilan o'zgartiradi",
+    "Klapan kichik ochilishdayoq to'liq sarfning katta qismini o'tkazib yuboradi",
+    "Klapan faqat ikki holatda — to'liq ochiq yoki to'liq yopiq ishlaydi"
+   ],
+   "e": "Teng foizli xarakteristikada sarf shtok yo'liga eksponensial bog'liq, ikkinchi variant chiziqli, uchinchisi tez ochiluvchi xarakteristikadir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Ikki juft qutbli (p = 2) asinxron dvigatel chastota o'zgartkichidan 35 Hz chastotada ta'minlanmoqda. Magnit maydonning sinxron aylanish chastotasi qancha?",
+   "a": [
+    "1050 ayl/min",
+    "1500 ayl/min",
+    "2100 ayl/min",
+    "525 ayl/min"
+   ],
+   "e": "n0 = 60f/p = 60 · 35 / 2 = 1050 ayl/min; 2100 natija qutblar juftini hisobga olmaslik xatosidir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Chastota o'zgartkichida nominal chastotadan past tezliklarda U/f nisbatini o'zgarmas saqlashdan maqsad nima?",
+   "a": [
+    "Dvigatel magnit oqimini taxminan o'zgarmas saqlab, momentni nominal darajada ushlab turish",
+    "Dvigatel tezligini chastotadan qat'i nazar o'zgarmas saqlash",
+    "Dvigatel iste'mol qiladigan reaktiv quvvatni nolga tushirish",
+    "Dvigatelni nominal kuchlanishdan yuqori kuchlanishda ishlatish"
+   ],
+   "e": "Magnit oqim U/f ga proporsional, shu sababli kuchlanish chastotaga mos kamaytirilmasa, magnit o'zak to'yinadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Qadamli dvigatelning ijrochi mexanizm sifatidagi o'ziga xos afzalligi nimada?",
+   "a": [
+    "Holat teskari aloqa datchigisiz ham berilgan impulslar soni bo'yicha aniq pozitsiyalanadi",
+    "U yuklama momenti qanchalik katta bo'lmasin, qadamni hech qachon o'tkazib yubormaydi",
+    "U faqat o'zgaruvchan tok tarmog'iga bevosita ulanib, boshqaruvchisiz ishlaydi",
+    "Uning tezligi ta'minot kuchlanishining amplitudasiga proporsional ravishda rostlanadi"
+   ],
+   "e": "Qadamli dvigatel har bir impulsda belgilangan burchakka buriladi, shuning uchun ochiq tizimda ham pozitsiyalash mumkin."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rele-kontaktor apparatlariga oid to'g'ri fikrlarni tanlang: 1) oraliq rele kontaktlarini ko'paytirish va signalni kuchaytirish uchun qo'llaniladi; 2) vaqt relesi zanjirlarni berilgan kechikish bilan kommutatsiya qiladi; 3) kontaktor katta toklarni ko'p marta kommutatsiya qilishga mo'ljallangan; 4) kontaktor yoy so'ndirish kameralariga ega bo'lishi mumkin; 5) issiqlik relesi qisqa tutashuvdan himoyalashning asosiy apparati hisoblanadi.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Qisqa tutashuvdan avtomatik o'chirgich yoki saqlagich himoyalaydi, issiqlik relesi esa faqat o'ta yuklanishdan himoya qiladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Pnevmatik ijrochi mexanizmlarning elektr ijrochi mexanizmlarga nisbatan afzalliklarini tanlang: 1) konstruksiyasi soddaroq va tezkor; 2) portlash xavfi bor muhitlarda xavfsizroq; 3) energiya yo'qolganda prujina klapanni xavfsiz holatga qaytaradi; 4) ishlashi uchun siqilgan havo tayyorlash tizimi kerak emas; 5) signalni juda uzoq masofaga kechikishsiz uzatadi.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "e": "Pnevmatik mexanizm toza va quruq havo tayyorlash tizimini talab qiladi, pnevmatik signal esa uzoq masofada kechikadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Apparatni uning asosiy vazifasiga moslashtiring: 1) kontaktor; 2) issiqlik relesi; 3) vaqt relesi; 4) kuchlanish relesi; va a) kuch zanjirlarini masofadan ko'p marta ulash va uzish; b) berilgan kechikish bilan buyruq berish; c) davomli o'ta yuklanishdan himoya; d) kuchlanish belgilangan chegaradan chiqqanda zanjirni kommutatsiya qilish.",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Har bir apparat o'z ishlash prinsipiga ko'ra boshqarish yoki himoya zanjirida aniq vazifani bajaradi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rostlovchi klapan xarakteristikasini uning tavsifiga moslashtiring: 1) chiziqli; 2) teng foizli; 3) tez ochiluvchi; 4) ikki pozitsiyali (ochiq-yopiq); va a) sarf shtok yo'liga to'g'ri proporsional; b) oraliq holatlarsiz faqat ikki chetki holatda ishlaydi; c) kichik ochilishda sarf keskin ortadi; d) shtokning teng siljishi sarfni joriy qiymatning bir xil foiziga o'zgartiradi.",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Klapan xarakteristikasi shtok yo'li va nisbiy sarf o'rtasidagi bog'liqlik bilan aniqlanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rele kontaktlarining belgilanishini ma'nosiga moslashtiring: 1) NO; 2) NC; 3) CO; 4) A1–A2; va a) g'altakka kuchlanish berilmaganda ochiq kontakt; b) g'altakka kuchlanish berilmaganda yopiq kontakt; c) umumiy nuqtali almashlab ulovchi kontakt guruhi; d) g'altak qisqichlari.",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "e": "NO — normal ochiq, NC — normal yopiq, CO — almashlab ulovchi kontakt, A1–A2 esa g'altak chiqishlari."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Dvigatelni \"yulduz–uchburchak\" usulida ishga tushirish jarayonini to'g'ri ketma-ketlikda joylang: 1) \"Pusk\" bosilib, liniya va \"yulduz\" kontaktorlari ulanadi; 2) \"uchburchak\" kontaktori ulanib, dvigatel nominal rejimga o'tadi; 3) dvigatel kamaytirilgan faza kuchlanishida tezlik oladi; 4) vaqt relesi ishlab, \"yulduz\" kontaktori uziladi.",
+   "a": [
+    "1, 3, 4, 2",
+    "1, 4, 3, 2",
+    "3, 1, 4, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Avval yulduz sxemasida tezlik olinadi, so'ng vaqt relesi yulduzni uzadi va shundan keyingina uchburchak ulanadi, aks holda qisqa tutashuv bo'ladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Pnevmatik rostlovchi klapanga pozitsionerni o'rnatib sozlash ketma-ketligini belgilang: 1) oraliq signallarda (25, 50, 75 %) shtok holatini tekshirish; 2) pozitsionerni kronshteyn orqali o'rnatib, teskari aloqa richagini shtokka ulash; 3) 4 va 20 mA signallarda shtokning chetki holatlarini (nol va diapazon) sozlash; 4) quruq va toza boshqaruv havosini reduktor orqali ulash.",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Avval mexanik o'rnatish va havo ta'minoti, so'ng chetki nuqtalarni sozlash, oxirida chiziqlilikni oraliq nuqtalarda tekshirish bajariladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Elektr ijrochi mexanizmni (MEO turidagi) rostlovchi armaturaga o'rnatish ketma-ketligini belgilang: 1) masofadan berilgan buyruq bilan to'liq yurish vaqtini va holat signalini tekshirish; 2) armaturani to'liq yopiq holatga keltirib, mexanizm valini unga mos holatda ulash; 3) mexanizm va armaturaning ulanish o'lchamlari hamda burilish burchagi mosligini tekshirish; 4) yopiq holatda \"yopish\", so'ng qo'lda to'liq ochib \"ochish\" chekli o'chirgichini sozlash.",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Chekli o'chirgichlar sozlanmay turib masofadan to'liq yurish berilsa, mexanizm armaturani shikastlashi mumkin."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Proporsional (P) rostlagichli tizimda yuklama o'zgargandan keyin rostlanuvchi kattalik topshiriqqa to'liq qaytmaydi. Bu hodisa qanday ataladi?",
+   "a": [
+    "Statik xatolik (qoldiq og'ish)",
+    "Dinamik o'ta rostlanish",
+    "Rostlagichning to'yinishi",
+    "Integral to'planish (windup)"
+   ],
+   "e": "P-rostlagich chiqish signalini faqat og'ish mavjud bo'lganda hosil qiladi, shu sababli yangi muvozanatda qoldiq og'ish saqlanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rostlagich qonuniga integral tashkil etuvchi qo'shilishining asosiy natijasi qaysi?",
+   "a": [
+    "Barqaror rejimdagi qoldiq og'ish bartaraf etiladi",
+    "Tizimning tezkorligi ortib, o'ta rostlanish kamayadi",
+    "Rostlagich o'lchov shovqiniga sezgir bo'lmay qoladi",
+    "Obyektning kechikishi to'liq kompensatsiyalanadi"
+   ],
+   "e": "Integral qism og'ish nolga teng bo'lmaguncha chiqishni o'zgartirishda davom etadi va statik xatolikni yo'qotadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "PID-rostlagichning differensial tashkil etuvchisi o'lchov signalida yuqori chastotali shovqin bo'lganda qanday muammo tug'diradi?",
+   "a": [
+    "Shovqinni kuchaytirib, ijrochi mexanizmning keraksiz tebranishiga sabab bo'ladi",
+    "Statik xatolikni oshirib, rostlanuvchi kattalikni topshiriqdan uzoqlashtiradi",
+    "Integral to'planishni keltirib chiqarib, chiqishni to'yinish holatida ushlab qoladi",
+    "Rostlagich kuchaytirish koeffitsientini avtomatik ravishda nolga tushiradi"
+   ],
+   "e": "D-qism signal o'zgarish tezligiga javob beradi, tez o'zgaruvchi shovqin esa katta hosila beradi; shu bois filtr qo'llaniladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rostlagichning proporsionallik zonasi (PB) 40 % ga sozlangan. Uning kuchaytirish koeffitsienti Kp nechaga teng?",
+   "a": [
+    "2,5",
+    "0,4",
+    "4,0",
+    "40"
+   ],
+   "e": "Kp = 100 % / PB = 100/40 = 2,5; proporsionallik zonasi kamaysa kuchaytirish ortadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Zigler–Nikols usulida kritik kuchaytirish Kkr = 5 va kritik tebranish davri Tkr = 40 s aniqlandi. PID-rostlagich uchun tavsiya etilgan sozlamalar qaysi?",
+   "a": [
+    "Kp = 3; Ti = 20 s; Td = 5 s",
+    "Kp = 2,5; Ti = 40 s; Td = 10 s",
+    "Kp = 2,25; Ti = 33 s; Td = 0 s",
+    "Kp = 3; Ti = 5 s; Td = 20 s"
+   ],
+   "e": "Zigler–Nikols jadvali bo'yicha PID uchun Kp = 0,6Kkr = 3, Ti = 0,5Tkr = 20 s, Td = 0,125Tkr = 5 s; uchinchi variant PI sozlamalaridir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Elektr isitgichli pech harorati ikki pozitsiyali (yoqish-o'chirish) rostlagich bilan rostlanmoqda. Gisterezis zonasi juda tor qilib sozlansa, qanday oqibat kuzatiladi?",
+   "a": [
+    "Kontaktor juda tez-tez ulanib-uzilib, kommutatsiya apparati muddatidan oldin ishdan chiqadi",
+    "Harorat topshiriq atrofida katta amplituda bilan, ammo kam chastotada tebranadi",
+    "Rostlagich statik xatolikni oshirib, harorat doimo topshiriqdan past turadi",
+    "Isitgich quvvati kamayib, pech belgilangan haroratga umuman chiqa olmaydi"
+   ],
+   "e": "Tor gisterezisda harorat o'zgarishining kichik qiymatlarida ham rele holat almashtiradi, bu kommutatsiyalar sonini keskin oshiradi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Integral tashkil etuvchili rostlagichda ijrochi mexanizm uzoq vaqt chetki holatda (100 %) turib qolganda integral to'planish (windup) ro'y berdi. Uning tipik oqibati qaysi?",
+   "a": [
+    "Og'ish ishorasi o'zgargandan keyin ham chiqish uzoq vaqt to'yinishda qolib, katta o'ta rostlanish yuzaga keladi",
+    "Rostlagich chiqishi bir zumda nolga tushib, ijrochi mexanizm to'liq yopiladi",
+    "Differensial qism o'chib qoladi va tizim faqat P-qonun bo'yicha ishlay boshlaydi",
+    "Rostlagichdagi statik xatolik ortib, rostlanuvchi kattalik topshiriqqa yetmaydi"
+   ],
+   "e": "To'plangan integral qiymat kamayishi uchun vaqt kerak, shu sababli mexanizm teskari tomonga kechikib harakatlanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Kaskadli rostlash tizimida ichki (yordamchi) kontur qanday talabga javob berishi kerak?",
+   "a": [
+    "U tashqi konturga nisbatan ancha tezkor bo'lishi kerak",
+    "U tashqi kontur bilan bir xil sekin dinamikaga ega bo'lishi kerak",
+    "U faqat ikki pozitsiyali qonun bo'yicha ishlashi kerak",
+    "U tashqi kontur topshirig'ini o'zi shakllantirishi kerak"
+   ],
+   "e": "Ichki kontur g'alayonlarni tez bartaraf etishi uchun tashqi konturdan bir necha marta tezkor qilinadi; topshiriqni esa tashqi rostlagich beradi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Konveyerdagi datchikdan PLK diskret kirishiga davomiyligi 2 ms bo'lgan impulslar kelmoqda, kontroller sikli esa 15–20 ms. Impulslarni yo'qotmasdan hisoblash uchun qaysi yechim to'g'ri?",
+   "a": [
+    "Impulslarni tezkor hisoblagich (HSC) kirishi yoki apparat uzilishi orqali qabul qilish",
+    "Kirish filtrining vaqt doimiysini 20 ms gacha oshirib, impulslarni silliqlash",
+    "Datchikni analog kirish moduliga ulab, signal sathini har siklda o'qish",
+    "Dasturdagi hisoblash bloklarini dastur oxiriga ko'chirib, sikl tartibini o'zgartirish"
+   ],
+   "e": "Sikldan qisqa impuls jarayon tasviriga tushmay qolishi mumkin, tezkor hisoblagich esa impulslarni sikldan mustaqil apparat darajasida sanaydi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "12 razryadli analog-raqamli o'zgartkich (ARO') kirishiga 0–10 V signal beriladi. Uning kvantlash qadami (ajrata olish qobiliyati) taxminan qancha?",
+   "a": [
+    "2,44 mV",
+    "0,83 V",
+    "9,77 mV",
+    "0,15 mV"
+   ],
+   "e": "2¹² = 4096 kvantlash pog'onasi bo'lgani uchun 10 V / 4096 ≈ 2,44 mV; 9,77 mV 10 razryadli o'zgartkichga to'g'ri keladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Xalqaro IEC 61131-3 standartiga ko'ra PLK dasturlash tillariga qaysi guruh kiradi?",
+   "a": [
+    "LD, FBD, ST, IL, SFC",
+    "LD, FBD, C++, Python, SFC",
+    "HTML, ST, IL, LD, FBD",
+    "SQL, LD, FBD, ST, Java"
+   ],
+   "e": "IEC 61131-3 rele-kontakt sxemalari (LD), funksional bloklar (FBD), strukturalangan matn (ST), ko'rsatmalar ro'yxati (IL) va ketma-ket funksional diagramma (SFC) tillarini belgilaydi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Kontrollerda \"watchdog\" (nazorat taymeri) qanday vazifani bajaradi?",
+   "a": [
+    "Dastur sikli belgilangan vaqtda yakunlanmasa, kontrollerni xavfsiz holatga o'tkazadi",
+    "Dastur bajarilish vaqtini qisqartirish uchun sikl davomiyligini avtomatik kamaytiradi",
+    "Kontroller soatini aniq vaqt serveri bilan muntazam sinxronlab turadi",
+    "Kirish signallaridagi impulsli xalaqitlarni filtrlab, kontaktlar titrashini bostiradi"
+   ],
+   "e": "Watchdog taymer dasturning osilib qolishini aniqlaydi va chiqishlarni oldindan belgilangan xavfsiz holatga o'tkazadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "RS-485 interfeysining RS-232 ga nisbatan sanoatda keng qo'llanilishining asosiy sababi qaysi?",
+   "a": [
+    "Differensial uzatish tufayli xalaqitbardosh va bir liniyaga ko'p qurilma ulanadi",
+    "U har bir qurilmaga alohida sim juftligini ajratib, to'qnashuvlarni yo'qotadi",
+    "U ma'lumotlarni faqat optik tolali kabel orqali uzatishga mo'ljallangan",
+    "Unda signal yerga nisbatan uzatiladi, shuning uchun ekran talab qilinmaydi"
+   ],
+   "e": "RS-485 ikki sim o'rtasidagi kuchlanish farqini uzatadi, bu umumiy xalaqitlarni bostiradi va 1200 m gacha ko'p nuqtali tarmoq tuzishga imkon beradi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "RS-485 liniyasining ikki chekka uchiga taxminan 120 Om li rezistor ulanishining sababi nima?",
+   "a": [
+    "Liniya to'lqin qarshiligiga moslab, signalning uchlardan qaytishini bostirish",
+    "Liniyadagi tok kuchini cheklab, priyomnik-uzatkichni qisqa tutashuvdan himoyalash",
+    "Uzun liniyada kuchlanish tushuvini kompensatsiyalab, signal sathini oshirish",
+    "Ekranni yerga ulash uchun chekli qarshilik hosil qilib, aylanma toklarni yo'qotish"
+   ],
+   "e": "Terminator rezistor kabelning to'lqin qarshiligiga teng bo'lib, uzatilgan signal energiyasini yutadi va akslanishni oldini oladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Modbus RTU tarmog'ida master qurilma qaysi funksiya kodi bilan slave qurilmaning saqlanuvchi (holding) registrlarini o'qiydi?",
+   "a": [
+    "03",
+    "01",
+    "05",
+    "16"
+   ],
+   "e": "03 — holding registrlarni o'qish; 01 — coil o'qish, 05 — bitta coil yozish, 16 — bir nechta registrni yozish funksiyasidir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "HART protokolining an'anaviy 4–20 mA kanaliga nisbatan afzalligi nimada?",
+   "a": [
+    "Analog signal saqlangan holda, shu juft sim orqali raqamli sozlash va diagnostika ma'lumotlarini almashish mumkin",
+    "Analog signal butunlay raqamli signal bilan almashtiriladi va o'zgartkich ta'minoti alohida kabeldan beriladi",
+    "Bir juft simga 247 tagacha o'zgartkichni ulab, ularning har biridan 4–20 mA signal olish mumkin",
+    "U simsiz aloqa protokoli bo'lgani uchun kabel tortish ehtiyoji to'liq yo'qoladi"
+   ],
+   "e": "HART chastotali modulyatsiyalangan raqamli signalni (1200/2200 Hz) 4–20 mA tok ustiga qo'shib uzatadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rostlash qonunlariga oid to'g'ri fikrlarni tanlang: 1) D-qism og'ish o'zgarish tezligiga javob beradi; 2) proporsionallik zonasi kamaytirilsa kuchaytirish ortadi; 3) P-rostlagich statik obyektda qoldiq og'ish qoldiradi; 4) ikki pozitsiyali rostlashda kattalik doimo topshiriq atrofida tebranib turadi; 5) I-qism kiritish tizim barqarorlik zaxirasini oshiradi.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Integral qism faza kechikishini kiritadi va barqarorlik zaxirasini kamaytiradi, qolgan fikrlar to'g'ri."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Modbus RTU tarmog'iga oid to'g'ri fikrlarni tanlang: 1) almashinuvni faqat master boshlaydi; 2) slave manzili 1 dan 247 gacha bo'ladi; 3) slave so'ralmagan holda ma'lumot yubora oladi; 4) kadr butunligi CRC nazorat summasi bilan tekshiriladi; 5) bir segmentda ikkita bir xil manzilli slave bo'lishi mumkin; 6) 0 manzil keng tarqatma (broadcast) xabar uchun ishlatiladi.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "Modbus RTU master–slave protokoli bo'lib, slave faqat so'rovga javob beradi, manzillar esa takrorlanmasligi shart."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "PLK da analog kirish moduliga oid to'g'ri fikrlarni tanlang: 1) signalni raqamli filtrlash shovqin ta'sirini kamaytiradi; 2) ARO' razryadi qancha ko'p bo'lsa, kvantlash qadami shuncha kichik; 3) analog kirish moduli diskret datchiklarni ulash uchun mo'ljallangan; 4) modul unifikatsiyalangan tok yoki kuchlanish signalini raqamga aylantiradi; 5) 4–20 mA kirishda 3,6 mA dan kichik tok liniya uzilishi deb baholanishi mumkin.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "e": "Analog modul uzluksiz signallar uchun mo'ljallangan, diskret datchiklar esa diskret kirish moduliga ulanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Sanoat avtomatikasidagi ma'lumot uzatish interfeysi/protokoli: 1) Profibus DP; 2) Modbus TCP; 3) HART; 4) CAN; va ularning xususiyati: a) RS-485 fizik qatlamiga asoslangan, master va taqsimlangan periferiya o'rtasidagi tezkor maydon shinasi; b) Ethernet tarmog'ida 502-portdan foydalanadi; c) dastlab avtomobil elektronikasi uchun yaratilgan, xabarlar ustuvorlik bilan arbitraj qilinadi; d) 4–20 mA signal ustiga FSK raqamli signalni qo'shadi. Moslashtiring.",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Profibus DP — RS-485 asosidagi taqsimlangan periferiya shinasi, Modbus TCP — 502-port, HART — FSK, CAN esa avtomobil shinasidan kelib chiqqan."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Modbus funksiya kodini vazifasiga moslashtiring: 1) 01; 2) 04; 3) 06; 4) 16; va a) diskret chiqishlar (coil) holatini o'qish; b) bitta saqlanuvchi registrga yozish; c) bir nechta saqlanuvchi registrlarga yozish; d) kirish registrlarini (input registers) o'qish.",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "Modbus spetsifikatsiyasida 01 — coil o'qish, 04 — input register o'qish, 06 — bitta registr yozish, 16 — ko'p registr yozish funksiyalaridir."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Rostlagich tashkil etuvchisini uning ta'siriga moslashtiring: 1) P; 2) I; 3) D; 4) ikki pozitsiyali; va a) og'ishning vaqt bo'yicha yig'indisiga ta'sir qilib, statik xatolikni yo'qotadi; b) og'ish qiymatiga proporsional ta'sir beradi; c) chiqish faqat ikki qiymat qabul qiladi, kattalik doimiy tebranadi; d) og'ish o'zgarish tezligiga ta'sir qilib, jarayonni oldindan sezadi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "P-qism og'ishga, I-qism og'ish integraliga, D-qism og'ish hosilasiga javob beradi, ikki pozitsiyali rostlagich esa rele kabi ishlaydi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Zigler–Nikols (kritik kuchaytirish) usulida PID-rostlagichni sozlash ketma-ketligini belgilang: 1) tizimda so'nmaydigan doimiy tebranish hosil bo'lguncha Kp ni asta oshirish; 2) jadval bo'yicha Kp, Ti, Td qiymatlarini hisoblab kiritish; 3) kritik kuchaytirish va tebranish davrini qayd qilish; 4) integral va differensial qismlarni o'chirib, rostlagichni faqat P-rejimga o'tkazish.",
+   "a": [
+    "4, 1, 3, 2",
+    "1, 4, 3, 2",
+    "4, 3, 1, 2",
+    "4, 1, 2, 3"
+   ],
+   "e": "Avval faqat P-rejim yoqiladi, kritik tebranish topiladi, uning parametrlari qayd etilib, so'ng jadval bo'yicha sozlamalar hisoblanadi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "RS-485 orqali Modbus RTU tarmog'ini ishga tushirish ketma-ketligini belgilang: 1) master dasturida so'rovlar jadvalini tuzib, almashinuvni tekshirish; 2) qurilmalarni bitta \"zanjir\" (daisy chain) bo'ylab o'ralgan juft kabel bilan ulash; 3) har bir slave qurilmaga noyob manzil va bir xil tezlik, juftlik parametrlarini berish; 4) liniyaning ikki chekka uchiga terminator rezistorlarni ulash.",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Avval fizik qatlam (kabel, terminatorlar), so'ng qurilmalar parametrlari va oxirida master tomonidan almashinuv tekshiriladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "PLK siklidagi jarayonlarni to'g'ri ketma-ketlikda joylang: 1) kirish modullari holatini kirish jarayon tasviriga yozish; 2) foydalanuvchi dasturini bajarish; 3) ichki diagnostika va aloqa so'rovlariga xizmat ko'rsatish; 4) chiqish tasvirini fizik chiqishlarga uzatish.",
+   "a": [
+    "1, 2, 4, 3",
+    "2, 1, 4, 3",
+    "1, 4, 2, 3",
+    "3, 2, 1, 4"
+   ],
+   "e": "PLK siklida avval kirishlar o'qiladi, dastur bajariladi, chiqishlar yangilanadi va qolgan vaqtda xizmat vazifalari bajariladi."
+  },
+  {
+   "b": "Avtomatikaning texnik vositalari",
+   "q": "Operator paneli (HMI) va SCADA tizimining odatiy funksiyalarini tanlang: 1) himoya blokirovkalarini datchik bilan kontrollersiz bevosita bajarish; 2) avariya va ogohlantirish xabarlarini qayd etish; 3) parametrlar tarixini (trendlarni) arxivlash; 4) operatorga topshiriq va rejimlarni o'zgartirish imkonini berish; 5) texnologik jarayonni mnemosxemada vizuallashtirish; 6) datchik signalini fizik kattalikka birlamchi o'zgartirish.",
+   "a": [
+    "2, 3, 4, 5",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5",
+    "1, 2, 3, 6"
+   ],
+   "e": "SCADA/HMI yuqori sath vositasi bo'lib, kuzatish, arxivlash va boshqarish funksiyalarini bajaradi; birlamchi o'zgartirish datchikda, himoyalar esa kontrollerda amalga oshiriladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Strelkali asbob shkalasida aniqlik klassi doira ichiga olinmagan \"1,5\" raqami bilan belgilangan. Bu belgi nimani bildiradi?",
+   "a": [
+    "Keltirilgan asosiy xatolik normlash qiymatining ±1,5 % idan oshmaydi",
+    "O'lchangan qiymatga nisbatan nisbiy xatolik ±1,5 % idan oshmaydi",
+    "Absolyut xatolik shkalaning 1,5 ta bo'lagidan oshmaydi",
+    "Qo'shimcha xatolik har 10 °C uchun 1,5 % ni tashkil etadi"
+   ],
+   "e": "Doirasiz son bilan belgilangan klass keltirilgan xatolikni, ya'ni absolyut xatolikning normlash qiymatiga foiz nisbatini cheklaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Asbob shkalasidagi aniqlik klassi raqami doira (aylana) ichiga olib yozilgan. Bu holda qaysi xatolik normalangan?",
+   "a": [
+    "Ko'rsatishga nisbatan olingan nisbiy xatolik",
+    "O'lchash chegarasiga keltirilgan xatolik",
+    "Shkala uzunligiga keltirilgan xatolik",
+    "Asbobning qo'shimcha harorat xatoligi"
+   ],
+   "e": "Doira ichidagi klass belgisi nisbiy xatolik chegarasini bildiradi va u shkalaning istalgan nuqtasida bir xil bo'ladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "O'lchash chegarasi 300 V bo'lgan 1,5 klassli voltmetr 90 V ni ko'rsatmoqda. O'lchashning eng katta nisbiy xatoligi qancha bo'lishi mumkin?",
+   "a": [
+    "±5,0 %",
+    "±1,5 %",
+    "±4,5 %",
+    "±0,5 %"
+   ],
+   "e": "Δ = 1,5 · 300/100 = 4,5 V, δ = 4,5/90 · 100 = 5 %; 1,5 % javobi klassni nisbiy xatolik deb olish xatosidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "O'lchash chegarasi 1,6 MPa bo'lgan 2,5 klassli manometrning ruxsat etilgan absolyut xatoligi qancha?",
+   "a": [
+    "±0,04 MPa",
+    "±0,025 MPa",
+    "±0,4 MPa",
+    "±0,0016 MPa"
+   ],
+   "e": "Δ = γ · XN / 100 = 2,5 · 1,6 / 100 = 0,04 MPa."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Taxminan 8 A tokni o'lchash uchun quyidagi ampermetrlardan qaysi biri eng kichik absolyut xatolik beradi?",
+   "a": [
+    "1,0 klass; 0–10 A",
+    "0,5 klass; 0–50 A",
+    "0,2 klass; 0–100 A",
+    "1,5 klass; 0–15 A"
+   ],
+   "e": "Absolyut xatoliklar mos ravishda 0,1; 0,25; 0,2 va 0,225 A, demak kichik klassli bo'lsa ham chegarasi mos asbob aniqroq o'lchaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Raqamli voltmetrning aniqlik klassi 0,1/0,05 ko'rinishida berilgan, o'lchash chegarasi 10 V. U 2 V ni ko'rsatganda nisbiy xatolik chegarasi qancha?",
+   "a": [
+    "±0,30 %",
+    "±0,15 %",
+    "±0,10 %",
+    "±0,25 %"
+   ],
+   "e": "δ = c + d(Xk/x − 1) = 0,1 + 0,05 · (10/2 − 1) = 0,3 %."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Multimetr pasportida doimiy kuchlanish uchun xatolik \"±(0,5 % o'lchangan qiymatdan + 2 birlik kichik razryad)\" deb berilgan. 20 V diapazonda (ajrata olish 0,01 V) asbob 12,00 V ni ko'rsatdi. Absolyut xatolik chegarasi qancha?",
+   "a": [
+    "±0,08 V",
+    "±0,06 V",
+    "±0,12 V",
+    "±0,10 V"
+   ],
+   "e": "Δ = 0,005 · 12,00 + 2 · 0,01 = 0,06 + 0,02 = 0,08 V; 0,06 V birlik razryad xatosini hisobga olmaslik natijasidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Asbob 101,5 °C ni ko'rsatdi, namunaviy termometr bo'yicha haqiqiy harorat 100,0 °C. Shu nuqta uchun tuzatma qancha?",
+   "a": [
+    "−1,5 °C",
+    "+1,5 °C",
+    "−1,48 %",
+    "+1,5 %"
+   ],
+   "e": "Absolyut xatolik Δ = 101,5 − 100,0 = +1,5 °C, tuzatma esa unga teng va qarama-qarshi ishorali, ya'ni −1,5 °C."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Shkalali asboblar uchun o'lchanayotgan kattalikni shkalaning qaysi qismida o'qish tavsiya etiladi va nima uchun?",
+   "a": [
+    "Shkalaning oxirgi uchdan bir qismida, chunki nisbiy xatolik ko'rsatish o'lchash chegarasiga yaqinlashgani sari kamayadi",
+    "Shkalaning boshlang'ich qismida, chunki strelka kichik og'ishlarda prujina ta'sirida aniqroq to'xtaydi",
+    "Shkalaning o'rtasida, chunki keltirilgan xatolik faqat shu qismda klassga teng bo'ladi",
+    "Shkalaning istalgan joyida, chunki nisbiy xatolik shkala bo'ylab o'zgarmas bo'ladi"
+   ],
+   "e": "Keltirilgan xatolik normalanganda absolyut xatolik o'zgarmas, shuning uchun ko'rsatish katta bo'lganda nisbiy xatolik kichik bo'ladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bir xil sharoitda takroriy o'lchashlarda o'zgarmas qoladigan yoki ma'lum qonuniyat bo'yicha o'zgaradigan xatolik qanday ataladi?",
+   "a": [
+    "Sistematik xatolik",
+    "Tasodifiy xatolik",
+    "Qo'pol xatolik",
+    "Dinamik xatolik"
+   ],
+   "e": "Sistematik xatolik takroriy o'lchashlarda saqlanadi, shuning uchun uni tuzatma kiritib kamaytirish mumkin."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bir xil kattalik besh marta o'lchandi: 10,2; 10,4; 10,1; 10,3; 10,5 (birliklarda). O'rtacha arifmetik qiymatning o'rtacha kvadratik og'ishi (standart noaniqligi) taxminan qancha?",
+   "a": [
+    "0,071",
+    "0,158",
+    "0,141",
+    "0,032"
+   ],
+   "e": "s = √(0,10/4) ≈ 0,158, o'rtacha qiymatniki esa s/√n = 0,158/√5 ≈ 0,071; 0,141 natija n ga bo'lish xatosidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Takroriy o'lchashlar natijalarini qayta ishlashda qaysi qoida asosida qo'pol xatoli (keskin farqli) natija chiqarib tashlanadi?",
+   "a": [
+    "Natijaning o'rtachadan og'ishi o'rtacha kvadratik og'ishning uch baravaridan oshsa",
+    "Natija o'rtacha qiymatdan har qanday miqdorda katta bo'lsa",
+    "Natija asbobning aniqlik klassiga teng xatolikdan kichik bo'lsa",
+    "Natija ketma-ketlikdagi birinchi yoki oxirgi o'lchash bo'lsa"
+   ],
+   "e": "Normal taqsimotda natijalarning 99,7 % i ±3σ oralig'ida yotadi, undan chiqqan natija qo'pol xato deb baholanadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ichki qarshiligi 100 kOm bo'lgan voltmetr 10 V manbaga ulangan ikkita ketma-ket 100 kOm li rezistordan birining kuchlanishini o'lchamoqda. Voltmetr nimani ko'rsatadi?",
+   "a": [
+    "3,33 V",
+    "5,00 V",
+    "6,67 V",
+    "2,50 V"
+   ],
+   "e": "Voltmetr rezistorga parallel ulanib 50 kOm hosil qiladi: U = 10 · 50/150 ≈ 3,33 V; bu metod (asbob ta'siri) xatoligining namunasidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Tok I va qarshilik R ni o'lchab, quvvat P = I²R formulasi bilan topildi. Tokning nisbiy xatoligi 1 %, qarshiliknikidan 0,5 %. Quvvatning eng katta nisbiy xatoligi qancha?",
+   "a": [
+    "2,5 %",
+    "1,5 %",
+    "1,0 %",
+    "0,5 %"
+   ],
+   "e": "Ko'paytma va darajada nisbiy xatoliklar daraja ko'rsatkichiga ko'paytirilib qo'shiladi: δP = 2 · 1 + 0,5 = 2,5 %."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Asbobning ko'rsatishi qiyoslash vaqtida o'lchanayotgan kattalik qiymatiga bog'liq bo'lmagan holda doimo 0,2 birlikka siljigan bo'lsa, bu xatolik qanday turga kiradi?",
+   "a": [
+    "Additiv (nol siljishi) xatolik",
+    "Multiplikativ (sezgirlik) xatolik",
+    "Chiziqsizlik xatoligi",
+    "Gisterezis (variatsiya) xatoligi"
+   ],
+   "e": "Additiv xatolik butun diapazonda o'zgarmas bo'ladi, multiplikativ xatolik esa o'lchanayotgan qiymatga proporsional o'sadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Asbobni normal sharoitdan farqli muhit haroratida ishlatganda paydo bo'ladigan xatolik qanday ataladi?",
+   "a": [
+    "Qo'shimcha xatolik",
+    "Asosiy xatolik",
+    "Qo'pol xatolik",
+    "Sub'ektiv xatolik"
+   ],
+   "e": "Asosiy xatolik normal sharoitda aniqlanadi, ta'sir etuvchi kattaliklar normal qiymatidan chiqqanda esa qo'shimcha xatolik qo'shiladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Aniqlik klassiga oid to'g'ri fikrlarni tanlang: 1) aniqlik klassi asbobning umumlashtirilgan metrologik tavsifidir; 2) keltirilgan xatolik normalangan asbobda nisbiy xatolik shkala bo'ylab o'zgarmas bo'ladi; 3) klass raqami qancha kichik bo'lsa, asbob shuncha aniq; 4) aniqlik klassi ruxsat etilgan asosiy xatolik chegarasini belgilaydi; 5) aniqlik klassi har bir aniq o'lchash natijasining haqiqiy xatoligiga teng.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 3",
+    "1, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Klass faqat ruxsat etilgan xatolik chegarasini ko'rsatadi; keltirilgan xatolik normalanganda nisbiy xatolik ko'rsatish kamaygan sari ortadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Sistematik xatoliklarga misol bo'la oladiganlarini tanlang: 1) voltmetr ichki qarshiligining zanjirga ta'siri; 2) operatorning bir marta noto'g'ri yozib olishi; 3) termojuft erkin uchlari haroratining hisobga olinmagani; 4) strelkaning nol holatdan siljib qolganligi; 5) tarmoqdagi tasodifiy impulsli xalaqit.",
+   "a": [
+    "1, 3, 4",
+    "1, 4, 5",
+    "2, 3, 4",
+    "1, 3, 5"
+   ],
+   "e": "Nol siljishi, kompensatsiya qilinmagan erkin uchlar va asbobning zanjirga ta'siri doimiy yoki qonuniyatli xatolik beradi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Takroriy o'lchash natijalarini qayta ishlashda to'g'ri harakatlarni tanlang: 1) qo'pol xatoli natijalarni tekshirib chiqarib tashlash; 2) eng katta va eng kichik natijalarni har doim tashlab yuborish; 3) noaniqlikni hisoblamasdan faqat oxirgi o'lchashni qabul qilish; 4) ma'lum sistematik xatoliklarga tuzatma kiritish; 5) natijani noaniqlik bilan birga yozish; 6) o'rtacha arifmetik qiymatni hisoblash.",
+   "a": [
+    "1, 4, 5, 6",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5",
+    "1, 2, 5, 6"
+   ],
+   "e": "Chetki natijalar faqat statistik mezon bo'yicha qo'pol deb topilsagina chiqariladi, natija esa doimo noaniqligi bilan yoziladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Xatolik turini uning ifodasiga moslashtiring: 1) absolyut; 2) nisbiy; 3) keltirilgan; 4) tuzatma; va a) −Δ; b) Δ/x · 100 %; c) Δ/XN · 100 %; d) x − Xh.",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Absolyut xatolik — o'lchangan va haqiqiy qiymat farqi, nisbiy — o'lchangan qiymatga, keltirilgan — normlash qiymatiga nisbat, tuzatma esa teskari ishorali absolyut xatolik."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Aniqlik klassining shkaladagi belgisini ma'nosiga moslashtiring: 1) 1,5; 2) doiradagi 1,5; 3) ostida \"∨\" belgisi bo'lgan 1,5; 4) 0,05/0,02; va a) shkala uzunligiga keltirilgan xatolik; b) o'lchash chegarasiga keltirilgan xatolik; c) ko'rsatishga nisbatan nisbiy xatolik; d) nisbiy xatolik ikki hadli formula bilan beriladi.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Belgilash usuli xatolik qanday normalanganini ko'rsatadi: chegaraga, ko'rsatishga, shkala uzunligiga yoki c/d formula bo'yicha."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Xatolik manbasini misolga moslashtiring: 1) asbob xatoligi; 2) metod xatoligi; 3) sub'ektiv xatolik; 4) qo'shimcha xatolik; va a) ampermetr ulanganda zanjir qarshiligining ortishi; b) asbob ichki mexanizmidagi ishqalanish va ishlab chiqarish nuqsonlari; c) strelkali asbob shkalasini qiya qarab o'qish (parallaks); d) asbobni ruxsat etilgandan yuqori haroratda ishlatish.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Xatoliklar manbasiga ko'ra asbob, metod, operator (sub'ektiv) va tashqi sharoit ta'siri xatoliklariga bo'linadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ko'p marta o'lchash natijasini qayta ishlash ketma-ketligini belgilang: 1) qo'pol xatoli natijalarni aniqlab chiqarib tashlash; 2) o'rtacha qiymat va uning standart noaniqligini hisoblash; 3) natijalarga ma'lum sistematik xatoliklar tuzatmasini kiritish; 4) natijani ishonchlilik oralig'i bilan yozish.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval sistematik tuzatmalar kiritiladi, so'ng qo'pol xatolar chiqariladi, statistik tavsiflar hisoblanadi va natija noaniqlik bilan yoziladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Asbobni namunaviy asbob bilan solishtirib qiyoslash (taqqoslash) ketma-ketligini belgilang: 1) shkalaning tekshiriladigan nuqtalarida avval ortib boruvchi, so'ng kamayib boruvchi yo'nalishda ko'rsatishlarni yozish; 2) asosiy xatolik va variatsiyani hisoblab, ruxsat etilgan qiymat bilan solishtirish; 3) qiyoslash natijasini bayonnomaga yozib, xulosa berish; 4) asbobni normal sharoitda ushlab turib, tashqi ko'rikdan o'tkazish.",
+   "a": [
+    "4, 1, 2, 3",
+    "1, 4, 2, 3",
+    "4, 2, 1, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Tashqi ko'rik va sharoitni ta'minlash, ko'rsatishlarni olish, xatolikni hisoblash va hujjatlashtirish qiyoslashning mantiqiy tartibidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ampermetr–voltmetr usulida rezistor qarshiligini o'lchash ketma-ketligini belgilang: 1) R = U/I formula bo'yicha qarshilikni hisoblash va metod xatoligini baholash; 2) zanjirga kuchlanish berib, asboblar ko'rsatishini yozib olish; 3) o'lchanadigan qarshilik kattaligiga qarab voltmetrni rezistorga bevosita yoki ampermetr bilan birga ulash sxemasini tanlash; 4) tanlangan sxemani mos o'lchash chegarali asboblar bilan yig'ib, ulanishlarni tekshirish.",
+   "a": [
+    "3, 4, 2, 1",
+    "4, 3, 2, 1",
+    "3, 2, 4, 1",
+    "3, 4, 1, 2"
+   ],
+   "e": "Avval sxema tanlanadi, so'ng u yig'ilib tekshiriladi, o'lchash bajariladi va oxirida natija hisoblanib, metod xatoligi baholanadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Asbobning sezgirligi qanday aniqlanadi?",
+   "a": [
+    "Chiqish signali o'zgarishining uni keltirib chiqargan o'lchanayotgan kattalik o'zgarishiga nisbati bilan",
+    "O'lchash diapazoni yuqori chegarasining shkaladagi bo'laklar soniga nisbati bilan",
+    "Asbob ko'rsatishi o'zgara boshlaydigan eng kichik kirish kattaligi bilan",
+    "Ruxsat etilgan absolyut xatolikning o'lchash chegarasiga nisbati bilan"
+   ],
+   "e": "Sezgirlik S = Δy/Δx; ikkinchi variant bo'lak qiymatini, uchinchisi sezgirlik ostonasini ta'riflaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Milliampermetr strelkasi tok 5 mA ga o'zgarganda 25 bo'lakka og'adi. Asbob shkalasining bo'lak qiymati qancha?",
+   "a": [
+    "0,2 mA/bo'lak",
+    "5 bo'lak/mA",
+    "0,5 mA/bo'lak",
+    "125 mA/bo'lak"
+   ],
+   "e": "Sezgirlik S = 25/5 = 5 bo'lak/mA, bo'lak qiymati esa unga teskari: C = 1/S = 0,2 mA/bo'lak."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "O'lchash chegarasi 150 V va shkalasi 75 bo'lakdan iborat voltmetr strelkasi 43-bo'lakda turibdi. Kuchlanish qancha?",
+   "a": [
+    "86 V",
+    "43 V",
+    "64,5 V",
+    "21,5 V"
+   ],
+   "e": "Bo'lak qiymati 150/75 = 2 V, ko'rsatish 43 · 2 = 86 V."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Diapazoni 0–100 kPa bo'lgan manometrni 50 kPa nuqtada qiyoslashda bosim oshirib borilganda 49,6 kPa, kamaytirilganda 50,3 kPa ko'rsatdi. Keltirilgan variatsiya qancha?",
+   "a": [
+    "0,7 %",
+    "0,4 %",
+    "0,3 %",
+    "1,4 %"
+   ],
+   "e": "Variatsiya — bir nuqtada ikki yo'nalishdagi ko'rsatishlar farqi: (50,3 − 49,6)/100 · 100 % = 0,7 %."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Asbobning \"sezgirlik ostonasi\" deganda nima tushuniladi?",
+   "a": [
+    "Ko'rsatishda sezilarli o'zgarish keltirib chiqaradigan o'lchanayotgan kattalikning eng kichik o'zgarishi",
+    "Asbob ko'rsatishi o'lchash diapazonining yuqori chegarasiga yetadigan kirish kattaligi qiymati",
+    "Ko'rsatish o'zgarishining kirish kattaligi o'zgarishiga nisbati bilan aniqlanadigan tavsif",
+    "Asbobni shikastlamasdan unga berish mumkin bo'lgan eng katta o'ta yuklanish qiymati"
+   ],
+   "e": "Sezgirlik ostonasidan kichik o'zgarishlarni asbob qayd eta olmaydi; uchinchi variant sezgirlikning o'zi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ichki qarshiligi 0,9 Om va o'lchash chegarasi 1 A bo'lgan ampermetr bilan 10 A gacha tokni o'lchash uchun qanday shunt kerak?",
+   "a": [
+    "0,1 Om",
+    "0,09 Om",
+    "9 Om",
+    "8,1 Om"
+   ],
+   "e": "n = 10, Rsh = RA/(n − 1) = 0,9/9 = 0,1 Om; 0,09 Om javobi RA/n deb olish xatosidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ichki qarshiligi 2 kOm va o'lchash chegarasi 10 V bo'lgan voltmetrning chegarasini 100 V ga kengaytirish uchun qanday qo'shimcha rezistor kerak?",
+   "a": [
+    "18 kOm, ketma-ket ulanadi",
+    "20 kOm, ketma-ket ulanadi",
+    "18 kOm, parallel ulanadi",
+    "222 Om, shunt sifatida"
+   ],
+   "e": "Rq = RV(n − 1) = 2 · 9 = 18 kOm va u voltmetrga ketma-ket ulanadi; parallel ulanadigan element ampermetr shuntidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Magnitoelektrik tizimli asbobning o'ziga xos xususiyati qaysi?",
+   "a": [
+    "Shkalasi tekis, yuqori sezgir, ammo to'g'rilagichsiz faqat doimiy tokda ishlaydi",
+    "Shkalasi kvadratik, o'zgaruvchan va doimiy tokda bir xil yaxshi ishlaydi",
+    "Iste'mol quvvati katta, shu sababli asosan quvvat va energiya hisobida qo'llanadi",
+    "Tarkibida harakatlanuvchi g'altak bo'lmay, ferromagnit o'zak tortilishi bilan ishlaydi"
+   ],
+   "e": "Magnitoelektrik mexanizmda burovchi moment tokka proporsional va tok yo'nalishiga bog'liq, shuning uchun u doimiy tok uchun mo'ljallangan."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "O'rtacha qiymatga javob beradigan, ammo sinusoidal kuchlanishning ta'sir etuvchi qiymatida darajalangan voltmetr bilan amplitudasi 10 V bo'lgan simmetrik to'g'ri burchakli (meandr) kuchlanish o'lchandi. Asbob nimani ko'rsatadi?",
+   "a": [
+    "Taxminan 11,1 V",
+    "Taxminan 10,0 V",
+    "Taxminan 7,07 V",
+    "Taxminan 6,37 V"
+   ],
+   "e": "Meandrning o'rtacha to'g'rilangan qiymati 10 V, asbob uni sinus uchun shakl koeffitsienti 1,11 ga ko'paytiradi; haqiqiy ta'sir etuvchi qiymat esa 10 V, shu bois \"True RMS\" asbob kerak."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Harorat datchigining vaqt doimiysi 20 s. Harorat sakrab o'zgargandan so'ng datchik ko'rsatishi taxminan qachon o'zgarishning 95 % iga yetadi?",
+   "a": [
+    "≈ 60 s",
+    "≈ 20 s",
+    "≈ 40 s",
+    "≈ 95 s"
+   ],
+   "e": "Birinchi tartibli inersion bo'g'in 3τ vaqtda o'zgarishning taxminan 95 % iga yetadi: 3 · 20 = 60 s; τ vaqtda esa atigi 63 %."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Raqamli voltmetrning kirish qarshiligi strelkali magnitoelektrik voltmetrnikidan ancha katta (odatda 10 MOm atrofida) bo'lishining amaliy ahamiyati nimada?",
+   "a": [
+    "Yuqori qarshilikli zanjirlarda o'lchashda asbobning zanjirga ta'siri tufayli metod xatoligi kamayadi",
+    "Kirish qarshiligi katta bo'lgani uchun asbob katta toklarni ham shuntsiz o'lchay oladi",
+    "Asbob induktiv xalaqitlarga mutlaqo sezgir bo'lmay qoladi va ekranlash talab etilmaydi",
+    "Asbobning aniqlik klassi kirish qarshiligi ortgani sari avtomatik ravishda yaxshilanadi"
+   ],
+   "e": "Voltmetr qarshiligi o'lchanayotgan qism qarshiligidan qanchalik katta bo'lsa, u zanjir rejimini shunchalik kam o'zgartiradi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bosim o'zgartkichining o'lchash diapazoni 0–2,5 MPa, lekin u 0–6 MPa gacha sozlanishi (qayta konfiguratsiya qilinishi) mumkin. Bu ikki ko'rsatkich qanday ataladi?",
+   "a": [
+    "Sozlangan o'lchash diapazoni va yuqori chegaraning eng katta qiymati (diapazonni qayta sozlash imkoniyati)",
+    "Ko'rsatish diapazoni va o'lchash diapazoni, bunda ko'rsatish diapazoni doimo kichik bo'ladi",
+    "Sezgirlik ostonasi va o'ta yuklanishga chidamlilik chegarasi",
+    "Asosiy xatolik va qo'shimcha xatolik normalanadigan diapazonlar"
+   ],
+   "e": "Zamonaviy o'zgartkichlarda yuqori chegara (URL) doirasida o'lchash diapazoni (span) qayta sozlanadi, bunda xatolik normasi diapazon torayishi bilan ortishi mumkin."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Elektrodinamik tizimli o'lchash mexanizmi qaysi asbobda keng qo'llaniladi?",
+   "a": [
+    "Aktiv quvvatni o'lchovchi vattmetrda",
+    "Elektr energiyasini hisoblovchi induksion hisoblagichda",
+    "Izolyatsiya qarshiligini o'lchovchi megaommetrda",
+    "Yuqori kuchlanishni o'lchovchi elektrostatik voltmetrda"
+   ],
+   "e": "Elektrodinamik mexanizmda burovchi moment ikki g'altakdagi toklar ko'paytmasiga va ular orasidagi faza siljishiga bog'liq, bu P = UIcosφ ni o'lchash imkonini beradi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Tok qisqichlari (kleshchi) yordamida dvigatel faza tokini o'lchashda qanday xato ko'p uchraydi va natijani buzadi?",
+   "a": [
+    "Qisqich ichiga bir vaqtda ikki yoki uch faza simini birga olish",
+    "Qisqichni sim atrofida markazga yaqin joylashtirish",
+    "O'lchashni dvigatel barqaror rejimga o'tgandan keyin bajarish",
+    "Kutilayotgan tokdan yuqoriroq diapazonni tanlab o'lchashni boshlash"
+   ],
+   "e": "Uch fazali simlar birga olinganda toklarning geometrik yig'indisi nolga yaqin bo'ladi va asbob deyarli nol ko'rsatadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Elektromagnit tizimli ampermetrning shkalasi boshlang'ich qismida siqiq (notekis) bo'lishining sababi nima?",
+   "a": [
+    "Burovchi moment tok kvadratiga proporsional bo'lgani uchun",
+    "Burovchi moment tokka teskari proporsional bo'lgani uchun",
+    "Doimiy magnit maydoni shkala boshida kuchsizroq bo'lgani uchun",
+    "Qarshi ta'sir etuvchi prujina chiziqsiz bo'lgani uchun"
+   ],
+   "e": "Elektromagnit mexanizmda ferromagnit o'zakni tortuvchi kuch I² ga proporsional, shu sababli shkala kvadratik xarakterga ega."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "O'lchov asbobining normalanadigan metrologik tavsiflariga kiradiganlarini tanlang: 1) variatsiya; 2) sezgirlik; 3) korpus rangi va qadoqlash turi; 4) o'lchash diapazoni; 5) kafolat muddati; 6) asosiy xatolik chegarasi.",
+   "a": [
+    "1, 2, 4, 6",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "Metrologik tavsiflar o'lchash natijasi va xatoligiga ta'sir qiladi; kafolat muddati va qadoqlash esa metrologik emas, texnik-iqtisodiy ma'lumotlardir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "True RMS (haqiqiy ta'sir etuvchi qiymat) multimetri zarur bo'lgan holatlarni tanlang: 1) akkumulyator batareyasining doimiy kuchlanishini o'lchash; 2) kompyuter va LED yoritkichlar ta'minlanayotgan liniyada yuqori garmonikali tokni o'lchash; 3) chastota o'zgartkichi chiqishidagi kuchlanishni o'lchash; 4) sof sinusoidal tarmoq kuchlanishini o'lchash; 5) tiristorli rostlagich zanjiridagi tokni o'lchash.",
+   "a": [
+    "2, 3, 5",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Nosinusoidal signallarda o'rtacha qiymatga javob beradigan asbob katta xato beradi, sof sinus va doimiy kuchlanishda esa oddiy asbob ham yetarli."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Strelkali asboblardan to'g'ri foydalanish qoidalarini tanlang: 1) shkala ko'rsatkichini parallaksdan qochib, ko'zni strelkaga perpendikulyar holda o'qish; 2) o'lchashdan oldin strelkani korrektor bilan nolga keltirish; 3) noma'lum kattalikni eng kichik diapazondan boshlab o'lchash; 4) asbobni shkalada ko'rsatilgan ish holatida (gorizontal yoki vertikal) o'rnatish; 5) natijani shkalaning birinchi choragida o'qishga intilish.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "1, 2, 5",
+    "2, 3, 4"
+   ],
+   "e": "Noma'lum kattalik eng katta diapazondan boshlab o'lchanadi, natija esa shkalaning oxirgi qismida aniqroq bo'ladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "O'lchash mexanizmi tizimini uning asosiy qo'llanish sohasiga moslashtiring: 1) magnitoelektrik; 2) elektromagnit; 3) elektrodinamik; 4) induksion; va a) quvvatni o'lchash; b) doimiy tok va kuchlanishni yuqori aniqlikda o'lchash; c) o'zgaruvchan tokni o'lchovchi oddiy va mustahkam shit asboblari; d) o'zgaruvchan tok elektr energiyasini hisoblash.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Har bir tizim o'z burovchi moment hosil qilish prinsipiga ko'ra aniq turdagi o'lchashga moslashgan."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Metrologik tavsifni uning ta'rifiga moslashtiring: 1) sezgirlik; 2) bo'lak qiymati; 3) variatsiya; 4) o'lchash diapazoni; va a) bir nuqtada ortib va kamayib boruvchi yo'nalishlardagi ko'rsatishlar farqi; b) ruxsat etilgan xatolik normalangan qiymatlar sohasi; c) shkalaning qo'shni ikki belgisi orasidagi kattalik farqi; d) chiqish o'zgarishining kirish o'zgarishiga nisbati.",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "Ushbu tavsiflar asbobning metrologik xususiyatlarini to'liq ifodalaydi va pasportda normalanadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Kattalikni uni o'lchash uchun ishlatiladigan asbobga moslashtiring: 1) izolyatsiya qarshiligi; 2) kichik qarshiliklar (kontakt, chulg'am); 3) zanjirni uzmasdan o'zgaruvchan tok; 4) signal shakli va davri; va a) tok qisqichlari; b) mikroommetr yoki ikki ko'prikli (Tomson) sxema; c) megaommetr; d) ossillograf.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Har bir asbob o'lchanayotgan kattalik qiymati va xususiyatiga moslab yaratilgan."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Multimetr bilan zanjirdagi doimiy tokni o'lchash ketma-ketligini belgilang: 1) zanjirni uzib, multimetrni yuklamaga ketma-ket ulash; 2) ta'minotni yoqib, ko'rsatishni olish va kerak bo'lsa diapazonni kamaytirish; 3) zanjir ta'minotini o'chirish; 4) o'lchov simini tok o'lchash uyasiga ko'chirib, eng katta tok diapazonini tanlash.",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Tok o'lchashda xavfsizlik uchun avval ta'minot o'chiriladi, asbob tayyorlanadi, ketma-ket ulanadi va shundan keyingina zanjir yoqiladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Texnologik quvurga ko'rsatuvchi manometrni o'rnatish ketma-ketligini belgilang: 1) uch yo'lli kranni sekin ochib, ko'rsatishni o'qish; 2) manometrni kran orqali zichlovchi qistirma bilan burab o'rnatish; 3) manometr strelkasi nolda turganini va qiyoslash tamg'asi (plomba) muddatini tekshirish; 4) bosim olish nuqtasidagi uch yo'lli kran yopiqligini tekshirish.",
+   "a": [
+    "3, 4, 2, 1",
+    "4, 3, 2, 1",
+    "3, 2, 4, 1",
+    "3, 4, 1, 2"
+   ],
+   "e": "Yaroqsiz asbob o'rnatilmasligi uchun avval manometr tekshiriladi, so'ng kran yopiqligi aniqlanib, o'rnatiladi va bosim sekin beriladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Termojuftli o'lchash kanalini namunaviy kalibrator yordamida tekshirish ketma-ketligini belgilang: 1) xatolikni hisoblab, ruxsat etilgan chegara bilan solishtirish; 2) kalibratordan 0 mV berib, asbob erkin uchlar (qisqichlar) haroratini ko'rsatayotganiga ishonch hosil qilish — kompensatsiya ishlashini tekshirish; 3) termojuftni ikkilamchi asbobdan ajratib, o'rniga kalibratorni kompensatsion sim orqali ulash; 4) kalibratordan bir nechta nuqtada termo-EYuK berib, ko'rsatishlarni yozish.",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Kalibrator ulangandan so'ng asbob sozlamalari tekshiriladi, keyin signal berilib ko'rsatishlar olinadi va xatolik baholanadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Quvurdagi ishchi bosim 9 bar, bosim pulsatsiyalanadi. Ko'rsatuvchi manometrni qaysi o'lchash chegarasi bilan tanlash to'g'ri?",
+   "a": [
+    "0–16 bar",
+    "0–10 bar",
+    "0–40 bar",
+    "0–60 bar"
+   ],
+   "e": "O'zgaruvchan bosimda ishchi qiymat shkalaning 2/3 qismidan oshmasligi va 1/3 qismidan kam bo'lmasligi kerak: 9/16 ≈ 56 %."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Gidrostatik usulda ochiq rezervuardagi suv sathi o'lchanmoqda (ρ = 1000 kg/m³, g = 9,81 m/s²). Sath 0–4 m bo'lsa, bosim o'zgartkichining o'lchash diapazoni qanday sozlanadi?",
+   "a": [
+    "0–39,2 kPa",
+    "0–4,0 kPa",
+    "0–392 kPa",
+    "0–40,8 kPa"
+   ],
+   "e": "p = ρgh = 1000 · 9,81 · 4 ≈ 39 240 Pa ≈ 39,2 kPa."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ikki simli 4–20 mA o'zgartkichning ishlashi uchun kamida 12 V kerak, ta'minot bloki 24 V. Liniya va yuklamaning ruxsat etilgan eng katta jami qarshiligi qancha?",
+   "a": [
+    "600 Om",
+    "1200 Om",
+    "3000 Om",
+    "500 Om"
+   ],
+   "e": "Rmax = (24 − 12)/0,020 = 600 Om; hisob eng katta tok (20 mA) uchun bajariladi, aks holda signal yuqori qismda \"kesiladi\"."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bosimlar farqi o'zgartkichi sarf o'lchash uchun chiziqli chiqishda sozlangan (ildiz chiqarish funksiyasi yoqilmagan). Chiqish 25 % ni ko'rsatsa, sarf maksimal sarfning necha foizini tashkil etadi?",
+   "a": [
+    "50 %",
+    "25 %",
+    "6,25 %",
+    "12,5 %"
+   ],
+   "e": "Sarf √Δp ga proporsional: √0,25 = 0,5, ya'ni 50 %."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Termoqarshilikni o'lchovchi ikkilamchi asbobda o'lchov toki keragidan katta qilib tanlansa, qanday sistematik xatolik paydo bo'ladi?",
+   "a": [
+    "Sezgir elementning o'z-o'zidan qizishi hisobiga ko'rsatish ortiqcha bo'ladi",
+    "Ulovchi simlar qarshiligi kompensatsiyasi buzilib, ko'rsatish manfiy tomonga siljiydi",
+    "Termoqarshilik izolyatsiyasi teshilib, ko'rsatish nolga tushadi",
+    "Sezgir element sovib, ko'rsatish haqiqiy haroratdan kam bo'ladi"
+   ],
+   "e": "I²R quvvat sezgir elementni qizdiradi va u o'lchanayotgan muhitdan issiqroq bo'lib qoladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Harorat datchigining g'ilofi quvurga juda kam botirilgan (botirish chuqurligi yetarli emas). Qishda quvurdagi issiq suvni o'lchashda qanday xatolik kutiladi?",
+   "a": [
+    "Issiqlik g'ilof bo'ylab tashqariga oqib, ko'rsatish haqiqiy haroratdan past bo'ladi",
+    "Datchik atrof havo haroratini qo'shib, ko'rsatish haqiqiydan yuqori bo'ladi",
+    "Faqat datchikning vaqt doimiysi kamayadi, ko'rsatish to'g'ri qoladi",
+    "Datchik signali tebranib, o'rtacha qiymati o'zgarmaydi"
+   ],
+   "e": "Issiqlik o'tkazuvchanlik bo'yicha yo'qotish (stem conduction) tufayli sezgir element muhit haroratigacha qizimaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Diafragma va bosimlar farqi o'zgartkichi bilan sarf o'lchanmoqda. Plyus va minus impuls quvurlari adashib almashtirib ulangan. Asbob qanday ko'rsatadi?",
+   "a": [
+    "Oqim bo'lganda ham ko'rsatish nolda yoki noldan past (diapazondan pastga chiqish) bo'ladi",
+    "Ko'rsatish to'g'ri bo'ladi, faqat sarf yo'nalishi teskari belgisi bilan chiqadi",
+    "Ko'rsatish ikki baravar ortib, diapazon yuqori chegarasiga chiqadi",
+    "O'zgartkich signal o'rniga faqat HART orqali xato kodi beradi"
+   ],
+   "e": "Minus kamerada bosim katta bo'lgani uchun o'lchangan bosimlar farqi manfiy bo'ladi va 4 mA dan past signal hosil bo'ladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Gaz quvuridagi bosimlar farqi o'zgartkichining impuls quvurlari o'zgartkichdan pastga emas, balki undan yuqoriga — quvurga tomon nishab bilan yotqizilishining sababi nima?",
+   "a": [
+    "Gazdan ajralgan kondensat impuls quvurlarida to'planmay, quvurga qaytib oqib ketishi uchun",
+    "Impuls quvurlarida havo pufakchalari to'planib, gaz bosimini so'ndirishi uchun",
+    "O'zgartkichga gaz harorati tezroq yetib borib, harorat tuzatmasi kiritilishi uchun",
+    "Impuls quvurlari uzunligini qisqartirib, montaj xarajatini kamaytirish uchun"
+   ],
+   "e": "Gaz o'lchashda o'zgartkich bosim olish nuqtasidan yuqorida o'rnatiladi, shunda suyuqlik ustunlari hosil bo'lmaydi va xatolik yuzaga kelmaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bug' quvuridagi manometr oldiga sifon (halqasimon trubka) o'rnatilishining maqsadi nima?",
+   "a": [
+    "Sifonda kondensat to'planib, manometr mexanizmini issiq bug' ta'siridan himoya qiladi",
+    "Sifon bosim pulsatsiyasini to'liq yo'qotib, manometrni drossel vazifasidan ozod qiladi",
+    "Sifon bug' sarfini o'lchash imkonini berib, manometrni sarf o'lchagichga aylantiradi",
+    "Sifon manometr ko'rsatishiga kondensat ustuni tuzatmasini avtomatik kiritadi"
+   ],
+   "e": "Sifondagi suv to'sig'i yuqori haroratli bug'ning trubka prujinasiga bevosita ta'sir qilishiga yo'l qo'ymaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Portlash xavfli zonada ishlatiladigan o'lchov o'zgartkichida \"Ex ia\" markirovkasi bor. Bu qaysi himoya turini bildiradi?",
+   "a": [
+    "Uchqun xavfsiz elektr zanjiri (intrinsic safety)",
+    "Portlashga chidamli qobiq (olovni o'tkazmaydigan)",
+    "Qobiq ichida ortiqcha bosim hosil qilish (puflash)",
+    "Tok o'tkazuvchi qismlarni kompaund bilan quyish"
+   ],
+   "e": "\"i\" himoya turi zanjirdagi energiyani uchqun yoki qizish bilan alangalanish chegarasidan past darajada cheklaydi; \"d\" — portlashga chidamli qobiq."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "O'zgartkich korpusida \"IP65\" belgisi bor. U qanday himoyani bildiradi?",
+   "a": [
+    "Changdan to'liq himoyalangan va har tomondan yo'naltirilgan suv oqimiga chidamli",
+    "Changdan qisman himoyalangan va suvga uzoq muddat botirishga chidamli",
+    "Faqat 6 mm dan katta qattiq jismlardan va tomchilardan himoyalangan",
+    "Changdan to'liq himoyalangan va 1 m chuqurlikka vaqtincha botirishga chidamli"
+   ],
+   "e": "IP kodidagi birinchi raqam 6 changdan to'liq himoyani, ikkinchi raqam 5 suv oqimidan himoyani bildiradi; vaqtincha botirish IP67 ga to'g'ri keladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bir quvurdagi 3 bar bosimni 0–6 bar, 0,6 klassli raqamli o'zgartkich va 0–6 bar, 1,5 klassli ko'rsatuvchi manometr o'lchaydi. O'zgartkich 3,05 bar, manometr 2,95 bar ko'rsatdi. To'g'ri xulosa qaysi?",
+   "a": [
+    "Ikkala asbob ham o'z klassi bo'yicha ruxsat etilgan xatolik chegarasida, farq nosozlik belgisi emas",
+    "O'zgartkich nosoz, chunki uning ko'rsatishi manometrnikidan farq qiladi",
+    "Manometr nosoz, chunki u 0,6 klassli asbobdan 0,1 bar farq qilmoqda",
+    "Ikkala asbob ham nosoz, chunki ular bir xil qiymat ko'rsatishi shart"
+   ],
+   "e": "Ruxsat etilgan xatoliklar ±0,036 va ±0,09 bar; haqiqiy bosim 3,01–3,04 bar oralig'ida bo'lsa ikkala ko'rsatish ham norma ichida, demak farq bilan nosozlik haqida xulosa chiqarib bo'lmaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Qiyoslash (verifikatsiya) va kalibrlashning bir-biridan asosiy farqi nimada?",
+   "a": [
+    "Qiyoslash asbobning belgilangan metrologik talablarga mosligini tasdiqlaydi, kalibrlash esa haqiqiy metrologik tavsiflarni aniqlaydi",
+    "Qiyoslashni faqat ishlab chiqaruvchi, kalibrlashni faqat asbobdan foydalanuvchi korxona bajaradi",
+    "Qiyoslash faqat yangi asboblarga, kalibrlash esa faqat ta'mirdan chiqqan asboblarga nisbatan qo'llanadi",
+    "Qiyoslash natijasida asbob sozlanadi, kalibrlash natijalari esa sertifikatda qayd etilmaydi"
+   ],
+   "e": "Qiyoslash yaroqlilik haqida xulosa beradi, kalibrlash esa o'lchash vositasining haqiqiy xatoligi yoki tuzatmalarini aniqlaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Gidrostatik sath o'lchagich suv uchun sozlangan, ammo rezervuarga zichligi 850 kg/m³ bo'lgan dizel yoqilg'isi quyildi. Haqiqiy sath 2 m bo'lganda asbob nimani ko'rsatadi?",
+   "a": [
+    "1,70 m",
+    "2,00 m",
+    "2,35 m",
+    "0,85 m"
+   ],
+   "e": "Gidrostatik bosim ρgh ga proporsional: hko'rs = 2 · 850/1000 = 1,70 m; 2,35 m javobi nisbatni teskari olish xatosidir."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bosim o'zgartkichi atmosfera bosimiga nisbatan o'lchaydigan (ortiqcha bosim) turida. Uni absolyut bosim o'lchaydigan o'zgartkich bilan almashtirib, diapazon o'zgarmasa, ochiq havoda (atmosfera bosimida) qancha ko'rsatadi?",
+   "a": [
+    "Taxminan 101 kPa (atmosfera bosimi)",
+    "0 kPa, chunki atmosfera bosimi ikkala turda ham nol hisoblanadi",
+    "Manfiy qiymat, chunki absolyut o'zgartkich vakuumni musbat deb oladi",
+    "Diapazonning yuqori chegarasi, chunki atmosfera ortiqcha yuklama beradi"
+   ],
+   "e": "Absolyut bosim vakuumdan hisoblanadi, shuning uchun ochiq havoda u atmosfera bosimiga (≈101 kPa) teng."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Sath o'lchagichni tanlashda o'lchanadigan muhitning qaysi xossalarini hisobga olish zarurligini belgilang: 1) elektr o'tkazuvchanligi; 2) rezervuarni to'ldiruvchi nasos dvigatelining quvvati; 3) yopishqoqligi va cho'kma hosil qilishi; 4) agressivligi; 5) ko'pik va bug' hosil qilishi; 6) zichligi va uning o'zgarishi.",
+   "a": [
+    "1, 3, 4, 5, 6",
+    "1, 2, 4, 5, 6",
+    "2, 3, 4, 5, 6",
+    "1, 2, 3, 4, 5"
+   ],
+   "e": "Muhit xossalari o'lchash prinsipini tanlashga bevosita ta'sir qiladi, nasos quvvati esa sath o'lchash usulini belgilamaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Termoelektrik termometr ko'rsatishida xatolik manbai bo'la oladigan omillarni tanlang: 1) termoelektrod materialining uzoq ishlashda o'zgarishi (degradatsiya); 2) termojuftning yetarlicha botirilmagani; 3) ikkilamchi asbobning termojuftdan 50 m uzoqlikda tegishli kompensatsion sim bilan ulangani; 4) erkin uchlar haroratining o'zgarishi; 5) kompensatsion sim qutblarining almashtirib ulanishi.",
+   "a": [
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 2, 3, 5"
+   ],
+   "e": "Yuqori kirish qarshilikli asbob mos kompensatsion sim bilan ulanganda masofa xatolik keltirmaydi, qolgan omillar esa termo-EYuK yoki uning talqinini buzadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ochiq rezervuarda gidrostatik usulda sath o'lchashning xatoligiga ta'sir qiladigan omillarni tanlang: 1) o'zgartkichning rezervuar tubidan balandroq o'rnatilgani; 2) o'zgartkich nol nuqtasining siljishi; 3) suyuqlik sirtida ko'pik qatlami bo'lishi; 4) ortiqcha bosim o'zgartkichida atmosfera bosimining sutka davomida o'zgarishi; 5) suyuqlik zichligining harorat bilan o'zgarishi.",
+   "a": [
+    "1, 2, 5",
+    "2, 3, 5",
+    "1, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Gidrostatik usul ustun massasiga javob beradi, ko'pik massasi juda kichik bo'lgani uchun deyarli ta'sir qilmaydi, atmosfera bosimi esa o'zgartkichning ikkala tomoniga birdek ta'sir qiladi; o'rnatish balandligi nol siljishini beradi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Elektr o'lchov asbobi shkalasidagi shartli belgini ma'nosiga moslashtiring: 1) \"—\" (to'g'ri chiziq); 2) \"~\" (to'lqin); 3) yulduzcha ichida \"2\" raqami; 4) \"⊥\" (perpendikulyar); va a) faqat doimiy tokda ishlatiladi; b) o'zgaruvchan tok asbobi; c) izolyatsiya 2 kV sinov kuchlanishida sinalgan; d) asbobni vertikal holatda ishlatish kerak.",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-a, 2-c, 3-b, 4-d"
+   ],
+   "e": "Shkaladagi shartli belgilar tok turini, izolyatsiya sinov kuchlanishini va asbobning ish holatini ko'rsatadi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Sath o'lchash usulini uning qo'llanish xususiyatiga moslashtiring: 1) gidrostatik; 2) radar; 3) sig'imli; 4) qalqovichli (buykli); va a) elektromagnit to'lqinning qaytish vaqti bo'yicha, kontaktsiz; b) suyuqlik ustuni bosimi bo'yicha, zichlik o'zgarsa xatolik paydo bo'ladi; c) elektrod va rezervuar orasidagi dielektrik o'zgarishi bo'yicha; d) Arximed kuchi o'zgarishi bo'yicha, muhit zichligi ma'lum bo'lishi shart.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir sath o'lchash usuli muhitning ma'lum fizik xossasidan foydalanadi va shunga ko'ra cheklovlarga ega."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Bosim birliklarini ularning paskaldagi taxminiy qiymatiga moslashtiring: 1) 1 bar; 2) 1 kgk/sm²; 3) 1 mm sim. ust.; 4) 1 mm suv ust.; va a) ≈ 9,81 Pa; b) ≈ 133,3 Pa; c) ≈ 98 066 Pa; d) 100 000 Pa.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "1 bar = 10⁵ Pa, 1 kgk/sm² ≈ 0,098 MPa, 1 mm sim. ust. ≈ 133,3 Pa, 1 mm suv ust. ≈ 9,81 Pa."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Uch ventilli blok orqali ulangan bosimlar farqi o'zgartkichini ishga tushirish ketma-ketligini belgilang: 1) minus tomon ventilini ochish; 2) tenglashtiruvchi ventil ochiq ekanini tekshirish; 3) plyus tomon ventilini ochish; 4) tenglashtiruvchi ventilni yopish.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4",
+    "2, 4, 3, 1"
+   ],
+   "e": "Tenglashtiruvchi ventil ochiq holatda bir tomon bosimi beriladi, so'ng u yopilib ikkinchi tomon ochiladi; shunda membranaga bir tomonlama o'ta yuklanish tushmaydi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Gidrostatik sath o'zgartkichini sozlash ketma-ketligini belgilang: 1) suyuqlik zichligi va o'zgartkichning o'rnatilish balandligini aniqlash; 2) rezervuar to'ldirilganda ko'rsatishni o'lchov tayog'i (lot) bilan solishtirish; 3) maksimal sathga mos bosimni hisoblab, diapazon yuqori chegarasi sifatida kiritish; 4) rezervuar bo'sh holatida nol nuqtasini sozlash.",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 4, 2, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Hisob uchun boshlang'ich ma'lumotlar aniqlanadi, diapazon kiritiladi, nol sozlanadi va oxirida real sath bilan solishtiriladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Ish joyida ko'rsatuvchi manometrning yaroqliligini nazorat (tekshirish) manometri yordamida tekshirish ketma-ketligini belgilang: 1) ikkala manometr ko'rsatishini solishtirib, farqni ruxsat etilgan xatolik bilan taqqoslash; 2) kranni ishchi holatga qaytarib, nazorat manometrini maxsus flanets orqali ulash; 3) uch yo'lli kran orqali ishchi manometrni atmosferaga ulab, strelkaning nolga qaytishini kuzatish; 4) natijani manometrlarni tekshirish jurnaliga yozish.",
+   "a": [
+    "3, 2, 1, 4",
+    "2, 3, 1, 4",
+    "3, 1, 2, 4",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval nol holat tekshiriladi, so'ng nazorat manometri bilan ish nuqtasida solishtirilib, natija jurnalga yoziladi."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Raqamli multimetr displeyida 5 ta razryad ko'rsatiladi (masalan, 12,345 V). Shundan asbobning aniqligi haqida qanday xulosa to'g'ri?",
+   "a": [
+    "Razryadlar soni faqat ajrata olish qobiliyatini bildiradi, xatolik chegarasi esa pasportdagi formuladan aniqlanadi",
+    "Oxirgi razryad 0,001 V bo'lgani uchun asbobning absolyut xatoligi ham ±0,001 V dan oshmaydi",
+    "Razryadlar soni ko'p bo'lgani uchun asbob qiyoslashsiz namunaviy asbob sifatida ishlatilishi mumkin",
+    "Displeydagi razryadlar soni asbobning aniqlik klassiga son jihatdan teng bo'ladi"
+   ],
+   "e": "Ajrata olish (resolution) va aniqlik (accuracy) turli tavsiflar: asbob ko'p razryad ko'rsatsa ham, xatoligi bir necha birlik kichik razryaddan katta bo'lishi mumkin."
+  },
+  {
+   "b": "Nazorat o'lchov asboblarini ishlatish",
+   "q": "Montajchi ampermetrni adashib 380 V li liniyaning ikki fazasi orasiga (kuchlanish manbaiga parallel) ulab qo'ydi. Qanday oqibat kutiladi?",
+   "a": [
+    "Ampermetrning ichki qarshiligi juda kichikligi sababli qisqa tutashuvga yaqin tok oqib, asbob yoki himoya apparati ishdan chiqadi",
+    "Ampermetr juda kichik tok ko'rsatadi, chunki parallel ulanganda u voltmetr kabi ishlaydi",
+    "Ampermetr faza kuchlanishini ko'rsatadi, faqat uning shkalasi amperda darajalangani uchun qayta hisoblash kerak",
+    "Ampermetr ichidagi shunt kuchlanishni bo'lib, asbob ko'rsatishi ikki baravar kamayadi xolos"
+   ],
+   "e": "Ampermetr zanjirga ketma-ket ulash uchun kichik qarshilikli qilib yasaladi, kuchlanish manbaiga parallel ulanganda u manbani qisqa tutashtiradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Rejali-ogohlantiruvchi ta'mirlash (ROT) tizimining asosiy g'oyasi nimadan iborat?",
+   "a": [
+    "Uskunaga xizmat va ta'mirlar oldindan tuzilgan grafik bo'yicha, ishlagan vaqtiga qarab, nosozlik yuz berishini kutmasdan bajariladi",
+    "Uskuna to'liq ishdan chiqqandan keyingina ta'mirlanadi, chunki bu ehtiyot qismlar sarfini eng kam qiladi",
+    "Ta'mirlar faqat uzluksiz monitoring tizimi nosozlik ehtimolini bashorat qilganda bajariladi",
+    "Uskunaga xizmat ko'rsatishni ishlab chiqaruvchi zavod o'z grafigi bo'yicha masofadan bajaradi"
+   ],
+   "e": "ROT profilaktik tizim bo'lib, xizmat va ta'mir hajmlari va muddatlari me'yorlar asosida oldindan rejalashtiriladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Texnik holat bo'yicha xizmat ko'rsatish (holatga ko'ra TXK) strategiyasining rejali-davriy xizmatga nisbatan afzalligi qaysi?",
+   "a": [
+    "Ishlar diagnostika natijasida haqiqiy zarurat aniqlanganda bajariladi, ortiqcha qismlarga ajratish va xarajatlar kamayadi",
+    "Diagnostika vositalari va xodimlar malakasiga bo'lgan talablar rejali tizimdagiga nisbatan pasayadi",
+    "Uskunaning to'satdan ishdan chiqish ehtimoli butunlay yo'qoladi va zaxira qismlar kerak bo'lmaydi",
+    "Barcha uskunalarga bir xil kalendar muddatda xizmat qilinadi, shu bois rejalashtirish soddalashadi"
+   ],
+   "e": "Holat bo'yicha xizmatda parametrlar nazorat qilinadi va ishlar faqat chegaraviy holatga yaqinlashganda bajariladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ta'mirlararo sikl deganda nima tushuniladi?",
+   "a": [
+    "Ikki ketma-ket mukammal ta'mir orasidagi ishlash vaqti",
+    "Ikki ketma-ket joriy ta'mir orasidagi kalendar vaqt oralig'i",
+    "Uskunani ta'mirga to'xtatishdan qayta ishga tushirishgacha o'tgan vaqt",
+    "O'lchash vositasining ikki davriy qiyoslashi orasidagi muddat"
+   ],
+   "e": "Ta'mirlararo sikl ROT tizimining asosiy birligi bo'lib, uning ichida joriy va o'rta ta'mirlar ma'lum tartibda joylashadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ta'mirlararo sikl 6 yil. O'rta ta'mir har 2 yilda, joriy ta'mir esa boshqa ta'mir to'g'ri kelmagan har yilda bajariladi, sikl mukammal ta'mir bilan yakunlanadi. Bitta siklda nechta joriy ta'mir bo'ladi?",
+   "a": [
+    "3 ta",
+    "4 ta",
+    "5 ta",
+    "6 ta"
+   ],
+   "e": "6-yil — mukammal, 2- va 4-yillar — o'rta ta'mir, qolgan 1-, 3-, 5-yillar — joriy ta'mir."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "KIP va avtomatika vositalarining smenali (kundalik) texnik xizmatiga qaysi ish kiradi?",
+   "a": [
+    "Tashqi ko'rik, ko'rsatishlar mantiqiyligi va impuls quvurlari zichligini tekshirish",
+    "O'zgartkichni ishdan chiqarib, laboratoriyada to'liq qiyoslash va bayonnoma tuzish",
+    "Ijrochi mexanizm reduktorini qismlarga ajratib, podshipniklarni almashtirish",
+    "Kontroller dasturini yangi versiyaga o'zgartirib, algoritmni qayta loyihalash"
+   ],
+   "e": "Smenali xizmat ish jarayonini to'xtatmasdan bajariladigan ko'rik va oddiy tekshiruvlardan iborat."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Bosim o'zgartkichining ko'rsatishi qo'shni parallel kanal ko'rsatishidan asta-sekin uzoqlashib bormoqda (drift). Xizmat ko'rsatuvchi eng avval nima qilishi kerak?",
+   "a": [
+    "Ventil bloki orqali o'zgartkichni ajratib, atmosfera bosimida nol nuqtasini tekshirish",
+    "O'zgartkichni darhol yangisiga almashtirib, eskisini hisobdan chiqarish",
+    "Kontroller dasturida bu kanalga doimiy tuzatma qo'shib, farqni yo'qotish",
+    "Ikkala kanalni ham o'chirib, jarayonni faqat ko'rsatuvchi manometr bo'yicha boshqarish"
+   ],
+   "e": "Drift sababini aniqlash uchun avval eng oddiy va axborot beruvchi tekshiruv — nol nuqtasi tekshiriladi; dasturiy tuzatma nosozlikni yashiradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Uskunaning to'xtovsiz ishlash vaqti o'rtacha 990 soat, bir nosozlikni tiklash o'rtacha 10 soat davom etadi. Uskunaning tayyorlik koeffitsienti qancha?",
+   "a": [
+    "0,99",
+    "0,01",
+    "0,98",
+    "99,0"
+   ],
+   "e": "Kt = T0/(T0 + Tt) = 990/(990 + 10) = 0,99."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Sexda bir turdagi 50 ta o'zgartkich ishlaydi, har birining nosozliklar orasidagi o'rtacha ishlash vaqti 50 000 soat. Uzluksiz ishlaganda bir yilda (8760 soat) taxminan nechta nosozlik kutiladi?",
+   "a": [
+    "Taxminan 9 ta",
+    "Taxminan 1 ta",
+    "Taxminan 50 ta",
+    "Taxminan 18 ta"
+   ],
+   "e": "Kutiladigan nosozliklar soni ≈ N · t / T0 = 50 · 8760 / 50 000 ≈ 8,8; bu zaxira qismlar sonini rejalashtirishda ishlatiladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "KIP va A xizmatida almashuv (obmen) fondi tashkil qilinishining asosiy maqsadi nima?",
+   "a": [
+    "Nosoz asbobni tekshirilgan zaxira asbob bilan tez almashtirib, jarayon to'xtashini qisqartirish",
+    "Eskirgan asboblarni hisobdan chiqarib, ularni ehtiyot qism manbai sifatida saqlab qo'yish",
+    "Yangi asboblarni sotib olish o'rniga ishlab chiqaruvchiga qaytarish uchun saqlash",
+    "Xodimlarni o'qitish uchun ishlatilgan asboblarni laboratoriyada to'plash"
+   ],
+   "e": "Almashuv fondi tufayli nosoz asbob ish joyida emas, ustaxonada shoshilmasdan ta'mirlanadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kimyo korxonasida bosim o'zgartkichlarining impuls quvurlari qishda tez-tez muzlab qolmoqda. Xizmat ko'rsatishni tashkil qilishda eng to'g'ri chora qaysi?",
+   "a": [
+    "Impuls quvurlari isitilishi va izolyatsiyasini tekshirishni qishki tayyorgarlik rejasiga kiritish",
+    "Muzlash ehtimoli bor kunlarda o'zgartkichlarni o'chirib, jarayonni mahalliy manometrlar bo'yicha yuritish",
+    "Impuls quvurlari diametrini kichraytirib, ularda muhit miqdorini kamaytirish",
+    "O'zgartkichlarni har kuni yechib, isitiladigan xonada saqlab, ertalab qayta o'rnatish"
+   ],
+   "e": "Muzlashning oldini olish profilaktik chora bo'lib, mavsumiy xizmat rejasida isitish va izolyatsiya holati tekshiriladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ishlab turgan qurilmadagi o'lchash vositasining davriy qiyoslash muddati o'tib ketgani aniqlandi. To'g'ri yo'l qaysi?",
+   "a": [
+    "Uni almashuv fondidagi qiyoslangan asbob bilan almashtirib, qiyoslashga topshirish",
+    "Qiyoslash muddatini KIP sexi buyrug'i bilan bir yilga uzaytirib, ishlatishni davom ettirish",
+    "Asbobni ishlatishda qoldirib, uning ko'rsatishlariga avvalgi qiyoslashdagi tuzatmani kiritish",
+    "Asbobni qo'shni kanal ko'rsatishi bilan solishtirib, mos kelsa qiyoslangan deb hisoblash"
+   ],
+   "e": "Qiyoslash muddati o'tgan o'lchash vositasining natijalari ishonchli hisoblanmaydi, shuning uchun u qiyoslangan asbob bilan almashtiriladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Rostlash konturidagi harorat o'zgartkichini xizmat uchun yechib olishdan oldin eng avval nima qilinishi kerak?",
+   "a": [
+    "Operator bilan kelishib, konturni qo'lda boshqarishga o'tkazish va bog'liq himoyalarni tartib bo'yicha chiqarish",
+    "O'zgartkich kabelini qisqichlardan uzib, kontroller xato signalini avtomatik qayta ishlashini kutish",
+    "Rostlagich topshirig'ini o'lchash diapazonining yuqori chegarasiga o'rnatib, signal yo'qolishini kompensatsiyalash",
+    "Kontur avtomatik rejimda qolgani holda o'zgartkich o'rniga zaxira asbobni parallel ulash"
+   ],
+   "e": "Signal yo'qolsa rostlagich noto'g'ri ta'sir berishi yoki himoya soxta ishlashi mumkin, shuning uchun kontur avval qo'l rejimiga o'tkaziladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Smenali navbatchi KIP slesari ko'rik vaqtida kontroller shkafida kuchli qizish hidini sezdi, ammo jarayon normal ishlayapti. Uning birinchi navbatdagi to'g'ri harakati qaysi?",
+   "a": [
+    "Shkafdagi harorat, ventilyator va filtrlarni tekshirib, muhandisga xabar berish va jurnalga yozish",
+    "Ruxsat so'ramasdan shkaf ta'minotini zudlik bilan uzib, texnologik jarayonni to'xtatish",
+    "Shkaf eshigini sovish uchun ochiq qoldirib, keyingi smenaga og'zaki eslatib o'tish",
+    "Qizigan modulni kuchlanish ostida chiqarib olib, ustaxonaga ta'mirga olib ketish"
+   ],
+   "e": "Navbatchi nosozlik belgisini tekshiradi, rahbariyatni xabardor qiladi va qayd etadi; asossiz to'xtatish ham, kuchlanish ostida ishlash ham xavfli."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "KIP xizmatida asbobning pasport-kartochkasi (texnik pasporti) yuritilishining maqsadi nima?",
+   "a": [
+    "Asbob joylashuvi, qiyoslash, ta'mir va nosozliklar tarixini kuzatish",
+    "Asbobning sotib olingan narxini buxgalteriya hisobidan chiqarish",
+    "Asbobni ishlatayotgan operatorlarning ish vaqtini hisobga olish",
+    "Asbobga kafolat muddatini uzaytirish uchun ishlab chiqaruvchiga yuborish"
+   ],
+   "e": "Pasport ma'lumotlari ta'mir hajmini rejalashtirish, ishonchlilikni tahlil qilish va metrologik nazorat uchun asos bo'ladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Pnevmatik rostlovchi klapanlarga davriy xizmat ko'rsatish doirasida birinchi navbatda nima tekshiriladi?",
+   "a": [
+    "Filtr-reduktordagi kondensat, salnik zichligi va shtokning to'liq yurishi",
+    "Klapan korpusining ichki sirtini qismlarga ajratib, har oy silliqlash",
+    "Klapan orqali o'tadigan muhit sarfini alohida sarf o'lchagich bilan aniqlash",
+    "Klapanni har hafta yangi klapan bilan almashtirib, eskisini zaxiraga qo'yish"
+   ],
+   "e": "Namli havo, salnik oqishi va shtok qadalib qolishi pnevmatik klapanlar nosozligining eng ko'p uchraydigan sabablaridir."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Texnik xizmat ko'rsatish natijasida asbobning \"sozlashdan oldingi\" va \"sozlashdan keyingi\" (as found / as left) qiymatlari yozib qo'yilishining ahamiyati nimada?",
+   "a": [
+    "Asbobning ishlash davomidagi driftini baholash va qiyoslash oralig'ini asosli o'zgartirish imkonini beradi",
+    "Faqat sozlashdan keyingi qiymat ahamiyatli, oldingi qiymat esa rasmiyatchilik uchun yoziladi",
+    "Bu yozuvlar asbobni ishlab chiqaruvchiga qaytarishda kafolat sharti sifatida talab etiladi",
+    "Sozlashdan oldingi qiymatlar asbob aniqlik klassini oshirish uchun hisob-kitobda ishlatiladi"
+   ],
+   "e": "\"As found\" ma'lumotlari asbob oxirgi davrda qanday xatolik bilan ishlaganini ko'rsatadi va xizmat davriyligini optimallashtirishga xizmat qiladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Texnik xizmat ko'rsatish turlariga oid to'g'ri fikrlarni tanlang: 1) rejali-davriy xizmat ishlash vaqti yoki kalendar muddat bo'yicha bajariladi; 2) holat bo'yicha xizmatga o'tilganda smenali ko'rik bekor qilinadi; 3) reaktiv (avariyadan keyin) xizmatda ta'mir nosozlik yuz bergandan keyin bajariladi; 4) holat bo'yicha xizmat diagnostika parametrlariga asoslanadi; 5) prognozli xizmat nosozlik ehtimolini trend tahlili orqali oldindan baholaydi.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Holat bo'yicha xizmat smenali ko'rikni bekor qilmaydi, aksincha ko'rik va diagnostika ma'lumotlari unga asos bo'ladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Elektr qurilmalarda ishlarni bajarishda xavfsizlikning texnik tadbirlarini tanlang: 1) yerga ulagich o'rnatish; 2) ishni bajarishni nazorat qilish; 3) naryad-ruxsatnoma berish; 4) ish joyini to'siqlash va plakatlar osish; 5) kuchlanish yo'qligini tekshirish; 6) kerakli uzishlarni bajarish va adashib yoqilishning oldini olish.",
+   "a": [
+    "1, 4, 5, 6",
+    "1, 3, 5, 6",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Naryad berish va ish nazorati tashkiliy tadbirlar, qolganlari esa ish joyini tayyorlashning texnik tadbirlaridir."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "KIP va A xizmati (sexi) vazifalariga kiradiganlarini tanlang: 1) texnologik rejimni o'zgartirish bo'yicha mustaqil qaror qabul qilish; 2) o'lchash vositalarini davriy qiyoslashga topshirish va hisobini yuritish; 3) zaxira qismlar va almashuv fondini boshqarish; 4) avtomatika vositalariga texnik xizmat va ta'mirni rejalashtirish hamda bajarish; 5) nosozliklarni tahlil qilib, ishonchlilikni oshirish choralarini ishlab chiqish.",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "e": "Texnologik rejimni texnologik xizmat belgilaydi, KIP xizmati esa o'lchash va boshqarish vositalarining ishga yaroqliligini ta'minlaydi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ta'mir yoki xizmat turini uning mazmuniga moslashtiring: 1) smenali texnik xizmat; 2) joriy ta'mir; 3) o'rta ta'mir; 4) mukammal ta'mir; va a) qisman qismlarga ajratib, asosiy uzellarning bir qismini tiklash yoki almashtirish; b) uskunani to'liq qismlarga ajratib, bazaviy detallarni ham tiklash va resursni deyarli to'liq qaytarish; c) tez yeyiladigan detallarni almashtirib, kichik nosozliklarni bartaraf etish; d) ko'rik, tozalash, ko'rsatishlar va zichlikni tekshirish.",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Xizmat va ta'mir turlari ish hajmi, qismlarga ajratish darajasi va tiklanadigan resurs bilan farqlanadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Xizmat strategiyasini uning tavsifiga moslashtiring: 1) reaktiv; 2) rejali-davriy; 3) holat bo'yicha; 4) prognozli; va a) parametrlar trendi bo'yicha qolgan resurs baholanib, ish oldindan rejalanadi; b) diagnostika parametrlari chegaraga yetganda ish bajariladi; c) kalendar muddat yoki ishlagan soat bo'yicha bajariladi; d) nosozlik yuz bergandan keyin tiklanadi.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Strategiyalar xizmat qachon va qanday asosda bajarilishi bilan farq qiladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ogohlantiruvchi va taqiqlovchi plakatni u osiladigan joyga moslashtiring: 1) \"Yoqmang! Odamlar ishlamoqda\"; 2) \"Shu yerda ishlang\"; 3) \"To'xtang! Kuchlanish\"; 4) \"Yerga ulangan\"; va a) ish joyi tayyorlangan joy; b) yerga ulagich o'rnatilgan uzgichlar yuritmasi; c) uzilgan kommutatsiya apparati yuritmasi; d) ish joyi yaqinidagi kuchlanish ostida qolgan qismlar to'siqlari.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Har bir plakat xodimni muayyan xavfdan ogohlantirish yoki ish joyini ko'rsatish uchun aniq joyga osiladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Elektr qurilmada ish joyini tayyorlash bo'yicha texnik tadbirlarning to'g'ri ketma-ketligini belgilang: 1) ogohlantiruvchi plakatlar osish va ish joyini to'siqlash; 2) yuritmalarga taqiqlovchi plakatlar osish; 3) kuchlanish yo'qligini tekshirish; 4) yerga ulagichlarni o'rnatish; 5) kerakli uzishlarni bajarish va kommutatsiya apparatlarining o'z-o'zidan yoki adashib yoqilishining oldini olish.",
+   "a": [
+    "5, 2, 3, 4, 1",
+    "5, 3, 2, 4, 1",
+    "2, 5, 3, 4, 1",
+    "5, 2, 4, 3, 1"
+   ],
+   "e": "Uzib, yoqilishga qarshi chora ko'rilgach kuchlanish yo'qligi tekshiriladi va faqat shundan keyin yerga ulanadi; yerga ulashdan oldin tekshirmaslik o'ta xavfli."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "KIP va A vositalariga yillik texnik xizmat grafigini tuzish ketma-ketligini belgilang: 1) grafikni tasdiqlatib, ijrochilarga yetkazish; 2) asboblar ro'yxati va pasport ma'lumotlarini (davriylik, oxirgi xizmat sanasi) to'plash; 3) har bir asbob uchun xizmat turlari va muddatlarini me'yorlar asosida belgilash; 4) grafikni texnologik uskunalar ta'mir grafigi bilan muvofiqlashtirish.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Boshlang'ich ma'lumot, me'yoriy muddatlar, texnologik uskuna to'xtashlari bilan muvofiqlik va tasdiqlash — grafik tuzishning mantiqiy tartibidir."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Smenani qabul qilishda navbatchi KIP xodimi harakatlarining to'g'ri ketma-ketligini belgilang: 1) asosiy boshqaruv shkaflari va muhim asboblarni ko'rikdan o'tkazish; 2) operativ jurnalga smenani qabul qilganini yozib, imzolash; 3) aniqlangan kamchiliklar haqida rahbarga xabar berish; 4) jurnaldagi oldingi smena yozuvlari, nosozliklar va bajarilmagan ishlar bilan tanishish.",
+   "a": [
+    "4, 1, 3, 2",
+    "1, 4, 3, 2",
+    "4, 1, 2, 3",
+    "2, 4, 1, 3"
+   ],
+   "e": "Avval ma'lumot bilan tanishish, so'ng ko'rik, kamchiliklarni xabar qilish va shundan keyingina smenani qabul qilganlik rasmiylashtiriladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "4–20 mA konturini tekshirishda kontur kalibratori \"simulyatsiya\" (o'zgartkich o'rniga tok berish) rejimida qo'llanadi. Bu tekshiruvning maqsadi nima?",
+   "a": [
+    "Liniya, kontroller kirishi va ekrandagi shkalalashni o'zgartkichdan mustaqil tekshirish",
+    "O'zgartkichning sezgir elementini jarayon bosimisiz kalibrlash va uning nolini sozlash",
+    "Kontur ta'minot blokining kuchlanishini o'zgartkich talabiga moslab avtomatik oshirish",
+    "Liniya izolyatsiyasi qarshiligini yuqori kuchlanish bilan sinab ko'rish"
+   ],
+   "e": "Kalibrator ma'lum tokni berganda tizimning qolgan qismi kutilgan qiymatni ko'rsatishi kerak; bu nosozlik joyini lokalizatsiya qiladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "HART-kommunikator ulanganda o'zgartkich bilan aloqa o'rnatilmadi, ammo 4–20 mA signal to'g'ri. Kontur ta'minot blokidan to'g'ridan-to'g'ri ta'minlanadi, yuklama rezistori yo'q. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Konturda HART aloqasi uchun zarur kamida 250 Om yuklama qarshiligi yo'q",
+    "O'zgartkich chiqish toki 20 mA dan oshib, raqamli signal bostirilgan",
+    "HART faqat 0–5 mA signalli o'zgartkichlarda ishlaydi",
+    "Kommunikator faqat o'zgartkich o'chirilgan holatda ulanishi kerak edi"
+   ],
+   "e": "HART signali yuklama rezistoridagi kuchlanish tebranishi sifatida qabul qilinadi, qarshilik juda kichik bo'lsa signal sezilmaydi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Bosim o'zgartkichini HART orqali xizmat ko'rsatishda \"qayta diapazonlash\" (rerange) va \"sensor trim\" orasidagi farq qaysi?",
+   "a": [
+    "Rerange faqat 4 va 20 mA ga mos bosim qiymatlarini o'zgartiradi, sensor trim esa sezgir element o'lchashini namunaviy bosim bo'yicha tuzatadi",
+    "Rerange sezgir elementni namunaviy bosim bo'yicha tuzatadi, sensor trim esa faqat chiqish tokini mA birlikda moslaydi",
+    "Ikkala amal bir xil, faqat turli ishlab chiqaruvchilar tomonidan boshqacha nomlangan",
+    "Rerange o'zgartkichni zavod sozlamalariga qaytaradi, sensor trim esa diapazonni kengaytiradi"
+   ],
+   "e": "Rerange o'lchash diapazonini belgilaydi, trim esa namunaviy kattalik qo'llanib bajariladigan haqiqiy kalibrlash amalidir."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Bug' sarfini o'lchovchi bosimlar farqi o'zgartkichining ko'rsatishi asta-sekin noto'g'ri bo'lib qoldi. Xizmatda birinchi galda nimani tekshirish kerak?",
+   "a": [
+    "Ikki impuls liniyasidagi kondensat ustunlari tengligini",
+    "O'zgartkich elektronikasining harorat kompensatsiyasi sozlamalarini",
+    "Diafragma oldidagi to'g'ri quvur uchastkasi uzunligini",
+    "Kontrollerdagi ildiz chiqarish funksiyasi yoqilganligini"
+   ],
+   "e": "Bug' sarfini o'lchashda impuls liniyalaridagi kondensat ustunlari teng bo'lishi shart, aks holda qo'shimcha bosimlar farqi asta ortib boruvchi xatolik beradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Avtomatika shkafida signal kabellari ekranining ikkala uchdan yerga ulanganligi aniqlandi va o'lchashlarda 50 Hz li xalaqit kuzatilmoqda. To'g'ri chora qaysi?",
+   "a": [
+    "Ekranni faqat bir uchidan, shkaf tomonida yerga ulash",
+    "Ekranni ikkala uchidan uzib, butunlay yerga ulamay qoldirish",
+    "Ekranni signal simlaridan biriga ulab, qo'shimcha o'tkazgich sifatida ishlatish",
+    "Ekranni kuch kabelining himoya simi bilan bir nuqtada tutashtirish"
+   ],
+   "e": "Ikki uchdan yerga ulanganda yerlar potensiallari farqi ekran orqali aylanma tok (yer halqasi) hosil qiladi va xalaqit kiritadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Signal kabellarini kuch kabellari bilan bitta lotokda, yonma-yon yotqizish qanday muammoga olib keladi?",
+   "a": [
+    "Kuch kabellaridan induktiv va sig'im orqali xalaqit tushib, signal shovqinlanadi",
+    "Signal kabellari kuch kabellarini qizdirib, ularning o'tkazish qobiliyatini kamaytiradi",
+    "Kuch kabellaridagi tok signal kabellari ekranini doimiy magnitlab, aloqani to'xtatadi",
+    "Signal kabellari izolyatsiyasi kuch kabellari kuchlanishi ta'sirida darhol teshiladi"
+   ],
+   "e": "Shu sababli signal va kuch kabellari alohida yo'llarda yoki to'siqli lotoklarda, me'yoriy masofada yotqiziladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "4–20 mA konturida ko'rsatish tasodifiy sakrab, ba'zan nolga tushmoqda. Xizmat ko'rsatishda eng avval nima tekshiriladi?",
+   "a": [
+    "Qisqichlar mahkamligi, oksidlanish va kabel butunligi",
+    "O'zgartkichda demferlash vaqti juda katta qilib sozlanganligi",
+    "Kontroller kirish modulida raqamli filtr yoqilganligi",
+    "Ta'minot bloki kuchlanishining 24 V dan 26 V ga ko'tarilganligi"
+   ],
+   "e": "Uzilib-ulanadigan kontakt tok zanjirida signal sakrashi va nolga tushishining eng ko'p uchraydigan sababidir; demfer va filtr esa signalni aksincha silliqlaydi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Pnevmatik asboblarni ta'minlovchi siqilgan havoda namlik va moy ko'payib ketdi. Bu xizmat ko'rsatishda qanday xavf tug'diradi?",
+   "a": [
+    "Pozitsioner soplo va drossellari ifloslanib, klapanlar sakrab ishlaydi",
+    "Havo bosimi ortib, ijrochi mexanizm membranasi darhol yorilib ketadi",
+    "Pnevmatik signal elektr signaliga aylanib, kontrollerga xato ma'lumot beradi",
+    "Klapan orqali o'tadigan texnologik muhit havoga aralashib, uning sarfi oshadi"
+   ],
+   "e": "Pnevmatik asboblarning kichik kesimli kanallari namlik va moydan tez ifloslanadi, shuning uchun havo quritiladi va filtrlanadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Termojuft kanaliga xizmat ko'rsatishda kompensatsion sim oddiy mis sim bilan almashtirilgani aniqlandi. Bu qanday oqibatga olib keladi?",
+   "a": [
+    "Erkin uchlar asbob qisqichlariga emas, mis sim ulangan joyga ko'chadi va u yerdagi harorat o'zgarishi xatolik beradi",
+    "Mis simning qarshiligi kichik bo'lgani uchun o'lchash aniqligi aksincha oshadi",
+    "Kanal termojuftdan termoqarshilikka avtomatik o'tib, ko'rsatish o'zgarmaydi",
+    "Termojuft qutblari almashib, asbob doimo manfiy harorat ko'rsatadi"
+   ],
+   "e": "Kompensatsion simlar termoelektrik xossasi bo'yicha termojuftga mos bo'lib, erkin uchlarni haroratni kompensatsiyalanadigan joyga olib boradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ishlab turgan texnologik jarayonda himoya (blokirovka) zanjiridagi datchikni tekshirish kerak. Xavfsizlik nuqtai nazaridan qanday tartib to'g'ri?",
+   "a": [
+    "Ruxsatnoma bilan blokirovkani vaqtincha chiqarish, parametrni boshqa vosita bilan kuzatish, so'ng tiklab qayd etish",
+    "Blokirovkani og'zaki kelishuv asosida uzoq muddatga chiqarib qo'yib, keyingi rejali ta'mirda qayta tiklash",
+    "Datchikni blokirovkani chiqarmasdan yechib olish, chunki himoya ishlab ketsa ham jarayon xavfsiz to'xtaydi",
+    "Datchik kabelini qisqa tutashtirib, kontrollerga doimo \"me'yorda\" signali berilishini ta'minlash"
+   ],
+   "e": "Blokirovkalarni chiqarish faqat rasmiy ruxsat bilan, qisqa muddatga, kompensatsion nazorat bilan va albatta qayta tiklanib qayd etilgan holda bajariladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Diskret datchiklar sxemasida 24 V doimiy tok manbaining \"minus\" simi bir nechta joyda korpusga (yerga) tegib turgani aniqlandi. Bu xizmat ko'rsatishda qanday xavfni bildiradi?",
+   "a": [
+    "Ikkinchi yerga tutashuv paydo bo'lsa, datchik kontaktlarini chetlab soxta signal yoki qisqa tutashuv yuzaga kelishi mumkin",
+    "Manba kuchlanishi 24 V dan 48 V gacha ko'tarilib, barcha datchiklar kuyib ketadi",
+    "Diskret signallar analog signalga aylanib, kontroller ularni noto'g'ri o'qiydi",
+    "Bitta yerga tegish izolyatsiya nazorati ishlashini to'xtatib, signallar sathini 12 V ga tushiradi"
+   ],
+   "e": "Boshqaruv zanjirlari izolyatsiyasi nazorat qilinadi, chunki bir nechta yerga tutashuvlar zanjirlarni o'zaro ulab, soxta buyruqlarga sabab bo'ladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Rostlash konturi doimiy tebranmoqda (o'z-o'zidan tebranish), ammo texnologik g'alayon yo'q. Xizmat ko'rsatuvchi birinchi navbatda nimani tekshiradi?",
+   "a": [
+    "Klapanning qadalib harakatlanishi va rostlagich sozlamalari o'zgartirilganini",
+    "O'zgartkich o'lchash diapazoni kengroq qilib qayta sozlanganini",
+    "Kontroller sikl vaqti 10 ms dan 20 ms ga oshirilganini",
+    "Operator panelida trendlar yangilanish davri kattalashtirilganini"
+   ],
+   "e": "Klapanning \"stick-slip\" harakati va haddan tashqari agressiv rostlagich sozlamalari kontur tebranishining asosiy sabablaridir; diapazonni kengaytirish esa kuchaytirishni kamaytiradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Xizmat ko'rsatish jurnalida bir xil o'zgartkich uch oy ichida to'rt marta nol driftiga ko'ra sozlangani qayd etilgan. To'g'ri xulosa qaysi?",
+   "a": [
+    "Takroriy nosozlikning ildiz sababi (o'rnatish, impuls liniyasi yoki o'zgartkich) tahlil qilinishi kerak",
+    "Bu me'yoriy holat, chunki o'zgartkichlar odatda oyiga kamida bir marta sozlanib turadi",
+    "O'zgartkichning aniqlik klassini oshirish uchun uni har hafta sozlash grafigiga kiritish kerak",
+    "Driftni yashirish uchun kontroller dasturida signal filtrini kuchaytirish yetarli"
+   ],
+   "e": "Takrorlanuvchi nosozlik ildiz sababini aniqlash (tahlil qilish) zarurligini ko'rsatadi; shunchaki qayta sozlash muammoni hal qilmaydi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Bosimlar farqi o'zgartkichiga xizmat ko'rsatishda uni jarayondan ajratish uchun uch ventilli blokda bajariladigan amallarning to'g'ri ketma-ketligi qaysi?",
+   "a": [
+    "Plyus ventilini yopish, tenglashtiruvchini ochish, minus ventilini yopish",
+    "Tenglashtiruvchini ochish, so'ng plyus va minus tomonlarni ketma-ket berkitish",
+    "Avval minus tomonni berkitib, keyin plyusni yopish va tenglashtiruvchini ochish",
+    "Plyus va minus ventillarini bir vaqtda yopib, tenglashtiruvchini yopiq qoldirish"
+   ],
+   "e": "Ikkala bosim ostida tenglashtiruvchi ochilsa, impuls liniyalari o'zaro tutashib, kondensat yoki ajratuvchi suyuqlik yo'qolishi mumkin."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontur kalibratoridan foydalanib bajarish mumkin bo'lgan ishlarni tanlang: 1) ikki simli o'zgartkichni 24 V bilan ta'minlab, uning tokini o'lchash; 2) o'zgartkich chiqish tokini zanjirni uzib o'lchash; 3) ijrochi mexanizm pozitsionerini tok signali bilan boshqarib tekshirish; 4) dvigatel chulg'ami izolyatsiyasini 1000 V bilan sinash; 5) o'zgartkich o'rniga 4–20 mA tok berish.",
+   "a": [
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Kontur kalibratori past kuchlanishli tok signallari uchun mo'ljallangan, izolyatsiya esa megaommetr bilan sinaladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Impuls quvurlariga xizmat ko'rsatishda bajariladigan ishlarni tanlang: 1) qishda isitish yo'ldoshlari ishlashini tekshirish; 2) quvurlar nishabini bekor qilib, gorizontal holatga keltirish; 3) kondensat yig'gich va drenajlardan to'plangan suyuqlikni chiqarish; 4) ifloslangan liniyalarni yuvish (produvka); 5) birikmalar zichligini sovun eritmasi yoki gaz analizatori bilan tekshirish.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "e": "Impuls quvurlari nishabi gaz yoki kondensatni chiqarib yuborish uchun zarur, uni bekor qilish o'lchash xatoligiga olib keladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "HART-kommunikator yordamida o'zgartkichda bajarish mumkin bo'lgan amallarni tanlang: 1) teg nomi va o'lchash birliklarini o'zgartirish; 2) o'zgartkich membranasini almashtirish; 3) demferlash (so'ndirish) vaqtini o'zgartirish; 4) chiqish tokini sinov uchun belgilangan qiymatga qotirish (loop test); 5) diagnostik xabarlarni o'qish.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5"
+   ],
+   "e": "HART faqat konfiguratsiya va diagnostika vositasi, mexanik detallarni almashtirish esa ustaxonada bajariladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Belgi (simptom)ni 4–20 mA konturidagi ehtimoliy nosozlikka moslashtiring: 1) tok 0 mA; 2) tok taxminan 3,6 mA dan past va o'zgarmaydi; 3) tok 21 mA dan yuqori; 4) tok to'g'ri, ammo ekrandagi qiymat noto'g'ri; va a) kontrollerdagi shkalalash (diapazon) parametrlari mos emas; b) o'zgartkich yuqori xato signali bermoqda yoki diapazondan katta oshish; c) o'zgartkich ichki diagnostikasi nosozlikni pastki signal bilan bildirmoqda; d) liniya uzilgan yoki ta'minot yo'q.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "NAMUR tavsiyasiga ko'ra 3,6 mA dan past va 21 mA dan yuqori toklar o'zgartkich nosozligini bildiradi, 0 mA esa zanjir uzilishiga xos."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Xizmat ko'rsatish hujjatini uning mazmuniga moslashtiring: 1) operativ (smena) jurnali; 2) qiyoslash bayonnomasi; 3) naryad-ruxsatnoma; 4) defekt qaydnomasi; va a) asbob nosozliklari va ta'mir hajmi ro'yxati; b) smenada sodir bo'lgan hodisa va bajarilgan ishlar; c) asbob xatoliklarining namunaviy vosita bilan solishtirish natijalari; d) xavfli ishni bajarish sharti, tarkibi va xavfsizlik choralari.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Har bir hujjat texnik xizmat jarayonining muayyan bosqichini qayd etadi va javobgarlikni belgilaydi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Muammo (kontur nosozligi)ni xizmat ko'rsatishdagi to'g'ri choraga moslashtiring: 1) analog signalda 50 Hz shovqin; 2) bug' sarfi o'lchagichi ko'rsatishi drift qilmoqda; 3) pnevmoklapan sakrab harakatlanadi; 4) HART aloqasi yo'q; va a) kontur yuklama qarshiligini tekshirish; b) salnik tortilishi va shtok ishqalanishini tekshirish; c) kondensat idishlari va impuls liniyalarini tekshirish; d) ekran ulanishi va kabel yotqizilishini tekshirish.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Har bir simptom o'ziga xos sababga ega va nosozlikni izlash shu sabab bilan bog'liq eng ehtimolli joydan boshlanadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Bosim o'zgartkichini ish joyida (jarayondan ajratib) davriy tekshirish ketma-ketligini belgilang: 1) operator bilan kelishib, konturni qo'l rejimiga o'tkazish; 2) bosim manbai (namunaviy bosim kalibratori) bilan 0, 25, 50, 75, 100 % nuqtalarda chiqish tokini yozish; 3) ventil bloki yordamida o'zgartkichni jarayondan ajratib, drenaj orqali bosimni tushirish; 4) natijalar ruxsat etilgandan chiqsa sozlash, so'ng o'zgartkichni jarayonga qaytarib konturni avtomatga o'tkazish.",
+   "a": [
+    "1, 3, 2, 4",
+    "3, 1, 2, 4",
+    "1, 2, 3, 4",
+    "1, 3, 4, 2"
+   ],
+   "e": "Avval jarayon xavfsizligi ta'minlanadi, so'ng o'zgartkich ajratiladi, tekshiriladi, kerak bo'lsa sozlanadi va ishga qaytariladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "4–20 mA konturida \"signal yo'q\" nosozligini izlash ketma-ketligini belgilang: 1) ta'minot blokining chiqish kuchlanishini o'lchash; 2) aniqlangan nosoz qismni almashtirib, konturni to'liq tekshirish; 3) kontroller kirishiga kalibratordan tok berib, kirish moduli ishlashini tekshirish; 4) o'zgartkich qisqichlaridagi kuchlanishni o'lchab, liniya butunligini aniqlash.",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 2, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Nosozlik manbadan boshlab zanjir bo'ylab ketma-ket tekshiriladi, aniqlangan qism almashtirilgach kontur to'liq sinaladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Termojuft o'zgartkichiga ish joyida xizmat ko'rsatish ketma-ketligini belgilang: 1) qisqichlarni tozalab, ulanishlarni mahkamlash; 2) termojuft elektr qarshiligini (butunligini) va izolyatsiyasini tekshirish; 3) termojuftni g'ilofdan chiqarib, tashqi holati va ishchi uchini ko'zdan kechirish; 4) qayta o'rnatib, ko'rsatishni nazorat asbobi bilan solishtirish.",
+   "a": [
+    "3, 2, 1, 4",
+    "2, 3, 1, 4",
+    "3, 1, 4, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Ko'rik, elektr tekshiruv, ulanishlarni tiklash va nazorat solishtirishi — o'zgartkichga xizmatning mantiqiy tartibi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Pozitsionerli rostlovchi klapanga 50 % signal berilganda, signal ortib borish va kamayib borish yo'nalishlarida shtok holatlari 3 % ga farq qilmoqda. Xizmat ko'rsatuvchi buni nimaning belgisi deb baholaydi?",
+   "a": [
+    "Salnik haddan ortiq tortilgani yoki shtokdagi ishqalanish ortgani (gisterezis)",
+    "Pozitsionerga beriladigan havo bosimi me'yordan yuqoriligi",
+    "Klapan o'tkazish xarakteristikasi chiziqlidan teng foizliga o'zgargani",
+    "Rostlagich proporsionallik zonasi juda keng qilib sozlangani"
+   ],
+   "e": "Ikki yo'nalishdagi holatlar farqi mexanik ishqalanish va lyuftlarga xos, bu salnik va shtok holatini tekshirishni talab etadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Bosim o'zgartkichining ko'rsatishi nasos pulsatsiyasi sababli tez-tez tebranib, operator uchun o'qish qiyinlashdi. Xizmat doirasida qanday chora maqbul?",
+   "a": [
+    "O'zgartkichning demferlash vaqtini oqilona oshirish",
+    "O'zgartkich o'lchash diapazonini ikki baravar kengaytirish",
+    "Rostlagichning integral vaqtini nolga yaqin qilish",
+    "Impuls liniyasidagi ventilni deyarli to'liq yopib qo'yish"
+   ],
+   "e": "Demferlash signalni o'rtachalab pulsatsiyani silliqlaydi; ventilni yopish esa bosimni o'lchashni ishonchsiz qiladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller protsessor modulidagi zaxira batareyasini almashtirishda qanday tartibga rioya qilinadi?",
+   "a": [
+    "Avval dastur va ma'lumotlar zaxira nusxasi olinadi, so'ng ko'rsatmaga ko'ra almashtiriladi",
+    "Avval kontroller ta'minoti uziladi, so'ng batareya kondensatorlar zaryadsizlangach almashtiriladi",
+    "Batareya faqat kontroller STOP holatida va kirish modullari ajratilgan holda almashtiriladi",
+    "Batareya faqat ishlab chiqaruvchi servis markazida, kontroller demontaj qilingach almashtiriladi"
+   ],
+   "e": "Ayrim kontrollerlarda dastur yoki o'zgaruvchilar batareya bilan saqlanadigan xotirada bo'ladi, shuning uchun zaxira nusxa olinadi va ko'pincha ta'minot ulangan holda almashtiriladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller modullarini qo'lga olishdan oldin antistatik bilaguzukdan foydalanish nima uchun talab qilinadi?",
+   "a": [
+    "Elektrostatik zaryad mikrosxemalarni ko'rinmas tarzda shikastlashining oldini olish uchun",
+    "Ishchini 230 V tarmoq kuchlanishidan himoyalash uchun",
+    "Modulning ish haroratini me'yorda saqlash uchun",
+    "Modul ichidagi kondensatorlarni zaryadsizlantirish uchun"
+   ],
+   "e": "Odam tanasida to'plangan bir necha kilovoltli statik zaryad CMOS mikrosxemalarni ishdan chiqarishi yoki yashirin nuqson qoldirishi mumkin."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller shkafiga xizmat ko'rsatishda ventilyator filtrlarining ifloslanganligi aniqlandi. Bu qanday xavf tug'diradi?",
+   "a": [
+    "Shkaf ichida harorat ko'tarilib, modullar ishlash muddati qisqaradi va nosozliklar ko'payadi",
+    "Shkaf ichidagi namlik kamayib, kontaktlar oksidlanishi tezlashadi",
+    "Kontroller sikl vaqti qisqarib, dastur noto'g'ri bajariladi",
+    "Shkaf korpusining yerga ulanishi uziladi va xalaqitlar kuchayadi"
+   ],
+   "e": "Elektron komponentlar ishonchliligi harorat ortishi bilan keskin kamayadi, shuning uchun shkaf sovutish tizimi muntazam tozalanadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ishlab turgan kontrollerda kirish yoki chiqishni \"majburiy o'rnatish\" (forcing) funksiyasidan foydalanishning asosiy xavfi nimada?",
+   "a": [
+    "Real signaldan qat'i nazar mexanizm ishga tushishi yoki himoya ishlamay qolishi mumkin",
+    "Forcing qilingan kanal keyingi sikldayoq dastur tomonidan qayta yozilib, sinov natijasi buziladi",
+    "Forcing kontroller xotirasidagi dastur nazorat summasini o'zgartirib, uni STOP holatiga o'tkazadi",
+    "Forcing qilingan analog kirish ARO' razryadini kamaytirib, o'lchash aniqligini pasaytiradi"
+   ],
+   "e": "Majburiy qiymat dastur mantiqini chetlab o'tadi, shuning uchun u faqat ruxsat bilan, xavf baholanib va oxirida albatta bekor qilinadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ta'minot o'chirilgan RS-485 liniyasida A va B simlari orasidagi qarshilik o'lchanganda taxminan 40 Om chiqdi. Liniyada 120 Om li terminatorlar ishlatilgan. Xulosa qaysi?",
+   "a": [
+    "Liniyada ortiqcha (uchinchi) terminator ulangan",
+    "Terminatorlar to'g'ri ulangan, liniya me'yorda",
+    "Liniyada faqat bitta terminator ulangan",
+    "Terminatorlar umuman ulanmagan"
+   ],
+   "e": "Ikki 120 Om parallelda 60 Om, uchtasi 40 Om beradi; bitta terminator bo'lsa 120 Om o'lchanadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Modbus RTU tarmog'ida yangi o'rnatilgan slave qurilmadan javob kelmayapti, boshqa qurilmalar normal ishlayapti. Birinchi navbatda nima tekshiriladi?",
+   "a": [
+    "Qurilma manzili noyobligi, tezlik va juftlik sozlamalari",
+    "Master dasturidagi so'rovlar davri va javob kutish vaqti (timeout) qiymati",
+    "Liniyaning ikki chekkasidagi terminatorlar qarshiligi",
+    "Master porti RS-232/RS-485 o'zgartkichining ta'minot kuchlanishi"
+   ],
+   "e": "Boshqa qurilmalar ishlayotgani master va liniya sozligini ko'rsatadi, demak ko'pincha yangi qurilma parametrlari mos emas yoki manzili takrorlangan."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Modbus so'roviga slave 02 kodli istisno (exception) javobini qaytardi. Bu nimani bildiradi?",
+   "a": [
+    "So'ralgan registr manzili qurilmada mavjud emas",
+    "Bunday funksiya kodi qurilmada qo'llab-quvvatlanmaydi",
+    "So'rovdagi yoziladigan qiymat ruxsat etilgan doiradan tashqarida",
+    "Qurilmaning o'zida tiklanmaydigan ichki nosozlik bor"
+   ],
+   "e": "Modbus istisno kodlari: 01 — noqonuniy funksiya, 02 — noqonuniy ma'lumot manzili, 03 — noqonuniy qiymat, 04 — qurilma nosozligi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "RS-485 tarmog'idagi bir qurilmada A va B simlari almashib ulangan. Bu qanday namoyon bo'ladi?",
+   "a": [
+    "Faqat shu qurilma bilan aloqa bo'lmaydi yoki u kadrlarni buzib qabul qiladi",
+    "Butun segmentda aloqa to'xtaydi, chunki boshqa qurilmalar signalini ham teskari qabul qiladi",
+    "Qurilma aloqa qiladi, ammo almashinuv tezligi avtomatik ravishda ikki baravar kamayadi",
+    "Qurilma priyomnik-uzatkichi darhol kuyib, liniyada qisqa tutashuv paydo bo'ladi"
+   ],
+   "e": "Differensial signal teskari qabul qilinganda shu qurilma ma'lumotni invers holda o'qiydi, qolganlar esa odatda ishlashda davom etadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Diagnostika dasturi Modbus RTU liniyasida CRC xatolar sonining tez o'sib borayotganini ko'rsatmoqda. Eng ehtimolli sabablar guruhi qaysi?",
+   "a": [
+    "Xalaqit, ekran yoki terminator nosozligi, liniya uzunligiga nomos tezlik",
+    "Slave manzilining takrorlanishi va master dasturidagi noto'g'ri funksiya kodi",
+    "Slave qurilmada so'ralgan registrlar manzili mavjud emasligi",
+    "Master so'rovlari orasidagi pauza juda uzun qilib sozlanganligi"
+   ],
+   "e": "CRC xatolari kadrning uzatish vaqtida buzilganini, ya'ni fizik qatlam muammosini bildiradi; manzil yoki funksiya xatosi istisno javobi bilan namoyon bo'ladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller dasturiga o'zgartirish kiritib bo'lgach, xizmat ko'rsatuvchi muhandis qaysi ishni majburiy bajarishi kerak?",
+   "a": [
+    "Yangi versiyani zaxiraga saqlab, o'zgarishni hujjatlashtirish",
+    "Eski versiyalarni chalkashlik bo'lmasligi uchun o'chirib yuborish",
+    "O'zgarishni darhol barcha o'xshash kontrollerlarga ham yuklash",
+    "O'zgarishni faqat operator paneli dasturida aks ettirish"
+   ],
+   "e": "Versiyalar va o'zgarishlar hisobi nosozlikda oldingi ishchi holatga tez qaytish va javobgarlikni aniqlash imkonini beradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ethernet asosidagi sanoat tarmog'ida yangi qurilma ulangach, boshqa bir kontroller bilan aloqa vaqti-vaqti bilan uzila boshladi. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Yangi qurilmaga mavjud kontrollerning IP-manzili berilgan",
+    "Yangi qurilma kommutatorga 5e-toifali kabel bilan ulangan",
+    "Yangi qurilmada Modbus TCP uchun 502-port ochiq qoldirilgan",
+    "Kommutator portlarining bir qismi bo'sh qolgan"
+   ],
+   "e": "IP-manzillar to'qnashuvida ikki qurilma navbatma-navbat bir manzilni egallab, aloqa uzilib-ulanib turadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Uzluksiz ta'minot manbai (UPS) akkumulyatorlariga davriy xizmat ko'rsatishda asosiy tekshiruv qaysi?",
+   "a": [
+    "Tarmoq o'chganda yuklamani belgilangan vaqt ta'minlash (avtonomlik) sinovi",
+    "UPS chiqish kuchlanishi chastotasining 50 Hz dan 60 Hz ga o'tkazilishi",
+    "Akkumulyatorlarni har oy to'liq zaryadsizlantirib, sig'imni tiklash",
+    "UPS ni bypass rejimiga doimiy o'tkazib, akkumulyatorlarni yuklamadan ajratish"
+   ],
+   "e": "Akkumulyator sig'imi yillar davomida kamayadi, shuning uchun avtonom ishlash vaqti davriy sinov bilan tasdiqlanadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller analog kirish moduli (4–20 mA) kanalining \"simning uzilishi\" diagnostikasi o'chirib qo'yilgan. Bu qanday xavf tug'diradi?",
+   "a": [
+    "Zanjir uzilganda kontroller buni o'lchov diapazoni pastidagi qiymat deb qabul qiladi",
+    "Kanal har siklda xato berib, kontroller STOP holatiga o'tib qoladi",
+    "Kanalning kvantlash qadami kattalashib, o'lchash aniqligi pasayadi",
+    "Kanal signal sathiga qarab o'lchash diapazonini o'zi o'zgartirib yuboradi"
+   ],
+   "e": "Diagnostika o'chiq bo'lsa, uzilishdagi 0 mA signal minimal o'lchov sifatida talqin etilib, noto'g'ri boshqaruv buyrug'iga olib kelishi mumkin."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller protsessor modulida \"SF\" (tizim xatosi) indikatori yonib, kontroller STOP holatiga o'tdi. Xizmat ko'rsatuvchining to'g'ri birinchi qadami qaysi?",
+   "a": [
+    "Diagnostika buferini o'qib, xato sababini aniqlash",
+    "Kontrollerni darhol qayta yuklab, RUN holatiga o'tkazish",
+    "Protsessor modulini zaxiradagi yangi modulga almashtirish",
+    "Dasturni to'liq o'chirib, qaytadan yuklash"
+   ],
+   "e": "Diagnostika buferi xato turi va vaqtini saqlaydi; sababni bilmay qayta ishga tushirish nosozlikni takrorlaydi va izlarni yo'qotadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Ikki xil yerga ulash nuqtasiga ega qurilmalar orasida RS-485 aloqasida tez-tez uzilishlar va qurilmalar portlari ishdan chiqmoqda. Qaysi yechim samarali?",
+   "a": [
+    "Galvanik ajratilgan (izolyatsiyalangan) interfeys modullaridan foydalanish",
+    "Liniyadagi terminator rezistorlarni olib tashlash",
+    "Almashinuv tezligini ikki baravar oshirish",
+    "Ekranni signal simi sifatida ishlatish"
+   ],
+   "e": "Galvanik ajratish yerlar potensiallari farqidan hosil bo'ladigan tokning interfeys sxemalari orqali oqishiga yo'l qo'ymaydi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller dasturining zaxira nusxasini saqlashning to'g'ri usuli qaysi?",
+   "a": [
+    "Versiya va sana bilan belgilab, kamida ikki xil joyda saqlash",
+    "Faqat kontrollerning ichki xotira kartasida saqlash",
+    "Faqat dasturlovchi muhandisning noutbukida saqlash",
+    "Faqat oxirgi nusxani saqlab, oldingilarini o'chirish"
+   ],
+   "e": "Bir nechta joyda versiyalangan nusxa kontroller yoki kompyuter nosoz bo'lganda dasturni tez tiklash imkonini beradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Raqamli qurilmalar va interfeyslarga texnik xizmat ko'rsatish ishlarini tanlang: 1) qisqichlar va interfeys ulagichlarini mahkamlash; 2) shkaf haroratini va sovutishni tekshirish; 3) dastur va konfiguratsiyaning zaxira nusxasini yangilash; 4) xatolarni yashirish uchun diagnostik funksiyalarni o'chirish; 5) diagnostika buferi va xato hisoblagichlarini tahlil qilish; 6) mikrosxemalarni kuchlanish ostida lehimlash orqali yangilash.",
+   "a": [
+    "1, 2, 3, 5",
+    "2, 3, 5, 6",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6"
+   ],
+   "e": "Profilaktik xizmat ma'lumotlarni saqlash, diagnostika, ulanishlar va issiqlik rejimini nazorat qilishni o'z ichiga oladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "RS-485 tarmog'idagi aloqa xatolarining ehtimoliy sabablarini tanlang: 1) qurilmalar bir xil tezlikda sozlangan; 2) tarmoq \"yulduz\" topologiyasida uzun tarmoqlar bilan yig'ilgan; 3) ekran ikki uchidan yerlangan va potensiallar farqi katta; 4) terminatorlar soni noto'g'ri; 5) A va B simlari almashgan; 6) har bir qurilma noyob manzilga ega.",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 3, 4",
+    "3, 4, 5, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "Bir xil tezlik va noyob manzillar to'g'ri ishlash shartlari, qolganlari esa aloqa buzilishining tipik sabablaridir."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontrollerni almashtirishda (ta'mirdan keyin) bajariladigan majburiy ishlarni tanlang: 1) aloqa parametrlari (manzil, IP, tezlik)ni tiklash; 2) dasturning tasdiqlangan oxirgi versiyasini yuklash; 3) kirish-chiqish signallarini tekshirib chiqish; 4) ishga tushirish natijalarini hujjatlashtirish; 5) himoya blokirovkalarini sinovsiz faol deb hisoblash.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Himoya blokirovkalari almashtirishdan keyin albatta sinab ko'riladi, faqat shundan keyin tizim ishga qabul qilinadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller protsessor modulidagi indikatorni ma'nosiga moslashtiring: 1) RUN; 2) STOP; 3) SF; 4) BF; va a) umumiy tizim yoki apparat xatosi; b) dastur siklik bajarilmoqda; c) taqsimlangan periferiya bilan aloqa shinasida xato; d) dastur bajarilmayapti, chiqishlar o'chirilgan.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Indikatorlar kontroller holatini tez baholash imkonini beradi: SF — tizim xatosi, BF — shina xatosi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Modbus istisno kodini ma'nosiga moslashtiring: 1) 01; 2) 02; 3) 03; 4) 04; va a) noqonuniy ma'lumot qiymati; b) noqonuniy funksiya kodi; c) noqonuniy ma'lumot manzili; d) qurilmaning ichki nosozligi.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Istisno javoblari so'rovning qaysi qismi qurilma tomonidan qabul qilinmaganini ko'rsatadi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Raqamli tarmoq muammosini diagnostika vositasiga moslashtiring: 1) RS-485 signal shakli va amplitudasi; 2) Ethernet qurilmasining tarmoqda mavjudligi; 3) Modbus kadrlari tarkibi va javob vaqti; 4) terminatorlar soni; va a) ping buyrug'i; b) protokol analizatori (sniffer) dasturi; c) ossillograf; d) ta'minot o'chirilganda A–B orasidagi qarshilikni ommetr bilan o'lchash.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Har bir vosita tarmoqning muayyan qatlamini — fizik signal, manzillash yoki protokol darajasini tekshiradi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Kontroller protsessor modulining zaxira batareyasini almashtirish ketma-ketligini belgilang: 1) yangi batareyani o'rnatib, batareya xatosi indikatori o'chganini tekshirish; 2) dastur va ma'lumotlarning zaxira nusxasini olish; 3) bajarilgan ishni jurnalga yozish; 4) ishlab chiqaruvchi ko'rsatmasiga ko'ra eski batareyani chiqarish (antistatik himoyadan foydalanib).",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Ma'lumot yo'qolish xavfiga qarshi avval zaxira olinadi, so'ng almashtirish, tekshirish va hujjatlashtirish bajariladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Nosoz kontroller kirish modulini almashtirish ketma-ketligini belgilang: 1) kirish signallarini tekshirib, tizimni ishga qabul qilish; 2) bog'liq jarayonni xavfsiz holatga o'tkazib, ruxsat olish; 3) yangi modulni o'rnatib, konfiguratsiya mosligini (tur, versiya) tekshirish; 4) modul ta'minotini uzib, ulagichlarni belgilab ajratish.",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Xavfsizlik va ruxsat birinchi, keyin ajratish, o'rnatish va oxirida signallarni tekshirib qabul qilish bajariladi."
+  },
+  {
+   "b": "Texnik xizmat ko'rsatish",
+   "q": "Modbus RTU qurilmasidan javob yo'qligi sababini izlash ketma-ketligini belgilang: 1) qurilmaning manzil, tezlik va juftlik sozlamalarini tekshirish; 2) protokol analizatori bilan so'rov va javob kadrlarini kuzatish; 3) A/B ulanishi va terminatorlarni tekshirish; 4) qurilma ta'minoti va indikatorlarini tekshirish.",
+   "a": [
+    "4, 3, 1, 2",
+    "3, 4, 1, 2",
+    "4, 1, 3, 2",
+    "2, 4, 3, 1"
+   ],
+   "e": "Nosozlik oddiydan murakkabga qarab izlanadi: ta'minot, fizik ulanish, sozlamalar va oxirida protokol tahlili."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr dvigatel chulg'ami izolyatsiyasining namlanganligini baholash uchun absorbsiya koeffitsienti qanday aniqlanadi?",
+   "a": [
+    "60 s dagi izolyatsiya qarshiligining 15 s dagisiga nisbati sifatida",
+    "15 s dagi izolyatsiya qarshiligining 60 s dagisiga nisbati sifatida",
+    "10 daqiqadagi qarshilikning 1 daqiqadagisiga nisbati sifatida",
+    "Faza chulg'amlari qarshiliklarining eng kattasining eng kichigiga nisbati sifatida"
+   ],
+   "e": "Kabs = R60/R15; quruq izolyatsiyada absorbsiya jarayoni sezilarli bo'lgani uchun bu nisbat birdan ancha katta bo'ladi; uchinchi variant qutblanish indeksidir."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel chulg'ami izolyatsiyasi o'lchanganda R15 = 400 MOm, R60 = 600 MOm chiqdi. Natijani qanday baholash to'g'ri?",
+   "a": [
+    "Kabs = 1,5; izolyatsiya quruq deb baholanadi",
+    "Kabs = 0,67; izolyatsiya namlangan, quritish zarur",
+    "Kabs = 200; izolyatsiya o'ta yaxshi holatda",
+    "Kabs = 1,5; namlik bor, chulg'am quritilsin"
+   ],
+   "e": "Kabs = 600/400 = 1,5; amaliyotda 1,3 dan katta qiymat izolyatsiya quruqligini bildiradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Mis chulg'amning qarshiligi 40 °C da 1,10 Om ga teng. Uni 20 °C ga keltirilgan qiymati taxminan qancha?",
+   "a": [
+    "1,02 Om",
+    "1,10 Om",
+    "1,19 Om",
+    "0,55 Om"
+   ],
+   "e": "R20 = R40 · (235 + 20)/(235 + 40) = 1,10 · 255/275 ≈ 1,02 Om; 1,19 Om nisbatni teskari olish xatosidir."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Uch fazali dvigatel faza chulg'amlarining qarshiliklari 0,51; 0,50 va 0,43 Om. Diagnostik xulosa qaysi?",
+   "a": [
+    "Uchinchi fazada o'ramlararo qisqa tutashuv ehtimoli bor",
+    "Uchinchi fazada chulg'am uzilgan",
+    "Birinchi fazada izolyatsiya korpusga teshilgan",
+    "Farq 15 % dan kam, chulg'am me'yorda"
+   ],
+   "e": "Bir faza qarshiligi o'rtachadan 10 % dan ortiq kam; bu o'ramlarning bir qismi qisqa tutashganini ko'rsatadi, uzilishda esa qarshilik cheksiz bo'ladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Avtomatika shkafidagi kabellar izolyatsiyasini megaommetr bilan sinashdan oldin qaysi chora majburiy?",
+   "a": [
+    "Elektron o'zgartkichlar va kontroller modullarini kabellardan ajratish",
+    "Kabellarni sovuq suv bilan namlab, sirt sizishini kamaytirish",
+    "Megaommetr kuchlanishini kabel nominalidan bir necha marta oshirish",
+    "Kabel ekranini barcha sim tomirlariga tutashtirib qo'yish"
+   ],
+   "e": "Megaommetrning yuqori sinov kuchlanishi past kuchlanishli elektron sxemalarni ishdan chiqarishi mumkin."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Megaommetr bilan izolyatsiyani o'lchab bo'lgach, nima uchun obyektni yerga ulab zaryadsizlantirish shart?",
+   "a": [
+    "Kabel yoki chulg'am sig'imida qolgan zaryad xodimni tok urishi mumkin",
+    "Qolgan zaryad megaommetrning keyingi ulanishida uning shkalasini siljitib yuboradi",
+    "Zaryad qolib ketsa izolyatsiya qarshiligi doimiy ravishda nolga tushadi",
+    "Zaryadsizlantirish keyingi o'lchashda absorbsiya koeffitsientini oshiradi"
+   ],
+   "e": "Uzun kabel va katta mashinalar sig'imi sinov kuchlanishigacha zaryadlanadi va xavfli zaryad uzoq saqlanadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Termovizion (infraqizil) diagnostika natijasida avtomat o'chirgichning bir fazasi qisqichi qo'shni fazalardan 25 °C issiq ekani aniqlandi. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Birikma bo'shashi yoki oksidlanishi sababli o'tish qarshiligi ortgan",
+    "Shu fazada kuchlanish boshqalarinikidan 25 V yuqori bo'lgan",
+    "Shu fazadagi yuklama toki nominaldan 5 % kam bo'lgan",
+    "Termovizor nurlanish koeffitsienti shu faza uchun noto'g'ri olingan"
+   ],
+   "e": "Yomon kontaktda I²R yo'qotish ortib, birikma qiziydi; bu avariyadan oldingi xavfli belgi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel vibrodiagnostikasida tebranishning asosiy chastotasi rotor aylanish chastotasiga (1×) teng va radial yo'nalishda ustun ekanligi aniqlandi. Eng ehtimolli nuqson qaysi?",
+   "a": [
+    "Rotorning muvozanatlanmaganligi (disbalans)",
+    "Podshipnik tashqi halqasining shikastlanishi",
+    "Elektr ta'minotidagi kuchlanish nosimmetriyasi",
+    "Ventilyator qanotining aylanish yo'nalishi teskariligi"
+   ],
+   "e": "Disbalans aylanish chastotasida radial markazdan qochma kuch hosil qiladi; podshipnik nuqsonlari esa yuqoriroq xarakterli chastotalarda namoyon bo'ladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Ishlab turgan asinxron dvigatel kuchli g'uvullab, tok ortib, tez qizib ketmoqda; ishga tushirishda esa o'rnidan qo'zg'almaydi. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Ta'minot fazalaridan biri uzilgan (ikki fazada ishlash)",
+    "Ta'minot kuchlanishi nominaldan 5 % yuqori",
+    "Dvigatel salt rejimda ishlamoqda",
+    "Ikki faza o'rni almashgan, aylanish teskari"
+   ],
+   "e": "Bir faza uzilganda ishga tushirish momenti yo'qoladi, ishlab turgan dvigatel esa qolgan fazalardan ortiqcha tok oladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Kontaktorning o'zgaruvchan tok elektromagniti kuchli g'uvullab, tebranmoqda. Eng ehtimolli mexanik sabab qaysi?",
+   "a": [
+    "O'zakdagi qisqa tutashgan halqa singan yoki yuzalar ifloslangan",
+    "G'altakka nominal kuchlanishdan bir oz pastroq doimiy kuchlanish berilgan",
+    "Kontaktorning yordamchi kontaktlari normal ochiq holatda qolgan",
+    "Kontaktor kuch kontaktlaridan nominal tok o'tmoqda"
+   ],
+   "e": "Qisqa tutashgan halqa o'zgaruvchan magnit oqim nolga o'tganda yakorni ushlab turadi; u singanda yoki yuzalar orasida tirqish bo'lsa yakor tebranadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Uch fazali asinxron dvigatel ta'mirdan keyin teskari tomonga aylanmoqda. Qanday tuzatiladi?",
+   "a": [
+    "Ta'minotning istalgan ikki fazasi o'rni almashtiriladi",
+    "Uchala faza o'rni aylanma tartibda almashtiriladi",
+    "Chulg'amlar \"yulduz\"dan \"uchburchak\"ka o'tkaziladi",
+    "Neytral sim fazalardan biri o'rniga ulanadi"
+   ],
+   "e": "Ikki faza almashganda aylanuvchi magnit maydon yo'nalishi teskarilanadi; uch fazani aylanma almashtirish yo'nalishni o'zgartirmaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr qurilmalarni diagnostika qilishda qutblanish indeksi (PI) qanday aniqlanadi va u nimani baholaydi?",
+   "a": [
+    "R10/R1 nisbati; izolyatsiya namligi va ifloslanishini baholaydi",
+    "R60/R15 nisbati; chulg'am o'ramlari soni to'g'riligini baholaydi",
+    "Faza qarshiliklarining nominalga nisbati; kontaktlar holatini baholaydi",
+    "Salt ishlash tokining nominal tokka nisbati; magnit o'zak holatini baholaydi"
+   ],
+   "e": "PI = R10/R1; katta mashinalarda absorbsiya jarayoni uzoq davom etgani uchun u Kabs ga nisbatan ishonchliroq ko'rsatkich hisoblanadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Ta'mirlanayotgan dvigatelning podshipnigini valga o'rnatishda qaysi usul to'g'ri?",
+   "a": [
+    "Podshipnikni induksion qizdirgich yoki moy vannasida taxminan 80–100 °C gacha qizdirib kiygizish",
+    "Podshipnikni ochiq olovda qizil rangga kirguncha qizdirib, tez kiygizish",
+    "Podshipnikni tashqi halqasidan bolg'a bilan to'g'ridan-to'g'ri urib kiritish",
+    "Valni sovutmasdan, podshipnikni kerosinda yuvib, quruq holda kiygizish"
+   ],
+   "e": "Bir tekis qizdirish ichki halqani kengaytirib, tarang o'tqazishni zarbasiz bajarishga imkon beradi; ochiq olov metall tuzilishini buzadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel chulg'ami izolyatsiyasi namlangani aniqlandi (Kabs ≈ 1,05). Ta'mirdan oldin qanday chora ko'riladi?",
+   "a": [
+    "Chulg'amni tashqi issiqlik yoki past kuchlanishli tok bilan quritib, so'ng izolyatsiyani qayta o'lchash",
+    "Dvigatelni darhol nominal yuklamada ishga tushirib, o'z issiqligi bilan quritish",
+    "Chulg'amni yuqori kuchlanishda sinab, izolyatsiyani \"kuydirib\" tozalash",
+    "Izolyatsiya qarshiligini oshirish uchun chulg'amni lak bilan namligi ustidan qoplash"
+   ],
+   "e": "Namlangan izolyatsiyaga to'liq kuchlanish berish teshilishga olib kelishi mumkin, shuning uchun avval quritiladi va natija o'lchov bilan tasdiqlanadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr dvigatel diagnostikasi usullarini tanlang: 1) termografiya; 2) iste'mol tokini fazalar bo'yicha solishtirish; 3) chulg'amga nominaldan ikki baravar yuqori kuchlanish berib ishlatib ko'rish; 4) vibrodiagnostika; 5) izolyatsiya qarshiligini va absorbsiya koeffitsientini o'lchash; 6) faza chulg'amlari qarshiligini solishtirish.",
+   "a": [
+    "1, 2, 4, 5, 6",
+    "2, 3, 4, 5, 6",
+    "1, 2, 3, 5, 6",
+    "1, 2, 3, 4, 6"
+   ],
+   "e": "Nominaldan ancha yuqori kuchlanish berish diagnostika emas, izolyatsiyani buzuvchi amal, qolgan usullar esa izolyatsiya, chulg'am, mexanik qism va yuklama holatini baholaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Megaommetr bilan o'lchashda xavfsizlik talablarini tanlang: 1) o'lchanadigan obyektda kuchlanish yo'qligini tekshirish; 2) o'lchashni kuchlanish ostidagi kabelda bajarish; 3) o'lchash vaqtida obyektga tegmaslik; 4) o'lchashdan oldin va keyin obyektni zaryadsizlantirish; 5) yarim o'tkazgichli qurilmalarni ajratish.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 4, 5",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Megaommetr faqat kuchlanishsizlantirilgan obyektga ulanadi, chunki u o'zi yuqori sinov kuchlanishi hosil qiladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Kontakt birikmalarining qizishiga sabab bo'luvchi omillarni tanlang: 1) mis va alyuminiy o'tkazgichlarni bevosita ulash; 2) o'tkazgich kesimining tokka nisbatan kichikligi; 3) birikma boltlarining bo'shab qolishi; 4) birikmaga prujinali shayba qo'yilishi; 5) kontakt yuzalarining oksidlanishi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Prujinali shayba birikma siqilishini saqlab, aksincha qizishning oldini oladi; mis-alyuminiy juftligi esa elektrokimyoviy korroziya beradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Vibrodiagnostika belgisini nuqsonga moslashtiring: 1) 1× aylanish chastotasida radial tebranish; 2) 2× chastotada va o'q yo'nalishida kuchli tebranish; 3) yuqori chastotali zarbli impulslar; 4) ko'plab garmonikalar va fazaning beqarorligi; va a) podshipnik elementlarining shikastlanishi; b) vallarning o'qdoshsizligi (markazlashtirilmaganlik); c) mexanik bo'shliq (mahkamlashning bo'shashi); d) disbalans.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Har bir mexanik nuqson tebranish spektrida o'ziga xos chastota va yo'nalish bilan namoyon bo'ladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr dvigateldagi belgini ehtimoliy nosozlikka moslashtiring: 1) ishga tushmaydi, g'uvullaydi; 2) korpusga tegilganda tok uradi; 3) podshipnik shovqini va qizishi; 4) fazalardan biri qarshiligi past; va a) chulg'am korpusga tutashgan va himoya yerga ulash nosoz; b) moylash buzilgan yoki podshipnik yeyilgan; c) bir faza uzilgan; d) o'ramlararo qisqa tutashuv.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Simptomlar orqali nosozlik turini aniqlash ta'mir hajmini to'g'ri belgilash imkonini beradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Diagnostika usulini u aniqlaydigan nuqsonga moslashtiring: 1) megaommetr bilan o'lchash; 2) termografiya; 3) mikroommetr bilan o'lchash; 4) vibrodiagnostika; va a) qizigan birikma va zo'riqqan joylar; b) disbalans va podshipnik nuqsonlari; c) izolyatsiyaning namlanishi va pasayishi; d) kontakt birikmalarining o'tish qarshiligi ortishi.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Har bir diagnostika usuli o'ziga xos fizik kattalikni o'lchab, muayyan nuqson turini ochib beradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel izolyatsiyasini megaommetr bilan o'lchash ketma-ketligini belgilang: 1) dvigatelni o'chirib, kuchlanish yo'qligini tekshirish va chulg'amni zaryadsizlantirish; 2) R15 va R60 qiymatlarini yozib, absorbsiya koeffitsientini hisoblash; 3) o'lchashdan so'ng chulg'amni yerga ulab zaryadsizlantirish; 4) megaommetrni \"chulg'am–korpus\" sxemasida ulab, sinov kuchlanishini berish.",
+   "a": [
+    "1, 4, 2, 3",
+    "4, 1, 2, 3",
+    "1, 2, 4, 3",
+    "1, 4, 3, 2"
+   ],
+   "e": "Xavfsiz tayyorgarlik, o'lchash, natijani yozish va qolgan zaryadni olib tashlash — o'lchashning to'g'ri tartibi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr dvigatelni ta'mirlash texnologik jarayoni ketma-ketligini belgilang: 1) yig'ish va sinovdan o'tkazish; 2) defektovka va nosoz detallarni tiklash yoki almashtirish; 3) ta'mirdan oldingi diagnostika (izolyatsiya, chulg'am, vibratsiya); 4) qismlarga ajratish (demontaj) va detallarni tozalash.",
+   "a": [
+    "3, 4, 2, 1",
+    "4, 3, 2, 1",
+    "3, 2, 4, 1",
+    "3, 4, 1, 2"
+   ],
+   "e": "Avval nosozlik hajmi diagnostika bilan aniqlanadi, so'ng demontaj, defektovka va ta'mir, oxirida yig'ish va sinov bajariladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr qurilma nosozligini izlashning mantiqiy ketma-ketligini belgilang: 1) nosoz elementni almashtirish yoki tiklash; 2) ta'mirdan keyin qurilmani sinab, natijani jurnalga yozish; 3) eng ehtimolli sabablardan boshlab o'lchashlar orqali nosoz qismni aniqlash; 4) nosozlik belgilarini va operator ma'lumotlarini to'plash.",
+   "a": [
+    "4, 3, 1, 2",
+    "3, 4, 1, 2",
+    "4, 1, 3, 2",
+    "4, 3, 2, 1"
+   ],
+   "e": "Ma'lumot to'plash, lokalizatsiya, bartaraf etish va natijani tekshirish — nosozlikni izlashning umumiy algoritmi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Quvvati 7,5 kW, 380 V, cosφ = 0,85, FIK = 0,88 bo'lgan uch fazali dvigatelning nominal toki taxminan qancha (issiqlik relesini sozlash uchun)?",
+   "a": [
+    "15,2 A",
+    "13,4 A",
+    "26,4 A",
+    "8,8 A"
+   ],
+   "e": "I = P/(√3 · U · cosφ · η) = 7500/(1,732 · 380 · 0,85 · 0,88) ≈ 15,2 A; 13,4 A FIKni, 26,4 A esa √3 ni hisobga olmaslik xatosidir."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Bitta dvigatel izolyatsiyasi sovuq holatda (20 °C) 150 MOm, ishdan keyin issiq holatda (70 °C) 12 MOm ko'rsatdi. To'g'ri xulosa qaysi?",
+   "a": [
+    "Qarshilik harorat ortishi bilan keskin kamayadi; o'lchovlar bir xil haroratga keltirib solishtiriladi",
+    "Issiq holatdagi natija izolyatsiyaning teshilganini bildiradi, dvigatel zudlik bilan qayta o'raladi",
+    "Sovuq holatdagi natija megaommetr nosozligini bildiradi, chunki qarshilik haroratga bog'liq emas",
+    "Ikkala natija ham noto'g'ri, chunki izolyatsiya faqat 40 °C da o'lchanishi shart"
+   ],
+   "e": "Izolyatsiya qarshiligi haroratga kuchli bog'liq (taxminan har 10 °C da ikki baravar o'zgaradi), shu sababli trend tahlilida haroratga keltirish talab qilinadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Kontaktorning kumush qoplamali kuch kontaktlari yoy ta'sirida biroz qoraygan. Ta'mirda qanday yo'l tutish to'g'ri?",
+   "a": [
+    "Egovlamasdan yumshoq tozalash, yeyilish chegaradan oshsa almashtirish",
+    "Kontaktlarni kumush qatlami ketguncha egov bilan silliqlab tekislash",
+    "Kontaktlar yuzasini moylab qo'yish, shunda yoy kamroq hosil bo'ladi",
+    "Kontaktlarni mis plastinalar bilan almashtirib, kumushsiz ishlatish"
+   ],
+   "e": "Kumush oksidi tok o'tkazuvchan bo'lgani uchun qorayish xavfsiz; egovlash qimmatli qoplamani yo'qotadi, moy esa kuyib, qatlam hosil qiladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektromagnit relening kontaktlar oralig'i (raskryv) va bosilishi (provali) ta'mirdan keyin me'yordan kichik bo'lib qoldi. Bu nimaga olib keladi?",
+   "a": [
+    "Kontakt bosimi va yoy so'nishi yomonlashib, kuyish va payvandlanish xavfi ortadi",
+    "Rele tortish toki ikki baravar ortib, rele umuman ishga tushmaydi",
+    "Rele g'altagi qarshiligi kamayib, qizib kuyadi",
+    "Relening qaytish koeffitsienti birdan katta bo'lib qoladi"
+   ],
+   "e": "Yetarli bosilish kontakt bosimini, yetarli oraliq esa yoyning so'nishini ta'minlaydi; ular me'yorlar bo'yicha sozlanadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Avtomatika shkafidagi 24 V ta'minot blokining chiqishida sezilarli pulsatsiya paydo bo'ldi va ba'zi datchiklar soxta signal bermoqda. Ta'mirda eng ehtimolli nosoz element qaysi?",
+   "a": [
+    "Chiqish filtrining qurib qolgan elektrolitik kondensatori",
+    "Kirish saqlagichining nominali katta tanlanganligi",
+    "Ta'minot bloki korpusining yerga ulanmaganligi",
+    "Chiqish qisqichlaridagi simlar kesimining kattaligi"
+   ],
+   "e": "Elektrolitik kondensatorlar vaqt o'tishi bilan sig'imini yo'qotadi va ichki qarshiligi ortadi, natijada chiqishdagi pulsatsiya kuchayadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektron platani ta'mirlashda yarim o'tkazgichli elementlarni lehimlashda qaysi talab muhim?",
+   "a": [
+    "Antistatik, harorati rostlanadigan lehim stantsiyasida, elementni qizdirmasdan ishlash",
+    "Lehimlashni imkon qadar yuqori haroratda, uzoqroq bajarib, lehimni chuqur singdirish",
+    "Flyus sifatida kislotali eritmalardan foydalanib, keyin platani yuvmaslik",
+    "Elementni plata kuchlanish ostida turgan holatda almashtirish, ishlashini darhol ko'rish uchun"
+   ],
+   "e": "Statik zaryad va ortiqcha qizish yarim o'tkazgichni ishdan chiqaradi, kislotali flyus qoldiqlari esa korroziyaga sabab bo'ladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Avtomatik o'chirgich yuklama toki nominaldan kam bo'lsa ham vaqti-vaqti bilan o'chib qolmoqda. Ta'mirdan oldin birinchi navbatda nima tekshiriladi?",
+   "a": [
+    "Qisqichlar qizishi va boltli birikmalar mahkamligi",
+    "Elektromagnit ajratgichning qisqa tutashuv sozlamasi",
+    "Yuqori turuvchi avtomat bilan selektivlik kartasi",
+    "Yuklama zanjirining fazalararo kuchlanishi"
+   ],
+   "e": "Bo'shagan birikma qizib, issiqlik ajratgichni qo'shimcha qizdiradi va o'chirgich nominaldan kichik tokda ham soxta ishlab ketadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Kabel liniyasi ta'mirida shikastlangan joy kesilib, mufta bilan ulandi. Liniyani ishga tushirishdan oldin qanday sinov majburiy?",
+   "a": [
+    "Tomirlar uzluksizligi, fazalash va izolyatsiya qarshiligini o'lchash",
+    "Faqat kabel tashqi qobig'ini ko'zdan kechirish",
+    "Kabel liniyasini to'g'ridan-to'g'ri nominal yuklama bilan sinash",
+    "Faqat kabel uzunligini ruletka bilan qayta o'lchash"
+   ],
+   "e": "Mufta montajidan keyin ulanish to'g'riligi va izolyatsiya butunligi o'lchov bilan tasdiqlanishi kerak."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel ta'mirdan keyin salt rejimda sinalganda faza toklari bir-biridan sezilarli farq qilmoqda, ta'minot kuchlanishi esa simmetrik. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Chulg'amda o'ramlararo tutashuv yoki g'altaklar ulanishi xatosi",
+    "Dvigatel valiga yuklama ulanmaganligi",
+    "Yangi podshipniklarda ishqalanishning dastlab katta bo'lishi",
+    "Sinov stendi kuchlanishining nominaldan 2 % pastligi"
+   ],
+   "e": "Simmetrik kuchlanishda toklar nosimmetriyasi chulg'am nosimmetriyasini bildiradi; yuklama yo'qligi esa barcha fazalarga bir xil ta'sir qiladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Issiqlik relesini dvigatelni himoyalash uchun sozlashda uning tok sozlamasi qanday tanlanadi?",
+   "a": [
+    "Dvigatelning pasportdagi nominal tokiga teng yoki unga juda yaqin",
+    "Dvigatel ishga tushirish tokiga teng",
+    "Dvigatel nominal tokining yarmiga teng",
+    "Avtomatik o'chirgich nominal tokining ikki baravariga teng"
+   ],
+   "e": "Issiqlik relesi dvigatel nominal tokiga sozlanadi, shunda u uzoq o'ta yuklanishda ishlab, ishga tushirish tokida esa o'chmaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Ta'mirdan chiqqan kontaktor sinovida g'altakka nominal kuchlanish berilganda yakor to'liq tortilmayapti. Bu holatda nima bo'ladi?",
+   "a": [
+    "G'altak toki ortib, g'altak qizib kuyishi mumkin",
+    "Kontaktor normal ishlaydi, faqat ovozi pasayadi",
+    "Kontaktor kuch kontaktlari ortiqcha bosim bilan tutashadi",
+    "G'altak toki kamayib, kontaktor tezroq o'chadi"
+   ],
+   "e": "O'zgaruvchan tok elektromagnitida tirqish qolsa induktiv qarshilik kichik bo'lib, g'altak toki bir necha baravar katta bo'ladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Ta'mir vaqtida shkafdagi kuygan saqlagich qo'yilmasi nominali ikki baravar katta qo'yilma bilan almashtirildi. Buning xavfi nimada?",
+   "a": [
+    "O'ta yuklanish va qisqa tutashuvda kabel himoyasiz qolib, qizish va yong'in xavfi tug'iladi",
+    "Saqlagich tezroq kuyib, iste'molchi tez-tez o'chib qoladi",
+    "Kontaktor g'altagiga beriladigan boshqaruv kuchlanishi ikki baravar ortadi",
+    "Zanjirdagi tok ikki baravar ortib, iste'molchi quvvati oshadi"
+   ],
+   "e": "Saqlagich nominali himoyalanayotgan kabel va iste'molchiga moslab tanlanadi; kattaroq qo'yilma himoya vazifasini bajarmaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel podshipnik qopqoqlarini yig'ishda moy (konsistent moylash) podshipnik ichki bo'shlig'ini to'liq to'ldiradigan qilib solingan. Buning oqibati qanday?",
+   "a": [
+    "Podshipnik qiziydi va moy tashqariga siqilib chiqadi",
+    "Podshipnik resursi ortiqcha moy hisobiga sezilarli uzayadi",
+    "Podshipnik moysiz qolib, quruq ishqalanishda ishlaydi",
+    "Moy chulg'amga yetib, izolyatsiyani qo'shimcha himoyalaydi"
+   ],
+   "e": "Odatda podshipnik bo'shlig'ining taxminan 1/2–2/3 qismi moy bilan to'ldiriladi; ortiqcha moy qizish va moy sizishiga sabab bo'ladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel va mexanizm vallarini ta'mirdan keyin muftaga ulashda nima uchun markazlashtirish (o'qdoshlikni tekshirish) bajariladi?",
+   "a": [
+    "O'qdoshsizlik vibratsiya va podshipniklar tez yeyilishiga olib keladi",
+    "Markazlashtirish faqat dvigatel aylanish yo'nalishini aniqlash uchun kerak",
+    "Markazlashtirish dvigatel FIKni nominaldan oshirish uchun bajariladi",
+    "Markazlashtirishsiz dvigatel chulg'amining qarshiligi o'zgarib qoladi"
+   ],
+   "e": "Vallar markazlashmagan bo'lsa, ikkilangan chastotadagi tebranish va qo'shimcha yuklamalar podshipniklar resursini keskin kamaytiradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel chulg'amini qayta o'rashda faza o'ramlari soni loyihadagidan sezilarli kam qilindi. Nominal kuchlanishda qanday oqibat kutiladi?",
+   "a": [
+    "Magnit oqim ortib, o'zak to'yinadi, salt ishlash toki va qizish keskin ortadi",
+    "Magnit oqim kamayib, dvigatel tezligi ikki baravar ortadi",
+    "Dvigatel momenti ortib, iste'mol toki kamayadi va FIK oshadi",
+    "Faqat chulg'am qarshiligi kamayadi, ish rejimi o'zgarmaydi"
+   ],
+   "e": "U ≈ 4,44·f·w·Φ bo'lgani uchun o'ramlar soni w kamaysa, bir xil kuchlanishda magnit oqim Φ ortadi va o'zak to'yinadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr qurilmalarni ta'mirlashda qo'llaniladigan to'g'ri amallarni tanlang: 1) mis va alyuminiy simlarni maxsus o'tish qisqichisiz ulash; 2) kuchlanish ostida ishlash taqiqlangan joyda ta'mirni faqat o'chirilgandan keyin bajarish; 3) kuygan saqlagich qo'yilmasini \"jilmik\" (sim bo'lagi) bilan almashtirish; 4) qisqichlarni belgilangan moment bilan tortish; 5) ta'mirdan keyin izolyatsiya qarshiligini o'lchash.",
+   "a": [
+    "2, 4, 5",
+    "1, 2, 5",
+    "3, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Mis-alyuminiyni bevosita ulash va kalibrlanmagan \"jilmik\" o'rnatish yong'in va himoya ishlamasligiga olib keladigan qo'pol xatolardir."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatelni ta'mirdan keyin sinashda bajariladigan ishlarni tanlang: 1) dvigatelni nominaldan ikki baravar yuqori kuchlanishda bir soat ishlatish; 2) faza chulg'amlari qarshiligini o'lchash; 3) vibratsiya va podshipnik qizishini nazorat qilish; 4) chulg'amlar izolyatsiyasini o'lchash; 5) salt ishlash toki va uning simmetriyasini tekshirish.",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "e": "Ta'mirdan keyingi sinovlar me'yoriy rejimda bajariladi, nominaldan ikki baravar kuchlanish esa izolyatsiyani buzadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Kontaktor ta'miri tarkibiga kiradigan ishlarni tanlang: 1) magnit o'zak yuzalarini tozalash va qisqa tutashgan halqani tekshirish; 2) yoy so'ndirish kameralarini tozalash; 3) g'altakni yuqoriroq kuchlanishli g'altak bilan almashtirish; 4) kuch kontaktlarining yeyilishini tekshirib, kerak bo'lsa almashtirish; 5) qaytaruvchi prujinalar holatini tekshirish.",
+   "a": [
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "e": "G'altak boshqaruv zanjiri kuchlanishiga mos bo'lishi shart, uni yuqoriroq kuchlanishlisiga almashtirsa kontaktor ishonchli tortmaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Ta'mir turini u bajariladigan ishga moslashtiring: 1) kontaktorni ta'mirlash; 2) dvigatelni ta'mirlash; 3) kabel liniyasini ta'mirlash; 4) ta'minot blokini ta'mirlash; va a) kuch kontaktlari va yoy so'ndirish kameralarini almashtirish; b) shikastlangan joyni kesib, mufta o'rnatish; c) podshipniklarni almashtirish va chulg'amni quritish yoki qayta o'rash; d) elektrolitik kondensatorlar va kalitlarni almashtirish.",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Har bir qurilma turida eng ko'p eskiradigan va ta'mirlanadigan elementlar o'ziga xos bo'ladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr dvigatel chulg'ami nosozligini uni aniqlash usuliga moslashtiring: 1) chulg'am korpusga tutashgan; 2) chulg'am uzilgan; 3) o'ramlararo tutashuv; 4) izolyatsiya namlangan; va a) faza qarshiligi cheksiz (zanjir uzuq); b) faza qarshiligi boshqa fazalardan sezilarli kichik; c) megaommetr chulg'am–korpus orasida nolga yaqin qiymat ko'rsatadi; d) absorbsiya koeffitsienti birga yaqin.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Har bir chulg'am nosozligi o'ziga xos o'lchov natijasi bilan aniqlanadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Elektr qurilma elementini sinov parametriga moslashtiring: 1) avtomatik o'chirgich; 2) issiqlik relesi; 3) izolyatsiya; 4) kontakt birikmasi; va a) o'tish qarshiligi; b) qarshilik va absorbsiya koeffitsienti; c) o'ta yuklanish tokida ishlash vaqti; d) qisqa tutashuv tokida elektromagnit ajratgichning ishlash toki.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Har bir element o'z vazifasini bajarishini tasdiqlaydigan xarakterli parametr bo'yicha sinaladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Kontaktorni ta'mirlash ketma-ketligini belgilang: 1) kontaktorni o'chirib, kuchlanish yo'qligini tekshirish va zanjirdan ajratish; 2) yeyilgan kontaktlar va shikastlangan detallarni almashtirish; 3) yig'ib, g'altak tortish kuchlanishi va kontaktlar ishlashini sinash; 4) qismlarga ajratib, kontaktlar, o'zak va yoy kameralarini ko'zdan kechirish.",
+   "a": [
+    "1, 4, 2, 3",
+    "4, 1, 2, 3",
+    "1, 2, 4, 3",
+    "1, 4, 3, 2"
+   ],
+   "e": "Xavfsiz ajratish, ko'rik va defektovka, ta'mir, so'ngra sinov — ta'mirning mantiqiy tartibi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Dvigatel podshipnigini almashtirish ketma-ketligini belgilang: 1) eski podshipnikni yechgich (s'yomnik) yordamida valdan yechish; 2) dvigatelni yig'ib, qo'lda aylanishini va so'ng salt ishlashda shovqin va qizishini tekshirish; 3) podshipnik o'rindig'ini tozalab, o'lchamini tekshirish; 4) yangi podshipnikni qizdirib, valga kiygizish va moylash.",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 4, 3, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Eski podshipnik yechilgach o'rindiq tekshiriladi, yangisi o'rnatiladi va yig'ilgan dvigatel sinaladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Kabel liniyasining shikastlangan joyini ta'mirlash ketma-ketligini belgilang: 1) izolyatsiya qarshiligini o'lchab, fazalashni tekshirish; 2) mufta o'rnatib, tomirlarni ulash; 3) shikastlanish joyini aniqlash (kabel shikastlanishini qidirish asbobi bilan); 4) liniyani o'chirib, kuchlanish yo'qligini tekshirish va yerga ulash.",
+   "a": [
+    "4, 3, 2, 1",
+    "3, 4, 2, 1",
+    "4, 2, 3, 1",
+    "4, 3, 1, 2"
+   ],
+   "e": "Liniya avval xavfsiz holatga keltiriladi, shikastlanish joyi topiladi, mufta o'rnatiladi va oxirida sinov o'tkaziladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Qayta o'ralgan dvigatel chulg'ami lak bilan shimdirilib quritiladi. Bu amalning asosiy maqsadi nima?",
+   "a": [
+    "O'ramlarni mahkamlash, namlikka chidamlilik va issiqlik uzatishni yaxshilash",
+    "Chulg'am qarshiligini kamaytirib, dvigatel FIKni oshirish",
+    "O'ramlar sonini kamaytirmasdan magnit oqimni oshirish",
+    "Chulg'amning korpus bilan elektr aloqasini yaxshilash"
+   ],
+   "e": "Shimdiruvchi lak o'ramlar orasidagi bo'shliqlarni to'ldirib, izolyatsiyaning mexanik, elektr va issiqlik xossalarini yaxshilaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Asinxron dvigatel yuklama ostida ishlaganda stator toki sekin, davriy ravishda tebranadi va momenti kamaygan. Diagnostik xulosa qaysi?",
+   "a": [
+    "Qisqa tutashgan rotor sterjenlarida uzilish (yorilish) bor",
+    "Stator chulg'ami korpusga tutashgan",
+    "Ta'minot chastotasi nominaldan yuqori",
+    "Podshipnik moyi haddan tashqari ko'p"
+   ],
+   "e": "Uzilgan rotor sterjenlari sirpanish chastotasiga bog'liq tok tebranishini va moment pasayishini keltirib chiqaradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Ta'mirdan keyin chastota o'zgartkichi ulangan dvigatel ishga tushirilganda o'zgartkich \"yerga tutashuv\" xatosi bilan to'xtadi. To'g'ri harakat qaysi?",
+   "a": [
+    "O'zgartkichni ajratib, chiqish kabeli va chulg'am izolyatsiyasini megaommetr bilan tekshirish",
+    "O'zgartkichdagi yerga tutashuv himoyasini o'chirib, qayta ishga tushirish",
+    "Megaommetrni o'zgartkich chiqish qisqichlariga ulab, kabel bilan birga tekshirish",
+    "Dvigatelni yulduzdan uchburchakka o'tkazib, qayta ishga tushirish"
+   ],
+   "e": "Xato yerga tok sizishini ko'rsatadi; izolyatsiyani tekshirish o'zgartkich ajratilgan holda bajariladi, aks holda uning yarim o'tkazgichlari shikastlanadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Diapazoni 0–10 bar, ruxsat etilgan asosiy xatoligi ±0,5 % (diapazondan) bo'lgan o'zgartkich 5 bar namunaviy bosimda 12,10 mA chiqish berdi. Xulosa qaysi?",
+   "a": [
+    "0,625 % — me'yordan ortiq, sozlanadi",
+    "0,10 % — ruxsat etilgan chegarada",
+    "0,83 % — o'zgartkich yaroqsiz, almashtiriladi",
+    "0,625 % — klass doirasida, sozlanmaydi"
+   ],
+   "e": "Kutilgan tok 12,00 mA, farq 0,10 mA, uning 16 mA diapazonga nisbati 0,625 % bo'lib, 0,5 % dan katta."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "O'zgartkichni tekshirishda (0–10 bar) \"sozlashdan oldingi\" natijalar: 0 bar → 4,08 mA, 5 bar → 12,08 mA, 10 bar → 20,08 mA. Qanday sozlash kerak?",
+   "a": [
+    "Faqat nol nuqtasini sozlash",
+    "Faqat diapazonni (kuchaytirishni) sozlash",
+    "Nol va diapazonni birga sozlash",
+    "Chiziqlilikni tuzatish"
+   ],
+   "e": "Barcha nuqtalarda bir xil +0,08 mA siljish additiv (nol) xatolikka xos."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "O'zgartkichni tekshirishda (0–10 bar) natijalar: 0 bar → 4,00 mA, 5 bar → 12,12 mA, 10 bar → 20,24 mA. Qanday sozlash kerak?",
+   "a": [
+    "Faqat diapazonni (kuchaytirishni) sozlash",
+    "Faqat nol nuqtasini sozlash",
+    "Avval nolni, keyin chiziqlilikni sozlash",
+    "O'zgartkichni demferlash vaqtini oshirish"
+   ],
+   "e": "Xatolik o'lchanayotgan qiymatga proporsional o'smoqda (0 da 0, 10 barda 0,24 mA) — bu multiplikativ (diapazon) xatolikdir."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Analog sozlanadigan o'zgartkichda nol va diapazon potensiometrlari o'zaro ta'sir qiladi. Ularni sozlashning to'g'ri usuli qaysi?",
+   "a": [
+    "Avval nol, keyin diapazon; natija mos kelguncha takrorlash",
+    "Avval diapazon, keyin nol; bir martaning o'zi yetarli",
+    "Faqat diapazon; nol avtomatik moslashadi",
+    "Ikkalasini bir vaqtda o'rta holatga qo'yish"
+   ],
+   "e": "Diapazon sozlansa nol, nol sozlansa diapazon biroz siljiydi, shuning uchun ikki amal navbatma-navbat takrorlanadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Asosiy xatoligi ±0,5 % bo'lgan o'zgartkichni kalibrlash uchun namunaviy vosita xatoligi qanday bo'lishi tavsiya etiladi?",
+   "a": [
+    "Taxminan ±0,125 % yoki undan kichik",
+    "±0,5 %, ya'ni tekshiriladigan asbob bilan bir xil",
+    "±1,0 %, chunki namunaviy asbob faqat ko'rsatishni nazorat qiladi",
+    "±0,25 %, ya'ni tekshiriladigandan ikki baravar aniq bo'lsa yetarli"
+   ],
+   "e": "Namunaviy vosita tekshiriladiganidan odatda kamida 3–4 baravar aniq bo'lishi kerak, aks holda uning xatoligi natijaga sezilarli ta'sir qiladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Termojuft kallagi 60 °C da, ikkilamchi asbob qisqichlari 40 °C da. Kompensatsion sim qutblari teskari ulangan, asbobda erkin uchlar kompensatsiyasi bor. Asbob taxminan qanday xato beradi?",
+   "a": [
+    "≈ 40 °C past",
+    "≈ 20 °C past",
+    "≈ 20 °C yuqori",
+    "≈ 40 °C yuqori"
+   ],
+   "e": "Teskari sim 60 va 40 °C oralig'iga mos EYuK ni ayiradi: to'g'ri ulanishga nisbatan farq 2 · (60 − 40) = 40 °C ga mos keladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Pt100 termoqarshilik muz–suv aralashmasida (0 °C) tekshirilganda 100,4 Om ko'rsatdi (α ≈ 0,385 Om/°C). Uning 0 °C dagi xatoligi qancha?",
+   "a": [
+    "Taxminan +1,0 °C",
+    "Taxminan +0,4 °C",
+    "Taxminan +0,15 °C",
+    "Taxminan −1,0 °C"
+   ],
+   "e": "Δt = 0,4/0,385 ≈ 1,04 °C; 0,4 °C javobi Om ni bevosita gradusga tenglash xatosidir."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Rostlovchi klapan to'liq yopiq holatda muhitni o'tkazib yubormoqda. Ta'mirda qanday ish bajariladi?",
+   "a": [
+    "Egar va plunjerni ko'zdan kechirib, ishqalab moslash (pritirka) yoki almashtirish",
+    "Salnik zichlagichini maksimal darajada tortish",
+    "Pozitsioner nol nuqtasini 10 % yuqoriga siljitish",
+    "Ijrochi mexanizm prujinasini olib tashlash"
+   ],
+   "e": "Yopiq holatdagi oqish egar–plunjer juftligining yeyilishi yoki shikastlanishidan bo'ladi; salnik esa shtok bo'ylab tashqi sizishga javob beradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Klapan salnigi ta'mirdan keyin haddan tashqari tortilgan. Ishlashda bu qanday namoyon bo'ladi?",
+   "a": [
+    "Shtok qadalib harakatlanib, gisterezis va kontur tebranishi kuchayadi",
+    "Klapan yopiq holatda muhitni o'tkazib yuboradi",
+    "Klapan o'tkazish xarakteristikasi chiziqlidan teng foizliga o'zgaradi",
+    "Pozitsionerga beriladigan havo sarfi nolga tushadi"
+   ],
+   "e": "Ortiqcha ishqalanish shtokning silliq harakatini buzadi va \"stick-slip\" effektini keltirib chiqaradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Pnevmatik membranali ijrochi mexanizm to'liq bosim berilganda ham to'liq yurishni bajarmayapti, membrana ostidan havo chiqish ovozi eshitiladi. Ta'mir qanday?",
+   "a": [
+    "Membranani almashtirib, membrana kamerasi zichligini tekshirish",
+    "Pozitsioner kalibrlashini qayta bajarish",
+    "Prujinani kuchliroq prujina bilan almashtirish",
+    "Klapan egarini pritirka qilish"
+   ],
+   "e": "Teshilgan membrana bosimni ushlab turolmaydi va kerakli kuchni hosil qila olmaydi, buni faqat membranani almashtirish tuzatadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "O'zgaruvchan tok solenoid klapanining g'altagi qayta-qayta kuyib qolmoqda. Ta'mirda qaysi sababni tekshirish kerak?",
+   "a": [
+    "Plunjerning qadalib qolishi",
+    "Klapanning tik o'rnatilganligi",
+    "Muhit bosimining nominaldan pastligi",
+    "G'altak qisqichlarining mahkamligi"
+   ],
+   "e": "O'zgaruvchan tok g'altagida plunjer tortilmasa induktivlik kichik qoladi va tok bir necha baravar katta bo'lib, g'altak kuyadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Mexanik ko'rsatuvchi manometr tekshirilganda nol to'g'ri, ammo ko'rsatish butun shkala bo'ylab proporsional ravishda kam. Ta'mirda nima sozlanadi?",
+   "a": [
+    "Tishli sektor yelkasining uzunligi (uzatish nisbati)",
+    "Strelkani o'qdan yechib, yangi holatda kiygizish",
+    "Trubkali prujinani boshqa diapazonlisiga almashtirish",
+    "Manometr shtutserini germetiklovchi qistirmani almashtirish"
+   ],
+   "e": "Uzatish mexanizmi yelkasi o'zgartirilsa sezgirlik o'zgaradi, strelkani qayta kiygizish esa faqat nol siljishini tuzatadi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Maksimal tok relesining tortish tokini tekshirishda tokni qanday oshirish kerak?",
+   "a": [
+    "Rele ishlaguncha silliq va sekin oshirib, ishlagan qiymatni yozish",
+    "Bir zumda 2 baravar nominal tok berib, rele ishlaganini kuzatish",
+    "Tokni tez oshirib, so'ng tez kamaytirib, o'rtachasini olish",
+    "Tokni har safar 20 % li pog'onalar bilan oshirib, ishlagan pog'onani yozish"
+   ],
+   "e": "Tortish toki — rele ishlay boshlaydigan eng kichik tok, uni aniqlash uchun tok sekin, sakrashsiz oshiriladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Ta'mirdan chiqqan o'lchash vositasi ishga o'rnatilishidan oldin qaysi talab bajarilishi shart?",
+   "a": [
+    "Qiyoslash (yoki kalibrlash) va natijaning hujjatlashtirilishi",
+    "Faqat tashqi ko'rik va korpusni tozalash",
+    "Faqat ta'minot berib, indikator yonishini tekshirish",
+    "Faqat ish joyida nol nuqtasini sozlab qo'yish"
+   ],
+   "e": "Ta'mir asbobning metrologik tavsiflarini o'zgartirishi mumkin, shuning uchun u qiyoslangandan keyingina ishlatiladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Rostlovchi klapan ta'mirdan keyin almashtirildi va yangi klapan o'tkazish qobiliyati ancha katta. Rostlash konturida qanday o'zgarish kutiladi va nima qilinadi?",
+   "a": [
+    "Kontur kuchaytirishi ortib, tebranish paydo bo'lishi mumkin; rostlagich qayta sozlanadi",
+    "Kontur kuchaytirishi kamayib, tizim sekinlashadi; integral vaqt oshiriladi",
+    "Kontur dinamikasi o'zgarmaydi, chunki rostlagich klapan turiga bog'liq emas",
+    "Faqat statik xatolik paydo bo'ladi; differensial qism o'chiriladi"
+   ],
+   "e": "Katta Kv li klapan bir xil signal o'zgarishida sarfni ko'proq o'zgartiradi, bu obyekt kuchaytirishini oshiradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Termoqarshilik ta'mirdan keyin muz nuqtasida 100,0 Om ko'rsatdi, ammo 100 °C da 135,2 Om (Pt100 uchun me'yor ≈ 138,5 Om). Xulosa qaysi?",
+   "a": [
+    "Sezgir element sezgirligi o'zgargan, termoqarshilik yaroqsiz",
+    "Faqat nol siljishi bor, ikkilamchi asbobda tuzatish mumkin",
+    "Termoqarshilik soz, chunki muz nuqtasidagi qiymat to'g'ri",
+    "Ulovchi simlar qarshiligi tufayli farq, uch simli ulash kerak"
+   ],
+   "e": "Nol to'g'ri, ammo 100 °C da 3,3 Om kam: bu sezgir element xarakteristikasi (α) o'zgarganini bildiradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "O'zgartkichni kalibrlashda to'g'ri amallarni tanlang: 1) \"oldin\" va \"keyin\" natijalarni yozish; 2) namunaviy vosita qiyoslanganligini tekshirish; 3) kamida 5 nuqtada o'lchash; 4) faqat bitta, ish nuqtasida o'lchash; 5) ortib va kamayib boruvchi yo'nalishlarda o'lchash.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 2, 4, 5"
+   ],
+   "e": "Bir nuqtada o'lchash chiziqlilik va diapazon xatolarini ko'rsatmaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Rostlovchi klapanni ta'mirlashda bajariladigan ishlarni tanlang: 1) yig'ilgan klapanni zichlikka sinash; 2) egar va plunjerni pritirka qilish; 3) egar oqishini yo'qotish uchun pozitsioner nolini siljitish; 4) salnik zichlagichini almashtirish; 5) membranani tekshirish va kerak bo'lsa almashtirish.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "1, 3, 4, 5",
+    "1, 2, 3, 5"
+   ],
+   "e": "Pozitsioner nolini siljitish mexanik nuqsonni bartaraf etmaydi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Termojuft ko'rsatishi asta kamayib borayotgan sabablarini tanlang: 1) erkin uchlar haroratining ortishi (kompensatsiyasiz); 2) termojuft uzilishi; 3) termoelektrodlar degradatsiyasi; 4) kompensatsion sim qutbining teskariligi; 5) g'ilof ichida ifloslanish.",
+   "a": [
+    "1, 3, 5",
+    "3, 4, 5",
+    "1, 2, 3",
+    "2, 4, 5"
+   ],
+   "e": "Teskari qutb va uzilish keskin xato beradi, qolganlari esa asta-sekin pasayishga olib keladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Sozlash elementini uning ta'siriga moslashtiring: 1) nol; 2) diapazon; 3) demferlash; 4) chiziqlilik; va a) qiyalikni o'zgartiradi; b) barcha nuqtalarni bir xil miqdorda siljitadi; c) o'rta nuqtalar xatoligini tuzatadi; d) signalni o'rtachalab, shovqinni silliqlaydi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Nol additiv, diapazon multiplikativ, chiziqlilik o'rta nuqtalar xatoligini tuzatadi, demfer esa dinamik tavsifni o'zgartiradi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Klapan nosozligini ta'mir choraga moslashtiring: 1) yopiq holatda oqish; 2) shtok bo'ylab tashqi sizish; 3) havo bosimida to'liq yurmaydi; 4) shtok sakrab harakatlanadi; va a) membranani almashtirish; b) salnik zichlagichini almashtirish; c) egar va plunjerni pritirka; d) salnik tortilishini kamaytirib, shtok yuzasini tozalash.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Har bir simptom klapanning muayyan uzeli nosozligiga mos keladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Tekshiriladigan asbobni namunaviy vositaga moslashtiring: 1) bosim o'zgartkichi; 2) termojuft kanali; 3) termoqarshilik; 4) vaqt relesi; va a) elektron sekundomer; b) mV kalibratori; c) termostat (suyuqlik yoki quruq blokli) va namunaviy termometr; d) bosim kalibratori (yuklovchi porshenli manometr).",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Namunaviy vosita tekshiriladigan kattalik turiga mos va undan aniqroq bo'lishi kerak."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Bosim o'zgartkichini 5 nuqtada kalibrlash ketma-ketligini belgilang: 1) sozlab, \"keyingi\" natijalarni yozish; 2) sxemani yig'ish va germetiklikni tekshirish; 3) \"oldingi\" natijalarni yozish; 4) natijani hujjatlashtirish.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval sxema tayyorlanadi, so'ng holat qayd etiladi, sozlanadi va hujjatlashtiriladi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Rostlovchi klapanni ta'mirlash ketma-ketligini belgilang: 1) egar, plunjer va salnikni ta'mirlash; 2) klapanni yig'ib, zichlik va to'liq yurishga sinash; 3) klapanni quvurdan ajratish uchun liniyani bo'shatish va bosimni tushirish; 4) qismlarga ajratib, defektovka qilish.",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Xavfsiz ajratish, defektovka, ta'mir va sinov — ta'mirning mantiqiy tartibi."
+  },
+  {
+   "b": "Ta'mirlash",
+   "q": "Maksimal tok relesini sinash ketma-ketligini belgilang: 1) tokni sekin oshirib, tortish tokini yozish; 2) relening g'altagini sinov qurilmasiga ulash; 3) qaytish koeffitsientini hisoblash; 4) tokni sekin kamaytirib, qaytish tokini yozish.",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Ulangandan keyin tortish, so'ng qaytish toki aniqlanadi va ularning nisbati hisoblanadi."
+  }
+ ]
+}

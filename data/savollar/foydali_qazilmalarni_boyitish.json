@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Foydali qazilmalarni boyitishga tayyorlash",
+ "turi": "maxsus",
+ "manba": "Foydali qazilmalarni boyitishga tayyorlash fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: tayyorlash jarayonlari 25%, gravitatsiya usulida boyitish 25%, flotatsiya usulida boyitish 35%, yordamchi jarayonlar 15%; test turlari Y1 (yagona javob), Y2 (bir nechta javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: Salijanova G.Q., Umarova I.K., Mutalova M.A. Foydali qazilmalarni boyitish va qayta ishlash asoslari (2025); Umarova I.K., Salijanova G.Q. Foydali qazilmalarni boyitish va qayta ishlash (2009); Salijanova G.Q. va boshq. Foydali qazilmalarni boyitishga tayyorlash jarayonlari (2023); Umarova I.K. Foydali qazilmalarni boyitish texnologiyasi (2004); Salijanova G.Q. Boyitishning yordamchi jarayonlari",
+ "kalit": "boyitish maydalash yanchish elash sinflash gravitatsiya flotatsiya reagent quyultirish filtrlash quritish ruda",
+ "savollar": [
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Mis rudasida misning miqdori 1,2%, olingan konsentratda 24%, chiqindida 0,15% bo'lsa, konsentrat chiqishi (γ) qancha bo'ladi?",
+   "a": [
+    "4,40%",
+    "5,00%",
+    "4,37%",
+    "5,03%"
+   ],
+   "e": "γ = (α − ϑ)/(β − ϑ)·100 = (1,2 − 0,15)/(24 − 0,15)·100 ≈ 4,40%."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ruda tarkibida mis 1,2%, konsentratda 24%, konsentrat chiqishi 4,4% bo'lsa, misning konsentratga ajratib olinishi (ε) qancha?",
+   "a": [
+    "88,0%",
+    "20,0%",
+    "95,6%",
+    "105,6%"
+   ],
+   "e": "ε = γ·β/α = 4,4·24/1,2 = 88%."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Boyitish darajasi (boyitish koeffitsiyenti) qaysi nisbat bilan aniqlanadi?",
+   "a": [
+    "Konsentratdagi qimmatli komponent miqdorining dastlabki rudadagi miqdoriga nisbati",
+    "Konsentrat massasining qayta ishlangan ruda massasiga nisbati",
+    "Konsentratga o'tgan metall massasining rudadagi metall massasiga nisbati",
+    "Dastlabki ruda yirikligining boyitilgan mahsulot yirikligiga nisbati"
+   ],
+   "e": "Boyitish darajasi K = β/α bo'lib, konsentratdagi miqdor rudadagidan necha marta yuqoriligini ko'rsatadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Fabrikaga sutkasiga 2000 t ruda kelib, konsentrat chiqishi 5% bo'lsa, chiqindi qancha bo'ladi?",
+   "a": [
+    "1900 t",
+    "1995 t",
+    "100 t",
+    "1950 t"
+   ],
+   "e": "Massa balansi bo'yicha chiqindi = 2000 − 2000·0,05 = 1900 t."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Jag'li maydalagichga yirikligi 1200 mm gacha bo'lgan ruda berilib, mahsulotning eng katta bo'lagi 200 mm bo'lsa, maydalash darajasi nechaga teng?",
+   "a": [
+    "6",
+    "1000",
+    "0,17",
+    "1400"
+   ],
+   "e": "Maydalash darajasi i = Dmax/dmax = 1200/200 = 6."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ruda 1000 mm dan 20 mm gacha uch bosqichda maydalanadi; birinchi bosqichda i = 4, ikkinchisida i = 5 bo'lsa, uchinchi bosqich maydalash darajasi qancha bo'lishi kerak?",
+   "a": [
+    "2,5",
+    "41",
+    "10",
+    "5,0"
+   ],
+   "e": "Umumiy daraja 1000/20 = 50 bosqichlar ko'paytmasiga teng, demak i3 = 50/(4·5) = 2,5."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ichki diametri 3,6 m bo'lgan sharli tegirmonning kritik aylanish chastotasi taxminan qancha bo'ladi (n = 42,3/√D)?",
+   "a": [
+    "22,3 ayl/min",
+    "11,8 ayl/min",
+    "17,8 ayl/min",
+    "26,8 ayl/min"
+   ],
+   "e": "n_kr = 42,3/√3,6 ≈ 22,3 ayl/min."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Tegirmon barabani kritik tezlikdan yuqori aylantirilsa, yanchuvchi jismlar bilan qanday hodisa ro'y beradi?",
+   "a": [
+    "Markazdan qochma kuch ta'sirida devorga yopishib aylanadi va yanchish to'xtaydi",
+    "Yuqoridan erkin tushib, zarb bilan yanchish keskin kuchayadi",
+    "Sirg'anib dumalaydi va mayin ishqalanish bilan yanchish ustun bo'ladi",
+    "Barabanning pastki qismida harakatsiz uyum hosil qilib, faqat suyuqlik aylanadi"
+   ],
+   "e": "Kritik tezlikda markazdan qochma kuch og'irlik kuchini muvozanatlaydi, sharlar devor bilan birga aylanib, yanchish ish bermaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Elak ishining samaradorligini aniqlash uchun dastlabki materialda mayda sinf 60%, elak usti mahsulotida esa 10% ekani topildi. Elash samaradorligi qancha?",
+   "a": [
+    "92,6%",
+    "83,3%",
+    "50,0%",
+    "88,9%"
+   ],
+   "e": "E = (a − θ)·10⁴/(a·(100 − θ)) = 50·10⁴/(60·90) ≈ 92,6%."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Yopiq sikldagi tegirmon bilan ishlovchi klassifikatorga berilayotgan mahsulotda −0,074 mm sinf 35%, quyilma (sliv)da 65%, qumlarda 15% bo'lsa, aylanma yuklama qancha?",
+   "a": [
+    "150%",
+    "67%",
+    "200%",
+    "43%"
+   ],
+   "e": "C = (b − a)/(a − c)·100 = (65 − 35)/(35 − 15)·100 = 150%."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Elak tahlilida 100 kg namunadan +10 mm sinf 15 kg, −10+5 mm sinf 25 kg, −5+2 mm sinf 30 kg, −2 mm sinf 30 kg chiqdi. 5 mm dan o'tgan material ulushi (minus bo'yicha yig'indi chiqish) qancha?",
+   "a": [
+    "60%",
+    "30%",
+    "40%",
+    "85%"
+   ],
+   "e": "5 mm dan o'tgan qism −5+2 va −2 mm sinflar yig'indisi: 30 + 30 = 60%."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ish indeksi Wi = 14 kVt·soat/t bo'lgan rudani F80 = 10 000 mkm dan P80 = 100 mkm gacha yanchish uchun Bond formulasi bo'yicha solishtirma energiya sarfi qancha?",
+   "a": [
+    "12,6 kVt·soat/t",
+    "14,0 kVt·soat/t",
+    "1,26 kVt·soat/t",
+    "126 kVt·soat/t"
+   ],
+   "e": "W = 10·Wi·(1/√P − 1/√F) = 140·(0,1 − 0,01) = 12,6 kVt·soat/t."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Yanchishdan oldin ruda tarkibidagi tayyor mayda sinfni ajratib olish uchun maydalagichdan oldin o'rnatiladigan elash qanday ataladi?",
+   "a": [
+    "Dastlabki (oldindan) elash",
+    "Nazorat elash",
+    "Suvsizlantiruvchi elash",
+    "Saralovchi (tovar) elash"
+   ],
+   "e": "Dastlabki elash maydalagichga tayyor sinfning tushishini oldini olib, uning unumdorligini oshiradi va ortiqcha maydalanishni kamaytiradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Konusli maydalagichdan keyin o'rnatilgan elak mahsulotdagi yirik bo'laklarni ajratib, ularni yana maydalagichga qaytaradi. Bu elash turi nima deb ataladi?",
+   "a": [
+    "Nazorat (tekshiruv) elash",
+    "Dastlabki elash",
+    "Tayyorlovchi elash",
+    "Shlamsizlantiruvchi elash"
+   ],
+   "e": "Nazorat elash maydalangan mahsulotdan kerakli yiriklikdan katta bo'laklarni ajratib, ularni yopiq sikl bo'yicha qayta maydalashga yuboradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Yirikligi 1000–1500 mm gacha bo'lgan qattiq rudani yuqori unumdorlikda yirik maydalash uchun qaysi maydalagich eng maqsadga muvofiq?",
+   "a": [
+    "Yirik maydalovchi konusli (giratsion) maydalagich",
+    "Mayda maydalovchi konusli maydalagich",
+    "Ikki valikli tishsiz maydalagich",
+    "Bolg'ali zarbli maydalagich"
+   ],
+   "e": "Giratsion maydalagichlar juda yirik bo'laklarni qabul qilib, katta unumdorlik bilan uzluksiz yirik maydalashni ta'minlaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ko'mir va ohaktosh kabi mo'rt, o'rtacha qattiqlikdagi materiallarni maydalash uchun ko'proq qaysi maydalagich qo'llaniladi?",
+   "a": [
+    "Bolg'ali (zarbli) maydalagich",
+    "Murakkab harakatli jag'li maydalagich",
+    "Yirik maydalovchi konusli maydalagich",
+    "Sterjenli tegirmon"
+   ],
+   "e": "Bolg'ali maydalagichlar zarb bilan mo'rt va abraziv bo'lmagan materiallarni yuqori maydalash darajasida maydalaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Sterjenli tegirmonning sharli tegirmonga nisbatan asosiy texnologik afzalligi nimada?",
+   "a": [
+    "Mahsulot yirikligi bir tekisroq bo'lib, ortiqcha yanchilish (shlamlanish) kamroq bo'ladi",
+    "Juda mayin (−0,044 mm) mahsulot olishda unumdorligi yuqoriroq bo'ladi",
+    "Kritik tezlikdan yuqori tezlikda ishlay olishi tufayli energiya kam sarflanadi",
+    "Yanchuvchi jism ishlatilmagani uchun metall sarfi umuman bo'lmaydi"
+   ],
+   "e": "Sterjenlar avval yirik bo'laklarni ezgani uchun ular orasidagi mayda zarralar himoyalanib, mahsulot bir tekis va kam shlamlanadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Gidrotsiklonda materialning sinflarga ajralishi asosan qanday kuch ta'sirida sodir bo'ladi?",
+   "a": [
+    "Aylanma oqimda yuzaga keladigan markazdan qochma kuch",
+    "Elak yuzasidagi teshiklar orqali o'tish ehtimoli",
+    "Tik yo'nalgan pulsatsiyalanuvchi suv oqimi",
+    "Magnit maydonning gradiyenti"
+   ],
+   "e": "Gidrotsiklonda pulpa tangensial kiritilib aylanadi, yirik va og'ir zarralar markazdan qochma kuch bilan devorga otilib qum teshigidan chiqadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Gidrotsiklonning qum (pastki) teshigidan va quyilma (yuqori) patrubkasidan chiqadigan mahsulotlar to'g'ri ko'rsatilgan javobni toping.",
+   "a": [
+    "Qum teshigidan yirik zarralar, quyilma patrubkasidan mayda zarralar chiqadi",
+    "Qum teshigidan mayda zarralar, quyilma patrubkasidan yirik zarralar chiqadi",
+    "Ikkala teshikdan ham bir xil yiriklikdagi, faqat zichligi har xil zarralar chiqadi",
+    "Qum teshigidan faqat suv, quyilma patrubkasidan barcha qattiq zarralar chiqadi"
+   ],
+   "e": "Yirik va og'ir zarralar devor bo'ylab pastga tushib qum teshigidan, mayda zarralar ichki ko'tariluvchi oqim bilan quyilma patrubkasidan chiqadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Elash va sinflash jarayonlarining asosiy farqi nimada?",
+   "a": [
+    "Elashda zarralar elak teshigi o'lchami bo'yicha, sinflashda muhitdagi cho'kish tezligi bo'yicha ajratiladi",
+    "Elashda zarralar zichligi bo'yicha, sinflashda faqat geometrik shakli bo'yicha ajratiladi",
+    "Elash faqat ho'l holda, sinflash esa faqat quruq holda bajariladi",
+    "Elash mayin zarralar uchun, sinflash esa yirik bo'laklar uchun qo'llaniladi"
+   ],
+   "e": "Elash geometrik o'lcham bo'yicha, sinflash esa suv yoki havodagi cho'kish tezligi bo'yicha ajratishdir."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "\"200 mesh\" deb belgilangan elak teshigining o'lchami taxminan qancha?",
+   "a": [
+    "0,074 mm",
+    "0,200 mm",
+    "0,125 mm",
+    "0,044 mm"
+   ],
+   "e": "200 mesh (bir dyuymdagi teshiklar soni) elakning teshigi taxminan 74 mkm ga teng."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Tayler elak shkalasida qo'shni elaklar teshiklari o'lchamlari nisbati (shkala moduli) qanchaga teng?",
+   "a": [
+    "√2 ≈ 1,414",
+    "2,0",
+    "√10 ≈ 3,16",
+    "1,25"
+   ],
+   "e": "Tayler shkalasida har keyingi elak teshigi oldingisidan √2 marta kichik bo'ladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Kolosnikli (panjarali) qo'zg'almas elaklar qaysi maqsadda ishlatiladi?",
+   "a": [
+    "Yirik maydalashdan oldin juda yirik bo'laklarni dastlabki elash uchun",
+    "Flotatsiya oldidan pulpani mayin sinflarga ajratish uchun",
+    "Konsentratni filtrlashdan oldin suvsizlantirish uchun",
+    "Laboratoriyada granulometrik tahlil o'tkazish uchun"
+   ],
+   "e": "Kolosnikli elaklar mustahkam, sodda bo'lib, yirik maydalagichdan oldin katta bo'laklarni dastlabki elashda qo'llaniladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Boyitish fabrikasida olinadigan oraliq mahsulot (promprodukt) qanday tavsiflanadi?",
+   "a": [
+    "Qimmatli komponent miqdori konsentratdan past, chiqindidan yuqori bo'lib, odatda qayta ishlashga qaytariladi",
+    "Qimmatli komponent miqdori dastlabki rudaga teng bo'lib, chiqindixonaga yuboriladi",
+    "Qimmatli komponenti umuman bo'lmagan, faqat suvdan iborat mahsulot",
+    "Tayyor savdo mahsuloti bo'lib, metallurgiya zavodiga to'g'ridan-to'g'ri jo'natiladi"
+   ],
+   "e": "Oraliq mahsulot sifat jihatdan konsentrat va chiqindi orasida bo'lib, qo'shimcha yanchish yoki takroriy boyitishga yuboriladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ruda tarkibidagi foydali mineral donachalari bo'sh jinsdan ajralib chiqishi (ochilishi) uchun asosan qaysi jarayon zarur?",
+   "a": [
+    "Mineral donachalari o'lchamigacha yanchish",
+    "Rudani yirik bo'laklarga ajratib saralash",
+    "Rudani quritib, namligini kamaytirish",
+    "Rudani oldindan quyultirish"
+   ],
+   "e": "Mineral zarralar o'zaro o'sishgan bo'lgani uchun ularni ochish (erkin holatga keltirish) uchun donacha o'lchamigacha yanchish kerak."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Fabrikada sharli tegirmon unumdorligi pasayib, mahsulotda ortiqcha mayin shlam ko'payib ketdi. Klassifikator quyilmasi talab etilganidan mayinroq ekani aniqlandi. Eng to'g'ri birinchi chora qaysi?",
+   "a": [
+    "Klassifikatsiyani yiriklashtirib, tayyor sinfni sikldan tezroq chiqarish",
+    "Tegirmonga beriladigan sharlar yuklamasini ikki baravar oshirish",
+    "Tegirmon aylanish tezligini kritik tezlikdan yuqori ko'tarish",
+    "Klassifikatordan qumlarni tegirmonga qaytarishni to'liq to'xtatish"
+   ],
+   "e": "Ajratish chegarasi juda mayda bo'lsa, tayyor zarralar siklda qolib ortiqcha yanchiladi; sinflashni to'g'rilash shlamlanishni kamaytiradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Boyitish natijasida olingan konsentrat va chiqindilarning sifati va miqdori ko'rsatilgan, har bir operatsiyadagi γ, β, ε qiymatlari keltirilgan sxema qanday ataladi?",
+   "a": [
+    "Sifat-miqdor sxemasi",
+    "Suv-shlam sxemasi",
+    "Apparatlar zanjiri sxemasi",
+    "Prinsipial texnologik sxema"
+   ],
+   "e": "Sifat-miqdor sxemasida har bir mahsulotning chiqishi, tarkibi va ajratib olinishi ko'rsatiladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Fabrikaga 500 t/soat ruda kelmoqda: rudada metall 2%, konsentratda 30%, chiqindida 0,2%. Konsentrat unumdorligi qancha?",
+   "a": [
+    "30,2 t/soat",
+    "33,3 t/soat",
+    "6,0 t/soat",
+    "28,5 t/soat"
+   ],
+   "e": "γ = (2 − 0,2)/(30 − 0,2) ≈ 6,04%, demak 500·0,0604 ≈ 30,2 t/soat."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Maydalashning quyidagi xususiyatlaridan to'g'rilarini tanlang: 1) jag'li maydalagichda bo'lak qo'zg'almas va qo'zg'aluvchi jag' orasida ezib maydalanadi; 2) konusli maydalagichda maydalash uzluksiz bo'ladi; 3) valikli maydalagich juda yirik bo'laklarni yirik maydalashda asosiy apparat hisoblanadi; 4) maydalash darajasi oshgan sari energiya sarfi ham oshadi; 5) bolg'ali maydalagich abraziv qattiq rudalar uchun eng qulay apparatdir.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Jag'li apparat ezib, konusli uzluksiz maydalaydi va energiya maydalash darajasiga bog'liq; valiklar o'rta-mayda maydalashda, bolg'alilar mo'rt materiallarda ishlatiladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Sharli tegirmon haqidagi to'g'ri fikrlarni tanlang: 1) ish rejimida aylanish chastotasi odatda kritikning 75–85% atrofida bo'ladi; 2) sharlar bilan to'ldirish darajasi taxminan 40–45% hajmni tashkil etadi; 3) panjarali bo'shatishli tegirmonda pulpa sathi past bo'lib, ortiqcha yanchilish kamayadi; 4) shar diametri yanchiladigan material yirikligiga bog'liq emas; 5) quyilish orqali bo'shatuvchi tegirmon juda yirik mahsulot olish uchun mo'ljallangan.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "e": "Ish tezligi kritikning 75–85%, sharlar to'ldirishi 40–45%, panjarali bo'shatish shlamlanishni kamaytiradi; shar o'lchami material yirikligiga qarab tanlanadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Boyitish usullari va ular asoslangan xossalarni moslang: 1) gravitatsion boyitish; 2) flotatsion boyitish; 3) magnit boyitish; 4) elektr boyitish va a) elektr o'tkazuvchanlik; b) zichlik; c) magnit singdiruvchanlik; d) sirtning ho'llanuvchanligi.",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Gravitatsiya zichlik, flotatsiya ho'llanuvchanlik, magnit usul singdiruvchanlik, elektr usul o'tkazuvchanlik farqiga asoslanadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Maydalagichlarni ularning asosiy maydalash ta'siri bilan moslang: 1) jag'li maydalagich; 2) bolg'ali maydalagich; 3) ikki valikli maydalagich; 4) o'z-o'zini yanchuvchi tegirmon va a) bo'laklarning bir-biriga urilishi va ishqalanishi; b) qo'zg'aluvchi plita bilan ezish; c) aylanuvchi rotordagi bolg'alar zarbi; d) qarama-qarshi aylanuvchi silindrlar orasida ezish.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Jag'li apparat plita bilan ezadi, bolg'ali zarb beradi, valiklar orasida ezadi, o'z-o'zini yanchuvchi tegirmonda ruda bo'laklari yanchuvchi jism vazifasini bajaradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Maydalash bosqichlarini mahsulot yirikligi bilan moslang: 1) yirik maydalash; 2) o'rta maydalash; 3) mayda maydalash; 4) yanchish va a) taxminan 5–30 mm; b) taxminan 100–350 mm; c) 1 mm dan kichik; d) taxminan 40–100 mm.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Yirik maydalashda 100–350, o'rtada 40–100, maydada 5–30 mm gacha, yanchishda esa millimetrdan mayda mahsulot olinadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Granulometrik tavsif turlarini ularning mazmuni bilan moslang: 1) xususiy chiqishlar; 2) plyus bo'yicha yig'indi tavsif; 3) minus bo'yicha yig'indi tavsif; 4) o'rtacha diametr va a) berilgan teshikdan o'tgan barcha sinflar yig'indisi; b) har bir sinfning alohida massa ulushi; c) sinflar o'rtacha o'lchamlarining chiqishlarga tortilgan o'rtachasi; d) berilgan teshikda qolgan barcha sinflar yig'indisi.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Plyus bo'yicha tavsif elakda qolganlar, minus bo'yicha esa elakdan o'tganlar yig'indisini ko'rsatadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ruda namunasining elak tahlilini o'tkazish bosqichlarini to'g'ri tartiblang: 1) har bir elakdagi qoldiqni tortish; 2) namunani qisqartirib, quritib, tortib olish; 3) elaklar to'plamini teshiklari kattadan kichikka qarab yig'ib, elash; 4) sinflar chiqishini hisoblab, yig'indi tavsif egri chizig'ini qurish.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval namuna tayyorlanadi, keyin elanadi, qoldiqlar tortiladi va natijalar asosida tavsif quriladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Odatiy rudani boyitishga tayyorlash texnologik zanjirini to'g'ri tartiblang: 1) sharli tegirmonda yanchish; 2) jag'li maydalagichda yirik maydalash; 3) gidrotsiklonda sinflash; 4) konusli maydalagichlarda o'rta va mayda maydalash.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Ruda avval yirik, so'ng o'rta va mayda maydalanadi, keyin yanchiladi va yanchilgan mahsulot sinflanadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Yopiq sikldagi tegirmon–gidrotsiklon tizimida materialning harakat ketma-ketligini tartiblang: 1) gidrotsiklon qumlari tegirmonga qaytariladi; 2) tegirmon mahsuloti nasos bilan gidrotsiklonga beriladi; 3) dastlabki ruda tegirmonga tushadi; 4) gidrotsiklon quyilmasi keyingi boyitishga yuboriladi.",
+   "a": [
+    "3, 2, 1, 4",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4",
+    "3, 1, 2, 4"
+   ],
+   "e": "Ruda tegirmonda yanchilib, gidrotsiklonga uzatiladi, qumlar tegirmonga qaytadi, tayyor quyilma esa keyingi jarayonga ketadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Rudada qo'rg'oshin 0,8%, konsentratda 20%, chiqindida 0,1% bo'lsa, qo'rg'oshinning chiqindi bilan yo'qotilishi taxminan qancha?",
+   "a": [
+    "12,1%",
+    "3,5%",
+    "87,9%",
+    "0,1%"
+   ],
+   "e": "γ = 0,7/19,9 ≈ 3,52%, ε_konts ≈ 87,9%, demak chiqindidagi yo'qotish 100 − 87,9 ≈ 12,1%."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Diametri 4,5 m bo'lgan sharli tegirmon kritik chastotaning 80% ida ishlashi kerak. Ish aylanish chastotasi taxminan qancha bo'ladi?",
+   "a": [
+    "16,0 ayl/min",
+    "19,9 ayl/min",
+    "7,5 ayl/min",
+    "18,8 ayl/min"
+   ],
+   "e": "n_kr = 42,3/√4,5 ≈ 19,9 ayl/min, ish chastotasi 0,8·19,9 ≈ 16,0 ayl/min."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Rittinger qonuniga ko'ra maydalashga sarflanadigan ish nimaga proporsional?",
+   "a": [
+    "Maydalash natijasida yangi hosil bo'lgan sirt yuzasiga",
+    "Maydalanayotgan bo'laklar hajmining o'zgarishiga",
+    "Bo'laklarning dastlabki massasi kvadratiga",
+    "Maydalagich valining aylanish chastotasiga"
+   ],
+   "e": "Rittinger gipotezasi bo'yicha maydalash ishi yangi hosil bo'lgan sirtga to'g'ri proporsional."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Yuqori bosimli valikli press (HPGR) ning an'anaviy konusli maydalagichga nisbatan asosiy texnologik afzalligi qaysi?",
+   "a": [
+    "Zarralar qatlamida ezish natijasida mikroyoriqlar hosil bo'lib, keyingi yanchish energiyasi kamayadi",
+    "Juda yirik (1–1,5 m) bo'laklarni bevosita qabul qilib, yirik maydalash bosqichini almashtiradi",
+    "Ho'l va yopishqoq gilli rudalarda ham pulpani bir vaqtda sinflaydi",
+    "Valiklar yeyilmasligi tufayli abraziv rudalarda zapchast sarfi bo'lmaydi"
+   ],
+   "e": "HPGR qatlamli ezish tamoyilida ishlaydi, mahsulotda mikroyoriqlar ko'payib, sharli tegirmondagi energiya sarfi kamayadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Yarim o'z-o'zini yanchuvchi (MMS/SAG) tegirmonning o'ziga xos xususiyati nimada?",
+   "a": [
+    "Yanchuvchi jism sifatida rudaning yirik bo'laklari va oz miqdordagi po'lat sharlar birga ishlatiladi",
+    "Yanchuvchi jism sifatida faqat po'lat sterjenlar ishlatiladi",
+    "Faqat quruq holda va kritik tezlikdan yuqorida ishlab, ruda bo'laklari devorga yopishgan holda maydalanadi",
+    "Ruda oldindan 5 mm gacha maydalangan bo'lishi shart"
+   ],
+   "e": "MMS tegirmonda ruda bo'laklariga qo'shimcha ravishda baraban hajmining bir necha foizi miqdorida sharlar yuklanadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Inersion tebranma elakning qiya o'rnatilishi va tebranishi qanday maqsadga xizmat qiladi?",
+   "a": [
+    "Material qatlamini yoyib, zarralarni teshiklarga yo'naltiradi va elak yuzasi bo'ylab siljitadi",
+    "Zarralarni zichligi bo'yicha qatlamlarga ajratib, og'ir mineral donalarini teshiklar orqali elak ostiga yuboradi",
+    "Elakdagi namlikni bug'latib, mayin zarralar yopishishini to'xtatadi",
+    "Zarralarni magnitlab, ularning teshik orqali o'tishini tezlashtiradi"
+   ],
+   "e": "Tebranish qatlamni bo'shatib, mayda zarralarning teshiklarga yetib borishini va materialning elak bo'ylab harakatini ta'minlaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ho'l, gilli ruda quruq elanganda elash samaradorligi keskin pasaydi. Buning asosiy sababi va to'g'ri chora qaysi?",
+   "a": [
+    "Mayin zarralar yopishib teshiklarni bekitadi; suv sepib ho'l elash yoki oldindan yuvish kerak",
+    "Elak teshiklari juda katta; teshiklarni ikki marta kichraytirish kerak",
+    "Ruda juda quruq; elakka issiq havo berib qizdirish kerak",
+    "Elak juda qiya; elakni gorizontal holatga keltirib tebranishni to'xtatish kerak"
+   ],
+   "e": "Nam va gilli material teshiklarni yopishqoq qatlam bilan bekitadi, shuning uchun ho'l elash yoki yuvish qo'llaniladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Spiralli klassifikatorda qumlar va quyilma qanday ajratiladi?",
+   "a": [
+    "Cho'kkan yirik zarralar spiral bilan qiya tagdan yuqoriga chiqariladi, mayin zarralar suv bilan ostonadan quyiladi",
+    "Pulpa tangensial kiritilib, markazdan qochma kuch ta'sirida yirik zarralar pastki teshikdan chiqariladi",
+    "Yirik zarralar tebranma elakda qoladi, mayin zarralar elak ostiga tushadi",
+    "Pulpa ko'tariluvchi havo pufakchalari bilan aralashtirilib, mayin zarralar ko'pik bilan chiqariladi"
+   ],
+   "e": "Spiralli klassifikatorda cho'kkan qumlarni spiral yuqoriga suradi, cho'kishga ulgurmagan mayda zarralar quyilma bilan chiqadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Gidrotsiklon quyilmasini mayinroq qilish talab etilsa, qaysi o'zgartirish ko'proq maqsadga muvofiq?",
+   "a": [
+    "Kichikroq diametrli gidrotsiklonlarga o'tish yoki kirish bosimini oshirish",
+    "Kattaroq diametrli gidrotsiklon o'rnatib, bosimni pasaytirish",
+    "Ozuqadagi qattiq zarralar ulushini keskin oshirish",
+    "Quyilma patrubkasi diametrini kattalashtirish"
+   ],
+   "e": "Diametr kichrayishi va bosim ortishi markazdan qochma kuchni oshirib, ajratish yirikligini mayinlashtiradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Konusli maydalagichlarda maydalangan mahsulot yirikligi asosan qaysi parametr bilan rostlanadi?",
+   "a": [
+    "Bo'shatish tirqishi kengligi",
+    "Ta'minlash teshigining kengligi",
+    "Elektr dvigatel quvvati",
+    "Bunkerdagi ruda zaxirasi hajmi"
+   ],
+   "e": "Mahsulot yirikligi konus va kosa orasidagi bo'shatish tirqishiga bog'liq."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Murakkab harakatli jag'li maydalagichning oddiy harakatlisidan asosiy farqi nimada?",
+   "a": [
+    "Qo'zg'aluvchi jag' ekssentrik valga bevosita osilgan bo'lib, ham tebranma, ham vertikal harakat qiladi",
+    "Qo'zg'aluvchi jag' umuman bo'lmay, ikkala jag' ham qo'zg'almas, bo'laklar esa aylanuvchi rotor zarbi bilan maydalanadi",
+    "Jag'lar o'rniga ikki aylanuvchi valik o'rnatilgan",
+    "Faqat gidravlik press yordamida qisqa muddatli zarb beradi"
+   ],
+   "e": "Murakkab harakatli maydalagichda jag' ekssentrikka osilgani uchun murakkab traektoriya bo'yicha harakatlanib, ezish va ishqalash beradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Boyitish fabrikasida maydalash bo'limidan oldin o'rta hisobdagi bunker (yoki ochiq omborxona) qurilishining asosiy maqsadi nima?",
+   "a": [
+    "Kon va fabrika ish rejimlari o'rtasida ruda zaxirasini yaratib, uzluksiz ta'minotni ta'minlash",
+    "Rudani uzoq vaqt saqlab, oksidlanish hisobiga uning flotatsion xossalarini yaxshilash va namligini kamaytirish",
+    "Rudani bunkerda saqlab, uning tarkibidagi metallni oshirish",
+    "Rudani bunkerda gravitatsiya kuchi bilan sinflarga ajratish"
+   ],
+   "e": "Bunker va omborlar kon transporti notekisligini tekislab, maydalash va yanchish bo'limlarini uzluksiz ruda bilan ta'minlaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Yirik bo'lakli rudani bunkerdan jag'li maydalagichga bir tekis uzatish uchun ko'proq qaysi ta'minlagich qo'llaniladi?",
+   "a": [
+    "Plastinkali ta'minlagich",
+    "Diskli (tarelkali) ta'minlagich mayin quruq material uchun",
+    "Shnekli ta'minlagich",
+    "Barabanli reagent ta'minlagichi"
+   ],
+   "e": "Plastinkali ta'minlagichlar og'ir zarbali yuklamaga chidamli bo'lib, yirik bo'lakli rudani bir me'yorda uzatadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ochiq va yopiq maydalash sikllarining farqi to'g'ri ko'rsatilgan javobni toping.",
+   "a": [
+    "Yopiq siklda nazorat elashdagi yirik qism maydalagichga qaytariladi, ochiq siklda qaytarilmaydi",
+    "Ochiq siklda maydalagich havo bilan, yopiq siklda suv bilan sovitiladi",
+    "Yopiq siklda mahsulot yirikligi nazorat qilinmaydi, ochiq siklda esa har bir bo'lak elak orqali qat'iy nazorat qilinadi",
+    "Ochiq siklda faqat jag'li, yopiq siklda faqat valikli maydalagichlar ishlatiladi"
+   ],
+   "e": "Yopiq siklda yirik bo'laklar qaytariladi va mahsulot yirikligi kafolatlanadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Granulometrik tarkib plyus bo'yicha yig'indi egri chizig'i qavariq (bo'rtib chiqqan) shaklga ega. Bu natija qanday talqin qilinadi?",
+   "a": [
+    "Materialda yirik sinflar ustunlik qiladi",
+    "Materialda mayin sinflar ustunlik qiladi",
+    "Barcha sinflar bir xil ulushda taqsimlangan",
+    "Material zichligi yuqori ekanligini bildiradi"
+   ],
+   "e": "Plyus bo'yicha tavsifning qavariqligi yirik donalar ko'pligini, botiqligi esa mayin donalar ko'pligini bildiradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Klassifikatorning ajratish yirikligi (d50) deganda nima tushuniladi?",
+   "a": [
+    "Qumlar va quyilmaga teng ehtimol (50%) bilan taqsimlanadigan zarra o'lchami",
+    "Ozuqadagi zarralarning yarmidan ko'pini tashkil etuvchi sinf",
+    "Quyilmadagi eng yirik zarra o'lchamining yarmi",
+    "Elak teshigining nominal o'lchamidan 50% katta o'lcham"
+   ],
+   "e": "d50 – taqsimlanish egri chizig'ida qumga va quyilmaga 50% dan tushadigan zarra yirikligi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Boyitishda texnologik va tovar balanslarining farqi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Texnologik balans mahsulotlar tahlili bo'yicha hisoblanadi, tovar balansi esa haqiqatda tortilgan va jo'natilgan mahsulot bo'yicha tuziladi",
+    "Texnologik balans faqat chiqindilar bo'yicha, tovar balansi faqat konsentrat namligi bo'yicha tuziladi",
+    "Texnologik balans oyiga bir marta hisoblanadi, tovar balansi esa har smenada laboratoriyada faqat konsentrat namunalari bo'yicha hisoblanadi",
+    "Texnologik balans suv sarfini, tovar balansi elektr energiya sarfini hisobga oladi"
+   ],
+   "e": "Texnologik ajratib olish tahlil natijalari bo'yicha hisoblansa, tovar balansi real tortilgan va sotilgan mahsulot asosida tuziladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Maydalash–yanchish bo'limida yanchish bosqichi fabrika energiya sarfining eng katta qismini tashkil etadi. Bundan kelib chiqadigan eng to'g'ri texnologik xulosa qaysi?",
+   "a": [
+    "Yanchishga beriladigan ruda yirikligini maydalashda iloji boricha kichraytirish (\"ko'proq maydala, kamroq yanch\") iqtisodiy samarali",
+    "Maydalash bosqichlarini qisqartirib, iloji boricha yirik rudani tegirmonga berish kerak",
+    "Yanchishni butunlay bekor qilib, rudani yirik holda flotatsiyaga yuborish kerak",
+    "Tegirmonlarni kritik tezlikdan yuqori tezlikda ishlatish sharlar zarbini kuchaytirib, energiya sarfini ancha tejaydi"
+   ],
+   "e": "Maydalash yanchishga nisbatan kam energiya talab qilgani uchun tegirmon ozuqasini mayinlashtirish umumiy sarfni kamaytiradi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ruda namunasidagi foydali mineral donachalarining asosiy qismi 0,1 mm atrofida. Rudani 3 mm gacha yanchib boyitilganda ajratib olish past bo'ldi. Buning eng ehtimolli sababi nima?",
+   "a": [
+    "Mineral donachalari bo'sh jinsdan yetarli ochilmagan, o'simtalar ko'p qolgan",
+    "Ruda juda mayin yanchilib, shlamlarga yo'qotish ortgan",
+    "Mineral zichligi juda yuqori bo'lib, ajratish imkonsiz",
+    "Yanchilgan mahsulot namligi yetarli emas"
+   ],
+   "e": "Donacha o'lchamidan ancha yirik yanchilganda mineral o'simtalarda qoladi va to'liq ajratib bo'lmaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Konsentratsiya va chiqindi sifati o'zgarmagan holda ruda tarkibidagi metall miqdori oshsa, konsentrat chiqishi qanday o'zgaradi?",
+   "a": [
+    "Ortadi, chunki γ = (α − ϑ)/(β − ϑ) da surat kattalashadi",
+    "Kamayadi, chunki boyitish darajasi β/α kamayadi",
+    "O'zgarmaydi, chunki chiqish faqat konsentrat sifatiga bog'liq",
+    "Kamayadi, chunki chiqindi chiqishi ham kamayadi"
+   ],
+   "e": "β va ϑ o'zgarmasa, α ortishi bilan γ formulasi suratidagi ayirma oshadi va konsentrat chiqishi ortadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Bir xil ruda uchun ikki variant sinovdan o'tkazildi: A variantda β = 28%, ε = 85%; B variantda β = 22%, ε = 91%. Bu natijalardan qaysi xulosa to'g'ri?",
+   "a": [
+    "Konsentrat sifati va ajratib olish o'zaro teskari bog'liq; variant tanlash iqtisodiy hisob (metall narxi, qayta ishlash shartlari) bilan aniqlanadi",
+    "A variant har jihatdan ustun, chunki konsentrat sifati har doim ajratib olishdan muhimroq va metallurgiya zavodi faqat sifatga qarab haq to'laydi",
+    "B variant har jihatdan ustun, chunki boyitish darajasi B variantda yuqori",
+    "Ikkala variant bir xil, chunki β va ε yig'indisi deyarli teng"
+   ],
+   "e": "Sifatni oshirish odatda ajratib olishni pasaytiradi, shuning uchun optimal variant texnik-iqtisodiy ko'rsatkichlar asosida tanlanadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Ruda tarkibidagi gilli shlamlarni qumli materialdan ajratish (yuvish) uchun qaysi apparat ishlatiladi?",
+   "a": [
+    "Skrubber (barabanli yuvgich)",
+    "Konusli maydalagich",
+    "Vakuum-filtr",
+    "Jag'li maydalagich"
+   ],
+   "e": "Skrubberda ruda suv bilan aralashtirilib aylantiriladi, gil va shlamlar bo'laklardan yuvib ajratiladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Sinflash jarayoniga oid to'g'ri fikrlarni tanlang: 1) sinflash zarralarning suv yoki havodagi cho'kish tezligi farqiga asoslanadi; 2) bir xil o'lchamda og'ir mineral zarralari qumga ko'proq o'tadi; 3) pulpa zichligi oshsa, ajratish yirikligi odatda kattalashadi; 4) gidrotsiklonda ajratish faqat og'irlik kuchi maydonida bo'ladi; 5) spiralli klassifikator juda mayin (5–10 mkm) ajratish uchun eng samarali apparatdir.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "e": "Sinflash cho'kish tezligiga asoslanadi, og'ir zarralar qumga ketadi, zich pulpada ajratish yiriklashadi; gidrotsiklonda markazdan qochma maydon ishlaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Elash samaradorligiga ta'sir etuvchi omillarni tanlang: 1) materialning namligi va gilliligi; 2) elak teshiklari o'lchamiga yaqin \"qiyin\" zarralar ulushi; 3) elak yuzasidagi material qatlami qalinligi; 4) rudadagi metallning narxi; 5) elak qiyaligi va tebranish amplitudasi; 6) foydali mineralning rangi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Namlik, qiyin zarralar, qatlam qalinligi va elak rejimi elash samaradorligiga bevosita ta'sir qiladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Maydalash jarayonidagi to'g'ri tasdiqlarni tanlang: 1) maydalash darajasi = dastlabki maksimal o'lcham / mahsulot maksimal o'lchami; 2) bir bosqichda juda katta maydalash darajasiga erishish odatda iqtisodiy emas; 3) umumiy maydalash darajasi bosqichlar darajalarining yig'indisiga teng; 4) dastlabki elash maydalagich unumdorligini oshiradi; 5) maydalash darajasi oshishi energiya sarfiga ta'sir qilmaydi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Umumiy maydalash darajasi bosqichlar darajalarining ko'paytmasiga teng, energiya esa maydalash darajasi bilan ortadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Boyitish fabrikasi texnologik sxemalari haqida to'g'ri fikrlarni tanlang: 1) suv-shlam sxemasida har bir operatsiya bo'yicha suv va qattiq faza miqdori ko'rsatiladi; 2) apparatlar zanjiri sxemasida jihozlar va ularning o'zaro bog'lanishi tasvirlanadi; 3) sifat-miqdor sxemasi faqat apparatlar markasini ko'rsatadi; 4) prinsipial sxema boyitish bosqichlari va asosiy operatsiyalarni ko'rsatadi; 5) suv-shlam sxemasi faqat quritish bo'limi uchun tuziladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Suv-shlam sxemasi suv balansini, apparatlar zanjiri jihozlarni, prinsipial sxema asosiy operatsiyalarni ko'rsatadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Gidrotsiklon ishiga oid to'g'ri tasdiqlarni tanlang: 1) pulpa korpusga tangensial kiritiladi; 2) qum teshigi diametri kichraytirilsa, qumlar zichroq chiqadi; 3) kirish bosimi oshsa, ajratish yirikligi kichrayadi; 4) gidrotsiklonda harakatlanuvchi mexanik qismlar ko'p bo'lgani uchun ta'mirlash murakkab; 5) gidrotsiklon faqat quruq materialni sinflaydi.",
+   "a": [
+    "1, 2, 3",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 2, 4"
+   ],
+   "e": "Gidrotsiklon harakatlanuvchi qismsiz, ho'l sinflovchi apparat bo'lib, tangensial kirish, bosim va qum teshigi uning ishini belgilaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Tegirmonlar ishiga oid to'g'ri fikrlarni tanlang: 1) shar diametri dastlabki material yirikligiga qarab tanlanadi; 2) futerovka barabanni yeyilishdan himoya qiladi va sharlarni ko'tarishga yordam beradi; 3) tegirmon to'ldirish darajasi 80–90% bo'lsa, unumdorlik eng yuqori bo'ladi; 4) yanchishda sharlar sarfi rudaning abrazivligiga bog'liq; 5) sterjenli tegirmonlarda sterjen uzunligi baraban uzunligidan ancha qisqa bo'ladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 4, 5"
+   ],
+   "e": "Shar o'lchami ozuqaga mos tanlanadi, futerovka himoya va ko'tarish vazifasini bajaradi, shar sarfi abrazivlikka bog'liq; to'ldirish odatda 40–45%."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Texnologik ko'rsatkichlar haqida to'g'ri fikrlarni tanlang: 1) konsentrat va chiqindi chiqishlari yig'indisi 100% ga teng; 2) ε = γ·β/α; 3) boyitish darajasi har doim 1 dan kichik bo'ladi; 4) chiqindidagi metall yo'qotilishi 100 − ε ga teng (ikki mahsulotli sxemada); 5) konsentrat chiqishi ajratib olishdan doimo katta bo'ladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Ikki mahsulotli sxemada chiqishlar yig'indisi 100%, ε = γβ/α, yo'qotish 100 − ε; boyitish darajasi 1 dan katta bo'ladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Jihozlarni ularning texnologik vazifasi bilan moslang: 1) gidrotsiklon; 2) inersion elak; 3) plastinkali ta'minlagich; 4) skrubber va a) rudani bunkerdan bir tekis uzatish; b) pulpani markazdan qochma kuch bilan sinflash; c) gilli rudani yuvish; d) yiriklik bo'yicha elak orqali ajratish.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Gidrotsiklon sinflaydi, inersion elak elaydi, plastinkali ta'minlagich uzatadi, skrubber yuvadi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Maydalash nazariyalarini ularning mazmuni bilan moslang: 1) Rittinger; 2) Kirpichev–Kik; 3) Bond; 4) Rebinder va a) ish hajmiy deformatsiyaga proporsional; b) ish yangi sirtga proporsional; c) ish hajmiy va sirtqi energiyalar yig'indisi sifatida qaraladi; d) ish mahsulot va ozuqa o'lchamlari kvadrat ildizlariga teskari ayirmasiga proporsional.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Rittinger sirt, Kik hajm, Bond oraliq (kvadrat ildiz), Rebinder umumlashgan nazariyani ilgari surgan."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Mahsulotlarni ularning ta'rifi bilan moslang: 1) konsentrat; 2) chiqindi; 3) oraliq mahsulot; 4) shlam va a) juda mayin (o'nlab mikrometrli) zarralardan iborat mahsulot; b) qimmatli komponent miqdori yuqori, keyingi qayta ishlashga yaroqli mahsulot; c) qimmatli komponenti kam, chiqindixonaga yuboriladigan mahsulot; d) sifati konsentrat va chiqindi orasida bo'lgan qayta ishlanadigan mahsulot.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Konsentrat boy, chiqindi kambag'al, oraliq mahsulot ular orasida, shlam esa juda mayin mahsulotdir."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Jihozlarni ular asosan qo'llaniladigan bosqich bilan moslang: 1) giratsion maydalagich; 2) qisqa konusli maydalagich; 3) sharli tegirmon; 4) kolosnikli elak va a) mayda maydalash; b) yirik maydalash; c) yirik maydalashdan oldingi dastlabki elash; d) mayin yanchish.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Giratsion apparat yirik, qisqa konusli mayda maydalashda, sharli tegirmon yanchishda, kolosnikli elak dastlabki elashda ishlatiladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Sterjenlar, sharlar va futerovka materiallarini moslang: 1) yirik ozuqani yanchish; 2) mayin qayta yanchish; 3) ortiqcha shlamlanishsiz bir tekis mahsulot olish; 4) baraban korpusini himoya qilish va a) futerovka plitalari; b) kichik diametrli sharlar; c) sterjenlar; d) katta diametrli sharlar.",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Yirik ozuqa katta sharlar, mayin qayta yanchish kichik sharlar, bir tekis mahsulot sterjenlar talab qiladi, futerovka korpusni himoyalaydi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Jag'li maydalagichni ishga tushirish tartibini to'g'ri joylashtiring: 1) maydalagichni salt yurgizib, ishini tekshirish; 2) mahsulotni olib ketuvchi konveyerni yurgizish; 3) ta'minlagichni yoqib, ruda berishni boshlash; 4) moylash tizimi va himoya to'siqlarini tekshirish.",
+   "a": [
+    "4, 2, 1, 3",
+    "4, 1, 3, 2",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1"
+   ],
+   "e": "Avval moylash va himoya tekshiriladi, oqim yo'nalishiga teskari tartibda avval olib ketuvchi konveyer, keyin maydalagich, so'ng ta'minlagich yoqiladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Konveyer–maydalagich–ta'minlagich zanjirini xavfsiz to'xtatish tartibini joylashtiring: 1) maydalagichni bo'shatib, to'xtatish; 2) ta'minlagichni to'xtatib, ruda berishni tugatish; 3) mahsulot konveyerini bo'shatib, to'xtatish; 4) moylash tizimini o'chirish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "3, 1, 2, 4"
+   ],
+   "e": "To'xtatish material oqimi yo'nalishida bajariladi: avval ta'minot to'xtatiladi, keyin maydalagich va konveyer bo'shatiladi, oxirida moylash o'chiriladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Rudani tanlab olingan namunadan laboratoriya tahlili uchun tayyorlash ketma-ketligini tartiblang: 1) namunani maydalash; 2) aralashtirib, kvartlash (qisqartirish); 3) namunani tanlab olish; 4) tahlil uchun mayin ishqalash (istiranie).",
+   "a": [
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "1, 3, 2, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Namuna olinadi, maydalanadi, qisqartiriladi va oxirida tahlil uchun mayinlashtiriladi."
+  },
+  {
+   "b": "Foydali qazilmalarni tayyorlash jarayonlari",
+   "q": "Rudadagi foydali mineral ochilishini baholash va yanchish yirikligini tanlash bosqichlarini tartiblang: 1) turli yiriklikda yanchilgan namunalarni boyitish sinovidan o'tkazish; 2) rudaning mineralogik tarkibi va donacha o'lchamlarini o'rganish; 3) ajratib olish va sifat bo'yicha optimal yiriklikni tanlash; 4) tanlangan yiriklik uchun tegirmon va klassifikator rejimini belgilash.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval mineralogiya o'rganiladi, keyin turli yirikliklar sinab ko'riladi, optimal yiriklik tanlanib, jihoz rejimi belgilanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsiya usulida boyitishning mohiyati qaysi javobda to'g'ri ifodalangan?",
+   "a": [
+    "Zichligi, o'lchami va shakli turlicha zarralarning muhitdagi harakat tezligi farqiga asoslanish",
+    "Zarralar sirtining suv bilan ho'llanish darajasi farqiga asoslanib, gidrofob zarralarni havo pufakchalari bilan ajratish",
+    "Zarralarning magnit maydondagi tortilish kuchi farqiga asoslanib ajratish",
+    "Zarralarning kimyoviy erituvchida tanlab erishi farqiga asoslanib ajratish"
+   ],
+   "e": "Gravitatsion boyitish zarralarning suv yoki havo muhitida og'irlik va qarshilik kuchlari ta'sirida turlicha harakatlanishiga asoslanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Kassiterit (δ = 7,0 g/sm³) va kvars (δ = 2,65 g/sm³) zarralarini suvda ajratish uchun gravitatsion boyitiluvchanlik mezoni e = (δ₂ − Δ)/(δ₁ − Δ) qancha bo'ladi?",
+   "a": [
+    "3,64",
+    "2,64",
+    "4,24",
+    "2,27"
+   ],
+   "e": "e = (7,0 − 1)/(2,65 − 1) = 6/1,65 ≈ 3,64."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion boyitiluvchanlik mezoni e = 3,6 bo'lgan rudaga oid qaysi xulosa to'g'ri?",
+   "a": [
+    "Ruda oson boyitiladi, ajratish nisbatan mayda sinflarda ham samarali bo'ladi",
+    "Ruda umuman gravitatsiya usulida boyitilmaydi",
+    "Faqat 50 mm dan yirik bo'laklarni ajratish mumkin",
+    "Faqat og'ir suspenziyada, mayda sinflarda ajratish mumkin"
+   ],
+   "e": "e > 2,5 bo'lganda gravitatsion ajratish juda oson bo'lib, mayda sinflarda ham samarali amalga oshadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Ko'mir (δ = 1,35 g/sm³) va jins (δ = 2,65 g/sm³) zarralari suvda cho'ktirilganda boyitiluvchanlik mezoni qancha?",
+   "a": [
+    "4,7",
+    "2,0",
+    "1,96",
+    "3,7"
+   ],
+   "e": "e = (2,65 − 1)/(1,35 − 1) = 1,65/0,35 ≈ 4,7."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Galenit (δ = 7,5) va kvars (δ = 2,65) zarralari suvda turbulent (Nyuton) rejimida teng tushuvchan bo'lishi uchun kvars zarrasi galenit zarrasidan necha marta yirik bo'lishi kerak?",
+   "a": [
+    "3,94 marta",
+    "1,98 marta",
+    "2,83 marta",
+    "15,5 marta"
+   ],
+   "e": "Nyuton rejimida teng tushuvchanlik koeffitsiyenti (δ₂ − Δ)/(δ₁ − Δ) = 6,5/1,65 ≈ 3,94."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Laminar (Stoks) rejimida zarra diametri ikki marta oshirilsa (d₂ = 2d₁), uning suvdagi erkin cho'kish tezligi qanday bo'ladi?",
+   "a": [
+    "v₂ = 4·v₁",
+    "v₂ = 2·v₁",
+    "v₂ = √2·v₁",
+    "v₂ = 8·v₁"
+   ],
+   "e": "Stoks qonuniga ko'ra cho'kish tezligi diametr kvadratiga proporsional: v ~ d²."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Siqiq (to'siqli) cho'kish sharoitida zarralarning cho'kish tezligi erkin cho'kishga nisbatan qanday bo'ladi va nima uchun?",
+   "a": [
+    "Kichikroq, chunki muhitning samarali zichligi va qovushqoqligi ortib, zarralar bir-biriga xalal beradi",
+    "Kattaroq bo'ladi, chunki zarralar o'zaro to'qnashib, bir-biriga impuls uzatadi va qo'shimcha tezlanish oladi",
+    "Bir xil bo'ladi, chunki cho'kish tezligi faqat zarra zichligiga bog'liq",
+    "Kattaroq bo'ladi, chunki suyuqlik oqimi zarralarni pastga itaradi"
+   ],
+   "e": "Zich pulpada zarralar atrofidagi oqim siqiladi va muhit zichligi ortadi, natijada cho'kish tezligi kamayadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Cho'ktirish mashinasida (otsadka) zarralarning ajralishi qanday sharoitda sodir bo'ladi?",
+   "a": [
+    "Vertikal yo'nalishda navbatma-navbat ko'tariluvchi va pastga tushuvchi (pulsatsiyalanuvchi) suv oqimida",
+    "Qiya tekislik bo'ylab oqayotgan yupqa suv qatlamida, dekaning gorizontal nosimmetrik tebranishi ostida",
+    "Aylanuvchi barabanda markazdan qochma kuch ta'sirida",
+    "Zichligi rostlangan og'ir suspenziya ichida, oqimsiz sharoitda"
+   ],
+   "e": "Cho'ktirish mashinasida material qatlami pulsatsiyalanuvchi vertikal oqimda bo'shab, zichlik bo'yicha qatlamlanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Mayda sinfdagi rudani cho'ktirish mashinasida boyitishda elak ustiga yotqiziladigan \"to'shama\" (postel) qanday vazifani bajaradi?",
+   "a": [
+    "Og'ir zarralarni elak ostiga o'tkazib, yengil zarralarni ushlab qoluvchi selektiv filtr qatlami vazifasini",
+    "Elakni abraziv zarralar ta'sirida yeyilishdan himoya qiluvchi rezina qoplama vazifasini",
+    "Pulpaga reagentlarni bir tekis tarqatuvchi qatlam vazifasini",
+    "Pulsatsiya amplitudasini o'lchovchi qurilma vazifasini"
+   ],
+   "e": "Og'ir mineraldan iborat to'shama orqali faqat og'ir zarralar o'tadi, yengil zarralar uning ustidan chiqib ketadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Ko'mirni boyitishda ko'proq qo'llaniladigan, pulsatsiya siqilgan havo yordamida hosil qilinadigan cho'ktirish mashinasi qanday nomlanadi?",
+   "a": [
+    "Porshensiz (havo-pulsatsiyali) cho'ktirish mashinasi",
+    "Porshenli cho'ktirish mashinasi",
+    "Diafragmali cho'ktirish mashinasi",
+    "Konusli markazdan qochma cho'ktirish mashinasi"
+   ],
+   "e": "Ko'mir boyitish fabrikalarida katta unumdorlikka ega porshensiz havo-pulsatsiyali mashinalar keng tarqalgan."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stolda materialning yelpig'ichsimon taqsimlanishiga nima sabab bo'ladi?",
+   "a": [
+    "Dekaning nosimmetrik bo'ylama tebranishi va unga ko'ndalang yo'nalgan suv oqimining birgalikdagi ta'siri",
+    "Dekaning tez aylanishi natijasida hosil bo'ladigan markazdan qochma kuch",
+    "Dekaga beriladigan reagentlar ta'sirida hosil bo'ladigan ko'pik qatlami",
+    "Dekaning ostidan teshiklar orqali beriladigan vertikal pulsatsiyalanuvchi suv oqimining zarralarni ko'tarishi"
+   ],
+   "e": "Og'ir zarralar riflar orasida bo'ylama tebranish bilan, yengillari esa ko'ndalang suv oqimi bilan ko'proq siljiydi va yelpig'ich hosil bo'ladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stolda konsentrat dekaning qaysi qismidan olinadi?",
+   "a": [
+    "Ta'minlash joyiga qarama-qarshi bo'lgan bo'ylama uchidan",
+    "Ko'ndalang suv beriladigan yuqori bo'ylama chetidan",
+    "Ta'minlash qutisining bevosita ostidan",
+    "Dekaning pastki bo'ylama chetining boshlanishidan"
+   ],
+   "e": "Og'ir zarralar riflar bo'ylab tebranish yo'nalishida harakatlanib, dekaning uzoq uchiga yetib boradi va konsentrat sifatida tushadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stolda konsentrat sifati pasayib, unga kvars zarralari ko'p tushayotgani aniqlandi. Qaysi rostlash ko'proq maqsadga muvofiq?",
+   "a": [
+    "Ko'ndalang yuvuvchi suv sarfini yoki dekaning ko'ndalang qiyaligini biroz oshirish",
+    "Ko'ndalang suvni butunlay to'xtatib, dekani gorizontal qilish",
+    "Ta'minlashni ikki baravar oshirib, qatlamni qalinlashtirish",
+    "Tebranish chastotasini nolga tushirib, stolni to'xtatish"
+   ],
+   "e": "Yuvuvchi suv yoki qiyalik oshirilsa, yengil kvars zarralari chiqindi tomonga ko'proq yuviladi va konsentrat tozalanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stol dekasining tebranish chastotasi (n) va tebranish yo'li (l) odatda qanday diapazonda bo'ladi?",
+   "a": [
+    "n ≈ 240–320 min⁻¹; l ≈ 8–30 mm",
+    "n ≈ 10–20 min⁻¹; l ≈ 300–500 mm",
+    "n ≈ 3000–5000 min⁻¹; l ≈ 0,1–0,5 mm",
+    "n ≈ 1–2 min⁻¹; l ≈ 1–2 m"
+   ],
+   "e": "Stol tez va qisqa nosimmetrik tebranishlar bilan ishlaydi; odatiy chastota 240–320 min⁻¹, yo'l 8–30 mm."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Shlyuzlarda boyitish asosan qaysi foydali qazilmalar uchun qo'llaniladi?",
+   "a": [
+    "Sochma oltin va platina konlarining qumlari uchun",
+    "Mis-molibden sulfid rudalari uchun",
+    "Kaliy tuzlari va galit uchun",
+    "Fosforitlar va apatit rudalari uchun"
+   ],
+   "e": "Shlyuzlar zichligi juda yuqori bo'lgan oltin va platinani sochma konlar qumidan ushlab qolishda keng qo'llaniladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Shlyuz tubiga to'shalgan trafaret va gilamlar qanday vazifani bajaradi?",
+   "a": [
+    "Oqimda girdob hosil qilib, og'ir zarralarni cho'ktirib ushlab qoladi",
+    "Pulpaga havo pufakchalarini yuborib, ko'pik hosil qiladi",
+    "Zarralarni magnitlab, ularni tubga tortadi",
+    "Shlyuz tubini suv o'tkazmaydigan qilib, filtrlashni ta'minlaydi"
+   ],
+   "e": "Trafaretlar orasida hosil bo'lgan girdoblar yengil zarralarni olib ketadi, og'ir oltin zarralari esa ular orasida cho'kib qoladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyalarda boyitish qaysi tamoyilga asoslanadi?",
+   "a": [
+    "Zichligi suspenziya zichligidan katta zarralar cho'kadi, kichiklari esa qalqib chiqadi",
+    "Zarralarning cho'kish tezligi farqiga ko'ra, o'lchami yirik zarralar cho'kadi",
+    "Zarralar sirti gidrofobligi bo'yicha havo pufakchalariga yopishib ajraladi",
+    "Zarralar tebranish ta'sirida riflar orasida qatlamlanadi"
+   ],
+   "e": "Og'ir muhitda ajratish gidrostatik (Arximed) tamoyilga ko'ra faqat zichlik bo'yicha amalga oshadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Zichligi 1,6 g/sm³ bo'lgan magnetit suspenziyasini tayyorlash uchun 1 m³ suspenziyada qancha magnetit (δ = 5,0 g/sm³) bo'lishi kerak?",
+   "a": [
+    "750 kg",
+    "600 kg",
+    "1250 kg",
+    "1600 kg"
+   ],
+   "e": "Hajmiy ulush c = (1,6 − 1)/(5,0 − 1) = 0,15; massa 0,15·5000 = 750 kg."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Ferrosilitsiy (δ = 6,9 g/sm³) suspenziyasining zichligi 2,9 g/sm³ bo'lishi uchun undagi ferrosilitsiyning hajmiy ulushi qancha bo'lishi kerak?",
+   "a": [
+    "32%",
+    "42%",
+    "29%",
+    "68%"
+   ],
+   "e": "c = (2,9 − 1)/(6,9 − 1) = 1,9/5,9 ≈ 0,32."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziya tayyorlashda og'irlashtiruvchi sifatida magnetit va ferrosilitsiy ishlatilishining asosiy texnologik sababi nima?",
+   "a": [
+    "Ular magnit xossaga ega bo'lgani uchun magnit separatsiya bilan qayta tiklab, qayta ishlatish oson",
+    "Ular suvda to'liq eriydi va zichligi yuqori, qovushqoqligi past bo'lgan barqaror eritma hosil qiladi",
+    "Ular zarralarni gidrofoblashtirib, flotatsiyani yaxshilaydi",
+    "Ular arzon bo'lgani uchun ishlatilgandan keyin tashlab yuboriladi"
+   ],
+   "e": "Mahsulotlardan yuvilgan suyultirilgan suspenziyadan magnetit va ferrosilitsiy magnit separatorlarda ajratib olinib, qayta ishlatiladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Laboratoriyada ko'mirning fraksion tahlili (cho'ktirish-qalqitish) qanday muhitlarda o'tkaziladi?",
+   "a": [
+    "Zichligi bosqichma-bosqich farqlanadigan og'ir suyuqliklar yoki tuz eritmalarida",
+    "Turli pH ga ega bo'lgan, yig'uvchi reagent qo'shilgan suvli eritmalarda",
+    "Turli haroratdagi toza suvda",
+    "Ksantogenat qo'shilgan ko'pikli pulpada"
+   ],
+   "e": "Fraksion tahlilda namuna zichligi turlicha bo'lgan og'ir muhitlarda ketma-ket fraksiyalarga ajratiladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsiya jarayonlarida gidrostatik va gidrodinamik usullarning farqi nimada?",
+   "a": [
+    "Gidrostatik usulda ajralish asosan muhitning itaruvchi kuchiga, gidrodinamik usulda esa harakatlanuvchi oqimdagi qarshilik kuchlariga bog'liq",
+    "Gidrostatik usulda faqat havo, gidrodinamik usulda faqat suv ishlatiladi",
+    "Gidrostatik usulda zarralar faqat o'lchami bo'yicha ajratiladi, gidrodinamik usulda esa zichlik umuman ahamiyatga ega emas, faqat shakl hisobga olinadi",
+    "Gidrostatik usul faqat laboratoriyada, gidrodinamik usul faqat sanoatda qo'llaniladi"
+   ],
+   "e": "Og'ir muhitda ajratish gidrostatik, cho'ktirish, stol va shlyuzlarda ajratish esa gidrodinamik usulga kiradi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyada boyitish qaysi usullar guruhiga kiradi?",
+   "a": [
+    "Gidrostatik usullarga",
+    "Gidrodinamik usullarga",
+    "Fizik-kimyoviy usullarga",
+    "Elektr usullariga"
+   ],
+   "e": "Og'ir suspenziyada zarralar zichlik bo'yicha Arximed kuchi ta'sirida ajraladi, bu gidrostatik usuldir."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Vintli (spiral) separatorda og'ir mineral zarralari oqimning qaysi qismida to'planadi?",
+   "a": [
+    "Novning ichki (o'qqa yaqin) qismida",
+    "Novning tashqi (periferik) qismida",
+    "Oqimning sirtida, ko'pik qatlamida",
+    "Bir xil miqdorda novning butun kengligida"
+   ],
+   "e": "Og'ir zarralar tubga yaqin sekin oqimda markazga yaqin tomonga, yengillari esa tez sirt oqimi bilan tashqi chetga ketadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsiya usulida boyitishga oid to'g'ri fikrlarni tanlang: 1) ajralish zichliklar farqi qanchalik katta bo'lsa, shunchalik oson; 2) zarralarning yirikligi va shakli ham ajralishga ta'sir qiladi; 3) juda mayin (shlam) zarralar gravitatsiya usulida eng samarali ajratiladi; 4) gravitatsiya usuli odatda arzon va reagentsiz; 5) ajratish faqat havo muhitida bajariladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Gravitatsion ajratish zichlik, o'lcham va shaklga bog'liq, odatda reagentsiz va arzon; shlamlar esa yomon ajraladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Cho'ktirish mashinasi ishiga oid to'g'ri tasdiqlarni tanlang: 1) ko'tariluvchi oqim material qatlamini bo'shatadi; 2) pastga tushuvchi (so'rish) oqim mayda og'ir zarralarni qatlam orasidan o'tishiga yordam beradi; 3) og'ir mahsulot qatlamning yuqori qismida to'planadi; 4) pulsatsiya amplitudasi va chastotasi material yirikligiga qarab tanlanadi; 5) ishlov berish faqat quruq holda amalga oshiriladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 2, 3"
+   ],
+   "e": "Ko'tariluvchi oqim qatlamni bo'shatadi, so'rish mayda og'ir zarralarni o'tkazadi; og'ir mahsulot pastda to'planadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyalar xossalariga oid to'g'ri fikrlarni tanlang: 1) suspenziya barqarorligi og'irlashtiruvchi mayinligi bilan oshadi; 2) og'irlashtiruvchi konsentratsiyasi oshishi bilan qovushqoqlik ortadi; 3) suspenziya zichligi og'irlashtiruvchi hajmiy ulushiga bog'liq emas; 4) suspenziyaga shlamlar ko'p tushsa, qovushqoqlik ortib ajratish aniqligi pasayadi; 5) suspenziya zichligi faqat harorat bilan rostlanadi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Mayin og'irlashtiruvchi barqarorlikni oshiradi, konsentratsiya va shlamlar qovushqoqlikni oshiradi; zichlik og'irlashtiruvchi ulushi bilan rostlanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stol haqida to'g'ri fikrlarni tanlang: 1) deka ko'ndalang yo'nalishda biroz qiya o'rnatiladi; 2) riflar balandligi konsentrat uchiga qarab kamayib boradi; 3) og'ir zarralar ko'ndalang suv oqimi bilan birinchi bo'lib chiqindiga yuviladi; 4) stol mahsulotlarini konsentrat, oraliq mahsulot va chiqindiga ajratish mumkin; 5) stol faqat 50 mm dan yirik bo'laklar uchun ishlatiladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Deka ko'ndalang qiya, riflar konsentrat tomon pasayadi va bir necha mahsulot olinadi; og'ir zarralar riflar orasida qoladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsiya usulida qayta ishlanadigan foydali qazilmalarni tanlang: 1) sochma oltin; 2) kassiterit (qalay) rudalari; 3) ko'mir; 4) sulfidli mis-molibden rudalari (asosiy usul sifatida); 5) volframit rudalari; 6) kaliy tuzlari (asosiy usul sifatida).",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Oltin, kassiterit, volframit va ko'mir zichlik farqi katta bo'lgani uchun gravitatsiya usulida boyitiladi; sulfidli rudalar va kaliy tuzlari flotatsiyalanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion apparatlarni ular asoslangan ajratish muhiti yoki kuchi bilan moslang: 1) cho'ktirish mashinasi; 2) konsentratsion stol; 3) og'ir muhitli gidrotsiklon; 4) markazdan qochma konsentrator (Knelson tipidagi) va a) yupqa oqimdagi qatlam va nosimmetrik tebranish; b) vertikal pulsatsiyalanuvchi oqim; c) aylanuvchi idishdagi markazdan qochma maydon va fluidizatsiya suvi; d) og'ir suspenziya va markazdan qochma kuch.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Cho'ktirish pulsatsiyaga, stol tebranishli yupqa oqimga, og'ir muhitli siklon suspenziyaga, Knelson markazdan qochma maydonga asoslanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion boyitiluvchanlik mezoni (e) qiymatlarini ajratish imkoniyati bilan moslang: 1) e > 2,5; 2) 2,5 > e > 1,75; 3) 1,75 > e > 1,5; 4) e < 1,25 va a) gravitatsiya usuli amalda qo'llanilmaydi; b) juda oson, mayda sinflarda ham ajraladi; c) qiyin, nisbatan yirik sinflardagina ajraladi; d) oson, o'rtacha mayda sinflargacha samarali ajraladi.",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Mezon kamaygan sari ajratish qiyinlashib, faqat yirik sinflarda mumkin bo'ladi, e < 1,25 da esa usul samarasiz."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suyuqliklarni ularning taxminiy zichligi bilan moslang: 1) bromoform; 2) Klerichi eritmasi; 3) rux xlorid eritmasi (ko'mir tahlili uchun); 4) suv va a) 1,0 g/sm³; b) taxminan 2,89 g/sm³; c) 4,0 g/sm³ dan yuqori; d) 1,3–1,9 g/sm³ oralig'ida rostlanadi.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Bromoform zichligi ~2,89, Klerichi eritmasi ~4,2, rux xlorid eritmalari ko'mir tahlili uchun 1,3–1,9 g/sm³ oralig'ida tayyorlanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Minerallarni ularning taxminiy zichligi bilan moslang: 1) oltin; 2) kassiterit; 3) kvars; 4) toshko'mir va a) 1,2–1,5 g/sm³; b) 15–19,3 g/sm³; c) taxminan 2,65 g/sm³; d) 6,8–7,1 g/sm³.",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Oltin eng og'ir (15–19,3), kassiterit ~7, kvars 2,65, ko'mir 1,2–1,5 g/sm³."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Cho'ktirish mashinasining bir tsikldagi jarayonlarini ketma-ket joylashtiring: 1) qatlam bo'shab, zarralar ko'tariladi; 2) zarralar zichligi bo'yicha qayta cho'kib qatlamlanadi; 3) ko'tariluvchi suv oqimi beriladi; 4) so'rish davrida mayda og'ir zarralar qatlam orasidan pastga o'tadi.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Ko'tariluvchi oqim qatlamni bo'shatadi, so'ng zarralar qatlamlanib cho'kadi, so'rish davrida mayda og'ir zarralar pastga o'tadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyada boyitish texnologiyasi bosqichlarini tartiblang: 1) mahsulotlarni elakda suspenziyadan ajratish va yuvish; 2) rudadan mayin sinfni elab, shlamsizlantirish; 3) suyultirilgan suspenziyadan og'irlashtiruvchini magnit separatsiya bilan tiklash; 4) separatorda yengil va og'ir fraksiyalarga ajratish.",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Ruda shlamsizlantirilib, separatorda ajratiladi, mahsulotlardan suspenziya yuviladi, so'ng og'irlashtiruvchi qayta tiklanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stol dekasida yelpig'ich bo'ylab dekaning uzoq uchidan ko'ndalang chetiga qarab mahsulotlarning chiqish tartibini joylashtiring: 1) oraliq mahsulot; 2) shlamlar va chiqindi; 3) konsentrat; 4) og'ir oraliq (boy oraliq) mahsulot.",
+   "a": [
+    "3, 4, 1, 2",
+    "3, 1, 4, 2",
+    "2, 1, 4, 3",
+    "4, 3, 1, 2"
+   ],
+   "e": "Yelpig'ich bo'ylab dekaning uzoq uchida eng og'ir konsentrat, keyin boy va oddiy oraliq mahsulot, ko'ndalang chetda esa chiqindi va shlamlar chiqadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Sochma oltin qumlarini shlyuzda boyitish jarayonini tartiblang: 1) shlyuzdan konsentratni davriy yuvib olish; 2) qumni yuvib, yirik toshlarni ajratish (dezintegratsiya va elash); 3) mayda qumli pulpani shlyuz bo'ylab o'tkazish; 4) shlyuz konsentratini qo'shimcha boyitish (dovodka).",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Qum yuvilib elanadi, shlyuzdan o'tkaziladi, to'plangan konsentrat davriy olinadi va dovodkaga yuboriladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Oltin rudasida oltin miqdori 3 g/t, gravitatsion konsentratda 300 g/t, chiqindida 0,6 g/t. Oltinning konsentratga ajratib olinishi qancha?",
+   "a": [
+    "80,2%",
+    "99,0%",
+    "0,8%",
+    "79,8%"
+   ],
+   "e": "γ = (3 − 0,6)/(300 − 0,6) ≈ 0,80%, ε = 0,80·300/3 ≈ 80,2%."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Galenit (δ = 7,5) va kvars (δ = 2,65) zarralari suvda laminar (Stoks) rejimida teng tushuvchan bo'lishi uchun ularning diametrlari nisbati qancha bo'ladi?",
+   "a": [
+    "1,98",
+    "3,94",
+    "2,83",
+    "15,5"
+   ],
+   "e": "Stoks rejimida teng tushuvchanlik koeffitsiyenti √[(δ₂ − Δ)/(δ₁ − Δ)] = √3,94 ≈ 1,98."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Sirkon (δ = 4,6) va kvars (δ = 2,65) aralashmasining suvdagi gravitatsion boyitiluvchanlik mezoni hamda undan chiqadigan xulosa qaysi javobda to'g'ri?",
+   "a": [
+    "e ≈ 2,2; ajratish nisbatan oson, lekin juda mayin sinflarda samaradorlik pasayadi",
+    "e ≈ 1,7; ajratish faqat yirik bo'laklarda mumkin, mayda sinflar boshqa usulda boyitiladi",
+    "e ≈ 4,6; ajratish har qanday yiriklikda juda oson",
+    "e ≈ 1,2; gravitatsiya usuli umuman qo'llanilmaydi"
+   ],
+   "e": "e = (4,6 − 1)/(2,65 − 1) ≈ 2,2 bo'lib, 1,75–2,5 oralig'i nisbatan oson ajratishga to'g'ri keladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyada boyitish sexida magnetit yo'qotilishi 0,8 kg/t ruda. Sexning unumdorligi 200 t/soat bo'lsa, sutkalik magnetit sarfi qancha?",
+   "a": [
+    "3,84 t",
+    "0,16 t",
+    "160 kg",
+    "38,4 t"
+   ],
+   "e": "0,8·200 = 160 kg/soat, sutkasiga 160·24 = 3840 kg = 3,84 t."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Porshenli cho'ktirish mashinasida suv pulsatsiyasi qanday hosil qilinadi?",
+   "a": [
+    "To'siq bilan ajratilgan yon bo'linmadagi porshenning ekssentrik yordamida tebranishi bilan",
+    "Elak ostidagi kameraga aylanuvchi klapanlar orqali siqilgan havoni davriy ravishda berish va chiqarish bilan",
+    "Elakning o'zini ekssentrik yordamida vertikal tebratish bilan",
+    "Elak ostidagi konus shaklidagi rezina membrananing tebranishi bilan"
+   ],
+   "e": "Porshenli mashinada porshen bo'linmasidagi porshen harakati to'siq ostidan elak bo'linmasiga pulsatsiya uzatadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Cho'ktirish mashinasida og'ir mahsulotni chiqarishning ikki usulini to'g'ri ko'rsating.",
+   "a": [
+    "Elak orqali (elakosti mahsulot) va elak ustidan maxsus chiqarish qurilmasi (shiber, darvoza) orqali",
+    "Ko'pik qatlami bilan va to'siq ustidan quyiladigan yengil quyilma bilan birga",
+    "Faqat markazdan qochma kuch bilan va faqat magnit bilan",
+    "Faqat havo oqimi bilan va faqat qo'lda saralash bilan"
+   ],
+   "e": "Yirik og'ir mahsulot elak ustidan chiqarish qurilmasi orqali, mayda og'ir mahsulot esa to'shama va elak orqali chiqariladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Cho'ktirish mashinasida og'ir mahsulot konsentratga yetarli o'tmay, chiqindida qimmatli mineral yo'qotilishi ortib ketdi. Qatlam zich va harakatsiz ekani kuzatildi. To'g'ri chora qaysi?",
+   "a": [
+    "Pulsatsiya amplitudasini yoki ko'tariluvchi oqimni oshirib, qatlamni yaxshiroq bo'shatish",
+    "Ta'minotni oshirib, qatlamni yanada qalinlashtirish",
+    "Pulsatsiyani to'xtatib, mashinani doimiy ko'tariluvchi oqimli gidravlik klassifikator rejimida ishlatish",
+    "Elak teshiklarini to'shama zarralaridan katta qilib almashtirish"
+   ],
+   "e": "Qatlam yetarli bo'shamasa, og'ir zarralar pastga o'tolmaydi; pulsatsiyani kuchaytirish qatlamlanishni yaxshilaydi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Qum (yirik zarrali) stollar va shlam stollarining farqi qaysi javobda to'g'ri?",
+   "a": [
+    "Shlam stollarida riflar past yoki deyarli yo'q, deka yuzasi katta, tebranish yo'li qisqaroq bo'ladi",
+    "Shlam stollarida riflar baland, tebranish yo'li uzun va suv sarfi ko'p bo'ladi",
+    "Qum stollari faqat quruq, shlam stollari esa faqat ho'l holda ishlaydi",
+    "Qum stollari markazdan qochma kuch bilan, shlam stollari og'irlik kuchi bilan ishlaydi"
+   ],
+   "e": "Mayin shlamlarni ajratish uchun past riflar, yumshoq rejim va katta yuza talab qilinadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Juda mayda (0,1 mm dan kichik) erkin oltinni yuqori unumdorlik bilan ajratib olish uchun zamonaviy fabrikalarda qaysi apparat keng qo'llaniladi?",
+   "a": [
+    "Markazdan qochma konsentrator (Knelson, Falcon tipidagi)",
+    "Porshenli cho'ktirish mashinasi",
+    "Barabanli og'ir suspenziyali separator",
+    "Kolosnikli elak"
+   ],
+   "e": "Markazdan qochma konsentratorlar o'nlab marta katta kuch maydonida mayda og'ir zarralarni samarali ajratadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Markazdan qochma konsentratorlarning (Knelson tipidagi) asosiy ishlash tamoyili nima?",
+   "a": [
+    "Aylanuvchi konusning riflari orasida og'ir zarralar ushlanib, fluidizatsiya suvi qatlamni bo'shatib turadi",
+    "Pulpaga havo yuborilib, og'ir zarralar ko'pik bilan sirtga chiqariladi",
+    "Aylanuvchi barabanga og'ir suspenziya berilib, yengil zarralar devorga otiladi va og'irlari markazda qoladi",
+    "Doimiy magnit og'ir zarralarni konus devoriga tortib oladi"
+   ],
+   "e": "Riflar orasidagi qatlam fluidizatsiya suvi bilan bo'shab turadi, markazdan qochma kuchda og'ir zarralar riflarda to'planadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Mineral qumlarni (ilmenit, rutil, sirkon) qirg'oq-dengiz sochmalaridan ajratishda qaysi gravitatsion apparat keng qo'llaniladi?",
+   "a": [
+    "Vintli separatorlar",
+    "Jag'li maydalagichlar",
+    "Flotatsion mashinalar",
+    "Barabanli quritgichlar"
+   ],
+   "e": "Mineral qumlar mayda va yaxshi ochilgan bo'lgani uchun ular vintli separatorlarda katta unumdorlik bilan boyitiladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Barabanli va konusli og'ir suspenziyali separatorlar asosan qaysi yiriklikdagi material uchun ishlatiladi?",
+   "a": [
+    "Yirik va o'rta sinflar (taxminan bir necha mm dan 150–300 mm gacha)",
+    "Faqat −0,074 mm li shlamlar uchun",
+    "Faqat yirik maydalashdan oldingi 1–2 m li juda yirik bo'laklar uchun",
+    "Faqat 10 mkm dan mayda kolloid zarralar uchun"
+   ],
+   "e": "Statik og'ir muhitli separatorlar yirik va o'rta bo'laklarni ajratishda samarali, mayda sinflar uchun og'ir muhitli siklonlar qo'llaniladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir muhitli gidrotsiklonlarning barabanli separatorlarga nisbatan afzalligi nimada?",
+   "a": [
+    "Markazdan qochma maydon tufayli nisbatan mayda sinflarni (taxminan 0,5 mm gacha) ajrata oladi",
+    "Juda yirik 300–500 mm li bo'laklarni suspenziyasiz, faqat aylanma suv oqimida ajratishga moslangan",
+    "Suspenziyasiz faqat toza suvda ishlay oladi",
+    "Ajratish zichligi suspenziya zichligiga umuman bog'liq emas"
+   ],
+   "e": "Og'ir muhitli siklonlarda markazdan qochma kuch mayda zarralarning ham zichlik bo'yicha ajralishini ta'minlaydi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyali separator ishida yengil mahsulotga og'ir zarralar ko'p chiqa boshladi. Suspenziya zichligi talab etilganidan yuqori ekani aniqlandi. To'g'ri chora qaysi?",
+   "a": [
+    "Suspenziyaga suv qo'shib yoki og'irlashtiruvchi ulushini kamaytirib zichlikni pasaytirish",
+    "Suspenziyaga qo'shimcha magnetit berib zichlikni yanada oshirish",
+    "Ruda ta'minotini to'xtatmasdan suspenziyani butunlay suv bilan almashtirish",
+    "Separatorga ko'pik hosil qiluvchi reagent qo'shish"
+   ],
+   "e": "Suspenziya zichligi ortiqcha bo'lsa, og'irroq zarralar ham qalqib chiqadi; zichlikni pasaytirish ajratish chegarasini to'g'rilaydi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Ko'mirni og'ir suspenziyada boyitishda suspenziya zichligi odatda qaysi oraliqda tanlanadi?",
+   "a": [
+    "Taxminan 1,3–1,9 g/sm³",
+    "Taxminan 2,8–3,4 g/sm³",
+    "Taxminan 0,8–1,0 g/sm³",
+    "Taxminan 4,5–5,0 g/sm³"
+   ],
+   "e": "Ko'mir zichligi 1,2–1,5, jinslar 2 dan yuqori bo'lgani uchun ajratish 1,3–1,9 g/sm³ oralig'ida bajariladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Fraksion tahlil natijalari bo'yicha quriladigan boyitiluvchanlik egri chiziqlari qanday maqsadda ishlatiladi?",
+   "a": [
+    "Berilgan ajratish zichligida konsentrat chiqishi va sifatini nazariy oldindan aniqlash uchun",
+    "Tegirmonning kritik aylanish chastotasini hisoblash uchun",
+    "Har bir fraksiya uchun flotatsiya reagentlari sarfi va pulpa pH ini aniqlash uchun",
+    "Quyultirgich diametrini tanlash uchun"
+   ],
+   "e": "Boyitiluvchanlik egri chiziqlari ajratish zichligiga ko'ra mahsulot chiqishi va kulligini oldindan baholash imkonini beradi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Pnevmatik (havoli) gravitatsion boyitish qaysi hollarda maqsadga muvofiq?",
+   "a": [
+    "Suv taqchil bo'lgan hududlarda yoki ho'llanishi istalmagan materiallarda (ko'mir, asbest)",
+    "Juda mayin, ho'l va yopishqoq gilli rudalarda",
+    "Sulfidli mis-rux rudalaridan selektiv konsentratlar olish va ularni tozalash operatsiyalarida",
+    "Konsentratni quyultirish va filtrlashda"
+   ],
+   "e": "Havoli boyitish suv talab qilmaydi va quruq, sochiluvchan materiallar uchun qo'llaniladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion usulda zarralar shaklining ta'siri qaysi misolda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Yassi (plastinkasimon) oltin zarralari bir xil massadagi yumaloq zarralarga nisbatan sekinroq cho'kadi va oqim bilan yo'qotilishi ortadi",
+    "Yassi zarralar har doim yumaloq zarralardan tezroq cho'kadi, shuning uchun yaxshiroq ushlanadi",
+    "Zarra shakli cho'kish tezligiga ta'sir qilmaydi, faqat zichlik ahamiyatli",
+    "Yumaloq zarralar suvda qalqib chiqadi, yassilari esa doimo cho'kadi"
+   ],
+   "e": "Yassi zarralar muhit qarshiligi katta bo'lgani uchun sekin cho'kadi va gravitatsion apparatlardan chiqib ketishi mumkin."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion boyitishda ruda oldindan shlamsizlantirilishining asosiy sababi qaysi?",
+   "a": [
+    "Mayin shlamlar pulpa qovushqoqligini oshirib, zarralar qatlamlanishini buzadi va ajratish aniqligini pasaytiradi",
+    "Shlamlar har doim eng boy konsentrat bo'lgani uchun alohida sotiladi",
+    "Shlamlar apparatlarni magnitlab, ularning ishini to'xtatadi",
+    "Shlamlar apparatlar yuzasiga yopishib, cho'ktirish mashinalari elaklari va stol riflarini mustahkam qatlam bilan bekitadi"
+   ],
+   "e": "Shlamlar muhitning zichligi va qovushqoqligini oshirib, gravitatsion ajralishni yomonlashtiradi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Rudani dastlabki (oldindan) boyitish maqsadida og'ir suspenziyali separatsiyaning qo'llanilishi qanday texnologik samara beradi?",
+   "a": [
+    "Yanchishdan oldin bo'sh jinsning bir qismini chiqarib tashlab, maydalash-yanchish xarajatlarini kamaytiradi",
+    "Konsentratni metallurgiyaga yuborishdan oldin uning namligi va tarkibidagi zararli aralashmalarni kamaytiradi",
+    "Flotatsiyada ko'pik barqarorligini oshiradi",
+    "Chiqindixona suvini tozalab, qayta ishlatishga tayyorlaydi"
+   ],
+   "e": "Dastlabki boyitish yirik bo'laklar bosqichida chiqindini ajratib, keyingi qimmat operatsiyalarga keladigan massani kamaytiradi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stolda olingan oraliq mahsulot ko'pincha qayerga yuboriladi?",
+   "a": [
+    "Qayta yanchib, yana stolga yoki alohida tozalash operatsiyasiga",
+    "Chiqindi bilan birlashtirilib, to'g'ridan-to'g'ri chiqindixonaga",
+    "Tayyor konsentrat sifatida metallurgiyaga",
+    "Quritgichga, so'ng omborga uzoq saqlash uchun"
+   ],
+   "e": "Oraliq mahsulot o'simtalarni o'z ichiga olgani uchun qayta yanchilib, takror boyitiladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Ikki xil ruda tahlil qilindi: A rudada e = 3,2, B rudada e = 1,4. Ikkala ruda ham 0,1–0,5 mm sinfda. Qaysi xulosa to'g'ri?",
+   "a": [
+    "A ruda gravitatsiya usulida samarali boyitiladi, B ruda uchun bu yiriklikda gravitatsiya samarasiz, boshqa usul kerak",
+    "Ikkala ruda ham bir xil oson ajraladi, chunki yiriklik bir xil",
+    "B ruda osonroq ajraladi, chunki e qiymati kichik bo'lsa zarralar qatlamlanishi barqarorroq bo'ladi",
+    "A ruda faqat 50 mm dan yirik bo'lganda ajraladi"
+   ],
+   "e": "e katta bo'lsa ajralish oson; e = 1,4 da faqat yirik sinflar ajraladi, mayda sinflarda gravitatsiya samarasiz."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion boyitishda erkin cho'kish tezligi zichlik farqi bilan qanday bog'langanini to'g'ri ifodalovchi xulosani tanlang.",
+   "a": [
+    "Bir xil o'lchamda muhitdan zichroq zarra tezroq cho'kadi, chunki unga ta'sir etuvchi samarali og'irlik kuchi (δ − Δ) katta",
+    "Bir xil o'lchamda zichroq zarra sekinroq cho'kadi, chunki unga muhitning ko'proq ishqalanish va itaruvchi kuchi ta'sir qiladi",
+    "Cho'kish tezligi faqat muhit qovushqoqligiga bog'liq bo'lib, zichlik ahamiyatsiz",
+    "Zichlik farqi faqat havo muhitida ta'sir qiladi, suvda esa ta'sir qilmaydi"
+   ],
+   "e": "Cho'kish tezligi formulalarida (δ − Δ) ayirmasi qatnashadi, u katta bo'lsa tezlik ortadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Fabrikada konsentratsion stolda shlam zarralari bilan birga mayin kassiterit chiqindiga ketayotgani kuzatildi. Bu muammoni hal qilishning eng to'g'ri texnologik yo'li qaysi?",
+   "a": [
+    "Mayin sinfni ajratib, shlam stollarida yoki markazdan qochma konsentratorlarda alohida boyitish",
+    "Rudani yanada mayinroq yanchib, butun materialni bitta stolga berish",
+    "Ko'ndalang suvni maksimal oshirib, barcha mayin zarralarni yuvib tashlash",
+    "Stol tebranish chastotasini ikki baravar oshirib, mayin zarralarni otib yuborish"
+   ],
+   "e": "Mayin sinf yirik sinf bilan birga yaxshi ajralmaydi, shuning uchun uni alohida mayin zarra apparatlarida boyitish kerak."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyali separatsiyaga oid to'g'ri tasdiqlarni tanlang: 1) ajratish zichligi suspenziya zichligi bilan belgilanadi; 2) ajratish aniqligi boshqa gravitatsion usullardan yuqori; 3) og'irlashtiruvchi magnit separatsiyada qayta tiklanadi; 4) usul juda mayin shlamlar uchun eng samarali; 5) suspenziya zichligi doimiy nazorat qilinadi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Og'ir muhitda ajratish zichlikka asoslangan, aniq, og'irlashtiruvchi tiklanadi va zichlik nazorat qilinadi; mayin shlamlar uchun yaroqsiz."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Shlyuzlarga oid to'g'ri fikrlarni tanlang: 1) shlyuz tubida trafaretlar va gilamlar o'rnatiladi; 2) konsentrat shlyuzda uzluksiz chiqariladi; 3) shlyuz davriy ravishda to'xtatilib yuvib olinadi; 4) shlyuz nishabligi va suv sarfi oltin ushlanishiga ta'sir qiladi; 5) shlyuzlar sulfid minerallarini flotatsion ajratish uchun ishlatiladi.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "e": "Shlyuz davriy ishlaydi: tubiga trafaretlar qo'yiladi, oqim rejimi ushlanishga ta'sir qiladi, konsentrat yuvib olinadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Vintli separatorga oid to'g'ri tasdiqlarni tanlang: 1) og'ir zarralar novning ichki qismida to'planadi; 2) harakatlanuvchi mexanik qismlari yo'q yoki juda kam; 3) ajratishda markazdan qochma va og'irlik kuchlari birgalikda ta'sir qiladi; 4) faqat quruq holda ishlaydi; 5) energiya sarfi juda katta, shuning uchun kam qo'llaniladi.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Vintli separator ho'l holda ishlaydi, harakatlanuvchi qismsiz, kam energiya sarflaydi va og'ir zarralar ichki chetda to'planadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion boyitish samaradorligiga salbiy ta'sir etuvchi omillarni tanlang: 1) pulpada shlamlarning ko'pligi; 2) yaxshi tasniflangan (tor sinfli) ozuqa; 3) mineral donachalarining yetarli ochilmaganligi; 4) yassi va mayda og'ir mineral zarralari; 5) qimmatli mineral va jins zichliklari farqining kattaligi.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 4, 5"
+   ],
+   "e": "Shlamlar, o'simtalar va yassi mayda zarralar ajratishni yomonlashtiradi; tor sinfli ozuqa va katta zichlik farqi esa yaxshilaydi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion jarayonlarni ularning ishlov berish muhiti bilan moslang: 1) og'ir suspenziyada boyitish; 2) pnevmatik stolda boyitish; 3) cho'ktirish mashinasi; 4) shlyuzda boyitish va a) havo oqimi; b) magnetit yoki ferrosilitsiy suspenziyasi; c) qiya nov bo'ylab oqayotgan suv oqimi; d) pulsatsiyalanuvchi suv oqimi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Og'ir muhitli separatsiyada suspenziya, pnevmatik stolda havo, cho'ktirishda pulsatsiyalanuvchi suv, shlyuzda oqim ishlatiladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Cho'ktirish mashinasi turlarini ularning pulsatsiya hosil qilish usuli bilan moslang: 1) porshenli; 2) diafragmali; 3) porshensiz (havo-pulsatsiyali); 4) harakatlanuvchi elakli va a) elakning o'zi suv ichida tebranadi; b) yon bo'linmadagi porshen harakati; c) egiluvchan membrananing tebranishi; d) siqilgan havoni davriy berish.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Porshenli mashinada porshen, diafragmalida membrana, havo-pulsatsiyalida siqilgan havo, harakatlanuvchi elaklida elak tebranadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion apparatlarni ular samarali ishlovchi taxminiy yiriklik bilan moslang: 1) barabanli og'ir suspenziyali separator; 2) konsentratsion stol (qum stoli); 3) markazdan qochma konsentrator; 4) yirik zarrali cho'ktirish mashinasi va a) taxminan 0,01–0,1 mm mayin zarralar; b) taxminan 6–300 mm; c) taxminan 0,1–2 (3) mm; d) taxminan 3–50 mm.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Barabanli separator eng yirik, cho'ktirish mashinasi o'rta-yirik, stol mayda, markazdan qochma konsentrator mayin zarralar uchun mos."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsiya jarayonida mahsulotlarni ularning tavsifi bilan moslang: 1) elakosti mahsulot (cho'ktirishda); 2) og'ir suspenziyaning yengil fraksiyasi; 3) shlyuz konsentrati; 4) stol shlamlari va a) davriy yuvib olinadigan og'ir mineral cho'kmasi; b) to'shama orqali o'tgan mayda og'ir zarralar; c) ko'ndalang chetdan chiqadigan eng mayin zarralar; d) suspenziya sirtidan chiqariladigan qalquvchi material.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Elakosti mahsulot to'shama orqali o'tadi, yengil fraksiya qalqiydi, shlyuz konsentrati yuvib olinadi, shlamlar stol chetidan ketadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Fraksion tahlil o'tkazish bosqichlarini tartiblang: 1) qalqib chiqqan fraksiyani olib, cho'kkan qismni zichroq suyuqlikka o'tkazish; 2) namunani eng kichik zichlikdagi suyuqlikka solish; 3) har bir fraksiyani yuvib, quritib, tortish va tahlil qilish; 4) natijalar bo'yicha boyitiluvchanlik egri chiziqlarini qurish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Namuna kichik zichlikdan boshlab ketma-ket ajratiladi, fraksiyalar tortilib tahlil qilinadi va egri chiziqlar quriladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Konsentratsion stolni ishga tushirish tartibini joylashtiring: 1) ruda pulpasini ta'minlash qutisiga berish; 2) yuvuvchi suvni berish; 3) stol mexanizmini ishga tushirish; 4) yelpig'ich hosil bo'lgach, ajratuvchi to'siqlar (kesgichlar) holatini rostlash.",
+   "a": [
+    "3, 2, 1, 4",
+    "1, 2, 3, 4",
+    "3, 1, 2, 4",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval mexanizm va suv yoqiladi, keyin pulpa beriladi, yelpig'ich barqarorlashgach mahsulot chegaralari rostlanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Og'ir suspenziyani tayyorlash va qayta tiklash sxemasidagi bosqichlarni tartiblang: 1) magnit separatorda og'irlashtiruvchini ajratish; 2) elaklarda mahsulotlardan suspenziyani yuvib tushirish; 3) magnit konsentratni quyultirib, ish suspenziyasiga qaytarish; 4) yuvilgan suyultirilgan suspenziyani yig'ish.",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Mahsulotlardan suspenziya yuviladi, yig'iladi, magnit separatsiyada tiklanadi va quyultirilib qaytariladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion boyitish usulini tanlash uchun tadqiqot bosqichlarini tartiblang: 1) minerallar zichligi va ochilish yirikligini aniqlash; 2) boyitiluvchanlik mezonini hisoblab, apparatlar turini tanlash; 3) laboratoriya va yarim sanoat sinovlarini o'tkazish; 4) texnologik sxema va rejimlarni tasdiqlash.",
+   "a": [
+    "1, 2, 3, 4",
+    "2, 1, 3, 4",
+    "1, 3, 2, 4",
+    "1, 2, 4, 3"
+   ],
+   "e": "Avval mineral xossalar o'rganiladi, mezon bo'yicha apparat tanlanadi, sinovlar o'tkazilib sxema tasdiqlanadi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Cho'ktirish mashinasida mayda sinfni boyitishda to'shama orqali ishlash ketma-ketligini tartiblang: 1) elak ustiga og'ir mineral to'shama yotqizish; 2) pulsatsiya rejimini sozlash; 3) ruda ta'minotini boshlash; 4) elakosti kameradan og'ir mahsulotni chiqarish.",
+   "a": [
+    "1, 2, 3, 4",
+    "2, 1, 3, 4",
+    "1, 3, 2, 4",
+    "3, 1, 2, 4"
+   ],
+   "e": "To'shama yotqizilib, pulsatsiya sozlanadi, so'ng ruda beriladi va elakosti mahsulot chiqariladi."
+  },
+  {
+   "b": "Gravitatsiya usulida boyitish texnologiyasi",
+   "q": "Gravitatsion boyitishda tor sinflarga oldindan ajratish (sinflash) nima uchun foydali?",
+   "a": [
+    "Tor sinfda zarralar o'lchami yaqin bo'lgani uchun cho'kish tezligi asosan zichlikka bog'liq bo'lib qoladi",
+    "Tor sinfda barcha zarralar bir xil zichlikka ega bo'lib qoladi",
+    "Tor sinfga ajratilgan materialni gravitatsiyasiz to'g'ridan-to'g'ri sotish mumkin",
+    "Tor sinflarda zarralar suvda erib, eritma hosil qiladi"
+   ],
+   "e": "O'lcham ta'siri kamaytirilsa, zarralar asosan zichlik farqi bo'yicha ajraladi va ajratish aniqligi oshadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya usulida boyitish minerallarning qaysi xossasi farqiga asoslanadi?",
+   "a": [
+    "Mineral sirtining suv bilan ho'llanuvchanligi (gidrofob yoki gidrofilligi)",
+    "Mineralning zichligi va suvdagi erkin cho'kish tezligi farqi, pulpa qovushqoqligi hisobga olingan holda",
+    "Mineralning magnit singdiruvchanligi",
+    "Mineralning elektr o'tkazuvchanligi"
+   ],
+   "e": "Flotatsiyada gidrofob zarralar havo pufakchalariga yopishib ko'pikka chiqadi, gidrofil zarralar pulpada qoladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Chegaraviy ho'llash burchagi (θ) qanday o'lchanadi va uning ortishi nimani bildiradi?",
+   "a": [
+    "Suv fazasi orqali o'lchanadi; θ ortishi mineral sirtining gidrofobligi ortganini bildiradi",
+    "Havo fazasi orqali o'lchanadi; θ ortishi mineral gidrofilligi ortganini bildiradi",
+    "Mineral ichidan o'lchanadi; θ ortishi mineral zichligi ortganini bildiradi",
+    "Suv fazasi orqali o'lchanadi; θ ortishi mineralning suvda eruvchanligi ortganini bildiradi"
+   ],
+   "e": "Ho'llash burchagi uch faza chegarasida suv tomonidan o'lchanadi, u qancha katta bo'lsa sirt shuncha gidrofob."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Suvning sirt tarangligi σ = 72 mJ/m², mineralning ho'llash burchagi θ = 60° bo'lsa, flotatsion faollik (σ(1 − cos θ)) qancha?",
+   "a": [
+    "36 mJ/m²",
+    "72 mJ/m²",
+    "62 mJ/m²",
+    "108 mJ/m²"
+   ],
+   "e": "σ(1 − cos 60°) = 72·(1 − 0,5) = 36 mJ/m²."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Quyidagi minerallardan qaysi biri tabiiy gidrofob bo'lib, apolyar yig'uvchi (kerosin) bilan oson flotatsiyalanadi?",
+   "a": [
+    "Molibdenit",
+    "Kvars",
+    "Kalsit",
+    "Dala shpati"
+   ],
+   "e": "Molibdenitning qatlamli tuzilishi tufayli sirti tabiiy gidrofob bo'lib, u apolyar moylar bilan oson flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ksantogenatlar flotatsiyada qaysi reagentlar guruhiga kiradi va asosan qaysi minerallar uchun ishlatiladi?",
+   "a": [
+    "Anion sulfgidril yig'uvchilar; sulfid minerallar uchun",
+    "Kation yig'uvchilar; kvars va silikatlar uchun",
+    "Ko'pik hosil qiluvchilar; barcha minerallar uchun",
+    "Depressorlar; pirit va sfalerit uchun"
+   ],
+   "e": "Ksantogenatlar sulfgidril guruhli anion yig'uvchilar bo'lib, sulfid minerallar sirtiga kimyoviy sorbsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ksantogenat uglevodorod radikali uzunligi oshirilsa (etil → butil → amil), uning ta'siri qanday o'zgaradi?",
+   "a": [
+    "Yig'uvchanlik qobiliyati ortadi, ammo selektivlik odatda pasayadi",
+    "Yig'uvchanlik qobiliyati kamayadi, selektivlik esa ortadi",
+    "Ikkala ko'rsatkich ham bir xil darajada kuchayadi",
+    "Reagent yig'uvchidan depressorga aylanadi"
+   ],
+   "e": "Uzun radikal sirtni kuchliroq gidrofoblaydi, lekin kamroq tanlab ta'sir qiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ko'pik hosil qiluvchi reagentlarning (ko'piklovchilar) asosiy vazifasi nima?",
+   "a": [
+    "Suv–havo chegarasida adsorbsiyalanib, mayda va barqaror pufakchalar hamda ko'pik qatlamini hosil qilish",
+    "Mineral sirtiga kimyoviy sorbsiyalanib, uni gidrofoblashtirish va shu orqali havo pufakchasiga yopishtirish",
+    "Pulpa pH ini kerakli darajada ushlab turish",
+    "Bo'sh jins minerallarini gidrofillab, ularni cho'ktirish"
+   ],
+   "e": "Ko'piklovchilar sirt tarangligini pasaytiradi, pufakchalar birlashishini sekinlashtiradi va barqaror ko'pik hosil qiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Quyidagilardan qaysi biri ko'pik hosil qiluvchi reagent hisoblanadi?",
+   "a": [
+    "Sosna moyi",
+    "Butil ksantogenat",
+    "Mis kuporosi",
+    "Natriy sianid"
+   ],
+   "e": "Sosna moyi terpen spirtlariga boy ko'piklovchi; qolganlari yig'uvchi, faollashtiruvchi va depressorlardir."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Sfaleritni mis kuporosi (CuSO₄) bilan faollashtirish mexanizmi nimadan iborat?",
+   "a": [
+    "Sirtdagi rux ionlari mis ionlariga almashinib, ksantogenat bilan mustahkam birikuvchi mis sulfidi qatlami hosil bo'ladi",
+    "Mis kuporosi sfaleritni eritib, rux ionlarini eritmaga o'tkazadi va mineral sirtini butunlay tozalaydi",
+    "Mis kuporosi ko'pik hosil qilib, sfaleritni pufakchalarga mexanik ilashtiradi",
+    "Mis kuporosi pulpa pH ini 2 gacha pasaytirib, sfalerit sirtini erkin oltingugurt qatlami bilan qoplaydi va uni tabiiy gidrofob holga keltiradi"
+   ],
+   "e": "Cu²⁺ ionlari sfalerit sirtida Zn²⁺ o'rnini egallab, ksantogenat bilan yaxshi ta'sirlashuvchi sirt hosil qiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mis-rux rudasini flotatsiyalashda mis minerallarini flotatsiyalab, sfaleritni pulpada qoldirish uchun qaysi reagentlar birikmasi qo'llaniladi?",
+   "a": [
+    "Rux kuporosi va natriy sianid",
+    "Mis kuporosi va ksantogenat",
+    "Olein kislotasi va suyuq shisha",
+    "Sulfat kislota va amin"
+   ],
+   "e": "ZnSO₄ va NaCN birgalikda sfaleritni depressiyalaydi, mis minerallari esa ksantogenat bilan flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Sulfidli ruda flotatsiyasida piritni depressiyalash uchun eng ko'p qo'llaniladigan arzon reagent qaysi?",
+   "a": [
+    "Ohak (CaO), pulpa pH ini 10–12 gacha ko'tarib",
+    "Sulfat kislota, pH ni 2–3 gacha tushirib",
+    "Kerosin, pirit sirtini qoplab",
+    "Mis kuporosi, pirit sirtini faollashtirib"
+   ],
+   "e": "Yuqori ishqoriy muhitda pirit sirtida gidroksid plyonkalari hosil bo'ladi va u ksantogenat bilan flotatsiyalanmaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Oksidlangan qo'rg'oshin minerallari (serussit) ksantogenat bilan yaxshi flotatsiyalanishi uchun avval qanday ishlov beriladi?",
+   "a": [
+    "Natriy sulfid bilan sulfidlanadi",
+    "Mis kuporosi bilan oksidlanadi",
+    "Sulfat kislota bilan eritiladi",
+    "Ohak bilan gidrofillanadi"
+   ],
+   "e": "Na₂S serussit sirtida sulfid plyonkasini hosil qilib, uni ksantogenat bilan flotatsiyalanadigan holga keltiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Kvarsni temir rudasidan teskari flotatsiya bilan ajratishda kvarsni flotatsiyalash uchun qaysi yig'uvchi ishlatiladi?",
+   "a": [
+    "Kation yig'uvchi – aminlar",
+    "Anion yig'uvchi – butil ksantogenat",
+    "Apolyar yig'uvchi – kerosin",
+    "Ko'piklovchi – sosna moyi"
+   ],
+   "e": "Neytral va ishqoriy muhitda manfiy zaryadlangan kvars sirtiga kation aminlar sorbsiyalanadi, temir oksidlari esa kraxmal bilan depressiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Kaliy rudasidan silvinni (KCl) galitdan (NaCl) flotatsion ajratish qanday sharoitda bajariladi?",
+   "a": [
+    "To'yingan tuz eritmasida, kation yig'uvchi (aminlar) bilan silvinni flotatsiyalab",
+    "Toza suvda, ksantogenat bilan galitni flotatsiyalab",
+    "Kislotali eritmada, olein kislotasi bilan ikkala mineralni flotatsiyalab",
+    "Og'ir suspenziyada, ko'piklovchisiz silvinni cho'ktirib"
+   ],
+   "e": "Tuzlar suvda erigani uchun jarayon to'yingan eritmada o'tkaziladi va silvin aminlar bilan tanlab flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Apatit va fosforit rudalarini flotatsiyalashda asosiy yig'uvchi sifatida nima ishlatiladi?",
+   "a": [
+    "Yog' kislotalari va ularning sovunlari",
+    "Ksantogenatlar",
+    "Ditiofosfatlar",
+    "Kerosin va dizel yoqilg'isi"
+   ],
+   "e": "Tuzsimon va oksid minerallar oksigidril yig'uvchilar – yog' kislotalari bilan flotatsiyalanadi, silikatlar esa suyuq shisha bilan depressiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mis-molibden kollektiv konsentratidan molibdenitni ajratishda mis sulfidlari odatda qanday depressiyalanadi?",
+   "a": [
+    "Natriy sulfid (yoki natriy gidrosulfid) bilan, molibdenit esa kerosin bilan flotatsiyalanadi",
+    "Mis kuporosi bilan, molibdenit esa aminlar bilan flotatsiyalanadi",
+    "Suyuq shisha bilan, molibdenit esa olein kislotasi bilan flotatsiyalanadi",
+    "Sulfat kislota bilan, molibdenit esa ksantogenat bilan depressiyalanadi"
+   ],
+   "e": "Na₂S mis sulfidlari sirtidan ksantogenatni siqib chiqarib ularni depressiyalaydi, tabiiy gidrofob molibdenit esa flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Sulfidli rudani flotatsiyalash uchun beriladigan butil ksantogenat sarfi 60 g/t, fabrika unumdorligi 150 t/soat. Ksantogenatning soatlik sarfi qancha?",
+   "a": [
+    "9 kg/soat",
+    "90 kg/soat",
+    "0,4 kg/soat",
+    "2,5 kg/soat"
+   ],
+   "e": "60 g/t · 150 t/soat = 9000 g/soat = 9 kg/soat."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Soatiga 9 kg ksantogenat 10% li eritma ko'rinishida berilsa (eritma zichligi ≈ 1 kg/l), reagent ta'minlagichining eritma sarfi qancha bo'lishi kerak?",
+   "a": [
+    "90 l/soat",
+    "9 l/soat",
+    "0,9 l/soat",
+    "900 l/soat"
+   ],
+   "e": "9 kg / 0,1 = 90 kg eritma, ya'ni taxminan 90 l/soat."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya kinetikasi birinchi tartibli tenglama ε = 1 − e^(−kt) bilan ifodalanadi. k = 0,2 min⁻¹ bo'lsa, 10 daqiqada ajratib olish qancha bo'ladi?",
+   "a": [
+    "86,5%",
+    "81,9%",
+    "98,2%",
+    "63,2%"
+   ],
+   "e": "ε = 1 − e^(−0,2·10) = 1 − e^(−2) ≈ 0,865."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya tezlik konstantasi k = 0,3 min⁻¹ bo'lgan mineralning 90% ini ajratib olish uchun taxminan qancha vaqt kerak (ε = 1 − e^(−kt))?",
+   "a": [
+    "7,7 daqiqa",
+    "3,0 daqiqa",
+    "3,3 daqiqa",
+    "30 daqiqa"
+   ],
+   "e": "t = −ln(1 − 0,9)/k = 2,303/0,3 ≈ 7,7 daqiqa."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Pulpada S:S (suyuq:qattiq) nisbati 3:1 bo'lsa, pulpadagi qattiq faza massa ulushi qancha?",
+   "a": [
+    "25%",
+    "33%",
+    "75%",
+    "30%"
+   ],
+   "e": "Qattiq ulushi = 1/(1 + 3) = 0,25, ya'ni 25%."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiyada mayin shlamlar (taxminan 10 mkm dan kichik) ko'pligi qanday salbiy oqibatlarga olib keladi?",
+   "a": [
+    "Reagent sarfi ortadi, selektivlik pasayadi va mayin zarralarning pufakchaga yopishish ehtimoli kamayadi",
+    "Pulpa zichligi kamayib, flotatsiya vaqti qisqaradi, ko'pik barqarorlashadi va konsentrat sifati sezilarli darajada oshadi",
+    "Yirik zarralar flotatsiyasi kuchayib, ajratib olish keskin ortadi",
+    "Pulpaning pH i neytral bo'lib, reagentlar kerak bo'lmay qoladi"
+   ],
+   "e": "Shlamlar katta solishtirma sirtga ega bo'lib, reagentlarni yutadi, minerallar sirtini qoplaydi va selektivlikni pasaytiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Sulfidli rudalarni flotatsiyalashda zarralar odatda qanday yiriklikda eng yaxshi flotatsiyalanadi?",
+   "a": [
+    "≈ 0,01–0,15 mm",
+    "≈ 1–3 mm",
+    "< 0,001 mm",
+    "≈ 5–10 mm"
+   ],
+   "e": "Juda yirik zarralar pufakchadan uziladi, juda mayinlari esa yopishish ehtimoli past bo'lgani uchun o'rta yiriklik optimal."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Kvarsning nol zaryad nuqtasi taxminan pH 2–3 da. Neytral pH da kvarsga qaysi turdagi yig'uvchi yaxshiroq sorbsiyalanadi va nima uchun?",
+   "a": [
+    "Kation yig'uvchi, chunki kvars sirti manfiy zaryadlangan",
+    "Anion yig'uvchi, chunki kvars sirti musbat zaryadlangan",
+    "Kation yig'uvchi, chunki kvars sirti zaryadsiz bo'ladi",
+    "Ikkala turdagi yig'uvchi bir xil, chunki sirt zaryadi sorbsiyaga ta'sir etmaydi"
+   ],
+   "e": "Nol zaryad nuqtasidan yuqori pH da kvars sirti manfiy bo'lib, unga musbat aminlar elektrostatik sorbsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya reagentlarini ularning sinfi bilan moslang: 1) butil ksantogenat; 2) MIBK (metilizobutilkarbinol); 3) mis kuporosi; 4) natriy sianid va a) faollashtiruvchi; b) yig'uvchi; c) depressor; d) ko'piklovchi.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Ksantogenat yig'uvchi, MIBK ko'piklovchi, mis kuporosi faollashtiruvchi, sianid depressor."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Minerallarni ular uchun asosiy yig'uvchi bilan moslang: 1) xalkopirit; 2) kvars (teskari flotatsiyada); 3) fluorit; 4) ko'mir va a) aminlar; b) kerosin va boshqa apolyar moylar; c) ksantogenat; d) olein kislotasi.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Sulfidlar ksantogenat, kvars aminlar, fluorit yog' kislotalari, ko'mir apolyar moylar bilan flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Depressorlarni ular depressiyalaydigan minerallar bilan moslang: 1) ohak (yuqori pH); 2) suyuq shisha; 3) kaliy bixromat; 4) kraxmal va a) temir oksidlari (teskari kvars flotatsiyasida); b) pirit; c) kvars va silikatlar; d) galenit (mis-qo'rg'oshin ajratishda).",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Ohak piritni, suyuq shisha silikatlarni, bixromat galenitni, kraxmal temir oksidlarini depressiyalaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya fizik-kimyoviy tushunchalarini ta'riflari bilan moslang: 1) ho'llash burchagi; 2) nol zaryad nuqtasi; 3) gidrofoblik; 4) dzeta-potensial va a) sirt zaryadi nolga teng bo'lgan pH qiymati; b) sirtning suvni itarish xossasi; c) uch faza chegarasida suv orqali o'lchanadigan burchak; d) qo'sh elektr qavatining sirpanish tekisligidagi potensial.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Ho'llash burchagi uch faza chegarasida, nol zaryad nuqtasi pH bilan, dzeta-potensial sirpanish tekisligida aniqlanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiyaning elementar akti bosqichlarini tartiblang: 1) mineral zarrasi va havo pufakchasining to'qnashuvi; 2) pufakcha–zarra kompleksining ko'pik qatlamiga ko'tarilishi; 3) zarra va pufakcha orasidagi suv qatlamining yupqalashib yorilishi; 4) uch fazali ho'llash perimetrining hosil bo'lishi va mustahkam birikma.",
+   "a": [
+    "1, 3, 4, 2",
+    "1, 4, 3, 2",
+    "3, 1, 4, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Avval to'qnashuv, so'ng suv plyonkasi yorilib, ho'llash perimetri hosil bo'ladi va agregat ko'pikka ko'tariladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Sulfidli ruda flotatsiyasida reagentlarni berish odatiy ketma-ketligini tartiblang: 1) ko'piklovchi; 2) pH rostlovchi (ohak); 3) yig'uvchi (ksantogenat); 4) depressor yoki faollashtiruvchi.",
+   "a": [
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "1, 2, 4, 3"
+   ],
+   "e": "Avval muhit va mineral sirtlari rostlanadi, keyin yig'uvchi, oxirida ko'piklovchi beriladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mis-molibden kollektiv konsentratini selektiv ajratish bosqichlarini tartiblang: 1) molibden konsentratini bir necha marta tozalash; 2) kollektiv konsentratni quyultirib, ortiqcha reagentlarni yuvish (desorbsiya); 3) natriy sulfid bilan mis minerallarini depressiyalash; 4) molibdenitni kerosin bilan flotatsiyalash.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval reagentlar yuviladi, so'ng mis depressiyalanadi, molibdenit flotatsiyalanib, konsentrati tozalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Oksidlangan mis minerallarini sulfidlash usuli bilan flotatsiyalash ketma-ketligini tartiblang: 1) ko'piklovchi qo'shib, ko'pik mahsulotini olish; 2) pulpaga natriy sulfid berib, kontaktlash; 3) ksantogenat qo'shish; 4) rudani kerakli yiriklikkacha yanchish.",
+   "a": [
+    "4, 2, 3, 1",
+    "4, 3, 2, 1",
+    "2, 4, 3, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "Ruda yanchilib, sulfidlanadi, keyin yig'uvchi va ko'piklovchi berilib flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya reagentlariga oid to'g'ri fikrlarni tanlang: 1) yig'uvchilar mineral sirtini gidrofoblaydi; 2) ko'piklovchilar asosan suv–havo chegarasida ta'sir qiladi; 3) depressorlar tanlangan minerallar flotatsiyasini kuchaytiradi; 4) faollashtiruvchilar yig'uvchining mineral sirtiga birikishini osonlashtiradi; 5) pH rostlovchilar reagentlar ta'siri va mineral sirtiga ta'sir ko'rsatadi.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Depressorlar flotatsiyani susaytiradi; qolgan tasdiqlar reagentlar vazifalarini to'g'ri ifodalaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Tabiiy gidrofob minerallarni tanlang: 1) grafit; 2) oltingugurt; 3) kvars; 4) talk; 5) kalsit; 6) molibdenit.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 6",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Grafit, oltingugurt, talk va molibdenit tabiiy gidrofob, kvars va kalsit esa gidrofil minerallardir."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ksantogenatlarga oid to'g'ri tasdiqlarni tanlang: 1) kislotali muhitda tez parchalanadi; 2) sulfid minerallar sirtida kimyoviy sorbsiyalanadi; 3) oksid va silikat minerallar uchun asosiy yig'uvchi hisoblanadi; 4) suvda yaxshi eriydi; 5) kation yig'uvchilar guruhiga kiradi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Ksantogenatlar suvda eruvchan anion yig'uvchilar bo'lib, sulfidlarga sorbsiyalanadi va kislotali muhitda parchalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiyada ajratib olishni pasaytiruvchi omillarni tanlang: 1) ruda o'ta mayin yanchilib, shlamlar ko'payishi; 2) yig'uvchi sarfining yetishmasligi; 3) mineral donachalarining yaxshi ochilishi; 4) juda yirik zarralarning pufakchadan uzilishi; 5) optimal pH ning saqlanishi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 2, 5"
+   ],
+   "e": "Shlamlanish, yig'uvchi yetishmasligi va yirik zarralar uzilishi ajratib olishni pasaytiradi; yaxshi ochilish va optimal pH esa oshiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya sxemasidagi asosiy (rougher) flotatsiya operatsiyasining vazifasi nima?",
+   "a": [
+    "Rudadan qimmatli minerallarning asosiy qismini xomaki konsentratga ajratib olish",
+    "Xomaki konsentratdan bo'sh jinsni ajratib, tovar sifatiga yetkazish",
+    "Asosiy flotatsiya chiqindisidan qolgan minerallarni qo'shimcha ajratib olish",
+    "Konsentratdan ortiqcha suvni ajratib, quyultirish"
+   ],
+   "e": "Asosiy flotatsiya yuqori ajratib olishga yo'naltirilgan bo'lib, sifati hali past xomaki konsentrat beradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Nazorat (scavenger) flotatsiyasining ko'pik mahsuloti odatda qayerga yuboriladi?",
+   "a": [
+    "Asosiy flotatsiya boshiga (ta'minotiga) qaytariladi",
+    "Sifati yetarli bo'lgani uchun tayyor konsentratga qo'shiladi",
+    "To'g'ridan-to'g'ri chiqindixonaga yuboriladi",
+    "Quritgichga, so'ng omborga yuboriladi"
+   ],
+   "e": "Nazorat flotatsiyasi konsentrati kambag'al bo'lgani uchun aylanma mahsulot sifatida asosiy flotatsiyaga qaytariladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Tozalash (cleaner) flotatsiyasining chiqindisi odatda qanday yo'naltiriladi?",
+   "a": [
+    "Sxemadagi oldingi operatsiyaga qaytariladi",
+    "Yakuniy chiqindi sifatida chiqindixonaga tashlanadi",
+    "Tayyor konsentratga aralashtiriladi",
+    "Quyultirgich quyilmasi bilan birga suv ta'minotiga yuboriladi"
+   ],
+   "e": "Tozalash chiqindisida hali qimmatli mineral ko'p bo'lgani uchun u oldingi bosqichga qaytariladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Qanday hollarda kollektiv (umumiy) flotatsiya sxemasi selektiv sxemaga nisbatan afzal hisoblanadi?",
+   "a": [
+    "Sulfidlar ulushi kam bo'lib, avval ularni birga ajratib, keyin kichik hajmdagi konsentratni bo'lish qulay bo'lganda",
+    "Ruda tarkibidagi barcha minerallar bir-biridan juda yirik donachalarda ajralgan va gravitatsiya bilan oson boyitilganda",
+    "Faqat bitta qimmatli mineral bo'lib, uni boshqa minerallardan ajratish talab qilinmaganda",
+    "Ruda gil va shlamlarga juda boy bo'lib, uni flotatsiyalash mumkin bo'lmaganda"
+   ],
+   "e": "Kollektiv sxemada avval asosiy chiqindi chiqariladi, keyin kichik hajmdagi kollektiv konsentrat selektsiyaga beriladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mis-qo'rg'oshin-rux rudalarining to'g'ridan-to'g'ri selektiv flotatsiyasida minerallar odatda qaysi tartibda ajratiladi?",
+   "a": [
+    "Avval mis va qo'rg'oshin minerallari, so'ng faollashtirilgan sfalerit, oxirida pirit",
+    "Avval sfalerit, so'ng pirit, oxirida mis va qo'rg'oshin minerallari",
+    "Avval pirit, so'ng mis, oxirida sfalerit va galenit birga",
+    "Barcha minerallar bir vaqtda flotatsiyalanib, keyin gravitatsiya bilan ajratiladi"
+   ],
+   "e": "Avval oson flotatsiyalanuvchi mis va qo'rg'oshin minerallari olinadi, sfalerit depressiyadan chiqarilib keyin flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ko'p bosqichli (stadiyali) flotatsiya sxemasida xomaki konsentrat yoki oraliq mahsulot qayta yanchilishining sababi nima?",
+   "a": [
+    "Ularda o'simta zarralar ko'p bo'lib, qayta yanchish minerallarni qo'shimcha ochadi",
+    "Qayta yanchish pulpa haroratini oshirib, reagentlarni faollashtiradi",
+    "Qayta yanchish konsentrat namligini kamaytiradi",
+    "Qayta yanchish zarralar sirtini silliqlab, yig'uvchi sarfini kamaytiradi va ularning pufakchaga yopishishini tezlashtiradi"
+   ],
+   "e": "Mayin o'simtali mahsulotni qayta yanchish erkin minerallar ulushini oshirib, tozalashda sifatni yaxshilaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ruda tarkibida mis 0,6%, konsentratda 22%, chiqindida 0,08%. Bir tonna rudadan qancha konsentrat olinadi?",
+   "a": [
+    "23,7 kg",
+    "27,3 kg",
+    "36,7 kg",
+    "2,37 kg"
+   ],
+   "e": "γ = (0,6 − 0,08)/(22 − 0,08) ≈ 2,37%, ya'ni 1000 kg·0,0237 ≈ 23,7 kg."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Rux flotatsiyasida rudada 3,5% Zn, konsentratda 52% Zn, chiqindida 0,3% Zn bo'lsa, ruxning ajratib olinishi taxminan qancha?",
+   "a": [
+    "92,0%",
+    "93,7%",
+    "6,2%",
+    "85,4%"
+   ],
+   "e": "γ = 3,2/51,7 ≈ 6,19%, ε = 6,19·52/3,5 ≈ 92,0%."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Unumdorligi 200 t/soat, S:Q = 2,5, rudaning zichligi 2,7 t/m³ bo'lgan pulpani 15 daqiqa flotatsiyalash uchun hajmi 30 m³ bo'lgan kameralardan nechta kerak (foydali hajm koeffitsiyenti 0,85)?",
+   "a": [
+    "6 ta",
+    "5 ta",
+    "4 ta",
+    "20 ta"
+   ],
+   "e": "Pulpa hajmi 200/2,7 + 500 ≈ 574 m³/soat; 574·15/60 ≈ 143,5 m³; 143,5/(30·0,85) ≈ 5,6, ya'ni 6 kamera."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinasida ko'pik qatlami qalinligi oshirilsa (pulpa sathi pasaytirilsa), odatda qanday natija kuzatiladi?",
+   "a": [
+    "Konsentrat sifati ortadi, ammo ajratib olish biroz pasayishi mumkin",
+    "Konsentrat sifati pasayadi, ajratib olish esa keskin ortadi",
+    "Ikkala texnologik ko'rsatkich ham deyarli o'zgarishsiz qoladi",
+    "Ko'pik butunlay yo'qolib, flotatsiya to'xtaydi"
+   ],
+   "e": "Qalin ko'pikda ikkilamchi boyitish kuchayib, ilashib chiqqan jins zarralari pulpaga qaytadi, lekin bir qism foydali zarralar ham tushib ketadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiyada ko'piklovchi me'yoridan ancha ortiqcha berildi. Bu holatning eng ehtimolli oqibati qaysi?",
+   "a": [
+    "Ko'pik haddan tashqari barqaror bo'lib, jins mexanik ilashadi va sifat pasayadi",
+    "Ko'pik umuman hosil bo'lmay, barcha minerallar pulpada qoladi",
+    "Pulpa pH i keskin kamayib, sulfidlar eriydi",
+    "Mineral zarralari gidrofil bo'lib, ajratib olish nolga tushadi"
+   ],
+   "e": "Ortiqcha ko'piklovchi juda barqaror ko'pik hosil qilib, unga bo'sh jins va suv ko'p ilashadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ksantogenat sarfi me'yordan ortiqcha bo'lganda selektiv flotatsiyada qanday muammo yuzaga keladi?",
+   "a": [
+    "Depressiyalanishi kerak bo'lgan minerallar ham gidrofoblanib, konsentratlar o'zaro ifloslanadi",
+    "Ksantogenat kuchli ko'pik hosil qilib, flotatsiya mashinasidan pulpa toshib chiqadi va havo berish to'xtaydi",
+    "Qimmatli minerallar gidrofillanib, ajratib olish nolga tushadi",
+    "Pulpa pH i kislotali tomonga o'tib, ohak sarfi kamayadi"
+   ],
+   "e": "Ortiqcha yig'uvchi depressorlar ta'sirini yengib, boshqa minerallarni ham flotatsiyalaydi va selektivlik buziladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Kontaktlash chanlarining (agitatorlarning) flotatsiya sxemasidagi asosiy vazifasi nima?",
+   "a": [
+    "Pulpani reagentlar bilan yetarli vaqt aralashtirib, ularning mineral sirtiga ta'sirini ta'minlash",
+    "Pulpani havo bilan to'yintirib, ko'pik mahsulotini asosiy flotatsiyadan oldin alohida chiqarib olish",
+    "Pulpani quyultirib, ortiqcha suvni chiqarish",
+    "Pulpadan yirik zarralarni cho'ktirib ajratish"
+   ],
+   "e": "Kontaktlash davomida reagentlar mineral sirti bilan ta'sirlashib, flotatsiyaga tayyor holat hosil bo'ladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Tozalash flotatsiyasida pulpa zichligi asosiy flotatsiyaga nisbatan odatda qanday bo'ladi va nima uchun?",
+   "a": [
+    "Pastroq bo'ladi, chunki suyuq pulpada jins zarralarining mexanik ilashib chiqishi kamayadi",
+    "Yuqoriroq bo'ladi, chunki zich pulpada konsentrat sifati oshadi",
+    "Bir xil bo'ladi, chunki pulpa zichligi faqat flotatsiya vaqtiga ta'sir qilib, mahsulot sifatiga ta'sir qilmaydi",
+    "Pastroq bo'ladi, chunki suyuq pulpada reagent sarfi ortadi va bu sifatni oshiradi"
+   ],
+   "e": "Tozalashda suyultirilgan pulpa ko'pikka jins zarralarining ilashishini kamaytirib, sifatni oshiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Teskari flotatsiya deganda nima tushuniladi?",
+   "a": [
+    "Bo'sh jins minerallari ko'pikka chiqarilib, qimmatli mineral kamera mahsulotida qoldiriladi",
+    "Konsentrat ko'pikdan pulpaga qaytarilib, boshqa reagent rejimida qayta flotatsiyalanadi va tozalanadi",
+    "Flotatsiya mashinasidagi havo oqimi pastga yo'naltiriladi",
+    "Reagentlar teskari tartibda, ya'ni avval ko'piklovchi beriladi"
+   ],
+   "e": "Teskari flotatsiyada (masalan, temir rudalarida) jins (kvars) flotatsiyalanadi, konsentrat esa kamerada qoladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Fabrikada flotatsiya konsentratida mis miqdori kamayib, pirit ko'payganligi aniqlandi. Pulpa pH i 8 ga tushib qolgani ma'lum bo'ldi. To'g'ri chora qaysi?",
+   "a": [
+    "Ohak sarfini oshirib, pH ni 10–11 gacha ko'tarish",
+    "Sulfat kislota berib, pH ni 5 gacha tushirish",
+    "Ksantogenat sarfini ikki baravar oshirish",
+    "Mis kuporosi qo'shib, piritni faollashtirish"
+   ],
+   "e": "Pirit yuqori ishqoriy muhitda depressiyalanadi; pH pasayishi uning konsentratga o'tishiga sabab bo'ladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Kollektiv mis-rux konsentratini selektsiyalashda rux konsentratida mis miqdori yuqori chiqmoqda. Qaysi yondashuv to'g'riroq?",
+   "a": [
+    "Mis bosqichida misni to'liqroq ajratish va sianid–rux kuporosi rejimini optimallashtirish",
+    "Mis kuporosi sarfini ko'paytirib, mis flotatsiyasini to'xtatish",
+    "Ko'piklovchini butunlay to'xtatib, flotatsiyani gravitatsiya bilan almashtirish",
+    "Pulpa pH ini 2 gacha tushirib, ksantogenatni parchalash"
+   ],
+   "e": "Rux konsentratiga mis o'tmasligi uchun mis bosqichida misni to'liq ajratish va sfaleritni yetarli depressiyalash kerak."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya jarayonini avtomatlashtirishda oqimdagi mahsulotlar tarkibini uzluksiz o'lchash uchun ko'pincha qaysi qurilmalar ishlatiladi?",
+   "a": [
+    "Rentgen-fluoressent oqim analizatorlari",
+    "Simobli termometrlar",
+    "Mexanik tarozilar",
+    "Elak tahlili to'plamlari"
+   ],
+   "e": "Rentgen-fluoressent analizatorlar pulpadagi metall miqdorini real vaqtda o'lchab, reagent rejimini boshqarishga imkon beradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Aylanma suv bilan ishlovchi flotatsiya fabrikasida selektivlik pasaydi. Buning ehtimoliy sababi qaysi?",
+   "a": [
+    "Aylanma suvda qoldiq reagentlar va ionlar to'planib, keraksiz minerallarni faollashtirishi",
+    "Aylanma suv harorati juda past bo'lib, ko'piklovchi erimasligi va pufakchalar umuman hosil bo'lmasligi",
+    "Aylanma suvning zichligi 2 g/sm³ dan oshib ketishi",
+    "Aylanma suvda reagentlar umuman bo'lmasligi"
+   ],
+   "e": "Qayta ishlatiladigan suvda yig'ilgan ksantogenat, mis ionlari va boshqa moddalar depressiya rejimini buzishi mumkin."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ko'mir shlamlarini flotatsiyalashda odatda qaysi reagentlar majmuasi ishlatiladi?",
+   "a": [
+    "Apolyar yig'uvchi (kerosin, gazoyl) va ko'piklovchi",
+    "Ksantogenat va mis kuporosi",
+    "Aminlar va kraxmal",
+    "Olein kislotasi va suyuq shisha"
+   ],
+   "e": "Ko'mir tabiiy gidrofob bo'lgani uchun apolyar moylar va ko'piklovchi bilan flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ikki variantda tozalash soni sinovdan o'tkazildi: bitta tozalashda β = 18%, ε = 90%; uchta tozalashda β = 26%, ε = 87%. Bundan qaysi xulosa chiqariladi?",
+   "a": [
+    "Tozalash ko'payishi sifatni oshiradi, ammo ajratib olish biroz pasayadi",
+    "Tozalashlar soni sifatga ta'sir qilmaydi, faqat ajratib olishni oshiradi",
+    "Tozalashlar ko'payishi bilan ham sifat, ham ajratib olish doimo pasayadi",
+    "Uchta tozalash har doim iqtisodiy jihatdan noto'g'ri yechim"
+   ],
+   "e": "Har bir tozalash sifatni oshiradi, ammo bir qism foydali mineral tozalash chiqindilari bilan yo'qoladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinasiga beriladigan havo miqdori me'yoridan juda oshirib yuborilsa, nima kuzatiladi?",
+   "a": [
+    "Pulpa \"qaynab\", pufakchalar yiriklashadi, ko'pik qatlami buziladi va selektivlik pasayadi",
+    "Pufakchalar mayinlashib, ko'pik qatlami qalinlashadi, ajratib olish va konsentrat sifati bir vaqtda doimo ortadi",
+    "Ko'pik hosil bo'lmay, barcha zarralar cho'kib qoladi",
+    "Reagentlar sarfi kamayib, pH o'z-o'zidan rostlanadi"
+   ],
+   "e": "Ortiqcha havo turbulentlikni kuchaytirib, pufakchalarni yiriklashtiradi va ko'pikni beqaror qiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Oltin saqlovchi sulfidli rudalarni flotatsiyalashda oltinning flotatsiya konsentratiga o'tishi asosan nima bilan bog'liq?",
+   "a": [
+    "Oltinning pirit va arsenopirit kabi sulfidlar bilan bog'liqligi va erkin oltin zarralarining gidrofobligi",
+    "Oltinning zichligi suvdan kichik bo'lgani uchun u o'z-o'zidan qalqib chiqishi",
+    "Oltinning sulfid minerallaridan mustaqil ravishda faqat ko'piklovchi ta'sirida pufakchalarga tortilishi",
+    "Oltinning ksantogenatda erib, ko'pikka o'tishi"
+   ],
+   "e": "Oltin ko'pincha sulfidlar bilan birga flotatsiyalanadi, erkin oltin ham yig'uvchilar bilan gidrofoblanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya sxemasi operatsiyalarini ularning vazifasi bilan moslang: 1) asosiy flotatsiya; 2) nazorat flotatsiyasi; 3) tozalash flotatsiyasi; 4) selektsiya va a) kollektiv konsentratni alohida mineral konsentratlarga ajratish; b) xomaki konsentratdan jinsni chiqarib, sifatni oshirish; c) asosiy flotatsiya chiqindisidan qoldiq minerallarni ajratish; d) qimmatli minerallarning asosiy qismini xomaki konsentratga chiqarish.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "Asosiy flotatsiya ajratadi, nazorat chiqindidan qoldiqni oladi, tozalash sifatni oshiradi, selektsiya kollektiv konsentratni bo'ladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Rudalarni ular uchun tipik flotatsiya sxemasi bilan moslang: 1) mis-molibden porfir rudasi; 2) temir kvarsit rudasi; 3) kaliy rudasi; 4) ko'mir shlamlari va a) to'yingan eritmada silvinni aminlar bilan flotatsiyalash; b) kollektiv mis-molibden flotatsiyasi va keyingi selektsiya; c) apolyar moylar bilan bir bosqichli flotatsiya; d) kvarsni aminlar bilan teskari flotatsiyalash.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Mis-molibden rudalari kollektiv-selektiv, temir kvarsitlari teskari, kaliy rudalari eritmada, ko'mir apolyar moylar bilan flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Texnologik buzilishlarni ularning ehtimoliy sababi bilan moslang: 1) ko'pik haddan tashqari barqaror va \"yopishqoq\"; 2) konsentratga pirit ko'p o'tmoqda; 3) yirik sulfid zarralari chiqindida yo'qolmoqda; 4) rux konsentratida mis ko'p va a) yanchish yetarli emas yoki yirik zarralar pufakchadan uziladi; b) ko'piklovchi ortiqcha berilgan; c) pulpa pH i pasayib, pirit depressiyasi zaiflashgan; d) mis bosqichida mis to'liq ajratilmagan.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Har bir buzilish reagent rejimi yoki yanchish bilan bog'liq aniq sababga ega."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mahsulotlarini ularning ta'rifi bilan moslang: 1) ko'pik mahsuloti; 2) kamera mahsuloti; 3) aylanma mahsulot; 4) kollektiv konsentrat va a) bir necha qimmatli mineral birga ajratilgan konsentrat; b) flotatsiya mashinasidan pulpa bilan chiqadigan, ko'pikka o'tmagan qism; c) havo pufakchalari bilan sirtga chiqarilgan mahsulot; d) sxemaning oldingi operatsiyasiga qaytariladigan oraliq mahsulot.",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Ko'pik mahsuloti sirtga chiqadi, kamera mahsuloti pulpada qoladi, aylanma mahsulot qaytariladi, kollektiv konsentrat bir necha mineralni o'z ichiga oladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mis-rux rudasini selektiv flotatsiyalash sxemasidagi operatsiyalarni tartiblang: 1) rux kuporosi va sianid bilan sfaleritni depressiyalab, mis flotatsiyasi; 2) mis kuporosi bilan sfaleritni faollashtirish; 3) rudani yanchib, sinflash; 4) rux minerallarini flotatsiyalash.",
+   "a": [
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "1, 3, 2, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Ruda yanchiladi, sfalerit depressiyalanib mis olinadi, so'ng sfalerit faollashtirilib flotatsiyalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mis rudasini flotatsiyalash sxemasining odatiy operatsiyalari ketma-ketligini tartiblang: 1) nazorat flotatsiyasi; 2) asosiy flotatsiya; 3) xomaki konsentratni tozalash; 4) reagentlar bilan kontaktlash.",
+   "a": [
+    "4, 2, 1, 3",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1",
+    "4, 1, 2, 3"
+   ],
+   "e": "Pulpa reagentlar bilan kontaktlanadi, asosiy flotatsiyadan keyin chiqindi nazorat flotatsiyasiga, xomaki konsentrat tozalashga yuboriladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Laboratoriyada flotatsiya tajribasini o'tkazish bosqichlarini tartiblang: 1) ko'pik mahsulotini belgilangan vaqt davomida olish; 2) namunani laboratoriya tegirmonida yanchish; 3) pulpaga reagentlarni berib, kontaktlash; 4) mahsulotlarni quritib, tortib, tahlil qilish.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Namuna yanchiladi, reagentlar bilan ishlanadi, ko'pik olinadi va mahsulotlar tahlil qilinadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Temir rudasini kvarsdan teskari kation flotatsiyasi bilan tozalash bosqichlarini tartiblang: 1) kvarsni aminlar bilan ko'pikka chiqarish; 2) pulpani kraxmal bilan ishlab, temir oksidlarini depressiyalash; 3) pulpa pH ini ishqoriy darajaga keltirish; 4) kamera mahsulotini temir konsentrati sifatida olish.",
+   "a": [
+    "3, 2, 1, 4",
+    "2, 3, 1, 4",
+    "3, 1, 2, 4",
+    "3, 2, 4, 1"
+   ],
+   "e": "pH rostlanadi, temir oksidlari depressiyalanadi, kvars flotatsiyalanib, kamerada konsentrat qoladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya sxemalariga oid to'g'ri fikrlarni tanlang: 1) nazorat flotatsiyasi ajratib olishni oshiradi; 2) tozalash flotatsiyasi konsentrat sifatini oshiradi; 3) aylanma mahsulotlar sxemada yig'ilib, yuklamani oshirishi mumkin; 4) kollektiv sxemada barcha minerallar alohida-alohida ajratiladi; 5) tozalashlar soni talab etilgan konsentrat sifatiga bog'liq.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Kollektiv sxemada minerallar avval birga ajratiladi; qolgan tasdiqlar sxema elementlarini to'g'ri tavsiflaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya ko'rsatkichlariga ta'sir etuvchi texnologik omillarni tanlang: 1) yanchish yirikligi; 2) pulpa zichligi; 3) reagent rejimi; 4) aerasiya darajasi; 5) flotatsiya vaqti; 6) rudaning konda qazib olingan oyi.",
+   "a": [
+    "1, 2, 3, 4, 5",
+    "1, 2, 3, 5, 6",
+    "2, 3, 4, 5, 6",
+    "1, 3, 4, 5, 6"
+   ],
+   "e": "Yiriklik, pulpa zichligi, reagentlar, havo va vaqt flotatsiyaning asosiy boshqariladigan omillaridir."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Sulfidlarni selektiv flotatsiyalashda qo'llaniladigan depressorlarni tanlang: 1) natriy sianid; 2) rux kuporosi; 3) ohak; 4) butil ksantogenat; 5) sosna moyi; 6) natriy sulfid (ortiqcha miqdorda).",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 4, 6",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Sianid, rux kuporosi, ohak va ortiqcha natriy sulfid sulfidlarni depressiyalaydi; ksantogenat yig'uvchi, sosna moyi ko'piklovchi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Kollektiv-selektiv flotatsiya sxemasining afzalliklarini tanlang: 1) chiqindining asosiy qismi birinchi bosqichda chiqariladi; 2) selektsiyaga kichik hajmdagi material beriladi; 3) reagent va jihoz xarajatlari kamayishi mumkin; 4) kollektiv konsentratdagi reagentlar keyingi selektsiyani har doim osonlashtiradi; 5) bitta mineral uchun ham ikki marta flotatsiya shart.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Kollektiv sxema hajmni kamaytirib, xarajatlarni tejaydi; kollektiv konsentratdagi reagentlar esa ko'pincha selektsiyani qiyinlashtiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mexanik (o'zi so'ruvchi) flotatsiya mashinasida havo pulpaga qanday kiritiladi?",
+   "a": [
+    "Aylanuvchi impeller hosil qilgan siyraklanish hisobiga havo quvur orqali so'rib olinadi",
+    "Havo puflagich (vozduxoduvka) bilan bosim ostida g'ovak aeratorlar orqali beriladi",
+    "Havo pulpaga elektroliz yo'li bilan hosil qilinadi",
+    "Havo faqat ko'pik qatlamiga yuqoridan purkaladi"
+   ],
+   "e": "O'zi so'ruvchi mexanik mashinada impeller atrofida siyraklanish hosil bo'lib, atmosfera havosi so'riladi va pufakchalarga maydalanadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Pnevmomexanik flotatsiya mashinasining asosiy xususiyati nimada?",
+   "a": [
+    "Havo puflagichdan majburiy beriladi, impeller uni aralashtirib dispergirlaydi",
+    "Mashinada aralashtiruvchi qism umuman bo'lmay, havo faqat g'ovak plitalar orqali beriladi",
+    "Havo faqat impeller so'rishi hisobiga kiradi, puflagich ishlatilmaydi",
+    "Pulpa quvur orqali tik pastga otilib, havoni o'zi bilan ilashtiradi"
+   ],
+   "e": "Pnevmomexanik mashinalarda havo miqdori puflagich orqali mustaqil rostlanadi, impeller esa aralashtirish va dispergirlash vazifasini bajaradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Pnevmatik flotatsiya mashinalarining (masalan, flotatsion kolonnalarning) tuzilishiga xos belgi qaysi?",
+   "a": [
+    "Aralashtiruvchi aylanuvchi qismi yo'q, siqilgan havo aeratorlar orqali beriladi",
+    "Har bir kamerada yuqori tezlikda aylanuvchi impeller va stator mavjud",
+    "Havo impeller so'rishi bilan kirib, pulpa kuchli aralashtiriladi",
+    "Pulpa aylanuvchi barabanda markazdan qochma kuch bilan aralashtiriladi"
+   ],
+   "e": "Pnevmatik mashinalarda pulpani aralashtirish va aeratsiya faqat siqilgan havo orqali amalga oshadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsion kolonnada pulpa va havo pufakchalari qanday yo'nalishda harakatlanadi?",
+   "a": [
+    "Pulpa yuqoridan pastga, pufakchalar esa pastdan yuqoriga (qarama-qarshi oqim)",
+    "Pulpa ham, pufakchalar ham pastdan yuqoriga (to'g'ri oqim)",
+    "Pulpa gorizontal, pufakchalar esa pastga harakatlanadi",
+    "Pulpa aylanma harakat qilib, pufakchalar kolonna devoriga otiladi"
+   ],
+   "e": "Kolonnada qarama-qarshi oqim zarralar va pufakchalarning to'qnashuv ehtimolini oshiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsion kolonnalar ko'pincha tozalash operatsiyalarida qo'llanilishining asosiy sababi nima?",
+   "a": [
+    "Ko'pik qatlamiga yuvuvchi suv berilib, mexanik ilashgan jins zarralari yuvilib, yuqori sifatli konsentrat olinadi",
+    "Kolonnalar juda yirik zarralarni (2–5 mm) samarali flotatsiyalaydi",
+    "Kolonnalarda reagentlar umuman talab etilmaydi",
+    "Kolonnalar mexanik mashinalardan ko'ra ko'proq elektr energiya sarflaydi va shu sababli barqaror ishlaydi"
+   ],
+   "e": "Ko'pik qatlami qalin bo'lib, yuvuvchi suv jins zarralarini qaytaradi va konsentrat sifati oshadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinasiga qo'yiladigan asosiy texnologik talablar to'g'ri ko'rsatilgan javobni toping.",
+   "a": [
+    "Bir tekis aeratsiya, zarralarni muallaq ushlash, tinch ko'pik zonasi va ko'pikni olib chiqish",
+    "Pulpani maksimal qizdirish, zarralarni cho'ktirish va ko'pikni so'ndirish",
+    "Pulpani quyultirish, filtrlash va quritishni bir apparatda bajarib, tayyor konsentratni bevosita omborga yuborish",
+    "Havo berishni to'xtatib, zarralarni zichlik bo'yicha qatlamlash"
+   ],
+   "e": "Flotatsiya samarali bo'lishi uchun aeratsiya, aralashtirish, tinch ko'pik zonasi va ko'pikni olib chiqish ta'minlanishi zarur."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mexanik flotatsiya mashinasida diametri 0,75 m bo'lgan impeller 250 ayl/min tezlikda aylanadi. Impeller uchining aylana tezligi qancha?",
+   "a": [
+    "9,8 m/s",
+    "19,6 m/s",
+    "3,1 m/s",
+    "187,5 m/s"
+   ],
+   "e": "v = πDn/60 = 3,14·0,75·250/60 ≈ 9,8 m/s."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Kamerali flotatsiya mashinasida pulpa sathi qanday rostlanadi?",
+   "a": [
+    "Kameralar orasidagi yoki oxirgi kameradagi rostlovchi shiberlar yordamida",
+    "Impeller aylanish yo'nalishini o'zgartirish bilan",
+    "Ko'piklovchi sarfini kamaytirib, pulpani bug'latish bilan",
+    "Kameralarni gorizontga nisbatan qiyalatish bilan"
+   ],
+   "e": "Pulpa sathi chiqish shiberlari yoki avtomatik klapanlar bilan rostlanadi, bu ko'pik qatlami qalinligini belgilaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinasida ko'pik olib chiqish qurilmasi (ko'pik kurakchalari) ishlamay qoldi. Bu nimaga olib keladi?",
+   "a": [
+    "Ko'pik qatlami qalinlashib, ko'pik mahsuloti chiqishi va ajratib olish pasayadi",
+    "Konsentrat sifati va ajratib olish bir vaqtda keskin oshadi",
+    "Pulpa pH i o'zgarib, reagentlar parchalanadi",
+    "Impeller havo so'rishni to'xtatadi, pulpa sathi pasayadi va himoya tizimi mashinani avtomatik o'chiradi"
+   ],
+   "e": "Ko'pik o'z vaqtida olinmasa, mineralli pufakchalar yorilib, zarralar pulpaga qaytadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "O'zi so'ruvchi mexanik flotatsiya mashinasida havo so'rilishi keskin kamaydi. Eng ehtimolli texnik sabab qaysi?",
+   "a": [
+    "Impeller va stator yeyilib, ular orasidagi tirqish kattalashgan",
+    "Pulpaga ko'piklovchi juda kam berilgan",
+    "Ruda tarkibida metall miqdori pasaygan",
+    "Kamera devoridagi rezina qoplama yangilangan"
+   ],
+   "e": "Yeyilgan impeller–stator jufti siyraklanishni kamaytiradi va havo so'rilishi pasayadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Zamonaviy katta hajmli (yuzlab m³ li) silindrsimon pnevmomexanik flotatsiya mashinalarining afzalligi qaysi?",
+   "a": [
+    "Birlik hajmga to'g'ri keladigan energiya va maydon sarfi kamayib, boshqarish soddalashadi",
+    "Bunday mashinalarda reagentlar ishlatilmaydi va ko'pik hosil bo'lmaydi",
+    "Ular faqat juda yirik zarralar uchun mo'ljallangan",
+    "Ularda pulpa sathi o'z-o'zidan barqarorlashgani uchun sath rostlagichlari o'rnatilmaydi"
+   ],
+   "e": "Katta hajmli mashinalar kameralar sonini kamaytirib, solishtirma energiya va ekspluatatsiya xarajatlarini tejaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Ejektorli (Jameson tipidagi) pnevmatik flotatsiya mashinasida havo pulpaga qanday aralashadi?",
+   "a": [
+    "Daunkamerga bosim ostida otilgan pulpa oqimi havoni so'rib, mayda pufakchalarga maydalaydi",
+    "Kameraning pastki qismidagi g'ovak keramik plitalar orqali havo puflagichdan bosim ostida beriladi",
+    "Impeller tez aylanib, havoni yuqoridan so'radi",
+    "Havo ko'pik qatlamining sirtiga ventilyator bilan puflanadi"
+   ],
+   "e": "Jameson mashinasida pulpa nasos bosimi bilan daunkamerga otilib, ejektor tamoyilida havoni so'rib dispergirlaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinasini tanlashda yirik zarralar (0,2–0,5 mm) uchun qaysi omil ayniqsa muhim?",
+   "a": [
+    "Zarralarni muallaq ushlab turish va pufakchadan uzilishini kamaytiruvchi yumshoq gidrodinamik rejim",
+    "Faqat ko'pik qatlamining rangini nazorat qilish",
+    "Pulpani maksimal turbulentlikda aralashtirib, zarralar va pufakchalar to'qnashuvini iloji boricha ko'paytirish",
+    "Mashinaning tashqi bo'yog'i va korroziyaga chidamliligi"
+   ],
+   "e": "Yirik zarralar turbulentlikda pufakchadan oson uziladi, shuning uchun ularni muallaq ushlovchi yumshoq rejim kerak."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinasidagi pufakchalar o'lchami kichraytirilsa (bir xil havo sarfida), odatda nima o'zgaradi?",
+   "a": [
+    "Pufakchalarning umumiy sirt yuzasi ortib, mayda zarralarning to'qnashuv va yopishish ehtimoli oshadi",
+    "Pufakchalarning umumiy sirt yuzasi kamayib, flotatsiya sekinlashadi",
+    "Pufakchalarning ko'tarilish tezligi oshib, ular zarralar bilan to'qnashishga ulgurmaydi va ko'pik barqarorligi yo'qoladi",
+    "Pufakchalar o'lchami flotatsiya ko'rsatkichlariga ta'sir qilmaydi"
+   ],
+   "e": "Bir xil havo hajmida mayda pufakchalar ko'proq sirt beradi, bu mayin zarralar flotatsiyasini yaxshilaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Pirit sirtida ksantogenatning oksidlanishi natijasida hosil bo'ladigan va uni gidrofoblaydigan mahsulot qaysi?",
+   "a": [
+    "Diksantogen",
+    "Mis sulfid",
+    "Kalsiy gidroksid",
+    "Natriy silikat"
+   ],
+   "e": "Pirit sirtida ksantogenat elektrokimyoviy oksidlanib, gidrofob diksantogen hosil qiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Sulfid minerallar flotatsiyasida pulpadagi erigan kislorodning roli to'g'ri ifodalangan javobni toping.",
+   "a": [
+    "Me'yorida ksantogenat sorbsiyasiga yordam beradi, ortiqchasi sirtni oksidlab flotatsiyani yomonlashtiradi",
+    "Kislorod faqat ko'pik barqarorligiga ta'sir qiladi va sorbsiya jarayonida qatnashmaydi",
+    "Kislorod har qanday miqdorda sulfidlarni depressiyalaydi, shuning uchun pulpa to'liq deaeratsiya qilinadi",
+    "Kislorod faqat oksid minerallar flotatsiyasida ahamiyatga ega bo'lib, sulfidlarga ta'sir qilmaydi"
+   ],
+   "e": "Sulfid sirtining ozgina oksidlanishi yig'uvchi sorbsiyasini osonlashtiradi, kuchli oksidlanish esa gidrofil plyonkalar hosil qiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya jarayonida pulpa haroratining pasayishi (qishki davrda) ko'pincha qanday oqibatga olib keladi?",
+   "a": [
+    "Reagentlar ta'siri sekinlashib, ayniqsa yog' kislotali yig'uvchilar bilan flotatsiya yomonlashadi",
+    "Barcha minerallarning gidrofobligi ortib, ko'piklovchi samaradorligi oshadi va ajratib olish keskin ko'payadi",
+    "Ko'pik butunlay yo'qolib, sulfidlar o'z-o'zidan cho'kadi",
+    "Harorat flotatsiyaga hech qachon ta'sir qilmaydi"
+   ],
+   "e": "Past haroratda reagentlarning eruvchanligi va sorbsiya tezligi kamayadi, bu ayniqsa yog' kislotalari uchun sezilarli."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiyada suyuq shishaning (natriy silikat) vazifalari to'g'ri ko'rsatilgan javobni toping.",
+   "a": [
+    "Kvars va silikatlarni depressiyalash hamda shlamlarni dispergirlash",
+    "Sulfidlarni faollashtirish va ko'pik hosil qilish",
+    "Molibdenitni gidrofoblash va kerosin o'rnini bosish",
+    "Pulpa pH ini kislotali qilish va piritni flotatsiyalash"
+   ],
+   "e": "Suyuq shisha silikat minerallarini gidrofillaydi va shlam zarralarini dispergirlab, ularning minerallarga yopishishini kamaytiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mexanik flotatsiya mashinasining kamerali seksiyasida pulpa bir kameradan ikkinchisiga qanday o'tadi?",
+   "a": [
+    "Oraliq qutilar yoki kameralar orasidagi tirqishlar orqali, sath farqi va impeller so'rishi hisobiga",
+    "Har bir kamera alohida nasos bilan ta'minlanib, pulpa yuqori bosimda quvurlar orqali uzatiladi va oqim avtomatik hisoblagich bilan o'lchanadi",
+    "Pulpa faqat ko'pik bilan birga ko'pik novlari orqali keyingi kameraga o'tadi",
+    "Pulpa kameralar orasida konveyer lentasi yordamida tashiladi"
+   ],
+   "e": "Kamerali mashinalarda pulpa sath farqi va impellerning so'rish ta'sirida oraliq qutilar orqali ketma-ket o'tadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya ko'pigi rangi va strukturasi bo'yicha operator nimani baholashi mumkin?",
+   "a": [
+    "Ko'pikning mineral bilan to'yinganligi va reagent rejimining to'g'riligini",
+    "Rudaning konda qazib olingan chuqurligini va qazish usulini aniq",
+    "Tegirmondagi sharlar sonini va ularning diametrini",
+    "Quyultirgichdagi quyilma tiniqligini va flokulyant markasini"
+   ],
+   "e": "Tajribali operator ko'pik rangi, pufakchalar o'lchami va barqarorligiga qarab mineral yuklamasi va reagent rejimini baholaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mis flotatsiyasi chiqindisida yirik (+0,15 mm) sinfda mis yo'qotilishi ko'pligi aniqlandi; mineralogik tahlil bu zarralarning ko'pi o'simta ekanini ko'rsatdi. To'g'ri xulosa qaysi?",
+   "a": [
+    "Yanchish yirikligini kamaytirish yoki nazorat flotatsiyasi chiqindisini qayta yanchish kerak",
+    "Ko'piklovchi sarfini kamaytirib, ko'pikni barqarorlashtirish kerak",
+    "Pulpa pH ini kislotali qilib, ksantogenatni parchalash kerak",
+    "Flotatsiya vaqtini qisqartirib, impeller tezligini pasaytirish kerak"
+   ],
+   "e": "Yirik o'simtalar yetarli ochilmagan bo'lib, ularni yanchish orqali ochish yo'qotishni kamaytiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinalari turlarini ularning havo berish usuli bilan moslang: 1) mexanik (o'zi so'ruvchi); 2) pnevmomexanik; 3) pnevmatik kolonna; 4) ejektorli (Jameson) va a) daunkamerga otilgan pulpa oqimi havoni so'radi; b) impeller siyraklanishi hisobiga havo so'riladi; c) puflagichdan berilgan havo impeller bilan dispergirlanadi; d) havo pastki aeratorlar orqali bosim ostida beriladi.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Mexanik mashina havoni so'radi, pnevmomexanikda havo majburiy beriladi, kolonnada aeratorlar, Jamesonda ejektor ishlatiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya mashinasi qismlarini vazifasi bilan moslang: 1) impeller; 2) stator; 3) ko'pik kurakchasi; 4) yuvuvchi suv taqsimlagichi (kolonnada) va a) ko'pik qatlamidagi ilashgan jins zarralarini yuvish; b) pulpani aralashtirish va havoni so'rib dispergirlash; c) pulpa oqimini tinchlantirib, girdoblarni so'ndirish; d) ko'pik mahsulotini novga surib chiqarish.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Impeller aralashtiradi, stator girdoblarni so'ndiradi, kurakcha ko'pikni chiqaradi, yuvuvchi suv ko'pikni tozalaydi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Reagentlarni ularning kimyoviy ta'sir mexanizmi bilan moslang: 1) natriy sulfid (oksidlangan minerallar uchun); 2) mis kuporosi (sfalerit uchun); 3) natriy sianid (pirit uchun); 4) kraxmal (gematit uchun) va a) mineral sirtini gidrofil polimer qatlam bilan qoplash; b) mineral sirtida sulfid plyonkasi hosil qilish; c) sirtdagi rux ionini mis ioniga almashtirish; d) sirtga kompleks hosil qilib, yig'uvchi sorbsiyasini to'sish.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Sulfidlash plyonka hosil qiladi, mis ionlari almashinadi, sianid sirtni komplekslab to'sadi, kraxmal gidrofil qatlam beradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Yig'uvchilar turlarini ularga oid misollar bilan moslang: 1) anion sulfgidril; 2) anion oksigidril; 3) kation; 4) apolyar va a) dodesilamin; b) kerosin; c) butil ksantogenat; d) olein kislotasi.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Ksantogenat sulfgidril, olein kislotasi oksigidril, aminlar kation, kerosin apolyar yig'uvchidir."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya ko'rsatkichlari va mashina rejimlari bog'liqligini moslang: 1) havo sarfini oshirish; 2) pulpa sathini ko'tarish; 3) impeller tezligini oshirish; 4) kolonnaga yuvuvchi suv berish va a) ko'pik qatlami yupqalashib, ajratib olish ortadi, sifat pasayishi mumkin; b) ko'pik sifati oshadi; c) aeratsiya ortadi, ortiqchasida ko'pik beqarorlashadi; d) aralashish kuchayadi, yirik zarralar uzilishi ortishi mumkin.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Har bir rejim parametri ajratib olish va sifat o'rtasidagi muvozanatga ma'lum yo'nalishda ta'sir qiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mexanik flotatsiya mashinasini ishga tushirish tartibini joylashtiring: 1) kameralarni suv yoki pulpa bilan to'ldirish; 2) impeller yuritmasini yoqish; 3) reagentlar va ruda pulpasini berishni boshlash; 4) mexanizmlar, moylash va to'siqlarni tekshirish.",
+   "a": [
+    "4, 1, 2, 3",
+    "4, 2, 1, 3",
+    "1, 4, 2, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Avval tekshiriladi, kameralar to'ldiriladi (impeller yuklanishsiz ishga tushmasligi uchun), keyin impeller yoqiladi va pulpa beriladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsion kolonnada pulpa va mahsulotlar harakati ketma-ketligini tartiblang: 1) mineralli pufakchalar yuqoriga ko'tarilib, ko'pik qatlamini hosil qiladi; 2) pulpa kolonnaning yuqori qismiga beriladi; 3) ko'pik yuvuvchi suv bilan tozalanib, konsentrat sifatida quyiladi; 4) gidrofob zarralar pastdan ko'tarilayotgan pufakchalar bilan to'qnashib yopishadi.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Pulpa yuqoridan beriladi, zarralar pufakchalarga yopishadi, ko'pik hosil bo'lib yuviladi va quyiladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Pnevmomexanik mashinada havo-pulpa aralashmasi hosil bo'lish ketma-ketligini tartiblang: 1) havo-pulpa aralashmasi stator orqali kamera hajmiga tarqaladi; 2) havo puflagichdan ichi bo'sh val orqali impellerga beriladi; 3) impeller havoni mayda pufakchalarga dispergirlaydi; 4) mineralli pufakchalar ko'pik qatlamiga ko'tariladi.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Havo val orqali impellerga keladi, dispergirlanadi, stator orqali tarqaladi va pufakchalar ko'pikka chiqadi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya fabrikasida reagent xo'jaligida ksantogenat eritmasini tayyorlash bosqichlarini tartiblang: 1) eritma konsentratsiyasini tekshirish; 2) quruq reagentni o'lchab olish; 3) reagentni aralashtirgichli idishda suvda eritish; 4) eritmani sarf idishiga o'tkazib, dozatorlar orqali berish.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Reagent o'lchanadi, eritiladi, konsentratsiyasi tekshiriladi va dozalash uchun sarf idishiga o'tkaziladi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Mexanik flotatsiya mashinalariga oid to'g'ri tasdiqlarni tanlang: 1) impeller havoni so'rib, pulpani aralashtiradi; 2) kameralar ketma-ket ulanib, kamera to'plamini (seksiyani) tashkil qiladi; 3) havo sarfini impellerdan mustaqil keng oraliqda rostlash juda oson; 4) impeller va stator yeyilishi aeratsiyani kamaytiradi; 5) mashina harakatlanuvchi qismlarsiz ishlaydi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "O'zi so'ruvchi mashinada havo impellerga bog'liq va mustaqil rostlash cheklangan; mashinada aylanuvchi impeller bor."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsion kolonnalarga oid to'g'ri fikrlarni tanlang: 1) pulpa va havo qarama-qarshi oqimda harakatlanadi; 2) ko'pik qatlami yuvuvchi suv bilan yuviladi; 3) asosan tozalash operatsiyalarida yuqori sifat olish uchun qo'llaniladi; 4) kolonnada impeller pulpani kuchli aralashtiradi; 5) havo pastdagi aeratorlar orqali beriladi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Kolonnada impeller yo'q; qarama-qarshi oqim, yuvuvchi suv va aeratorlar uning asosiy belgilari."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Flotatsiya jarayonida flotatsiyalanuvchanlikni oshiruvchi omillarni tanlang: 1) ho'llash burchagining kattaligi; 2) mineral donachalarining yaxshi ochilishi; 3) mineral sirtining kuchli oksidlanishi (sulfidlarda); 4) yig'uvchining optimal sarfi; 5) shlamlar bilan sirtning qoplanishi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Katta ho'llash burchagi, yaxshi ochilish va optimal yig'uvchi flotatsiyani yaxshilaydi; kuchli oksidlanish va shlam qoplamasi yomonlashtiradi."
+  },
+  {
+   "b": "Flotatsiya usulida boyitish texnologiyasi",
+   "q": "Pnevmomexanik flotatsiya mashinalarining mexanik o'zi so'ruvchi mashinalarga nisbatan afzalliklarini tanlang: 1) havo sarfini mustaqil va aniq rostlash mumkin; 2) katta hajmli kameralar yaratish osonroq; 3) puflagich talab etilmaydi; 4) impeller faqat aralashtirish va dispergirlash uchun ishlagani sababli energiya sarfi kamroq bo'lishi mumkin; 5) ko'pik umuman hosil bo'lmaydi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Pnevmomexanik mashinalarda havo puflagichdan beriladi va mustaqil rostlanadi, bu katta kameralar va energiya tejamkorligiga imkon beradi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Boyitish mahsulotlarini suvsizlantirishning mexanik usullari qatoriga qaysi jarayon kirmaydi?",
+   "a": [
+    "Issiq gazlar bilan termik quritish",
+    "Quyultirgichda gravitatsion quyultirish",
+    "Vakuum-filtrda filtrlash",
+    "Elakda yoki bunkerda drenajlash"
+   ],
+   "e": "Drenajlash, quyultirish va filtrlash mexanik usullar bo'lib, quritish issiqlik yordamida bajariladigan termik usuldir."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Namligi 12% bo'lgan 50 t/soat konsentratni namligi 2% gacha quritishda soatiga qancha suv bug'latilishi kerak?",
+   "a": [
+    "5,10 t/soat",
+    "5,00 t/soat",
+    "6,00 t/soat",
+    "4,90 t/soat"
+   ],
+   "e": "W = G(w₁ − w₂)/(100 − w₂) = 50·10/98 ≈ 5,10 t/soat."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Qattiq faza ulushi massa bo'yicha 40%, ruda zichligi 2,7 t/m³ bo'lgan pulpaning zichligi qancha?",
+   "a": [
+    "1,34 t/m³",
+    "1,68 t/m³",
+    "1,08 t/m³",
+    "1,40 t/m³"
+   ],
+   "e": "ρ = 100/(40/2,7 + 60) ≈ 1,34 t/m³."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quyultirgichga soatiga 100 t qattiq faza S:Q = 4 nisbatdagi pulpa bilan kelmoqda; quyultirilgan mahsulotda qattiq faza 60%. Quyilma bilan soatiga qancha suv chiqadi?",
+   "a": [
+    "333 m³/soat",
+    "400 m³/soat",
+    "240 m³/soat",
+    "67 m³/soat"
+   ],
+   "e": "Quyultirilgan mahsulotda S:Q = 40/60 ≈ 0,67; quyilma suvi 100·(4 − 0,67) ≈ 333 m³/soat."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Sutkasiga 900 t qattiq moddani quyultirish uchun solishtirma maydon 0,8 m²·sutka/t bo'lsa, radial quyultirgich diametri taxminan qancha bo'ladi?",
+   "a": [
+    "30 m",
+    "24 m",
+    "17 m",
+    "60 m"
+   ],
+   "e": "F = 900·0,8 = 720 m², D = √(4F/π) ≈ 30,3 m."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Filtrning solishtirma unumdorligi 0,3 t/(m²·soat) bo'lsa, soatiga 12 t konsentratni filtrlash uchun qancha filtrlash yuzasi kerak?",
+   "a": [
+    "40 m²",
+    "3,6 m²",
+    "36 m²",
+    "4 m²"
+   ],
+   "e": "F = 12/0,3 = 40 m²."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Zichligi 1,5 t/m³ bo'lgan pulpada qattiq zarralar zichligi 3,0 t/m³ bo'lsa, qattiq fazaning massa ulushi qancha?",
+   "a": [
+    "50%",
+    "33%",
+    "25%",
+    "67%"
+   ],
+   "e": "P = δ(ρ − 1)/(ρ(δ − 1))·100 = 3·0,5/(1,5·2)·100 = 50%."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Chang ushlash tizimida birinchi bosqich sifatida samaradorligi 80% bo'lgan siklon, ikkinchi bosqichda 99% li yengli filtr ishlaydi. Tizimning umumiy samaradorligi qancha?",
+   "a": [
+    "99,8%",
+    "89,5%",
+    "99,0%",
+    "179%"
+   ],
+   "e": "Umumiy samaradorlik 1 − (1 − 0,8)(1 − 0,99) = 0,998, ya'ni 99,8%."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Radial quyultirgichning ishlash tamoyili qaysi javobda to'g'ri ifodalangan?",
+   "a": [
+    "Zarralar og'irlik kuchi bilan cho'kib, tirgaklar yordamida markazga suriladi, tiniq suv chetdan quyiladi",
+    "Pulpa vakuum ta'sirida mato orqali so'rilib, zarralar aylanuvchi mato sirtida keks hosil qiladi va u pichoq bilan qirib olinadi",
+    "Pulpa tez aylanuvchi barabanda markazdan qochma kuch bilan suvsizlantiriladi",
+    "Pulpa issiq gazlar oqimida suvdan to'liq bug'latiladi"
+   ],
+   "e": "Quyultirgichda gravitatsion cho'ktirish sodir bo'ladi: quyuq mahsulot markazdan, tiniq quyilma periferik novdan chiqariladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quyultirishda flokulyantlarning (masalan, poliakrilamid) ta'sir mexanizmi nimadan iborat?",
+   "a": [
+    "Polimer molekulalari bir necha zarraga birikib, ularni yirik flokulalarga bog'laydi",
+    "Zarralar sirtini gidrofoblab, ularni havo pufakchalariga yopishtiradi va ko'pik bilan quyultirgich sirtiga chiqaradi",
+    "Pulpani qizdirib, suvning qovushqoqligini kamaytiradi",
+    "Zarralarni eritib, pulpani tiniq eritmaga aylantiradi"
+   ],
+   "e": "Flokulyant polimer \"ko'priklari\" mayda zarralarni yirik agregatlarga birlashtiradi, ular tez cho'kadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Yupqa qatlamli (lamelli) quyultirgichlarning afzalligi nimada?",
+   "a": [
+    "Qiya plastinalar cho'kish yuzasini ko'paytirib, kichik egallangan maydonda yuqori unumdorlik beradi",
+    "Ularda cho'kish markazdan qochma kuch bilan amalga oshadi",
+    "Ular qattiq zarralarni to'liq quritilgan holda chiqaradi",
+    "Ular faqat flokulyantsiz ishlaydi va reagent talab qilmaydi"
+   ],
+   "e": "Qiya plastinalar orasida zarralar qisqa masofaga cho'kadi, natijada umumiy cho'kish yuzasi ko'payadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Barabanli vakuum-filtrda filtrlash kuchi (bosimlar farqi) qanday hosil qilinadi?",
+   "a": [
+    "Baraban ichki kameralarida vakuum hosil qilib, filtr mato orqali suyuqlikni so'rish bilan",
+    "Pulpani nasos bilan 1–1,5 MPa bosimda kameralarga haydash bilan",
+    "Barabanni tez aylantirib, markazdan qochma kuch hosil qilish bilan",
+    "Pulpani qizdirib, suvni bug' holatida chiqarish bilan"
+   ],
+   "e": "Vakuum-filtrlarda mato ostida vakuum hosil qilinib, atmosfera bosimi bilan farq hisobiga suyuqlik so'riladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Disk vakuum-filtrlarning barabanli filtrlarga nisbatan asosiy afzalligi qaysi?",
+   "a": [
+    "Bir xil egallangan maydonda filtrlash yuzasi ancha katta bo'ladi",
+    "Ular faqat juda yirik (+10 mm) materiallarni filtrlaydi",
+    "Ularda filtr mato umuman ishlatilmaydi",
+    "Ular keksni to'liq quruq (0% namlik) holda beradi"
+   ],
+   "e": "Bir valdagi ko'plab disklar ixcham hajmda katta filtrlash yuzasini ta'minlaydi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Keramik diskli vakuum-filtrlarning o'ziga xos xususiyati nima?",
+   "a": [
+    "Keramik plastinalar kapillyar effekt tufayli havo o'tkazmaydi va energiya tejaladi",
+    "Keramik plastinalar magnit maydonda zarralarni o'ziga tortadi",
+    "Keramik filtrlar faqat 1000 °C dan yuqori haroratda ishlaydi",
+    "Keramik plastinalar elektr toki bilan qizdirilib, pulpadan suvni bug'latadi va keksni qo'shimcha quritadi"
+   ],
+   "e": "Keramik mikro-g'ovaklarda kapillyar kuchlar havoni o'tkazmaydi, faqat suyuqlik so'riladi va energiya tejaladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Mayin sulfid konsentratidan namligi eng past keks olish talab qilinsa, qaysi filtr turi ko'proq mos keladi?",
+   "a": [
+    "Membranali siqishli avtomatik filtr-press",
+    "Ochiq drenaj bunkeri",
+    "Suvsizlantiruvchi tebranma elak",
+    "Spiralli klassifikator"
+   ],
+   "e": "Filtr-presslar yuqori bosim va membrana siqishi hisobiga mayin konsentratlardan eng past namlikdagi keks beradi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Barabanli quritgichda issiqlik tashuvchi gaz va material bir yo'nalishda harakatlansa (to'g'ri oqim), qanday afzallik beradi?",
+   "a": [
+    "Eng issiq gaz eng nam material bilan uchrashadi, shuning uchun quruq material qizib ketmaydi",
+    "Eng issiq gaz eng quruq material bilan uchrashib, uni maksimal qizdiradi",
+    "Gaz iste'moli nolga teng bo'ladi",
+    "Material barabanda harakatlanmay, gaz oqimi esa uni yuqori haroratda uzoq vaqt ushlab turadi"
+   ],
+   "e": "To'g'ri oqimda kirishdagi issiq gaz nam materialni tez quritadi, chiqishda esa gaz sovigani uchun quruq mahsulot qizib ketmaydi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Sulfid konsentratlarini quritishda harorat rejimi qat'iy nazorat qilinishining sababi nima?",
+   "a": [
+    "Ortiqcha qizish sulfidlarning oksidlanishi, oltingugurt chiqishi va hatto yonishiga olib kelishi mumkin",
+    "Yuqori haroratda konsentratdagi metall miqdori ortadi va tahlil buziladi",
+    "Yuqori haroratda konsentrat magnit xossalarini yo'qotib, keyingi metallurgik qayta ishlashga yaroqsiz bo'lib qoladi",
+    "Yuqori haroratda konsentrat zichligi keskin kamayadi va u suzib yuradi"
+   ],
+   "e": "Sulfidlar qizdirilganda oksidlanadi va o'z-o'zidan yonishi mumkin, bu metall yo'qotilishi va xavf tug'diradi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Qishki davrda konsentratni temir yo'l vagonlarida tashishda namligini me'yordan yuqori qoldirish qanday muammo tug'diradi?",
+   "a": [
+    "Konsentrat muzlab, vagonlardan tushirish qiyinlashadi",
+    "Konsentrat o'z-o'zidan quyultirilib, sifati oshadi",
+    "Konsentrat zichligi kamayib, vagonga ko'proq sig'adi",
+    "Konsentrat magnitlanib, vagon devorlariga yopishmaydi"
+   ],
+   "e": "Nam konsentrat qishda muzlaydi va tushirishda katta qiyinchilik hamda yo'qotishlar keltirib chiqaradi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Mavhum qaynash qatlamli quritgichlarning asosiy afzalligi nimada?",
+   "a": [
+    "Material va gaz o'rtasida jadal issiqlik almashinuvi tufayli quritish tez va bir tekis boradi",
+    "Ular faqat yirik bo'lakli (100 mm dan katta) material uchun mo'ljallangan",
+    "Ularda issiqlik tashuvchi gaz umuman ishlatilmaydi",
+    "Ular materialni bir vaqtda maydalab, flotatsiyalaydi"
+   ],
+   "e": "Mavhum qaynash qatlamida zarralar gaz oqimida muallaq bo'lib, issiqlik almashinuvi juda samarali bo'ladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quritish va maydalash bo'limlarida mayin changni (1–5 mkm) yuqori samaradorlik bilan ushlash uchun qaysi qurilma eng mos?",
+   "a": [
+    "Elektrofiltr yoki yengli (rukavli) filtr",
+    "Oddiy quruq siklon",
+    "Chang cho'ktiruvchi kamera",
+    "Inersion jalyuzili chang ushlagich"
+   ],
+   "e": "Mayin chang uchun elektrofiltrlar va yengli filtrlar 99% dan ortiq samaradorlik beradi, siklonlar esa yirik changni ushlaydi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Siklonli chang ushlagichda chang zarralari gazdan qanday ajraladi?",
+   "a": [
+    "Aylanma gaz oqimida markazdan qochma kuch ta'sirida devorga otilib, pastga tushadi",
+    "Elektr maydonda zaryadlanib, cho'ktiruvchi elektrodlarga tortiladi",
+    "Gaz mato orqali o'tganda zarralar mato sirtida ushlanadi",
+    "Gaz suv bilan yuvilib, zarralar shlam ko'rinishida chiqariladi"
+   ],
+   "e": "Siklonda tangensial kirgan gaz aylanib, chang zarralari markazdan qochma kuch bilan devorga otiladi va bunkerga tushadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Elektrofiltrning ishlash tamoyili qaysi?",
+   "a": [
+    "Toj razryadi maydonida zarralar zaryadlanib, cho'ktiruvchi elektrodlarga o'tiradi",
+    "Zarralar issiq gaz oqimida yonib ketadi",
+    "Zarralar aylanma oqimda devorga otiladi",
+    "Zarralar suv tomchilari bilan to'qnashib, shlam hosil qiladi"
+   ],
+   "e": "Elektrofiltrda yuqori kuchlanishli toj razryadi zarralarni zaryadlaydi va ular qarama-qarshi zaryadli elektrodlarga tortiladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Boyitish fabrikasida aylanma (qayta) suv ta'minoti tizimining asosiy maqsadi nima?",
+   "a": [
+    "Toza suv iste'molini va atrof-muhitga oqava suv tashlanishini kamaytirish",
+    "Pulpani isitib, flotatsiyani tezlashtirish",
+    "Reagentlarni suvdan to'liq chiqarib tashlash",
+    "Quyultirgichlar sonini oshirish"
+   ],
+   "e": "Chiqindixona va quyultirgichlardan qaytgan suv qayta ishlatilib, suv resurslari tejaladi va ekologik yuklama kamayadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Oltin ajratuvchi fabrikaning sianid saqlovchi oqava suvlarini zararsizlantirishda qaysi usul qo'llaniladi?",
+   "a": [
+    "Sianidni oksidlovchilar (xlor birikmalari, SO₂ va havo) bilan parchalash",
+    "Oqava suvni shunchaki daryoga tashlab suyultirish",
+    "Oqava suvga ksantogenat qo'shib, sianid birikmalarini ko'pik mahsulotiga chiqarish va uni qayta ishlatish",
+    "Oqava suvni magnit separatordan o'tkazish"
+   ],
+   "e": "Sianidlar oksidlanib kam zaharli sianat va boshqa birikmalarga aylantiriladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Og'ir metall ionlari (mis, rux) saqlovchi kislotali oqava suvlarni tozalashda ohak ishlatilishining mohiyati nima?",
+   "a": [
+    "pH ko'tarilib, metallar kam eriydigan gidroksidlar holida cho'kmaga tushadi",
+    "Ohak metallarni eritib, suvni tiniq qiladi",
+    "Ohak suvni gidrofoblab, metallar ko'pikka chiqadi",
+    "Ohak suv harorati pasayishi hisobiga metallarni muzlatadi"
+   ],
+   "e": "Neytrallash natijasida og'ir metallar gidroksid cho'kmalari hosil qiladi va suvdan ajratiladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Fabrikada quyultirgich quyilmasi loyqa bo'lib, unda mayin qattiq zarralar ko'payib ketdi. Eng to'g'ri birinchi chora qaysi?",
+   "a": [
+    "Flokulyant sarfini optimallashtirish va quyultirgich yuklamasini tekshirish",
+    "Quyultirgichdagi tirgaklar mexanizmini butunlay to'xtatish",
+    "Quyultirgichga ko'piklovchi qo'shish",
+    "Quyultirgichdan quyuq mahsulot chiqarishni to'xtatish"
+   ],
+   "e": "Loyqa quyilma ko'pincha flokulyatsiya yetishmasligi yoki ortiqcha yuklama bilan bog'liq."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Boyitish chiqindilarini saqlash uchun chiqindixonaning (xvostoxranilishche) asosiy vazifalari to'g'ri ko'rsatilgan javobni toping.",
+   "a": [
+    "Chiqindi qattiq qismini xavfsiz joylashtirish va tindirilgan suvni fabrikaga qaytarish",
+    "Chiqindilarni qayta flotatsiyalab, konsentrat olish",
+    "Chiqindilarni quritib, issiqlik energiyasi olish",
+    "Chiqindilarni yanchib, maydalash bo'limiga qaytarish"
+   ],
+   "e": "Chiqindixona qattiq chiqindilarni saqlaydi va tindirilgan suvni aylanma suv ta'minotiga qaytaradi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Suvsizlantirish usullariga oid to'g'ri tasdiqlarni tanlang: 1) drenajlash yirik materiallar uchun samarali; 2) quyultirish mayin pulpalardan suvning asosiy qismini chiqaradi; 3) filtrlash quyultirishdan oldin bajariladi; 4) quritish eng ko'p energiya talab qiladigan suvsizlantirish usuli; 5) markazdan qochma suvsizlantirish ko'mir mayda sinflarida qo'llaniladi.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Odatda avval quyultirish, keyin filtrlash bajariladi; qolgan tasdiqlar to'g'ri."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quyultirgich ishiga ta'sir etuvchi omillarni tanlang: 1) zarralar yirikligi va zichligi; 2) flokulyant turi va sarfi; 3) quyultirgich yuzasi va yuklamasi; 4) konsentratning bozor narxi; 5) pulpa harorati va pH i.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Cho'kish tezligi zarra xossalariga, reagentlarga, maydonga va pulpa sharoitlariga bog'liq; bozor narxi texnologik omil emas."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Filtrlash jarayoniga oid to'g'ri fikrlarni tanlang: 1) keks qalinligi oshgan sari filtrlash qarshiligi ortadi; 2) mayin va gilli zarralar filtrlashni qiyinlashtiradi; 3) flokulyantlar ba'zan filtrlash tezligini oshiradi; 4) vakuum-filtrda bosimlar farqi 1 MPa dan oshadi; 5) filtr matosi vaqti-vaqti bilan yuviladi (regeneratsiya qilinadi).",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Vakuum-filtrda bosimlar farqi atmosfera bosimidan oshmaydi (0,1 MPa dan kam); qolgan fikrlar to'g'ri."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Chang ushlash qurilmalariga oid to'g'ri tasdiqlarni tanlang: 1) siklonlar yirik changni ushlashda samarali; 2) yengli filtrlar mayin changni yuqori samaradorlik bilan ushlaydi; 3) elektrofiltrlar katta hajmdagi gazlarni tozalashda qo'llaniladi; 4) ho'l chang ushlagichlar shlam hosil qilmaydi; 5) ko'p bosqichli tozalashda avval mayin, keyin yirik chang ushlanadi.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "e": "Ho'l chang ushlagichlar shlam hosil qiladi va odatda avval yirik chang (siklonda), keyin mayin chang ushlanadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Boyitish fabrikasi oqava suvlarini tozalash usullarini tanlang: 1) tindirish va cho'ktirish; 2) ohak bilan neytrallash; 3) sianidlarni oksidlab parchalash; 4) suvni tozalamasdan daryoga tashlash; 5) aylanma suv tizimida qayta ishlatish; 6) koagulyatsiya va flokulyatsiya.",
+   "a": [
+    "1, 2, 3, 5, 6",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 5, 6",
+    "1, 3, 4, 5, 6"
+   ],
+   "e": "Tindirish, neytrallash, oksidlash, koagulyatsiya va aylanma suv ekologik talablarga mos usullardir."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quritish jarayoniga oid to'g'ri fikrlarni tanlang: 1) barabanli quritgichlarda baraban biroz qiya o'rnatiladi; 2) quritgichdan chiqqan gazlar chang ushlash tizimidan o'tkaziladi; 3) quritish keksni mexanik siqish bilan amalga oshadi; 4) ortiqcha quritish changlanish va yo'qotishlarni oshiradi; 5) quritish harorati material xossalariga qarab tanlanadi.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Quritish termik jarayon; qiya baraban, chang ushlash va harorat nazorati uning muhim tomonlari."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Suvsizlantirish jihozlarini ularning ishlash tamoyili bilan moslang: 1) radial quyultirgich; 2) barabanli vakuum-filtr; 3) filtr-press; 4) sentrifuga va a) bosim ostida kameralarda keks hosil qilish; b) og'irlik kuchi ta'sirida cho'ktirish; c) markazdan qochma kuch bilan suvni ajratish; d) mato ostidagi siyraklanish hisobiga so'rish.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Quyultirgich gravitatsiya, vakuum-filtr siyraklanish, filtr-press bosim, sentrifuga markazdan qochma kuchdan foydalanadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Chang ushlash qurilmalarini ularning ishlash tamoyili bilan moslang: 1) siklon; 2) yengli filtr; 3) elektrofiltr; 4) Venturi skrubberi va a) zarralarni toj razryadida zaryadlab cho'ktirish; b) gazni mato yenglaridan o'tkazib filtrlash; c) zarralarni tez oqimda suv tomchilari bilan ushlash; d) aylanma oqimda markazdan qochma kuch bilan ajratish.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Siklon markazdan qochma, yengli filtr filtrlash, elektrofiltr elektr maydon, Venturi skrubberi ho'l ushlash tamoyilida ishlaydi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Mahsulotlarni ular uchun xos taxminiy namlik bilan moslang: 1) quyultirgich quyuq mahsuloti; 2) vakuum-filtr keksi; 3) quritilgan konsentrat; 4) flotatsiya pulpasi va a) 8–15%; b) 30–50%; c) 60–75%; d) 1–5%.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Pulpa eng nam, quyultirilgan mahsulot undan kam, filtr keksi 8–15%, quritilgan konsentrat 1–5% namlikka ega."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Reagentlarni yordamchi jarayonlardagi vazifasi bilan moslang: 1) poliakrilamid; 2) ohak; 3) alyuminiy sulfat; 4) natriy gipoxlorit va a) kolloid zarralar zaryadini neytrallovchi koagulyant; b) sianidlarni oksidlovchi; c) flokulyant; d) kislotali suvlarni neytrallovchi.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Poliakrilamid flokulyant, ohak neytrallovchi, alyuminiy sulfat koagulyant, gipoxlorit sianid oksidlovchisidir."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quritgich turlarini ularning xususiyati bilan moslang: 1) barabanli quritgich; 2) mavhum qaynash qatlamli quritgich; 3) purkovchi quritgich; 4) quvurli (truba) quritgich va a) material gaz oqimida muallaq holatda; b) pulpa issiq gazga mayda tomchilar ko'rinishida purkaladi; c) mayin material gaz oqimida vertikal quvur bo'ylab tashiladi; d) aylanuvchi qiya barabanda material kuraklar bilan aralashtiriladi.",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "Har bir quritgich turi material va gaz o'zaro ta'sirining o'ziga xos usuliga asoslanadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Radial quyultirgichda yuqoridan pastga qarab hosil bo'ladigan zonalarni tartiblang: 1) siqilish (zichlashish) zonasi; 2) tiniq suv zonasi; 3) erkin cho'kish zonasi; 4) o'tish zonasi.",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Yuqorida tiniq suv, so'ng erkin cho'kish, o'tish zonasi va eng pastda siqilish zonasi joylashadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Disk vakuum-filtr diskining bir aylanishidagi operatsiyalarni tartiblang: 1) keksni havo bilan puflab tushirish; 2) pulpaga botgan sektorda keks hosil bo'lishi; 3) pulpadan chiqqan keksni havo so'rish bilan quritish; 4) filtr matosini regeneratsiya qilish.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval keks hosil bo'ladi, keyin quritiladi, puflab tushiriladi va mato tozalanadi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Flotatsiya konsentratini suvsizlantirishning odatiy texnologik zanjirini tartiblang: 1) filtrlash; 2) quyultirish; 3) termik quritish; 4) quritilgan konsentratni omborga yoki yuklashga jo'natish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "3, 2, 1, 4"
+   ],
+   "e": "Konsentrat avval quyultiriladi, keyin filtrlanadi, quritiladi va jo'natiladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Avtomatik kamerali filtr-pressning ish tsiklini tartiblang: 1) plitalarni ochib, keksni tushirish; 2) plitalarni siqib, kameralarni berkitish; 3) pulpani bosim ostida kameralarga haydash; 4) keksni membrana yoki havo bilan siqish va puflash.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Plitalar siqiladi, pulpa beriladi, keks siqilib quritiladi va plitalar ochilib tushiriladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quritgichdan chiqayotgan gazlarni tozalash tizimidagi bosqichlarni gaz harakati bo'yicha tartiblang: 1) elektrofiltrda mayin changni ushlash; 2) siklonlar batareyasida yirik changni ushlash; 3) tozalangan gazni tutun quvuri orqali chiqarish; 4) quritgich barabanidan gazni so'rib olish.",
+   "a": [
+    "4, 2, 1, 3",
+    "4, 1, 2, 3",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1"
+   ],
+   "e": "Gaz quritgichdan so'rilib, avval siklonlarda yirik, so'ng elektrofiltrda mayin changdan tozalanadi va chiqariladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Kislotali, og'ir metall saqlovchi oqava suvni tozalash bosqichlarini tartiblang: 1) hosil bo'lgan cho'kmani tindirgichda ajratish; 2) ohak qo'shib, pH ni ko'tarish; 3) tozalangan suvni aylanma tizimga qaytarish; 4) flokulyant qo'shib, cho'kmani yiriklashtirish.",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Neytrallash metall gidroksidlarini hosil qiladi, flokulyant ularni yiriklashtiradi, cho'kma ajratilib, suv qaytariladi."
+  },
+  {
+   "b": "Boyitish fabrikalarida yordamchi jarayonlar",
+   "q": "Quyultirgichni to'xtatish va uzoq ishlamay turishidan oldingi ketma-ketlikni tartiblang: 1) quyultirgichga pulpa berishni to'xtatish; 2) tirgaklar mexanizmini to'xtatish; 3) quyuq mahsulotni chiqarishni davom ettirib, cho'kmani kamaytirish; 4) quyultirgichni yuvib, tozalash.",
+   "a": [
+    "1, 3, 2, 4",
+    "3, 1, 2, 4",
+    "1, 2, 3, 4",
+    "1, 3, 4, 2"
+   ],
+   "e": "Avval ta'minot to'xtatiladi, cho'kma chiqariladi, so'ngra tirgaklar to'xtatiladi; tirgaklarni oldin to'xtatish ularni cho'kma bosib qolishiga olib keladi."
+  }
+ ]
+}

@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Axborot texnologiyalari asoslari",
+ "turi": "maxsus",
+ "manba": "Axborot texnologiyalari asoslari fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: 7 mazmun sohasi (Axborot texnologiyalari va axborot tizimlari — 10%; Kompyuter turlari, tashqi va ichki qurilmalar — 12,5%; Kompyuter tarmoqlari tasnifi va yangi avlod tarmoqlari — 22,5%; Diagnostika dasturlari va axborot xavfsizligi — 15%; MS Office, grafik dasturlar, Excel, PowerPoint, Access — 15%; Operatsion tizimlar va fayl tizimlari — 12,5%; Tarmoq protokollari va bulutli xizmatlar — 12,5%), kognitiv darajalar 20/60/20%, Y1–Y4 test turlari. Adabiyotlar: Mirzayev A.E. va b. «Axborot texnologiyalari asoslari» (2021); Kaxxarov A.A., Avazov Yu.Sh. «Kompyuter tizimlari va tarmoqlari» (2022); Djumanov X. va b. «Kompyuter tarmoqlarini administratorlash» (2021); Nurullayev M.M. «Kompyuter tarmoqlarini va tizimlarini administratorlash» (2025); Mamajonov R.Y. va b. «Operatsion tizimlar»; Long P., Lawrey S., Ellis V. «Informatika va axborot texnologiyalari» (Cambridge, 2023)",
+ "kalit": "axborot texnologiyalari kompyuter qurilmalari tarmoq protokollar TCP/IP sanoq sistemalari Excel Access PowerPoint operatsion tizim fayl tizimi bulutli texnologiyalar diagnostika IMEI",
+ "savollar": [
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "\"Axborot texnologiyasi\" tushunchasining eng to'liq ta'rifi qaysi?",
+   "a": [
+    "Axborotni yig'ish, qayta ishlash, saqlash, uzatish va taqdim etish usullari hamda vositalari majmui",
+    "Kompyuter, printer, skaner va tarmoq uskunalaridan iborat texnik vositalar to'plami",
+    "Ma'lumotlarni jadval ko'rinishida saqlovchi va ularga so'rovlar bajaruvchi dasturiy tizim",
+    "Tashkilotda hujjatlar aylanishini tartibga soluvchi me'yoriy talablar va yo'riqnomalar"
+   ],
+   "e": "Axborot texnologiyasi faqat texnika yoki dastur emas, balki axborot bilan ishlashning butun jarayoni, usul va vositalarini qamraydi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Axborot tizimi va axborot texnologiyasi o'rtasidagi munosabat qaysi fikrda to'g'ri ifodalangan?",
+   "a": [
+    "Axborot tizimi — maqsadga xizmat qiluvchi muhit, axborot texnologiyasi esa shu muhitda axborotni qayta ishlash jarayoni",
+    "Axborot texnologiyasi — apparat vositalar majmui, axborot tizimi esa ularni boshqaruvchi operatsion tizim",
+    "Ikkala tushuncha sinonim bo'lib, biri xalqaro, ikkinchisi milliy standartlarda qo'llaniladi",
+    "Axborot tizimi faqat ma'lumotlar bazasidan, axborot texnologiyasi esa faqat tarmoq vositalaridan tashkil topadi"
+   ],
+   "e": "Axborot tizimi odamlar, ma'lumotlar va texnik-dasturiy vositalardan iborat muhit bo'lib, unda axborot texnologiyalari jarayon sifatida amalga oshiriladi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Abonent o'z SIM-kartasini eski telefonidan olib, yangi smartfonga o'rnatdi. Mobil tarmoq uchun qaysi identifikator o'zgaradi?",
+   "a": [
+    "IMEI — tarmoqda ro'yxatdan o'tayotgan qurilmaning apparat identifikatori",
+    "IMSI — tarmoq abonentni taniydigan, SIM-kartada saqlanuvchi identifikator",
+    "MSISDN — abonentning xalqaro formatdagi telefon raqami",
+    "ICCID — SIM-kartaning chipiga yozilgan seriya raqami"
+   ],
+   "e": "IMEI qurilmaga, IMSI, MSISDN va ICCID esa SIM-karta va abonentga bog'langan, shuning uchun faqat IMEI o'zgaradi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Mobil abonentning IMSI raqami 43405... bilan boshlanadi. Dastlabki uchta raqam (434) nimani bildiradi?",
+   "a": [
+    "Mobil tarmoq joylashgan mamlakat kodi (MCC)",
+    "Abonentga xizmat ko'rsatuvchi operator kodi (MNC)",
+    "SIM-karta ichidagi abonentning tartib raqami (MSIN)",
+    "Abonent ro'yxatdan o'tgan hudud (joylashuv zonasi) kodi"
+   ],
+   "e": "IMSI tuzilishi MCC (3 raqam, O'zbekiston uchun 434), MNC (operator kodi) va MSIN (abonent raqami)dan iborat."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Telefonning IMEI raqamidagi dastlabki 14 ta raqam 49015420323751. Luhn algoritmi bo'yicha 15-nazorat raqami qanday bo'ladi?",
+   "a": [
+    "8",
+    "2",
+    "0",
+    "4"
+   ],
+   "e": "O'ngdan har ikkinchi raqam ikkilantirilib (9 dan katta bo'lsa 9 ayriladi) yig'indi 52 chiqadi, uni 10 ga karralik qilish uchun 8 qo'shiladi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Har bir sahifasida 64 satr, har satrida 64 ta belgi bo'lgan 32 sahifali matn 1 baytli kodlashda saqlanmoqda. Faylning axborot hajmi qancha?",
+   "a": [
+    "128 KB",
+    "131 KB",
+    "1024 KB",
+    "16 KB"
+   ],
+   "e": "32·64·64 = 131072 bayt, 131072/1024 = 128 KB."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Alifbo 50 ta turli belgidan iborat bo'lib, har belgi bir xil minimal bitlar soni bilan kodlanadi. Shu alifboda yozilgan 200 belgili xabar hajmi qancha?",
+   "a": [
+    "150 bayt",
+    "125 bayt",
+    "175 bayt",
+    "200 bayt"
+   ],
+   "e": "50 ta belgini kodlash uchun 6 bit kerak (2⁵ = 32 < 50 ≤ 64 = 2⁶), 200·6 = 1200 bit = 150 bayt."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Guruhdagi 32 nafar talabadan biri tasodifiy (teng ehtimol bilan) navbatchi etib tanlandi. \"Navbatchi — Aliyev\" degan xabar qancha axborot miqdorini beradi?",
+   "a": [
+    "5 bit",
+    "32 bit",
+    "4 bit",
+    "1 bayt"
+   ],
+   "e": "Xartli formulasi bo'yicha N = 2ⁱ, 32 = 2⁵, demak i = 5 bit."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Ikkilik sanoq sistemasidagi 10110101 sonining o'n oltilik sanoq sistemasidagi ko'rinishi qaysi?",
+   "a": [
+    "B5",
+    "5B",
+    "265",
+    "181"
+   ],
+   "e": "O'ngdan to'rttalab guruhlanganda 1011 = B, 0101 = 5, ya'ni B5₁₆."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "O'nlik sanoq sistemasidagi 156 sonining ikkilik ko'rinishi qaysi?",
+   "a": [
+    "10011100",
+    "00111001",
+    "10011010",
+    "11011100"
+   ],
+   "e": "156 = 128 + 16 + 8 + 4, shuning uchun ikkilik yozuvi 10011100."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Ikkilik sanoq sistemasida 1011 + 0111 qo'shish amalining natijasi qaysi?",
+   "a": [
+    "10010",
+    "10110",
+    "1110",
+    "11010"
+   ],
+   "e": "1011₂ = 11, 0111₂ = 7, yig'indi 18 = 10010₂."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Quyidagi sonlardan qaysi biri eng katta qiymatga ega?",
+   "a": [
+    "1111111₂",
+    "7E₁₆",
+    "176₈",
+    "125₁₀"
+   ],
+   "e": "1111111₂ = 127, 7E₁₆ = 126, 176₈ = 126, shuning uchun eng kattasi ikkilikdagi son."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Texnikumning kadrlar bo'limi tizimi va buxgalteriya dasturi o'rtasida xodimlar ma'lumotlari har oy qo'lda qayta kiritilib, xatolar ko'paymoqda. Qaysi yechim tizimlararo integratsiya tamoyiliga to'liq mos keladi?",
+   "a": [
+    "Ikki tizimni API orqali bog'lab, ma'lumotlarni yagona manbadan avtomatik sinxronlash",
+    "Har ikkala bo'limga bir xil Excel shablonini berib, ma'lumot kiritishni standartlashtirish",
+    "Ma'lumotlarni har oy CSV faylga eksport qilib, elektron pochta orqali buxgalteriyaga yuborish",
+    "Buxgalteriya dasturini kadrlar tizimi ishlayotgan serverning o'ziga ko'chirib o'rnatish"
+   ],
+   "e": "Integratsiya ma'lumotni bir marta kiritib, tizimlar o'rtasida dasturiy interfeys (API) orqali avtomatik almashishni nazarda tutadi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "O'quv bo'limi saytida joylangan dars jadvali xatosiz tuzilgan, ammo u o'tgan semestrga tegishli. Bu axborot qaysi xossaga ega emas?",
+   "a": [
+    "Dolzarblik",
+    "Ishonchlilik",
+    "To'liqlik",
+    "Tushunarlilik"
+   ],
+   "e": "Axborot to'g'ri bo'lsa-da, joriy vaqtga mos kelmagani uchun dolzarblik xossasi buzilgan."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "\"Talabalar\" jadvali uchun birlamchi kalit (Primary Key) tanlanmoqda. Qaysi maydon bu vazifaga eng mos keladi?",
+   "a": [
+    "JSHSHIR (shaxsiy identifikatsiya raqami)",
+    "Familiya va ism",
+    "Guruh raqami",
+    "Tug'ilgan sana"
+   ],
+   "e": "Birlamchi kalit har bir yozuvni takrorlanmas tarzda aniqlashi kerak, JSHSHIR esa har bir fuqaro uchun noyob."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "\"Darslar\" jadvalidagi har bir yozuvda o'qituvchining telefon raqami ham saqlanadi; raqam o'zgarsa yuzlab yozuvni tuzatishga to'g'ri keladi. Bu muammoni qaysi yondashuv bartaraf etadi?",
+   "a": [
+    "O'qituvchilar ma'lumotlarini alohida jadvalga ajratib, darslar jadvali bilan kalit orqali bog'lash",
+    "Telefon raqami maydonini sonli turdan matnli turga o'zgartirib, kiritishni soddalashtirish",
+    "Jadvalni o'qituvchi familiyasi bo'yicha saralab, tuzatishlarni guruhlab bajarish",
+    "Darslar jadvaliga telefon raqamining eski qiymati uchun qo'shimcha ustun qo'shish"
+   ],
+   "e": "Ortiqcha takrorlanish normallashtirish orqali — ma'lumotni alohida jadvalga ajratib, bog'lanish o'rnatish bilan yo'qotiladi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Bank axborot tizimida pul o'tkazmasi vaqtida bir hisobdan mablag' yechildi, ammo uzilish tufayli ikkinchi hisobga tushmadi. Tranzaksiyaning qaysi xossasi bunday holatga yo'l qo'ymasligi kerak edi?",
+   "a": [
+    "Atomarlik — tranzaksiya amallari yo to'liq bajariladi, yoki birortasi ham bajarilmaydi",
+    "Izolyatsiyalanganlik — parallel tranzaksiyalar bir-birining oraliq natijasini ko'rmaydi",
+    "Barqarorlik (durability) — tasdiqlangan natija nosozlikdan keyin ham saqlanib qoladi",
+    "Kelishuvchanlik — ma'lumotlar ruxsat etilgan qoidalar doirasida saqlanadi"
+   ],
+   "e": "ACID xossalaridan atomarlik tranzaksiyaning qisman bajarilishini taqiqlaydi va uzilishda barcha o'zgarishlar bekor qilinadi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Texnikum ma'lumotlarini zaxiralashda \"3-2-1\" qoidasiga amal qilinmoqchi. Qaysi tashkiliy yechim shu qoidaga mos keladi?",
+   "a": [
+    "Asl ma'lumot va ikki nusxa; nusxalar ikki xil tashuvchida, biri boshqa binodagi yoki bulutdagi saqlovda",
+    "Ma'lumotning uch nusxasi bitta serverdagi ikkita disk va bitta RAID massivda saqlanadi",
+    "Uch kunda bir marta to'liq, ikki kunda bir marta qo'shimcha va har kuni bir marta jurnal nusxasi olinadi",
+    "Uch nafar xodimda ikkita parolli fleshka, biri direktor kabinetidagi seyfda saqlanadi"
+   ],
+   "e": "3-2-1 qoidasi — kamida 3 nusxa, 2 xil turdagi tashuvchi va 1 nusxa tashkilotdan tashqarida (offsite) saqlanishini talab qiladi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Kollej rahbariyati baholar, davomat va test natijalari asosida o'zlashtirishi pasayish xavfi bor talabalarni oldindan aniqlamoqchi. Qaysi innovatsion IT-yondashuv bu vazifaga mos?",
+   "a": [
+    "Mashinali o'qitishga asoslangan bashoratli (prediktiv) tahlil modeli",
+    "Ma'lumotlar bazasidagi yozuvlarni muntazam arxivlash va siqish",
+    "Elektron jurnaldagi ma'lumotlarni PDF formatda eksport qilish",
+    "Talabalar ro'yxatini familiya bo'yicha saralash va filtrlash"
+   ],
+   "e": "Bashoratli tahlil tarixiy ma'lumotlar asosida model qurib, kelgusidagi xavfni oldindan baholash imkonini beradi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Abituriyentlar bazasiga baholar faqat 2 dan 5 gacha kiritilishi kerak, ammo 55, 0 kabi qiymatlar uchramoqda. Qaysi chora xatoni aynan kiritish bosqichida to'xtatadi?",
+   "a": [
+    "Maydonga 2–5 oralig'idan tashqari qiymatni rad etuvchi tekshirish qoidasini o'rnatish",
+    "Har oy oxirida jadvalni saralab, noto'g'ri qiymatlarni qo'lda aniqlab tuzatish",
+    "Baho maydonini majburiy, ya'ni bo'sh qoldirib bo'lmaydigan maydon qilib belgilash",
+    "Baho maydonining turini matnli turdan butun sonli turga almashtirish"
+   ],
+   "e": "Validatsiya qoidasi ruxsat etilgan oraliqdan tashqari qiymatni kiritish paytidayoq qabul qilmaydi; butun son turi 55 ni to'xtatmaydi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Axborot tizimining ta'minot turlariga qaysilar kiradi? 1) marketing strategiyasi; 2) dasturiy ta'minot; 3) tashkiliy ta'minot; 4) axborot ta'minoti; 5) texnik ta'minot; 6) moliyaviy audit",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 5, 6",
+    "1, 2, 3, 4",
+    "3, 4, 5, 6"
+   ],
+   "e": "Axborot tizimi texnik, dasturiy, axborot, tashkiliy (shuningdek huquqiy, matematik) ta'minotlarga ega; audit va marketing uning ta'minot turi emas."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "IMEI raqamiga oid to'g'ri fikrlarni tanlang. 1) SIM-kartaning xotirasida saqlanadi; 2) 15 ta raqamdan iborat; 3) ko'pchilik telefonlarda *#06# kombinatsiyasi orqali ko'rish mumkin; 4) oxirgi raqami Luhn algoritmi bo'yicha nazorat raqami; 5) abonentning telefon raqamini bildiradi",
+   "a": [
+    "2, 3, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "IMEI qurilmaning 15 xonali identifikatori bo'lib, SIM-kartada emas, apparatda saqlanadi va telefon raqamini bildirmaydi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Quyidagi sonlardan qaysilari o'nlik sanoq sistemasidagi 100 soniga teng? 1) 1100010₂; 2) 1210₃; 3) 1100100₂; 4) 144₈; 5) 100₁₆; 6) 64₁₆",
+   "a": [
+    "3, 4, 6",
+    "3, 5, 6",
+    "1, 4, 6",
+    "2, 3, 4"
+   ],
+   "e": "1100100₂ = 64+32+4 = 100, 64₁₆ = 6·16+4 = 100, 144₈ = 64+32+4 = 100; qolganlari 256, 98 va 48 ga teng."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Quyidagilardan qaysilari amaliy dasturiy ta'minotga kiradi? 1) Windows operatsion tizimi; 2) BIOS; 3) AutoCAD; 4) 1C:Buxgalteriya; 5) MS Excel; 6) qurilma drayveri",
+   "a": [
+    "3, 4, 5",
+    "2, 3, 5",
+    "3, 4, 6",
+    "1, 4, 5"
+   ],
+   "e": "Excel, AutoCAD va 1C foydalanuvchining amaliy vazifalarini hal qiladi; BIOS, drayver va OT tizimli dasturiy ta'minotdir."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Identifikatorlarni ularning vazifasi bilan moslashtiring: 1) MSISDN; 2) IMSI; 3) ICCID; 4) IMEI va a) SIM-kartaning chipiga yozilgan seriya raqami; b) mobil qurilmaning noyob apparat identifikatori; c) SIM-kartada saqlanib, abonentni tarmoqda identifikatsiyalovchi raqam; d) abonentning xalqaro formatdagi telefon raqami",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "IMEI qurilmani, IMSI abonentni tarmoqda, MSISDN telefon raqamini, ICCID esa SIM-kartaning o'zini identifikatsiyalaydi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Axborot tizimlari turlarini ularning vazifasi bilan moslashtiring: 1) CRM; 2) ERP; 3) LMS; 4) GIS va a) korxona resurslarini yagona tizimda rejalashtirish; b) o'quv kurslari va o'qitish jarayonini onlayn boshqarish; c) mijozlar bilan munosabatlarni boshqarish; d) fazoviy (geografik) ma'lumotlarni to'plash va tahlil qilish",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "ERP — resurslarni rejalashtirish, CRM — mijozlar bilan ishlash, LMS — o'qitishni boshqarish, GIS — geografik axborot tizimi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Sonlarni ularning o'nlik qiymati bilan moslashtiring: 1) 3F₁₆; 2) 127₈; 3) 1010100₂; 4) 101101₂ va a) 63; b) 45; c) 87; d) 84",
+   "a": [
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "101101₂ = 45, 3F₁₆ = 63, 127₈ = 64+16+7 = 87, 1010100₂ = 64+16+4 = 84."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Axborot tizimida ma'lumotlar bilan ishlash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) qayta ishlash natijalarini hisobot ko'rinishida chiqarish; 2) ma'lumotlarni kiritish va to'g'riligini tekshirish; 3) ma'lumotlarni saralash, hisoblash va qayta ishlash; 4) birlamchi ma'lumotlarni yig'ish",
+   "a": [
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "Avval ma'lumot yig'iladi, so'ng kiritilib tekshiriladi, qayta ishlanadi va natija hisobot sifatida chiqariladi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Axborot tizimini yaratishning hayotiy sikli bosqichlarini to'g'ri tartibda joylashtiring: 1) dasturiy ishlab chiqish; 2) talablarni aniqlash va tahlil qilish; 3) tizimni joriy etish va foydalanuvchilarni o'qitish; 4) loyihalash; 5) tizimni testlash",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 4, 1, 3, 5"
+   ],
+   "e": "Hayotiy sikl talablar tahlili, loyihalash, ishlab chiqish, testlash va joriy etish tartibida boradi."
+  },
+  {
+   "b": "Axborot texnologiyalari haqida umumiy tushuncha. Axborot tizimlari bilan ishlash",
+   "q": "Ma'lumotlar bazasini loyihalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) konseptual (ER) modelni tuzish; 2) mantiqiy model: jadvallar, maydonlar va kalitlarni aniqlash; 3) predmet sohani o'rganish va tahlil qilish; 4) MBBTda jadvallarni fizik yaratish",
+   "a": [
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "1, 3, 2, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Loyihalash predmet soha tahlilidan boshlanib, konseptual, mantiqiy va fizik modellar tartibida amalga oshiriladi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Fon Neyman arxitekturasining Garvard arxitekturasidan asosiy farqi nimada?",
+   "a": [
+    "Buyruqlar va ma'lumotlar bitta umumiy xotirada saqlanib, bitta shina orqali uzatiladi",
+    "Buyruqlar va ma'lumotlar alohida xotiralarda saqlanib, ularga bir vaqtda murojaat qilinadi",
+    "Protsessor faqat xotiradagi ma'lumotlar ustida emas, balki tashqi qurilmalarda ham hisoblaydi",
+    "Dastur kompyuter xotirasida emas, alohida o'zgarmas tashuvchida (perfokartada) saqlanadi"
+   ],
+   "e": "Fon Neyman tamoyiliga ko'ra dastur va ma'lumot umumiy xotirada saqlanadi; alohida xotira va shinalar Garvard arxitekturasiga xos."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Blu-ray disk sig'imining DVD diskka nisbatan bir necha barobar katta bo'lishining asosiy sababi nimada?",
+   "a": [
+    "Qisqaroq to'lqin uzunlikdagi ko'k-binafsha lazer kichikroq pitlarni zichroq yozish imkonini beradi",
+    "Blu-ray diskning diametri DVD diskka qaraganda kattaroq bo'lgani uchun yozuv yuzasi ortadi",
+    "Blu-ray diskda ma'lumot ikki tomonlama yoziladi, DVD esa faqat bir tomonlama bo'ladi",
+    "Blu-ray diskda yozuv magnit qatlamda amalga oshirilib, optik usuldan zichroq hisoblanadi"
+   ],
+   "e": "Blu-ray 405 nm li lazerdan foydalanadi (DVD da 650 nm), bu nuqta o'lchamini kichraytirib, yozuv zichligini oshiradi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Hajmi 18 GB bo'lgan dars videoyozuvlari arxivini bo'linmasdan bitta optik diskka yozish kerak. Qaysi tashuvchi bu talabga javob beradi?",
+   "a": [
+    "Bir qatlamli BD-R (Blu-ray) disk",
+    "Ikki qatlamli DVD+R DL disk",
+    "Ikki tomonlama DVD-10 disk (2×4,7 GB)",
+    "Kartrijdagi DVD-RAM (9,4 GB) disk"
+   ],
+   "e": "Bir qatlamli Blu-ray 25 GB sig'imga ega, ikki qatlamli DVD esa 8,5 GB atrofida, ikki tomonlama DVD ham 18 GB ni bitta tomonda sig'dira olmaydi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Sig'imi 4,7 GB bo'lgan DVD diskka har biri 700 MB bo'lgan CD obrazlaridan to'liq holda nechtasini yozish mumkin?",
+   "a": [
+    "6 ta",
+    "7 ta",
+    "5 ta",
+    "4 ta"
+   ],
+   "e": "4,7 GB ≈ 4700 MB, 4700/700 ≈ 6,7, ya'ni to'liq holda faqat 6 ta obraz sig'adi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "O'qituvchi matn terib o'tirganda elektr toki o'chib qoldi va saqlanmagan o'zgarishlar yo'qoldi. Buning texnik sababi nimada?",
+   "a": [
+    "Ochiq hujjat operativ xotirada edi, u esa energiyaga bog'liq bo'lib, tok o'chganda tozalanadi",
+    "Hujjat qattiq diskda saqlangan edi, ammo tok o'chganda disk magnit qatlami qayta formatlanadi",
+    "Hujjat protsessorning kesh xotirasida edi va kesh faqat BIOS sozlamalarini saqlay oladi",
+    "Hujjat ROM xotirada edi, u tok o'chganda yozish rejimidan faqat o'qish rejimiga o'tadi"
+   ],
+   "e": "Operativ xotira (RAM) energiyaga bog'liq xotira bo'lib, diskka saqlanmagan ma'lumot tok o'chishi bilan yo'qoladi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Protsessorning kesh xotirasi hajmi ortishi unumdorlikni nima sababdan oshiradi?",
+   "a": [
+    "Tez-tez murojaat qilinadigan ma'lumotlar operativ xotiradan ancha tez bo'lgan xotirada protsessor yonida saqlanadi",
+    "Kesh hajmi ortgani sari protsessorning takt chastotasi ham avtomatik ravishda oshib boradi",
+    "Kesh operativ xotiraning o'rnini to'liq egallab, RAMga murojaat qilish zaruratini yo'q qiladi",
+    "Kesh xotirada saqlangan ma'lumotlar tok o'chganda ham yo'qolmagani uchun qayta yuklash tezlashadi"
+   ],
+   "e": "Kesh RAM bilan protsessor o'rtasidagi tezlik farqini kamaytiradi, chunki kerakli ma'lumotlarning katta qismi tezkor keshdan olinadi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Kabinetdagi kompyuter juda sekin yuklanmoqda: disk faolligi indikatori doim yonib turibdi, operativ xotira esa 40% atrofida band. Qaysi yangilash eng katta samara beradi?",
+   "a": [
+    "Tizim diskini (HDD) qattiq jismli SSD diskka almashtirish",
+    "Operativ xotirani 8 GB dan 16 GB ga oshirish",
+    "Kuchliroq diskret videokarta o'rnatish",
+    "Yuqoriroq aniqlikdagi monitorga almashtirish"
+   ],
+   "e": "RAM yetarli, to'siq esa sekin mexanik disk; SSD ma'lumotga murojaat vaqtini keskin kamaytiradi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Auditoriyadagi proyektorda faqat VGA kirishi, noutbukda esa faqat HDMI chiqishi bor. Tasvirni proyektorga uzatish uchun nima kerak bo'ladi?",
+   "a": [
+    "Raqamli signalni analog signalga o'zgartiruvchi aktiv HDMI–VGA konverter",
+    "Oddiy passiv HDMI–VGA kabel, chunki ikkala interfeys bir xil signal uzatadi",
+    "HDMI–DisplayPort adapteri, chunki DisplayPort VGA bilan to'liq mos keladi",
+    "Proyektor menyusida kirish manbasini HDMI rejimiga o'tkazish kifoya"
+   ],
+   "e": "HDMI raqamli, VGA esa analog interfeys bo'lgani uchun signalni o'zgartiruvchi aktiv konverter zarur."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Bank milliardlab tranzaksiyalarni uzluksiz, yuqori ishonchlilik bilan va ko'p sonli foydalanuvchilar uchun parallel qayta ishlashi kerak. Kompyuterlarning qaysi sinfi bu vazifaga tarixan eng mos keladi?",
+   "a": [
+    "Meynfreym",
+    "Superkompyuter",
+    "Ishchi stansiya",
+    "Mikrokompyuter"
+   ],
+   "e": "Meynfreymlar katta hajmdagi tranzaksiyalarni ishonchli qayta ishlashga, superkompyuterlar esa murakkab ilmiy hisoblashlarga mo'ljallangan."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Superkompyuterlarning hisoblash unumdorligi odatda qaysi ko'rsatkich bilan baholanadi?",
+   "a": [
+    "Sekundiga bajariladigan suzuvchi vergulli amallar soni (FLOPS)",
+    "Sekundiga uzatiladigan ma'lumotlar hajmi (Mbit/s)",
+    "Protsessorning bitta yadrosi takt chastotasi (GHz)",
+    "Bir daqiqada chop etiladigan sahifalar soni (ppm)"
+   ],
+   "e": "Superkompyuterlar reytingi suzuvchi vergulli amallar unumdorligi — FLOPS (petaflops, eksaflops) bilan o'lchanadi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "4 yadroli, takt chastotasi 3 GHz bo'lgan protsessorning har bir yadrosi bir taktda 4 ta suzuvchi vergulli amal bajaradi. Uning nazariy maksimal unumdorligi qancha?",
+   "a": [
+    "48 GFLOPS",
+    "12 GFLOPS",
+    "16 GFLOPS",
+    "24 GFLOPS"
+   ],
+   "e": "4 yadro · 3·10⁹ takt/s · 4 amal = 48·10⁹ amal/s, ya'ni 48 GFLOPS."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Ekran aniqligi 1920×1080, rang chuqurligi 24 bit. Bitta kadrni saqlash uchun video xotiradan qancha joy kerak?",
+   "a": [
+    "≈ 5,9 MB",
+    "≈ 47,5 MB",
+    "≈ 2,0 MB",
+    "≈ 7,9 MB"
+   ],
+   "e": "1920·1080·3 bayt = 6 220 800 bayt ≈ 5,9 MB."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Buxgalteriyada ko'p qatlamli (nusxa ko'chiruvchi qog'ozli) blanklarga barcha nusxalarni bir vaqtda chop etish talab qilinadi. Qaysi printer turi bu vazifani bajara oladi?",
+   "a": [
+    "Matritsali (ignali) printer",
+    "Lazerli printer",
+    "Purkagichli (struyli) printer",
+    "Termosublimatsion printer"
+   ],
+   "e": "Faqat zarbli bosish usulidagi matritsali printer bosimni barcha qatlamlarga o'tkazib, nusxalarni bir vaqtda hosil qiladi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Kollejning katta avtoturargohini bitta operator kuzatib, kerakli obyektni masofadan burib, yaqinlashtirib ko'rishi kerak. Qaysi kuzatuv kamerasi turi bunga mos?",
+   "a": [
+    "PTZ (burilish, qiyalik va optik zoom boshqariladigan) kamera",
+    "Qat'iy obyektivli gumbazsimon (dome) kamera",
+    "360° ko'rinishli \"baliq ko'zi\" (fisheye) kamera",
+    "Kichik o'lchamli yashirin (pinhole) kamera"
+   ],
+   "e": "PTZ kamera operator buyrug'i bilan buriladi, qiyalanadi va optik yaqinlashtiradi; fisheye keng qamraydi, ammo optik zoomga ega emas."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Binoga 16 ta IP kamera o'rnatilmoqda, ularning har biriga alohida elektr kabeli tortish imkoni yo'q. Qaysi yechim eng maqbul?",
+   "a": [
+    "PoE qo'llab-quvvatlovchi kommutator orqali kameralarga quvvat va ma'lumotni bitta kabelda uzatish",
+    "Har bir kamerani alohida Wi-Fi kirish nuqtasiga ulab, quvvatni tarmoq orqali olish",
+    "Kameralarni koaksial kabel bilan DVR registratorga ulab, quvvatni registratordan olish",
+    "Kameralarni USB kabellar orqali bitta serverga ulab, USB orqali quvvatlantirish"
+   ],
+   "e": "PoE (Power over Ethernet) texnologiyasi juftlangan o'ralgan kabel orqali ham ma'lumot, ham quvvat uzatadi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Analog (AHD/TVI) kameralar va IP kameralarning yozuv qurilmalari bo'yicha to'g'ri fikrni toping.",
+   "a": [
+    "Analog kameralar DVR, IP kameralar esa NVR orqali yoziladi",
+    "Analog kameralar NVR, IP kameralar esa DVR orqali yoziladi",
+    "Ikkala turdagi kameralar faqat bulutli serverga yoziladi",
+    "IP kameralar registratorsiz faqat SD-kartaga yozadi"
+   ],
+   "e": "DVR analog signalni raqamlashtiradi, NVR esa tarmoq orqali kelgan tayyor raqamli oqimni yozadi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "IQ (infraqizil) yoritgichli kuzatuv kamerasi tunda tasvirni oq-qora ko'rinishda beradi. Buning sababi nimada?",
+   "a": [
+    "Kamera IQ-filtrni olib, ko'zga ko'rinmas IQ nurda suratga oladi, bu nurda rang ma'lumoti yo'q",
+    "Tunda kamera tasvir sifatini saqlash uchun tarmoq trafigini qisqartirib, rangni o'chiradi",
+    "IQ yoritgichlar faqat qizil rangni yoritadi va matritsa qolgan ranglarni ajrata olmaydi",
+    "Registrator tungi yozuvlarni joy tejash uchun avtomatik ravishda oq-qora formatga siqadi"
+   ],
+   "e": "Kunduzgi/tungi rejimda IQ-kesuvchi filtr olinadi va matritsa monoxrom rejimda IQ nurni qayd etadi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Har biri 4 Mbit/s oqim beradigan 8 ta IP kamera 30 kun davomida uzluksiz yozuv qilishi kerak. Registratorga taxminan qancha disk hajmi kerak?",
+   "a": [
+    "≈ 10,4 TB",
+    "≈ 83 TB",
+    "≈ 1,3 TB",
+    "≈ 0,35 TB"
+   ],
+   "e": "8·4 = 32 Mbit/s = 4 MB/s; 4·86400·30 ≈ 10 368 000 MB ≈ 10,4 TB."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Zamonaviy diskret videokarta ona plataning qaysi kengaytirish slotiga o'rnatiladi?",
+   "a": [
+    "PCI Express x16",
+    "PCI Express x1",
+    "M.2 (Key M)",
+    "DIMM"
+   ],
+   "e": "Videokartalar yuqori o'tkazuvchanlik talab qiladi va 16 liniyali PCIe x16 slotga o'rnatiladi; DIMM operativ xotira uchun."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Ona platasi DDR4 xotirani qo'llab-quvvatlaydigan kompyuterga DDR5 modulini o'rnatishga urinildi. Qanday natija bo'ladi?",
+   "a": [
+    "Modul slotga tushmaydi: kalit kesigi joyi va elektr parametrlari farq qiladi",
+    "Modul ishlaydi, lekin DDR4 chastotasigacha pasaytirilgan tezlikda",
+    "Modul ishlaydi, faqat BIOS da XMP profilini yoqish talab qilinadi",
+    "Modul ishlaydi, ammo uning hajmining yarmigina tizimga ko'rinadi"
+   ],
+   "e": "DDR avlodlari o'zaro mos emas: kesik joyi, kuchlanish va signallash har xil bo'lgani uchun DDR5 modul DDR4 slotga o'rnatilmaydi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "M.2 slotdagi NVMe SSD odatda SATA interfeysli SSD dan bir necha barobar tez ishlashining sababi nimada?",
+   "a": [
+    "NVMe disk PCIe liniyalari orqali ishlaydi va SATA III ning ≈600 MB/s cheklovi unga taalluqli emas",
+    "NVMe diskda flesh-xotira o'rniga tezkor magnit plastinalar ishlatiladi",
+    "NVMe disk operativ xotiraning bir qismi sifatida ishlaydi va tok o'chsa tozalanadi",
+    "M.2 shakl omili kichik bo'lgani uchun signal yo'li qisqarib, tezlik oshadi"
+   ],
+   "e": "SATA III nazariy ≈6 Gbit/s bilan cheklangan, NVMe esa PCIe ning bir necha liniyasidan to'g'ridan-to'g'ri foydalanadi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "O'quv materiallari har hafta yangilanib, bir xil optik diskka qayta-qayta yozilishi kerak. Qaysi disk turi mos keladi?",
+   "a": [
+    "DVD-RW",
+    "DVD-R",
+    "DVD-ROM",
+    "CD-R"
+   ],
+   "e": "\"RW\" (ReWritable) disklarni o'chirib qayta yozish mumkin; R — bir martalik yozuv, ROM — faqat o'qish uchun."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Quvvati 1000 VA, quvvat koeffitsiyenti 0,6 bo'lgan uzluksiz quvvat manbaiga (UPS) ulanadigan yuklamaning maksimal aktiv quvvati qancha?",
+   "a": [
+    "600 W",
+    "1000 W",
+    "1667 W",
+    "400 W"
+   ],
+   "e": "Aktiv quvvat P = S·cosφ = 1000·0,6 = 600 W."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "32 razryadli operatsion tizim o'rnatilgan kompyuterda 8 GB operativ xotira bor, ammo tizim taxminan 3–4 GB ni ko'radi. Buning asosiy sababi nima?",
+   "a": [
+    "32 bitli manzillash 2³² bayt, ya'ni 4 GB manzil maydonini cheklaydi",
+    "Ona plata 8 GB lik modullarni faqat ikki kanalli rejimda yarim hajmda ishlatadi",
+    "Operativ xotiraning yarmi videokarta uchun BIOS tomonidan doimiy band qilinadi",
+    "32 razryadli tizim xotira modullarini faqat juft slotlarda taniy oladi"
+   ],
+   "e": "32 bitli manzil bilan ko'pi bilan 2³² = 4 GB manzillanadi, uning bir qismi qurilmalarga ajratilgani uchun undan ham kam ko'rinadi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Kir yuvish mashinasi, mikroto'lqinli pech va lift boshqaruvi bloklarida qaysi turdagi hisoblash qurilmasi ishlatiladi?",
+   "a": [
+    "O'rnatilgan tizim (mikrokontroller)",
+    "Ishchi stansiya",
+    "Planshet kompyuter",
+    "Fayl serveri"
+   ],
+   "e": "Maishiy va sanoat qurilmalarini boshqarish uchun bitta mikrosxemaga joylashgan mikrokontrollerli o'rnatilgan tizimlar qo'llaniladi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Quyidagi qurilmalardan qaysilari faqat ma'lumot kiritish qurilmalari hisoblanadi? 1) skaner; 2) grafik planshet; 3) plotter; 4) karnay; 5) veb-kamera; 6) proyektor",
+   "a": [
+    "1, 2, 5",
+    "1, 5, 6",
+    "2, 3, 5",
+    "1, 2, 4"
+   ],
+   "e": "Skaner, grafik planshet va veb-kamera kompyuterga ma'lumot kiritadi; proyektor, plotter va karnay chiqarish qurilmalari."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "SSD diskning HDD ga nisbatan afzalliklarini tanlang. 1) tasodifiy murojaat tezligi ancha yuqori; 2) mexanik harakatlanuvchi qismlari yo'q; 3) 1 GB hajm narxi HDD dan arzon; 4) zarba va tebranishga chidamliroq; 5) shovqinsiz ishlaydi; 6) tashqi magnit maydon ma'lumotni o'chirib yuboradi",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "SSD mexanik qismsiz, tez, shovqinsiz va zarbaga chidamli, ammo 1 GB narxi HDD dan qimmatroq va magnit maydonga sezgir emas."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Energiyaga bog'liq bo'lmagan (tok o'chganda ma'lumotni saqlaydigan) xotira turlarini tanlang. 1) protsessor registrlari; 2) magnit qattiq disk; 3) DRAM; 4) SRAM asosidagi kesh; 5) ROM (UEFI mikrosxemasi); 6) flesh-xotira",
+   "a": [
+    "2, 5, 6",
+    "4, 5, 6",
+    "2, 3, 6",
+    "1, 2, 5"
+   ],
+   "e": "Flesh, ROM va HDD tok o'chganda ma'lumotni saqlaydi; SRAM, DRAM va registrlar energiyaga bog'liq xotira."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Zamonaviy shaxsiy kompyuter tizim blokining ichki qurilmalarini tanlang. 1) ko'p funksiyali qurilma (MFU); 2) veb-kamera; 3) quvvat bloki; 4) operativ xotira moduli; 5) ona plata; 6) videokarta",
+   "a": [
+    "3, 4, 5, 6",
+    "1, 3, 5, 6",
+    "2, 3, 4, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "Ona plata, quvvat bloki, videokarta va RAM tizim bloki ichida; MFU va veb-kamera tashqi (periferik) qurilmalar."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "IP kameralarning analog kameralarga nisbatan xususiyatlarini tanlang. 1) PoE orqali bitta kabeldan quvvat va ma'lumot olish mumkin; 2) tasvir koaksial kabel orqali analog signal ko'rinishida uzatiladi; 3) megapiksel darajasidagi yuqori aniqlik; 4) albatta DVR registrator talab qilinadi; 5) tarmoq orqali masofadan kirish imkoniyati; 6) kamera ichida harakatni aniqlash kabi video tahlil",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 2, 3, 5",
+    "3, 4, 5, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "IP kamera raqamli tarmoq qurilmasi: PoE, yuqori aniqlik, masofaviy kirish va video tahlilga ega; koaksial va DVR analog tizimlarga xos."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Kompyuter avlodlarini ularning element bazasi bilan moslashtiring: 1) birinchi avlod; 2) ikkinchi avlod; 3) uchinchi avlod; 4) to'rtinchi avlod va a) integral sxemalar; b) elektron lampalar; c) katta va o'ta katta integral sxemalar, mikroprotsessorlar; d) tranzistorlar",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Avlodlar element bazasi bo'yicha: lampalar, tranzistorlar, integral sxemalar va KIS/O'KIS (mikroprotsessorlar)."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Kuzatuv kamerasi turlarini ularning qo'llanish sohasi bilan moslashtiring: 1) PTZ kamera; 2) gumbazsimon (dome) kamera; 3) fisheye kamera; 4) silindrsimon (bullet) kamera va a) bitta kamera bilan xonani 360° qamrab olish; b) bino tashqarisida darvoza yoki perimetrni uzoq masofadan kuzatish; c) xona shipiga o'rnatilib, yo'nalishi sezilmaydigan ichki kuzatuv; d) katta hududda obyektni masofadan burib, yaqinlashtirib kuzatish",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "PTZ boshqariladigan kuzatuv, fisheye panorama, bullet tashqi uzoq masofa, dome esa ichki estetik kuzatuv uchun qo'llaniladi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Interfeys razyomlarini ularning vazifasi bilan moslashtiring: 1) VGA; 2) HDMI; 3) RJ-45; 4) PS/2 va a) analog video signal uzatish; b) raqamli video va audio signalni birgalikda uzatish; c) eski turdagi klaviatura yoki sichqonchani ulash; d) Ethernet tarmoq kabelini ulash",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "VGA — analog video, HDMI — raqamli video va audio, RJ-45 — Ethernet, PS/2 — klaviatura va sichqoncha porti."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Optik disk turlarini ularning standart sig'imi bilan moslashtiring: 1) CD-R; 2) ikki qatlamli DVD; 3) bir qatlamli DVD; 4) bir qatlamli Blu-ray va a) 700 MB; b) 25 GB; c) 8,5 GB; d) 4,7 GB",
+   "a": [
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "CD — 700 MB, DVD — 4,7 GB (ikki qatlamli 8,5 GB), Blu-ray — 25 GB."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Hisoblash texnikasi rivojlanishidagi bosqichlarni xronologik tartibda joylashtiring: 1) ENIAC elektron hisoblash mashinasi; 2) B. Paskalning mexanik jamlovchi mashinasi; 3) abak (cho't) hisoblash taxtasi; 4) Ch. Bebbijning analitik mashinasi loyihasi; 5) Intel 4004 mikroprotsessori",
+   "a": [
+    "3, 2, 4, 1, 5",
+    "3, 4, 2, 1, 5",
+    "2, 3, 4, 1, 5",
+    "3, 2, 1, 4, 5"
+   ],
+   "e": "Abak qadimda, Paskal mashinasi 1642-yilda, Bebbij loyihasi XIX asrda, ENIAC 1946-yilda, Intel 4004 esa 1971-yilda yaratilgan."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Kompyuterga qo'shimcha operativ xotira modulini o'rnatish bosqichlarini to'g'ri tartibda joylashtiring: 1) slotdagi qulflarni ochib, modulni kesik kalit bo'yicha joylab bosish; 2) kompyuterni o'chirib, elektr tarmog'idan uzish; 3) kompyuterni yoqib, BIOS/UEFI yoki OT da xotira hajmini tekshirish; 4) antistatik bilaguzuk taqib, korpus qopqog'ini ochish",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval tok uzilib, statik zaryaddan himoyalaniladi, so'ng modul o'rnatiladi va yoqilgandan keyin hajmi tekshiriladi."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "Protsessorda bitta buyruqni bajarish siklining bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) buyruqni xotiradan olish; 2) natijani registr yoki xotiraga yozish; 3) buyruqni dekodlash; 4) amalni arifmetik-mantiqiy qurilmada bajarish",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 4, 3, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Buyruq sikli: olish (fetch), dekodlash (decode), bajarish (execute) va natijani yozish (write-back)."
+  },
+  {
+   "b": "Kasbiy faoliyatda axborot texnologiyalari. Kompyuter turlari. Tashqi va ichki qurilmalar",
+   "q": "IP kameralar asosida kuzatuv tizimini o'rnatish bosqichlarini to'g'ri tartibda joylashtiring: 1) kameralarni NVR ga qo'shib, IP manzillarini sozlash; 2) hududni o'rganib, kameralar joylashuvi rejasini tuzish; 3) NVR da yozuv rejimi va arxiv saqlash muddatini sozlash; 4) kabel tarmog'ini tortib, kameralarni PoE kommutatorga ulash",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval loyiha tuziladi, keyin fizik ulanish, so'ng kameralar registratorga qo'shilib, oxirida yozuv parametrlari sozlanadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Shahar bo'ylab bir necha kilometr masofada joylashgan kollejning to'rtta o'quv binosini yagona tarmoqqa birlashtirish loyihalanmoqda. Qamrov bo'yicha bu qaysi turdagi tarmoq?",
+   "a": [
+    "MAN (shahar miqyosidagi tarmoq)",
+    "LAN (lokal tarmoq)",
+    "WAN (global tarmoq)",
+    "PAN (shaxsiy tarmoq)"
+   ],
+   "e": "Bir shahar hududidagi binolarni bog'lovchi tarmoq MAN hisoblanadi; LAN bitta bino yoki kampus, WAN esa mamlakat va qit'alar miqyosida bo'ladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "O'qituvchi smartfonini Bluetooth orqali simsiz quloqchin va aqlli soatga ulagan. Bu qurilmalar qanday tarmoq hosil qiladi?",
+   "a": [
+    "PAN (shaxsiy tarmoq)",
+    "LAN (lokal tarmoq)",
+    "MAN (shahar tarmog'i)",
+    "SAN (saqlash tarmog'i)"
+   ],
+   "e": "Bir kishiga tegishli qurilmalarni bir necha metr radiusda bog'lovchi tarmoq PAN deb ataladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kichik ofisdagi 5 ta kompyuter markaziy serversiz ishlaydi: har biri o'z papkalari va printerini boshqalar bilan teng huquqli ulashadi. Bu tarmoq qanday arxitekturaga ega?",
+   "a": [
+    "Bir rangli (peer-to-peer) tarmoq",
+    "Mijoz-server tarmog'i",
+    "Domen asosidagi tarmoq",
+    "Ierarxik daraxtsimon tarmoq"
+   ],
+   "e": "Serversiz, barcha tugunlar ham mijoz, ham resurs beruvchi bo'lgan tarmoq bir rangli (peer-to-peer) tarmoqdir."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Sinfdagi har bir kompyuter markaziy kommutatorga alohida kabel bilan ulangan. 7-kompyuterning kabeli shikastlandi. Qanday oqibat yuz beradi?",
+   "a": [
+    "Faqat 7-kompyuter tarmoqdan uziladi, qolganlari ishlashda davom etadi",
+    "Butun tarmoq ishdan chiqadi, chunki signal kabelning uzilgan uchidan qaytadi",
+    "Halqa uzilgani uchun ma'lumotlar teskari yo'nalishda uzatila boshlaydi",
+    "Kommutator avtomatik ravishda 7-kompyuterni qo'shni kompyuter orqali ulaydi"
+   ],
+   "e": "Yulduz topologiyasida har bir tugun alohida liniya bilan ulangani uchun bitta kabelning nosozligi faqat o'sha tugunga ta'sir qiladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Koaksial kabelli umumiy shina topologiyasidagi tarmoqda kabel bir joyda uzildi. Nima uchun bu butun segmentning ishlashiga ta'sir qiladi?",
+   "a": [
+    "Uzilgan uch terminatorsiz qolib, signal aks etadi va butun segmentda uzatish buziladi",
+    "Har bir kompyuter faqat qo'shnisidan kelgan signalni qayta uzatadi, zanjir uziladi",
+    "Markaziy kommutator uzilishni aniqlab, barcha portlarni o'chirib qo'yadi",
+    "Uzilish joyidan keyingi kompyuterlarning IP manzillari avtomatik o'zgaradi"
+   ],
+   "e": "Shina topologiyasida barcha tugunlar bitta muhitni bo'lishadi; terminatorsiz uch signal aksini hosil qilib, segmentni ishdan chiqaradi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "6 ta tugunni to'liq bog'langan (to'liq mesh) topologiyada ulash uchun nechta aloqa liniyasi kerak?",
+   "a": [
+    "15 ta",
+    "30 ta",
+    "36 ta",
+    "12 ta"
+   ],
+   "e": "To'liq mesh uchun liniyalar soni n(n−1)/2 = 6·5/2 = 15."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kompyuter sinfidagi konsentrator (hub) kommutatorga almashtirilgach, to'qnashuvlar keskin kamaydi va tezlik oshdi. Buning asosiy sababi nimada?",
+   "a": [
+    "Kommutator kadrni MAC manzillar jadvali bo'yicha faqat qabul qiluvchi portga yo'naltiradi",
+    "Kommutator kadrlarni IP manzil bo'yicha boshqa tarmoqlarga marshrutlab yuboradi",
+    "Kommutator kelgan signalni kuchaytirib, barcha portlarga bir vaqtda takrorlaydi",
+    "Kommutator kadrlarni shifrlab, faqat ruxsat berilgan foydalanuvchiga uzatadi"
+   ],
+   "e": "Hub signalni barcha portlarga takrorlaydi, kommutator esa MAC jadval asosida kadrni faqat kerakli portga uzatib, to'qnashuv domenlarini ajratadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kompyuter sinfida 8 ta kompyuter 100 Mbit/s li konsentratorga (hub) ulangan va ularning barchasi bir vaqtda ma'lumot uzatmoqda. Tarmoq o'tkazuvchanligi qanday taqsimlanadi?",
+   "a": [
+    "100 Mbit/s barcha portlar orasida bo'linadi va to'qnashuvlar tufayli amalda undan ham kam bo'ladi",
+    "Har bir port alohida 100 Mbit/s oladi, jami 800 Mbit/s gacha yetadi",
+    "Har bir port to'liq dupleks rejimda 200 Mbit/s gacha tezlikda ishlaydi",
+    "Hub tezlikni kompyuterlar soniga qarab 1 Gbit/s gacha avtomatik oshiradi"
+   ],
+   "e": "Hub yagona to'qnashuv domeni bo'lib, yarim dupleks rejimda ishlaydi, shuning uchun umumiy tasma barcha tugunlar orasida bo'linadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "24 portli boshqariladigan kommutatorga VLAN sozlanmagan holda 24 ta kompyuter ulangan. Nechta to'qnashuv domeni va nechta keng eshittirish (broadcast) domeni hosil bo'ladi?",
+   "a": [
+    "24 ta to'qnashuv domeni, 1 ta broadcast domeni",
+    "Yagona to'qnashuv sohasi, har portda alohida broadcast sohasi (24 ta)",
+    "Butun kommutator bitta to'qnashuv va bitta keng eshittirish sohasi",
+    "Har port o'z to'qnashuv va o'z broadcast domenini hosil qiladi (24 + 24)"
+   ],
+   "e": "Kommutatorning har bir porti alohida to'qnashuv domeni, broadcast domenini esa faqat marshrutizator yoki VLAN ajratadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kollejning lokal tarmog'ini internet provayderining tarmog'iga ulash va turli IP tarmoqlar orasida paketlarni yo'naltirish uchun qaysi qurilma zarur?",
+   "a": [
+    "Marshrutizator (router)",
+    "Boshqarilmaydigan kommutator",
+    "Konsentrator (hub)",
+    "Patch-panel"
+   ],
+   "e": "Turli IP tarmoqlar orasida paketlarni yo'naltirish OSI ning tarmoq sathida ishlovchi marshrutizator vazifasidir."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kommutatorlar orasida zaxira kabel ulanganida halqa hosil bo'lib, tarmoqda \"broadcast bo'roni\" yuz berdi. Qaysi protokol bunday halqalarning oldini oladi?",
+   "a": [
+    "STP (Spanning Tree Protocol)",
+    "ARP (Address Resolution Protocol)",
+    "DHCP (Dynamic Host Configuration Protocol)",
+    "ICMP (Internet Control Message Protocol)"
+   ],
+   "e": "STP kommutatorlar orasidagi ortiqcha yo'llarni mantiqan bloklab, ikkinchi sathdagi halqalarni bartaraf etadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Ma'muriyat va talabalar kompyuterlari bitta kommutatorga ulangan, ammo ularning trafigini mantiqan ajratish talab qilinadi. Qaysi texnologiya qo'shimcha kommutator sotib olmasdan buni ta'minlaydi?",
+   "a": [
+    "VLAN (virtual lokal tarmoq)",
+    "NAT (manzillarni o'zgartirish)",
+    "VPN (virtual xususiy tarmoq)",
+    "PoE (Ethernet orqali quvvat)"
+   ],
+   "e": "VLAN bitta jismoniy kommutator portlarini mantiqan alohida broadcast domenlariga ajratadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "T568A va T568B simlash standartlari bir-biridan nimasi bilan farq qiladi?",
+   "a": [
+    "To'q sariq va yashil juftliklarning kontaktlardagi o'rni almashgan",
+    "Ko'k va jigarrang juftliklarning kontaktlardagi o'rni almashgan",
+    "T568A to'rt juftlikdan, T568B esa faqat ikki juftlikdan foydalanadi",
+    "T568A ekranlangan, T568B esa ekranlanmagan kabel uchun mo'ljallangan"
+   ],
+   "e": "T568A da 1–2 kontaktlarda oq-yashil/yashil, T568B da esa oq-to'q sariq/to'q sariq joylashadi; ko'k va jigarrang juftliklar o'zgarmaydi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Auto-MDIX funksiyasi bo'lmagan ikki eski kompyuterni kommutatorsiz, to'g'ridan-to'g'ri ulash kerak. Qanday kabel tayyorlanadi?",
+   "a": [
+    "Kesishgan (crossover) kabel: bir uchi T568A, ikkinchi uchi T568B bo'yicha",
+    "To'g'ri (straight-through) kabel: ikkala uchi T568B bo'yicha",
+    "Konsol (rollover) kabel: simlar tartibi to'liq teskari",
+    "To'g'ri kabel: ikkala uchi T568A bo'yicha, ekranlangan holda"
+   ],
+   "e": "Bir xil turdagi qurilmalarni ulashda uzatish va qabul qilish juftliklari almashishi uchun kesishgan kabel ishlatiladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Server xonasidan 130 m uzoqlikdagi ustaxonaga Gigabit Ethernet ulanishi kerak. UTP Cat6 kabel bilan ishlashda qaysi yechim standartga mos?",
+   "a": [
+    "Yo'lning o'rtasiga kommutator qo'yish yoki optik tolali liniya qo'llash",
+    "Bitta uzluksiz 130 m li Cat6 kabelni tortib, ikki uchiga RJ-45 qisish",
+    "Kabelni ikkita ulash muftasi (coupler) yordamida uzaytirib, 130 m ga yetkazish",
+    "Cat6 kabelni ekranlangan Cat5e kabelga almashtirib, masofani oshirish"
+   ],
+   "e": "Juftlangan mis kabelda Ethernet segmenti uzunligi 100 m bilan cheklanadi, undan uzoq masofa uchun faol qurilma yoki optika kerak."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Bir-biridan 8 km uzoqlikda joylashgan ikki o'quv binosini yuqori tezlikli kanal bilan bog'lash kerak. Qaysi uzatish muhiti eng mos?",
+   "a": [
+    "Bir modali (single-mode) optik tola",
+    "Ko'p modali (multimode) optik tola",
+    "Ekranlangan juftlangan Cat7 kabel",
+    "RG-58 rusumli koaksial kabel"
+   ],
+   "e": "Bir modali tola kichik so'nish bilan o'nlab kilometrga uzatadi, ko'p modali tola esa odatda bir necha yuz metr masofaga mo'ljallangan."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kuchli elektr dvigatellar va payvandlash apparatlari ishlaydigan ustaxonada tarmoq liniyasi tez-tez uzilmoqda. Qaysi uzatish muhiti bu muammoni tubdan hal qiladi?",
+   "a": [
+    "Optik tolali kabel",
+    "Ekranlanmagan Cat6 juftlangan kabel",
+    "Ingichka koaksial kabel",
+    "Uzunroq patch-kordlar"
+   ],
+   "e": "Optik tola elektr signal emas, yorug'lik uzatadi va elektromagnit to'siqlarga sezgir emas."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kabinetlardan kelgan barcha kabellar server shkafida tartibli qotirilib, keyin qisqa patch-kordlar orqali kommutatorga ulanadi. Kabellar qotiriladigan passiv qurilma qanday ataladi?",
+   "a": [
+    "Patch-panel",
+    "Mediakonverter",
+    "Konsentrator",
+    "Kirish nuqtasi"
+   ],
+   "e": "Patch-panel statsionar kabellarni qotirib, ularni kommutatsiya qilishni qulay va tartibli qiladi; u signalga ishlov bermaydigan passiv qurilma."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "UTP kabelning uchiga RJ-45 konnektorini mahkamlash uchun qaysi asbobdan foydalaniladi?",
+   "a": [
+    "Krimper (qisuvchi omburlar)",
+    "Kabel testeri",
+    "Kross-asbob (punch down)",
+    "Reflektometr"
+   ],
+   "e": "Krimper konnektordagi kontakt plastinalarni simlarga botirib, konnektorni kabelga qisadi; punch down esa rozetka va patch-panel uchun."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Tayyorlangan patch-kordning har bir simi to'g'ri kontaktga ulanganini va uzilish yo'qligini tezda tekshirish kerak. Qaysi vosita ishlatiladi?",
+   "a": [
+    "Kabel testeri (LAN-tester)",
+    "Krimper",
+    "Optik reflektometr",
+    "Multimetrning kuchlanish rejimi"
+   ],
+   "e": "LAN-tester har bir simni navbat bilan tekshirib, uzilish, qisqa tutashuv va juftlik almashishini ko'rsatadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Tarmoq kartasining MAC manzili haqida to'g'ri fikr qaysi?",
+   "a": [
+    "48 bitli manzil bo'lib, uning dastlabki 24 biti ishlab chiqaruvchi kodini (OUI) bildiradi",
+    "32 bitli manzil bo'lib, uning dastlabki 8 biti tarmoq sinfini bildiradi",
+    "64 bitli manzil bo'lib, operatsion tizim har yuklanishda yangisini beradi",
+    "48 bitli manzil bo'lib, uni DHCP server tarmoqqa ulanganda tayinlaydi"
+   ],
+   "e": "MAC manzil 48 bit (6 bayt) bo'lib, birinchi yarmi ishlab chiqaruvchining OUI kodi, ikkinchi yarmi qurilmaning seriya qismidir."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "IPv6 protokoliga o'tish zaruriyatining asosiy sababi nima?",
+   "a": [
+    "32 bitli IPv4 manzil maydoni (≈4,3 mlrd) qurilmalar soniga yetmay qoldi",
+    "IPv4 paketlari optik tolali liniyalarda uzatila olmaydi",
+    "IPv4 manzillar o'nlik sanoq sistemasida yozilgani uchun xatolarga olib keladi",
+    "IPv4 faqat simli tarmoqlarda ishlaydi, simsiz qurilmalarni qo'llamaydi"
+   ],
+   "e": "IPv4 da 2³² ta manzil bor, IPv6 esa 128 bitli manzil maydoni bilan amalda cheksiz manzillar beradi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kompyuter sinfi uchun 192.168.10.0/26 tarmog'i ajratildi. Unda qurilmalarga nechta manzil berish mumkin?",
+   "a": [
+    "62 ta",
+    "64 ta",
+    "30 ta",
+    "126 ta"
+   ],
+   "e": "/26 da xost qismi 6 bit: 2⁶ − 2 = 62, chunki tarmoq va broadcast manzillari qurilmaga berilmaydi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Prefiksi /27 bo'lgan tarmoq maskasining o'nlik ko'rinishi qaysi?",
+   "a": [
+    "255.255.255.224",
+    "255.255.255.240",
+    "255.255.255.192",
+    "255.255.255.248"
+   ],
+   "e": "/27 — 27 ta bir bit: oxirgi oktet 11100000₂ = 224."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kompyuterning manzili 172.16.45.130/25. U qaysi tarmoqqa tegishli?",
+   "a": [
+    "172.16.45.128",
+    "172.16.45.0",
+    "172.16.0.0",
+    "172.16.45.127"
+   ],
+   "e": "/25 da oxirgi oktetning faqat yuqori biti tarmoqqa tegishli: 130 AND 128 = 128."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "192.168.1.64/27 tarmog'ining keng eshittirish (broadcast) manzili qaysi?",
+   "a": [
+    "192.168.1.95",
+    "192.168.1.255",
+    "192.168.1.96",
+    "192.168.1.63"
+   ],
+   "e": "/27 tarmoq 32 ta manzildan iborat: 64 dan 95 gacha, oxirgisi broadcast manzil."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Quyidagi manzillardan qaysi biri xususiy (internetda marshrutlanmaydigan) IPv4 manzil hisoblanadi?",
+   "a": [
+    "172.20.5.4",
+    "172.32.1.1",
+    "192.169.1.1",
+    "11.0.0.1"
+   ],
+   "e": "Xususiy diapazonlar: 10.0.0.0/8, 172.16.0.0–172.31.255.255 va 192.168.0.0/16; 172.20.5.4 ikkinchi diapazonga kiradi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Bitta kommutatorga ulangan ikki kompyuterning manzillari 192.168.1.10/24 va 192.168.2.10/24. Ular bir-birini ping qila olmayapti. Sababi nima?",
+   "a": [
+    "Ular turli IP tarmoqlarda bo'lgani uchun aloqa faqat marshrutizator orqali mumkin",
+    "Bitta kommutatorga ulangan kompyuterlar faqat MAC manzil orqali aloqa qiladi",
+    "/24 maskasi bir tarmoqda ikkitadan ortiq kompyuter bo'lishiga ruxsat bermaydi",
+    "Ikkala kompyuterning manzili 10 bilan tugagani uchun IP ziddiyat yuz bergan"
+   ],
+   "e": "/24 maska bo'yicha tarmoq qismlari 192.168.1 va 192.168.2 farq qiladi, ya'ni ular turli tarmoqlar va ular orasida marshrutizatsiya kerak."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kompyuter kollejning lokal serverlariga murojaat qila oladi, ammo internetdagi hech bir manzilga, hatto IP orqali ham ulana olmaydi. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Tarmoq sozlamalarida asosiy shlyuz (default gateway) noto'g'ri ko'rsatilgan",
+    "Tarmoq kartasining MAC manzili ishlab chiqaruvchi tomonidan noto'g'ri yozilgan",
+    "Kompyuterga berilgan maska lokal serverlar maskasi bilan bir xil",
+    "Patch-kord T568B emas, T568A standarti bo'yicha simlangan"
+   ],
+   "e": "Lokal tarmoqdan tashqaridagi manzillarga paketlar asosiy shlyuz orqali yuboriladi; u noto'g'ri bo'lsa faqat lokal aloqa ishlaydi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kollejdagi 200 ta kompyuter internetga provayder bergan bitta umumiy IP manzil orqali chiqadi. Buni qaysi texnologiya ta'minlaydi?",
+   "a": [
+    "NAT (tarmoq manzillarini o'zgartirish)",
+    "VLAN (virtual lokal tarmoq)",
+    "STP (daraxtsimon qamrov protokoli)",
+    "ARP (manzilni aniqlash protokoli)"
+   ],
+   "e": "NAT marshrutizatorda xususiy manzillarni umumiy (ommaviy) manzilga almashtirib, ko'p qurilmani bitta IP orqali internetga chiqaradi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Router 2,4 GHz va 5 GHz diapazonlarida ishlaydi. Devor ortidagi uzoq xonada 5 GHz signal yo'qolib, 2,4 GHz barqaror ishlamoqda. Buning sababi nimada?",
+   "a": [
+    "5 GHz to'lqinlar devorlardan o'tishda kuchliroq so'nadi, 2,4 GHz esa uzoqroq tarqaladi",
+    "5 GHz diapazon faqat ochiq havoda ishlashga mo'ljallangan",
+    "2,4 GHz diapazonda kanal kengligi kattaroq bo'lgani uchun tezroq ishlaydi",
+    "5 GHz signal faqat WPA3 shifrlash yoqilganda devordan o'ta oladi"
+   ],
+   "e": "Chastota oshgan sari to'siqlardan o'tishda so'nish ortadi; 5 GHz tezroq, ammo qamrovi kichikroq."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kollejdagi Wi-Fi tarmog'i uchun quyidagi xavfsizlik rejimlaridan qaysi biri eng yuqori himoyani ta'minlaydi?",
+   "a": [
+    "WPA3-Personal (SAE)",
+    "WPA2-Personal (TKIP)",
+    "WEP (128 bit)",
+    "Ochiq tarmoq va MAC filtrlash"
+   ],
+   "e": "WPA3 SAE autentifikatsiyasi lug'at hujumlariga chidamli; WEP va TKIP eskirgan, MAC filtrlash esa oson chetlab o'tiladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Administrator Wi-Fi tarmog'ini faqat MAC filtrlash bilan himoyalashni taklif qildi. Bu yondashuvning asosiy zaifligi nimada?",
+   "a": [
+    "Efirdagi ruxsat berilgan MAC manzilni kuzatib, uni o'z qurilmasida soxtalashtirish mumkin",
+    "MAC filtrlash yoqilganda tarmoq tezligi ikki barobar kamayadi",
+    "MAC filtrlash faqat 5 GHz diapazonda ishlaydi, 2,4 GHz da ishlamaydi",
+    "MAC manzil har safar qurilma qayta yuklanganda albatta o'zgaradi"
+   ],
+   "e": "MAC manzil shifrlanmagan holda uzatiladi va dasturiy tarzda osongina almashtiriladi, shuning uchun u ishonchli himoya emas."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Uch qavatli katta binoda yagona SSID bilan uzilishsiz Wi-Fi qamrovi kerak: foydalanuvchi qavatdan qavatga o'tganda ulanish o'z-o'zidan eng yaqin tugunga o'tishi lozim. Qaysi yechim mos?",
+   "a": [
+    "Bir-biri bilan bog'langan tugunlardan iborat Mesh Wi-Fi tizimi",
+    "Har qavatga turli SSID li alohida uy routerlarini o'rnatish",
+    "Bitta kuchli routerni birinchi qavatga qo'yib, uzatgich quvvatini oshirish",
+    "Barcha qavatlarga Bluetooth kirish nuqtalarini o'rnatish"
+   ],
+   "e": "Mesh tizim yagona tarmoq nomi ostida bir necha tugun bilan qamrov yaratadi va mijozni yaqin tugunga o'tkazadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Bitta jismoniy mobil tarmoq infratuzilmasida turli xizmatlar (masalan, IoT datchiklari va video uzatish) uchun alohida parametrli virtual tarmoqlar yaratish (network slicing) qaysi avlod tarmoqlarining asosiy imkoniyati hisoblanadi?",
+   "a": [
+    "5G",
+    "3G",
+    "2G (GSM)",
+    "3,5G (HSPA)"
+   ],
+   "e": "Tarmoqni virtual bo'laklarga ajratish 5G arxitekturasining asosiy xususiyatlaridan biridir."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Ovozli aloqani ham IP paketlar orqali (VoLTE) uzatadigan, to'liq paket kommutatsiyasiga asoslangan mobil aloqa avlodi qaysi?",
+   "a": [
+    "4G (LTE)",
+    "2G (GSM)",
+    "2,5G (GPRS)",
+    "3G (UMTS)"
+   ],
+   "e": "LTE tarmog'i to'liq IP ga asoslangan va unda ovoz VoLTE orqali paketlar ko'rinishida uzatiladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Qishloq xo'jaligi dalasida bir necha kilometr masofaga tarqalgan, batareyada yillab ishlashi kerak bo'lgan namlik datchiklari tarmog'i uchun qaysi texnologiya eng mos?",
+   "a": [
+    "LoRaWAN (kam quvvatli uzoq masofali tarmoq)",
+    "Wi-Fi Direct",
+    "Bluetooth Classic",
+    "Gigabit Ethernet"
+   ],
+   "e": "LoRaWAN kam energiya sarflab kilometrlab masofaga kichik hajmdagi ma'lumotlarni uzatish uchun mo'ljallangan LPWAN texnologiyasi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Ko'plab IoT datchiklari ma'lumotlarini broker orqali \"nashr etish–obuna bo'lish\" tamoyilida yengil xabarlar bilan uzatish uchun qaysi protokol keng qo'llaniladi?",
+   "a": [
+    "MQTT",
+    "SMTP",
+    "FTP",
+    "SNMP"
+   ],
+   "e": "MQTT kam resursli qurilmalar uchun mo'ljallangan, broker orqali publish/subscribe modelida ishlovchi yengil protokol."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "100 Mbit/s tezlikli kanal orqali hajmi 600 MB (1 MB = 10⁶ bayt) bo'lgan fayl uzatilmoqda. Kanal to'liq yuklangan holda uzatish taxminan qancha vaqt oladi?",
+   "a": [
+    "48 s",
+    "6 s",
+    "4,8 s",
+    "480 s"
+   ],
+   "e": "600 MB = 4800 Mbit, 4800/100 = 48 s."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Gigabit kommutatorning PoE quvvat zaxirasi 120 W. Unga har biri 8 W iste'mol qiluvchi 10 ta IP kamera ulangan. Yana nechta 6 W li IP-telefonni PoE orqali ulash mumkin?",
+   "a": [
+    "6 ta",
+    "7 ta",
+    "5 ta",
+    "20 ta"
+   ],
+   "e": "Qolgan quvvat 120 − 10·8 = 40 W, 40/6 ≈ 6,7, ya'ni to'liq holda 6 ta telefon."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kabelning ko'k va jigarrang juftliklari shikastlangan. Ulanish 100 Mbit/s da ishlayapti, ammo 1 Gbit/s rejimda o'rnatilmayapti. Buning sababi nimada?",
+   "a": [
+    "100BASE-TX faqat ikki juftlikni, 1000BASE-T esa to'rtala juftlikni ishlatadi",
+    "1000BASE-T faqat ko'k va jigarrang juftliklar orqali uzatadi",
+    "100BASE-TX optik tola uchun mo'ljallangan, shuning uchun simlarga bog'liq emas",
+    "Gigabit rejim faqat T568A standartida simlangan kabelda ishlaydi"
+   ],
+   "e": "Fast Ethernet 1-2 va 3-6 kontaktlardagi juftliklardan foydalanadi, Gigabit Ethernet esa to'rtala juftlikda ikki yo'nalishli uzatadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kollej tarmog'iga tashqaridan faqat veb-serverning 443-portiga murojaat qilishga ruxsat berib, qolgan barcha kiruvchi ulanishlarni to'sish kerak. Qaysi vosita bu talabni bajaradi?",
+   "a": [
+    "Tarmoqlararo ekran (firewall)",
+    "Boshqarilmaydigan kommutator",
+    "Proksi-serverning kesh xotirasi",
+    "Mediakonverter"
+   ],
+   "e": "Tarmoqlararo ekran trafikni manzil, port va protokol bo'yicha qoidalar asosida filtrlaydi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Sinfdagi kompyuterlar mis kabel bilan kommutatorga ulangan, binolar orasidagi magistral esa optik tola. Mis kabelni optik liniyaga ulash uchun qaysi qurilma kerak?",
+   "a": [
+    "Mediakonverter",
+    "Repiter",
+    "Patch-panel",
+    "Modem"
+   ],
+   "e": "Mediakonverter elektr signalni optik signalga va aksincha o'zgartiradi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Lokal tarmoqning aktiv qurilmalarini tanlang. 1) RJ-45 tarmoq rozetkasi; 2) patch-panel; 3) Wi-Fi kirish nuqtasi; 4) kabel kanali; 5) kommutator; 6) marshrutizator",
+   "a": [
+    "3, 5, 6",
+    "2, 5, 6",
+    "1, 3, 6",
+    "3, 4, 5"
+   ],
+   "e": "Kommutator, marshrutizator va kirish nuqtasi elektr ta'minotida ishlab, signalga ishlov beradi; patch-panel, rozetka va kabel kanali passiv elementlar."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Quyidagi IPv4 manzillardan xususiy diapazonga tegishlilarini tanlang. 1) 172.31.200.1; 2) 11.0.0.1; 3) 172.15.4.4; 4) 192.169.1.1; 5) 192.168.50.7; 6) 10.15.0.1",
+   "a": [
+    "1, 5, 6",
+    "3, 5, 6",
+    "1, 4, 5",
+    "1, 2, 6"
+   ],
+   "e": "Xususiy diapazonlar 10.0.0.0/8, 172.16–172.31 va 192.168.0.0/16; 172.15, 192.169 va 11 ommaviy manzillardir."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Optik tolali aloqa liniyasining mis kabelga nisbatan afzalliklarini tanlang. 1) o'tkazuvchanligi juda yuqori; 2) elektromagnit to'siqlarga sezgir emas; 3) konnektorlari oddiy krimper bilan qisiladi; 4) tok o'tkazmagani uchun binolar orasidagi potensiallar farqi muammosini bartaraf etadi; 5) kabelning o'zi orqali qurilmalarga PoE quvvat uzatadi; 6) uzoq masofada signal so'nishi kam",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 6",
+    "1, 4, 5, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Optika yorug'lik orqali uzatadi: to'siqlarga sezgir emas, so'nish kam, tezlik yuqori va galvanik ajratish beradi; ammo payvandlash maxsus asbob talab qiladi va PoE uzatmaydi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Dasturiy boshqariladigan tarmoqlarga (SDN) xos xususiyatlarni tanlang. 1) qurilmalar dasturiy interfeyslar (masalan, OpenFlow) orqali boshqariladi; 2) faqat simsiz tarmoqlarda qo'llaniladi; 3) har bir kommutator faqat qo'lda, alohida-alohida sozlanadi; 4) tarmoq markazlashgan kontroller orqali boshqariladi; 5) boshqaruv tekisligi ma'lumot uzatish tekisligidan ajratilgan",
+   "a": [
+    "1, 4, 5",
+    "1, 3, 5",
+    "1, 2, 4",
+    "2, 4, 5"
+   ],
+   "e": "SDN da boshqaruv mantiqi qurilmalardan ajratilib, markaziy kontrollerga o'tkaziladi va OpenFlow kabi interfeyslar orqali dasturlanadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Yulduz topologiyasiga xos xususiyatlarni tanlang. 1) markaziy qurilma ishdan chiqsa butun tarmoq ishlamaydi; 2) bitta kabel uzilsa faqat bitta tugun uziladi; 3) yangi kompyuter qo'shish oson; 4) har ikki tugun orasida to'g'ridan-to'g'ri aloqa liniyasi mavjud; 5) kabel uchlariga terminator o'rnatish shart",
+   "a": [
+    "1, 2, 3",
+    "1, 3, 4",
+    "2, 3, 5",
+    "1, 2, 4"
+   ],
+   "e": "Yulduzda barcha tugunlar markazga ulanadi: markaz yagona nosozlik nuqtasi, ammo alohida liniya nosozligi boshqalarga ta'sir qilmaydi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kollej Wi-Fi tarmog'i xavfsizligini oshiruvchi choralarni tanlang. 1) SSID nomini o'zbek tilida yozish; 2) mehmonlar uchun alohida izolyatsiyalangan tarmoq yaratish; 3) WPS funksiyasini o'chirish; 4) routerning standart administrator parolini almashtirish; 5) WPA3 yoki WPA2-AES shifrlashni yoqish; 6) eski qurilmalar uchun WEP rejimini yoqish",
+   "a": [
+    "2, 3, 4, 5",
+    "3, 4, 5, 6",
+    "1, 2, 3, 4",
+    "2, 3, 5, 6"
+   ],
+   "e": "Kuchli shifrlash, standart parolni almashtirish, zaif WPS ni o'chirish va mehmon tarmog'ini ajratish xavfsizlikni oshiradi; WEP esa buzilgan protokol."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "192.168.5.0/28 tarmog'idagi qurilmalarga tayinlash mumkin bo'lgan manzillarni tanlang. 1) 192.168.5.1; 2) 192.168.5.9; 3) 192.168.5.0; 4) 192.168.5.14; 5) 192.168.5.15; 6) 192.168.5.16",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "1, 2, 5",
+    "2, 4, 6"
+   ],
+   "e": "/28 tarmoq 0–15 manzillarni qamraydi: 0 — tarmoq manzili, 15 — broadcast, 16 esa keyingi tarmoqqa tegishli."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Narsalar interneti (IoT) qurilmalarini ulash uchun mo'ljallangan simsiz texnologiyalarni tanlang. 1) NB-IoT; 2) LoRaWAN; 3) SMTP; 4) Zigbee; 5) FTP; 6) Token Ring",
+   "a": [
+    "1, 2, 4",
+    "2, 3, 4",
+    "1, 2, 6",
+    "1, 4, 5"
+   ],
+   "e": "Zigbee, LoRaWAN va NB-IoT kam quvvatli IoT aloqa texnologiyalari; SMTP va FTP ilova protokollari, Token Ring esa eskirgan simli LAN texnologiyasi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Tarmoq turlarini ularning tavsifi bilan moslashtiring: 1) MAN; 2) WAN; 3) PAN; 4) LAN va a) mamlakatlar va qit'alararo masofalarni qamraydi; b) bir kishining qurilmalarini bir necha metr radiusda bog'laydi; c) shahar hududidagi binolar va tashkilotlarni bog'laydi; d) bitta bino yoki kampus ichidagi kompyuterlarni birlashtiradi",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Qamrov bo'yicha: PAN — shaxsiy, LAN — bino, MAN — shahar, WAN — global."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Tarmoq qurilmalarini ularning ishlash tamoyili bilan moslashtiring: 1) kommutator; 2) repiter; 3) konsentrator (hub); 4) marshrutizator va a) kelgan signalni barcha portlarga bir xil takrorlaydi; b) so'ngan signalni tiklab, segment uzunligini oshiradi; c) kadrni MAC manzillar jadvali bo'yicha faqat kerakli portga uzatadi; d) paketlarni IP manzil asosida turli tarmoqlar orasida yo'naltiradi",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Hub signalni hamma portga takrorlaydi, kommutator MAC bo'yicha, marshrutizator IP bo'yicha ishlaydi, repiter esa signalni tiklaydi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "OSI modeli sathlarini ularda uzatiladigan ma'lumot birligi bilan moslashtiring: 1) fizik sath; 2) kanal sathi; 3) tarmoq sathi; 4) transport sathi va a) paket; b) bit; c) kadr; d) segment",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Transportda segment, tarmoqda paket, kanal sathida kadr, fizik sathda bitlar uzatiladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Topologiya turlarini ularning xususiyati bilan moslashtiring: 1) umumiy shina; 2) yulduz; 3) to'liq bog'langan (mesh); 4) halqa va a) ma'lumot tugundan tugunga bir yo'nalishda aylanib uzatiladi; b) barcha tugunlar bitta umumiy kabelga ulanadi; c) har bir tugun boshqa barcha tugunlar bilan bevosita bog'langan; d) har bir tugun markaziy qurilmaga alohida liniya bilan ulanadi",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Shina — umumiy kabel, yulduz — markaziy qurilma, halqa — aylanma uzatish, mesh — har bir tugun bilan bevosita aloqa."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kabel turlarini ularda qo'llaniladigan razyom bilan moslashtiring: 1) UTP Cat6 juftlangan kabel; 2) koaksial videokuzatuv kabeli; 3) optik tolali kabel; 4) analog telefon kabeli va a) BNC; b) RJ-11; c) RJ-45; d) LC yoki SC",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Juftlangan kabel RJ-45, koaksial BNC, optika LC/SC, telefon liniyasi esa RJ-11 razyomi bilan ulanadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Wi-Fi standartlarini ularning avlod nomi bilan moslashtiring: 1) IEEE 802.11be; 2) IEEE 802.11ac; 3) IEEE 802.11ax; 4) IEEE 802.11n va a) Wi-Fi 5; b) Wi-Fi 6; c) Wi-Fi 7; d) Wi-Fi 4",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Wi-Fi Alliance belgilashi bo'yicha 802.11n — Wi-Fi 4, ac — Wi-Fi 5, ax — Wi-Fi 6, be — Wi-Fi 7."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Prefikslarni ularga mos tarmoq maskasi bilan moslashtiring: 1) /29; 2) /20; 3) /26; 4) /22 va a) 255.255.240.0; b) 255.255.255.248; c) 255.255.255.192; d) 255.255.252.0",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "/20 — 255.255.240.0, /22 — 255.255.252.0, /26 — 255.255.255.192, /29 — 255.255.255.248."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Yangi avlod tarmoq texnologiyalarini ularning mohiyati bilan moslashtiring: 1) IoT; 2) NFV; 3) SDN; 4) NGN va a) marshrutizator, tarmoqlararo ekran kabi funksiyalarni maxsus apparat o'rniga virtual mashinalarda dasturiy bajarish; b) jismoniy buyumlarni datchiklar orqali tarmoqqa ulab, ma'lumot almashish; c) tarmoq boshqaruvini markazlashgan dasturiy kontrollerga ajratish; d) ovoz, video va ma'lumot xizmatlarini yagona paket kommutatsiyali tarmoqda taqdim etish",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "NGN — yagona paketli multiservis tarmoq, SDN — dasturiy boshqaruv, IoT — narsalar interneti, NFV — tarmoq funksiyalarini virtuallashtirish."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "T568B standarti bo'yicha RJ-45 konnektor kontaktlarini sim rangi bilan moslashtiring: 1) 4-kontakt; 2) 3-kontakt; 3) 1-kontakt; 4) 6-kontakt va a) oq-to'q sariq; b) yashil; c) oq-yashil; d) ko'k",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "T568B tartibi: oq-to'q sariq, to'q sariq, oq-yashil, ko'k, oq-ko'k, yashil, oq-jigarrang, jigarrang."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "UTP kabelga RJ-45 konnektor o'rnatish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) simlarni bir tekis qirqib, konnektorga kontaktlarigacha kiritish; 2) krimper bilan konnektorni qisish; 3) juftliklarni yoyib, T568B tartibida tekislash; 4) tashqi izolyatsiyani 2–3 sm ga tozalash; 5) kabel testeri bilan tekshirish",
+   "a": [
+    "4, 3, 1, 2, 5",
+    "4, 1, 3, 2, 5",
+    "3, 4, 1, 2, 5",
+    "4, 3, 2, 1, 5"
+   ],
+   "e": "Izolyatsiya olinadi, simlar tartibga solinadi, qirqilib konnektorga kiritiladi, qisiladi va oxirida tester bilan tekshiriladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "OSI modelining sathlarini quyidan yuqoriga qarab tartiblang: 1) kanal sathi; 2) seans sathi; 3) fizik sath; 4) tarmoq sathi; 5) transport sathi",
+   "a": [
+    "3, 1, 4, 5, 2",
+    "3, 4, 1, 5, 2",
+    "1, 3, 4, 5, 2",
+    "3, 1, 4, 2, 5"
+   ],
+   "e": "OSI quyidan: fizik, kanal, tarmoq, transport, seans, taqdimot, ilova sathlari."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Ilova ma'lumotini tarmoq orqali jo'natishda inkapsulyatsiya bosqichlarini to'g'ri tartibda joylashtiring: 1) paketga MAC manzilli sarlavha va nazorat yig'indisi qo'shilib, kadr hosil qilinadi; 2) ma'lumotga port raqamli transport sarlavhasi qo'shilib, segment hosil bo'ladi; 3) segmentga IP manzilli sarlavha qo'shilib, paket hosil bo'ladi; 4) kadr bitlar ko'rinishida uzatish muhitiga chiqariladi",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Inkapsulyatsiya yuqoridan pastga boradi: segment, paket, kadr va bitlar."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kollej binosi uchun lokal tarmoqni loyihalash va qurish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) topologiya va IP manzillash rejasini tuzish; 2) foydalanuvchilar soni va zarur xizmatlarni aniqlash; 3) tarmoqni sozlash va ishlashini testlash; 4) uskunalar va kabel turini tanlash; 5) kabel tortish va uskunalarni o'rnatish",
+   "a": [
+    "2, 1, 4, 5, 3",
+    "2, 4, 1, 5, 3",
+    "1, 2, 4, 5, 3",
+    "2, 1, 5, 4, 3"
+   ],
+   "e": "Avval talablar aniqlanadi, keyin loyiha va uskunalar tanlanadi, so'ng montaj qilinib, sozlanadi va testlanadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Kommutator portiga kelgan kadrni qayta ishlash ketma-ketligini to'g'ri joylashtiring: 1) jo'natuvchining MAC manzili va port raqami jadvalga yoziladi; 2) qabul qiluvchi MAC manzil jadvaldan qidiriladi; 3) kadr portga kelib tushadi; 4) topilsa kadr faqat o'sha portga, topilmasa boshqa barcha portlarga yuboriladi",
+   "a": [
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "1, 3, 2, 4",
+    "3, 2, 4, 1"
+   ],
+   "e": "Kommutator avval jo'natuvchi manzilni o'rganadi, so'ng qabul qiluvchini jadvaldan izlab, kadrni yo'naltiradi yoki barcha portlarga tarqatadi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "IP manzil va maska bo'yicha tarmoq manzilini aniqlash bosqichlarini tartiblang: 1) IP manzil va maskani ikkilik ko'rinishga o'tkazish; 2) prefiks uzunligi bo'yicha maskani aniqlash; 3) natijani o'nlik oktetlar ko'rinishiga qaytarish; 4) IP manzil va maskaning bitlari ustida mantiqiy VA (AND) amalini bajarish",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Maska aniqlanib, ikkalasi ikkilikka o'tkaziladi, bitli VA bajarilib, natija o'nlik ko'rinishda yoziladi."
+  },
+  {
+   "b": "Kompyuter tarmoqlari tasnifi. Tarmoq turlari. Yangi avlod tarmoqlari",
+   "q": "Optik tolalarni payvandlash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) kabel qobig'i va tola qoplamasini olib tashlash; 2) tolani maxsus kesgich (skalyvatel) bilan tekis kesish; 3) tolani spirt bilan tozalash; 4) tolalarni payvandlash apparatiga joylab, payvandlash; 5) payvand joyini himoya gilzasi bilan mustahkamlash",
+   "a": [
+    "1, 3, 2, 4, 5",
+    "1, 2, 3, 4, 5",
+    "3, 1, 2, 4, 5",
+    "1, 3, 4, 2, 5"
+   ],
+   "e": "Qoplama olinib, tola tozalanadi, tekis kesiladi, payvandlanadi va payvand joyi gilza bilan himoyalanadi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kompyuter yoqilganda ekranda tasvir chiqmayapti va dinamikdan takrorlanuvchi uzun signallar eshitilmoqda. BIOS hujjatida bu signal operativ xotira xatosi deb ko'rsatilgan. Birinchi navbatda qanday amal bajariladi?",
+   "a": [
+    "Xotira modulini chiqarib, kontaktlarini tozalab, qayta yoki boshqa slotga o'rnatib sinash",
+    "Qattiq diskni formatlab, operatsion tizimni qaytadan o'rnatish",
+    "Videokarta drayverini rasmiy saytdan yuklab, yangilash",
+    "BIOS ni eng so'nggi versiyaga yangilab, sozlamalarni tiklash"
+   ],
+   "e": "POST bosqichidagi signallar apparat nosozligini ko'rsatadi; RAM xatosida avvalo modulning o'rnatilishi va kontaktlari tekshiriladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kompyuterda tasodifiy \"ko'k ekran\" xatolari va arxiv fayllarining buzilishi kuzatilmoqda. Operativ xotirani chuqur tekshirish uchun qaysi dastur mo'ljallangan?",
+   "a": [
+    "MemTest86",
+    "CrystalDiskInfo",
+    "CPU-Z",
+    "Disk Cleanup"
+   ],
+   "e": "MemTest86 OT dan tashqarida yuklanib, xotira yacheykalarini turli shablonlar bilan sinab, xatolarni aniqlaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "CrystalDiskInfo dasturida qattiq diskning \"Reallocated Sectors Count\" S.M.A.R.T. ko'rsatkichi har hafta o'sib bormoqda va holati \"Ehtiyot bo'ling\" deb ko'rsatilmoqda. To'g'ri qaror qaysi?",
+   "a": [
+    "Zudlik bilan ma'lumotlarning zaxira nusxasini olib, diskni almashtirishni rejalashtirish",
+    "Diskni defragmentatsiya qilib, qayta taqsimlangan sektorlarni joyiga qaytarish",
+    "S.M.A.R.T. funksiyasini BIOS da o'chirib, ogohlantirishni bartaraf etish",
+    "Diskni past darajada formatlab, ko'rsatkichni nolga tushirish"
+   ],
+   "e": "Qayta taqsimlangan sektorlarning o'sishi disk yuzasining yemirilayotganini bildiradi, shuning uchun ma'lumot saqlanib, disk almashtiriladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Korpusni ochmasdan protsessor modeli, yadrolar soni, operativ xotira turi va uning ishlash chastotasini aniqlash kerak. Qaysi dastur buning uchun mo'ljallangan?",
+   "a": [
+    "CPU-Z",
+    "MemTest86",
+    "Victoria HDD",
+    "FurMark"
+   ],
+   "e": "CPU-Z protsessor, ona plata va xotira haqidagi apparat ma'lumotlarini ko'rsatuvchi diagnostika utilitasi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Monitoring dasturi protsessor harorati 98 °C ga yetganda uning takt chastotasi keskin pasayib ketganini ko'rsatdi. Bu hodisa nima va nimaga ishora qiladi?",
+   "a": [
+    "Termik trottling — qizib ketishdan himoya, sovutish tizimi yetarli ishlamayapti",
+    "Turbo Boost rejimi — protsessor yuqori yuklamada unumdorlikni oshirmoqda",
+    "Energiya tejash rejimi — noutbuk batareyasi zaryadi kamayganini bildiradi",
+    "Overklok — protsessor zavod sozlamasidan yuqori chastotada ishlayapti"
+   ],
+   "e": "Harorat chegaraga yetganda protsessor o'zini himoya qilib, chastotani pasaytiradi; bu sovutishni tekshirish zarurligini ko'rsatadi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kompyuter tugma bosilganda umuman yoqilmaydi: ventilyatorlar aylanmaydi, indikatorlar yonmaydi. Diagnostikani qaysi qadamdan boshlash to'g'ri?",
+   "a": [
+    "Rozetka, quvvat kabeli va quvvat blokining ishlashini tekshirishdan",
+    "Operativ xotira modullarini MemTest86 bilan sinashdan",
+    "Operatsion tizimni xavfsiz rejimda yuklashdan",
+    "Qattiq diskning S.M.A.R.T. ko'rsatkichlarini o'qishdan"
+   ],
+   "e": "Hech qanday hayot belgisi bo'lmasa, nosozlik elektr ta'minoti zanjirida bo'lishi ehtimoli yuqori va diagnostika undan boshlanadi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Windows ning tizim fayllari shikastlangani sababli ba'zi standart dasturlar ishlamayapti. Himoyalangan tizim fayllarini tekshirib, asl nusxadan tiklaydigan buyruq qaysi?",
+   "a": [
+    "sfc /scannow",
+    "chkdsk /f",
+    "ipconfig /flushdns",
+    "defrag C:"
+   ],
+   "e": "System File Checker (sfc) himoyalangan tizim fayllari yaxlitligini tekshirib, shikastlanganlarini tiklaydi; chkdsk esa fayl tizimi xatolarini tuzatadi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kompyuter sekinlashdi; foydalanuvchi qaysi jarayon protsessorni 100% band qilayotganini aniqlab, uni yakunlamoqchi. Windows ning qaysi standart vositasi bu ikkala vazifani bajaradi?",
+   "a": [
+    "Vazifalar dispetcheri (Task Manager)",
+    "Qurilmalar dispetcheri (Device Manager)",
+    "Disk boshqaruvi (Disk Management)",
+    "Tizim ma'lumotlari (msinfo32)"
+   ],
+   "e": "Vazifalar dispetcheri jarayonlarning resurs sarfini ko'rsatadi va ularni majburan yakunlash imkonini beradi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Xodim kompyuteridagi barcha hujjatlar kengaytmasi o'zgarib, ochilmay qoldi; ekranda kalit uchun kriptovalyutada to'lov talab qilingan. To'g'ri dastlabki harakat qaysi?",
+   "a": [
+    "Kompyuterni darhol tarmoqdan uzib, hodisani xabar qilish va zaxiradan tiklashga tayyorlanish",
+    "Fayllarni qaytarish uchun talab qilingan to'lovni tezroq amalga oshirish",
+    "Kompyuterni tarmoqda qoldirib, barcha fayllarni umumiy papkaga ko'chirish",
+    "Shifrlangan fayllarning kengaytmasini qo'lda asl holiga qaytarib ko'rish"
+   ],
+   "e": "Shifrlovchi (ransomware) dasturning tarmoq bo'ylab tarqalishini to'xtatish uchun kompyuter ajratiladi, ma'lumot esa zaxiradan tiklanadi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Xodimga bank nomidan \"hisobingiz bloklandi, havola orqali kirib parolni tasdiqlang\" degan xat keldi. Bu xat fishing ekanligini eng ishonchli ko'rsatuvchi belgi qaysi?",
+   "a": [
+    "Havolaning haqiqiy manzili va jo'natuvchi domeni bankning rasmiy domeniga mos kelmaydi",
+    "Xatda bankning logotipi va rasmiy rang uslubi ishlatilgan",
+    "Xat ish vaqtida, ya'ni soat 10:00 da yuborilgan",
+    "Xat matni o'zbek tilida va xatosiz yozilgan"
+   ],
+   "e": "Fishing xatlari rasmiy ko'rinishni nusxalaydi, ammo havola va jo'natuvchi domeni soxta bo'ladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Zararli dastur klaviaturada terilgan barcha belgilarni, jumladan parollarni yashirincha yozib, ularni muntazam tashqi serverga yuborib turadi. Bu qaysi turdagi zararli dastur?",
+   "a": [
+    "Klaviatura josusi (keylogger)",
+    "Shifrlovchi dastur (ransomware)",
+    "Reklama dasturi (adware)",
+    "Tarmoq chuvalchangi (worm)"
+   ],
+   "e": "Keylogger josuslik dasturlarining bir turi bo'lib, klaviatura bosishlarini qayd etib, maxfiy ma'lumotlarni o'g'irlaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "O'qituvchining elektron jurnal paroli fishing orqali o'g'irlandi, ammo buzg'unchi tizimga kira olmadi. Qaysi himoya chorasi bunga sabab bo'lgan bo'lishi mumkin?",
+   "a": [
+    "Ikki bosqichli autentifikatsiya: parolga qo'shimcha telefondagi bir martalik kod",
+    "Parolni har 90 kunda almashtirish talabi",
+    "Parolda kamida 8 ta belgi bo'lishi talabi",
+    "Brauzerda parolni eslab qolish funksiyasi"
+   ],
+   "e": "Ikki bosqichli autentifikatsiyada parolning o'zi yetarli emas, ikkinchi omil (bir martalik kod) bo'lmasa kirish rad etiladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Parol faqat 26 ta kichik lotin harfidan tuzilgan va uzunligi 8 belgi. To'liq tanlash (brute force) hujumida tekshirilishi kerak bo'lgan kombinatsiyalar soni qaysi?",
+   "a": [
+    "26⁸ ≈ 2,1·10¹¹",
+    "8²⁶ ≈ 3,0·10²³",
+    "26·8 = 208",
+    "2²⁶ ≈ 6,7·10⁷"
+   ],
+   "e": "Har bir 8 pozitsiyaga 26 ta harfdan biri tushadi: 26⁸ ta kombinatsiya."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Ilgari hech qachon uchrashmagan va maxfiy kalit almashmagan ikki tomon internet orqali xavfsiz yozishmoqchi. Kriptografiyaning qaysi yondashuvi bu muammoni hal qiladi?",
+   "a": [
+    "Ochiq kalitli (asimmetrik) kriptografiya: xabar qabul qiluvchining ochiq kaliti bilan shifrlanadi",
+    "Simmetrik shifrlash: umumiy maxfiy kalit xabar bilan birga ochiq kanalda yuboriladi",
+    "Xeshlash: xabar SHA-256 bilan o'zgartirilib, qabul qiluvchi uni teskari hisoblaydi",
+    "Steganografiya: xabar rasm ichiga yashirilib, kalitsiz uzatiladi"
+   ],
+   "e": "Asimmetrik tizimda ochiq kalit erkin tarqatiladi, deshifrlash esa faqat egasidagi yopiq kalit bilan mumkin."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Elektron raqamli imzo bilan imzolangan buyruq tekshirilganda imzo \"haqiqiy emas\" deb topildi, imzolovchining sertifikati esa amalda. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Hujjat imzolangandan keyin o'zgartirilgan, shuning uchun uning xeshi imzodagidan farq qiladi",
+    "Hujjat juda katta hajmli bo'lgani uchun imzo uning faqat bir qismini qamragan",
+    "Tekshiruvchi hujjatni imzolovchining yopiq kaliti bilan ochishga uringan",
+    "Imzolangan hujjat elektron pochta orqali yuborilgani uchun imzo avtomatik bekor qilingan"
+   ],
+   "e": "Imzo hujjat xeshiga bog'langan: hujjatdagi har qanday o'zgarish xeshni o'zgartiradi va imzo tekshiruvdan o'tmaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Rasmiy saytdan operatsion tizimning ISO obrazi yuklab olindi. Fayl yo'lda buzilmagan va o'zgartirilmaganini qanday tekshirish mumkin?",
+   "a": [
+    "Faylning SHA-256 xeshini hisoblab, saytda e'lon qilingan qiymat bilan solishtirish",
+    "Fayl hajmini megabaytlarda saytdagi hajm bilan taqqoslash",
+    "Faylni antivirus bilan tekshirib, xavf topilmasa yaxlit deb hisoblash",
+    "Fayl nomi va kengaytmasi saytdagisi bilan bir xilligini tekshirish"
+   ],
+   "e": "Xesh qiymati faylning bitta bit o'zgarishiga ham sezgir, shuning uchun mos kelishi yaxlitlikni tasdiqlaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Ma'lumotlar bazasida foydalanuvchilar parollari qanday saqlanishi kerak?",
+   "a": [
+    "Har bir parolga tasodifiy \"tuz\" qo'shilib, maxsus sekin xesh funksiyasi natijasi ko'rinishida",
+    "Parollar AES bilan shifrlanib, kalit shu bazaning o'zida saqlanadi",
+    "Parollar ochiq holda, ammo faqat administrator o'qiy oladigan jadvalda",
+    "Parollar Base64 formatiga o'tkazilib, oddiy matn ko'rinishidan yashiriladi"
+   ],
+   "e": "Tuzli xesh teskari tiklanmaydi va tayyor jadvallar (rainbow tables) hujumidan himoya qiladi; Base64 shifrlash emas."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Elektron jurnal saytiga kirishda brauzer \"Ulanish xavfsiz emas: sertifikat ishonchli emas\" degan ogohlantirish chiqardi. To'g'ri harakat qaysi?",
+   "a": [
+    "Login va parolni kiritmaslik, chunki ulanish ushlab olinishi (MITM) mumkin",
+    "Ogohlantirishni e'tiborsiz qoldirib, saytga odatdagidek kirish",
+    "Brauzer keshini tozalab, parolni tezroq kiritib chiqish",
+    "Saytga HTTP orqali shifrlashsiz kirib, parolni kiritish"
+   ],
+   "e": "Ishonchsiz sertifikat soxta sayt yoki o'rtadagi hujum belgisi bo'lishi mumkin, shuning uchun maxfiy ma'lumot kiritilmaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Elektron jurnal tizimida o'qituvchilarga faqat o'z guruhlari baholarini kiritish huquqi, ma'muriyatga esa faqat ko'rish huquqi berildi. Bu qaysi xavfsizlik tamoyilining amaliy qo'llanishi?",
+   "a": [
+    "Minimal imtiyozlar tamoyili",
+    "Ko'p bosqichli himoya tamoyili",
+    "Ochiq dizayn tamoyili",
+    "Ochiqlik va oshkoralik tamoyili"
+   ],
+   "e": "Minimal imtiyozlar tamoyili bo'yicha har bir foydalanuvchiga faqat vazifasi uchun zarur huquqlar beriladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kollejning qabul portali DDoS hujumi natijasida bir necha soat davomida abituriyentlar uchun ochilmay qoldi, ammo hech qanday ma'lumot o'g'irlanmadi yoki o'zgartirilmadi. Axborot xavfsizligining qaysi xossasi buzilgan?",
+   "a": [
+    "Foydalanish imkoniyati (erishuvchanlik)",
+    "Konfidensiallik",
+    "Yaxlitlik",
+    "Rad etmaslik"
+   ],
+   "e": "DDoS xizmatni ishdan chiqarib, ruxsatli foydalanuvchilarning resursdan foydalanish imkoniyatini buzadi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Xodimga \"IT bo'limidan\" deb qo'ng'iroq qilib, tizimni yangilash uchun uning parolini so'rashdi. Bu qanday hujum turi va to'g'ri munosabat qaysi?",
+   "a": [
+    "Ijtimoiy muhandislik; parolni aytmasdan, so'rovni IT bo'limiga rasmiy kanal orqali tekshirish",
+    "Tarmoq skanerlash; kompyuterni o'chirib, administrator kelishini kutish",
+    "Brute force hujumi; parolni darhol uzunroq parolga almashtirib, uni aytish",
+    "DDoS hujumi; routerni qayta yuklab, internetni vaqtincha o'chirish"
+   ],
+   "e": "Ijtimoiy muhandislik inson ishonchidan foydalanadi; parol hech kimga aytilmaydi va so'rov mustaqil kanal orqali tekshiriladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Antivirus ma'lumotlar bazasida hali signaturasi bo'lmagan yangi zararli dasturni uning shubhali xatti-harakatlari (tizim fayllarini o'zgartirishga urinish va h.k.) asosida aniqladi. Bu qaysi aniqlash usuli?",
+   "a": [
+    "Evristik (xulq-atvor) tahlil",
+    "Signatura bo'yicha tekshirish",
+    "Nazorat yig'indisi bo'yicha tekshirish",
+    "Fayl kengaytmasi bo'yicha filtrlash"
+   ],
+   "e": "Evristik tahlil noma'lum dasturlarni kod va xulq-atvor belgilariga ko'ra aniqlaydi, signatura usuli esa faqat ma'lum tahdidlarni topadi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Server zaxirasi yakshanba kuni to'liq, dushanbadan boshlab har kuni inkremental olinadi. Payshanba ertalab disk ishdan chiqdi. Ma'lumotni oxirgi holatga tiklash uchun qaysi nusxalar kerak?",
+   "a": [
+    "Yakshanbadagi to'liq hamda dushanba, seshanba va chorshanbadagi barcha inkremental nusxalar",
+    "Faqat chorshanba kuni olingan oxirgi inkremental nusxa",
+    "Yakshanbadagi to'liq nusxa va faqat chorshanbadagi inkremental nusxa",
+    "Faqat yakshanba kuni olingan to'liq zaxira nusxa"
+   ],
+   "e": "Inkremental nusxa faqat oldingi nusxadan keyingi o'zgarishlarni saqlaydi, shuning uchun to'liq nusxa va undan keyingi barcha inkrementlar kerak."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kollej IaaS modelida bulutdan virtual server ijaraga oldi. Ushbu serverdagi operatsion tizimga xavfsizlik yangilanishlarini o'rnatish uchun odatda kim javobgar?",
+   "a": [
+    "Mijoz, ya'ni kollejning tizim administratori",
+    "Bulut provayderining ma'lumotlar markazi xodimlari",
+    "Virtual serverga ulanuvchi talabalar va o'qituvchilar",
+    "Operatsion tizim ishlab chiqaruvchisining texnik yordami"
+   ],
+   "e": "Umumiy javobgarlik modelida IaaS da provayder jismoniy infratuzilma, mijoz esa OT, ilovalar va ma'lumotlar uchun javob beradi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Tashkilot maxfiy kadrlar ma'lumotlarini o'z serverida saqlab, ommaviy veb-portal va pochtasini tashqi bulut provayderida joylashtirdi; ikkala muhit o'zaro integratsiyalangan. Bu qaysi bulutli joylashtirish modeli?",
+   "a": [
+    "Gibrid bulut",
+    "Ommaviy bulut",
+    "Xususiy bulut",
+    "Jamoaviy bulut"
+   ],
+   "e": "Gibrid bulut xususiy infratuzilma va ommaviy bulut xizmatlarini birgalikda, o'zaro bog'langan holda ishlatishdir."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Texnikum talabalarning shaxsga doir ma'lumotlarini (F.I.Sh., pasport ma'lumotlari) xorijdagi bulutli xizmatda yagona bazada saqlamoqchi. O'zbekiston qonunchiligining qaysi talabini hisobga olish zarur?",
+   "a": [
+    "O'zbekiston fuqarolarining shaxsga doir ma'lumotlari respublika hududidagi serverlarda saqlanishi talabini",
+    "Bulutli xizmat provayderining ofisi albatta Toshkent shahrida joylashgan bo'lishi talabini",
+    "Shaxsga doir ma'lumotlar faqat qog'oz shaklida saqlanishi, elektron saqlash taqiqlanganini",
+    "Xorijiy bulutdan foydalanish uchun har bir talabaning notarial tasdiqlangan roziligi talabini"
+   ],
+   "e": "\"Shaxsga doir ma'lumotlar to'g'risida\"gi qonunga kiritilgan o'zgartishga ko'ra fuqarolarning shaxsga doir ma'lumotlari O'zbekiston hududidagi texnik vositalarda saqlanishi lozim."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Sezar shifrida har bir harf alifboda 3 pozitsiya o'ngga suriladi (ingliz alifbosi). \"KOD\" so'zining shifrlangan ko'rinishi qaysi?",
+   "a": [
+    "NRG",
+    "HLA",
+    "LPE",
+    "NRF"
+   ],
+   "e": "K→N, O→R, D→G, demak shifrmatn NRG."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "UEFI dagi Secure Boot funksiyasi yoqilganda qanday xavfdan himoya ta'minlanadi?",
+   "a": [
+    "Raqamli imzosi ishonchli bo'lmagan yuklovchi va drayverlar yuklanish bosqichida ishga tushirilmaydi",
+    "Qattiq diskdagi barcha fayllar operatsion tizim yuklanishidan oldin shifrlanadi",
+    "Foydalanuvchi parolni noto'g'ri kiritganda kompyuter avtomatik o'chiriladi",
+    "Internetdan yuklangan barcha fayllar avtomatik antivirus tekshiruvidan o'tkaziladi"
+   ],
+   "e": "Secure Boot yuklanish zanjiridagi komponentlar imzosini tekshirib, butkit va rootkitlarning OT dan oldin ishga tushishiga to'sqinlik qiladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Quyidagilardan qaysilari kompyuterning apparat holatini tekshirish uchun mo'ljallangan diagnostika dasturlari? 1) Notepad++; 2) WinRAR; 3) Adobe Acrobat Reader; 4) HWiNFO; 5) CrystalDiskInfo; 6) MemTest86",
+   "a": [
+    "4, 5, 6",
+    "2, 5, 6",
+    "3, 4, 6",
+    "1, 4, 5"
+   ],
+   "e": "CrystalDiskInfo disk holatini, MemTest86 xotirani, HWiNFO esa barcha apparat datchiklarini tekshiradi; qolganlari amaliy dasturlar."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Ishonchli parol siyosatiga mos talablarni tanlang. 1) parolni monitor yoniga yozib qo'yish; 2) parol uzunligi kamida 12 belgi; 3) har bir xizmat uchun alohida parol; 4) eslab qolish uchun tug'ilgan sanadan foydalanish; 5) lug'atdagi oddiy so'zdan foydalanish; 6) katta va kichik harflar, raqamlar va maxsus belgilar aralashmasi",
+   "a": [
+    "2, 3, 6",
+    "2, 4, 6",
+    "3, 5, 6",
+    "1, 2, 3"
+   ],
+   "e": "Uzun, murakkab va har xizmatda takrorlanmaydigan parol tanlash hujumlarga chidamlilikni oshiradi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kriptografik xesh funksiyalariga xos xossalarni tanlang. 1) bir tomonlama: xeshdan asl ma'lumotni tiklab bo'lmaydi; 2) kirishdagi kichik o'zgarish xeshni butunlay o'zgartiradi; 3) maxfiy kalit yordamida asl matnga qayta deshifrlanadi; 4) natija uzunligi doim kirish ma'lumoti uzunligiga teng; 5) har qanday uzunlikdagi kirish uchun qat'iy uzunlikdagi natija beradi",
+   "a": [
+    "1, 2, 5",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Xesh bir tomonlama, qor ko'chkisi effektiga ega va qat'iy uzunlikdagi qiymat beradi; u shifrlash emas, deshifrlanmaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Quyidagi xizmatlardan qaysilari SaaS (dasturiy ta'minot xizmat sifatida) modeliga tegishli? 1) Microsoft 365 (Outlook, Word Online); 2) Google Compute Engine; 3) Google Docs; 4) Amazon EC2; 5) Zoom; 6) Microsoft Azure Virtual Machines",
+   "a": [
+    "1, 3, 5",
+    "1, 3, 4",
+    "1, 2, 5",
+    "3, 5, 6"
+   ],
+   "e": "Google Docs, Microsoft 365 va Zoom tayyor ilova sifatida taqdim etiladi; EC2, Compute Engine va Azure VM esa IaaS xizmatlari."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Axborot xavfsizligining asosiy uchligi (CIA) tarkibiga kiruvchi xossalarni tanlang. 1) ko'chuvchanlik; 2) foydalanish imkoniyati; 3) yaxlitlik; 4) unumdorlik; 5) konfidensiallik; 6) masshtablanuvchanlik",
+   "a": [
+    "2, 3, 5",
+    "3, 5, 6",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "CIA — Confidentiality (konfidensiallik), Integrity (yaxlitlik), Availability (foydalanish imkoniyati)."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Bulutli xizmat modellarini ularning mazmuni bilan moslashtiring: 1) PaaS; 2) IaaS; 3) FaaS; 4) SaaS va a) alohida funksiyalarni hodisa yuz berganda serversiz ishga tushirish; b) virtual serverlar, tarmoq va disklarni ijaraga olish; c) ilovani ishlab chiqish va joylashtirish platformasi, OT va muhitni provayder boshqaradi; d) tayyor ilovadan brauzer orqali obuna asosida foydalanish",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "IaaS — infratuzilma, PaaS — platforma, SaaS — tayyor dastur, FaaS — serversiz funksiyalar xizmati."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Tarmoq diagnostikasi buyruqlarini ularning vazifasi bilan moslashtiring: 1) ping; 2) ipconfig; 3) nslookup; 4) tracert va a) paket yo'lidagi marshrutizatorlar ketma-ketligini ko'rsatish; b) uzel bilan aloqa mavjudligi va javob vaqtini tekshirish; c) kompyuterning IP manzili, maskasi va shlyuzini ko'rsatish; d) domen nomiga mos IP manzilni DNS serverdan so'rash",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "ipconfig — tarmoq sozlamalari, ping — aloqa tekshiruvi, tracert — marshrut, nslookup — DNS so'rovi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Zararli dastur turlarini ularning xususiyati bilan moslashtiring: 1) tarmoq chuvalchangi; 2) troyan; 3) shifrlovchi (ransomware); 4) virus va a) tarmoq orqali foydalanuvchi ishtirokisiz mustaqil ko'payadi; b) boshqa fayllarga o'z kodini yozib, ular ishga tushganda tarqaladi; c) fayllarni shifrlab, ularni qaytarish uchun to'lov talab qiladi; d) foydali dastur niqobida yashirin zararli funksiyani bajaradi",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Virus fayllarga yopishadi, chuvalchang mustaqil tarqaladi, troyan niqoblanadi, ransomware esa shifrlab to'lov talab qiladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Windows boshqaruv vositalarini ularning vazifasi bilan moslashtiring: 1) Disk boshqaruvi; 2) Qurilmalar dispetcheri; 3) Hodisalarni ko'rish (Event Viewer); 4) Tizim konfiguratsiyasi (msconfig) va a) yuklanish parametrlari va xizmatlarni boshqarish; b) drayveri o'rnatilmagan yoki nosoz qurilmalarni aniqlash; c) tizim va ilovalar xatolari jurnalini ko'rish; d) disk bo'limlarini yaratish, formatlash va harf belgilash",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Qurilmalar dispetcheri — apparat va drayverlar, Event Viewer — jurnallar, Disk boshqaruvi — bo'limlar, msconfig — yuklanish va xizmatlar."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kriptografik vositalarni ularning tavsifi bilan moslashtiring: 1) SHA-256; 2) AES; 3) elektron raqamli imzo; 4) RSA va a) ma'lumot yaxlitligini tekshirish uchun qat'iy uzunlikdagi \"barmoq izi\" hosil qiluvchi funksiya; b) ochiq kalitli asimmetrik shifrlash algoritmi; c) hujjat muallifini va o'zgartirilmaganini tasdiqlovchi rekvizit; d) simmetrik blokli shifrlash algoritmi",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "AES — simmetrik shifr, RSA — asimmetrik, SHA-256 — xesh funksiya, ERI — muallifni va yaxlitlikni tasdiqlash vositasi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Zaxira nusxalash turlarini ularning tavsifi bilan moslashtiring: 1) ko'zgu (mirror); 2) differensial; 3) inkremental; 4) to'liq va a) oxirgi istalgan turdagi nusxadan keyin o'zgargan fayllar; b) manbaning aynan sinxron nusxasi: manbada o'chirilgan fayl nusxadan ham o'chadi; c) tanlangan barcha ma'lumotlar har safar to'liq hajmda; d) oxirgi to'liq nusxadan keyin o'zgargan barcha fayllar",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Inkremental oxirgi har qanday nusxadan, differensial esa oxirgi to'liq nusxadan keyingi o'zgarishlarni saqlaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kompyuterda internet yo'qligini quyidan yuqoriga diagnostika qilish bosqichlarini tartiblang: 1) ipconfig bilan IP sozlamalarini ko'rish; 2) kabel ulanishi va port indikatorini tekshirish; 3) domen nomini (masalan, gov.uz) ping qilish; 4) tashqi IP manzilni (masalan, 8.8.8.8) ping qilish; 5) asosiy shlyuzni ping qilish",
+   "a": [
+    "2, 1, 5, 4, 3",
+    "2, 5, 1, 4, 3",
+    "1, 2, 5, 4, 3",
+    "2, 1, 4, 5, 3"
+   ],
+   "e": "Fizik ulanishdan boshlab, IP sozlamalari, lokal shlyuz, tashqi IP va oxirida DNS ishlashi ketma-ket tekshiriladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Shifrlovchi zararli dastur hodisasiga javob berish bosqichlarini to'g'ri tartibda joylashtiring: 1) tizimni zararli dasturdan tozalash yoki qayta o'rnatish; 2) ma'lumotlarni zaxira nusxadan tiklash; 3) zararlangan kompyuterni tarmoqdan ajratish; 4) hodisani aniqlash va qayd etish; 5) hodisa sabablarini tahlil qilib, profilaktik choralar belgilash",
+   "a": [
+    "4, 3, 1, 2, 5",
+    "3, 4, 1, 2, 5",
+    "4, 3, 2, 1, 5",
+    "4, 1, 3, 2, 5"
+   ],
+   "e": "Hodisaga javob: aniqlash, cheklash (ajratish), bartaraf etish, tiklash va xulosalar chiqarish tartibida boradi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Kompyuter yoqilgandan operatsion tizim yuklangunga qadar bo'lgan bosqichlarni tartiblang: 1) BIOS/UEFI sozlamalar bo'yicha yuklanish qurilmasini tanlaydi; 2) BIOS/UEFI POST orqali apparatni tekshiradi; 3) quvvat bloki tayyorlik signalini beradi va protsessor ishga tushadi; 4) OT yuklovchisi (bootloader) ishga tushadi; 5) OT yadrosi xotiraga yuklanib, drayverlar ishga tushadi",
+   "a": [
+    "3, 2, 1, 4, 5",
+    "2, 3, 1, 4, 5",
+    "3, 1, 2, 4, 5",
+    "3, 2, 4, 1, 5"
+   ],
+   "e": "Quvvat berilgach, POST bajariladi, yuklanish qurilmasi tanlanadi, yuklovchi ishga tushadi va u OT yadrosini yuklaydi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Elektron raqamli imzoni yaratish va tekshirish bosqichlarini tartiblang: 1) xesh jo'natuvchining yopiq kaliti yordamida imzoga aylantiriladi; 2) hujjat imzo bilan birga yuboriladi; 3) jo'natuvchi hujjatning xeshini hisoblaydi; 4) qabul qiluvchi imzoni jo'natuvchining ochiq kaliti bilan tekshirib, o'zi hisoblagan xesh bilan solishtiradi",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Imzo hujjat xeshidan yopiq kalit bilan hosil qilinadi, tekshirishda esa ochiq kalit va qayta hisoblangan xesh ishlatiladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Ta'lim muassasasining ma'lumotlarini bulutli xizmatga ko'chirish bosqichlarini to'g'ri tartibda joylashtiring: 1) ehtiyojlar va ma'lumotlar maxfiylik darajasini tahlil qilish; 2) ma'lumotlarni bulutga ko'chirish; 3) cheklangan guruhda sinov (pilot) o'tkazish; 4) provayder va xizmat modelini tanlash",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Avval talablar tahlil qilinadi, keyin provayder tanlanib, sinovdan o'tkaziladi va shundan so'ng ma'lumotlar to'liq ko'chiriladi."
+  },
+  {
+   "b": "Diagnostika dasturlari, bulutli xizmatlar va axborot xavfsizligi",
+   "q": "Qizib ketayotgan kompyuterning sovutish tizimiga xizmat ko'rsatish bosqichlarini tartiblang: 1) kompyuterni o'chirib, elektr tarmog'idan uzish; 2) yoqib, monitoring dasturida haroratni tekshirish; 3) korpus ichidagi changni siqilgan havo bilan tozalash; 4) radiatorni yechib, eski termopastani tozalash; 5) yangi termopastani yupqa qatlamda surtib, radiatorni o'rnatish",
+   "a": [
+    "1, 3, 4, 5, 2",
+    "1, 4, 3, 5, 2",
+    "3, 1, 4, 5, 2",
+    "1, 3, 5, 4, 2"
+   ],
+   "e": "Xavfsizlik uchun tok uziladi, chang tozalanadi, termopasta almashtiriladi va natija harorat monitoringi bilan tekshiriladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "MS Word da 40 sahifalik uslubiy qo'llanma uchun avtomatik yangilanadigan mundarija yaratish kerak. Buning uchun avvalo nima qilinishi lozim?",
+   "a": [
+    "Bo'lim sarlavhalariga o'rnatilgan \"Sarlavha 1\", \"Sarlavha 2\" uslublarini qo'llash",
+    "Sarlavhalarni qalin shrift va kattaroq o'lcham bilan qo'lda formatlash",
+    "Har bir sarlavhadan keyin sahifa uzilishini qo'yib, sahifalarni raqamlash",
+    "Sarlavhalarni alohida jadvalga ko'chirib, sahifa raqamlarini yonma-yon yozish"
+   ],
+   "e": "Avtomatik mundarija sarlavha uslublariga (darajalariga) tayanadi; qo'lda formatlangan matn mundarijaga kirmaydi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Word hujjatining faqat 5-sahifasi (keng jadval) albom yo'nalishida, qolgan sahifalar esa kitob yo'nalishida bo'lishi kerak. Qanday amal bajariladi?",
+   "a": [
+    "5-sahifadan oldin va keyin \"keyingi sahifadan\" bo'lim uzilishlarini qo'yib, faqat shu bo'limni albom qilish",
+    "5-sahifadan oldin va keyin oddiy sahifa uzilishini qo'yib, butun hujjatni albom qilish",
+    "Jadvalni 90° ga burilgan matn maydoniga joylashtirib, sahifa yo'nalishini o'zgartirmaslik",
+    "5-sahifani alohida hujjatga ko'chirib, chop etishda qo'lda joyiga qo'yish"
+   ],
+   "e": "Sahifa yo'nalishi bo'lim darajasida sozlanadi, shuning uchun alohida bo'lim yaratish kerak; oddiy sahifa uzilishi bo'lim hosil qilmaydi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel dagi ro'yxat asosida 200 nafar talabaning har biriga ism-sharifi va guruhi yozilgan alohida taklifnoma tayyorlash kerak. Word ning qaysi imkoniyati bu ishni avtomatlashtiradi?",
+   "a": [
+    "Pochta birlashmasi (Mail Merge)",
+    "Tuzatishlarni kuzatish (Track Changes)",
+    "Hujjatlarni taqqoslash (Compare)",
+    "Tezkor qismlar (Quick Parts)"
+   ],
+   "e": "Pochta birlashmasi shablon hujjatga ma'lumotlar manbasidagi har bir yozuvni qo'yib, individual nusxalar yaratadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Hamkasb Word dagi dastur matniga o'zgartishlar kiritdi; muallif har bir o'zgartishni alohida ko'rib, qabul qilish yoki rad etishni xohlaydi. Hamkasb tahrir qilishdan oldin qaysi rejimni yoqishi kerak edi?",
+   "a": [
+    "Tuzatishlarni kuzatish (Track Changes)",
+    "Faqat o'qish uchun himoya",
+    "Hujjatni PDF ga eksport qilish",
+    "Avtomatik saqlash (AutoSave)"
+   ],
+   "e": "Tuzatishlarni kuzatish rejimida har bir kiritish va o'chirish belgilanib, keyin ular alohida qabul yoki rad etiladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Word matnida \"25 kg\" ifodasi qator oxirida bo'linib, \"25\" bir qatorda, \"kg\" keyingi qatorda qolmoqda. Buni qanday bartaraf etish to'g'ri?",
+   "a": [
+    "Son va birlik orasiga bo'linmas probel (Ctrl+Shift+Probel) qo'yish",
+    "Son va birlik orasidagi probelni olib tashlab, ularni qo'shib yozish",
+    "Qator oxirida Enter bosib, ifodani keyingi qatorga o'tkazish",
+    "Butun xatboshiga \"qatorlarni ajratmaslik\" sozlamasini qo'llash"
+   ],
+   "e": "Bo'linmas probel ikki so'zni bitta qatorda ushlab turadi va hujjat qayta formatlansa ham to'g'ri ishlaydi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel da C2 yacheykaga =B2*$E$1 formulasi yozilib, C10 gacha pastga nusxalandi. C10 dagi formula qanday ko'rinishda bo'ladi?",
+   "a": [
+    "=B10*$E$1",
+    "=B10*$E$9",
+    "=B2*$E$1",
+    "=B10*E10"
+   ],
+   "e": "Nisbiy havola B2 qator bo'yicha siljib B10 ga aylanadi, absolyut havola $E$1 esa o'zgarmaydi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel da C3 yacheykadagi =$A3*B$1 formulasi D5 yacheykaga nusxalandi. D5 dagi formula qaysi?",
+   "a": [
+    "=$A5*C$1",
+    "=$A5*C$3",
+    "=$B5*C$1",
+    "=$A3*B$1"
+   ],
+   "e": "Ustun 1 taga, qator 2 taga siljiydi: $A3 da faqat qator o'zgarib $A5, B$1 da faqat ustun o'zgarib C$1 bo'ladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel da C1 yacheykadagi =A1+B1 formulasi E3 yacheykaga nusxalandi. E3 dagi formula qaysi?",
+   "a": [
+    "=C3+D3",
+    "=A3+B3",
+    "=C1+D1",
+    "=A1+B1"
+   ],
+   "e": "Nisbiy havolalar 2 ustun o'ngga va 2 qator pastga siljiydi: A1→C3, B1→D3."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "B2:B31 diapazonida 30 nafar talabaning baholari (2, 3, 4, 5) joylashgan. \"5\" baho olganlar sonini hisoblaydigan formula qaysi?",
+   "a": [
+    "=COUNTIF(B2:B31;5)",
+    "=COUNT(B2:B31;5)",
+    "=SUMIF(B2:B31;5)",
+    "=COUNTA(B2:B31)"
+   ],
+   "e": "COUNTIF diapazondagi shartga mos yacheykalarni sanaydi; SUMIF ularni qo'shadi, COUNT va COUNTA esa shartsiz sanaydi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "B2 yacheykada 70 soni turibdi. =IF(B2>=86;\"a'lo\";IF(B2>=71;\"yaxshi\";IF(B2>=56;\"qoniqarli\";\"qoniqarsiz\"))) formulasi qanday natija beradi?",
+   "a": [
+    "qoniqarli",
+    "yaxshi",
+    "qoniqarsiz",
+    "a'lo"
+   ],
+   "e": "70 ≥ 86 va 70 ≥ 71 shartlari bajarilmaydi, 70 ≥ 56 bajariladi, shuning uchun \"qoniqarli\" qaytadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "=VLOOKUP(A2;Narxlar!A:C;3;FALSE) formulasidagi oxirgi FALSE argumenti nimani belgilaydi?",
+   "a": [
+    "Qidirilayotgan qiymatning aniq mosligi topilishi, topilmasa #N/A qaytishini",
+    "Natija 3-ustundan emas, oxirgi ustundan olinishini",
+    "Qidiruv jadvalning birinchi qatoridan gorizontal bajarilishini",
+    "Topilgan qiymat raqam emas, matn sifatida qaytarilishini"
+   ],
+   "e": "FALSE (0) aniq moslikni talab qiladi; TRUE bo'lsa saralangan ustunda taqribiy moslik qidiriladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "A1:A5 diapazonida mos ravishda 4; 6; bo'sh yacheyka; \"besh\" (matn); 8 qiymatlari bor. =AVERAGE(A1:A5) formulasi natijasi qanday?",
+   "a": [
+    "6",
+    "3,6",
+    "4,5",
+    "#VALUE!"
+   ],
+   "e": "AVERAGE bo'sh va matnli yacheykalarni hisobga olmaydi: (4 + 6 + 8)/3 = 6."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "A2 yacheykada 01.09.2025, B2 yacheykada 25.12.2025 sanasi kiritilgan. =B2-A2 formulasi (umumiy son formatida) qanday natija beradi?",
+   "a": [
+    "115",
+    "116",
+    "114",
+    "3,8"
+   ],
+   "e": "Excel sanalarni kunlar tartib raqami sifatida saqlaydi: sentabr qolgani 29, oktabr 31, noyabr 30 va dekabr 25 kun — jami 115."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Uch guruh davomatining 12 oy davomidagi o'zgarishini bitta diagrammada taqqoslash kerak. Qaysi diagramma turi eng mos keladi?",
+   "a": [
+    "Har bir guruh alohida chiziq bilan ko'rsatilgan chiziqli grafik",
+    "Har bir guruh uchun alohida doiraviy diagramma",
+    "Barcha oylar yig'indisini ko'rsatuvchi bitta doiraviy diagramma",
+    "Nuqtali (sochma) diagramma, o'qlarsiz"
+   ],
+   "e": "Vaqt bo'yicha dinamikani bir necha qatorda taqqoslash uchun chiziqli grafik eng aniq vosita; doiraviy diagramma faqat ulushlarni ko'rsatadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Reyting qaydnomasida 56 dan past ballar avtomatik ravishda qizil rangda ajralib turishi, ball tuzatilganda esa rang o'z-o'zidan olinishi kerak. Excel ning qaysi vositasi ishlatiladi?",
+   "a": [
+    "Shartli formatlash",
+    "Ma'lumotlarni tekshirish",
+    "Avtofiltr",
+    "Formatni nusxalash cho'tkasi"
+   ],
+   "e": "Shartli formatlash yacheyka qiymatiga bog'liq holda formatni avtomatik qo'llaydi va qiymat o'zgarsa format ham yangilanadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "600 qatorli talabalar ro'yxatidan faqat \"KT-21\" guruhi talabalarini vaqtincha ko'rsatish, qolgan qatorlarni esa o'chirmasdan yashirish kerak. Qaysi vosita mos?",
+   "a": [
+    "Avtofiltr",
+    "Saralash",
+    "Yig'ma jadval",
+    "Shartli formatlash"
+   ],
+   "e": "Filtr shartga mos kelmaydigan qatorlarni o'chirmasdan vaqtincha yashiradi; saralash esa faqat tartibni o'zgartiradi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Katta jadvalni pastga aylantirganda ustun nomlari yozilgan birinchi qator doim ekranda ko'rinib turishi kerak. Qaysi buyruq ishlatiladi?",
+   "a": [
+    "Ko'rinish → Sohalarni mahkamlash (Freeze Panes)",
+    "Ko'rinish → Oynani bo'lish (Split)",
+    "Uy → Yacheykalarni birlashtirish",
+    "Sahifa razmetkasi → Sarlavhalarni chop etish"
+   ],
+   "e": "Freeze Panes tanlangan qator va ustunlarni aylantirishda qotirib qo'yadi; \"Sarlavhalarni chop etish\" faqat bosmaga ta'sir qiladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Minglab qatorli xarajatlar jadvalidan bo'limlar va oylar kesimida yig'indilarni tez hisoblab, kesimlarni sichqoncha bilan almashtirib ko'rish kerak. Qaysi vosita eng samarali?",
+   "a": [
+    "Yig'ma jadval (PivotTable)",
+    "Har bir bo'lim uchun alohida SUMIF formulalari",
+    "Ma'lumotlarni bo'limlar bo'yicha saralash",
+    "Oraliq yig'indilar uchun qo'lda formula yozish"
+   ],
+   "e": "Yig'ma jadval katta hajmdagi ma'lumotlarni maydonlarni sudrash orqali turli kesimlarda tez guruhlab, umumlashtiradi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "PowerPoint taqdimotidagi 35 ta slaydning barchasiga kollej logotipini bir xil joyga qo'yish va shriftlarni birdaniga o'zgartirish kerak. Eng to'g'ri yo'l qaysi?",
+   "a": [
+    "Slaydlar namunasini (Slide Master) tahrirlash",
+    "Har bir slaydga logotipni nusxalab qo'yish",
+    "Slaydlar saralovchisi rejimida barcha slaydlarni belgilab, rasm qo'shish",
+    "Logotipni fon rasmi sifatida faqat birinchi slaydga o'rnatish"
+   ],
+   "e": "Slaydlar namunasiga kiritilgan o'zgartish shu maketdan foydalanuvchi barcha slaydlarga avtomatik qo'llanadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "PowerPoint slaydidagi ro'yxat bandlari ma'ruzachi sichqonchani bosganda birin-ketin paydo bo'lishi kerak. Qaysi vosita qo'llaniladi?",
+   "a": [
+    "Bandlarga kirish animatsiyasini \"bosilganda\" parametri bilan qo'llash",
+    "Slaydga \"o'tish\" (transition) effektini qo'llash",
+    "Har bir bandni alohida slaydga joylashtirib, giperhavola qo'shish",
+    "Slayd fonini bandlar soniga qarab o'zgartirish"
+   ],
+   "e": "Animatsiya slayd ichidagi obyektlarning paydo bo'lishini boshqaradi, o'tish effekti esa butun slayd almashinuviga tegishli."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Taqdimot vaqtida ma'ruzachi o'z noutbukida izohlar, keyingi slayd va taymerni, auditoriya esa proyektorda faqat joriy slaydni ko'rishi kerak. Qaysi rejim yoqiladi?",
+   "a": [
+    "Ma'ruzachi rejimi (Presenter View)",
+    "Slaydlar saralovchisi rejimi",
+    "Izohlar sahifasi rejimi",
+    "O'qish rejimi (Reading View)"
+   ],
+   "e": "Ma'ruzachi rejimi ikki ekran bilan ishlab, ma'ruzachiga yordamchi ma'lumotni, auditoriyaga faqat slaydni ko'rsatadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Nostandart shrift bilan tayyorlangan taqdimot boshqa kompyuterda ochilganda matn boshqa shriftga almashib, maket buzildi. Buning oldini olish uchun nima qilish kerak edi?",
+   "a": [
+    "Saqlash parametrlarida shriftlarni faylga joylashtirish (Embed fonts) ni yoqish",
+    "Taqdimotni .pptx o'rniga eski .ppt formatida saqlash",
+    "Barcha matnlarni WordArt obyektiga aylantirib, rangini o'zgartirish",
+    "Slaydlar namunasida shrift o'lchamini kattalashtirish"
+   ],
+   "e": "Shriftlarni joylashtirish ularni faylga qo'shadi va taqdimot shrift o'rnatilmagan kompyuterda ham to'g'ri ko'rinadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Access da \"Talabalar\" va \"Baholar\" jadvallari orasida ma'lumotlar yaxlitligini ta'minlash bilan bir-ko'p bog'lanish o'rnatilgan, kaskadli o'chirish yoqilmagan. Baholari mavjud talabani o'chirishga urinilsa nima bo'ladi?",
+   "a": [
+    "Access o'chirishga ruxsat bermaydi, chunki bog'langan yozuvlar mavjud",
+    "Talaba o'chiriladi, uning baholari esa egasiz holda qoladi",
+    "Talaba bilan birga uning barcha baholari avtomatik o'chiriladi",
+    "Talaba o'chiriladi va baholari boshqa talabaga o'tkaziladi"
+   ],
+   "e": "Ma'lumotlar yaxlitligi \"yetim\" yozuvlar paydo bo'lishiga yo'l qo'ymaydi; kaskadli o'chirishsiz asosiy yozuv o'chirilmaydi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Access so'rovida \"Ball\" maydoniga Between 71 And 85 sharti yozildi. Qaysi yozuvlar tanlanadi?",
+   "a": [
+    "Bali 71 dan 85 gacha bo'lgan, chegaraviy qiymatlar ham kiradigan yozuvlar",
+    "Bali 71 dan katta va 85 dan kichik, chegaralar kirmaydigan yozuvlar",
+    "Bali faqat 71 yoki faqat 85 ga teng bo'lgan yozuvlar",
+    "Bali 71 dan kichik yoki 85 dan katta bo'lgan yozuvlar"
+   ],
+   "e": "Between ... And operatori ikkala chegarani ham o'z ichiga oladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Access jadvalida telefon raqamlari +998 90 123 45 67 ko'rinishida saqlanishi kerak. Bu maydon uchun qaysi ma'lumot turi to'g'ri?",
+   "a": [
+    "Qisqa matn (Short Text)",
+    "Son (Number)",
+    "Hisoblagich (AutoNumber)",
+    "Pul birligi (Currency)"
+   ],
+   "e": "Telefon raqami ustida arifmetik amal bajarilmaydi va unda \"+\" va probellar bor, shuning uchun u matn sifatida saqlanadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Access so'rovida \"Familiya\" maydoniga Like \"A*\" sharti yozildi. Natijada qaysi yozuvlar chiqadi?",
+   "a": [
+    "Familiyasi \"A\" harfi bilan boshlanadigan yozuvlar",
+    "Familiyasi \"A\" harfi bilan tugaydigan yozuvlar",
+    "Familiyasida qayerdadir \"A\" harfi uchraydigan yozuvlar",
+    "Familiyasi aynan \"A*\" matniga teng yozuvlar"
+   ],
+   "e": "Like operatorida * istalgan belgilar ketma-ketligini bildiradi, shuning uchun \"A*\" — A bilan boshlanuvchi qiymatlar."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Kollej logotipi ham vizitkada, ham bino peshtoqidagi katta bannerda sifat yo'qotmasdan ishlatilishi kerak. Logotip qaysi ko'rinishda tayyorlanishi lozim?",
+   "a": [
+    "Vektor grafikada (masalan, SVG yoki CorelDRAW formatida)",
+    "Yuqori aniqlikdagi JPEG rastr tasvirda",
+    "256 rangli GIF formatidagi tasvirda",
+    "BMP formatidagi siqilmagan rastr tasvirda"
+   ],
+   "e": "Vektor tasvir matematik obyektlardan iborat va istalgan o'lchamga sifat yo'qotmasdan masshtablanadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Tipografiyada chop etiladigan buklet maketi tayyorlanmoqda. Grafik dasturda hujjatning rang modelini qanday tanlash to'g'ri?",
+   "a": [
+    "CMYK, chunki bosma bo'yoqlarning aralashishiga asoslangan",
+    "RGB, chunki monitorda ranglar yorqinroq ko'rinadi",
+    "Grayscale, chunki bosmada ranglar avtomatik tiklanadi",
+    "Indekslangan 256 rang, chunki fayl hajmi kichik bo'ladi"
+   ],
+   "e": "Bosmada subtraktiv CMYK modeli ishlatiladi, RGB esa ekranda nur chiqarishga asoslangan additiv model."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "10×15 sm o'lchamdagi fotosuratni 300 dpi sifatda chop etish uchun tasvirning minimal piksel o'lchami qancha bo'lishi kerak?",
+   "a": [
+    "≈ 1181×1772 piksel",
+    "3000×4500 piksel",
+    "762×1143 piksel",
+    "≈ 591×886 piksel"
+   ],
+   "e": "1 dyuym = 2,54 sm: 10/2,54·300 ≈ 1181 va 15/2,54·300 ≈ 1772 piksel."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Quyidagi Excel formulalaridan qaysilari xatolik qiymatini qaytaradi? 1) =ROUND(2,567;1); 2) =\"5\"+2; 3) =\"besh\"+2; 4) =10/0; 5) =SUM(4;6); 6) =SUMM(A1:A3)",
+   "a": [
+    "3, 4, 6",
+    "2, 4, 6",
+    "2, 3, 6",
+    "1, 3, 4"
+   ],
+   "e": "=10/0 #DIV/0!, noto'g'ri nomli funksiya #NAME?, \"besh\"+2 esa #VALUE! beradi; \"5\"+2 da Excel matnni songa aylantirib 7 qaytaradi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel da =COUNT(A1:A6) formulasi diapazondagi qaysi qiymatlarni hisobga oladi? 1) 3,5 soni; 2) bo'sh yacheyka; 3) 12.03.2025 sanasi; 4) 25 soni; 5) matn sifatida kiritilgan \"25\"; 6) \"yo'q\" matni",
+   "a": [
+    "1, 3, 4",
+    "1, 4, 5",
+    "2, 3, 4",
+    "3, 5, 6"
+   ],
+   "e": "COUNT faqat sonli qiymatlarni sanaydi; Excel sanani ham tartib raqami ko'rinishidagi son sifatida saqlaydi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Quyidagi grafik fayl formatlaridan qaysilari rastr formatlar hisoblanadi? 1) AI; 2) CDR; 3) PNG; 4) SVG; 5) BMP; 6) JPEG",
+   "a": [
+    "3, 5, 6",
+    "3, 4, 5",
+    "2, 3, 6",
+    "1, 5, 6"
+   ],
+   "e": "BMP, PNG va JPEG piksellar matritsasi sifatida saqlanadi; SVG, CDR va AI vektor formatlar."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "PowerPoint taqdimotini namoyish qilishda ishlatiladigan klavishlar vazifasi bo'yicha to'g'ri fikrlarni tanlang. 1) Esc — namoyishni tugatish; 2) B — ekranni vaqtincha qoraytirish; 3) F7 — keyingi slaydga o'tish; 4) Shift+F5 — namoyishni joriy slayddan boshlash; 5) Ctrl+S — namoyishni boshlash; 6) F5 — namoyishni boshidan boshlash",
+   "a": [
+    "1, 2, 4, 6",
+    "3, 4, 5, 6",
+    "1, 2, 4, 5",
+    "1, 2, 3, 6"
+   ],
+   "e": "F5, Shift+F5, B va Esc namoyishni boshqaradi; F7 imloni tekshirish, Ctrl+S esa saqlash buyrug'i."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "MS Word dagi klavishlar birikmasi va ularning vazifasi bo'yicha to'g'ri juftliklarni tanlang. 1) Ctrl+B — qalin shrift; 2) Ctrl+E — markaz bo'yicha tekislash; 3) Ctrl+H — matn tagiga chizish; 4) Ctrl+I — kursiv; 5) Ctrl+P — yangi hujjat yaratish; 6) Ctrl+Enter — sahifa uzilishi",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 5, 6",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6"
+   ],
+   "e": "Ctrl+P chop etish oynasini, Ctrl+H esa topish va almashtirish oynasini ochadi; qolgan juftliklar to'g'ri."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel da to'g'ri yozilgan yacheyka yoki diapazon havolalarini tanlang. 1) 4B; 2) $$B4; 3) B$4; 4) Varaq2!D7; 5) A1:C5; 6) $B$4",
+   "a": [
+    "3, 4, 5, 6",
+    "1, 3, 5, 6",
+    "2, 3, 4, 5",
+    "1, 4, 5, 6"
+   ],
+   "e": "Havola avval ustun, keyin qator bilan yoziladi, $ belgisi har biridan oldin bir martadan qo'yiladi, boshqa varaqqa esa \"Varaq!\" orqali murojaat qilinadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel xatolik kodlarini ularning sababi bilan moslashtiring: 1) #REF!; 2) #NAME?; 3) #DIV/0!; 4) #N/A va a) formula havola qilgan yacheyka o'chirib yuborilgan; b) qidiruv funksiyasi izlangan qiymatni topmadi; c) nolga bo'lishga urinish; d) funksiya nomi noto'g'ri yozilgan yoki tanilmagan",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "#DIV/0! — nolga bo'lish, #REF! — yaroqsiz havola, #NAME? — noma'lum nom, #N/A — qiymat topilmadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "MS Access obyektlarini ularning vazifasi bilan moslashtiring: 1) jadval; 2) so'rov; 3) hisobot; 4) shakl va a) ma'lumotlarni qulay interfeys orqali kiritish va ko'rish; b) ma'lumotlarni qator va maydonlarda saqlash; c) ma'lumotlarni bosmaga tayyor, guruhlangan ko'rinishda chiqarish; d) shartlar bo'yicha ma'lumotlarni tanlash va hisoblash",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Jadval saqlaydi, so'rov tanlaydi, shakl kiritish uchun, hisobot esa chop etish uchun xizmat qiladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Grafik formatlarni ularning asosiy xususiyati bilan moslashtiring: 1) PNG; 2) SVG; 3) GIF; 4) JPEG va a) XML asosidagi masshtablanuvchi vektor format; b) 256 ranggacha palitrali, oddiy animatsiyani qo'llovchi format; c) yo'qotishli siqish bilan fotosuratlar uchun keng qo'llaniladigan format; d) shaffoflikni qo'llab-quvvatlovchi, yo'qotishsiz siqiladigan rastr format",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "JPEG — yo'qotishli foto formati, PNG — shaffof va yo'qotishsiz, GIF — 256 rang va animatsiya, SVG — vektor format."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel funksiyalarini ularning vazifasi bilan moslashtiring: 1) SUMIF; 2) COUNTA; 3) CONCATENATE; 4) VLOOKUP va a) jadvalning birinchi ustunidan qiymatni izlab, mos qatordagi ma'lumotni qaytarish; b) bo'sh bo'lmagan yacheykalar sonini hisoblash; c) shartga mos yacheykalar qiymatlarini qo'shish; d) bir nechta matn qatorini bitta qatorga birlashtirish",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "SUMIF — shartli yig'indi, VLOOKUP — vertikal qidiruv, COUNTA — bo'sh bo'lmaganlar soni, CONCATENATE — matnlarni birlashtirish."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "PowerPoint ko'rinish rejimlarini ularning vazifasi bilan moslashtiring: 1) Slaydlar saralovchisi; 2) O'qish rejimi; 3) Oddiy rejim; 4) Izohlar sahifasi va a) slaydlarni tahrirlashning asosiy ish rejimi; b) taqdimotni dastur oynasi ichida namoyish qilish; c) ma'ruzachi izohlarini slayd bilan birga ko'rish va chop etish; d) slaydlarni kichik ko'rinishda ko'rib, tartibini o'zgartirish",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Oddiy rejim — tahrirlash, saralovchi — tartiblash, izohlar sahifasi — izohlar, o'qish rejimi — oyna ichida namoyish."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Word da pochta birlashmasi orqali taklifnomalar tayyorlash bosqichlarini to'g'ri tartibda joylashtiring: 1) natijalarni oldindan ko'rib chiqish; 2) hujjat turini (xatlar) tanlash; 3) qabul qiluvchilar ro'yxati sifatida Excel faylini tanlash; 4) birlashtirishni yakunlab, chop etish; 5) birlashma maydonlarini (ism, guruh) hujjatga joylash",
+   "a": [
+    "2, 3, 5, 1, 4",
+    "3, 2, 5, 1, 4",
+    "2, 5, 3, 1, 4",
+    "2, 3, 1, 5, 4"
+   ],
+   "e": "Avval hujjat turi va ma'lumotlar manbasi tanlanadi, so'ng maydonlar qo'yilib, natija ko'rib chiqiladi va birlashtirish yakunlanadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel da yig'ma jadval (PivotTable) yaratish bosqichlarini tartiblang: 1) qiymatlar uchun hisoblash turini (yig'indi, o'rtacha) sozlash; 2) manba ma'lumotlar diapazonini belgilash; 3) \"Qo'shish → Yig'ma jadval\" buyrug'ini tanlab, joylashuvni ko'rsatish; 4) maydonlarni \"Qatorlar\", \"Ustunlar\" va \"Qiymatlar\" sohalariga sudrash",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Diapazon belgilanib yig'ma jadval qo'shiladi, maydonlar joylashtiriladi va keyin hisoblash turi sozlanadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "MS Access da o'quv ma'lumotlar bazasini yaratish bosqichlarini to'g'ri tartibda joylashtiring: 1) jadvallar orasida bog'lanishlar o'rnatish; 2) jadvallar, maydon turlari va birlamchi kalitlarni belgilash; 3) shakllar orqali ma'lumotlarni kiritish; 4) bo'sh ma'lumotlar bazasi faylini yaratish; 5) so'rovlar va hisobotlar tuzish",
+   "a": [
+    "4, 2, 1, 3, 5",
+    "4, 1, 2, 3, 5",
+    "2, 4, 1, 3, 5",
+    "4, 2, 3, 1, 5"
+   ],
+   "e": "Baza fayli yaratilib, jadvallar loyihalanadi, bog'lanishlar o'rnatiladi, ma'lumot kiritiladi va shundan so'ng so'rov va hisobotlar tuziladi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Excel da diagramma qurish bosqichlarini tartiblang: 1) diagramma sarlavhasi va o'qlar nomlarini qo'shish; 2) diagramma uchun ma'lumotlar diapazonini belgilash; 3) ranglar va shriftlarni formatlash; 4) \"Qo'shish\" menyusidan mos diagramma turini tanlash",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Ma'lumot belgilanib diagramma turi tanlanadi, so'ng sarlavha va o'q nomlari qo'shilib, oxirida formatlanadi."
+  },
+  {
+   "b": "MS Office dasturlar paketi, grafik dasturlar, MS Excel, PowerPoint va MS Access",
+   "q": "Dars uchun PowerPoint taqdimotini tayyorlash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) slaydlarni matn, rasm va diagrammalar bilan to'ldirish; 2) yagona dizayn va slaydlar namunasini sozlash; 3) animatsiyalarni qo'shib, taqdimotni sinab ko'rish; 4) taqdimot maqsadi va auditoriyasini aniqlash; 5) slaydlar tuzilmasini (reja) tuzish",
+   "a": [
+    "4, 5, 2, 1, 3",
+    "4, 2, 5, 1, 3",
+    "5, 4, 2, 1, 3",
+    "4, 5, 1, 2, 3"
+   ],
+   "e": "Maqsad aniqlanib, reja tuziladi, dizayn tanlanadi, mazmun to'ldiriladi va oxirida animatsiyalar qo'shilib, sinov o'tkaziladi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Operatsion tizimning asosiy vazifasi qaysi javobda to'liq ifodalangan?",
+   "a": [
+    "Apparat resurslarini boshqarish va foydalanuvchi hamda dasturlar uchun ular bilan ishlash muhitini yaratish",
+    "Foydalanuvchi hujjatlarini tahrirlash, formatlash va chop etishga tayyorlash",
+    "Kompyuterni zararli dasturlardan himoyalash va ularning signaturalarini yangilash",
+    "Tarmoq orqali veb-sahifalarni yuklab, ularni foydalanuvchiga ko'rsatish"
+   ],
+   "e": "OT protsessor, xotira, qurilmalar va fayllarni boshqaradi hamda amaliy dasturlar ishlashi uchun muhit yaratadi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Mikroyadroli operatsion tizim arxitekturasining monolit yadroga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Drayverlar va xizmatlar yadrodan tashqarida ishlagani uchun ulardan birining nosozligi butun tizimni to'xtatmaydi",
+    "Barcha xizmatlar yadro ichida bo'lgani uchun komponentlar o'rtasidagi murojaat eng tez bajariladi",
+    "Yadro hajmi katta bo'lgani sababli qurilmalarning barcha drayverlari oldindan o'rnatilgan bo'ladi",
+    "Foydalanuvchi dasturlari to'g'ridan-to'g'ri apparatga murojaat qila olgani uchun unumdorlik oshadi"
+   ],
+   "e": "Mikroyadroda faqat eng zarur funksiyalar yadroda qoladi, qolganlari alohida jarayonlarda ishlab, ishonchlilikni oshiradi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Brauzer osilib qolganida ham foydalanuvchi musiqa tinglash va matn terishni davom ettira oldi, chunki OT protsessor vaqtini dasturlar orasida majburan taqsimlaydi. Bu qanday ko'p vazifalilik turi?",
+   "a": [
+    "Siqib chiqaruvchi (preemptive) ko'p vazifalilik",
+    "Kooperativ (hamkorlikdagi) ko'p vazifalilik",
+    "Paketli (batch) qayta ishlash rejimi",
+    "Bir vazifali real vaqt rejimi"
+   ],
+   "e": "Siqib chiqaruvchi rejimda OT o'zi vaqt kvantlarini taqsimlaydi va bitta dastur protsessorni egallab qola olmaydi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Ko'p dastur ochilib operativ xotira tugaganida OT xotiraning faol bo'lmagan qismlarini diskdagi maxsus faylga vaqtincha ko'chiradi. Bu mexanizm qanday ataladi?",
+   "a": [
+    "Virtual xotira (sahifalash fayli yoki swap)",
+    "Protsessorning kesh xotirasi",
+    "Diskni defragmentatsiyalash",
+    "Operativ xotirani ikki kanalli rejimga o'tkazish"
+   ],
+   "e": "Virtual xotira RAM yetishmaganda diskdagi pagefile.sys yoki swap bo'limidan foydalanadi, ammo bu RAMga nisbatan sekin."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Fleshkada 20 GB bo'sh joy bor, ammo 6 GB li videofaylni unga ko'chirib bo'lmayapti. Fleshka FAT32 tizimida formatlangan. Muammoning sababi va yechimi qaysi?",
+   "a": [
+    "FAT32 da bitta fayl hajmi 4 GB dan oshmaydi; fleshkani exFAT yoki NTFS ga formatlash kerak",
+    "FAT32 fleshkaning faqat yarim hajmini ishlata oladi; diskni defragmentatsiya qilish kerak",
+    "Video fayllar FAT32 da shifrlanadi; faylni avval arxivlab ko'chirish kerak",
+    "FAT32 da 1000 tadan ortiq fayl saqlab bo'lmaydi; eski fayllarni o'chirish kerak"
+   ],
+   "e": "FAT32 ning bitta fayl uchun cheklovi 4 GB (aniqrog'i 4 GB − 1 bayt), exFAT va NTFS da bunday cheklov yo'q."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Serverdagi papkada har bir foydalanuvchi va guruh uchun alohida o'qish, yozish va o'zgartirish ruxsatlarini o'rnatish kerak. Windows ning qaysi fayl tizimi buni ta'minlaydi?",
+   "a": [
+    "NTFS",
+    "FAT32",
+    "exFAT",
+    "FAT16"
+   ],
+   "e": "NTFS kirish nazorati ro'yxatlari (ACL), jurnallash, shifrlash va siqishni qo'llaydi; FAT oilasida fayl darajasidagi ruxsatlar yo'q."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Tashqi disk ham Windows, ham macOS kompyuterlarida qo'shimcha dasturlarsiz o'qilishi va yozilishi, unda 4 GB dan katta fayllar saqlanishi kerak. Qaysi fayl tizimi eng mos?",
+   "a": [
+    "exFAT",
+    "NTFS",
+    "FAT32",
+    "ext4"
+   ],
+   "e": "exFAT ikkala OT da o'qish va yozishni qo'llaydi va katta fayllarga ruxsat beradi; macOS NTFS ga standart holatda yoza olmaydi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Ubuntu Linux o'rnatilayotganda tizim bo'limi uchun odatiy tanlanadigan jurnalli fayl tizimi qaysi?",
+   "a": [
+    "ext4",
+    "NTFS",
+    "exFAT",
+    "APFS"
+   ],
+   "e": "ext4 ko'pchilik Linux distributivlarida standart jurnalli fayl tizimi hisoblanadi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Elektr toki to'satdan o'chgandan keyin jurnalli fayl tizimi (NTFS, ext4) butun diskni uzoq tekshirmasdan tez tiklanadi. Buning sababi nimada?",
+   "a": [
+    "O'zgarishlar avval jurnalga yozilgani uchun tugallanmagan amallar jurnal bo'yicha yakunlanadi yoki bekor qilinadi",
+    "Jurnalli fayl tizimi har bir faylning to'liq zaxira nusxasini boshqa bo'limda saqlaydi",
+    "Jurnalli fayl tizimida ma'lumotlar operativ xotirada saqlanib, diskka umuman yozilmaydi",
+    "Jurnalli fayl tizimi tok o'chishini oldindan sezib, diskni avtomatik o'chiradi"
+   ],
+   "e": "Jurnallash metama'lumotlar o'zgarishini avval qayd etadi, shuning uchun tiklashda faqat jurnaldagi yozuvlar ko'rib chiqiladi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Diskdagi klaster hajmi 4 KB. Har biri 1 KB bo'lgan 10 ta fayl diskda jami qancha joy egallaydi?",
+   "a": [
+    "40 KB",
+    "10 KB",
+    "4 KB",
+    "14 KB"
+   ],
+   "e": "Har bir fayl kamida bitta butun klasterni egallaydi: 10 · 4 KB = 40 KB."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Linux da \"chmod 754 baho.sh\" buyrug'i bajarildi. Fayl egasi bilan bir guruhdagi foydalanuvchilar fayl bilan nima qila oladi?",
+   "a": [
+    "Faylni o'qiy va bajara oladi, ammo o'zgartira olmaydi",
+    "To'liq huquqqa ega: o'qish, yozish va ishga tushirish",
+    "Faqat ko'rish mumkin, ishga tushirish taqiqlangan",
+    "Faqat bajarish (x) huquqiga ega, o'qiy olmaydi"
+   ],
+   "e": "754 da guruh uchun 5 = r-x (o'qish va bajarish), egasi uchun 7 = rwx, boshqalar uchun 4 = r--."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Ubuntu da oddiy foydalanuvchi \"apt install gimp\" buyrug'ini bajarganda ruxsat yo'qligi haqida xabar oldi. To'g'ri yechim qaysi?",
+   "a": [
+    "Buyruqni administrator huquqi bilan: sudo apt install gimp ko'rinishida bajarish",
+    "Buyruqni katta harflar bilan: APT INSTALL GIMP ko'rinishida qayta yozish",
+    "Dastur faylini /home katalogiga ko'chirib, chmod 777 berish",
+    "Terminalni yopib, kompyuterni qayta yuklab buyruqni takrorlash"
+   ],
+   "e": "Paket o'rnatish tizim kataloglariga yozishni talab qiladi, buning uchun sudo orqali administrator huquqi olinadi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Linux terminalida joriy katalog /home/ali/docs. ../rasm/a.png nisbiy yo'liga mos keladigan absolyut yo'l qaysi?",
+   "a": [
+    "/home/ali/rasm/a.png",
+    "/home/ali/docs/rasm/a.png",
+    "/home/ali/a.png",
+    "/rasm/a.png"
+   ],
+   "e": "\"..\" bir pog'ona yuqoridagi katalogni (/home/ali) bildiradi, shundan keyin rasm/a.png qo'shiladi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "2016-yilda chiqarilgan kompyuterga Windows 11 o'rnatishda \"kompyuter tizim talablariga javob bermaydi\" degan xabar chiqdi, holbuki RAM va disk yetarli. Eng ehtimolli sabab qaysi?",
+   "a": [
+    "Kompyuterda TPM 2.0 moduli yoki UEFI Secure Boot qo'llab-quvvatlanmaydi",
+    "Kompyuterda 2 GB dan ortiq videoxotirali diskret videokarta yo'q",
+    "Qattiq disk NTFS emas, ext4 fayl tizimida formatlangan",
+    "Kompyuterda optik disk yurituvchisi o'rnatilmagan"
+   ],
+   "e": "Windows 11 ning majburiy talablari qatoriga TPM 2.0, UEFI va Secure Boot hamda qo'llab-quvvatlanadigan protsessor kiradi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Microsoft kompaniyasi Windows 10 ni qo'llab-quvvatlashni 2025-yil oktabrida yakunladi. Bu kollej kompyuterlari uchun amalda nimani anglatadi?",
+   "a": [
+    "Bepul xavfsizlik yangilanishlari chiqmaydi, shuning uchun yangi zaifliklar yopilmay qoladi",
+    "Windows 10 o'rnatilgan kompyuterlar shu sanadan boshlab umuman yuklanmaydi",
+    "Windows 10 dagi barcha dasturlar avtomatik ravishda o'chirib tashlanadi",
+    "Windows 10 litsenziyasi bekor qilinib, internetga ulanish bloklanadi"
+   ],
+   "e": "Qo'llab-quvvatlash tugagach tizim ishlashda davom etadi, ammo xavfsizlik yangilanishlari olmaydi va xavf ortadi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Kompyuterga 4 TB hajmli yangi disk o'rnatildi va uni to'liq bitta bo'lim sifatida ishlatish kerak. Qaysi bo'limlash sxemasi tanlanishi lozim?",
+   "a": [
+    "GPT",
+    "MBR",
+    "FAT32",
+    "Kengaytirilgan (extended) bo'lim"
+   ],
+   "e": "MBR sxemasi 2 TB gacha bo'lgan disklarni qo'llaydi, GPT esa ancha katta disklar va ko'p bo'limlarni qo'llab-quvvatlaydi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Xodimga pochta orqali PDF ikonali \"baholar.pdf.exe\" fayli keldi, Explorer esa uni \"baholar.pdf\" deb ko'rsatmoqda. Bu holat haqida to'g'ri xulosa qaysi?",
+   "a": [
+    "Bu bajariluvchi dastur; kengaytmalar yashirilgani uchun u hujjatga o'xshab ko'rinmoqda",
+    "Bu ikki formatli hujjat bo'lib, uni PDF dasturida xavfsiz ochish mumkin",
+    "Bu siqilgan PDF hujjat, uni ochish uchun avval arxivdan chiqarish kerak",
+    "Bu shifrlangan PDF hujjat, uni ochish uchun parol talab qilinadi"
+   ],
+   "e": "Haqiqiy kengaytma oxirgisi (.exe); ma'lum kengaytmalarni yashirish sozlamasi zararli dasturni hujjat sifatida niqoblash imkonini beradi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Jarayon (process) va oqim (thread) o'rtasidagi farq to'g'ri ko'rsatilgan javobni toping.",
+   "a": [
+    "Bitta jarayon ichidagi oqimlar umumiy xotira maydonini bo'lishadi, jarayonlar esa alohida xotira maydoniga ega",
+    "Oqim — diskda saqlangan dastur fayli, jarayon esa uning qisqartirilgan nusxasi",
+    "Jarayon faqat bitta oqimdan iborat bo'la oladi, oqim esa bir necha jarayonni boshqaradi",
+    "Oqimlar faqat Linux da, jarayonlar esa faqat Windows da mavjud"
+   ],
+   "e": "Oqim jarayonning bajarilish birligi bo'lib, bir jarayondagi oqimlar resurslarni umumiy ishlatadi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "1-jarayon printerni egallab skanerni kutmoqda, 2-jarayon esa skanerni egallab printerni kutmoqda; ikkalasi ham cheksiz kutib qoldi. Bu holat qanday ataladi?",
+   "a": [
+    "O'zaro blokirovka (deadlock)",
+    "Resurs uchun ochlik (starvation)",
+    "Kontekstni almashtirish",
+    "Xotiraning sizib chiqishi"
+   ],
+   "e": "Deadlock — har bir jarayon boshqasi egallagan resursni kutib, hech biri davom eta olmaydigan holat."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Kompyuter sinfidagi kompyuterlarda talabalar dasturlar o'rnata olmasligi va tizim sozlamalarini o'zgartira olmasligi kerak. Talabalar uchun qanday hisob qaydnomasi yaratiladi?",
+   "a": [
+    "Standart foydalanuvchi hisob qaydnomasi",
+    "Administrator hisob qaydnomasi",
+    "Ichki \"Administrator\" hisobining nusxasi",
+    "Barcha foydalanuvchilar uchun umumiy administrator hisobi"
+   ],
+   "e": "Standart hisob tizimga ta'sir qiluvchi o'zgarishlar uchun administrator tasdig'ini talab qiladi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Yangi rusumdagi printer kompyuterga ulandi, ammo OT uni tanimay, chop etish ishlamayapti. Birinchi navbatda nima o'rnatilishi kerak?",
+   "a": [
+    "Printer ishlab chiqaruvchisining shu OT versiyasiga mos drayveri",
+    "Printer uchun yangi BIOS mikrodasturi",
+    "Ofis dasturlarining yangi versiyasi",
+    "Printer nomi bilan atalgan yangi foydalanuvchi hisobi"
+   ],
+   "e": "Drayver OT ga qurilma bilan qanday ishlashni \"o'rgatuvchi\" dastur bo'lib, usiz qurilma to'liq ishlamaydi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Videokarta drayveri yangilangandan keyin Windows oddiy rejimda yuklanmay qoldi. To'g'ri harakat qaysi?",
+   "a": [
+    "Xavfsiz rejimda yuklanib, drayverni oldingi versiyaga qaytarish yoki tiklash nuqtasidan foydalanish",
+    "Diskni darhol formatlab, Windows ni yangidan o'rnatish",
+    "BIOS da protsessor chastotasini oshirib, qayta yuklash",
+    "Videokartani ona platadan chiqarib, boshqa kompyuterga o'rnatish"
+   ],
+   "e": "Xavfsiz rejim faqat asosiy drayverlar bilan yuklanadi va muammoli drayverni qaytarish imkonini beradi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Nima uchun SSD diskni muntazam defragmentatsiya qilish tavsiya etilmaydi?",
+   "a": [
+    "SSD da murojaat vaqti ma'lumot joylashuviga deyarli bog'liq emas, ortiqcha yozish esa resursini kamaytiradi",
+    "SSD da fayllar faqat ketma-ket yoziladi, shuning uchun u hech qachon fragmentatsiyalanmaydi",
+    "Defragmentatsiya SSD dagi barcha ma'lumotlarni o'chirib yuboradi",
+    "SSD ni defragmentatsiya qilish faqat Linux da mumkin, Windows da esa taqiqlangan"
+   ],
+   "e": "HDD da fragmentatsiya bosh harakatini ko'paytiradi, SSD da esa bunday mexanika yo'q; OT SSD uchun TRIM amalini bajaradi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "64 bitli Windows 11 o'rnatilgan kompyuterda eski 32 bitli o'quv dasturini ishga tushirish kerak. Qaysi fikr to'g'ri?",
+   "a": [
+    "32 bitli dastur odatda moslik qatlami (WOW64) orqali ishlaydi, aksincha 64 bitli dastur 32 bitli OT da ishlamaydi",
+    "32 bitli dastur 64 bitli OT da ishlamaydi, uni faqat 32 bitli OT da ishga tushirish mumkin",
+    "32 bitli dastur ishlashi uchun operativ xotirani 4 GB gacha kamaytirish kerak",
+    "32 bitli va 64 bitli dasturlar faqat ikkita alohida OT o'rnatilganda ishlaydi"
+   ],
+   "e": "64 bitli Windows 32 bitli ilovalarni WOW64 quyi tizimi orqali bajaradi, 32 bitli OT esa 64 bitli kodni bajara olmaydi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Kollej Linux yadrosini o'zgartirib, o'z distributivini yaratdi va uni boshqa ta'lim muassasalariga tarqatmoqchi. GPL litsenziyasi bo'yicha qaysi shart bajarilishi kerak?",
+   "a": [
+    "O'zgartirilgan yadro bilan birga uning manba kodini ham GPL shartlarida taqdim etish",
+    "Linux yadrosini o'zgartirish uchun mualliflardan pullik ruxsat sotib olish",
+    "Distributivni faqat yopiq kodli, tijorat litsenziyasi ostida tarqatish",
+    "O'zgartirilgan versiyani tarqatishdan oldin uni Windows bilan mos qilish"
+   ],
+   "e": "GPL erkin o'zgartirish va tarqatishga ruxsat beradi, ammo tarqatilgan hosila ishning manba kodi ham ochiq bo'lishini talab qiladi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Quyidagi fayl tizimlaridan qaysilari jurnalli (journaling) fayl tizimi hisoblanadi? 1) exFAT; 2) HFS+ (Mac OS Extended, jurnalli); 3) FAT32; 4) ext2; 5) NTFS; 6) ext4",
+   "a": [
+    "2, 5, 6",
+    "3, 5, 6",
+    "1, 2, 6",
+    "2, 4, 5"
+   ],
+   "e": "NTFS, ext4 va jurnalli HFS+ o'zgarishlarni jurnalga yozadi; FAT32, exFAT va ext2 da jurnal yo'q."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Quyidagi operatsion tizimlardan qaysilari Unix oilasiga mansub yoki Unixsimon tizimlar? 1) FreeBSD; 2) MS-DOS; 3) macOS; 4) Ubuntu; 5) Windows 11; 6) Android",
+   "a": [
+    "1, 3, 4, 6",
+    "3, 4, 5, 6",
+    "1, 2, 3, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "Ubuntu va Android Linux yadrosiga, macOS va FreeBSD esa BSD/Unix an'anasiga asoslangan; Windows va MS-DOS boshqa oilaga mansub."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Operatsion tizim bajaradigan funksiyalarni tanlang. 1) operativ xotirani taqsimlash; 2) fayl tizimini boshqarish; 3) qurilmalarni drayverlar orqali boshqarish; 4) jarayonlarni rejalashtirish; 5) jadvaldagi formulalarni hisoblash; 6) matnni imlo bo'yicha tekshirish",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4, 6",
+    "1, 2, 3, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Jarayon, xotira, fayl va qurilmalarni boshqarish OT vazifasi; imlo tekshirish va formulalar amaliy dasturlarga tegishli."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Linux da faylning ruxsatlari -rwxr-x--- ko'rinishida. To'g'ri fikrlarni tanlang. 1) ruxsatlarning sakkizlik ko'rinishi 750; 2) guruh a'zolari faylga yozishi mumkin; 3) boshqa foydalanuvchilar faylni o'qiy oladi; 4) guruh a'zolari faylni bajarishi mumkin; 5) fayl egasi uni o'zgartira oladi",
+   "a": [
+    "1, 4, 5",
+    "3, 4, 5",
+    "1, 2, 4",
+    "1, 3, 5"
+   ],
+   "e": "rwx (7) egasi uchun, r-x (5) guruh uchun, --- (0) boshqalar uchun, ya'ni 750."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Linux buyruqlarini ularning vazifasi bilan moslashtiring: 1) mkdir; 2) chmod; 3) ls -l; 4) pwd va a) yangi katalog yaratish; b) katalog tarkibini batafsil ro'yxat ko'rinishida chiqarish; c) fayl ruxsatlarini o'zgartirish; d) joriy katalogning to'liq yo'lini ko'rsatish",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "pwd — joriy katalog yo'li, ls -l — batafsil ro'yxat, chmod — ruxsatlar, mkdir — katalog yaratish."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Fayl tizimlarini ular asosan qo'llaniladigan muhit bilan moslashtiring: 1) FAT32; 2) ext4; 3) NTFS; 4) APFS va a) zamonaviy macOS va iOS qurilmalari; b) Windows tizim disklari; c) Linux tizim bo'limlari; d) eski qurilmalar bilan mos kichik fleshka va xotira kartalari",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "NTFS — Windows, ext4 — Linux, APFS — Apple qurilmalari, FAT32 — keng moslikka ega olinadigan tashuvchilar."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Operatsion tizimlarni ularning turi bilan moslashtiring: 1) Android; 2) FreeRTOS; 3) ChromeOS; 4) Windows Server va a) asosiy ishni brauzer va bulutli ilovalar orqali bajaruvchi yengil OT; b) qat'iy belgilangan vaqtda javobni kafolatlovchi real vaqt OT; c) sensorli mobil qurilmalar uchun Linux yadroli OT; d) domen, fayl va katalog xizmatlarini ko'rsatuvchi server OT",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "FreeRTOS — real vaqt OT, Windows Server — server OT, Android — mobil OT, ChromeOS — bulutga yo'naltirilgan OT."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Windows klavishlar birikmalarini ularning vazifasi bilan moslashtiring: 1) Win+E; 2) Win+D; 3) Ctrl+Shift+Esc; 4) Win+L va a) Explorer (Provodnik) ni ochish; b) Vazifalar dispetcherini ochish; c) kompyuterni qulflash; d) barcha oynalarni yig'ib, ish stolini ko'rsatish",
+   "a": [
+    "1-a, 2-d, 3-b, 4-c",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Win+L — qulflash, Win+E — Explorer, Win+D — ish stoli, Ctrl+Shift+Esc — Vazifalar dispetcheri."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "64 bitli Windows dagi kataloglarni ularning vazifasi bilan moslashtiring: 1) C:\\Windows\\System32; 2) C:\\Users\\Ali; 3) C:\\Program Files; 4) C:\\Program Files (x86) va a) foydalanuvchining profil va shaxsiy papkalari; b) OT ning asosiy tizim fayllari va kutubxonalari; c) 32 bitli dasturlar o'rnatiladigan katalog; d) 64 bitli dasturlar o'rnatiladigan katalog",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "System32 — tizim fayllari, Program Files — 64 bitli, Program Files (x86) — 32 bitli dasturlar, Users — foydalanuvchi profillari."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Windows versiyalarini chiqarilish tartibida joylashtiring: 1) Windows XP; 2) Windows 8; 3) Windows Vista; 4) Windows 10; 5) Windows 7",
+   "a": [
+    "1, 3, 5, 2, 4",
+    "1, 5, 3, 2, 4",
+    "3, 1, 5, 2, 4",
+    "1, 3, 2, 5, 4"
+   ],
+   "e": "XP (2001), Vista (2007), 7 (2009), 8 (2012), 10 (2015)."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Operatsion tizimlarning paydo bo'lish tarixini xronologik tartibda joylashtiring: 1) MS-DOS; 2) Windows 95; 3) UNIX; 4) Android; 5) Linux yadrosining birinchi versiyasi",
+   "a": [
+    "3, 1, 5, 2, 4",
+    "1, 3, 5, 2, 4",
+    "3, 1, 2, 5, 4",
+    "3, 5, 1, 2, 4"
+   ],
+   "e": "UNIX (1969–1971), MS-DOS (1981), Linux (1991), Windows 95 (1995), Android (2008)."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Kompyuterga Windows ni o'rnatish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) fleshkadan yuklanib, o'rnatuvchini ishga tushirish; 2) drayverlar va yangilanishlarni o'rnatish; 3) tizim fayllarini nusxalash va foydalanuvchi hisobini yaratish; 4) diskni bo'limlarga ajratib, o'rnatish uchun bo'limni tanlash; 5) BIOS/UEFI da yuklanish tartibini o'rnatish fleshkasiga o'zgartirish",
+   "a": [
+    "5, 1, 4, 3, 2",
+    "1, 5, 4, 3, 2",
+    "5, 4, 1, 3, 2",
+    "5, 1, 3, 4, 2"
+   ],
+   "e": "Avval yuklanish manbasi tanlanadi, o'rnatuvchi ishga tushiriladi, disk tayyorlanadi, tizim o'rnatiladi va oxirida drayverlar qo'yiladi."
+  },
+  {
+   "b": "Operatsion tizimlar, ularning turlari, versiyalari va fayl tizimlari",
+   "q": "Linux serverga yangi disk ulab, undan foydalanish bosqichlarini to'g'ri tartibda joylashtiring: 1) lsblk bilan yangi diskni aniqlash; 2) mkdir bilan montaj nuqtasi uchun katalog yaratish; 3) mount buyrug'i bilan bo'limni katalogga ulash; 4) mkfs.ext4 bilan bo'limda fayl tizimi yaratish; 5) fdisk yordamida diskda bo'lim yaratish",
+   "a": [
+    "1, 5, 4, 2, 3",
+    "1, 4, 5, 2, 3",
+    "5, 1, 4, 2, 3",
+    "1, 5, 2, 3, 4"
+   ],
+   "e": "Disk aniqlanadi, bo'limlanadi, fayl tizimi yaratiladi, montaj nuqtasi tayyorlanadi va bo'lim ulanadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Onlayn video dars translyatsiyasida kechikishning kam bo'lishi muhim, ayrim paketlarning yo'qolishi esa tasvirda sezilmas uzilish bilan cheklanadi. Bunday oqim uchun qaysi transport protokoli ko'proq mos?",
+   "a": [
+    "UDP",
+    "TCP",
+    "ICMP",
+    "ARP"
+   ],
+   "e": "UDP ulanish o'rnatmaydi va yo'qolgan paketni qayta so'ramaydi, shuning uchun real vaqtdagi oqimlarda kechikish kam bo'ladi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "TCP protokolining ma'lumotlarni ishonchli yetkazishi asosan nimaga asoslanadi?",
+   "a": [
+    "Segmentlarni raqamlash, qabul qilinganini tasdiqlash va yo'qolganlarini qayta yuborishga",
+    "Har bir paketni bir vaqtning o'zida bir necha marshrut bo'ylab yuborishga",
+    "Ma'lumotlarni majburiy ravishda TLS yordamida shifrlab uzatishga",
+    "Paketlarni faqat optik tolali liniyalar orqali yo'naltirishga"
+   ],
+   "e": "TCP tartib raqamlari, tasdiqlar (ACK) va qayta uzatish mexanizmi orqali ma'lumotlarni to'liq va tartib bilan yetkazadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Administrator uyidan kollejdagi Linux serverni buyruqlar qatori orqali boshqarmoqchi; parol va buyruqlar shifrlangan holda uzatilishi shart. Qaysi protokol ishlatiladi?",
+   "a": [
+    "SSH",
+    "Telnet",
+    "FTP",
+    "SNMP"
+   ],
+   "e": "SSH (22-port) masofaviy terminal seansini shifrlaydi, Telnet esa barcha ma'lumotlarni, jumladan parolni ochiq uzatadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Windows serverning grafik ish stoliga boshqa kompyuterdan masofadan ulanib, uni oynada boshqarish kerak. Odatda qaysi protokol qo'llaniladi?",
+   "a": [
+    "RDP",
+    "SMTP",
+    "SSH",
+    "NTP"
+   ],
+   "e": "Remote Desktop Protocol (3389-port) Windows ning masofaviy grafik ish stoli protokoli."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Brauzerda sayt IP manzili orqali ochilmoqda, ammo domen nomi kiritilganda \"sayt topilmadi\" xatosi chiqmoqda. Qaysi xizmat ishlamayotgani ehtimoli yuqori?",
+   "a": [
+    "DNS",
+    "DHCP",
+    "ARP",
+    "NAT"
+   ],
+   "e": "DNS domen nomini IP manzilga o'giradi; IP orqali ochilishi tarmoq ishlayotganini, nom bo'yicha ochilmasligi esa DNS muammosini ko'rsatadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Kompyuter tarmoqqa ulanganda 169.254.17.5 ko'rinishidagi manzil oldi va boshqa kompyuterlar bilan aloqa qila olmayapti. Bu nimani bildiradi?",
+   "a": [
+    "Kompyuter DHCP serverdan manzil ololmay, o'ziga avtomatik ravishda link-local manzil bergan",
+    "Kompyuterga provayder tomonidan ommaviy (public) IP manzil berilgan",
+    "Kompyuter VPN orqali kollej tarmog'iga muvaffaqiyatli ulangan",
+    "DNS server kompyuterning nomini noto'g'ri manzilga o'girgan"
+   ],
+   "e": "169.254.0.0/16 — APIPA manzillari bo'lib, DHCP server javob bermaganda OT tomonidan avtomatik tayinlanadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Lokal tarmoqda kompyuter ma'lum IP manzilli qurilmaga kadr yuborishdan oldin uning MAC manzilini qaysi protokol yordamida aniqlaydi?",
+   "a": [
+    "ARP",
+    "DNS",
+    "DHCP",
+    "ICMP"
+   ],
+   "e": "ARP keng eshittirish so'rovi orqali IP manzilga mos MAC manzilni aniqlaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "ping utilitasi uzel bilan aloqani tekshirishda qaysi protokol xabarlaridan foydalanadi?",
+   "a": [
+    "ICMP (Echo Request va Echo Reply)",
+    "TCP (SYN va ACK segmentlari)",
+    "UDP (53-port so'rovlari)",
+    "ARP (keng eshittirish so'rovlari)"
+   ],
+   "e": "ping ICMP Echo Request yuborib, Echo Reply javobini va uning vaqtini o'lchaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Talaba kollej saytidagi havolani bosganda \"404 Not Found\" javobi chiqdi. Bu holat nimani anglatadi?",
+   "a": [
+    "Server ishlayapti, ammo so'ralgan manzildagi resurs serverda topilmadi",
+    "Server ichki xatolik tufayli so'rovni bajara olmadi",
+    "Foydalanuvchida bu resursni ko'rish uchun ruxsat yo'q",
+    "Domen nomini IP manzilga o'girishda DNS xatosi yuz berdi"
+   ],
+   "e": "4xx kodlar mijoz so'rovi bilan bog'liq: 404 — resurs topilmadi; 500 — server xatosi, 403 — ruxsat yo'q."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "HTTP va HTTPS protokollarining asosiy farqi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "HTTPS trafikni TLS orqali shifrlaydi va server haqiqiyligini sertifikat bilan tasdiqlaydi",
+    "HTTPS sahifalarni siqib, yuklanish tezligini ikki barobar oshiradi",
+    "HTTPS faqat fayl yuklash uchun, HTTP esa faqat sahifa ko'rish uchun ishlatiladi",
+    "HTTPS UDP protokoli ustida, HTTP esa TCP protokoli ustida ishlaydi"
+   ],
+   "e": "HTTPS — HTTP ning TLS ustidagi shakli bo'lib, maxfiylik, yaxlitlik va server autentifikatsiyasini ta'minlaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "O'qituvchi pochtasini ham telefonda, ham kompyuterda o'qiydi; xatlar serverda saqlanib qolishi va o'qilgan/o'qilmagan holati barcha qurilmalarda bir xil ko'rinishi kerak. Pochta mijozida qaysi qabul qilish protokoli tanlanadi?",
+   "a": [
+    "IMAP",
+    "POP3",
+    "SMTP",
+    "FTP"
+   ],
+   "e": "IMAP xatlarni serverda saqlab, papka va holatlarni qurilmalar o'rtasida sinxronlaydi; POP3 esa odatda xatlarni bitta qurilmaga yuklab oladi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Pochta mijozi kiruvchi xatlarni muammosiz qabul qilmoqda, ammo yangi xat yuborishda xatolik chiqmoqda. Mijozning qaysi sozlamalarini tekshirish kerak?",
+   "a": [
+    "Chiquvchi pochta serveri — SMTP sozlamalarini",
+    "Kiruvchi pochta serveri — IMAP sozlamalarini",
+    "DNS serverining manzilini",
+    "Kompyuterning MAC manzilini"
+   ],
+   "e": "Xat yuborish SMTP orqali amalga oshadi, qabul qilish esa IMAP yoki POP3 orqali; ular alohida sozlanadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "SMTP protokoli dastlab faqat 7 bitli matnni uzatishga mo'ljallangan. Xatga rasm va hujjat fayllarini biriktirish qaysi standart orqali amalga oshiriladi?",
+   "a": [
+    "MIME",
+    "SNMP",
+    "MQTT",
+    "LDAP"
+   ],
+   "e": "MIME xat tarkibini qismlarga ajratib, ikkilik fayllarni matnli kodlash (masalan, Base64) orqali uzatish imkonini beradi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Veb-sayt fayllarini serverga yuklashda FTP o'rniga SFTP dan foydalanish tavsiya etiladi. Buning asosiy sababi nima?",
+   "a": [
+    "FTP login, parol va fayllarni shifrlanmagan holda uzatadi, SFTP esa SSH orqali shifrlaydi",
+    "SFTP fayllarni avtomatik siqib, hajmini o'n barobar kamaytiradi",
+    "FTP faqat 1 MB gacha bo'lgan fayllarni uzatishga imkon beradi",
+    "SFTP ulanish uchun login va parol talab qilmaydi"
+   ],
+   "e": "SFTP SSH protokoli ustida ishlab, autentifikatsiya va fayl uzatishni to'liq shifrlaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "TCP/IP modelining qaysi sathi OSI modelining seans, taqdimot va ilova sathlariga mos keladi?",
+   "a": [
+    "Ilova sathi",
+    "Transport sathi",
+    "Internet sathi",
+    "Tarmoq kirish sathi"
+   ],
+   "e": "TCP/IP ning ilova sathi OSI dagi yuqori uchta sathning vazifalarini birlashtiradi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Bitta IP manzilli serverda bir vaqtda veb-server va pochta serveri ishlamoqda. Kelgan paket qaysi dasturga tegishli ekanligi nima bo'yicha aniqlanadi?",
+   "a": [
+    "Transport sarlavhasidagi qabul qiluvchi port raqami bo'yicha",
+    "Kadr sarlavhasidagi jo'natuvchining MAC manzili bo'yicha",
+    "IP sarlavhasidagi paketning yashash vaqti (TTL) bo'yicha",
+    "Paketning umumiy hajmi bo'yicha"
+   ],
+   "e": "IP manzil uzelni, port raqami esa undagi aniq xizmatni (masalan, 443 yoki 25) aniqlaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "2001:0db8:0000:0000:0000:0000:0000:0001 IPv6 manzilining qisqartirilgan to'g'ri yozuvi qaysi?",
+   "a": [
+    "2001:db8::1",
+    "2001:db8:0:1",
+    "2001:db8::0001::",
+    "21:db8::1"
+   ],
+   "e": "Har bir guruhdagi boshlang'ich nollar tashlanadi va ketma-ket nol guruhlar bir marta \"::\" bilan almashtiriladi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Serverlar soatlari bir necha daqiqaga farq qilgani uchun xavfsizlik jurnallaridagi hodisalarni taqqoslash qiyinlashdi, ayrim sertifikat tekshiruvlari ham xato bermoqda. Qaysi protokol bu muammoni hal qiladi?",
+   "a": [
+    "NTP",
+    "SNMP",
+    "SMTP",
+    "TFTP"
+   ],
+   "e": "NTP tarmoqdagi qurilmalar soatini aniq vaqt manbai bilan sinxronlaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Administrator kollejdagi barcha kommutator va printerlarning holati, portlari yuklamasi va xatolarini markazlashgan holda kuzatib bormoqchi. Qaysi protokol bu maqsadga mo'ljallangan?",
+   "a": [
+    "SNMP",
+    "SMTP",
+    "DHCP",
+    "RDP"
+   ],
+   "e": "SNMP tarmoq qurilmalaridan holat va statistika ma'lumotlarini yig'ish hamda ularni boshqarish uchun ishlatiladi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Xodim uyidan kollejning ichki tarmog'idagi hujjatlar serveriga xavfsiz ulanishi kerak, server esa internetga ochiq qo'yilmagan. Qaysi texnologiya qo'llaniladi?",
+   "a": [
+    "VPN (virtual xususiy tarmoq)",
+    "VLAN (virtual lokal tarmoq)",
+    "NAT (manzillarni o'zgartirish)",
+    "CDN (kontent yetkazish tarmog'i)"
+   ],
+   "e": "VPN ochiq internet ustida shifrlangan tunnel yaratib, masofadagi foydalanuvchini ichki tarmoqqa ulaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Kollejda veb-trafikni keshlash, foydalanuvchilar murojaatlarini jurnalga yozish va ta'limga aloqasiz saytlarni filtrlash uchun foydalanuvchilar va internet o'rtasida qaysi server o'rnatiladi?",
+   "a": [
+    "Proksi-server",
+    "DHCP server",
+    "Fayl serveri",
+    "Pochta serveri"
+   ],
+   "e": "Proksi-server mijozlar nomidan so'rov yuborib, javoblarni keshlaydi va kirishni filtrlaydi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Zamonaviy HTTP/3 protokoli qaysi transport asosida ishlaydi?",
+   "a": [
+    "UDP ustida ishlovchi QUIC protokoli asosida",
+    "Faqat TCP ustida, TLS 1.2 bilan",
+    "Bevosita IP ustida, transport sathisiz",
+    "SCTP protokoli asosida"
+   ],
+   "e": "HTTP/3 ulanish o'rnatish kechikishini kamaytirish uchun UDP ustidagi QUIC protokolidan foydalanadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Qabul kampaniyasi kunlarida kollej portaliga yuklama 10 barobar ortadi, qolgan vaqtda esa past bo'ladi. Bulutli hisoblashning qaysi xususiyati bu vaziyatda xarajatlarni maqbullashtiradi?",
+   "a": [
+    "Tez elastiklik: resurslar yuklamaga qarab avtomatik oshiriladi va kamaytiriladi",
+    "Resurslarni jismoniy serverga bir marta, eng yuqori yuklama bo'yicha sotib olish",
+    "Ma'lumotlarni faqat mahalliy disklarda saqlab, internetdan uzib qo'yish",
+    "Bulutdagi barcha resurslar uchun yil davomida qat'iy to'lov qilish"
+   ],
+   "e": "Elastiklik va o'lchanadigan xizmat tufayli faqat amalda ishlatilgan resurs uchun to'lanadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Bulutdagi virtual serverning narxi soatiga 0,05 $. Server 30 kun davomida uzluksiz ishlasa, qancha to'lov qilinadi?",
+   "a": [
+    "36 $",
+    "1,5 $",
+    "1,2 $",
+    "360 $"
+   ],
+   "e": "0,05 · 24 · 30 = 36 $."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Bulut provayderi xizmatning oylik ishlash kafolatini (SLA) 99,9% deb belgilagan. 30 kunlik oyda ruxsat etilgan maksimal ishlamay qolish vaqti taxminan qancha?",
+   "a": [
+    "43,2 daqiqa",
+    "4,32 daqiqa",
+    "7,2 soat",
+    "8,76 soat"
+   ],
+   "e": "30 · 24 · 60 = 43 200 daqiqaning 0,1% i — 43,2 daqiqa."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Quyidagilardan qaysilari bulutli hisoblashning asosiy xususiyatlari hisoblanadi? 1) jismoniy serverni mijoz binosiga o'rnatish majburiyati; 2) faqat bir martalik umrbod litsenziya asosida ishlash; 3) tez elastiklik; 4) talab bo'yicha o'z-o'ziga xizmat ko'rsatish; 5) keng tarmoq orqali kirish imkoniyati; 6) resurslarni umumiy pulga birlashtirish",
+   "a": [
+    "3, 4, 5, 6",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Bulutli hisoblashning asosiy xususiyatlari: o'z-o'ziga xizmat, keng tarmoq kirishi, resurslar puli, tez elastiklik va o'lchanadigan xizmat."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Odatda TCP protokoli ustida ishlaydigan ilova protokollarini tanlang. 1) SSH; 2) SMTP; 3) oddiy DNS so'rovi; 4) DHCP; 5) HTTP/1.1; 6) TFTP",
+   "a": [
+    "1, 2, 5",
+    "2, 3, 5",
+    "1, 2, 4",
+    "1, 5, 6"
+   ],
+   "e": "HTTP/1.1, SMTP va SSH ishonchli TCP ulanishini talab qiladi; oddiy DNS so'rovi, DHCP va TFTP esa UDP dan foydalanadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "TCP/IP modelining ilova sathida ishlovchi protokollarni tanlang. 1) SMTP; 2) DNS; 3) Ethernet; 4) IP; 5) HTTP; 6) TCP",
+   "a": [
+    "1, 2, 5",
+    "1, 4, 5",
+    "1, 2, 6",
+    "2, 3, 5"
+   ],
+   "e": "HTTP, DNS va SMTP ilova protokollari; IP internet sathiga, TCP transport sathiga, Ethernet esa tarmoq kirish sathiga tegishli."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Standart port raqamlarini xizmatlar bilan moslashtiring: 1) 443; 2) 22; 3) 53; 4) 25 va a) DNS; b) SSH; c) SMTP; d) HTTPS",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "22 — SSH, 25 — SMTP, 53 — DNS, 443 — HTTPS."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "DNS yozuvlari turlarini ularning vazifasi bilan moslashtiring: 1) MX; 2) A; 3) CNAME; 4) AAAA va a) bir domen nomini boshqa nomning taxallusi sifatida belgilaydi; b) domen nomini IPv6 manzilga bog'laydi; c) domen nomini IPv4 manzilga bog'laydi; d) domen uchun pochta serverini ko'rsatadi",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "A — IPv4, AAAA — IPv6, MX — pochta almashinuvchisi, CNAME — kanonik nom (taxallus)."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Bulutli xizmatlarni ularning turi bilan moslashtiring: 1) Amazon EC2; 2) Amazon S3; 3) Cloudflare CDN; 4) Google Workspace va a) obyektli ma'lumotlar saqlash xizmati; b) kontentni foydalanuvchiga yaqin serverlardan yetkazish tarmog'i; c) virtual server (hisoblash) xizmati; d) pochta, hujjatlar va kalendardan iborat ofis SaaS paketi",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "S3 — obyektli saqlash, EC2 — virtual serverlar, Google Workspace — ofis SaaS, Cloudflare — CDN xizmati."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "TCP ulanishini o'rnatish (uch bosqichli qo'l siqish) va ma'lumot uzatish ketma-ketligini tartiblang: 1) mijoz ACK segmentini yuboradi; 2) server SYN-ACK segmenti bilan javob beradi; 3) ma'lumotlar uzatish boshlanadi; 4) mijoz SYN segmentini yuboradi",
+   "a": [
+    "4, 2, 1, 3",
+    "2, 4, 1, 3",
+    "4, 1, 2, 3",
+    "4, 2, 3, 1"
+   ],
+   "e": "Ulanish SYN, SYN-ACK va ACK almashinuvi bilan o'rnatiladi, shundan keyin ma'lumot uzatiladi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "DHCP orqali kompyuterga IP manzil berish bosqichlarini tartiblang: 1) server tasdiq (Acknowledge) yuboradi; 2) mijoz tarmoqqa izlash (Discover) xabarini tarqatadi; 3) server taklif (Offer) yuboradi; 4) mijoz taklif qilingan manzilni so'raydi (Request)",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "DHCP jarayoni DORA: Discover, Offer, Request, Acknowledge."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Brauzerga https://kollej.uz manzili kiritilgandan keyin sahifa ochilguncha bo'lgan bosqichlarni tartiblang: 1) brauzer HTTP GET so'rovini yuboradi; 2) server javobini olib, brauzer sahifani chizadi; 3) serverning 443-portiga TCP ulanish va TLS seans o'rnatiladi; 4) DNS orqali domen nomiga mos IP manzil aniqlanadi",
+   "a": [
+    "4, 3, 1, 2",
+    "3, 4, 1, 2",
+    "4, 1, 3, 2",
+    "4, 3, 2, 1"
+   ],
+   "e": "Avval nom manzilga o'giriladi, ulanish va shifrlangan seans o'rnatiladi, so'ng so'rov yuborilib, javob ko'rsatiladi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Elektron xatning jo'natuvchidan qabul qiluvchiga yetib borish bosqichlarini tartiblang: 1) xat qabul qiluvchi serverga SMTP orqali uzatiladi; 2) qabul qiluvchi pochta mijozi xatni IMAP yoki POP3 orqali oladi; 3) jo'natuvchi mijoz xatni SMTP orqali o'z pochta serveriga yuboradi; 4) jo'natuvchi server DNS dan qabul qiluvchi domenning MX yozuvini so'raydi",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Xat SMTP orqali o'z serveriga, MX yozuvi bo'yicha qabul qiluvchi serverga yetkaziladi va u yerdan IMAP/POP3 bilan olinadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "HTTPS ulanishida TLS seansini o'rnatish bosqichlarini soddalashtirilgan ko'rinishda tartiblang: 1) server javob berib, o'z sertifikatini yuboradi; 2) mijoz sertifikatning ishonchliligini tekshiradi; 3) mijoz qo'llaydigan shifrlash usullari bilan salomlashuv (ClientHello) yuboradi; 4) shifrlangan ma'lumot almashinuvi boshlanadi; 5) tomonlar sessiya kalitlarini kelishib oladi",
+   "a": [
+    "3, 1, 2, 5, 4",
+    "1, 3, 2, 5, 4",
+    "3, 2, 1, 5, 4",
+    "3, 1, 5, 2, 4"
+   ],
+   "e": "ClientHello dan keyin server sertifikat yuboradi, mijoz uni tekshiradi, kalitlar kelishiladi va shifrlangan almashinuv boshlanadi."
+  },
+  {
+   "b": "Tarmoq protokollari, ishlash texnologiyasi va bulutli xizmat provayderlari",
+   "q": "Bulutli platformada virtual server yaratib, unga ulanish bosqichlarini tartiblang: 1) ma'lumot markazi mintaqasini tanlash; 2) serverni ishga tushirib, unga SSH orqali ulanish; 3) tarmoq va xavfsizlik guruhida ochiladigan portlarni sozlash; 4) virtual mashina turi (CPU, RAM) va OT obrazini tanlash; 5) provayderda hisob qaydnomasi yaratish",
+   "a": [
+    "5, 1, 4, 3, 2",
+    "1, 5, 4, 3, 2",
+    "5, 4, 1, 3, 2",
+    "5, 1, 3, 4, 2"
+   ],
+   "e": "Hisob yaratilgach mintaqa, server turi va obraz tanlanadi, tarmoq qoidalari sozlanadi va server ishga tushirilib, unga ulaniladi."
+  }
+ ]
+}

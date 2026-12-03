@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Elektr o'lchash asboblari va elektr o'lchashlar",
+ "turi": "maxsus",
+ "manba": "Elektr o'lchash asboblari va elektr o'lchashlar fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: 4 mazmun sohasi (Asosiy metrologik tushunchalar, o'lchash usullari va xatoliklar — 37,5%; Elektromexanik o'lchash asboblari — 25%; Elektr va magnit kattaliklarni o'lchash — 25%; Noelektrik kattaliklarni o'lchash, jumladan mikrokontrollerlar yordamida — 12,5%), kognitiv darajalar 20/60/20%, Y1–Y4 test turlari. Adabiyotlar: Baratov R.J., Mahmudov P.M., Djalilov A.U. «Elektr o'lchash asboblari va elektr o'lchash» (2017); «Metrologiya to'g'risida»gi O'zR Qonuni; O'zR St 8.010-93 «Metrologiya. Atamalar va ta'riflar»; Muhamedov B.E. «Metrologiya, texnologik parametrlarni o'lchash usullari va asboblari» (1991); Yakubov M.S., Jabbarov N.G., Amirov S.F. «Elektrotexnikaning nazariy asoslari va elektr o'lchashlar» (2002); Malinovskiy V.N. «Elektricheskie izmereniya» (1983)",
+ "kalit": "elektr o'lchash metrologiya xatolik aniqlik klassi ampermetr voltmetr vattmetr ko'prik ossillograf datchik mikrokontroller",
+ "savollar": [
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Aniqlik klassi 1,5 va o'lchash chegarasi 150 V bo'lgan voltmetr 60 V ni ko'rsatdi. Ushbu o'lchash natijasining eng katta nisbiy xatoligi qancha?",
+   "a": [
+    "±3,75 %",
+    "±1,5 %",
+    "±2,25 %",
+    "±0,6 %"
+   ],
+   "e": "Absolyut xatolik chegarasi 1,5·150/100 = 2,25 V, nisbiy xatolik esa 2,25/60·100 = 3,75 % ga teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Analog o'lchash asbobining keltirilgan xatoligi qanday aniqlanadi?",
+   "a": [
+    "Absolyut xatolikning normallovchi qiymatga (odatda o'lchash chegarasiga) nisbati, foizlarda",
+    "Absolyut xatolikning o'lchanayotgan kattalik haqiqiy qiymatiga nisbati, foizlarda",
+    "Bir necha o'lchash natijalari o'rtachasining haqiqiy qiymatdan chetlanishi, foizlarda",
+    "Ishchi asbob va namunaviy asbob ko'rsatishlari orasidagi farqning ikkilangan qiymati"
+   ],
+   "e": "Keltirilgan xatolik γ = Δ/X_N·100 % bo'lib, analog asboblarning aniqlik klassi aynan shu xatolik bilan me'yorlanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Tekshirilayotgan ampermetr 4,2 A ni, unga ketma-ket ulangan namunaviy ampermetr esa 4,0 A ni ko'rsatdi. Tekshirilayotgan asbobning absolyut xatoligi va shu nuqtadagi tuzatma mos ravishda nimaga teng?",
+   "a": [
+    "+0,2 A va −0,2 A",
+    "−0,2 A va +0,2 A",
+    "+0,2 A va +0,2 A",
+    "+5 % va −5 %"
+   ],
+   "e": "Absolyut xatolik Δ = 4,2 − 4,0 = +0,2 A, tuzatma esa xatolikka teng va qarama-qarshi ishorali, ya'ni −0,2 A."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Taxminan 200 V bo'lgan kuchlanishni nisbiy xatoligi 1 % dan oshmagan holda o'lchash talab qilinadi. Quyidagi voltmetrlardan qaysi biri bu talabni qanoatlantiradi?",
+   "a": [
+    "0,5 klass, 300 V",
+    "1,0 klass, 300 V",
+    "0,5 klass, 600 V",
+    "1,5 klass, 250 V"
+   ],
+   "e": "Faqat birinchi holatda nisbiy xatolik 0,5·300/200 = 0,75 % bo'lib, qolganlarida 1,5 % va undan ortiq chiqadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Sistematik xatolik deb qanday xatolikka aytiladi?",
+   "a": [
+    "Bir kattalikni takroriy o'lchashlarda o'zgarmas qoladigan yoki ma'lum qonuniyat bo'yicha o'zgaradigan xatolik",
+    "Bir kattalikni takroriy o'lchashlarda ishorasi va qiymati oldindan aytib bo'lmaydigan tarzda o'zgaradigan xatolik",
+    "Berilgan sharoitda kutilgan xatolikdan keskin farq qilib, natijani buzib yuboradigan xatolik",
+    "Faqat ta'sir etuvchi kattaliklar normal qiymatdan chetlanganda paydo bo'ladigan qo'shimcha xatolik"
+   ],
+   "e": "Sistematik xatolik doimiy yoki qonuniyatli o'zgarishi tufayli aniqlanishi va tuzatma kiritib yo'qotilishi mumkin."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Quyidagi misollardan qaysi biri bilvosita o'lchashga mos keladi?",
+   "a": [
+    "Rezistor qarshiligini ampermetr va voltmetr ko'rsatishlari bo'yicha R = U/I formulasidan topish",
+    "Rezistor qarshiligini shkalasi omlarda darajalangan ommetr bilan bevosita o'qib olish",
+    "Termorezistor qarshiligini bir necha haroratda o'lchab, uning harorat koeffitsiyentlarini tenglamalar tizimidan topish",
+    "Rezistorlar to'plamining turli birikmalarini o'lchab, har birining qarshiligini tenglamalar tizimidan aniqlash"
+   ],
+   "e": "Bilvosita o'lchashda izlanayotgan kattalik bevosita o'lchangan boshqa kattaliklar bilan ma'lum funksional bog'lanish orqali hisoblanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Uitston ko'prigini galvanometr ko'rsatishi nolga tenglashguncha muvozanatlab qarshilikni topish qaysi o'lchash usuliga misol bo'ladi?",
+   "a": [
+    "Solishtirishning nol usuli",
+    "Solishtirishning differensial usuli",
+    "Almashtirish (o'rinbosarlik) usuli",
+    "Bevosita baholash usuli"
+   ],
+   "e": "Nol usulida o'lchanayotgan kattalik ta'siri ma'lum kattalik ta'siri bilan to'liq muvozanatlanib, nol-indikator ko'rsatishi nolga keltiriladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Noma'lum rezistor zanjirga ulanib, ampermetr ko'rsatishi qayd etildi; so'ng uning o'rniga qarshiliklar magazini ulanib, ampermetr xuddi shu ko'rsatishga keltirildi. Bu usulning asosiy afzalligi nimada?",
+   "a": [
+    "Ampermetrning o'z xatoligi natijaga deyarli ta'sir qilmaydi, aniqlik magazin aniqligi bilan belgilanadi",
+    "Ampermetrning ichki qarshiligi tufayli yuzaga keladigan uslubiy xatolik taxminan ikki baravar kamayadi",
+    "Magazin xatoligi ampermetr xatoligi bilan o'zaro qo'shilib, umumiy xatolik qat'iy me'yorlanadi",
+    "Natija manba kuchlanishiga bog'liq bo'lmagani uchun manbani o'lchash davomida almashtirish mumkin"
+   ],
+   "e": "Almashtirish usulida asbob faqat taqqoslovchi indikator vazifasini bajaradi, shu sababli uning sistematik xatoligi natijaga o'tmaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Bir kattalik besh marta o'lchanib 10,2; 10,4; 10,1; 10,3; 10,5 natijalar olindi. Alohida o'lchash natijasining o'rtacha kvadratik og'ishi (Bessel formulasi bo'yicha) taxminan nechaga teng?",
+   "a": [
+    "0,16",
+    "0,14",
+    "0,07",
+    "0,025"
+   ],
+   "e": "Chetlanishlar kvadratlari yig'indisi 0,10 ni (n − 1) = 4 ga bo'lib, ildizdan chiqarilsa s ≈ 0,158 hosil bo'ladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Alohida o'lchash natijalarining o'rtacha kvadratik og'ishi 0,8 mV ga teng. 16 marta o'lchab olingan o'rtacha arifmetik qiymatning o'rtacha kvadratik og'ishi qancha bo'ladi?",
+   "a": [
+    "0,2 mV",
+    "0,05 mV",
+    "3,2 mV",
+    "0,8 mV"
+   ],
+   "e": "O'rtacha arifmetik qiymatning o'rtacha kvadratik og'ishi σ/√n = 0,8/4 = 0,2 mV ga teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Ko'p marta o'lchashda natijalardan biri o'rtacha qiymatdan 3σ dan ortiq farq qilsa, odatda qanday yo'l tutiladi?",
+   "a": [
+    "Bu natija qo'pol xatolik (promax) deb hisoblanib chiqarib tashlanadi va qolgan natijalar qayta ishlanadi",
+    "Normal taqsimotda bunday chetlanishlar tez-tez uchragani sababli natija o'zgarishsiz saqlab qolinadi",
+    "Barcha natijalarga shu chetlanish qiymatiga teng tuzatma kiritilib, o'rtacha qiymat qayta hisoblanadi",
+    "Natija tasodifiy xatolikka kiritilib, ishonch intervali chegarasi shu qiymatga teng deb qabul qilinadi"
+   ],
+   "e": "Normal taqsimotda |x − x̄| > 3σ bo'lish ehtimoli taxminan 0,3 % ni tashkil etadi, shuning uchun bunday natija qo'pol xatolik sifatida rad etiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Galvanometr strelkasi 2 μA tok o'zgarishida 10 bo'limga og'adi. Asbobning bo'lim qiymati (doimiysi) nechaga teng?",
+   "a": [
+    "0,2 μA/bo'lim",
+    "5 μA/bo'lim",
+    "20 μA/bo'lim",
+    "0,5 μA/bo'lim"
+   ],
+   "e": "Bo'lim qiymati sezgirlikka teskari kattalik bo'lib, C = 2/10 = 0,2 μA/bo'lim ni tashkil etadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash asbobi ko'rsatishlarining variatsiyasi deganda nima tushuniladi?",
+   "a": [
+    "Kattalikning bir xil qiymatiga kamayish va ortish tomonidan yaqinlashilganda olingan ko'rsatishlar orasidagi eng katta farq",
+    "Bir xil sharoitda takroriy o'lchashlar natijalarining o'rtacha qiymatdan eng katta chetlanishi",
+    "Ta'sir etuvchi kattalik normal qiymatdan chetlanganda asbob ko'rsatishining o'zgarishi",
+    "Strelka siljitilgandan keyin tinchlangunga qadar bo'lgan erkin tebranishlarning amplitudasi"
+   ],
+   "e": "Variatsiya asosan qo'zg'aluvchan qismdagi ishqalanish va gisterezis tufayli yuzaga keladi va me'yorlanadigan metrologik xarakteristika hisoblanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash asbobining o'lchash diapazoni ko'rsatish diapazonidan nimasi bilan farq qiladi?",
+   "a": [
+    "O'lchash diapazonida asbob xatoligi me'yorlangan chegaradan oshmaydi, ko'rsatish diapazoni esa shkalaning butun qiymatlar sohasini qamraydi",
+    "O'lchash diapazoni shkalaning butun qiymatlar sohasini qamraydi, ko'rsatish diapazonida esa xatolik me'yorlangan chegaradan oshmaydi",
+    "O'lchash diapazoni faqat raqamli asboblarga, ko'rsatish diapazoni esa faqat analog asboblarga tegishli tushunchadir",
+    "O'lchash diapazoni shkala boshlanishi va oxiri orasidagi bo'limlar soni bilan, ko'rsatish diapazoni esa ularning qiymati bilan ifodalanadi"
+   ],
+   "e": "Ko'rsatish diapazoni shkala chegaralari bilan, o'lchash diapazoni esa xatoligi me'yorlangan qiymatlar sohasi bilan belgilanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Qiyoslash (poverka) va kalibrlash o'rtasidagi asosiy farq nimada?",
+   "a": [
+    "Qiyoslash davlat metrologik nazorati sohasidagi vositalar uchun majburiy bo'lib, me'yoriy talablarga moslikni tasdiqlaydi; kalibrlash esa vositaning haqiqiy metrologik tavsiflarini aniqlaydi",
+    "Qiyoslash faqat ishlab chiqaruvchi zavodda, kalibrlash esa faqat foydalanuvchi korxonaning laboratoriyasida bajarilishi shart bo'lgan amaldir",
+    "Kalibrlashda namunaviy o'lchash vositalaridan foydalanilmaydi, qiyoslashda esa davlat birlamchi etaloni bilan bevosita solishtirish shart",
+    "Qiyoslash faqat yangi ishlab chiqarilgan vositalarga, kalibrlash esa faqat ta'mirdan chiqqan vositalarga nisbatan qo'llaniladi"
+   ],
+   "e": "Qiyoslash nazorat qilinadigan vositaning yaroqliligini tasdiqlovchi majburiy amal, kalibrlash esa metrologik tavsiflarni aniqlash bo'lib, asosan nazoratdan tashqari vositalarga qo'llaniladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Ichki qarshiligi 10 kOm bo'lgan voltmetr bilan 10 kOm li rezistordagi kuchlanish o'lchanganda natijaning sezilarli kamayishi qanday xatolikka kiradi?",
+   "a": [
+    "Uslubiy xatolik",
+    "Asbobiy xatolik",
+    "Sub'yektiv xatolik",
+    "Qo'shimcha xatolik"
+   ],
+   "e": "Xatolik asbobning nosozligidan emas, balki voltmetr iste'mol qiladigan tok zanjir rejimini o'zgartirishidan, ya'ni o'lchash usulining nomukammalligidan kelib chiqadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "20 V li manbaga ketma-ket ikkita 10 kOm li rezistor ulangan. Ikkinchi rezistordagi kuchlanish ichki qarshiligi 10 kOm bo'lgan voltmetr bilan o'lchansa, voltmetr nimani ko'rsatadi?",
+   "a": [
+    "6,67 V",
+    "10 V",
+    "5 V",
+    "13,3 V"
+   ],
+   "e": "Voltmetr rezistorga parallel ulanib 5 kOm ekvivalent hosil qiladi va U = 20·5/(10 + 5) ≈ 6,67 V bo'ladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Raqamli voltmetrning 20 V diapazonidagi xatoligi ±(0,5 % o'qilgan qiymatdan + 2 birlik kichik razryad) ko'rinishida berilgan. Ko'rsatish 12,00 V bo'lganda absolyut xatolik chegarasi qancha?",
+   "a": [
+    "±0,08 V",
+    "±0,06 V",
+    "±0,12 V",
+    "±0,26 V"
+   ],
+   "e": "Ko'rsatishdan 0,5 % = 0,06 V va kichik razryadning 2 birligi 0,02 V qo'shilib, ±0,08 V hosil bo'ladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Shkalasida doira ichida 1,5 belgisi bo'lgan, o'lchash chegarasi 100 A ampermetr 40 A ni ko'rsatdi. O'lchashning absolyut xatolik chegarasi qancha?",
+   "a": [
+    "±0,6 A",
+    "±1,5 A",
+    "±3,75 A",
+    "±0,06 A"
+   ],
+   "e": "Doira ichidagi raqam o'lchangan qiymatga nisbatan nisbiy xatolikni bildiradi: 40·1,5/100 = 0,6 A."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'zgarmas tokda kichik qarshilikni o'lchashda kontaktlardagi termo-EYuK ta'sirini yo'qotish uchun tok yo'nalishi o'zgartirilib, ikki natijaning o'rtachasi olinadi. Bu xatolikni kamaytirishning qaysi usuli?",
+   "a": [
+    "Ishora bo'yicha kompensatsiyalash usuli",
+    "Almashtirish (o'rinbosarlik) usuli",
+    "Tuzatma kiritish usuli",
+    "Randomizatsiya (tasodifiylashtirish) usuli"
+   ],
+   "e": "Termo-EYuK ning hissasi ikki o'lchashda qarama-qarshi ishora bilan kiradi va o'rtachalashda o'zaro yo'qoladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Asbob nol nuqtada to'g'ri ko'rsatadi, lekin uning xatoligi o'lchanayotgan qiymat ortgan sari unga proporsional ravishda ortib boradi. Bu xatolik qanday nomlanadi?",
+   "a": [
+    "Multiplikativ (sezgirlik) xatoligi",
+    "Additiv (nol) xatoligi",
+    "Gisterezis xatoligi",
+    "Kvantlash xatoligi"
+   ],
+   "e": "Multiplikativ xatolik o'zgartirish koeffitsiyentining (sezgirlikning) nominaldan farqi tufayli yuzaga kelib, o'lchanayotgan qiymatga proporsional bo'ladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Xalqaro birliklar tizimida (SI) elektr va magnit kattaliklar orasidan qaysi birining birligi asosiy birlik hisoblanadi?",
+   "a": [
+    "Elektr tok kuchi",
+    "Elektr kuchlanish",
+    "Elektr zaryadi",
+    "Magnit oqimi"
+   ],
+   "e": "SI ning yettita asosiy birligidan biri amper bo'lib, qolgan elektr va magnit birliklar undan hosila sifatida keltirib chiqariladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Magnit oqimining birligi veber asosiy va hosilaviy birliklar orqali qanday ifodalanadi?",
+   "a": [
+    "V·s",
+    "A·s",
+    "Om·s",
+    "V·A·s"
+   ],
+   "e": "Elektromagnit induksiya qonuniga ko'ra e = −dΦ/dt bo'lgani uchun 1 Vb = 1 V·s bo'ladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Metrologiyada \"o'lchashlar birligi\" deganda qanday holat tushuniladi?",
+   "a": [
+    "O'lchash natijalari qonuniy birliklarda ifodalangan va xatoliklari berilgan ehtimollik bilan ma'lum bo'lgan holat",
+    "Mamlakatdagi barcha o'lchashlar bir turdagi va bir xil ishlab chiqaruvchining asboblari bilan bajariladigan holat",
+    "Barcha ishchi o'lchash vositalari bir xil aniqlik klassiga va bir xil o'lchash diapazoniga ega bo'lgan holat",
+    "Har bir o'lchash natijasi xalqaro etalon bilan bevosita solishtirilib tasdiqlangan holat"
+   ],
+   "e": "O'lchashlar birligi natijalarning qayerda va qaysi vosita bilan olinishidan qat'i nazar taqqoslanuvchanligini ta'minlaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Kuchlanish 10 marta o'lchanib, o'rtacha qiymat 50,0 V, o'rtacha arifmetikning o'rtacha kvadratik og'ishi 0,1 V topildi. P = 0,95 va n = 10 uchun Styudent koeffitsiyenti 2,26 bo'lsa, natija qanday yoziladi?",
+   "a": [
+    "(50,0 ± 0,23) V, P = 0,95",
+    "(50,0 ± 0,10) V, P = 0,95",
+    "(50,0 ± 0,30) V, P = 0,95",
+    "(50,0 ± 0,71) V, P = 0,95"
+   ],
+   "e": "Ishonch intervali ε = t·S_x̄ = 2,26·0,1 ≈ 0,23 V ga teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Quyidagi tadbirlardan qaysilari asosan sistematik xatoliklarni kamaytirishga qaratilgan: 1) tuzatma kiritish; 2) o'lchashlar sonini oshirib o'rtacha arifmetikni olish; 3) almashtirish (o'rinbosarlik) usuli; 4) ishora bo'yicha kompensatsiyalash; 5) qo'pol xatolikli natijalarni chiqarib tashlash; 6) ta'sir etuvchi omillarni bartaraf etish (termostatlash, ekranlash)?",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 4",
+    "2, 3, 5, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "O'lchashlar sonini oshirish tasodifiy xatolikni, natijalarni rad etish esa qo'pol xatolikni bartaraf etadi, qolgan tadbirlar sistematik xatolikka qaratilgan."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash asboblari uchun me'yorlanadigan metrologik xarakteristikalarni tanlang: 1) o'lchash diapazoni; 2) asosiy xatolik chegarasi; 3) korpus materiali va massasi; 4) sezgirlik (bo'lim qiymati); 5) kafolat muddati; 6) ko'rsatishlar variatsiyasi.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 5",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Korpus materiali, massasi va kafolat muddati texnik va tijoriy ko'rsatkichlar bo'lib, o'lchash natijasi aniqligiga bevosita taalluqli emas."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Normal taqsimlangan tasodifiy xatoliklarga xos xossalarni tanlang: 1) teng kattalikdagi musbat va manfiy xatoliklar teng ehtimollik bilan uchraydi; 2) kichik xatoliklar katta xatoliklarga qaraganda ko'proq uchraydi; 3) takroriy o'lchashlarda ishorasi va qiymati doimiy qoladi; 4) o'lchashlar soni ortishi bilan o'rtacha arifmetikning tarqoqligi kamayadi; 5) tuzatma kiritish orqali to'liq yo'qotiladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Doimiylik va tuzatma bilan yo'qotish sistematik xatoliklarga xos bo'lib, tasodifiy xatoliklar faqat statistik ishlov orqali kamaytiriladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Quyidagi o'lchashlardan qaysilari bilvosita o'lchashlarga kiradi: 1) quvvatni ampermetr va voltmetr ko'rsatishlaridan hisoblash; 2) kuchlanishni voltmetr bilan o'lchash; 3) solishtirma qarshilikni sim qarshiligi, uzunligi va kesimidan hisoblash; 4) chastotani raqamli chastotomer bilan o'lchash; 5) cos φ ni ampermetr, voltmetr va vattmetr ko'rsatishlaridan topish; 6) tokni ampermetr bilan o'lchash?",
+   "a": [
+    "1, 3, 5",
+    "1, 2, 5",
+    "3, 4, 5",
+    "1, 3, 6"
+   ],
+   "e": "1, 3 va 5-bandlarda izlanayotgan kattalik bevosita o'lchangan boshqa kattaliklardan formula bo'yicha hisoblanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Xatolik turlarini ularning ta'riflari bilan moslang: 1) absolyut xatolik; 2) nisbiy xatolik; 3) keltirilgan xatolik; 4) variatsiya va a) absolyut xatolikning normallovchi qiymatga nisbati; b) o'lchangan va haqiqiy qiymatlar farqi; c) absolyut xatolikning haqiqiy qiymatga nisbati; d) bir nuqtaga ikki tomondan yaqinlashgandagi ko'rsatishlar farqi.",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Absolyut xatolik kattalik birligida, nisbiy va keltirilgan xatolik esa mos ravishda haqiqiy va normallovchi qiymatga nisbatan foizda ifodalanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash usullarini misollar bilan moslang: 1) nol usuli; 2) differensial usul; 3) almashtirish usuli; 4) mos tushish usuli va a) noma'lum qarshilikni magazin bilan almashtirib, ampermetrda bir xil ko'rsatish olish; b) stroboskop yordamida val aylanish chastotasini aniqlash; c) ko'prikni galvanometr nolni ko'rsatguncha muvozanatlash; d) o'lchanayotgan va ma'lum kuchlanishlar farqini voltmetr bilan o'lchash.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Nol usulida farq nolga keltiriladi, differensial usulda farq o'lchanadi, almashtirishda o'lchanuvchi ma'lum kattalik bilan almashtiriladi, mos tushishda belgilar yoki davriy signallar mosligi kuzatiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Aniqlik klassi yoki xatolikning berilish shaklini ma'nosi bilan moslang: 1) shkalada \"1,5\"; 2) doira ichida \"1,5\"; 3) \"0,02/0,01\"; 4) \"±(0,5 % + 3 birlik)\" va a) o'lchangan qiymatga nisbatan nisbiy xatolik chegarasi; b) normallovchi qiymatga nisbatan keltirilgan xatolik chegarasi; c) c + d(|X_k/X| − 1) formula bilan aniqlanadigan nisbiy xatolik; d) raqamli asbobning o'qishdan foiz va kichik razryad birliklaridagi xatoligi.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Oddiy son keltirilgan, doiradagi son nisbiy, kasr ko'rinishi ikki hadli formula bo'yicha nisbiy xatolikni bildiradi, oxirgisi esa raqamli multimetrlar uchun odatiy yozuvdir."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Magnit kattaliklarni ularning SI birliklari bilan moslang: 1) magnit induksiyasi; 2) magnit oqimi; 3) induktivlik; 4) magnit maydon kuchlanganligi va a) genri (Gn); b) tesla (Tl); c) amper taqsim metr (A/m); d) veber (Vb).",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Induksiya teslada, oqim veberda, induktivlik genrida, maydon kuchlanganligi esa A/m da o'lchanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Ko'p marta o'lchash natijalariga ishlov berish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) ishonch intervali chegaralarini hisoblash; 2) natijalarning o'rtacha arifmetik qiymatini topish; 3) ma'lum sistematik xatoliklarni tuzatma kiritib chiqarib tashlash; 4) o'rtacha kvadratik og'ishni hisoblash va qo'pol xatoliklarni aniqlash.",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval tuzatilgan natijalar olinadi, so'ng o'rtacha va tarqoqlik baholanib, qo'pol xatoliklar chiqarilgach ishonch intervali topiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchov birligini uzatish zanjiridagi bo'g'inlarni yuqori aniqlikdan quyi aniqlikka qarab joylashtiring: 1) ishchi etalon; 2) davlat birlamchi etaloni; 3) ishchi o'lchash vositasi; 4) ikkilamchi etalon (nusxa etalon).",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Birlik birlamchi etalondan ikkilamchi va ishchi etalonlar orqali qiyoslash sxemasi bo'yicha ishchi vositalarga uzatiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Analog o'lchash asbobini qiyoslash (poverka) bosqichlarini to'g'ri tartibda joylashtiring: 1) asosiy xatolik va variatsiyani namunaviy asbob yordamida aniqlash; 2) tashqi ko'rikdan o'tkazish; 3) natijalarni rasmiylashtirish; 4) ishlashini sinab ko'rish (korrektor, qo'zg'aluvchan qism harakati).",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Qiyoslash tashqi ko'rikdan boshlanib, ishlashini sinab ko'rish, metrologik xarakteristikalarni aniqlash va natijani rasmiylashtirish bilan yakunlanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Obyektning turli nuqtalarida joylashgan, aloqa kanallari orqali birlashtirilgan va o'lchash axborotini avtomatik ishlash uchun mo'ljallangan o'lchash vositalari majmuasi qanday ataladi?",
+   "a": [
+    "Informatsion-o'lchash tizimi",
+    "O'lchash qurilmasi (ustanovkasi)",
+    "Ko'p chegarali o'lchash asbobi",
+    "Masshtabli o'lchash o'zgartgichi"
+   ],
+   "e": "O'lchash qurilmasidan farqli ravishda o'lchash tizimi hududiy tarqalgan bo'lib, axborotni avtomatik yig'ish va ishlashga mo'ljallanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Ampermetr o'lchash chegarasini kengaytirish uchun ishlatiladigan shunt o'lchash vositalarining qaysi turiga kiradi?",
+   "a": [
+    "Masshtabli o'lchash o'zgartgichiga",
+    "Bir qiymatli o'lchovga (meraga)",
+    "Ko'rsatuvchi o'lchash asbobiga",
+    "Taqqoslash qurilmasiga (komparatorga)"
+   ],
+   "e": "Shunt o'lchanayotgan tokni unga proporsional kichik kuchlanishga aylantiradi, ya'ni kattalikni ma'lum koeffitsiyent bilan o'zgartiruvchi o'zgartgich hisoblanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Qarshilik R = U/I formulasi bo'yicha topiladi. Kuchlanishni o'lchashning nisbiy xatoligi 1 %, tokni o'lchashniki 1,5 %. Qarshilik aniqlashning eng katta (chegaraviy) nisbiy xatoligi qancha?",
+   "a": [
+    "2,5 %",
+    "1,5 %",
+    "0,5 %",
+    "1,8 %"
+   ],
+   "e": "Ko'paytma yoki bo'linma ko'rinishidagi bog'lanishda argumentlar nisbiy xatoliklarining chegaralari qo'shiladi: 1 + 1,5 = 2,5 %."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Quvvat P = I²R formulasi bo'yicha hisoblanadi. Tokni o'lchashning nisbiy xatoligi 1 %, qarshilikniki 0,5 % bo'lsa, quvvatning chegaraviy nisbiy xatoligi qancha?",
+   "a": [
+    "2,5 %",
+    "1,5 %",
+    "2,0 %",
+    "1,0 %"
+   ],
+   "e": "Daraja ko'rsatkichi nisbiy xatolikka ko'paytuvchi bo'lib kiradi: δP = 2·1 + 0,5 = 2,5 %."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Qarshiligi 100 Om bo'lgan rezistor ampermetr-voltmetr usulida o'lchanmoqda; voltmetr (R_V = 10 kOm) bevosita rezistor qisqichlariga, ampermetr esa ular bilan ketma-ket ulangan. Natijaning uslubiy nisbiy xatoligi taxminan qancha?",
+   "a": [
+    "−1 %",
+    "+1 %",
+    "−0,1 %",
+    "−10 %"
+   ],
+   "e": "Ampermetr rezistor va voltmetr toklari yig'indisini o'lchaydi, shuning uchun R·R_V/(R + R_V) ≈ 99 Om hosil bo'lib, xatolik −1 % ni tashkil etadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Kichik qarshiliklarni ampermetr-voltmetr usulida o'lchashda voltmetrni bevosita rezistor qisqichlariga ulash sxemasi nima uchun afzal hisoblanadi?",
+   "a": [
+    "Voltmetr toki rezistor tokiga nisbatan juda kichik bo'lib, ampermetrdagi kuchlanish tushuvi natijaga kirmaydi",
+    "Ampermetrning ichki qarshiligi rezistor qarshiligiga qo'shilib, voltmetr iste'mol qiladigan tok ta'sirini to'liq kompensatsiyalaydi",
+    "Bu sxemada ampermetr va voltmetrning uslubiy xatoliklari teng bo'lib, o'zaro qarama-qarshi ishora bilan yo'qoladi",
+    "Voltmetr manbaga yaqinroq bo'lgani uchun ta'minot kuchlanishi tebranishlarining ta'siri sezilarli kamayadi"
+   ],
+   "e": "R ≪ R_V bo'lganda voltmetr orqali tarmoqlanadigan tok arzimas bo'ladi, ampermetr qarshiligi esa o'lchanayotgan kuchlanishga qo'shilmaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash obyekti bo'lmasa-da, o'lchash vositasining ko'rsatishiga ta'sir qiluvchi kattalik (masalan, atrof-muhit harorati) metrologiyada qanday ataladi?",
+   "a": [
+    "Ta'sir etuvchi kattalik",
+    "Informativ parametr",
+    "Normallovchi qiymat",
+    "O'lchanuvchi kattalik"
+   ],
+   "e": "Ta'sir etuvchi kattaliklar normal qiymatlardan chetlanganda asbobda qo'shimcha xatolik paydo bo'ladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash asbobining asosiy xatoligi qanday sharoitda aniqlanadi?",
+   "a": [
+    "Barcha ta'sir etuvchi kattaliklar normal qiymatlarida yoki normal sohasida bo'lganda",
+    "Ishchi sharoitda ta'sir etuvchi kattaliklarning eng noqulay qiymatlarida",
+    "Faqat o'lchash diapazonining yuqori chegarasiga mos nuqtada",
+    "Asbob ishlab chiqarilgandan keyingi birinchi foydalanish davrida"
+   ],
+   "e": "Asosiy xatolik normal sharoitda me'yorlanadi, ta'sir etuvchi kattaliklar chetlanishidan kelib chiqqani esa qo'shimcha xatolik deyiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Taxminan 8 A bo'lgan tokni aniqlik klassi 1,0 bo'lgan ko'p diapazonli ampermetr bilan o'lchash kerak. Eng kichik xatolik olish uchun qaysi o'lchash chegarasini tanlash maqsadga muvofiq?",
+   "a": [
+    "10 A",
+    "15 A",
+    "30 A",
+    "7,5 A"
+   ],
+   "e": "7,5 A chegarada asbob ortiqcha yuklanadi, qolganlar orasida 10 A da nisbiy xatolik eng kichik (≈1,25 %) bo'ladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Aniqlik klassi 2,5 va o'lchash chegarasi 5 A bo'lgan ampermetr bilan 0,5 A tok o'lchandi. Natijaning nisbiy xatolik chegarasi qancha?",
+   "a": [
+    "±25 %",
+    "±2,5 %",
+    "±12,5 %",
+    "±0,25 %"
+   ],
+   "e": "Absolyut xatolik chegarasi 2,5·5/100 = 0,125 A bo'lib, u 0,5 A ning 25 % ini tashkil etadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Nima uchun analog asbob bilan o'lchashda ko'rsatish shkalaning oxirgi qismiga tushishi tavsiya etiladi?",
+   "a": [
+    "Absolyut xatolik chegarasi butun shkala bo'yicha bir xil bo'lgani sababli o'lchanayotgan qiymat ortgan sari nisbiy xatolik kamayadi",
+    "Shkala boshida asbobning keltirilgan xatoligi aniqlik klassida ko'rsatilgan qiymatdan ikki baravar ortiq bo'lishi me'yorlangan",
+    "Shkala oxirida qo'zg'aluvchan qismning tayanchlardagi ishqalanish momenti amalda nolga teng bo'lib, variatsiya yo'qoladi",
+    "Ko'rsatish shkala oxirida bo'lganda asbobning o'lchash zanjiridan iste'mol qiladigan quvvati eng kichik bo'ladi"
+   ],
+   "e": "Keltirilgan xatolik bilan me'yorlangan asbobda δ = γ·X_N/X bo'lib, X kattalashgan sari nisbiy xatolik kamayadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Normal taqsimotda tasodifiy xatolikning ±3σ chegarasidan chiqmaslik ehtimoli taxminan nechaga teng?",
+   "a": [
+    "0,997",
+    "0,683",
+    "0,954",
+    "0,900"
+   ],
+   "e": "Normal taqsimotda ±σ, ±2σ va ±3σ oraliqlari mos ravishda taxminan 0,683; 0,954 va 0,997 ehtimollikka to'g'ri keladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Kuchlanish o'lchash natijasi 12,3467 V, uning absolyut xatoligi ±0,0812 V deb hisoblandi. Natijani metrologik qoidalarga muvofiq yozishning to'g'ri shakli qaysi?",
+   "a": [
+    "(12,35 ± 0,08) V",
+    "(12,3467 ± 0,08) V",
+    "(12,3 ± 0,0812) V",
+    "(12,347 ± 0,0812) V"
+   ],
+   "e": "Xatolik bir-ikki qiymatli raqamgacha yaxlitlanadi, natija esa xatolikning oxirgi razryadi bilan bir xil razryadgacha yaxlitlanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Aniqlik klassi 1,0, chegarasi 100 V bo'lgan voltmetrning harorat ta'siridan qo'shimcha xatoligi normal haroratdan har 10 °C chetlanish uchun asosiy xatolik chegarasiga teng. Normal harorat 20 °C bo'lsa, 40 °C da absolyut xatolikning umumiy chegarasi qancha bo'ladi?",
+   "a": [
+    "±3 V",
+    "±1 V",
+    "±2 V",
+    "±4 V"
+   ],
+   "e": "Asosiy xatolik ±1 V, 20 °C chetlanish uchun qo'shimcha xatolik 2·1 = ±2 V bo'lib, chegaraviy yig'indi ±3 V ni tashkil etadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "\"3½ razryadli\" raqamli voltmetr 2 V diapazonida ko'rsata oladigan eng katta qiymat qaysi?",
+   "a": [
+    "1,999 V",
+    "3,999 V",
+    "1,9999 V",
+    "0,999 V"
+   ],
+   "e": "\"Yarim\" razryad katta razryadda faqat 0 yoki 1 raqami chiqishini bildiradi, shuning uchun maksimal ko'rsatish 1999 birlikka teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Inersiyali termometr bilan tez qizib borayotgan suyuqlik harorati o'lchanganda ko'rsatish haqiqiy haroratdan orqada qoladi. Bu xatolik qanday turga kiradi?",
+   "a": [
+    "Dinamik xatolik",
+    "Statik sistematik xatolik",
+    "Qo'pol xatolik (promax)",
+    "Kvantlash xatoligi"
+   ],
+   "e": "Dinamik xatolik o'lchash vositasining inersiyasi tufayli vaqt bo'yicha o'zgaruvchi kattalikni o'lchashda yuzaga keladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Quyidagilardan qaysi biri o'lchanayotgan kattalikning vaqt bo'yicha integralini aniqlovchi (integrallovchi) asbobga misol bo'ladi?",
+   "a": [
+    "Elektr energiya hisoblagichi",
+    "Elektrodinamik vattmetr",
+    "O'ziyozar ampermetr",
+    "Elektrodinamik fazometr"
+   ],
+   "e": "Hisoblagich quvvatning vaqt bo'yicha integrali bo'lgan elektr energiyani o'lchaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Davlat metrologik nazoratiga taalluqli o'lchash vositasining navbatdagi qiyoslash muddati o'tib ketgan. Bunday holatda to'g'ri yo'l qaysi?",
+   "a": [
+    "Vosita qiyoslashdan o'tkazilmaguncha undan o'lchashlarda foydalanishga yo'l qo'yilmaydi",
+    "Vositadan ko'rsatishlariga 10 % tuzatma kiritilgan holda foydalanishni davom ettirish mumkin",
+    "Agar tashqi ko'rinishi va ishlashi soz bo'lsa, vosita keyingi muddatgacha ishlatilaveradi",
+    "Vosita bir pog'ona past aniqlik klassiga o'tkazilib, qiyoslashsiz foydalanilaveradi"
+   ],
+   "e": "Muddati o'tgan qiyoslash natijasi vositaning metrologik yaroqliligini tasdiqlamaydi, shuning uchun u qayta qiyoslashgacha ishlatilmaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Aniqlik klassi 0,5, chegarasi 5 A bo'lgan ampermetr qiyoslanganda 2,5 A nuqtada absolyut xatoligi 0,02 A topildi. Bu nuqta bo'yicha asbob o'z klassiga mosmi?",
+   "a": [
+    "Mos, chunki 0,02 A ruxsat etilgan 0,025 A dan kichik",
+    "Mos emas, chunki nisbiy xatolik 0,8 % bo'lib, 0,5 % dan katta",
+    "Mos emas, chunki bu nuqtada ruxsat etilgan xatolik 0,0125 A",
+    "Mos, chunki keltirilgan xatolik 0,8 % bo'lib, 1 % dan kichik"
+   ],
+   "e": "Keltirilgan xatolik bilan me'yorlangan asbob uchun ruxsat etilgan absolyut xatolik 0,5·5/100 = 0,025 A bo'lib, butun shkalada bir xil."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Aniqlik klassi 1,5 bo'lgan 10 A li ampermetrni qiyoslash uchun quyidagi namunaviy asboblardan qaysi biri eng maqbul?",
+   "a": [
+    "0,2 klass, 10 A",
+    "1,0 klass, 10 A",
+    "0,5 klass, 40 A",
+    "1,5 klass, 7,5 A"
+   ],
+   "e": "Namunaviy asbob xatoligi qiyoslanayotganinikidan bir necha baravar kichik bo'lishi kerak; 40 A li 0,5 klassli asbobning 10 A dagi xatoligi 0,2 A bo'lib, qiyoslanayotganinikidan katta."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Chegarasi 75 V bo'lgan voltmetr shkalasi 150 bo'limga ega. Strelka 98-bo'limni ko'rsatsa, o'lchangan kuchlanish qancha?",
+   "a": [
+    "49 V",
+    "98 V",
+    "73,5 V",
+    "9,8 V"
+   ],
+   "e": "Bo'lim qiymati 75/150 = 0,5 V/bo'lim, demak U = 98·0,5 = 49 V."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Quyidagilardan qaysilari o'lchov (mera) hisoblanadi: 1) normal element; 2) qarshiliklar magazini; 3) ampermetr; 4) o'lchov kondensatori; 5) tok o'lchash transformatori; 6) o'lchov induktivlik g'altagi?",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "O'lchov ma'lum o'lchamdagi kattalikni qayta tiklaydi; ampermetr asbob, tok transformatori esa o'lchash o'zgartgichi hisoblanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Aniqlik klassi 1,0 va chegarasi 100 V bo'lgan voltmetr bilan o'lchashga oid to'g'ri fikrlarni tanlang: 1) absolyut xatolik chegarasi shkalaning barcha nuqtalarida ±1 V; 2) 50 V o'lchanganda nisbiy xatolik ±2 % gacha bo'lishi mumkin; 3) 20 V o'lchanganda nisbiy xatolik ±1 % dan oshmaydi; 4) nisbiy xatolik shkala oxiriga yaqinlashgan sari kamayadi; 5) absolyut xatolik o'lchanayotgan qiymatga proporsional.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Keltirilgan xatolik bilan me'yorlangan asbobda absolyut xatolik doimiy, 20 V da esa nisbiy xatolik ±5 % gacha yetadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Solishtirish usuli turlariga kiradigan usullarni tanlang: 1) nol usuli; 2) bevosita baholash usuli; 3) differensial usul; 4) almashtirish usuli; 5) mos tushish usuli; 6) ko'rsatuvchi asbob shkalasidan bevosita o'qish.",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "3, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Bevosita baholashda natija asbob shkalasidan olinadi, solishtirish usullarida esa o'lchanuvchi kattalik o'lchov qayta tiklagan kattalik bilan taqqoslanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Elektromexanik asbobda qo'shimcha xatolikni keltirib chiqaradigan ta'sir etuvchi kattaliklarni tanlang: 1) atrof-muhit harorati; 2) tashqi magnit maydon; 3) o'lchanayotgan tokning qiymati; 4) asbobning normal holatdan og'ishi; 5) o'zgaruvchan tok chastotasi; 6) shkaladagi bo'limlar soni.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 5",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "O'lchanayotgan tok o'lchanuvchi kattalikning o'zi, bo'limlar soni esa konstruktiv parametr bo'lib, ta'sir etuvchi kattalik emas."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Qo'pol xatolik (promax) sabablari bo'lishi mumkin bo'lgan holatlarni tanlang: 1) shkaladan noto'g'ri o'qish; 2) asbobning to'satdan nosozlanishi; 3) shkala darajalanishidagi doimiy siljish; 4) natijani yozib olishdagi xato; 5) atrof-muhit haroratining sekin va bir tekis o'zgarishi; 6) o'lchash vaqtida zanjirga qisqa muddatli kuchli xalaqit.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 6",
+    "2, 3, 4, 5",
+    "1, 2, 5, 6"
+   ],
+   "e": "Doimiy siljish va haroratning sekin o'zgarishi sistematik xatolik manbalari bo'lib, qolganlari alohida natijani keskin buzadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash sifati tavsiflarini ularning mazmuni bilan moslang: 1) o'lchash aniqligi; 2) o'lchash to'g'riligi; 3) yaqinlashuvchanlik; 4) qayta tiklanuvchanlik va a) sistematik xatolikning nolga yaqinligi; b) bir xil sharoitda takroriy natijalarning bir-biriga yaqinligi; c) turli sharoit, operator va vositalarda olingan natijalarning yaqinligi; d) natijaning haqiqiy qiymatga yaqinligi.",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Aniqlik barcha xatoliklarning kichikligini, to'g'rilik sistematik xatolik kichikligini, yaqinlashuvchanlik va qayta tiklanuvchanlik esa tasodifiy tarqoqlikni turli sharoitlarda ifodalaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash turlarini misollar bilan moslang: 1) to'g'ri (bevosita) o'lchash; 2) bilvosita o'lchash; 3) birgalikdagi o'lchash; 4) majmuaviy o'lchash va a) R = R0(1 + αt) bog'lanishdagi R0 va α ni turli haroratlardagi o'lchashlardan topish; b) tokni ampermetr bilan o'lchash; c) to'plamdagi toshlarning massasini ularning turli birikmalarini solishtirib topish; d) quvvatni P = UI formulasi bo'yicha hisoblash.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Birgalikdagi o'lchashda turli nomdagi, majmuaviy o'lchashda esa bir nomdagi kattaliklar tenglamalar tizimi orqali topiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Metrologik xarakteristikalarni ta'riflari bilan moslang: 1) sezgirlik; 2) bo'lim qiymati; 3) tinchlanish vaqti; 4) o'z iste'mol quvvati va a) shkalaning qo'shni ikki belgisiga mos kattalik qiymatlari farqi; b) qo'zg'aluvchan qism tebranishlari so'nib, ko'rsatish o'rnatilguncha o'tadigan vaqt; c) chiqish signali o'zgarishining kirish kattaligi o'zgarishiga nisbati; d) asbob o'lchash zanjiridan oladigan quvvat.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Sezgirlik va bo'lim qiymati o'zaro teskari kattaliklar bo'lsa, tinchlanish vaqti dinamik, iste'mol quvvati esa zanjirga ta'sir tavsifidir."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Xatolik manbalarini xatolik turlari bilan moslang: 1) asbob mexanizmidagi ishqalanish va shkala darajalanishidagi noaniqlik; 2) voltmetr tok iste'mol qilib zanjir rejimini o'zgartirishi; 3) operatorning shkalaga qiya qarab o'qishi (parallaks); 4) atrof-muhit haroratining normaldan chetlanishi va a) uslubiy; b) qo'shimcha; c) asbobiy; d) sub'yektiv.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Xatolik manbaiga ko'ra asbobning o'zidan, usuldan, operatordan va tashqi sharoitdan kelib chiqadigan xatoliklar farqlanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Statistik ishlov tushunchalarini ularning mazmuni bilan moslang: 1) o'rtacha arifmetik qiymat; 2) o'rtacha kvadratik og'ish; 3) Styudent koeffitsiyenti; 4) ishonch ehtimoli va a) haqiqiy qiymatning ishonch intervalida yotish ehtimoli; b) natijalar tarqoqligining o'lchovi; c) haqiqiy qiymatning eng ishonchli bahosi; d) kichik tanlamada interval kengligini belgilovchi ko'paytuvchi.",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "O'rtacha arifmetik haqiqiy qiymat bahosi, SKO tarqoqlik o'lchovi bo'lib, Styudent koeffitsiyenti tanlangan ishonch ehtimoli va n ga bog'liq."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Bilvosita o'lchash natijasini aniqlash bosqichlarini to'g'ri tartibda joylashtiring: 1) argumentlar xatoliklaridan natija xatoligini hisoblash; 2) argument kattaliklarni bevosita o'lchash; 3) natijani xatoligi bilan yaxlitlab yozish; 4) funksional bog'lanish bo'yicha izlanayotgan kattalikni hisoblash.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval argumentlar o'lchanadi, so'ng natija va uning xatoligi hisoblanib, oxirida natija yaxlitlab qayd etiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Ko'p diapazonli analog voltmetr bilan noma'lum kuchlanishni o'lchash amallarini to'g'ri tartibda joylashtiring: 1) ko'rsatish shkalaning oxirgi qismiga tushadigan diapazonga o'tish; 2) eng katta o'lchash diapazonini o'rnatish; 3) korrektor yordamida strelkani nolga keltirish; 4) ko'rsatishni o'qib, bo'lim qiymatiga ko'paytirish.",
+   "a": [
+    "3, 2, 1, 4",
+    "2, 3, 1, 4",
+    "3, 1, 2, 4",
+    "3, 2, 4, 1"
+   ],
+   "e": "Nol to'g'rilangach, asbobni himoya qilish uchun eng katta diapazondan boshlanadi va aniq natija uchun mos diapazonga o'tiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Sistematik xatolikni tuzatma kiritish yo'li bilan yo'qotish amallarini to'g'ri tartibda joylashtiring: 1) ishchi ko'rsatishga tegishli tuzatmani qo'shib natija olish; 2) namunaviy asbob yordamida bir nechta nuqtada xatoliklarni aniqlash; 3) tuzatmalar grafigini (jadvalini) tuzish; 4) ishchi o'lchashda asbob ko'rsatishini o'qish.",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Tuzatmalar oldindan namunaviy asbob bo'yicha aniqlanib jadvalga kiritiladi, ish jarayonida esa o'qilgan ko'rsatishga qo'shiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Qarshilikni almashtirish (o'rinbosarlik) usulida o'lchash amallarini to'g'ri tartibda joylashtiring: 1) noma'lum rezistorni qarshiliklar magazini bilan almashtirish; 2) noma'lum rezistorni zanjirga ulab, ampermetr ko'rsatishini qayd etish; 3) magazin qarshiligini ampermetr avvalgi ko'rsatishni bergunga qadar o'zgartirish; 4) magazin qiymatini noma'lum qarshilik sifatida qabul qilish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval noma'lum element bilan holat qayd etiladi, so'ng u ma'lum o'lchov bilan almashtirilib, ayni holat qayta tiklanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "EYuK o'lchovi sifatida ishlatiladigan to'yingan normal elementning 20 °C dagi EYuK taxminan nechaga teng?",
+   "a": [
+    "1,0186 V",
+    "1,1086 V",
+    "1,0000 V",
+    "1,5012 V"
+   ],
+   "e": "To'yingan simob-kadmiyli normal elementning 20 °C dagi EYuK taxminan 1,0186 V bo'lib, vaqt bo'yicha juda barqaror."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Namunaviy qarshilik g'altaklari asosan manganindan tayyorlanishining sababi nimada?",
+   "a": [
+    "Manganin qarshiligining harorat koeffitsiyenti juda kichik va mis bilan juftlikda termo-EYuK kichik",
+    "Manganin metallar ichida eng kichik solishtirma qarshilikka ega bo'lib, g'altak o'lchamini kichraytiradi",
+    "Manganin ferromagnit qotishma bo'lgani uchun g'altak induktivligini barqarorlashtirib, xalaqitni kamaytiradi",
+    "Manganin qarshiligi harorat bilan keskin va chiziqli o'zgarib, g'altakni haroratga nisbatan o'zi kalibrlaydi"
+   ],
+   "e": "O'lchov qarshiligining qiymati tashqi sharoitga kam bog'liq bo'lishi kerak, manganinning kichik harorat koeffitsiyenti va termo-EYuK i aynan shuni ta'minlaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Namunaviy qarshilik g'altaklari ko'pincha to'rt qisqichli (ikkita tok va ikkita potensial qisqichli) qilib yasalishining asosiy sababi nima?",
+   "a": [
+    "Ulovchi simlar va kontaktlar qarshiligi o'lchovning qiymatiga ta'sir qilmasligi uchun",
+    "G'altakdan katta tok o'tkazib, uning qizishini ikki baravar kamaytirish uchun",
+    "G'altakni bir vaqtda ham o'zgarmas, ham o'zgaruvchan tok zanjirida ishlatish uchun",
+    "G'altakning induktivligi va sig'imini butunlay nolga keltirish uchun"
+   ],
+   "e": "Kuchlanish potensial qisqichlardan olinganda tok qisqichlari va ulovchi simlardagi kuchlanish tushuvi natijaga kirmaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Nominal 10,000 V namunaviy kuchlanish bilan taxminan 10,05 V bo'lgan noma'lum kuchlanishning farqi xatoligi 1 % bo'lgan voltmetr bilan o'lchanib, 50 mV olindi. Namunaviy kuchlanish xatoligi hisobga olinmasa, natijaning nisbiy xatoligi taxminan qancha?",
+   "a": [
+    "0,005 %",
+    "1 %",
+    "0,05 %",
+    "0,5 %"
+   ],
+   "e": "Farqni o'lchash xatoligi 1 % · 50 mV = 0,5 mV bo'lib, u 10,05 V ga nisbatan taxminan 0,005 % ni tashkil etadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Muvozanatlangan ko'prik kabi nol usulida ishlaydigan qurilmalarda o'lchash natijasining aniqligi asosan nimaga bog'liq?",
+   "a": [
+    "Namunaviy elementlar (o'lchovlar) aniqligi va nol-indikator sezgirligiga",
+    "Ko'rsatuvchi asbobning aniqlik klassi va shkala uzunligiga",
+    "Ta'minot manbai kuchlanishining aniq qiymati va uning barqarorligiga",
+    "O'lchanayotgan kattalik qiymatining shkala chegarasiga nisbatiga"
+   ],
+   "e": "Muvozanat holatida natija faqat ma'lum elementlar qiymatlaridan aniqlanadi, nol-indikator esa muvozanatni qanchalik aniq qayd etishni belgilaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Yangi turdagi o'lchash vositasini seriyali ishlab chiqarish va muomalaga chiqarishdan oldin uning metrologik talablarga mosligini belgilash uchun qanday tadbir o'tkaziladi?",
+   "a": [
+    "O'lchash vositasi turini tasdiqlash uchun sinovlar",
+    "Ishlab chiqarishdan chiqqandagi davriy qiyoslash",
+    "Foydalanuvchi laboratoriyasida kalibrlash",
+    "Ta'mirdan keyingi navbatdan tashqari qiyoslash"
+   ],
+   "e": "Turini tasdiqlash sinovlari yangi turdagi vositaning metrologik xarakteristikalari belgilangan talablarga mosligini aniqlaydi va shundan keyingina u seriyali ishlab chiqariladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash xatoligining uchta mustaqil tasodifiy tashkil etuvchisi 0,3 %, 0,4 % va 1,2 % ga teng. Ularni kvadratik (geometrik) qo'shish natijasida yig'indi xatolik taxminan qancha bo'ladi?",
+   "a": [
+    "1,3 %",
+    "1,9 %",
+    "0,63 %",
+    "1,69 %"
+   ],
+   "e": "Yig'indi xatolik √(0,3² + 0,4² + 1,2²) = √1,69 = 1,3 % ga teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Sezgir o'lchash zanjirini tashqi elektr maydonlar ta'siridan himoya qilish uchun qanday chora to'g'ri hisoblanadi?",
+   "a": [
+    "Zanjir elektrostatik ekran ichiga joylashtirilib, ekran bir nuqtada yerga ulanadi",
+    "Signal simlari bir-biridan iloji boricha uzoqlashtirilib, katta yuzali halqa hosil qilinadi",
+    "Ekran ikki va undan ortiq nuqtada turli yerga ulash qurilmalariga ulanadi",
+    "Zanjirdagi barcha rezistorlar qiymati xalaqit kuchlanishiga mos ravishda oshiriladi"
+   ],
+   "e": "Bir nuqtada yerga ulangan elektrostatik ekran sig'im orqali o'tadigan xalaqit toklarini yerga uzatadi va yer halqalari hosil bo'lishiga yo'l qo'ymaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Sig'imini ravon o'zgartirish mumkin bo'lgan namunaviy havo kondensatori o'lchovlarning qaysi turiga kiradi?",
+   "a": [
+    "Ko'p qiymatli o'lchov",
+    "Bir qiymatli o'lchov",
+    "O'lchovlar magazini",
+    "Masshtabli o'zgartgich"
+   ],
+   "e": "Ko'p qiymatli o'lchov kattalikning ma'lum diapazondagi qator qiymatlarini, jumladan uzluksiz qiymatlarini qayta tiklaydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash asbobining statik xarakteristikasi α = kI² ko'rinishida bo'lsa, uning sezgirligi tok ortishi bilan qanday o'zgaradi?",
+   "a": [
+    "Tokka proporsional ortadi (S = 2kI)",
+    "O'zgarmas qoladi va k ga teng bo'ladi",
+    "Tok kvadratiga proporsional ortib boradi",
+    "Tokka teskari proporsional kamayadi"
+   ],
+   "e": "Sezgirlik xarakteristikaning hosilasi S = dα/dI = 2kI bo'lib, tok bilan chiziqli ortadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "4 A tokni o'lchash uchun ikkita ampermetr bor: A1 — klassi 0,5, chegarasi 30 A; A2 — klassi 1,5, chegarasi 5 A. Qaysi biri aniqroq natija beradi?",
+   "a": [
+    "A2, nisbiy xatolik ≈1,9 %, A1 da esa ≈3,8 %",
+    "A1, chunki uning aniqlik klassi uch baravar yuqori",
+    "A1, nisbiy xatolik ≈0,5 %, A2 da esa ≈1,5 %",
+    "Ikkalasi bir xil, chunki nisbiy xatoliklar teng"
+   ],
+   "e": "A1 da Δ = 0,15 A (3,75 %), A2 da Δ = 0,075 A (1,875 %) bo'lib, kichik chegarali asbob aniqroq natija beradi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Nisbiy xatoligi ±0,2 % bo'lgan raqamli ommetr 4,7 kOm ni ko'rsatdi. O'lchash natijasining absolyut xatolik chegarasi qancha?",
+   "a": [
+    "±9,4 Om",
+    "±0,94 Om",
+    "±94 Om",
+    "±2,0 Om"
+   ],
+   "e": "Absolyut xatolik 4700·0,2/100 = 9,4 Om ga teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Raqamli ommetr kirish qisqichlari qisqa tutashtirilganda 0,3 Om ko'rsatadi. Kichik qarshiliklarni o'lchashda bu xatolikni hisobga olishning to'g'ri usuli qaysi?",
+   "a": [
+    "Barcha o'lchash natijalaridan 0,3 Om ni ayirish",
+    "Barcha o'lchash natijalarini 0,3 % ga kamaytirish",
+    "Barcha o'lchash natijalariga 0,3 Om ni qo'shish",
+    "Bir necha o'lchashning o'rtachasini olib yo'qotish"
+   ],
+   "e": "Bu additiv (nol) sistematik xatolik bo'lib, uni bartaraf etish uchun teng va qarama-qarshi ishorali tuzatma kiritiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Ampermetrda +0,1 A doimiy sistematik xatolik va o'rtacha kvadratik og'ishi 0,05 A bo'lgan tasodifiy xatolik mavjud. 100 marta o'lchab o'rtacha olinsa, natija xatoligi haqidagi qaysi fikr to'g'ri?",
+   "a": [
+    "Tasodifiy tashkil etuvchi 0,005 A gacha kamayadi, +0,1 A sistematik xatolik esa o'zgarmaydi",
+    "Ikkala tashkil etuvchi ham o'rtachalash natijasida taxminan 10 baravar kamayadi",
+    "Sistematik xatolik 10 baravar, tasodifiy xatolik esa 100 baravar kamayadi",
+    "Tasodifiy tashkil etuvchi butunlay yo'qoladi, doimiy tashkil etuvchi 0,01 A gacha tushadi"
+   ],
+   "e": "O'rtachalash faqat tasodifiy xatolikni √n marta kamaytiradi, sistematik xatolik esa tuzatma kiritish bilangina yo'qotiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchashlar birligini ta'minlash bo'yicha davlat tomonidan tartibga solinadigan majburiy talablar va qoidalarni o'rganuvchi metrologiya bo'limi qanday ataladi?",
+   "a": [
+    "Qonuniy metrologiya",
+    "Nazariy metrologiya",
+    "Amaliy metrologiya",
+    "Tarixiy metrologiya"
+   ],
+   "e": "Qonuniy metrologiya o'lchashlar birligini ta'minlashning huquqiy asoslari, davlat metrologik nazorati va majburiy talablarini qamrab oladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchashni texnik nazoratdan farqlovchi asosiy belgi nima?",
+   "a": [
+    "O'lchashda kattalikning son qiymati topiladi, nazoratda esa uning belgilangan chegaralarda ekanligi aniqlanadi",
+    "O'lchash faqat laboratoriyada, nazorat esa faqat ishlab chiqarish sharoitida bajariladigan amal hisoblanadi",
+    "Nazorat har doim o'lchashga qaraganda aniqligi yuqoriroq bo'lgan vositalar bilan bajarilishi shart",
+    "O'lchash natijasida xatolik bo'lmaydi, nazorat natijasida esa xatolik albatta me'yorlanadi"
+   ],
+   "e": "Nazorat natijasi \"yaroqli/yaroqsiz\" kabi xulosa bo'lib, son qiymat olish shart emas."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Metrologik amaliyotda kattalikning haqiqiy qiymati o'rniga odatda nima qabul qilinadi?",
+   "a": [
+    "Aniqroq (namunaviy) o'lchash vositasi yordamida tajribada topilgan, haqiqiy qiymatga yetarlicha yaqin qiymat",
+    "Ishchi asbob shkalasidagi o'qilgan ko'rsatishga eng yaqin raqamlangan belgining qiymati",
+    "Ishchi asbob bilan bajarilgan bir necha o'lchash natijalari orasidagi eng katta qiymat",
+    "O'lchanayotgan obyekt pasportida ko'rsatilgan nominal qiymat, sharoitdan qat'i nazar"
+   ],
+   "e": "Haqiqiy qiymat noma'lum bo'lgani uchun uning o'rniga amaldagi (haqiqiy qiymatga yaqin) qiymat ishlatiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Davlat birlamchi etalonining asosiy vazifasi nima?",
+   "a": [
+    "Mamlakatda birlikni eng yuqori aniqlikda qayta tiklash, saqlash va uni ikkilamchi etalonlarga uzatish",
+    "Korxonalardagi barcha ishchi o'lchash vositalarini bevosita kundalik qiyoslab borish",
+    "Faqat xalqaro taqqoslashlarda ishlatiladigan vaqtinchalik namuna vazifasini bajarish",
+    "Ishchi etalonlar orasidagi kelishmovchiliklarni hal qilish uchun hakam asbob bo'lish"
+   ],
+   "e": "Birlamchi etalon birlikni mamlakatdagi eng yuqori aniqlikda qayta tiklaydi va qiyoslash sxemasi bo'yicha quyi bo'g'inlarga uzatadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Shkalasi keskin notekis bo'lgan asboblarda (masalan, ommetrlarda) keltirilgan xatolik ko'pincha nimaga nisbatan me'yorlanadi?",
+   "a": [
+    "Shkalaning butun uzunligiga (millimetr yoki bo'limlarda)",
+    "O'lchanayotgan kattalikning haqiqiy qiymatiga",
+    "Shkala o'rtasidagi nuqtaga mos qiymatga",
+    "Asbob o'lchash mexanizmining ichki qarshiligiga"
+   ],
+   "e": "Notekis shkalada kattalik birligida normallash noqulay bo'lgani uchun xatolik shkala uzunligining ulushi sifatida ifodalanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Bir xil o'lchash seriyasi uchun ishonch ehtimoli 0,95 dan 0,99 ga oshirilsa, ishonch intervali qanday o'zgaradi?",
+   "a": [
+    "Styudent koeffitsiyenti ortgani uchun kengayadi",
+    "Natijalar soni o'zgarmagani uchun o'zgarmaydi",
+    "Ishonchlilik ortgani uchun torayib boradi",
+    "Faqat sistematik xatolik qiymatiga qarab o'zgaradi"
+   ],
+   "e": "Yuqoriroq ehtimol bilan haqiqiy qiymatni qamrab olish uchun intervalni kengaytirish kerak, bu katta t koeffitsiyentida aks etadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Raqamli voltmetrning aniqlik klassi 0,02/0,01, o'lchash chegarasi X_k = 10 V. 2 V o'lchanganda nisbiy xatolik chegarasi qancha?",
+   "a": [
+    "±0,06 %",
+    "±0,03 %",
+    "±0,02 %",
+    "±0,07 %"
+   ],
+   "e": "δ = c + d(|X_k/X| − 1) = 0,02 + 0,01·(10/2 − 1) = 0,06 %."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Namunaviy qarshilik g'altagi o'lchash davomida moyli termostatga joylashtiriladi. Bu bilan asosan qaysi xatolik kamaytiriladi?",
+   "a": [
+    "Harorat ta'siridan kelib chiqadigan qo'shimcha sistematik xatolik",
+    "Operatorning shkaladan o'qishdagi sub'yektiv xatoligi",
+    "Raqamli o'zgartgichning kvantlash xatoligi",
+    "Bitta natijani keskin buzuvchi qo'pol xatolik"
+   ],
+   "e": "Termostatlash ta'sir etuvchi kattalik — haroratni barqarorlashtirib, u bilan bog'liq qo'shimcha xatolikni yo'qotadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Elektr energiya hisoblagichi 100 kVt·soat ni ko'rsatdi, namunaviy hisoblagich bo'yicha haqiqiy energiya 98 kVt·soat. Ushbu hisoblagich uchun tuzatish ko'paytuvchisi nechaga teng?",
+   "a": [
+    "0,98",
+    "1,02",
+    "1,0204",
+    "−2"
+   ],
+   "e": "Tuzatish ko'paytuvchisi haqiqiy qiymatning ko'rsatishga nisbati: 98/100 = 0,98."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Elektr sig'im birligi farad boshqa SI birliklari orqali qanday ifodalanadi?",
+   "a": [
+    "Kl/V",
+    "V/Kl",
+    "A/V",
+    "Om·s"
+   ],
+   "e": "Sig'im C = q/U bo'lgani uchun 1 F = 1 Kl/V."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "4½ razryadli multimetrning 20 V diapazonida ko'rsatishning eng kichik o'zgarishi (ajrata olish qobiliyati) qancha?",
+   "a": [
+    "1 mV",
+    "10 mV",
+    "0,1 mV",
+    "2 mV"
+   ],
+   "e": "Bu diapazonda maksimal ko'rsatish 19,999 V bo'lib, kichik razryad birligi 0,001 V = 1 mV ga teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Batareya razryadlanishi tufayli asbob xatoligi o'lchash davomida vaqt o'tishi bilan bir tekis ortib bormoqda. Bu qanday xatolik turiga kiradi?",
+   "a": [
+    "Progressiv sistematik xatolik",
+    "Doimiy sistematik xatolik",
+    "Davriy sistematik xatolik",
+    "Tasodifiy xatolik"
+   ],
+   "e": "Vaqt bo'yicha monoton ortib yoki kamayib boradigan sistematik xatolik progressiv xatolik deyiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Raqamli o'lchash asboblarining analog asboblarga nisbatan afzalliklarini tanlang: 1) natijani o'qishda sub'yektiv xatolik deyarli yo'q; 2) natijani kompyuterga uzatish oson; 3) kirish qarshiligi odatda juda kichik; 4) kvantlash xatoligi mavjud emas; 5) yuqori tezkorlik va diapazonni avtomatik tanlash imkoniyati; 6) ishlashi uchun tashqi ta'minot manbai talab qilinadi.",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 5",
+    "2, 4, 5",
+    "1, 2, 6"
+   ],
+   "e": "Raqamli asboblar kirish qarshiligi katta, ammo kvantlash xatoligiga ega va ta'minot talab qiladi; bular afzallik emas."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchovlarga (meralarga) qo'yiladigan asosiy talablarni tanlang: 1) qayta tiklanadigan kattalikning vaqt bo'yicha barqarorligi; 2) harorat va boshqa ta'sirlarga kam sezgirligi; 3) o'lchanuvchi kattalikni bevosita shkalada ko'rsatishi; 4) qiymatining yuqori aniqlikda ma'lumligi; 5) tashqi energiya manbaisiz ishlay olmasligi; 6) katta o'z iste'mol quvvati.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 6",
+    "1, 2, 5"
+   ],
+   "e": "O'lchov ma'lum o'lchamdagi kattalikni barqaror va aniq qayta tiklashi kerak, shkala esa asbobga xos qism."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Uslubiy xatoliklarga misol bo'ladigan holatlarni tanlang: 1) ampermetr ichki qarshiligining zanjir tokini kamaytirishi; 2) ko'rsatkich strelkaning egilib qolishi; 3) voltmetr iste'mol qiladigan tokning o'lchanayotgan zanjirga ta'siri; 4) hisoblashda taqribiy formuladan foydalanish; 5) shkala darajalanishidagi zavod xatosi; 6) elektron voltmetr kirish sig'imining yuqori chastotali zanjirni shuntlashi.",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 4",
+    "3, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Strelka egilishi va shkala darajalanishidagi xato asbobiy xatolik bo'lib, qolganlari o'lchash usuli va asbobning zanjirga ta'siridan kelib chiqadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash natijasini qayd etishga oid to'g'ri talablarni tanlang: 1) natija bilan birga xatolik yoki uning chegaralari ko'rsatiladi; 2) natijadagi oxirgi raqam razryadi xatolik razryadiga mos keladi; 3) natija har doim kamida beshta qiymatli raqam bilan yoziladi; 4) tasodifiy xatolik bilan birga ishonch ehtimoli ham ko'rsatiladi; 5) xatolik o'lchanayotgan kattalikdan farqli birlikda yoziladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Natijadagi raqamlar soni aniqlikka mos bo'lishi, xatolik esa natija bilan bir xil birlikda yoki foizda berilishi kerak."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Davlat metrologik nazorati odatda qaysi sohalardagi o'lchashlarga taalluqli bo'ladi: 1) sog'liqni saqlash; 2) savdo va tijorat hisob-kitoblari (masalan, elektr energiya hisobi); 3) atrof-muhitni muhofaza qilish; 4) talabaning uy sharoitidagi o'quv tajribalari; 5) mehnat xavfsizligi; 6) korxona ichidagi izlanish tajribalari?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Davlat metrologik nazorati inson salomatligi, xavfsizligi, atrof-muhit va tijorat hisob-kitoblariga ta'sir qiluvchi o'lchashlarni qamraydi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchovlarni ular qayta tiklaydigan kattaliklar bilan moslang: 1) normal element; 2) manganin g'altagi; 3) Gelmgols g'altaklari; 4) havo kondensatori va a) elektr sig'im; b) EYuK; c) magnit induksiya; d) elektr qarshilik.",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Gelmgols g'altaklari ma'lum tokda hisoblanadigan bir jinsli magnit maydon hosil qiladi, qolganlari mos ravishda EYuK, qarshilik va sig'im o'lchovlari."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Etalon turlarini vazifalari bilan moslang: 1) birlamchi etalon; 2) guvoh etalon; 3) nusxa etalon; 4) ishchi etalon va a) birlamchi etalonning saqlanishini tekshirish, buzilganda uning o'rnini bosish; b) birlikni mamlakatda eng yuqori aniqlikda qayta tiklash; c) birlik o'lchamini birlamchidan olib, ishchi etalonlarga uzatish; d) birlikni ishchi o'lchash vositalariga uzatish.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Etalonlar iyerarxiyasida har bir turning birlikni saqlash va uzatishdagi o'z vazifasi bor."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Elektr birliklarni ularning boshqa SI birliklari orqali ifodasi bilan moslang: 1) om; 2) genri; 3) kulon; 4) simens va a) A·s; b) A/V; c) V/A; d) Om·s.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "Om Ohm qonunidan V/A, simens unga teskari A/V, kulon A·s, genri esa Om·s ga teng."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Xatoliklarni kamaytirish usullarini ularning ta'siri bilan moslang: 1) ekranlash; 2) termostatlash; 3) ko'p marta o'lchab o'rtachalash; 4) almashtirish usuli va a) tasodifiy xatolikni kamaytiradi; b) tashqi elektromagnit maydonlar ta'sirini kamaytiradi; c) asbobning o'z sistematik xatoligini chiqarib tashlaydi; d) harorat ta'siridagi qo'shimcha xatolikni kamaytiradi.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir usul xatolikning muayyan manbaiga qarshi qaratilgan: ekran maydonlarga, termostat haroratga, o'rtachalash tasodifiylikka, almashtirish asbob xatoligiga."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "O'lchash asboblarini natijani berish usuliga ko'ra moslang: 1) ko'rsatuvchi asbob; 2) qayd qiluvchi (registratsiyalovchi) asbob; 3) integrallovchi asbob; 4) jamlovchi (summalovchi) asbob va a) bir necha kanal bo'yicha kattaliklar yig'indisini ko'rsatadi; b) faqat joriy qiymatni o'qish imkonini beradi; c) ko'rsatishlarni diagrammaga yoki xotiraga yozib boradi; d) kattalikning vaqt bo'yicha integralini aniqlaydi.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Ko'rsatuvchi asbob joriy qiymatni, qayd qiluvchi uning tarixini, integrallovchi integralni, jamlovchi esa bir necha kattalik yig'indisini beradi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Davlat metrologik nazoratidagi o'lchash vositasi \"hayotiy sikli\" bosqichlarini to'g'ri tartibda joylashtiring: 1) foydalanish davomida davriy qiyoslash; 2) turini tasdiqlash uchun sinovlar; 3) ishlab chiqarishdan chiqqanda birlamchi qiyoslash; 4) yaroqsiz deb topilganda foydalanishdan chiqarish.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval tur tasdiqlanadi, so'ng har bir nusxa birlamchi, foydalanishda esa davriy qiyoslanadi va yaroqsiz bo'lganda chiqariladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Ko'p marta o'lchash natijalaridan ishonch chegarasini hisoblash amallarini to'g'ri tartibda joylashtiring: 1) har bir natijaning o'rtachadan chetlanishini topish; 2) o'rtacha arifmetikni hisoblash; 3) chetlanishlar kvadratlari yig'indisidan o'rtacha kvadratik og'ishni hisoblash; 4) uni √n ga bo'lib, o'rtachaning o'rtacha kvadratik og'ishini topish; 5) Styudent koeffitsiyentiga ko'paytirib ishonch chegarasini topish.",
+   "a": [
+    "2, 1, 3, 4, 5",
+    "1, 2, 3, 4, 5",
+    "2, 3, 1, 4, 5",
+    "2, 1, 4, 3, 5"
+   ],
+   "e": "Chetlanishlar o'rtacha qiymatdan hisoblanadi, ulardan SKO, so'ng o'rtachaning SKO si va nihoyat ishonch chegarasi topiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Kuchlanishni differensial usulda o'lchash amallarini to'g'ri tartibda joylashtiring: 1) farq kuchlanishini sezgir voltmetr bilan o'lchash; 2) namunaviy kuchlanishni o'lchanuvchiga yaqin qiymatga o'rnatish; 3) natijani namunaviy kuchlanish va farq yig'indisi sifatida topish; 4) o'lchanuvchi va namunaviy manbalarni qarama-qarshi ulash.",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Namunaviy kuchlanish tanlanib qarama-qarshi ulangach, faqat kichik farq o'lchanadi va natija yig'indi sifatida topiladi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Qo'pol xatolikni 3σ mezoni bo'yicha aniqlash amallarini to'g'ri tartibda joylashtiring: 1) shubhali natijani chiqarib, hisobni qayta bajarish; 2) o'rtacha qiymat va σ ni hisoblash; 3) shubhali natijaning o'rtachadan chetlanishini 3σ bilan solishtirish; 4) chetlanish 3σ dan katta ekanini qayd etish.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval statistik tavsiflar topiladi, so'ng shubhali natija mezon bilan solishtiriladi va mezon buzilsa chiqarib tashlanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Laboratoriya o'lchashini tashkil etish bosqichlarini to'g'ri tartibda joylashtiring: 1) o'lchash vositasini aniqlik va diapazon bo'yicha tanlash; 2) o'lchash vazifasini va talab qilingan aniqlikni belgilash; 3) o'lchashni bajarish va natijalarni qayd etish; 4) o'lchash usuli va sxemasini tanlash; 5) natijalarga ishlov berib, xatolikni baholash.",
+   "a": [
+    "2, 4, 1, 3, 5",
+    "2, 1, 4, 3, 5",
+    "4, 2, 1, 3, 5",
+    "2, 4, 1, 5, 3"
+   ],
+   "e": "Talab qilingan aniqlik usulni, usul esa vositani belgilaydi; o'lchashdan keyin natija ishlanib xatolik baholanadi."
+  },
+  {
+   "b": "Asosiy metrologik tushunchalar. O'lchash usullari va xatoliklar",
+   "q": "Raqamli multimetrni namunaviy kalibrator yordamida kalibrlash amallarini to'g'ri tartibda joylashtiring: 1) kalibrlash sertifikatini rasmiylashtirish; 2) kalibrator va multimetrni bir xil sharoitda ulab, termik barqarorlashtirish; 3) bir nechta nuqtada ko'rsatishlarni namunaviy qiymatlar bilan solishtirish; 4) olingan farqlar bo'yicha tuzatmalar va noaniqlikni hisoblash.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Kalibrlash tayyorgarlikdan boshlanib, solishtirish, hisoblash va natijani hujjatlashtirish bilan yakunlanadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ichki qarshiligi 0,5 Om va to'liq og'ish toki 100 mA bo'lgan magnitoelektrik o'lchash mexanizmi bilan 10 A gacha tokni o'lchash uchun qanday qarshilikli shunt kerak?",
+   "a": [
+    "5,05 mOm",
+    "5,00 mOm",
+    "50,5 mOm",
+    "0,505 mOm"
+   ],
+   "e": "Kengaytirish koeffitsiyenti n = 100 bo'lib, R_sh = R_A/(n − 1) = 0,5/99 ≈ 5,05 mOm."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'lchash chegarasi 150 V va ichki qarshiligi 15 kOm bo'lgan voltmetr chegarasini 600 V gacha kengaytirish uchun qanday qo'shimcha qarshilik ketma-ket ulanishi kerak?",
+   "a": [
+    "45 kOm",
+    "60 kOm",
+    "30 kOm",
+    "3,75 kOm"
+   ],
+   "e": "m = 600/150 = 4 bo'lib, R_q = R_V(m − 1) = 15·3 = 45 kOm."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Magnitoelektrik tizimli o'lchash mexanizmining ishlash prinsipi nimaga asoslangan?",
+   "a": [
+    "Doimiy magnit maydoni bilan tokli qo'zg'aluvchan g'altakning o'zaro ta'siriga",
+    "Qo'zg'almas g'altak maydonining ferromagnit o'zakni ichkariga tortishiga",
+    "Qo'zg'almas va qo'zg'aluvchan g'altaklar magnit maydonlarining o'zaro ta'siriga",
+    "O'zgaruvchan oqimlarning alyuminiy diskdagi uyurma toklar bilan ta'siriga"
+   ],
+   "e": "Magnitoelektrik mexanizmda aylantiruvchi moment doimiy magnit induksiyasi va g'altakdagi tokka proporsional."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "To'g'rilagichsiz magnitoelektrik ampermetr orqali 50 Hz chastotali sinusoidal tok o'tkazilsa, asbob nimani ko'rsatadi?",
+   "a": [
+    "Strelka nol atrofida qoladi, chunki aylantiruvchi momentning davr bo'yicha o'rtacha qiymati nolga teng",
+    "Tokning ta'sir etuvchi qiymatini ko'rsatadi, faqat shkala bo'yicha 1,11 marta oshirilgan holda",
+    "Tokning amplituda qiymatini ko'rsatadi, chunki qo'zg'aluvchan qism inersiyasi juda kichik",
+    "Tokning o'rtacha to'g'rilangan qiymatini ko'rsatadi, chunki magnit yarim davrlarni ajratadi"
+   ],
+   "e": "Moment tok oniy qiymatiga proporsional bo'lgani uchun sinusoidal tokda uning o'rtacha qiymati nolga teng bo'ladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Sinusoidal kuchlanishning ta'sir etuvchi qiymatida darajalangan to'g'rilagichli voltmetrga amplitudasi 10 V bo'lgan simmetrik to'g'ri burchakli (meandr) kuchlanish berildi. Voltmetr nimani ko'rsatadi?",
+   "a": [
+    "11,1 V",
+    "10,0 V",
+    "7,07 V",
+    "9,0 V"
+   ],
+   "e": "Meandrning o'rtacha to'g'rilangan qiymati 10 V, shkala esa forma koeffitsiyenti 1,11 ga ko'paytirib darajalangani uchun 11,1 V ko'rsatiladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektromagnit tizimli ampermetr o'zgarmas va o'zgaruvchan tok zanjirlarida ishlay olishining sababi nimada?",
+   "a": [
+    "Aylantiruvchi moment tok kvadratiga proporsional bo'lib, tok yo'nalishi o'zgarganda moment ishorasi o'zgarmaydi",
+    "Asbob ichiga o'rnatilgan yarimo'tkazgichli to'g'rilagich o'zgaruvchan tokni o'zgarmas tokka aylantiradi",
+    "Asbobdagi doimiy magnit har yarim davrda tok yo'nalishiga moslashib qayta magnitlanadi",
+    "Qo'zg'aluvchan g'altak ikki seksiyali bo'lib, har bir yarim davrda ulardan biri ishlaydi"
+   ],
+   "e": "Tok yo'nalishi o'zgarganda g'altak maydoni ham, ferromagnit o'zak magnitlanishi ham birga o'zgaradi va tortilish saqlanadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektrodinamik asboblar yuqori aniqlik klasslarida (0,1–0,2) ishlab chiqarilishining asosiy sababi nima?",
+   "a": [
+    "Mexanizmda ferromagnit materiallar yo'qligi sababli gisterezis va uyurma toklar xatoliklari bo'lmaydi",
+    "Kuchli doimiy magnit tashqi magnit maydonlar ta'sirini amalda to'liq bartaraf etadi",
+    "Shkalasi butun diapazonda tekis bo'lgani uchun sub'yektiv xatolik nolga teng bo'ladi",
+    "O'z iste'mol quvvati juda kichik bo'lgani uchun uslubiy xatolik vujudga kelmaydi"
+   ],
+   "e": "Elektrodinamik mexanizm faqat havo muhitidagi g'altaklardan iborat, shu sababli u o'zgarmas va o'zgaruvchan tokda bir xil darajalanadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ferrodinamik asboblarning elektrodinamik asboblarga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Aylantiruvchi momenti katta va tashqi magnit maydonlar ta'siriga kam sezgir",
+    "Aniqligi yuqoriroq va ishchi chastota diapazoni ancha kengroq",
+    "Ferromagnit o'zak borligi sababli gisterezis xatoligi umuman yo'q",
+    "O'zgarmas tokda xatoligi elektrodinamik asboblarnikidan kam"
+   ],
+   "e": "Ferromagnit magnit o'tkazgich ishchi oqimni oshirib, momentni kuchaytiradi va mexanizmni tashqi maydonlardan ekranlaydi, ammo aniqlik pasayadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Induksion tizimli elektr energiya hisoblagichi faqat o'zgaruvchan tokda ishlashining sababi nima?",
+   "a": [
+    "Aylantiruvchi moment o'zgaruvchan magnit oqimlari va ular diskda induksiyalagan uyurma toklarning o'zaro ta'siridan hosil bo'ladi",
+    "Diskni tormozlovchi doimiy magnit o'zgarmas tokda diskni magnitlab qo'yib, uni harakatsiz qoldiradi",
+    "Hisob mexanizmi faqat 50 Hz chastota bilan sinxron aylanadigan qilib konstruksiyalangan",
+    "Kuchlanish chulg'amining reaktiv qarshiligi o'zgarmas tokda cheksiz katta bo'lib, tok o'tmaydi"
+   ],
+   "e": "O'zgarmas oqim diskda uyurma tok induksiyalamaydi, shuning uchun aylantiruvchi moment hosil bo'lmaydi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Hisoblagichning uzatish soni 600 ayl/(kVt·soat). 10 minut davomida disk 120 marta aylangan bo'lsa, iste'molchining o'rtacha quvvati qancha?",
+   "a": [
+    "1,2 kVt",
+    "0,2 kVt",
+    "12 kVt",
+    "0,12 kVt"
+   ],
+   "e": "Energiya 120/600 = 0,2 kVt·soat, vaqt 1/6 soat bo'lib, P = 0,2·6 = 1,2 kVt."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Namunaviy vattmetr bo'yicha quvvati 1 kVt bo'lgan yuklama ulanganda uzatish soni 1200 ayl/(kVt·soat) bo'lgan hisoblagich diski 3 minutda 63 marta aylandi. Hisoblagichning nisbiy xatoligi qancha?",
+   "a": [
+    "+5 %",
+    "−5 %",
+    "+4,8 %",
+    "+3 %"
+   ],
+   "e": "Kutilgan aylanishlar soni 1200·1·0,05 = 60 bo'lib, xatolik (63 − 60)/60 = +5 %."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektrostatik voltmetrlarning asosiy afzalligi nimada?",
+   "a": [
+    "O'zgarmas kuchlanishda deyarli tok iste'mol qilmaydi va yuqori kuchlanishlarni bevosita o'lchay oladi",
+    "Shkalasi tekis bo'lib, millivolt darajasidagi kichik kuchlanishlarga sezgirligi juda yuqori",
+    "Faqat o'zgarmas kuchlanishda ishlaydi va kirish qutbliligini strelka yo'nalishi bilan ko'rsatadi",
+    "Ichki qarshiligi kichik bo'lgani uchun katta toklarni ham shuntsiz o'lchay oladi"
+   ],
+   "e": "Elektrostatik mexanizm elektrodlar orasidagi elektr maydon kuchlariga asoslangan bo'lib, kirish qarshiligi juda katta."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Logometrik o'lchash mexanizmlarining (masalan, megaommetrdagi) o'ziga xos konstruktiv xususiyati nimada?",
+   "a": [
+    "Mexanik qarshi ta'sir momenti yo'q, og'ish burchagi ikki g'altakdagi toklar nisbatiga bog'liq",
+    "Qarshi momentni ikki spiral prujina hosil qiladi, og'ish esa toklar yig'indisiga bog'liq",
+    "Qo'zg'aluvchan qismi bitta g'altak va ferromagnit plastinadan iborat bo'ladi",
+    "Strelka faqat o'zgaruvchan tok yo'nalishiga qarab chapga yoki o'ngga og'adi"
+   ],
+   "e": "Logometrda ikki g'altak momentlari qarama-qarshi yo'nalgan bo'lib, muvozanat holati ta'minot kuchlanishiga emas, toklar nisbatiga bog'liq."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Magnitoelektrik asbobda tinchlantiruvchi (dempferlovchi) moment odatda qanday hosil qilinadi?",
+   "a": [
+    "Alyuminiy karkasda magnit maydonida harakatlanganda induksiyalangan uyurma toklar hisobiga",
+    "Havo tinchlantirgich kamerasidagi yengil porshen (qanotcha) harakati hisobiga",
+    "Qarama-qarshi yo'nalishda o'ralgan ikki spiral prujinaning elastikligi hisobiga",
+    "Strelka dumiga o'rnatilgan qo'shimcha balansir yuklar inersiyasi hisobiga"
+   ],
+   "e": "G'altak karkasidagi uyurma toklar magnit maydoni bilan ta'sirlashib, harakat tezligiga proporsional tormozlovchi moment hosil qiladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Magnitoelektrik asbobda spiral prujinalar qanday ikki vazifani bajaradi?",
+   "a": [
+    "Qarshi ta'sir momentini hosil qiladi va qo'zg'aluvchan g'altakka tok o'tkazadi",
+    "Tinchlantiruvchi moment hosil qiladi va strelkani gorizontal muvozanatlaydi",
+    "Aylantiruvchi momentni kuchaytiradi va havo oralig'idagi maydonni bir jinslaydi",
+    "Qo'zg'aluvchan qismni ekranlaydi va strelkani nol belgiga keltiradi"
+   ],
+   "e": "Prujinalar burilish burchagiga proporsional qarshi moment hosil qiladi va bir vaqtda g'altakka tok keltiruvchi o'tkazgich vazifasini bajaradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ish boshlashdan oldin tok o'tmayotgan analog ampermetr strelkasi nol belgisidan biroz siljigani aniqlandi. To'g'ri harakat qaysi?",
+   "a": [
+    "Korrektor vinti yordamida strelkani nol belgiga keltirish",
+    "Barcha ko'rsatishlardan nol siljishining ikki baravarini ayirish",
+    "Asbob qutbliligini almashtirib, ikki o'qishning o'rtachasini olish",
+    "Asbobni shunt qisqichlari almashtirilgan holda ulab ishlatish"
+   ],
+   "e": "Korrektor qarshi ta'sir prujinasining boshlang'ich holatini o'zgartirib, strelkani mexanik nolga o'rnatadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektr o'lchash asbobi shkalasida yulduzcha ichiga olingan \"2\" raqami nimani bildiradi?",
+   "a": [
+    "Asbob izolyatsiyasi 2 kV sinov kuchlanishida sinalgan",
+    "Asbob aniqlik klassi 2 ga teng ekanligini",
+    "Asbob ikki fazali zanjirga ulash uchun mo'ljallangan",
+    "Asbobning ikkita o'lchash diapazoni borligini"
+   ],
+   "e": "Yulduzcha ichidagi raqam o'lchash zanjiri va korpus orasidagi izolyatsiyaning sinov kuchlanishini kilovoltlarda ko'rsatadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ishlab turgan tok transformatorining ikkilamchi chulg'amini ochiq qoldirish nima uchun xavfli?",
+   "a": [
+    "Magnitsizlovchi ikkilamchi oqim yo'qolib, o'zak to'yinadi, chulg'amda xavfli yuqori kuchlanish paydo bo'ladi va o'zak qiziydi",
+    "Birlamchi tok keskin ortib, himoya avtomatini o'chirib yuboradi va iste'molchilar ta'minotsiz qoladi",
+    "Ikkilamchi chulg'am orqali katta qisqa tutashuv toki oqib, uning izolyatsiyasini kuydiradi",
+    "Transformatsiya koeffitsiyenti ikki baravar kamayib, hisob natijalari xato chiqadi"
+   ],
+   "e": "Tok transformatori qisqa tutashuvga yaqin rejimda ishlaydi; ikkilamchi zanjir uzilsa butun birlamchi magnitlovchi kuch o'zakni magnitlaydi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Tok transformatori 200/5 A, uning ikkilamchi zanjiriga ulangan ampermetr 3,5 A ni ko'rsatdi. Birlamchi zanjirdagi tok qancha?",
+   "a": [
+    "140 A",
+    "14 A",
+    "1400 A",
+    "70 A"
+   ],
+   "e": "Transformatsiya koeffitsiyenti 200/5 = 40, demak I1 = 3,5·40 = 140 A."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'lchash kuchlanish transformatorlarining ikkilamchi chulg'ami nominal kuchlanishi odatda nechaga teng?",
+   "a": [
+    "100 V",
+    "5 V",
+    "220 V",
+    "380 V"
+   ],
+   "e": "Kuchlanish transformatorlari ikkilamchi nominal kuchlanishi unifikatsiyalangan bo'lib, odatda 100 V (yoki 100/√3 V) ga teng."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Kuchlanish o'lchash transformatorining ikkilamchi zanjiri qanday rejimdan va nima bilan himoyalanadi?",
+   "a": [
+    "Qisqa tutashuvdan, buning uchun ikkilamchi zanjirga saqlagichlar yoki avtomatik o'chirgich o'rnatiladi",
+    "Salt ishlashdan, buning uchun ikkilamchi qisqichlar doimo qisqa tutashtirib qo'yiladi",
+    "Ortiqcha kuchlanishdan, buning uchun chulg'amga ketma-ket katta rezistor ulanadi",
+    "Yerga ulanishdan, buning uchun ikkilamchi zanjir yerdan butunlay izolyatsiyalanadi"
+   ],
+   "e": "Kuchlanish transformatori salt ishlashga yaqin rejimda ishlaydi, ikkilamchi tomonda qisqa tutashuv esa uning shikastlanishiga olib keladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Raqamli chastotomerda o'lchash (hisoblash) vaqti 1 s bo'lsa, 50 Hz chastotani o'lchashda ±1 hisob diskretlik xatoligining nisbiy qiymati qancha?",
+   "a": [
+    "±2 %",
+    "±1 %",
+    "±0,2 %",
+    "±0,02 %"
+   ],
+   "e": "1 s da 50 ta davr sanaladi, ±1 hisob esa 1/50 = 2 % ni tashkil etadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Volt-om xarakteristikasi 20 kOm/V bo'lgan analog voltmetrning 50 V diapazondagi kirish qarshiligi qancha?",
+   "a": [
+    "1 MOm",
+    "400 kOm",
+    "2,5 kOm",
+    "20 kOm"
+   ],
+   "e": "Kirish qarshiligi volt-om xarakteristikasining diapazon chegarasiga ko'paytmasi: 20 kOm/V · 50 V = 1 MOm."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ishlab turgan elektr zanjirini uzmasdan o'zgaruvchan tokni o'lchash uchun qaysi asbobdan foydalaniladi?",
+   "a": [
+    "Tok o'lchash qisqichlari (kleshchi)",
+    "Logometrik megaommetr",
+    "Elektrostatik kilovoltmetr",
+    "Ballistik galvanometr"
+   ],
+   "e": "Tok qisqichlari ajraladigan magnit o'tkazgichli tok transformatori bo'lib, sim birlamchi chulg'am vazifasini bajaradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Magnitoelektrik asboblarga xos xususiyatlarni tanlang: 1) shkalasi tekis; 2) to'g'rilagichsiz faqat o'zgarmas tokda ishlaydi; 3) ortiqcha yuklanishga juda chidamli; 4) sezgirligi va aniqligi yuqori; 5) tashqi magnit maydonlar ta'siriga juda sezgir; 6) ko'rsatishi tok yo'nalishiga bog'liq.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Ingichka prujinalar va g'altak ortiqcha yuklanishga chidamsiz, kuchli doimiy magnit esa tashqi maydonlar ta'sirini kamaytiradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektromagnit tizimli asboblarning kamchiliklarini tanlang: 1) shkalasi notekis; 2) o'z iste'mol quvvati nisbatan katta; 3) tashqi magnit maydonlarga sezgir; 4) o'zgaruvchan tokda ishlay olmaydi; 5) konstruksiyasi murakkab va qimmat; 6) chastota ortishi bilan xatoligi ortadi.",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Elektromagnit asboblar sodda, arzon va ikkala tok turida ishlaydi, ammo kvadratik shkala, katta iste'mol va maydon hamda chastotaga sezgirlik ularning kamchiligidir."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "1000 V gacha bo'lgan elektr qurilmalarida asosiy izolyatsiyalovchi himoya vositalarini tanlang: 1) dielektrik qo'lqoplar; 2) dielektrik gilamchalar; 3) dastasi izolyatsiyalangan montaj asboblari; 4) kuchlanish ko'rsatkichlari; 5) dielektrik kaloshlar; 6) izolyatsiyalovchi taglik.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 4",
+    "3, 4, 5",
+    "1, 4, 6"
+   ],
+   "e": "Asosiy himoya vositalari kuchlanish ostidagi qismlarga tegishga imkon beradi; gilamcha, kalosh va taglik esa qo'shimcha vositalardir."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Tok o'lchash transformatori bilan ishlashga oid to'g'ri qoidalarni tanlang: 1) ikkilamchi chulg'amning bir uchi va o'zak yerga ulanadi; 2) ikkilamchi zanjirga saqlagich o'rnatiladi; 3) asbobni uzishdan oldin ikkilamchi qisqichlar qisqa tutashtiriladi; 4) ikkilamchi zanjir salt rejimda ishlashi kerak; 5) ikkilamchi yuklama qarshiligi nominaldan oshmasligi kerak; 6) vattmetrning tok chulg'ami ikkilamchi chulg'amga ketma-ket ulanadi.",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 2, 3, 5",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Tok transformatori ikkilamchi zanjiri hech qachon uzilmasligi kerak, shu sababli unga saqlagich qo'yilmaydi va salt rejim taqiqlanadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Raqamli voltmetrning tarkibiy qismlarini tanlang: 1) kirish bo'lgichi va kuchaytirgichi; 2) analog-raqamli o'zgartgich; 3) qarshi moment hosil qiluvchi spiral prujina; 4) hisoblagich va deshifrator; 5) raqamli indikator; 6) mexanizmning doimiy magniti.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 5",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Prujina va doimiy magnit elektromexanik mexanizm qismlari bo'lib, raqamli voltmetrda signal masshtablanib, kodga aylantiriladi va indikatsiya qilinadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektromexanik asbob tizimlarini ularning ishlash prinsipi bilan moslang: 1) magnitoelektrik; 2) elektromagnit; 3) elektrodinamik; 4) induksion va a) qo'zg'almas g'altak maydoniga ferromagnit o'zakning tortilishi; b) doimiy magnit maydoni va tokli ramkaning o'zaro ta'siri; c) o'zgaruvchan oqimlar va diskdagi uyurma toklarning o'zaro ta'siri; d) ikki tokli g'altak maydonlarining o'zaro ta'siri.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Tizim nomi aylantiruvchi moment hosil bo'lish fizik hodisasini aks ettiradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'lchash o'zgartgichlarini vazifalari bilan moslang: 1) shunt; 2) qo'shimcha qarshilik; 3) tok o'lchash transformatori; 4) termoo'zgartgich va a) o'zgarmas tokda ampermetr chegarasini kengaytirish; b) yuqori chastotali tokni termo-EYuK orqali o'zgarmas signalga aylantirish; c) voltmetr chegarasini kengaytirish; d) o'zgaruvchan tokni pasaytirib, asbobni yuqori kuchlanishdan ajratish.",
+   "a": [
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Shunt va qo'shimcha qarshilik o'zgarmas tokda, tok transformatori o'zgaruvchan tokda, termoo'zgartgich esa yuqori chastotalarda qo'llaniladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Analog asbob qismlarini vazifalari bilan moslang: 1) spiral prujina; 2) korrektor; 3) tinchlantirgich; 4) muvozanatlovchi yuklar (balansir) va a) qo'zg'aluvchan qism og'irlik markazini aylanish o'qiga keltiradi; b) qarshi ta'sir momentini hosil qiladi; c) strelkaning tebranishlarini so'ndiradi; d) strelkani nol belgiga o'rnatadi.",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Balansir yuklar asbob holatiga bog'liq xatolikni kamaytiradi, korrektor esa prujina boshlang'ich holatini sozlaydi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Analog-raqamli o'zgartgich (ARO') turlarini xususiyatlari bilan moslang: 1) parallel (flash); 2) ketma-ket yaqinlashish; 3) ikki taktli integrallovchi; 4) sigma-delta va a) yuqori aniqlik va tarmoq xalaqitlarini bostirish, ammo past tezlik; b) bitta taktda o'zgartiradi, eng tez, lekin ko'p komparator talab qiladi; c) ortiqcha diskretlash va raqamli filtrlash hisobiga yuqori razryadlilik; d) N razryad uchun N takt, o'rtacha tezlik va aniqlik.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Raqamli multimetrlarda ko'pincha integrallovchi yoki sigma-delta ARO', ossillograflarda esa tezkor parallel ARO' ishlatiladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Tok transformatoriga ulangan ampermetrni yuklama ostida almashtirish amallarini to'g'ri tartibda joylashtiring: 1) yangi ampermetrni ulash; 2) ikkilamchi qisqichlarni qisqa tutashtiruvchi bilan shuntlash; 3) eski ampermetrni uzish; 4) qisqa tutashtiruvchini olib tashlash.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Ikkilamchi zanjir bir lahza ham uzilmasligi uchun asbob faqat qisqichlar shuntlangan holda almashtiriladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Megaommetr bilan kabel izolyatsiyasi qarshiligini o'lchash amallarini to'g'ri tartibda joylashtiring: 1) kuchlanish yo'qligini tekshirib, kabeldagi qoldiq zaryadni yerga tushirish; 2) megaommetrni ulab, nominal kuchlanishda 60 s dan keyin ko'rsatishni o'qish; 3) kabelni kuchlanishdan uzib, ko'rinadigan uzilish hosil qilish; 4) o'lchashdan keyin kabeldagi qoldiq zaryadni yerga tushirish.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Kabel sig'imi zaryad to'playdi, shuning uchun o'lchashdan oldin ham, keyin ham u yerga razryadlanadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Magnitoelektrik ampermetr o'lchash chegarasini shunt yordamida kengaytirish amallarini to'g'ri tartibda joylashtiring: 1) shunt qarshiligini R_sh = R_A/(n − 1) bo'yicha hisoblash; 2) kengaytirish koeffitsiyentini n = I/I_A bo'yicha topish; 3) shuntni o'lchash mexanizmiga parallel ulash; 4) yangi bo'lim qiymatini aniqlab, namunaviy asbob bilan tekshirish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Shunt qarshiligi kengaytirish koeffitsiyentidan hisoblanadi, ulangandan keyin esa yangi shkala namunaviy asbob bilan tekshiriladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Raqamli voltmetrda signalning o'tish yo'lini to'g'ri tartibda joylashtiring: 1) natijani raqamli indikatorda ko'rsatish; 2) kirish bo'lgichi orqali signalni masshtablash; 3) analog-raqamli o'zgartgichda raqamli kodga aylantirish; 4) kodni deshifrator orqali indikator segmentlari signallariga o'zgartirish.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Signal avval ARO' diapazoniga moslanadi, so'ng kodga aylantirilib, deshifrlangach indikatorga chiqariladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Kuchlanish olinib ishlanadigan elektr qurilmasida ish joyini tayyorlash bo'yicha texnik tadbirlarni to'g'ri tartibda joylashtiring: 1) yerga ulagichlarni o'rnatish; 2) kerakli o'chirishlarni bajarish; 3) kuchlanish yo'qligini tekshirish; 4) qayta yoqilishga qarshi choralar ko'rish va taqiqlovchi plakatlar osish; 5) ish joyini to'siqlab, ko'rsatuvchi plakatlar osish.",
+   "a": [
+    "2, 4, 3, 1, 5",
+    "2, 3, 4, 1, 5",
+    "2, 4, 1, 3, 5",
+    "4, 2, 3, 1, 5"
+   ],
+   "e": "Avval o'chirish va uni qayd etish, so'ng kuchlanish yo'qligini tekshirib yerga ulash, oxirida ish joyini belgilash bajariladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Kirish diapazoni 0–10 V bo'lgan 12 razryadli analog-raqamli o'zgartgichning kvantlash qadami taxminan nechaga teng?",
+   "a": [
+    "2,44 mV",
+    "9,77 mV",
+    "4,88 mV",
+    "0,83 mV"
+   ],
+   "e": "Kvantlash qadami 10 V / 2¹² = 10/4096 ≈ 2,44 mV."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektron-nurli ossillografning oddiy ish rejimida vertikal og'diruvchi plastinalarga tekshiriladigan signal beriladi. Gorizontal og'diruvchi plastinalarga esa nima beriladi?",
+   "a": [
+    "Arrasimon (chiziqli yoyish) kuchlanishi",
+    "Sinusoidal namunaviy kuchlanish",
+    "Tekshiriladigan signalning hosilasi",
+    "O'zgarmas siljish kuchlanishi"
+   ],
+   "e": "Arrasimon kuchlanish nurni gorizontal bo'yicha vaqtga proporsional siljitib, ekranda vaqt o'qini hosil qiladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ossillografning vertikal sezgirligi 2 V/bo'lim. Sinusoidal signalning cho'qqidan cho'qqigacha bo'lgan tasviri 3,4 bo'limni egallaydi. Signalning ta'sir etuvchi qiymati taxminan qancha?",
+   "a": [
+    "2,40 V",
+    "4,81 V",
+    "6,80 V",
+    "3,40 V"
+   ],
+   "e": "U_pp = 6,8 V, amplituda 3,4 V bo'lib, ta'sir etuvchi qiymat 3,4/√2 ≈ 2,40 V."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ossillograf ekranidagi davriy signal tasviri gorizontal bo'ylab doimiy \"yugurib\" turibdi. Buning ehtimoliy sababi va bartaraf etish yo'li qaysi?",
+   "a": [
+    "Yoyish signal bilan sinxronlanmagan; trigger manbai va darajasini sozlash kerak",
+    "Vertikal kuchaytirgich to'yingan; V/bo'lim sezgirligini kamaytirish kerak",
+    "Nur fokusi buzilgan; fokus va yorqinlik dastaklarini sozlash kerak",
+    "Kirish ochiq (DC) rejimda; uni yopiq (AC) rejimga o'tkazish kerak"
+   ],
+   "e": "Har bir yoyish signalning bir xil fazasida boshlanmasa, ketma-ket tasvirlar bir-biriga to'g'ri kelmay, siljib turadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Cho'zmali (rastyajkali) magnitoelektrik galvanometrlar asosan qanday maqsadda ishlatiladi?",
+   "a": [
+    "Ko'prik va kompensatsion sxemalarda juda kichik tok va kuchlanishlarni qayd etuvchi nol-indikator sifatida",
+    "Sanoat tarmoqlarida katta o'zgaruvchan toklarni bevosita o'lchaydigan shchit asbobi sifatida",
+    "Yuqori kuchlanishli qurilmalarda izolyatsiya qarshiligini o'lchaydigan asbob sifatida",
+    "Uch fazali zanjirlarda aktiv quvvat va energiyani hisoblaydigan asbob sifatida"
+   ],
+   "e": "Galvanometr sezgirligi juda yuqori bo'lib, darajalanmagan shkala bilan tok yo'qligini (muvozanatni) aniqlashga mo'ljallangan."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Sezgir galvanometr va ko'chma laboratoriya asboblarini tashishdan oldin qanday chora ko'riladi?",
+   "a": [
+    "Qo'zg'aluvchan qism arretir bilan mahkamlanadi yoki galvanometr qisqichlari qisqa tutashtiriladi",
+    "Spiral prujinalar bo'shatilib, qo'zg'aluvchan qism tayanchlardan butunlay ajratiladi",
+    "Strelka korrektor yordamida shkalaning oxirgi belgisiga o'rnatib qo'yiladi",
+    "Doimiy magnit mexanizmdan olinib, alohida ekranlangan qutida qadoqlanadi"
+   ],
+   "e": "Arretirlash tayanchlar va cho'zmalarni silkinishdan saqlaydi, qisqa tutashtirish esa g'altak harakatini kuchli dempferlaydi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektrodinamik vattmetr shkalasi tekis bo'lishining sababi nimada?",
+   "a": [
+    "Aylantiruvchi moment qo'zg'almas va qo'zg'aluvchan g'altaklardagi toklar ko'paytmasiga, ya'ni quvvatga proporsional",
+    "Ikkala g'altak bir xil tokdan ta'minlangani uchun aylantiruvchi moment tok kvadratiga proporsional",
+    "Mexanizmdagi ferromagnit o'zak maydonni bir jinsli qilib, momentni burchakka bog'liqmas qiladi",
+    "Qarshi ta'sir momenti logometr kabi ikki g'altak toklarining nisbati orqali hosil qilinadi"
+   ],
+   "e": "Vattmetrda bir g'altak toki yuklama tokiga, ikkinchisiniki kuchlanishga proporsional bo'lib, moment UI cos φ ga mos keladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Tiristorli rostlagich chiqishidagi nosinusoidal tokni to'g'ri o'lchash uchun qanday multimetr tanlanishi kerak?",
+   "a": [
+    "Haqiqiy ta'sir etuvchi qiymatni (True RMS) o'lchaydigan multimetr",
+    "O'rtacha qiymatga javob beruvchi, sinus uchun darajalangan multimetr",
+    "Amplituda detektorli, 0,707 ga ko'paytirib darajalangan multimetr",
+    "Faqat o'zgarmas tok rejimiga ega magnitoelektrik multimetr"
+   ],
+   "e": "O'rtacha yoki amplituda qiymatiga javob beruvchi asboblar faqat sinusoidal shaklda to'g'ri ko'rsatadi, nosinusoidal signalda esa xato beradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Multimetr tok o'lchash rejimida (A uyasiga ulangan holda) qolib ketib, rozetka kuchlanishiga ulansa nima sodir bo'ladi?",
+   "a": [
+    "Ampermetrning kichik ichki qarshiligi orqali qisqa tutashuv yuzaga kelib, saqlagich kuyadi yoki asbob shikastlanadi",
+    "Zamonaviy multimetr rejimni avtomatik aniqlab, kuchlanish qiymatini xatoliksiz ko'rsatadi",
+    "Tok rejimida kirish qarshiligi cheksiz katta bo'lgani uchun asbob nolni ko'rsatadi",
+    "Asbob faqat displeyda \"OL\" belgisini chiqaradi va zanjirga ta'sir qilmaydi"
+   ],
+   "e": "Tok rejimida multimetr kirishi past qarshilikli shuntdan iborat bo'lib, unga kuchlanish berish qisqa tutashuvga teng."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Termoo'zgartgich va magnitoelektrik mexanizmdan iborat termoelektrik ampermetr ko'rsatishi qaysi qiymatga javob beradi?",
+   "a": [
+    "Tokning ta'sir etuvchi qiymatiga, shakli va yuqori chastotasidan qat'i nazar",
+    "Faqat sinusoidal tokning o'rtacha to'g'rilangan qiymatiga",
+    "Tokning amplituda (cho'qqi) qiymatiga, shakliga bog'liq ravishda",
+    "Tok yo'nalishiga bog'liq bo'lgan o'zgarmas tashkil etuvchisiga"
+   ],
+   "e": "Isitgichda ajraladigan issiqlik tok kvadratiga proporsional bo'lgani uchun asbob haqiqiy ta'sir etuvchi qiymatni o'lchaydi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Tok transformatorining ikkilamchi zanjiriga nominaldan katta qarshilikli yuklama (uzun simlar, ko'p asboblar) ulansa nima bo'ladi?",
+   "a": [
+    "Tok va burchak xatoliklari ortib, transformator o'z aniqlik klassidan chiqadi",
+    "Ikkilamchi tok nolga intilib, transformator salt rejimga o'tadi va ish to'xtaydi",
+    "Ikkilamchi kuchlanish kamayib, transformator xatoliklari sezilarli darajada kamayadi",
+    "Faqat burchak xatoligi kamayadi, tok xatoligi esa avvalgi qiymatida qoladi"
+   ],
+   "e": "Ikkilamchi yuklama ortganda magnitlash toki ortadi, natijada transformatsiya aniqligi pasayadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Tok transformatorining burchak xatoligi qaysi asboblar ko'rsatishiga ta'sir qiladi?",
+   "a": [
+    "Vattmetr, hisoblagich va fazometr kabi faza siljishiga bog'liq asboblar ko'rsatishiga",
+    "Faqat ampermetrlar ko'rsatishiga, ular ikkilamchi chulg'amga ulangani uchun",
+    "Faqat o'zgarmas tok zanjiridagi magnitoelektrik asboblar ko'rsatishiga",
+    "Faqat kuchlanish transformatoriga ulangan voltmetrlar ko'rsatishiga"
+   ],
+   "e": "Burchak xatoligi ikkilamchi tokning birlamchiga nisbatan faza siljishi bo'lib, faqat fazaga sezgir asboblar natijasini o'zgartiradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Analog elektron voltmetrning oddiy magnitoelektrik voltmetrga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Kirish qarshiligi juda katta va keng chastota diapazonida ishlay oladi",
+    "Ta'minot manbai talab qilmaydi va ichki qarshiligi kichik bo'ladi",
+    "Shkalasi kvadratik bo'lib, kichik kuchlanishlarda sezgirligi past",
+    "Aniqlik klassi har doim etalon asboblarnikidan yuqori bo'ladi"
+   ],
+   "e": "Kirish kuchaytirgichi o'lchanayotgan zanjirdan juda kichik tok oladi, shu sababli yuklanish xatoligi kam bo'ladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'lchash asboblarini saqlash xonasiga qo'yiladigan asosiy talab qaysi?",
+   "a": [
+    "Quruq, harorati barqaror, agressiv bug'lar va kuchli magnit maydonlardan holi bo'lishi",
+    "Nisbiy namligi yuqori bo'lgan, yorug'lik tushmaydigan yerto'la xonasi bo'lishi",
+    "Kuchli magnit maydon manbalari yaqinida, asboblar ekranlangan holda bo'lishi",
+    "Harorati sutka davomida tabiiy o'zgaradigan, ochiq shamollatiladigan bo'lishi"
+   ],
+   "e": "Namlik, harorat tebranishlari va magnit maydonlar asboblar izolyatsiyasi, magnitlari va metrologik xarakteristikalarini buzadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'lchash vaqtida analog ampermetr strelkasi shkala chegarasidan oshib, cheklagichga urildi. To'g'ri harakat qaysi?",
+   "a": [
+    "Zanjirni darhol uzib, kattaroq chegarali asbob yoki diapazonni tanlash va asbobni sozligini tekshirish",
+    "Strelka cheklagichda turgan holatda o'qib, natijani chegara qiymatiga teng deb qabul qilish",
+    "O'lchashni davom ettirib, strelka o'z-o'zidan shkalaga qaytishini kutib turish",
+    "Asbobga parallel ravishda ikkinchi xuddi shunday ampermetrni ulab, ko'rsatishlarni qo'shish"
+   ],
+   "e": "Ortiqcha yuklanish g'altak va prujinalarni qizdirib, deformatsiyalaydi, shuning uchun yuklanish darhol bartaraf etiladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Odam elektr toki ta'siriga tushganda birinchi navbatda nima qilish kerak?",
+   "a": [
+    "Kuchlanishni o'chirib yoki dielektrik vositalardan foydalanib, jabrlanuvchini tok ta'siridan xavfsiz ozod qilish",
+    "Jabrlanuvchini yalang qo'l bilan kiyimidan tortib, tok o'tkazuvchi qismdan uzoqlashtirish",
+    "Tok ta'siri davom etayotgan holda darhol yurak-o'pka reanimatsiyasini boshlash",
+    "Tez yordam kelguncha jabrlanuvchiga tegmasdan, uning holatini kuzatib turish"
+   ],
+   "e": "Yordam beruvchi o'zi tok ta'siriga tushmasligi uchun avval jabrlanuvchi tokdan xavfsiz usulda ajratiladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'lchash asboblari va qurilmalarining metall korpuslarini himoya yerga ulashdan asosiy maqsad nima?",
+   "a": [
+    "Izolyatsiya buzilganda korpusda xavfli kuchlanish paydo bo'lishining oldini olish va himoyaning ishlashini ta'minlash",
+    "Asbobning aniqligini oshirib, barcha turdagi elektromagnit xalaqitlarni to'liq yo'qotish",
+    "Asbobning o'z iste'mol quvvatini kamaytirib, uning qizishini oldini olish",
+    "Asbobni faqat atmosfera razryadlari (chaqmoq) ta'siridan saqlash"
+   ],
+   "e": "Himoya yerga ulash korpusdagi kuchlanishni xavfsiz qiymatgacha pasaytiradi va shikastlangan qismni o'chiruvchi himoyani ishga tushiradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Magnitoelektrik millivoltmetrning mis g'altagiga ketma-ket manganin rezistor ulanishining asosiy maqsadi nima?",
+   "a": [
+    "Mis g'altak qarshiligining harorat bilan o'zgarishidan kelib chiqadigan xatolikni kamaytirish",
+    "Mexanizmning sezgirligini oshirib, kichik kuchlanishlarni ham o'lchash",
+    "Qo'zg'aluvchan qismning tinchlantiruvchi momentini sezilarli oshirish",
+    "Asbobni o'zgaruvchan kuchlanishda ham ishlaydigan qilish"
+   ],
+   "e": "Manganin qarshiligi haroratga deyarli bog'liq emas, shuning uchun umumiy qarshilikning harorat koeffitsiyenti kamayadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Sozlash jarayonida tez o'zgarib turgan kattalikning maksimum nuqtasini topish kerak. Qaysi indikatsiya turi qulayroq va nima uchun?",
+   "a": [
+    "Analog strelkali, chunki o'zgarish yo'nalishi va tezligini ko'z bilan kuzatish oson",
+    "Raqamli, chunki uning ko'rsatishi doimo analog asbobnikidan tezroq yangilanadi",
+    "Raqamli, chunki kvantlash tez o'zgarishlarni avtomatik ravishda tekislaydi",
+    "Analog strelkali, chunki uning aniqlik klassi raqamli asbobnikidan har doim yuqori"
+   ],
+   "e": "Tez o'zgaruvchi raqamlarni ko'z bilan kuzatish qiyin, strelka harakati esa maksimum tendensiyasini yaqqol ko'rsatadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ossillografda 12 V o'zgarmas kuchlanish ustidagi 50 mV li pulsatsiyani ko'rish uchun qanday sozlash to'g'ri?",
+   "a": [
+    "Yopiq kirish (AC) rejimi va yuqori vertikal sezgirlik tanlanadi",
+    "Ochiq kirish (DC) rejimi va 5 V/bo'lim sezgirlik tanlanadi",
+    "Ichki yoyish o'chirilib, ossillograf XY rejimiga o'tkaziladi",
+    "Kirish tanlagichi GND holatiga qo'yilib, sezgirlik oshiriladi"
+   ],
+   "e": "AC rejimi o'zgarmas tashkil etuvchini to'sadi, shu tufayli kichik pulsatsiyani yuqori sezgirlikda ekrandan chiqib ketmasdan ko'rish mumkin."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Vattmetr strelkasi kichik og'ishda bo'lsa ham uning tok chulg'ami ortiqcha yuklangan bo'lishi mumkin. Buning sababi nima?",
+   "a": [
+    "Kichik cos φ da katta tok va kuchlanishda ham aktiv quvvat, demak og'ish kichik bo'ladi",
+    "Vattmetr shkalasi kvadratik bo'lgani uchun boshlang'ich qismda og'ish sezilmaydi",
+    "Tok chulg'ami kuchlanish chulg'amiga parallel ulangani uchun tok taqsimlanadi",
+    "Vattmetr faqat reaktiv quvvatga javob berib, aktiv tokni sezmaydi"
+   ],
+   "e": "Shu sababli vattmetr bilan birga ampermetr va voltmetr ulanib, tok va kuchlanish alohida nazorat qilinadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Bir xil o'lchash chegarasidagi ampermetrlar orasida qaysi tizimdagisi odatda eng kichik o'z iste'mol quvvatiga ega?",
+   "a": [
+    "Magnitoelektrik",
+    "Elektromagnit",
+    "Elektrodinamik",
+    "Ferrodinamik"
+   ],
+   "e": "Kuchli doimiy magnit tufayli magnitoelektrik mexanizmga juda kichik tok yetarli bo'lib, uning iste'moli eng kam."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'zgaruvchan tokda katta toklarni o'lchashda ampermetr chegarasini kengaytirish uchun shunt o'rniga asosan tok transformatori qo'llaniladi. Buning sababi nima?",
+   "a": [
+    "Shuntda katta quvvat isrof bo'ladi va asbob yuqori kuchlanishdan ajratilmaydi, transformator esa izolyatsiyani ta'minlaydi",
+    "Shunt faqat elektrodinamik asboblarga mos keladi, transformator esa barcha tizimdagi asboblarga mos",
+    "Tok transformatori o'zgarmas tashkil etuvchini ham uzatib, o'lchash aniqligini ikki baravar oshiradi",
+    "Shuntning qarshiligi chastotaga bog'liq emasligi o'zgaruvchan tokda katta xatolik keltiradi"
+   ],
+   "e": "Tok transformatori isrofni kamaytiradi, asbobni birlamchi zanjir potensialidan ajratadi va unifikatsiyalangan 5 A yoki 1 A tok beradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Raqamli multimetr displeyida \"OL\" belgisi paydo bo'lishi odatda nimani bildiradi?",
+   "a": [
+    "O'lchanayotgan qiymat tanlangan diapazon chegarasidan katta yoki zanjir uzilgan",
+    "Batareya zaryadi tugab, asbob ko'rsatishlari ishonchsiz bo'lib qolgan",
+    "Shchuplar kirish uyalariga teskari qutblilik bilan ulangan",
+    "Asbob avtomatik ravishda nolga sozlanish jarayonida turibdi"
+   ],
+   "e": "\"OL\" (overload) ko'rsatish diapazondan oshganini, qarshilik rejimida esa zanjir uzilganini (cheksiz qarshilik) bildiradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektrodinamik asboblarga xos xususiyatlarni tanlang: 1) o'zgarmas va o'zgaruvchan tokda bir xil darajalanadi; 2) tashqi magnit maydonlarga sezgir; 3) o'z iste'mol quvvati juda kichik; 4) vattmetr sifatida keng qo'llaniladi; 5) ortiqcha yuklanishga chidamli; 6) yuqori aniqlik klasslarida ishlab chiqariladi.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 6",
+    "2, 3, 4, 5",
+    "1, 2, 5, 6"
+   ],
+   "e": "Elektrodinamik mexanizmning o'z maydoni kuchsiz bo'lgani uchun u tashqi maydonlarga sezgir, iste'moli nisbatan katta va ortiqcha yuklanishga chidamsiz."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Raqamli multimetr bilan xavfsiz ishlash qoidalarini tanlang: 1) o'lchashdan oldin rejim va diapazonni tekshirish; 2) qarshilikni kuchlanish ostidagi zanjirda o'lchash; 3) shchuplar izolyatsiyasining butunligini tekshirish; 4) shchuplar yuqori kuchlanishga ulangan holda diapazonni almashtirish; 5) asbob o'lchash kategoriyasi (CAT) va nominal kuchlanishining ish joyiga mosligini tekshirish; 6) shchuplarni barmoq cheklagichlari orqasidan ushlash.",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 2, 3, 5",
+    "3, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Kuchlanish ostida qarshilik o'lchash va ulangan holda diapazonni almashtirish asbobni shikastlaydi va xavfli."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ossillograf yordamida aniqlash mumkin bo'lgan parametrlarni tanlang: 1) signal amplitudasi; 2) davr va chastota; 3) ikki signal orasidagi faza siljishi; 4) kabel izolyatsiyasining qarshiligi; 5) impuls frontining davomiyligi; 6) iste'mol qilingan elektr energiya miqdori.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Ossillograf signalning vaqt bo'yicha shaklini ko'rsatadi, izolyatsiya qarshiligi va energiya esa boshqa asboblar bilan o'lchanadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektr toki bilan shikastlanish xavfini oshiruvchi omillarni tanlang: 1) xonadagi yuqori namlik; 2) tok o'tkazuvchi pol (metall, beton); 3) dielektrik gilamcha ustida turish; 4) tok yo'lining yurak orqali o'tishi; 5) quruq yog'och pol; 6) tok ta'siri davomiyligining ortishi.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 3, 4, 6",
+    "2, 4, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "Namlik va o'tkazuvchi pol tana qarshiligini kamaytiradi, tok yo'li va davomiyligi esa shikastlanish og'irligini belgilaydi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Asbob tizimlarini ularning asosiy qo'llanish sohasi bilan moslang: 1) magnitoelektrik; 2) elektromagnit; 3) elektrostatik; 4) induksion va a) yuqori kuchlanishlarni deyarli tok iste'mol qilmasdan o'lchash; b) tekis shkalali aniq o'zgarmas tok asboblari; c) elektr energiya hisoblagichlari; d) arzon va mustahkam o'zgaruvchan tok shchit asboblari.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir tizimning konstruktiv xususiyatlari uning eng samarali qo'llanish sohasini belgilaydi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Multimetrlar o'lchash kategoriyalarini qo'llanish joylari bilan moslang: 1) CAT II; 2) CAT III; 3) CAT IV; 4) CAT I va a) tarmoqqa bevosita ulanmagan, himoyalangan elektron zanjirlar; b) rozetka orqali ulanadigan maishiy va ko'chma asboblar; c) bino ichidagi taqsimlash shchitlari va statsionar uskunalar; d) binoga kirish joyi, hisoblagichlar va havo liniyalari.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Kategoriya raqami ortgani sari ish joyi manbaga yaqinlashadi va impuls o'ta kuchlanishlar xavfi ortadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ossillograf boshqaruv organlarini vazifalari bilan moslang: 1) V/bo'lim (VOLTS/DIV); 2) vaqt/bo'lim (TIME/DIV); 3) trigger darajasi (LEVEL); 4) AC/DC/GND kirish tanlagichi va a) yoyish boshlanadigan signal sathini belgilaydi; b) vertikal og'ish masshtabini belgilaydi; c) signalning o'zgarmas tashkil etuvchisini o'tkazadi yoki to'sadi; d) gorizontal yoyish tezligini belgilaydi.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Vertikal va gorizontal masshtablar, sinxronizatsiya va kirish turi ossillografning asosiy sozlash parametrlaridir."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "O'lchash asboblarini ular o'lchaydigan kattaliklar bilan moslang: 1) megaommetr; 2) varmetr; 3) logometrik fazometr; 4) teslametr va a) magnit induksiya; b) izolyatsiya qarshiligi; c) reaktiv quvvat; d) faza siljish burchagi.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Asbob nomi odatda o'lchanadigan kattalik yoki uning birligidan kelib chiqadi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektr xavfsizlik vositalarini ularning turi bilan moslang: 1) dielektrik qo'lqop (1000 V gacha qurilmada); 2) dielektrik gilamcha; 3) himoya ko'zoynagi; 4) ogohlantiruvchi plakat va a) qo'shimcha izolyatsiyalovchi vosita; b) asosiy izolyatsiyalovchi vosita; c) ko'zni himoya qiluvchi shaxsiy vosita; d) xavfsizlik belgisi.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "1000 V gacha qurilmalarda dielektrik qo'lqop asosiy, gilamcha esa qo'shimcha izolyatsiyalovchi vositaga kiradi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ossillograf yordamida sinusoidal signal amplitudasini o'lchash amallarini to'g'ri tartibda joylashtiring: 1) bo'limlar sonini V/bo'lim ga ko'paytirib natijani hisoblash; 2) kirishni GND holatiga qo'yib, nol chizig'ini o'rnatish; 3) signalni ulab, tasvirni trigger bilan barqarorlashtirish; 4) tasvir balandligini bo'limlarda o'qish.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval nol sathi belgilanadi, so'ng barqaror tasvir hosil qilinib, uning balandligi o'qiladi va kuchlanishga aylantiriladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Analog ampermetr bilan tok o'lchash amallarini to'g'ri tartibda joylashtiring: 1) ampermetrni yuklama bilan ketma-ket, qutblilikka rioya qilib ulash; 2) zanjir kuchlanishini o'chirish; 3) kuchlanishni berib, ko'rsatishni o'qish; 4) kuchlanishni o'chirib, ampermetrni zanjirdan uzish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Ampermetr zanjirni uzib ulanadi, shuning uchun ulash va uzish faqat kuchlanish olingan holda bajariladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Elektr energiya hisoblagichini namunaviy vattmetr va sekundomer yordamida tekshirish amallarini to'g'ri tartibda joylashtiring: 1) hisoblagichning nisbiy xatoligini topish; 2) namunaviy vattmetr bo'yicha yuklama quvvatini o'rnatish; 3) disk N marta aylanishi uchun ketgan vaqtni o'lchash; 4) haqiqiy energiyani P·t, hisoblagich energiyasini N/A bo'yicha hisoblash.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Barqaror quvvatda aylanishlar vaqti o'lchanib, ikki energiya qiymati solishtirilgach xatolik topiladi."
+  },
+  {
+   "b": "Elektromexanik o'lchash asboblari",
+   "q": "Ketma-ket yaqinlashish usulidagi ARO' ning ishlash bosqichlarini to'g'ri tartibda joylashtiring: 1) navbatdagi razryadni 1 ga o'rnatib, RAO' chiqishini kirish signali bilan solishtirish; 2) kirish signalidan namuna olib, uni ushlab turish; 3) solishtirish natijasiga ko'ra razryadni saqlash yoki 0 ga qaytarish; 4) barcha razryadlar tekshirilgach tayyor kodni chiqarish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Namuna ushlab turilgan holda katta razryaddan kichigiga qarab har bir bit solishtirish orqali aniqlanadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Simmetrik uch fazali to'rt simli tarmoqda liniya kuchlanishi 380 V. Faza simi va neytral sim orasiga ulangan voltmetr nimani ko'rsatadi?",
+   "a": [
+    "220 V",
+    "127 V",
+    "658 V",
+    "190 V"
+   ],
+   "e": "Yulduz ulanishda faza kuchlanishi U_l/√3 = 380/1,73 ≈ 220 V."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ampermetr zanjirga qanday ulanadi va uning ichki qarshiligi qanday bo'lishi kerak?",
+   "a": [
+    "Yuklama bilan ketma-ket ulanadi, zanjir tokini o'zgartirmasligi uchun ichki qarshiligi juda kichik bo'lishi kerak",
+    "Yuklama bilan ketma-ket ulanadi, o'zidan katta tok o'tkazmasligi uchun ichki qarshiligi juda katta bo'lishi kerak",
+    "Yuklamaga parallel ulanadi, zanjir kuchlanishini o'zgartirmasligi uchun ichki qarshiligi juda katta bo'lishi kerak",
+    "Yuklamaga parallel ulanadi, butun tokni o'zi orqali o'tkazishi uchun ichki qarshiligi juda kichik bo'lishi kerak"
+   ],
+   "e": "Ampermetrning qarshiligi yuklamanikidan ancha kichik bo'lsa, uning ulanishi zanjir rejimini deyarli o'zgartirmaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ichki qarshiligi nolga yaqin 12 V li manbaga 6 Om li yuklama ulangan. Zanjirga ichki qarshiligi 0,5 Om bo'lgan ampermetr ketma-ket ulansa, u nimani ko'rsatadi?",
+   "a": [
+    "1,85 A",
+    "2,00 A",
+    "2,18 A",
+    "1,71 A"
+   ],
+   "e": "Ampermetr qarshiligi zanjirga qo'shilib I = 12/(6 + 0,5) ≈ 1,85 A bo'ladi, ya'ni uslubiy xatolik taxminan −7,7 %."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uitston ko'prigining yelkalari ketma-ket Rx, R2, R3, R4 tartibida joylashgan va muvozanat sharti Rx·R3 = R2·R4. R2 = 100 Om, R3 = 250 Om, R4 = 400 Om da galvanometr nolni ko'rsatdi. Rx nechaga teng?",
+   "a": [
+    "160 Om",
+    "62,5 Om",
+    "1000 Om",
+    "40 Om"
+   ],
+   "e": "Rx = R2·R4/R3 = 100·400/250 = 160 Om."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Nima uchun 1 Om dan kichik qarshiliklar bir yelkali emas, qo'shaloq (Tomson) ko'prik bilan o'lchanadi?",
+   "a": [
+    "Qo'shaloq ko'prik ulovchi simlar va kontaktlar qarshiligining natijaga ta'sirini bartaraf etadi",
+    "Qo'shaloq ko'prikda galvanometr sezgirligi ikki baravar oshib, nol aniqroq qayd etiladi",
+    "Qo'shaloq ko'prik ta'minot tokini kamaytirib, o'lchanayotgan rezistorning qizishini yo'qotadi",
+    "Qo'shaloq ko'prik yuqori chastotada parazit sig'imlar ta'sirini avtomatik kompensatsiyalaydi"
+   ],
+   "e": "Kichik qarshiliklarda sim va kontaktlar qarshiligi o'lchanayotgan qiymatga teng bo'lishi mumkin, qo'shaloq ko'prik ularni qo'shimcha yelkalar orqali chiqarib tashlaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Kabel va elektr mashinalarining izolyatsiya qarshiligi nima uchun oddiy ommetr bilan emas, megaommetr bilan o'lchanadi?",
+   "a": [
+    "Izolyatsiya holatini ish kuchlanishiga yaqin yoki undan yuqori sinov kuchlanishida baholash kerak",
+    "Ommetr faqat o'zgaruvchan tokda ishlaydi, izolyatsiya esa o'zgarmas tokda o'lchanadi",
+    "Megaommetr izolyatsiyani avvaldan qizdirib, uning namligini o'lchash vaqtida chiqarib yuboradi",
+    "Ommetr shkalasi faqat kiloomlargacha, megaommetrniki esa omlardan boshlab darajalangan"
+   ],
+   "e": "Izolyatsiya nuqsonlari past kuchlanishda namoyon bo'lmasligi mumkin, shuning uchun 500–2500 V sinov kuchlanishi ishlatiladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ketma-ket sxemali analog ommetr shkalasining xususiyati qanday?",
+   "a": [
+    "Teskari va notekis: nol o'ng chetda, cheksizlik chap chetda joylashgan",
+    "To'g'ri va tekis: nol chap chetda, eng katta qiymat o'ng chetda joylashgan",
+    "Teskari, lekin butun uzunligi bo'yicha bir tekis darajalangan",
+    "To'g'ri va kvadratik: nol shkalaning o'rtasida joylashgan"
+   ],
+   "e": "Tok I = E/(R_i + Rx) bo'lib, Rx = 0 da tok eng katta, Rx → ∞ da esa nolga intiladi, bog'lanish esa nochiziqli."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ketma-ket sxemali ommetrning ichki qarshiligi (o'lchash mexanizmi bilan birga) 1,5 kOm. Strelka shkala o'rtasini ko'rsatganda o'lchanayotgan qarshilik qancha?",
+   "a": [
+    "1,5 kOm",
+    "3,0 kOm",
+    "0,75 kOm",
+    "0,5 kOm"
+   ],
+   "e": "Tok to'liq og'ish tokining yarmiga teng bo'lishi uchun Rx ommetrning ichki qarshiligiga teng bo'lishi kerak."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Vattmetrning nominal kuchlanishi 150 V, nominal toki 5 A, shkalasi 150 bo'limli. Strelka 84-bo'limda turgan bo'lsa, o'lchangan quvvat qancha?",
+   "a": [
+    "420 Vt",
+    "84 Vt",
+    "840 Vt",
+    "126 Vt"
+   ],
+   "e": "Bo'lim qiymati C = 150·5/150 = 5 Vt/bo'lim, demak P = 84·5 = 420 Vt."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Vattmetrning \"*\" belgisi bilan belgilangan (generator) qisqichlari qanday ulanishi kerak?",
+   "a": [
+    "Tok va kuchlanish chulg'amlarining \"*\" belgili qisqichlari manba tomonga ulanadi",
+    "Tok chulg'amining \"*\" qisqichi manbaga, kuchlanish chulg'aminiki yuklamaning uzoq uchiga ulanadi",
+    "Ikkala chulg'amning \"*\" belgili qisqichlari yuklama tomonga ulanadi",
+    "\"*\" belgili qisqichlar korpus orqali himoya yerga ulanadi"
+   ],
+   "e": "Generator qisqichlari to'g'ri ulanmasa, chulg'amlardagi toklar fazasi teskari bo'lib, strelka teskari og'adi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uch simli uch fazali zanjirda ikki vattmetr usulida o'lchanganda W1 = 3 kVt, W2 = 1 kVt bo'ldi (ikkalasi ham musbat). Zanjirning aktiv quvvati qancha?",
+   "a": [
+    "4 kVt",
+    "2 kVt",
+    "12 kVt",
+    "6,9 kVt"
+   ],
+   "e": "Ikki vattmetr usulida umumiy aktiv quvvat vattmetrlar ko'rsatishlarining algebraik yig'indisiga teng: 3 + 1 = 4 kVt."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Simmetrik yuklamali uch simli zanjirda ikki vattmetr usulida o'lchanganda vattmetrlardan biri nolni ko'rsatdi. Yuklamaning quvvat koeffitsiyenti nechaga teng?",
+   "a": [
+    "0,5",
+    "0",
+    "1,0",
+    "0,866"
+   ],
+   "e": "Simmetrik yuklamada vattmetrlar ko'rsatishlari UIcos(30° ± φ) ga proporsional bo'lib, φ = 60° da ulardan biri nolga teng bo'ladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ikki vattmetr usulida vattmetrlardan biri teskari og'di (cos φ < 0,5). To'g'ri harakat va quvvatni hisoblash usuli qaysi?",
+   "a": [
+    "Shu vattmetrning kuchlanish chulg'ami ulanishi almashtirilib, ko'rsatishi manfiy ishora bilan olinadi: P = W1 − W2",
+    "Shu vattmetrning tok chulg'ami uchlari almashtirilib, ikkala ko'rsatish qo'shiladi: P = W1 + W2",
+    "Teskari og'gan vattmetr ko'rsatishi hisobga olinmay, umumiy quvvat P = W1 deb olinadi",
+    "Vattmetrlar ko'rsatishlari ko'paytirilib, √3 ga bo'linadi: P = W1·W2/√3"
+   ],
+   "e": "cos φ < 0,5 da vattmetrlardan biri haqiqatan manfiy quvvatni o'lchaydi, shuning uchun uning ko'rsatishi ayiriladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uch fazali to'rt simli tarmoqda simmetrik yuklama ulangan. Faza toki va faza kuchlanishiga ulangan bitta vattmetr 1,5 kVt ni ko'rsatdi. Umumiy aktiv quvvat qancha?",
+   "a": [
+    "4,5 kVt",
+    "1,5 kVt",
+    "2,6 kVt",
+    "3,0 kVt"
+   ],
+   "e": "Simmetrik yuklamada uchala faza quvvatlari teng bo'lgani uchun P = 3·1,5 = 4,5 kVt."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Simmetrik yuklamali uch simli zanjirda ikki vattmetr usulida W1 = 5 kVt va W2 = 2 kVt olindi. Zanjirning reaktiv quvvati taxminan qancha?",
+   "a": [
+    "5,2 kvar",
+    "3,0 kvar",
+    "12,1 kvar",
+    "1,73 kvar"
+   ],
+   "e": "Simmetrik yuklamada Q = √3·(W1 − W2) = 1,732·3 ≈ 5,2 kvar."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Bir fazali zanjirda voltmetr 220 V, ampermetr 5 A, vattmetr 880 Vt ni ko'rsatdi. Zanjirning quvvat koeffitsiyenti qancha?",
+   "a": [
+    "0,8",
+    "0,6",
+    "1,25",
+    "0,4"
+   ],
+   "e": "cos φ = P/(UI) = 880/(220·5) = 0,8."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Bir fazali zanjirda U = 100 V, I = 10 A va aktiv quvvat P = 600 Vt o'lchandi. Zanjirning reaktiv quvvati qancha?",
+   "a": [
+    "800 var",
+    "400 var",
+    "1600 var",
+    "600 var"
+   ],
+   "e": "To'la quvvat S = UI = 1000 V·A, reaktiv quvvat Q = √(S² − P²) = √(1000² − 600²) = 800 var."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Nima uchun ikki vattmetr usuli to'rt simli tarmoqdagi nosimmetrik yuklama quvvatini o'lchashga yaroqsiz?",
+   "a": [
+    "Neytral sim orqali tok oqqani uchun faza toklarining yig'indisi nolga teng bo'lmaydi va ko'rsatishlar yig'indisi umumiy quvvatni bermaydi",
+    "To'rt simli tarmoqda liniya kuchlanishlari nosimmetrik bo'lgani uchun vattmetrlar kuchlanish chulg'amlarini ulab bo'lmaydi",
+    "Neytral sim vattmetrlar tok chulg'amlarini qisqa tutashtirib, ularning ko'rsatishini nolga tenglashtiradi",
+    "To'rt simli tarmoqda cos φ har doim 0,5 dan kichik bo'lgani uchun vattmetrlar teskari og'adi"
+   ],
+   "e": "Ikki vattmetr usuli i_A + i_B + i_C = 0 shartiga asoslanadi; neytral simli nosimmetrik tarmoqda bu shart bajarilmaydi va uch vattmetr kerak bo'ladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ossillografning X kirishiga 50 Hz namunaviy, Y kirishiga noma'lum chastotali sinusoidal kuchlanish berildi. Harakatsiz Lissaju figurasi yuqori gorizontal chegaraga 4 nuqtada, yon vertikal chegaraga 2 nuqtada urinadi. Noma'lum chastota qancha?",
+   "a": [
+    "100 Hz",
+    "25 Hz",
+    "200 Hz",
+    "50 Hz"
+   ],
+   "e": "f_y/f_x = (gorizontal chegaraga urinishlar soni)/(vertikal chegaraga urinishlar soni) = 4/2, demak f_y = 100 Hz."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ossillografning gorizontal yoyish tezligi 0,5 ms/bo'lim. Sinusoidal signalning bir to'liq davri ekranda 4 bo'limni egallaydi. Signal chastotasi qancha?",
+   "a": [
+    "500 Hz",
+    "2 kHz",
+    "125 Hz",
+    "50 Hz"
+   ],
+   "e": "Davr T = 4·0,5 = 2 ms, chastota f = 1/T = 500 Hz."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ossillografda ellips usulida faza siljishi aniqlanmoqda: ellipsning vertikal o'qni kesib o'tgan nuqtalari orasidagi masofa 3 bo'lim, ellipsning umumiy vertikal balandligi 6 bo'lim. Faza siljish burchagi qancha?",
+   "a": [
+    "30°",
+    "60°",
+    "26,6°",
+    "45°"
+   ],
+   "e": "sin φ = 2y0/2y_m = 3/6 = 0,5, demak φ = 30°."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ikki kanalli ossillografda bir xil chastotali ikki sinusoidal signal orasidagi vaqt siljishi 1 ms, signallar davri 20 ms. Faza siljish burchagi qancha?",
+   "a": [
+    "18°",
+    "36°",
+    "9°",
+    "20°"
+   ],
+   "e": "φ = 360°·Δt/T = 360·1/20 = 18°."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Xoll o'zgartgichi yordamida magnit induksiyani o'lchash qaysi hodisaga asoslangan?",
+   "a": [
+    "Tokli yarimo'tkazgich plastinada perpendikulyar magnit maydon ta'sirida B ga proporsional ko'ndalang EYuK paydo bo'lishiga",
+    "Ferromagnit o'zakning magnit maydon ta'sirida magnit o'tkazuvchanligi keskin o'zgarishiga",
+    "O'lchash g'altagidan o'tgan magnit oqimi o'zgarganda unda EYuK induksiyalanishiga",
+    "Modda yadrolari magnit momentlarining maydonga bog'liq chastotada rezonans yutilishiga"
+   ],
+   "e": "Xoll EYuK i U_H = R_H·I·B/d bo'lib, berilgan tokda magnit induksiyasiga proporsional."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "O'zgarmas tok kompensatori (potensiometri) bilan EYuK o'lchashning asosiy afzalligi nimada?",
+   "a": [
+    "Muvozanat paytida o'lchanayotgan manbadan tok olinmaydi, shuning uchun uning ichki qarshiligi natijaga ta'sir qilmaydi",
+    "Natija normal elementning EYuK iga umuman bog'liq bo'lmay, faqat galvanometr ko'rsatishi bilan aniqlanadi",
+    "Galvanometr shkalasi bevosita voltlarda darajalangan bo'lib, muvozanatlash talab qilinmaydi",
+    "O'lchash davomida yordamchi manba ishchi tokining barqarorligi talab etilmaydi"
+   ],
+   "e": "Kompensatsiya holatida o'lchanayotgan EYuK ma'lum kuchlanish tushuvi bilan to'liq muvozanatlanadi va manba zanjirida tok nolga teng."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "1 Om dan kichik qarshiliklarni aniq o'lchashga yaroqli usul va vositalarni tanlang: 1) to'rt qisqichli (Kelvin) ulanishli ampermetr-voltmetr usuli; 2) qo'shaloq (Tomson) ko'prik; 3) megaommetr; 4) mikroommetr; 5) ketma-ket sxemali ommetr; 6) ikki simli ulanishli bir yelkali ko'prik.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 6",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Kichik qarshiliklarda ulovchi simlar ta'sirini yo'qotish uchun to'rt qisqichli ulanish va qo'shaloq ko'prik kerak, mikroommetrlar ham shu prinsipda ishlaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Vattmetr ulanishiga oid to'g'ri fikrlarni tanlang: 1) tok chulg'ami yuklama bilan ketma-ket ulanadi; 2) kuchlanish chulg'ami yuklamaga parallel ulanadi; 3) tok chulg'amining qarshiligi katta, kuchlanish chulg'aminiki kichik; 4) \"*\" belgili qisqichlar manba tomonga ulanadi; 5) elektrodinamik vattmetr faqat o'zgarmas tokda ishlaydi; 6) tok va kuchlanish chulg'amlari yuklanishi alohida nazorat qilinishi kerak.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Tok chulg'ami ampermetr kabi kichik, kuchlanish chulg'ami voltmetr kabi katta qarshilikka ega bo'lib, vattmetr ikkala tok turida ishlaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Faza siljish burchagini aniqlash mumkin bo'lgan usul va vositalarni tanlang: 1) ikki kanalli ossillografda vaqt siljishi bo'yicha; 2) Lissaju ellipsi bo'yicha; 3) ampermetr, voltmetr va vattmetr ko'rsatishlaridan cos φ ni hisoblash; 4) megaommetr bilan; 5) raqamli fazometr bilan; 6) elektrostatik voltmetr bilan.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Megaommetr va elektrostatik voltmetr faza haqida axborot bermaydi, qolgan usullar esa faza siljishini bevosita yoki bilvosita aniqlaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Magnit induksiyani o'lchash uchun qo'llaniladigan usul va asboblarni tanlang: 1) Xoll o'zgartgichli teslametr; 2) elektrostatik voltmetr; 3) yadro magnit rezonansi asosidagi teslametr; 4) ferrozondli magnitometr; 5) Uitston ko'prigi; 6) o'lchash g'altagi va vebermetr yordamidagi induksion usul.",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 4, 6",
+    "3, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Elektrostatik voltmetr va Uitston ko'prigi magnit maydonni o'lchamaydi, qolganlari esa turli fizik effektlar asosida B ni aniqlaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Chastotani o'lchash uchun qo'llaniladigan vositalarni tanlang: 1) tilchali (vibratsion) chastotomer; 2) raqamli elektron-hisob chastotomer; 3) Lissaju usulidagi ossillograf; 4) megaommetr; 5) elektrodinamik logometrik chastotomer; 6) tok o'lchash transformatori.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Megaommetr izolyatsiya qarshiligini o'lchaydi, tok transformatori esa o'zgartgich bo'lib, chastota haqida axborot bermaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Qarshilik qiymatlari sohasini o'lchash usuli bilan moslang: 1) 10⁻⁶...1 Om; 2) 1 Om...1 MOm (laboratoriyada aniq o'lchash); 3) 1 MOm dan yuqori izolyatsiya qarshiligi; 4) yerga ulash qurilmasining qarshiligi va a) bir yelkali (Uitston) ko'prik; b) qo'shaloq (Tomson) ko'prik; c) yordamchi elektrodli yerga ulanish qarshiligi o'lchagichi; d) megaommetr.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Qarshilik qiymati va o'lchash sharoiti usulni belgilaydi: kichik qarshilikka qo'shaloq ko'prik, o'rtachaga bir yelkali ko'prik, izolyatsiyaga megaommetr."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uch fazali zanjirlarda quvvat o'lchash sxemalarini qo'llanish sharoitlari bilan moslang: 1) bitta vattmetr ko'rsatishini 3 ga ko'paytirish; 2) ikki vattmetr usuli; 3) uch vattmetr usuli; 4) ikki vattmetr ko'rsatishlari farqini √3 ga ko'paytirish va a) to'rt simli nosimmetrik yuklamaning aktiv quvvati; b) neytrali bor simmetrik yuklamaning aktiv quvvati; c) simmetrik yuklamaning reaktiv quvvati; d) uch simli ixtiyoriy yuklamaning aktiv quvvati.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Sxema tarmoq simlari soni va yuklama simmetrikligiga qarab tanlanadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Quvvat tavsiflarini formulalari bilan moslang (U, I — ta'sir etuvchi qiymatlar): 1) aktiv quvvat; 2) reaktiv quvvat; 3) to'la quvvat; 4) quvvat koeffitsiyenti va a) UI; b) UI sin φ; c) P/S; d) UI cos φ.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "Aktiv quvvat vattlarda, reaktiv varlarda, to'la quvvat volt-amperlarda o'lchanadi, cos φ esa ularning nisbati."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Magnit kattaliklarni ularni o'lchash vositasi yoki usuli bilan moslang: 1) magnit oqimi; 2) magnit induksiya; 3) havodagi magnit maydon kuchlanganligi; 4) ferromagnit materialning dinamik gisterezis halqasi va a) integrallovchi RC zanjirli ossillograf; b) vebermetr; c) Xoll teslametri; d) havoda B ni o'lchab, H = B/μ0 bo'yicha hisoblash.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Vebermetr oqimni, teslametr induksiyani o'lchaydi, havoda H induksiyadan hisoblanadi, gisterezis halqasi esa ossillografda kuzatiladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Bir yelkali ko'prik bilan qarshilik o'lchash amallarini to'g'ri tartibda joylashtiring: 1) taqqoslash yelkasini o'zgartirib, galvanometrni nolga keltirish; 2) Rx ning taxminiy qiymatini multimetr bilan aniqlash; 3) shu qiymatga mos nisbat ko'paytuvchisini tanlash; 4) Rx ni ko'paytuvchi va taqqoslash yelkasi qiymatidan hisoblash.",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Nisbat ko'paytuvchisi to'g'ri tanlansa, taqqoslash yelkasining barcha dekadalari ishlatilib, natija eng aniq chiqadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uch simli zanjirda ikki vattmetr usulida aktiv quvvatni o'lchash amallarini to'g'ri tartibda joylashtiring: 1) quvvatni ko'rsatishlarning algebraik yig'indisi sifatida hisoblash; 2) kuchlanish olingan holda sxemani yig'ish; 3) ko'rsatishlarni o'qish, teskari og'gan vattmetrni qayta ulab, manfiy ishora bilan olish; 4) zanjirga kuchlanish berish.",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Sxema kuchlanishsiz yig'iladi, so'ng o'lchash bajarilib, ishoralar aniqlangach quvvat hisoblanadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ossillografda Lissaju usulida chastota o'lchash amallarini to'g'ri tartibda joylashtiring: 1) ossillografni XY rejimiga o'tkazib, signallarni X va Y kirishlariga ulash; 2) namunaviy generator chastotasini figura harakatsiz bo'lguncha sozlash; 3) chastotalar nisbatidan noma'lum chastotani hisoblash; 4) figuraning gorizontal va vertikal chegaralarga urinish nuqtalarini sanash.",
+   "a": [
+    "1, 2, 4, 3",
+    "2, 1, 4, 3",
+    "1, 4, 2, 3",
+    "1, 2, 3, 4"
+   ],
+   "e": "Figura faqat chastotalar nisbati butun sonlar nisbatiga teng bo'lganda harakatsiz bo'ladi va shundagina urinish nuqtalari sanaladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ballistik usulda magnit oqimini o'lchash amallarini to'g'ri tartibda joylashtiring: 1) oqimni Φ = C·α/w formula bo'yicha hisoblash; 2) o'lchash g'altagini maydonga joylashtirib, ballistik galvanometrga ulash; 3) galvanometrning birinchi maksimal og'ishini qayd etish; 4) g'altakni maydondan tez chiqarish yoki maydonni o'chirish.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Oqim tez o'zgarganda g'altakda induksiyalangan zaryad ballistik galvanometrning birinchi maksimal og'ishiga proporsional bo'ladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Yerga ulash qurilmasi qarshiligini yordamchi elektrodlar bilan o'lchash amallarini to'g'ri tartibda joylashtiring: 1) potensial elektrodni yerga ulagich va tok elektrodi orasiga qoqish; 2) tok elektrodini yerga ulagichdan yetarlicha uzoq masofada qoqish; 3) asbobni ulab, o'lchashni bajarish; 4) potensial elektrodni biroz siljitib, natija sezilarli o'zgarmasligini tekshirish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Potensial elektrod o'rni tok elektrodiga nisbatan tanlanadi, natijaning siljishga bog'liq emasligi esa elektrodlar to'g'ri joylashganini tasdiqlaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Simmetrik yuklama uchburchak sxemasida ulangan, uning faza toki 10 A. Liniya simiga ulangan ampermetr nimani ko'rsatadi?",
+   "a": [
+    "17,3 A",
+    "10,0 A",
+    "5,77 A",
+    "30,0 A"
+   ],
+   "e": "Uchburchak ulanishda liniya toki faza tokidan √3 marta katta: 10·1,73 ≈ 17,3 A."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Qarshiligi 10 kOm bo'lgan rezistor ampermetr-voltmetr usulida o'lchanmoqda: ampermetr (R_A = 10 Om) rezistor bilan ketma-ket, voltmetr esa ular ikkalasiga birgalikda parallel ulangan. Uslubiy nisbiy xatolik qancha?",
+   "a": [
+    "+0,1 %",
+    "−0,1 %",
+    "+1 %",
+    "−1 %"
+   ],
+   "e": "Voltmetr ampermetr va rezistor kuchlanishlari yig'indisini o'lchaydi, natijada R + R_A = 10 010 Om topilib, xatolik +0,1 % bo'ladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Megaommetr bilan o'lchanganda izolyatsiya qarshiligi 15 s dan keyin 400 MOm, 60 s dan keyin 600 MOm bo'ldi. Yutilish koeffitsiyenti va izolyatsiya holati haqidagi to'g'ri xulosa qaysi?",
+   "a": [
+    "K = 1,5; izolyatsiya quruq (namlanmagan) deb baholanadi",
+    "K = 0,67; izolyatsiya namlangan deb baholanadi",
+    "K = 1,5; izolyatsiya namlangan, quritish talab etiladi",
+    "K = 200 MOm; izolyatsiya teshilgan deb baholanadi"
+   ],
+   "e": "Yutilish koeffitsiyenti R60/R15 = 1,5 bo'lib, uning 1,3 dan katta bo'lishi izolyatsiyaning quruqligini ko'rsatadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Kuchlanish transformatori 6000/100 V, uning ikkilamchi zanjiriga ulangan voltmetr 98 V ni ko'rsatdi. Birlamchi kuchlanish qancha?",
+   "a": [
+    "5880 V",
+    "6000 V",
+    "588 V",
+    "9800 V"
+   ],
+   "e": "Transformatsiya koeffitsiyenti 60 bo'lib, U1 = 98·60 = 5880 V."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Hisoblagich 200/5 A tok transformatori orqali ulangan. Oy davomida hisoblagich ko'rsatishlari farqi 150 kVt·soat bo'ldi. Haqiqiy iste'mol qilingan energiya qancha?",
+   "a": [
+    "6000 kVt·soat",
+    "150 kVt·soat",
+    "3750 kVt·soat",
+    "7500 kVt·soat"
+   ],
+   "e": "Hisoblagich ko'rsatishi tok transformatorining koeffitsiyentiga ko'paytiriladi: 150·40 = 6000 kVt·soat."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Bir fazali zanjirda reaktiv quvvatni elektrodinamik mexanizm bilan o'lchash uchun parallel (kuchlanish) chulg'am toki kuchlanishga nisbatan qanday burchakka siljitilishi kerak?",
+   "a": [
+    "90°",
+    "30°",
+    "60°",
+    "180°"
+   ],
+   "e": "Parallel chulg'am toki 90° ga siljitilganda mexanizm UI sin φ ga, ya'ni reaktiv quvvatga proporsional og'adi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uitston ko'prigining sezgirligini oshirish uchun qanday chora maqsadga muvofiq?",
+   "a": [
+    "Sezgirroq galvanometr qo'llash va ta'minot kuchlanishini yelkalar qizishi chegarasida oshirish",
+    "Galvanometrga parallel kichik qarshilikli shunt ulab, uning toki chegarasini kengaytirish",
+    "Ta'minot manbaini o'zgaruvchan tok manbaiga almashtirib, chastotani oshirish",
+    "Taqqoslash yelkasini eng kichik dekadasiga o'rnatib, muvozanatlashni to'xtatish"
+   ],
+   "e": "Muvozanatdan kichik chetlanishda galvanometr toki ta'minot kuchlanishi va galvanometr sezgirligiga proporsional bo'ladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Raqamli chastotomerda past chastotali signalni (masalan, 5 Hz) aniqroq o'lchash uchun nima qilish maqsadga muvofiq?",
+   "a": [
+    "Chastota o'rniga signal davrini yuqori chastotali namunaviy impulslar bilan o'lchab, f = 1/T ni hisoblash",
+    "Hisob vaqtini 0,01 s gacha qisqartirib, hisoblar sonini kamaytirish va tezlikni oshirish",
+    "Signalni oldindan 10 marta kuchaytirib, uning amplitudasini oshirib o'lchash",
+    "Kirish triggerining sezgirligini kamaytirib, faqat eng katta impulslarni sanash"
+   ],
+   "e": "Past chastotada bevosita sanashda ±1 hisob katta nisbiy xatolik beradi, davr usulida esa bir davrga ko'p namunaviy impuls to'g'ri keladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uch fazali tarmoqda bir faza ampermetri qolgan ikkitasiga nisbatan sezilarli katta tokni ko'rsatmoqda. Bu nimani bildirishi mumkin?",
+   "a": [
+    "Yuklama fazalar bo'yicha nosimmetrik taqsimlangan yoki shu fazada nosozlik (masalan, izolyatsiya pasayishi) bor",
+    "Ampermetrlar teskari qutblilik bilan ulangan va ulardan biri tokni ikki baravar ko'rsatmoqda",
+    "Tarmoq chastotasi nominaldan oshib, faqat bitta fazada induktiv qarshilik kamaygan",
+    "Neytral simda tok yo'qligi sababli toklar fazalar orasida o'z-o'zidan qayta taqsimlangan"
+   ],
+   "e": "Fazalar toklari teng bo'lmasligi yuklamaning nosimmetrikligi yoki shu fazadagi nosozlik belgisidir."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "100 o'ramli o'lchash g'altagi maydondan tez chiqarilganda vebermetr oqim ilashuvining o'zgarishini 5 mVb deb ko'rsatdi. G'altakni kesib o'tgan magnit oqimi qancha?",
+   "a": [
+    "50 μVb",
+    "500 μVb",
+    "5 mVb",
+    "0,5 Vb"
+   ],
+   "e": "Vebermetr oqim ilashuvi Ψ = wΦ ni o'lchaydi, shuning uchun Φ = 5·10⁻³/100 = 50 μVb."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Kesim yuzasi 4 sm² bo'lgan magnit o'tkazgichdagi magnit oqimi 0,48 mVb. O'zakdagi magnit induksiya qancha?",
+   "a": [
+    "1,2 Tl",
+    "0,12 Tl",
+    "12 Tl",
+    "0,19 Tl"
+   ],
+   "e": "B = Φ/S = 0,48·10⁻³/4·10⁻⁴ = 1,2 Tl."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "O'rta chiziq uzunligi 0,4 m bo'lgan halqasimon namunadagi 200 o'ramli magnitlovchi chulg'amdan 2 A tok o'tmoqda. Namunadagi magnit maydon kuchlanganligi qancha?",
+   "a": [
+    "1000 A/m",
+    "160 A/m",
+    "400 A/m",
+    "2500 A/m"
+   ],
+   "e": "Halqasimon namunada H = Iw/l = 2·200/0,4 = 1000 A/m."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "O'zgaruvchan maydonda magnit induksiya amplitudasi induksion usulda aniqlanmoqda: f = 50 Hz, o'lchash g'altagi o'ramlari w = 100, kesim yuzasi S = 2 sm², EYuK ning ta'sir etuvchi qiymati 4,44 V. B_m qancha?",
+   "a": [
+    "1,0 Tl",
+    "0,5 Tl",
+    "2,0 Tl",
+    "0,1 Tl"
+   ],
+   "e": "E = 4,44 f w B_m S dan B_m = 4,44/(4,44·50·100·2·10⁻⁴) = 1,0 Tl."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ossillografda ferromagnit materialning gisterezis halqasini kuzatishda X (gorizontal) kirishiga qaysi signal beriladi?",
+   "a": [
+    "Magnitlovchi chulg'am zanjiridagi rezistor kuchlanishi, u maydon kuchlanganligi H ga proporsional",
+    "Ikkilamchi chulg'am EYuK ining integrallangan qiymati, u magnit induksiya B ga proporsional",
+    "Ikkilamchi chulg'amning integrallanmagan EYuK i, u oqim o'zgarish tezligiga proporsional",
+    "Tarmoq chastotasidagi arrasimon yoyish kuchlanishi, u vaqtga proporsional"
+   ],
+   "e": "Magnitlovchi tok H ga, integrallangan ikkilamchi EYuK esa B ga proporsional bo'lib, ular X va Y ga berilganda B(H) halqasi chiziladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Berilgan boshqaruv tokida Xoll o'zgartgichining sezgirligi 50 mV/Tl. O'zgartgich chiqishida 30 mV kuchlanish o'lchandi. Magnit induksiya qancha?",
+   "a": [
+    "0,6 Tl",
+    "1,67 Tl",
+    "1,5 Tl",
+    "0,06 Tl"
+   ],
+   "e": "B = U_H/S = 30/50 = 0,6 Tl."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Magnitoelektrik vebermetrning ballistik galvanometrga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Qarshi momenti deyarli yo'q, shuning uchun ko'rsatish oqim o'zgarishi tezligiga bog'liq emas va strelka holati saqlanadi",
+    "Kuchli doimiy qarshi moment hisobiga strelka darhol nolga qaytib, keyingi o'lchashga tayyor bo'ladi",
+    "O'lchash g'altagisiz ham magnit oqimini bevosita o'lchay oladi va zanjirga ulanmaydi",
+    "Faqat o'zgaruvchan magnit oqimlarini o'lchab, o'zgarmas maydon ta'sirini sezmaydi"
+   ],
+   "e": "Vebermetr oqim ilashuvining o'zgarishiga proporsional og'ib, o'lchash davomiyligi va sxema qarshiligiga kam bog'liq natija beradi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "O'zgaruvchan tok ko'prigi muvozanatlashishi uchun qanday shartlar bajarilishi kerak?",
+   "a": [
+    "Qarama-qarshi yelkalar kompleks qarshiliklari ko'paytmalari teng bo'lishi: modullar ko'paytmalari ham, argumentlar yig'indilari ham teng bo'lishi",
+    "Faqat qarama-qarshi yelkalar qarshiliklari modullarining ko'paytmalari teng bo'lishi yetarli",
+    "Faqat barcha yelkalar faza burchaklari yig'indisi nolga teng bo'lishi yetarli",
+    "Qo'shni yelkalarning kompleks qarshiliklari juft-jufti bilan o'zaro teng bo'lishi"
+   ],
+   "e": "Kompleks tenglik Z1Z3 = Z2Z4 ikki haqiqiy shartga — amplitudalar va fazalar muvozanatiga ajraladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Kondensatorga 50 Hz chastotali 220 V kuchlanish berilganda ampermetr 0,69 A ni ko'rsatdi. Kondensator sig'imi taxminan qancha?",
+   "a": [
+    "10 μF",
+    "31,4 μF",
+    "3,2 μF",
+    "1,0 μF"
+   ],
+   "e": "C = I/(2πfU) = 0,69/(314·220) ≈ 10 μF."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Aktiv qarshiligi 30 Om bo'lgan g'altak 50 Hz, 100 V kuchlanishda 2 A tok iste'mol qildi. G'altak induktivligi taxminan qancha?",
+   "a": [
+    "0,127 Gn",
+    "0,159 Gn",
+    "0,095 Gn",
+    "0,40 Gn"
+   ],
+   "e": "Z = 100/2 = 50 Om, X_L = √(50² − 30²) = 40 Om, L = 40/(2π·50) ≈ 0,127 Gn."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Elektr dvigatelini ulashdan oldin uch fazali tarmoqda fazalar ketma-ketligini aniqlash uchun qanday asbob ishlatiladi?",
+   "a": [
+    "Faza ketma-ketligi ko'rsatkichi",
+    "Elektrodinamik fazometr",
+    "Tilchali chastotomer",
+    "Logometrik megaommetr"
+   ],
+   "e": "Faza ketma-ketligi ko'rsatkichi kichik asinxron dvigatel yoki RC sxema asosida fazalar tartibini aniqlaydi va dvigatel aylanish yo'nalishini oldindan bilishga imkon beradi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uch fazali to'rt simli tarmoqda tok qisqichi bilan uchala faza simi birga o'rab olinsa, asbob nimani ko'rsatadi?",
+   "a": [
+    "Neytral simdagi tokni, ya'ni faza toklarining geometrik yig'indisini",
+    "Faza toklarining arifmetik yig'indisini",
+    "Faza toklari ichidan eng kattasini",
+    "Yuklamadan qat'i nazar har doim nolni"
+   ],
+   "e": "Qisqich ichidagi o'tkazgichlar toklarining vektor yig'indisi neytral tokka teng bo'lib, simmetrik yuklamadagina nolga aylanadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Raqamli chastotomer davr o'lchash rejimida ishlamoqda: namunaviy impulslar chastotasi 1 MHz, signalning bir davri davomida 20 000 impuls sanaldi. Signal chastotasi qancha?",
+   "a": [
+    "50 Hz",
+    "500 Hz",
+    "20 kHz",
+    "5 Hz"
+   ],
+   "e": "Davr T = 20 000/10⁶ = 20 ms, chastota esa f = 1/T = 50 Hz."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Amplituda detektorli, sinusoidal kuchlanishning ta'sir etuvchi qiymatida darajalangan voltmetr bilan amplitudasi 10 V bo'lgan simmetrik meandr o'lchandi. Voltmetr nimani ko'rsatadi?",
+   "a": [
+    "7,07 V",
+    "10,0 V",
+    "11,1 V",
+    "14,1 V"
+   ],
+   "e": "Asbob amplitudani o'lchab uni 0,707 ga ko'paytiradi, holbuki meandrning haqiqiy ta'sir etuvchi qiymati 10 V ga teng."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Raqamli (elektron) vattmetrda aktiv quvvat qanday aniqlanadi?",
+   "a": [
+    "Tok va kuchlanishning oniy qiymatlari diskretlanib, ularning ko'paytmalari davr bo'yicha o'rtachalanadi",
+    "Tok va kuchlanishning ta'sir etuvchi qiymatlari alohida o'lchanib, o'zaro ko'paytiriladi",
+    "Tokning ta'sir etuvchi qiymati kvadrati yuklama qarshiligining nominal qiymatiga ko'paytiriladi",
+    "Kuchlanish amplitudasi tokning o'rtacha to'g'rilangan qiymatiga ko'paytirilib, ikkiga bo'linadi"
+   ],
+   "e": "Aktiv quvvat oniy quvvatning davr bo'yicha o'rtacha qiymati bo'lib, ta'sir qiymatlar ko'paytmasi esa to'la quvvatni beradi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Izolyatsiya qarshiligini megaommetr bilan o'lchashga oid to'g'ri qoidalarni tanlang: 1) o'lchash kuchlanish olingan qurilmada bajariladi; 2) o'lchashdan keyin obyekt yerga ulanib razryadlanadi; 3) megaommetr kuchlanishi qurilmaning nominal kuchlanishiga mos tanlanadi; 4) o'lchash vaqtida megaommetr simlariga qo'l bilan tegish mumkin; 5) yutilish koeffitsiyenti uchun 15 va 60 s dagi qiymatlar olinadi; 6) momaqaldiroq vaqtida havo liniyalarida o'lchash tavsiya etiladi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Megaommetr chiqishida xavfli yuqori kuchlanish bo'ladi, momaqaldiroqda esa liniyalarda atmosfera o'ta kuchlanishlari paydo bo'lishi mumkin."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "O'zgaruvchan tok zanjirida aktiv quvvat yoki energiyani aniqlash mumkin bo'lgan vositalarni tanlang: 1) elektrodinamik vattmetr; 2) raqamli quvvat analizatori; 3) induksion hisoblagich va sekundomer; 4) faqat ampermetr va voltmetr (cos φ noma'lum); 5) megaommetr; 6) ferrodinamik vattmetr.",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 4, 6",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "cos φ noma'lum bo'lsa, ampermetr va voltmetr faqat to'la quvvatni beradi; megaommetr esa quvvatni o'lchamaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Voltmetr bilan kuchlanish o'lchashga oid to'g'ri fikrlarni tanlang: 1) voltmetr o'lchanayotgan qismga parallel ulanadi; 2) uning ichki qarshiligi o'lchanayotgan qism qarshiligidan ancha katta bo'lishi kerak; 3) voltmetrni ketma-ket ulash qisqa tutashuvga olib keladi; 4) yuqori kuchlanishlarda kuchlanish transformatori orqali ulanadi; 5) to'g'rilagichsiz magnitoelektrik voltmetr o'zgaruvchan kuchlanishning ta'sir qiymatini ko'rsatadi; 6) o'zgarmas kuchlanishda qutblilikka rioya qilinadi.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Ketma-ket ulangan voltmetr katta qarshiligi sababli zanjir tokini deyarli to'xtatadi, ammo qisqa tutashuv hosil qilmaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ferromagnit materiallarning magnit xarakteristikalariga kiradiganlarini tanlang: 1) asosiy magnitlanish egri chizig'i; 2) gisterezis halqasi; 3) koersitiv kuch; 4) qoldiq induksiya; 5) solishtirma qarshilikning harorat koeffitsiyenti; 6) dielektrik singdiruvchanlik.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4, 5",
+    "2, 3, 4, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Harorat koeffitsiyenti va dielektrik singdiruvchanlik elektr xossalar bo'lib, qolganlari B(H) bog'lanishini tavsiflaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Voltmetr turlarini ular javob beradigan kuchlanish qiymati bilan moslang: 1) to'g'rilagichsiz magnitoelektrik; 2) to'g'rilagichli; 3) elektromagnit; 4) amplituda detektorli elektron va a) o'rtacha to'g'rilangan qiymat; b) o'zgarmas tashkil etuvchi (o'rtacha qiymat); c) cho'qqi (amplituda) qiymat; d) ta'sir etuvchi qiymat.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Asbob qaysi qiymatga javob berishi nosinusoidal signallarda ko'rsatishlar farqini belgilaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Chastotomer turlarini ularning ishlash prinsipi bilan moslang: 1) tilchali (vibratsion); 2) elektron-hisob; 3) elektrodinamik logometrik; 4) Lissaju usulidagi ossillograf va a) chastotaga bog'liq reaktiv elementli ikki tarmoq toklari nisbati; b) po'lat tilchalarning mexanik rezonansi; c) namunaviy chastota bilan ekrandagi figura bo'yicha solishtirish; d) ma'lum vaqt oralig'idagi davrlar sonini sanash.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Tilchali chastotomerda xususiy chastotasi tarmoq chastotasiga mos tilcha eng kuchli tebranadi, raqamli chastotomer esa davrlarni sanaydi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Uch fazali ulanishlardagi kattaliklarni ularning faza kattaliklari bilan munosabati bo'yicha moslang: 1) yulduzda liniya kuchlanishi; 2) yulduzda liniya toki; 3) uchburchakda liniya kuchlanishi; 4) uchburchakda liniya toki va a) faza tokiga teng; b) faza kuchlanishidan √3 marta katta; c) faza tokidan √3 marta katta; d) faza kuchlanishiga teng.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Yulduzda toklar, uchburchakda esa kuchlanishlar teng bo'ladi, boshqa kattalik esa √3 marta farq qiladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Magnit kattaliklarni ularni aniqlash formulalari bilan moslang: 1) magnit oqimi (vebermetr bo'yicha); 2) halqasimon namunadagi maydon kuchlanganligi; 3) magnit induksiya; 4) induksion usulda o'lchash g'altagining EYuK i va a) Φ/S; b) Iw/l; c) ΔΨ/w; d) 4,44 f w B_m S.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Oqim ilashuvni o'ramlar soniga bo'lib, induksiya oqimni yuzaga bo'lib, kuchlanganlik magnitlovchi kuchni uzunlikka bo'lib topiladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ossillograf X va Y kirishlariga bir xil chastota va amplitudali sinusoidal kuchlanishlar berilganda ekranda hosil bo'ladigan figuralarni faza siljishi bilan moslang: 1) φ = 0°; 2) φ = 90°; 3) φ = 180°; 4) 0° < φ < 90° va a) doira; b) og'ma ellips; c) I va III choraklardan o'tuvchi og'ma to'g'ri chiziq; d) II va IV choraklardan o'tuvchi og'ma to'g'ri chiziq.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Faza siljishi ortishi bilan to'g'ri chiziq ellipsga, 90° da doiraga aylanadi va 180° da qarama-qarshi og'ishli chiziqqa o'tadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Kondensator sig'imini ampermetr-voltmetr usulida o'lchash amallarini to'g'ri tartibda joylashtiring: 1) C = I/(2πfU) formula bo'yicha sig'imni hisoblash; 2) kondensatorni ma'lum chastotali manbaga ampermetr orqali ulab, voltmetrni parallel ulash; 3) ampermetr va voltmetr ko'rsatishlarini o'qish; 4) kondensatorni razryadlab, tashqi ko'rikdan o'tkazish.",
+   "a": [
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "Xavfsizlik uchun avval kondensator razryadlanadi, so'ng sxema yig'ilib, ko'rsatishlar bo'yicha sig'im hisoblanadi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Ossillografda ferromagnit namunaning gisterezis halqasini olish amallarini to'g'ri tartibda joylashtiring: 1) halqadan qoldiq induksiya va koersitiv kuchni aniqlash; 2) rezistor kuchlanishini X, integrallangan ikkilamchi EYuK ni Y kirishiga berish; 3) magnitlovchi chulg'am zanjiriga ketma-ket kichik o'lchov rezistorini ulash; 4) magnitlovchi tokni oshirib, halqa to'yinish holatigacha yetishini kuzatish.",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Avval H ga proporsional signal olinadigan rezistor ulanadi, so'ng signallar kirishlarga berilib, to'liq halqa hosil qilingach parametrlar o'qiladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Tok transformatori orqali ulangan hisoblagich bo'yicha oylik iste'molni aniqlash amallarini to'g'ri tartibda joylashtiring: 1) ko'rsatishlar farqini transformatsiya koeffitsiyentiga ko'paytirish; 2) oy boshidagi ko'rsatishni yozib olish; 3) oy oxiridagi ko'rsatishni yozib olish; 4) ko'rsatishlar farqini hisoblash.",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Hisoblagich ikkilamchi tokni hisoblagani uchun ko'rsatishlar farqi tok transformatori koeffitsiyentiga ko'paytiriladi."
+  },
+  {
+   "b": "Elektr va magnit kattaliklarni o'lchash",
+   "q": "Raqamli chastotomerning davr o'lchash rejimidagi ishlash bosqichlarini to'g'ri tartibda joylashtiring: 1) signal davri davomida elektron kalitni ochiq ushlash; 2) kalit ochiq vaqtda namunaviy impulslarni sanash; 3) chastotani f = f0/N bo'yicha hisoblash; 4) kirish signalini shakllantirgichda to'g'ri burchakli impulslarga aylantirish.",
+   "a": [
+    "4, 1, 2, 3",
+    "1, 4, 2, 3",
+    "4, 2, 1, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Shakllantirilgan signal kalitni bir davr ochib turadi, shu vaqtda sanalgan namunaviy impulslar soni davrga proporsional bo'ladi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Tenzosezgirlik koeffitsiyenti K = 2 va nominal qarshiligi 120 Om bo'lgan tenzorezistor 500·10⁻⁶ nisbiy deformatsiyaga uchradi. Uning qarshiligi qanchaga o'zgaradi?",
+   "a": [
+    "0,12 Om",
+    "0,06 Om",
+    "1,2 Om",
+    "0,24 Om"
+   ],
+   "e": "ΔR = R·K·ε = 120·2·500·10⁻⁶ = 0,12 Om."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Tenzorezistorli o'lchash ko'prigida harorat ta'sirini kompensatsiyalash uchun odatda nima qilinadi?",
+   "a": [
+    "Deformatsiyalanmaydigan, lekin ishchi bilan bir xil haroratdagi kompensatsion tenzorezistor ko'prikning qo'shni yelkasiga ulanadi",
+    "Deformatsiyalanmaydigan kompensatsion tenzorezistor ishchi tenzorezistorga qarama-qarshi yelkaga ulanadi",
+    "Ko'prikning ta'minot kuchlanishi atrof-muhit haroratiga proporsional ravishda oshirib boriladi",
+    "Ishchi tenzorezistorga parallel ravishda katta qarshilikli manganin rezistor ulanadi"
+   ],
+   "e": "Qo'shni yelkalardagi bir xil haroratli tenzorezistorlar qarshiliklari teng o'zgarib, ko'prik muvozanatini buzmaydi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Pyezoelektrik o'zgartgichlar nima uchun statik (vaqt bo'yicha o'zgarmas) kuch va bosimni o'lchashga yaroqsiz?",
+   "a": [
+    "Hosil bo'lgan zaryad o'lchash zanjiri va izolyatsiya orqali vaqt o'tishi bilan oqib ketadi",
+    "Kvars kristall o'zgarmas kuch ta'sirida qutblanish yo'nalishini teskarisiga o'zgartiradi",
+    "Pyezoeffekt faqat yuqori haroratlarda va yuqori chastotalarda namoyon bo'ladi",
+    "Pyezoelement o'zgarmas kuch ostida o'z elektr sig'imini butunlay yo'qotadi"
+   ],
+   "e": "Pyezoelement zaryad generatori bo'lib, cheklangan kirish qarshiligida zaryad sekin razryadlanadi, shuning uchun faqat dinamik jarayonlar o'lchanadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Manometr 0,25 MPa ortiqcha bosimni ko'rsatmoqda, atmosfera bosimi 0,1 MPa. Absolyut bosim qancha?",
+   "a": [
+    "0,35 MPa",
+    "0,15 MPa",
+    "0,25 MPa",
+    "0,025 MPa"
+   ],
+   "e": "Absolyut bosim ortiqcha va atmosfera bosimlari yig'indisiga teng: 0,25 + 0,1 = 0,35 MPa."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Deformatsion manometrning sezgir elementi bo'lgan Burdon trubkasi qanday ishlaydi?",
+   "a": [
+    "Ichki bosim ta'sirida oval kesimli egilgan trubka to'g'rilanishga intilib, uning erkin uchi siljiydi",
+    "Ichki bosim ta'sirida trubka ichidagi suyuqlik ustuni balandligi o'zgarib, shkalada o'qiladi",
+    "Bosim ta'sirida trubka devorida pyezoelektrik zaryad hosil bo'lib, u kuchaytiriladi",
+    "Bosim ta'sirida trubka qizib, uning qarshiligi haroratga proporsional o'zgaradi"
+   ],
+   "e": "Oval kesimli egilgan trubkaning erkin uchi siljishi bosimga proporsional bo'lib, mexanizm orqali strelkaga uzatiladi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Suv sathi gidrostatik usulda o'lchanmoqda: rezervuar tubidagi bosim datchigi 29,4 kPa ortiqcha bosimni ko'rsatdi (ρ = 1000 kg/m³, g = 9,8 m/s²). Suv sathi qancha?",
+   "a": [
+    "3,0 m",
+    "0,3 m",
+    "30 m",
+    "2,94 m"
+   ],
+   "e": "h = p/(ρg) = 29 400/(1000·9,8) = 3,0 m."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Rezervuar tepasidagi ultratovush datchigidan suyuqlik sirtigacha va orqaga signal qaytish vaqti 10 ms, havodagi tovush tezligi 340 m/s, datchikdan rezervuar tubigacha masofa 4 m. Suyuqlik sathi qancha?",
+   "a": [
+    "2,3 m",
+    "1,7 m",
+    "0,6 m",
+    "3,4 m"
+   ],
+   "e": "Datchikdan sirtgacha masofa 340·0,01/2 = 1,7 m, sath esa 4 − 1,7 = 2,3 m."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Diafragmali (torayish qurilmali) sarf o'lchagichda bosim tushuvi 4 marta ortdi. Suyuqlik sarfi qanday o'zgargan?",
+   "a": [
+    "2 baravar ortgan",
+    "4 marta ko'paygan",
+    "16 hissa oshgan",
+    "2 baravar kamaygan"
+   ],
+   "e": "O'zgaruvchan bosim tushuvi usulida sarf bosim farqining kvadrat ildiziga proporsional: √4 = 2."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Elektromagnit sarf o'lchagichni qanday suyuqliklar sarfini o'lchashda qo'llab bo'lmaydi?",
+   "a": [
+    "Elektr o'tkazmaydigan suyuqliklarda, masalan, neft mahsulotlari va distillangan suvda",
+    "Tarkibida qattiq zarrachalar bo'lgan ifloslangan oqova suvlarda",
+    "Kislota va ishqorlar kabi kimyoviy agressiv suyuqliklarda",
+    "Qovushqoqligi yuqori bo'lgan pulpa va bo'tqasimon muhitlarda"
+   ],
+   "e": "Elektromagnit sarf o'lchagich o'tkazuvchan suyuqlik magnit maydonida harakatlanganda induksiyalanadigan EYuK ga asoslangan."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "O'zgarmas tok taxogeneratori yordamida aylanish chastotasini o'lchash nimaga asoslangan?",
+   "a": [
+    "Generator EYuK i aylanish chastotasiga proporsional",
+    "Generator chiqish chastotasi burilish burchagiga proporsional",
+    "Generator qarshiligi aylanish chastotasi kvadratiga proporsional",
+    "Generator toki valdagi burovchi momentga proporsional"
+   ],
+   "e": "Doimiy qo'zg'atishda taxogenerator EYuK i E = k·n bo'lib, voltmetr shkalasi ayl/min larda darajalanadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Valga 20 ta tishli disk o'rnatilgan, induktiv datchik 1 s davomida 500 impuls sanadi. Valning aylanish chastotasi qancha?",
+   "a": [
+    "1500 ayl/min",
+    "25 ayl/min",
+    "600 ayl/min",
+    "10 000 ayl/min"
+   ],
+   "e": "Sekundiga 500/20 = 25 aylanish, ya'ni n = 25·60 = 1500 ayl/min."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Aylanayotgan valdagi burovchi momentni tenzorezistorlar bilan o'lchashda ular val o'qiga nisbatan qanday burchak ostida yopishtiriladi?",
+   "a": [
+    "45°",
+    "0°",
+    "90°",
+    "30°"
+   ],
+   "e": "Buralishda bosh cho'zilish va siqilish kuchlanishlari val o'qiga 45° burchak ostida yo'nalgan bo'ladi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Psixrometrik gigrometrda havoning nisbiy namligi nimaga asosan aniqlanadi?",
+   "a": [
+    "Quruq va ho'llangan termometrlar ko'rsatishlari farqiga",
+    "Namlik yutuvchi tola uzunligining o'zgarishiga",
+    "Kondensator dielektrigining singdiruvchanligiga",
+    "Havo bosimining dengiz sathidagi qiymatiga"
+   ],
+   "e": "Ho'l termometr bug'lanish hisobiga soviydi, havo qanchalik quruq bo'lsa, termometrlar farqi shunchalik katta bo'ladi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Pt100 termorezistorining 0 °C dagi qarshiligi 100 Om, harorat koeffitsiyenti α = 0,00385 1/°C. Chiziqli yaqinlashishda 50 °C dagi qarshiligi taxminan qancha?",
+   "a": [
+    "119,25 Om",
+    "100,19 Om",
+    "138,50 Om",
+    "105,00 Om"
+   ],
+   "e": "R = R0(1 + αt) = 100·(1 + 0,00385·50) = 119,25 Om."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Termojuft bilan haroratni o'lchashda erkin (sovuq) uchlar harorati o'zgarsa nima bo'ladi va bu qanday bartaraf etiladi?",
+   "a": [
+    "Termo-EYuK o'zgarib xatolik paydo bo'ladi; erkin uchlar harorati kompensatsion ko'prik yoki dasturiy tuzatma bilan hisobga olinadi",
+    "Termo-EYuK o'zgarmaydi, chunki u faqat ishchi uch haroratiga bog'liq, shuning uchun tuzatma talab qilinmaydi",
+    "Termojuft qarshiligi keskin ortadi; buni bartaraf etish uchun ulovchi simlar mis simlarga almashtiriladi",
+    "Termojuft qutbliligi teskarisiga o'zgaradi; buni bartaraf etish uchun asbob qisqichlari almashtiriladi"
+   ],
+   "e": "Termo-EYuK ishchi va erkin uchlar haroratlari farqiga bog'liq, shu sababli erkin uchlar harorati o'lchanib kompensatsiyalanadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "NTC turidagi termistorning asosiy xususiyati qaysi?",
+   "a": [
+    "Harorat ortishi bilan qarshiligi nochiziqli (eksponensial) kamayadi",
+    "Harorat ortishi bilan qarshiligi chiziqli va sezilarsiz ortadi",
+    "Harorat ortishi bilan qarshiligi qat'iy chiziqli kamayadi",
+    "Harorat o'zgarganda qarshiligi emas, EYuK i o'zgaradi"
+   ],
+   "e": "NTC termistorning qarshilik harorat koeffitsiyenti manfiy va katta bo'lib, xarakteristikasi eksponensial ko'rinishga ega."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Qaysi holatda haroratni kontaktsiz o'lchash (pirometr) eng maqsadga muvofiq?",
+   "a": [
+    "Harakatlanuvchi, juda qizigan yoki tegib bo'lmaydigan sirtlar haroratini o'lchashda",
+    "Suyuqlik ichidagi haroratni yuqori aniqlikda uzoq muddat qayd etishda",
+    "Xona havosining haroratini nur sochmaydigan muhitda o'lchashda",
+    "Yaltiroq metall sirt haroratini nurlanish koeffitsiyentini bilmasdan o'lchashda"
+   ],
+   "e": "Pirometr obyektning issiqlik nurlanishini qabul qiladi, shu sababli unga tegish shart emas, ammo nurlanish koeffitsiyentini hisobga olish kerak."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Eritmalarning elektr o'tkazuvchanligini konduktometr bilan o'lchashda nima uchun o'zgaruvchan tok ishlatiladi?",
+   "a": [
+    "Elektrodlarning qutblanishi va elektroliz ta'sirini kamaytirish uchun",
+    "Eritmaning haroratini o'lchash davomida barqaror ushlab turish uchun",
+    "O'zgaruvchan tokda eritma qarshiligi nolga teng bo'lishi uchun",
+    "Elektrodlar orasidagi masofani avtomatik o'zgartirish uchun"
+   ],
+   "e": "O'zgarmas tokda elektrodlarda qutblanish EYuK i va elektroliz mahsulotlari paydo bo'lib, natijani buzadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Arduino Uno platasida (10 razryadli ARO', tayanch kuchlanish 5 V) analogRead() funksiyasi 512 qiymatni qaytardi. Kirish kuchlanishi taxminan qancha?",
+   "a": [
+    "2,5 V",
+    "5,12 V",
+    "0,51 V",
+    "1,25 V"
+   ],
+   "e": "U = N·V_ref/1024 = 512·5/1024 = 2,5 V."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "LM35 harorat datchigi (10 mV/°C) chiqishi 10 razryadli ARO' ga (tayanch kuchlanish 5 V) ulangan. ARO' kodi 61 bo'lsa, harorat taxminan qancha?",
+   "a": [
+    "29,8 °C",
+    "61,0 °C",
+    "30,5 °C",
+    "2,98 °C"
+   ],
+   "e": "U = 61·5/1024 ≈ 0,298 V bo'lib, 10 mV/°C da bu taxminan 29,8 °C ga to'g'ri keladi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "0–12 V oraliqdagi signalni 5 V li mikrokontroller ARO' iga kuchlanish bo'lgich orqali berish kerak. Pastki rezistor R2 = 10 kOm bo'lsa, yuqori rezistor R1 ning eng kichik ruxsat etilgan qiymati qancha?",
+   "a": [
+    "14 kOm",
+    "4,17 kOm",
+    "24 kOm",
+    "7 kOm"
+   ],
+   "e": "12·R2/(R1 + R2) ≤ 5 shartidan R1 ≥ 10·(12 − 5)/5 = 14 kOm."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Diapazoni 0–10 bar bo'lgan bosim o'zgartgichi 4–20 mA chiqish signaliga ega. Chiqish toki 12 mA bo'lsa, bosim qancha?",
+   "a": [
+    "5 bar",
+    "6 bar",
+    "7,5 bar",
+    "1,2 bar"
+   ],
+   "e": "p = (12 − 4)/(20 − 4)·10 = 5 bar; signalning 4 mA dan boshlanishi liniya uzilishini aniqlashga imkon beradi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Ikki pozitsiyali harorat rostlagichida o'rnatilgan qiymat 60 °C, gisterezis ±2 °C. Isitgich qachon o'chadi va qachon qayta yoqiladi?",
+   "a": [
+    "62 °C da o'chadi, 58 °C gacha sovigach qayta yoqiladi",
+    "60 °C da o'chadi va 60 °C dan pastga tushishi bilan yoqiladi",
+    "58 °C da o'chadi, 62 °C gacha qizigach qayta yoqiladi",
+    "64 °C ga yetganda uziladi, 56 °C da ulanadi"
+   ],
+   "e": "Gisterezis rele tez-tez ulanib-uzilishining oldini oladi: harorat yuqori chegaraga yetganda o'chadi, pastki chegaraga tushganda yoqiladi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Mikrokontroller ARO' ko'rsatishlari shovqin tufayli bir necha birlikka tebranib turibdi. Dasturiy yo'l bilan bu tebranishni kamaytirishning oddiy va samarali usuli qaysi?",
+   "a": [
+    "Bir necha ketma-ket namunaning sirpanuvchi o'rtacha qiymatini hisoblash",
+    "ARO' razryadliligini dasturiy ravishda 10 dan 8 ga kamaytirib ishlash",
+    "Har bir namunani ikki baravar ko'paytirib, displeyga chiqarish",
+    "Namunalar orasidagi pauzani olib tashlab, faqat birinchisini ishlatish"
+   ],
+   "e": "O'rtachalash tasodifiy shovqinni namunalar soni ildiziga teskari proporsional kamaytiradi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Quyidagi o'zgartgichlardan qaysilari parametrik (tashqi ta'minot manbaini talab qiluvchi) o'zgartgichlarga kiradi: 1) termorezistor; 2) termojuft; 3) tenzorezistor; 4) pyezoelektrik o'zgartgich; 5) sig'imli o'zgartgich; 6) induktiv o'zgartgich?",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 2, 3, 5",
+    "3, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Termojuft va pyezoelement o'zi EYuK yoki zaryad hosil qiluvchi generatorli o'zgartgichlardir."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Mikrokontroller asosidagi avtomatik harorat nazorati tizimining tarkibiy qismlarini tanlang: 1) harorat datchigi (masalan, DS18B20); 2) mikrokontroller; 3) rele yoki tranzistorli kalit orqali boshqariladigan isitgich; 4) megaommetr; 5) LCD displey; 6) tok o'lchash transformatori.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Tizim o'lchash, qayta ishlash, ijro etish va indikatsiya qismlaridan iborat; megaommetr va tok transformatori bu vazifaga kerak emas."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Suyuqlik sathini kontaktsiz o'lchash usullarini tanlang: 1) ultratovushli; 2) radar (mikroto'lqinli); 3) poplavokli; 4) tubdagi bosim datchigi bilan gidrostatik; 5) radioizotopli; 6) suyuqlikka botirilgan sig'imli zond.",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 5",
+    "2, 4, 5",
+    "1, 2, 6"
+   ],
+   "e": "Poplavok, bosim datchigi va sig'imli zond suyuqlik bilan bevosita tegib turadi, qolgan usullar esa nurlanish yoki to'lqin orqali ishlaydi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Mikrokontroller ARO' i bilan o'lchash aniqligini oshirish usullarini tanlang: 1) tashqi aniq tayanch kuchlanish manbaidan foydalanish; 2) bir necha namunani o'rtachalash; 3) kirish signalini ARO' diapazoniga moslab kuchaytirish; 4) foydalanilmaydigan analog kirishni ulanmagan (osilgan) holda qoldirish; 5) ARO' razryadliligini kamaytirish; 6) analog va raqamli yerlarni to'g'ri ajratish.",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 4, 6",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Barqaror tayanch, o'rtachalash, diapazonni to'liq ishlatish va to'g'ri yerga ulash ARO' xatoligini kamaytiradi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Noelektrik kattaliklarni ular uchun eng mos o'zgartgichlar bilan moslang: 1) harorat; 2) deformatsiya; 3) dinamik bosim va tebranish; 4) aylanish chastotasi va a) pyezoelektrik o'zgartgich; b) taxogenerator; c) termorezistor; d) tenzorezistor.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Har bir o'zgartgich muayyan noelektrik kattalikni elektr parametr yoki signalga aylantirishga moslashgan."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Datchiklarni mikrokontrollerga ulanish usuli bilan moslang: 1) DS18B20; 2) LM35; 3) 4–20 mA chiqishli bosim o'zgartgichi; 4) inkremental enkoder va a) analog kuchlanish chiqishi, ARO' kirishiga ulanadi; b) 1-Wire raqamli shina; c) impulslar ketma-ketligi, taymer yoki hisoblagich kirishiga ulanadi; d) tok signali rezistorda kuchlanishga aylantirilib, ARO' ga beriladi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Datchik chiqish signali turi mikrokontrollerning qaysi periferiyasidan foydalanishni belgilaydi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Harorat rostlash qonunlarini ularning xususiyatlari bilan moslang: 1) ikki pozitsiyali (on-off); 2) proporsional (P); 3) proporsional-integral (PI); 4) PID va a) ta'sir xatolikka proporsional, statik xatolik qoladi; b) xatolik o'zgarish tezligini ham hisobga olib, o'tish jarayonini yaxshilaydi; c) oddiy, harorat o'rnatilgan qiymat atrofida tebranib turadi; d) integral tashkil etuvchi statik xatolikni yo'qotadi.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Rostlash qonuni murakkablashgani sari aniqlik va o'tish jarayoni sifati oshadi, ammo sozlash murakkablashadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Sarf o'lchagichlarni ishlash prinsipi bilan moslang: 1) o'zgaruvchan bosim tushuvli (diafragma); 2) rotametr; 3) elektromagnit; 4) ultratovushli va a) oqim bo'ylab va oqimga qarshi tovush tarqalish vaqtlari farqi; b) o'tkazuvchan suyuqlik magnit maydonida harakatlanganda induksiyalangan EYuK; c) torayish qurilmasidagi bosim farqi; d) doimiy bosim tushuvida poplavok holatiga bog'liq o'tish kesimining o'zgarishi.",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Sarf o'lchagichlar oqimning bosim, kesim, elektromagnit yoki akustik ta'sirlaridan foydalanadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Mikrokontroller yordamida LM35 datchigi bilan harorat o'lchash dasturi siklini to'g'ri tartibda joylashtiring: 1) ARO' kodini kuchlanishga aylantirish; 2) analog kirishdan ARO' kodini o'qish; 3) kuchlanishni haroratga aylantirish (10 mV/°C); 4) natijani displeyga chiqarib, pauzadan so'ng siklni takrorlash.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval raqamli kod olinadi, so'ng u kuchlanishga va haroratga aylantirilib, natija ko'rsatiladi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Ikki pozitsiyali avtomatik harorat nazorati siklini to'g'ri tartibda joylashtiring: 1) o'lchangan haroratni o'rnatilgan chegaralar bilan solishtirish; 2) rele orqali isitgichni yoqish yoki o'chirish; 3) haroratni datchik orqali o'lchash; 4) harorat o'zgarishini kuzatib, siklni takrorlash.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Yopiq rostlash konturida o'lchash, solishtirish va boshqaruv ta'siri uzluksiz takrorlanadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Tenzometrik o'zgartgich yordamida kuch o'lchash amallarini to'g'ri tartibda joylashtiring: 1) yuklamasiz holatda ko'prikni nolga keltirish (balanslash); 2) tenzorezistorni elastik elementga yopishtirib, ko'prikka ulash; 3) ma'lum yuklar bilan o'zgartgichni darajalash; 4) noma'lum kuchni qo'yib, chiqish signali bo'yicha uni aniqlash.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "O'rnatilgan va balanslangan o'zgartgich avval ma'lum yuklar bilan darajalanadi, shundan keyingina noma'lum kuch o'lchanadi."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "HC-SR04 ultratovush datchigi va mikrokontroller bilan suyuqlik sathini o'lchash amallarini to'g'ri tartibda joylashtiring: 1) Echo chiqishidagi impuls davomiyligini o'lchash; 2) Trig kirishiga taxminan 10 μs davomiylikdagi impuls berish; 3) masofani L = v·t/2 bo'yicha hisoblash; 4) sathni rezervuar balandligidan masofani ayirib topish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Trig impulsi o'lchashni boshlaydi, Echo impulsi davomiyligi esa signalning borib-qaytish vaqtiga teng."
+  },
+  {
+   "b": "Noelektrik kattaliklarni o'lchash. Noelektrik kattaliklarni mikrokontrollerlar yordamida o'lchash",
+   "q": "Gidrostatik usulda rezervuardagi suyuqlik hajmini aniqlash amallarini to'g'ri tartibda joylashtiring: 1) sathni rezervuar kesim yuzasiga ko'paytirib hajmni topish; 2) bosim o'zgartgichini rezervuar tubiga o'rnatish; 3) h = p/(ρg) formula bo'yicha sathni hisoblash; 4) 4–20 mA signalni bosim qiymatiga aylantirish.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "O'rnatilgan datchik signali avval bosimga, bosim sathga, sath esa hajmga aylantiriladi."
+  }
+ ]
+}

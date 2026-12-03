@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Elektr stantsiya va elektr tarmoqlari elektr jihozlariga texnik xizmat ko'rsatish texnologiyasi",
+ "turi": "maxsus",
+ "manba": "Elektr stantsiya va elektr tarmoqlari elektr jihozlariga texnik xizmat ko'rsatish texnologiyasi fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: elektr jihozlari haqida asosiy ma'lumotlar 15%, havo va kabel liniyalarini ishlatish va ta'mirlash 15%, taqsimlovchi qurilmalar va transformatorlarni ishlatish 30%, elektrotexnik materiallar 5%, kabel va 1000 V gacha havo liniyalari montaji 5%, zaminlash va elektr stansiyalari 12,5%, taqsimlash qurilmalarini ishlatish va ta'mirlash 7,5%, elektr qurilmalari haqida umumiy ma'lumotlar 10%; test turlari Y1 (yagona javob), Y2 (bir nechta to'g'ri javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: T.Sh. G'oyibov, Elektr tarmoqlari jihozlarini yig'ish, sozlash, ishlatish, texnik xizmat ko'rsatish va ta'mirlash (2017); Z.Z. Abduraximov, J.R. Sobirov, Elektr stansiyalari tarmoqlari va tizimlarining elektr jihozlarini sozlash va ularga texnik xizmat ko'rsatish (2024); N. Usmonxo'jayev va boshq., Elektr ta'minoti (2007); T.Sh. G'oyibov, Elektr tarmoqlari va tizimlari (2010); A.M. Safarov va boshq., Elektr tarmoqlari va tizimlari (2013); B.M. Weedy va boshq., Electric Power Systems (2012)",
+ "kalit": "elektr stansiya podstansiya transformator taqsimlovchi qurilma uzgich ajratgich kabel havo liniyasi zaminlash elektromontyor",
+ "savollar": [
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Podstansiya elektr jihozlari birlamchi va ikkilamchi zanjirlarga ajratiladi. Quyidagilardan qaysi biri ikkilamchi zanjirga tegishli?",
+   "a": [
+    "Rele himoyasi, boshqaruv va o'lchov asboblari zanjirlari",
+    "Yig'ma shinalar, liniya ajratgichlari va uzgichlar ulangan kuch zanjiri",
+    "Kuch transformatorining yuqori kuchlanish chulg'ami",
+    "Tok cheklovchi reaktor orqali o'tuvchi ulanish"
+   ],
+   "e": "Ikkilamchi zanjirlar birlamchi jihozlarni nazorat qilish, boshqarish, o'lchash va himoyalash uchun xizmat qiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Elektr qurilmalarini qurish qoidalariga ko'ra elektr qurilmalari qaysi kuchlanish chegarasiga ko'ra ikki guruhga ajratiladi?",
+   "a": [
+    "1 kV",
+    "0,4 kV",
+    "6 kV",
+    "35 kV"
+   ],
+   "e": "Qoidalar talablari 1 kV gacha va 1 kV dan yuqori kuchlanishli qurilmalar uchun alohida belgilanadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Shahar tarqatish tarmog'idagi 10/0,4 kV transformator punktining (TP) asosiy vazifasi nima?",
+   "a": [
+    "10 kV kuchlanishni 0,4 kV ga pasaytirib, past kuchlanishli iste'molchilarga taqsimlash",
+    "0,4 kV kuchlanishni 10 kV ga oshirib, tizim tarmog'iga uzatish",
+    "Tarmoqdagi reaktiv quvvatni to'liq kompensatsiyalab, quvvat koeffitsiyentini birga tenglash",
+    "110 kV liniyalardan kelgan energiyani bir xil kuchlanishda bo'lib berish"
+   ],
+   "e": "TP taqsimlash tarmog'i kuchlanishini iste'molchi kuchlanishiga pasaytiradi va 0,4 kV tarmoqqa taqsimlaydi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Taqsimlovchi punkt (RP) transformator punktidan asosan nimasi bilan farq qiladi?",
+   "a": [
+    "Unda kuch transformatori yo'q, energiya bir xil kuchlanishda taqsimlanadi",
+    "Unda faqat kuchaytiruvchi transformatorlar o'rnatiladi",
+    "U doimo ochiq turda, faqat 110 kV va undan yuqorida quriladi",
+    "Unda o'lchov transformatorlari va rele himoyasi qo'llanilmaydi"
+   ],
+   "e": "RP kuchlanishni o'zgartirmasdan, 6–10 kV energiyani bir necha TP yoki yirik iste'molchilarga taqsimlaydi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Komplekt transformator podstansiyalari (KTP) keng qo'llanilishining asosiy sababi nimada?",
+   "a": [
+    "Bloklari zavodda yig'ilib sinalgani uchun montaj muddati va hajmi keskin qisqaradi",
+    "Ularda transformatorning qisqa tutashuv kuchlanishi oddiy podstansiyadagidan ikki baravar kichik bo'ladi",
+    "Ular rele himoyasi va saqlagichlarsiz ishlay oladigan qilib ishlab chiqariladi",
+    "Ularda transformator moyi o'rniga havo sovutish majburiy qo'llaniladi"
+   ],
+   "e": "KTP tayyor bloklardan iborat bo'lib, joyida faqat o'rnatish va ulash ishlari bajariladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Sanoat korxonasini loyihalashda iste'molchi transformator podstansiyalarini iloji boricha yuklama markaziga yaqin joylashtirish tavsiya etiladi. Buning asosiy texnik-iqtisodiy sababi qaysi?",
+   "a": [
+    "0,4 kV tarmoqlar qisqarib, quvvat isrofi va kuchlanish yo'qotilishi kamayadi",
+    "Transformatorning salt ishlash isrofi butunlay yo'qoladi",
+    "Qisqa tutashuv toklari tarmoqning barcha nuqtalarida bir xil bo'lib, himoyani sozlash soddalashadi",
+    "Podstansiyani zaminlash qurilmasisiz qurish imkoni paydo bo'ladi"
+   ],
+   "e": "Past kuchlanishli liniyalar uzunligi kamaysa, ulardagi I²R isrof va kuchlanish yo'qotilishi kamayadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Yopiq taqsimlovchi qurilma xonasi eshiklari qanday ochilishi talab etiladi?",
+   "a": [
+    "Xonadan tashqariga ochilishi va ichkaridan kalitsiz ochila olishi kerak",
+    "Xona ichkarisiga ochilishi va doimo ichkaridan qulflanishi kerak",
+    "Faqat surilma turda bo'lib, tashqaridan elektr yuritma bilan ochilishi kerak",
+    "Ikki tomonga ochiladigan bo'lib, kalit faqat dispetcherda saqlanishi kerak"
+   ],
+   "e": "Avariya holatida xodim xonani tezda tark eta olishi uchun eshiklar tashqariga ochiladi va ichkaridan kalitsiz ochiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Kimyo kombinati yaqinida, havosi o'tkazuvchan changlar bilan kuchli ifloslangan hududda 110 kV podstansiya qurilmoqda. Qaysi texnik yechim eng maqsadga muvofiq?",
+   "a": [
+    "Elegazli komplekt taqsimlovchi qurilma (KRUE) yoki yopiq turdagi TQ qo'llash",
+    "Ochiq TQ ni odatdagi izolyatorlar bilan qurib, ko'rik davriyligini kamaytirish",
+    "Ochiq TQ izolyatorlarini kichikroq kuchlanish sinfidagisiga almashtirish",
+    "Ochiq TQ da uzgichlar o'rniga faqat ajratgichlar o'rnatish"
+   ],
+   "e": "Ifloslangan atmosferada izolyatsiya yuzasi bo'ylab razryad xavfi yuqori, shuning uchun yopiq yoki elegazli germetik qurilmalar tanlanadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Ichiga tortiladigan (aravachali) elementli KRU shkaflarining ishlatishdagi asosiy afzalligi nima?",
+   "a": [
+    "Uzgich aravachasini chiqarib, zaxira aravacha bilan tez almashtirish va xavfsiz ta'mirlash mumkin",
+    "Ularda uzgich yoyni so'ndirish uchun moy talab qilmaydi va shuning uchun hech qachon ta'mirlanmaydi",
+    "Shkafda shina ajratgichlari va yerga ulovchi pichoqlar butunlay keraksiz bo'lib, sxema soddalashadi",
+    "Aravacha shinalarga payvandlab ulangani uchun kontakt qizishi bo'lmaydi"
+   ],
+   "e": "Aravachani ta'mir holatiga chiqarish ko'rinadigan uzilish hosil qiladi va uzgichni shkafdan tashqarida tekshirishga imkon beradi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "KRU shkafida uzgich aravachasi ishchi holatdan ta'mir holatiga chiqarilganda yuqori kuchlanishli qismlarga tegish xavfi qanday bartaraf etiladi?",
+   "a": [
+    "Ajraluvchi kontaktlar teshiklarini avtomatik yopuvchi himoya to'siqlari (shtorkalar) tushadi",
+    "Shkafdagi barcha shinalar avtomatik ravishda yerga ulanib qoladi",
+    "Aravacha chiqqanda yig'ma shinadagi kuchlanish avtomatik o'chadi",
+    "Aravacha bilan birga shkaf orqa devori ham ochilib, havo almashinadi"
+   ],
+   "e": "Shtorkalar shina va liniya tomondagi qo'zg'almas kontaktlarni berkitib, tasodifiy tegishning oldini oladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Kuchlanishi 1000 V dan yuqori elektr qurilmalarida naryad bo'yicha bajariladigan ishlarning mas'ul rahbari kamida qaysi elektr xavfsizligi guruhiga ega bo'lishi kerak?",
+   "a": [
+    "Beshinchi (V) guruh",
+    "Uchinchi (III) guruh",
+    "To'rtinchi (IV) guruh",
+    "Ikkinchi (II) guruh"
+   ],
+   "e": "Xavfsizlik qoidalariga ko'ra 1000 V dan yuqori qurilmalarda ishlarning mas'ul rahbari V guruhga ega bo'ladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Elektromontyor 10 kV liniya ajratgichi ortidagi qismda kuchlanish yo'qligini tekshirmoqchi. Kuchlanish ko'rsatkichi bilan qanday ishlash to'g'ri?",
+   "a": [
+    "Ko'rsatkichning sozligini avval kuchlanish borligi aniq qismda sinab, so'ng har bir fazada tekshirish",
+    "Bitta fazada tekshirish yetarli, qolgan fazalar simmetriya tufayli bir xil bo'ladi",
+    "Ko'rsatkichni faqat dielektrik qo'lqopsiz ishlatish, chunki u o'zi izolyatsiyalangan",
+    "Ko'rsatkichni avval yerga ulangan qismda sinab, so'ng faqat ish bajariladigan bitta fazani tekshirish"
+   ],
+   "e": "Ko'rsatkich sozligi kuchlanish bor qismda tasdiqlanadi va kuchlanish yo'qligi uzilgan qismning barcha fazalarida tekshiriladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Akkumulyator batareyasi xonasida majburiy so'rib chiqaruvchi ventilyatsiya talab etilishining asosiy sababi nima?",
+   "a": [
+    "Zaryadlash vaqtida ajraladigan vodorod havo bilan portlovchi aralashma hosil qilishi mumkin",
+    "Elektrolit bug'lari batareya kuchlanishini keskin oshirib yuboradi",
+    "Akkumulyatorlar faqat manfiy haroratda ishlashi lozimligi uchun xona sovutiladi",
+    "Shamollatish batareyaning ichki qarshiligini nolga tushiradi"
+   ],
+   "e": "Zaryadlash oxirida elektrolitdan vodorod ajraladi, u havo bilan portlovchi aralashma hosil qiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Podstansiyada o'zgaruvchan tok manbalari to'liq yo'qolgan avariya holatida rele himoyasi va uzgich yuritmalarining ishlashi qaysi operativ tok manbai bilan ta'minlanadi?",
+   "a": [
+    "Akkumulyator batareyasidan olinadigan o'zgarmas operativ tok",
+    "O'z ehtiyojlar transformatoridan olinadigan o'zgaruvchan tok",
+    "Kuchlanish transformatorining ikkilamchi chulg'amidan olinadigan tok",
+    "Kondensator batareyasidan uzluksiz olinadigan reaktiv tok"
+   ],
+   "e": "Akkumulyator batareyasi tashqi manbalarga bog'liq bo'lmagan eng ishonchli operativ tok manbaidir."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Taqsimlovchi qurilmada ajratgich yordamida yuklama tokini uzish taqiqlanishining sababi nima?",
+   "a": [
+    "Ajratgichda yoy so'ndiruvchi moslama bo'lmaganligi sababli turg'un elektr yoyi hosil bo'ladi",
+    "Ajratgich kontaktlari yuklama tokida payvandlanib qoladi va pichoqlarni umuman ochib bo'lmaydi",
+    "Ajratgich ochilganda tarmoq kuchlanishi nolga tushib, barcha iste'molchilar uziladi",
+    "Ajratgich faqat o'zgarmas tok zanjirlari uchun mo'ljallangan"
+   ],
+   "e": "Ajratgich faqat ko'rinadigan uzilish hosil qilish uchun xizmat qiladi, yoy so'ndirish kamerasi bo'lmagani sababli yuklamani uzmaydi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Ikki transformatorli podstansiyada 10 kV shinalar ikkita seksiyaga bo'lingan va seksiyalararo uzgichda zaxirani avtomatik ulash (AVR) o'rnatilgan. Bu sxemaning ishonchlilikka ta'siri qanday?",
+   "a": [
+    "Bir manba yo'qolganda uning seksiyasi avtomatik ravishda ikkinchi manbaga ulanadi",
+    "Ikkala transformator doimo parallel ishlab, qisqa tutashuv toklari kamayadi",
+    "Seksiyalardan birida shikast bo'lsa, ikkala seksiya ham bir vaqtda uziladi",
+    "Transformatorlarning yuklamasi har doim nolga teng bo'lib, ular zaxirada turadi"
+   ],
+   "e": "AVR ta'minot yo'qolgan seksiyani seksion uzgich orqali sog' manbaga avtomatik ulaydi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Ichki yopiq TQ devoridan shinalarni tashqariga, havo liniyasi tomonga o'tkazish uchun qanday izolyator ishlatiladi?",
+   "a": [
+    "O'tish izolyatori",
+    "Tayanch izolyatori",
+    "Osma tarelkasimon izolyator",
+    "Shtirli liniya izolyatori"
+   ],
+   "e": "O'tish izolyatorlari o'tkazgichni devor yoki to'siq orqali izolyatsiyalab o'tkazish uchun mo'ljallangan."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Podstansiyada o'rnatilgan nochiziqli o'ta kuchlanish cheklagichining (OPN) vazifasi nima?",
+   "a": [
+    "Atmosfera va kommutatsion o'ta kuchlanishlarni izolyatsiya uchun xavfsiz qiymatgacha cheklash",
+    "Qisqa tutashuv tokini nominal tokning ikki barobarigacha cheklash",
+    "Transformatorni uzoq muddatli o'ta yuklanishdan himoyalash",
+    "Neytrali izolyatsiyalangan tarmoqda yer bilan bir fazali tutashuvdagi sig'im tokini kompensatsiyalash"
+   ],
+   "e": "OPN varistorlari o'ta kuchlanishda keskin o'tkazuvchan bo'lib, impulsni yerga oqizadi va kuchlanishni cheklaydi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Kuchlanishi 6–35 kV, neytrali izolyatsiyalangan tarmoqda bir faza yerga tutashganda shikastlanmagan fazalarning yerga nisbatan kuchlanishi qanday o'zgaradi?",
+   "a": [
+    "Liniya kuchlanishigacha, ya'ni taxminan √3 marta ortadi",
+    "Nolgacha kamayadi, chunki neytral yerga ulanib qoladi",
+    "O'zgarmaydi, faqat shikastlangan faza kuchlanishi ortadi",
+    "Ikki marta kamayib, faza kuchlanishining yarmiga teng bo'ladi"
+   ],
+   "e": "Neytral yer potensialidan siljiydi va sog' fazalar yerga nisbatan liniya kuchlanishi ostida qoladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Neytrali izolyatsiyalangan 10 kV tarmoqda bir fazali yerga tutashuv paydo bo'lganda iste'molchilarni darhol uzish talab etilmasligining sababi nimada?",
+   "a": [
+    "Liniya kuchlanishlari simmetrik saqlanib, tutashuv toki kichik sig'im tokidan iborat bo'ladi",
+    "Bunday tutashuvda tarmoqdagi barcha kuchlanishlar nolga tushadi",
+    "Bir fazali tutashuvda tok nominal yuklama tokidan katta bo'lmaydi va izolyatsiya o'z-o'zidan tiklanadi",
+    "Tutashgan faza avtomatik ravishda neytral o'tkazgich vazifasini bajaradi"
+   ],
+   "e": "Liniya kuchlanishlari uchburchagi o'zgarmagani uchun iste'molchilar ishlayveradi, ammo shikast imkon qadar tez topilishi kerak."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Yuqori kuchlanishli tarmoqlarda qisqa tutashuvlarning qaysi turi eng ko'p uchraydi?",
+   "a": [
+    "Bir fazali yer bilan tutashuv",
+    "Uch fazali simmetrik tutashuv",
+    "Ikki fazali yer bilan tutashuv",
+    "Faza o'tkazgichlarining o'zaro qisqa tutashuvi"
+   ],
+   "e": "Ishlatish tajribasiga ko'ra shikastlanishlarning katta qismi bir fazaning yerga tutashuvidan iborat."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Uzgich va ajratgich yuritmalari orasidagi mexanik yoki elektromagnit blokirovkaning vazifasi nima?",
+   "a": [
+    "Uzgich yoqilgan holatda ajratgichni ulash yoki uzishga yo'l qo'ymaslik",
+    "Ajratgich uzilganda uzgichni avtomatik ravishda qayta yoqish",
+    "Uzgich va ajratgichni har doim bir vaqtda o'chirish",
+    "Uzgich yoqilganda yerga ulovchi pichoqlarni avtomatik yoqish"
+   ],
+   "e": "Blokirovka ajratgich bilan yuklama tokini uzish kabi xato operatsiyalarning oldini oladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Podstansiyada bir necha ulanishga taalluqli murakkab operativ qayta ulashlar qanday bajariladi?",
+   "a": [
+    "Oldindan tuzilgan qayta ulash blankasi yoki dasturi bo'yicha, bajarilgan har bir amal belgilanib",
+    "Navbatchining xotirasi va tajribasiga tayanib, amallar ketma-ketligini oldindan yozib qo'ymasdan bajarib",
+    "Faqat telefon orqali olingan og'zaki ruxsat asosida, istalgan tartibda",
+    "Avval barcha uzgichlarni o'chirib, so'ng ajratgichlarni tasodifiy tartibda boshqarib"
+   ],
+   "e": "Qayta ulash blankasi amallar ketma-ketligini qat'iy belgilab, xato ulanishlar ehtimolini kamaytiradi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Podstansiyani ko'rikdan o'tkazishda teplovizor (issiqlik tasvirlagich) bilan tekshirishning asosiy maqsadi nima?",
+   "a": [
+    "Kontakt ulanishlarining yuklama ostida qizishini erta aniqlash",
+    "Transformator moyining teshilish kuchlanishini o'lchash",
+    "Zaminlash qurilmasi qarshiligini kuchlanishni uzmasdan o'lchash",
+    "Izolyatorlarning mexanik mustahkamligini aniqlash"
+   ],
+   "e": "Yomon kontakt ortiqcha issiqlik chiqaradi va teplovizor uni masofadan, kuchlanishni uzmasdan aniqlaydi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "0,4 kV shkafida bolt bilan ulangan alyuminiy shina ulanishi ko'rikda qorayganligi va qizigani aniqlandi. Eng to'g'ri texnik chora qaysi?",
+   "a": [
+    "Kuchlanishni uzib, kontakt yuzalarini tozalab, pasta surtib, boltlarni me'yoriy kuch bilan tortish",
+    "Kuchlanish ostida boltlarni maksimal kuch bilan qo'shimcha tortib, keyingi ko'rikda haroratni qayta o'lchash",
+    "Ulanish joyini izolyatsiya lentasi bilan o'rab, qizishni yashirish",
+    "Ulanishga mis plastinka qo'shib, shu holatda ishlatishni davom ettirish"
+   ],
+   "e": "Oksidlangan kontakt yuzasi tozalanib, oksid qatlami qayta hosil bo'lishining oldi olinsa, o'tish qarshiligi kamayadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Elektr qurilmasida ish bajarish uchun ko'rinadigan uzilish (ko'rinadigan oraliq) hosil qilish talab etiladi. Quyidagilardan qaysi biri bunday uzilishni ta'minlaydi?",
+   "a": [
+    "Ochilgan ajratgich yoki ta'mir holatiga chiqarilgan KRU aravachasi",
+    "Rele himoyasi bilan o'chirilgan vakuumli uzgich",
+    "Masofadan boshqarish pulti orqali o'chirilgan elegazli uzgich",
+    "Ochiq holatdagi avtomatik o'chirgichning yordamchi kontaktlari"
+   ],
+   "e": "Uzgich kontaktlari yopiq kamerada bo'lgani uchun ko'rinadigan uzilish ajratgich yoki aravacha orqali hosil qilinadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Elektr jihozlarining nominal kuchlanishi tarmoq nominal kuchlanishidan farq qilishi mumkin. 10 kV tarmoqni ta'minlovchi pasaytiruvchi transformatorning ikkilamchi chulg'ami nominal kuchlanishi odatda nimaga teng qabul qilinadi?",
+   "a": [
+    "11 kV yoki 10,5 kV, ya'ni tarmoq kuchlanishidan 5–10% yuqori",
+    "Aniq 10 kV, chunki u tarmoq kuchlanishiga teng bo'lishi shart",
+    "9,5 kV, ya'ni tarmoq kuchlanishidan 5% past",
+    "6,3 kV, chunki ikkilamchi chulg'am doimo past sinfga mo'ljallanadi"
+   ],
+   "e": "Liniyadagi kuchlanish yo'qotilishini qoplash uchun ta'minlovchi chulg'am kuchlanishi tarmoq kuchlanishidan 5–10% yuqori qabul qilinadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Ochiq taqsimlovchi qurilmalarning yopiq qurilmalarga nisbatan asosiy kamchiligi qaysi?",
+   "a": [
+    "Jihozlar atmosfera ta'siri, ifloslanish va haroratga to'g'ridan-to'g'ri duchor bo'ladi",
+    "Katta kuchlanishlarda qurilish xarajatlari yopiq qurilmalarnikidan har doim bir necha barobar ko'p bo'ladi",
+    "Ularda transformatorlarni o'rnatish va almashtirish umuman mumkin emas",
+    "Ularda yig'ma shinalar faqat kabel bilan bajariladi"
+   ],
+   "e": "OTQ arzon va ko'rinarli, lekin chang, namlik, muz va ifloslanish izolyatsiya ishonchliligini pasaytiradi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Shina yoki o'tkazgichning qizish haroratini nazorat qilish uchun ilgari qo'llanilgan termoindikatorlar (termoplyonka, termobo'yoq) qanday prinsipda ishlaydi?",
+   "a": [
+    "Belgilangan haroratga yetganda rangini o'zgartiradi",
+    "Haroratga mutanosib ravishda elektr signal ishlab chiqaradi",
+    "Qizish paytida shinaning qarshiligini kamaytiradi",
+    "Haroratga qarab kontakt bosimini avtomatik oshiradi"
+   ],
+   "e": "Termoindikatorlar ruxsat etilgan haroratdan oshganda rangi o'zgarib, qizishni ko'rinarli qiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Quyidagilardan qaysilari 1000 V dan yuqori elektr qurilmalarida asosiy izolyatsiyalovchi himoya vositalariga kiradi: 1) izolyatsiyalovchi shtanga; 2) dielektrik qo'lqop; 3) kuchlanish ko'rsatkichi; 4) dielektrik gilamcha; 5) izolyatsiyalovchi qisqich; 6) dielektrik botlar?",
+   "a": [
+    "1, 3, 5",
+    "1, 2, 3",
+    "2, 4, 6",
+    "1, 3, 4"
+   ],
+   "e": "1000 V dan yuqorida shtanga, qisqich va kuchlanish ko'rsatkichi asosiy, qo'lqop, gilamcha va botlar esa qo'shimcha vositalardir."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Quyidagilardan qaysilari 10/0,4 kV ikki transformatorli komplekt transformator podstansiyasining asosiy tarkibiy qismlariga kiradi: 1) yuqori kuchlanish kirish qurilmasi; 2) kuch transformatorlari; 3) 0,4 kV past kuchlanish taqsimlash qurilmasi; 4) generator qo'zg'atish tizimi; 5) seksion apparatlar va AVR; 6) bug' turbinasi kondensatori?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "KTP yuqori kuchlanish kirishi, transformatorlar, 0,4 kV taqsimlash qurilmasi va seksiyalash apparatlaridan iborat."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Bolt bilan bajarilgan kontakt ulanishlarining ortiqcha qizishiga quyidagilardan qaysilari sabab bo'ladi: 1) kontakt bosimining susayishi; 2) kontakt yuzasining oksidlanishi; 3) alyuminiy va misni bevosita ulash; 4) ulanish yuzasiga kontakt pastasi surtish; 5) ulanish orqali o'tayotgan tokning nominaldan oshishi?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Bosim kamayishi, oksidlanish, elektrokimyoviy korroziya va o'ta yuklanish o'tish qarshiligini va qizishni oshiradi, pasta esa uni kamaytiradi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Quyidagilardan qaysilari elektr qurilmalarida ishlarni xavfsiz bajarishni ta'minlovchi tashkiliy tadbirlarga kiradi: 1) naryad yoki farmoyish rasmiylashtirish; 2) ko'chma yerga ulagich o'rnatish; 3) ishga ruxsat berish (dopusk); 4) ish vaqtida nazorat; 5) kuchlanish yo'qligini tekshirish; 6) ishni tugatishni rasmiylashtirish?",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 5",
+    "2, 3, 4, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "Yerga ulash va kuchlanish yo'qligini tekshirish texnik tadbirlarga, naryad, ruxsat, nazorat va rasmiylashtirish tashkiliy tadbirlarga kiradi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Quyidagilardan qaysilari elektr xonalariga qo'yiladigan to'g'ri talablar hisoblanadi: 1) eshiklar tashqariga ochiladi; 2) begona shaxslar kirishiga yo'l qo'yilmaydi va eshiklar qulflanadi; 3) xona orqali gaz va suv quvurlarini o'tkazish tavsiya etiladi; 4) akkumulyator xonasi ventilyatsiya bilan jihozlanadi; 5) xonada yonuvchan materiallar saqlanishi mumkin?",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Elektr xonalari qulflanadi, eshiklari tashqariga ochiladi, akkumulyator xonasi shamollatiladi, begona quvurlar va yonuvchan materiallarga yo'l qo'yilmaydi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Podstansiyalarni tarmoqqa ulanish usuliga ko'ra moslashtiring: 1) oxirgi (tupikli); 2) tarmoqlanuvchi (otpayechnaya); 3) o'tuvchi (tranzit); 4) tugunli va a) liniyadan shoxobcha orqali ulangan, liniya undan o'tmaydi; b) bitta yoki ikkita radial liniya bilan ta'minlanadi, liniya shu yerda tugaydi; c) uchta va undan ortiq manbadan keluvchi liniyalar tutashadi; d) liniya uzilib, podstansiya shinalari orqali davom etadi",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Tugunli podstansiya bir necha manbalarni bog'laydi, o'tuvchi esa liniyani o'z shinalari orqali uzatadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Apparatlarni sxemadagi harfiy belgilari bilan moslashtiring: 1) Q; 2) QS; 3) FU; 4) TA va a) saqlagich; b) tok transformatori; c) uzgich; d) ajratgich",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Standart bo'yicha Q — uzgich, QS — ajratgich, FU — saqlagich, TA — tok transformatori."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Xavfsizlik plakatlarini o'rnatiladigan joyi bilan moslashtiring: 1) \"Yoqmang! Odamlar ishlamoqda\"; 2) \"Shu yerda ishlang\"; 3) \"To'xta! Kuchlanish\"; 4) \"Yerga ulangan\" va a) ish joyi; b) ish joyiga kuchlanish beruvchi apparat yuritmasi; c) ko'chma yerga ulagich o'rnatilgan va boshqa kuchlanish berilmaydigan apparat yuritmasi; d) ish joyi yonidagi kuchlanish ostidagi qismlar to'sig'i",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Taqiqlovchi plakat yuritmaga, buyuruvchi ish joyiga, ogohlantiruvchi kuchlanish ostidagi qismlarga, \"Yerga ulangan\" yerga ulangan apparat yuritmasiga osiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Apparatlarni asosiy vazifasi bilan moslashtiring: 1) uzgich; 2) ajratgich; 3) yuklama ajratgichi; 4) tok cheklovchi saqlagich va a) faqat yuklama tokini uzadi, qisqa tutashuv tokini uzmaydi; b) normal va avariya toklarini, jumladan qisqa tutashuv tokini uzadi; c) qisqa tutashuv tokini maksimal qiymatiga yetmasidan eriydigan qo'yilma bilan uzadi; d) tok yo'q holatda ko'rinadigan uzilish hosil qiladi",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Uzgich qisqa tutashuvni uzadi, ajratgich ko'rinadigan uzilish beradi, yuklama ajratgichi yuklamani uzadi, saqlagich esa tokni cheklab uzadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Himoya vositalarini qo'llanish xususiyati bilan moslashtiring: 1) dielektrik qo'lqop; 2) izolyatsiyalovchi shtanga; 3) dielektrik gilamcha; 4) ko'chma yerga ulagich va a) operativ qayta ulash va o'lchashlarda yuqori kuchlanishli qismlarga ta'sir qilish uchun; b) uzilgan qismda tasodifan paydo bo'lgan kuchlanishdan himoya qilish uchun; c) 1000 V gacha qurilmalarda asosiy, undan yuqorida qo'shimcha vosita; d) qadam kuchlanishi va tok o'tishidan oyoqni ajratuvchi, faqat qo'shimcha vosita",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Qo'lqop 1000 V gacha asosiy vosita, shtanga operativ ishlar uchun, gilamcha qo'shimcha vosita, ko'chma yerga ulagich esa kuchlanish paydo bo'lishidan himoya qiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Elektr xonasi yoki qurilmani uning o'ziga xos talabi bilan moslashtiring: 1) akkumulyator xonasi; 2) moyli transformator kamerasi; 3) kabel qavati (kabel yarim qavati); 4) ochiq TQ va a) yong'inni tez aniqlash va kabellarni yong'indan himoyalash tizimi; b) vodorod tufayli shamollatish va uchqun bermaydigan yoritgichlar; c) to'kilgan moyni yig'ish uchun moy qabul qiluvchi chuqur; d) hududni to'siq bilan o'rash va izolyatorlarni ifloslanishdan tozalash",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Har bir elektr xonasi undagi asosiy xavf turiga — portlash, moy yong'ini, kabel yong'ini yoki ifloslanishga mos talab bilan jihozlanadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Ish joyini tayyorlashda bajariladigan texnik tadbirlarni to'g'ri ketma-ketlikda joylashtiring: 1) kuchlanish yo'qligini tekshirish; 2) zarur uzishlarni bajarib, apparatlarning o'z-o'zidan yoki xato yoqilishining oldini olish; 3) yerga ulash; 4) yuritmalarga taqiqlovchi plakatlarni osish; 5) ish joyini to'sish va buyuruvchi plakatlarni osish",
+   "a": [
+    "2, 4, 1, 3, 5",
+    "2, 1, 4, 3, 5",
+    "4, 2, 1, 3, 5",
+    "2, 4, 3, 1, 5"
+   ],
+   "e": "Avval uzish va yoqilishning oldini olish, plakat osish, kuchlanishni tekshirish, so'ng yerga ulash va ish joyini to'sish bajariladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Ko'chma yerga ulagichni o'rnatish amallarini to'g'ri tartibda joylashtiring: 1) yerga ulagich qisqichlarini izolyatsiyalovchi shtanga bilan fazalarga o'rnatish; 2) yerga ulagich simini zaminlash qurilmasiga ulash; 3) har bir fazada kuchlanish yo'qligini tekshirish; 4) \"Yerga ulangan\" plakatini osish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "3, 1, 2, 4"
+   ],
+   "e": "Yerga ulagich avval yerga ulanadi, kuchlanish yo'qligi tekshirilgach darhol fazalarga o'rnatiladi va plakat osiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Uzgichli 10 kV chiquvchi liniyani ta'mirga chiqarish uchun kommutatsiya amallarini to'g'ri ketma-ketlikda joylashtiring: 1) shina ajratgichini uzish; 2) uzgichni o'chirish; 3) liniya ajratgichini uzish; 4) uzgich uzilganligini joyida tekshirish",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1",
+    "3, 2, 4, 1"
+   ],
+   "e": "Uzgich o'chirilib tekshirilgach, avval liniya ajratgichi, so'ng shina ajratgichi uziladi, shunda xato bo'lsa ham shikast liniya tomonda cheklanadi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Ta'mirdan keyin 10 kV liniyani ishga tushirish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) liniya ajratgichini ulash; 2) ko'chma yerga ulagichlarni olib, yerga ulovchi pichoqlarni uzish; 3) uzgichni yoqish; 4) shina ajratgichini ulash",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 1, 2, 3",
+    "2, 3, 4, 1"
+   ],
+   "e": "Yerga ulashlar olingach, avval shina, so'ng liniya ajratgichi ulanadi va oxirida uzgich yoqiladi."
+  },
+  {
+   "b": "Elektr jihozlari haqida asosiy ma'lumotlar",
+   "q": "Naryad bo'yicha bajariladigan ish bosqichlarini to'g'ri tartibda joylashtiring: 1) brigadani ish joyiga ruxsat etish (dopusk); 2) naryad berish; 3) ish joyini tayyorlash; 4) ishni tugatish va naryadni yopish; 5) ish davomida nazorat",
+   "a": [
+    "2, 3, 1, 5, 4",
+    "2, 1, 3, 5, 4",
+    "3, 2, 1, 5, 4",
+    "2, 3, 5, 1, 4"
+   ],
+   "e": "Naryad berilgach ish joyi tayyorlanadi, brigadaga ruxsat beriladi, ish nazorat ostida bajariladi va naryad yopiladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasida eng ko'p sonli bo'lib, normal rejimda faqat simlar, izolyatorlar og'irligi va shamol bosimini qabul qiladigan tayanch turi qaysi?",
+   "a": [
+    "Oraliq tayanch",
+    "Anker tayanch",
+    "Burchak tayanch",
+    "Oxirgi tayanch"
+   ],
+   "e": "Oraliq tayanchlar simlarning bo'ylama tortilish kuchini qabul qilmaydi, ular liniyadagi tayanchlarning asosiy qismini tashkil etadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasida sim uzilganda tayanchlarning ketma-ket qulashini (zanjirli buzilishni) qaysi tayanchlar cheklaydi?",
+   "a": [
+    "Sim tortilishini bir tomonlama qabul qila oladigan anker tayanchlar",
+    "Simlar osma izolyatorlarga erkin osilgan oraliq tayanchlar",
+    "Liniya kesishuv joylariga o'rnatilgan yoritish ustunlari",
+    "Faqat yog'ochdan tayyorlangan yengil oraliq tayanchlar"
+   ],
+   "e": "Anker tayanchlar liniyani anker oraliqlarga bo'lib, sim uzilganda bir tomonlama tortilishni qabul qiladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Yog'och tayanchlarni davriy ko'rikdan o'tkazishda chirishni tekshirishga asosiy e'tibor qaysi joyga qaratiladi?",
+   "a": [
+    "Tayanchning yer sathi atrofidagi, namlik va havo bir vaqtda ta'sir qiladigan qismiga",
+    "Tayanchning eng yuqori uchidagi traverslar va ilgaklar mahkamlangan, yomg'ir ko'p tushadigan qismiga",
+    "Faqat tayanchning o'rta qismidagi sim o'tadigan balandlikka",
+    "Tayanchning yer ostidagi eng chuqur, 2 m dan pastdagi qismiga"
+   ],
+   "e": "Yog'och yer sathi atrofida namlik va kislorod birgalikda ta'sir qilgani uchun eng tez chiriydi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Temir-beton tayanchni ko'rikdan o'tkazishda qaysi nuqson tayanchni zudlik bilan almashtirish yoki kuchaytirishni talab qiladi?",
+   "a": [
+    "Beton qoplami ko'chib, armatura ochilib qolgan va zanglagan ko'ndalang yoriqlar",
+    "Tayanch sirtidagi rangning bir tekis o'chishi va mayda soch tolasimon yuza yoriqchalari",
+    "Tayanch yonida o'sgan past bo'yli o't-o'lanlar",
+    "Tayanchdagi raqam va belgilarning xiralashuvi"
+   ],
+   "e": "Ochilgan va korroziyaga uchragan armatura tayanchning mexanik mustahkamligini keskin pasaytiradi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyalarining navbatdan tashqari ko'rigi qaysi holatda o'tkaziladi?",
+   "a": [
+    "Kuchli shamol, muzlash, yong'in yoki liniyaning himoya bilan avtomatik uzilishidan keyin",
+    "Faqat yillik rejaga muvofiq, ob-havo sharoitidan qat'i nazar, kuz-qish mavsumi boshlanishidan oldin",
+    "Faqat iste'molchilar elektr energiyasi narxi oshganida",
+    "Faqat liniya yuklama toki eng kichik bo'lgan tungi soatlarda"
+   ],
+   "e": "Tabiiy hodisalar va avtomatik uzilishlardan keyingi ko'rik shikastlarni tez aniqlash uchun o'tkaziladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasining tungi ko'rigi qanday nuqsonlarni aniqlash uchun ayniqsa samarali?",
+   "a": [
+    "Toj razryadi va kontakt ulanishlardagi uchqunlanishni",
+    "Tayanchlar asosidagi chirishning chuqurligini",
+    "Sim salqiligining me'yordan kichikligini",
+    "Temir-beton tayanchlardagi ichki yoriqlarni"
+   ],
+   "e": "Tunda toj razryadi va uchqunlanish yorug'ligi ko'zga yaxshi ko'rinadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Osma izolyatorlar girlyandasida \"nol\" (teshilgan) izolyatorni kuchlanish ostida aniqlash uchun qanday usul qo'llaniladi?",
+   "a": [
+    "Maxsus o'lchov shtangasi bilan har bir izolyatordagi kuchlanish taqsimotini o'lchash",
+    "Girlyandani kuchlanish ostida 2500 V li megaommetr bilan har bir izolyator bo'yicha o'lchash",
+    "Izolyatorlarni bolg'a bilan urib tovushini tinglash",
+    "Girlyandaga suv sepib, oqish tokini kuzatish"
+   ],
+   "e": "Teshilgan izolyatorda kuchlanish deyarli nolga teng bo'ladi, buni o'lchov shtangasi ko'rsatadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasi simida oraliqning bir joyida bir nechta sim tolalari uzilgani aniqlandi, ammo simning mustahkamligi asosan saqlangan. Eng to'g'ri ta'mir usuli qaysi?",
+   "a": [
+    "Shikastlangan joyga ta'mirlash qisqichi (bandaj) o'rnatish",
+    "Simni butunlay almashtirib, butun anker oraliqni qayta tortish",
+    "Uzilgan tolalarni payvandlab, so'ng izolyatsiya lentasi bilan o'rash",
+    "Shikastni e'tiborsiz qoldirib, keyingi kapital ta'mirgacha ishlatish"
+   ],
+   "e": "Tolalarning kam qismi uzilganda ta'mirlash qisqichi yoki bandaj simning mustahkamligi va o'tkazuvchanligini tiklaydi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Alyuminiy va po'lat-alyuminiy simlarni oraliqda ulashning ishonchli usuli qaysi?",
+   "a": [
+    "Oval yoki presslanadigan ulash gilzasi bilan presslash (opressovka) yoki buramali ulash",
+    "Simlarni oddiy bog'lab, ustidan izolyatsiya lentasi bilan o'rash",
+    "Simlarni kalaylab qalaylash orqali kavsharlash",
+    "Simlarni bolt bilan siqilgan mis plastinka orqali ulab, ustidan bitum mastika bilan qoplash"
+   ],
+   "e": "Havo liniyasi simlari mexanik mustahkamlikni saqlaydigan gilzalar yordamida presslash yoki burash orqali ulanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Yozgi issiq kunda havo liniyasi simlarining salqiligi qishdagiga nisbatan qanday o'zgaradi va bu nimaga ta'sir qiladi?",
+   "a": [
+    "Sim uzayib salqilik ortadi, natijada simdan yergacha bo'lgan masofa kamayadi",
+    "Sim qisqarib salqilik kamayadi, natijada tayanchlarga tushadigan kuch kamayadi",
+    "Salqilik o'zgarmaydi, chunki sim tortilishi tayanchlar bilan qat'iy belgilangan",
+    "Sim uzayadi, lekin salqilik kamayib, tortilish kuchi ortadi"
+   ],
+   "e": "Harorat ortganda sim chiziqli kengayadi, salqilik ortib, yer va kesishuvchi obyektlargacha gabarit kamayadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Bir xil sim va tortilish kuchlanishida oraliq uzunligi 40 m bo'lganda salqilik 0,8 m edi. Oraliq 50 m ga oshirilsa, salqilik taxminan qancha bo'ladi?",
+   "a": [
+    "1,25 m",
+    "1,00 m",
+    "1,56 m",
+    "0,89 m"
+   ],
+   "e": "Salqilik oraliq uzunligining kvadratiga proporsional: 0,8·(50/40)² = 1,25 m."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Muzlash (gololyod) xavfi bo'lgan hududlardagi havo liniyalarida simlardagi muzni ketkazishning keng qo'llaniladigan samarali usuli qaysi?",
+   "a": [
+    "Simlarni sun'iy qisqa tutashuv yoki maxsus manba toki bilan qizdirib eritish",
+    "Liniyani uzib, simlarni tuz eritmasi bilan purkash",
+    "Simlarni kuchlanish ostida mexanik silkitib, muzni tushirish",
+    "Tayanchlarni vaqtincha qo'shimcha tirgaklar bilan mustahkamlash"
+   ],
+   "e": "Muzni eritish uchun simlardan uni qizdiradigan katta tok o'tkaziladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasi trassasi (qo'riqlash zonasi) ko'rigida qaysi holat zudlik bilan bartaraf etilishi kerak?",
+   "a": [
+    "Daraxt shoxlarining simlarga xavfli masofagacha yaqinlashgani",
+    "Trassa bo'ylab past bo'yli begona o'tlarning o'sgani",
+    "Tayanchlar orasidagi yo'lakning qisman loyqalanishi",
+    "Tayanch raqamlari yozilgan plastinkaning bo'yog'i o'chgani"
+   ],
+   "e": "Simlarga yaqinlashgan daraxtlar yerga tutashuv, sim uzilishi va yong'in sababchisi bo'ladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Yerga ulangan neytralli 380/220 V havo liniyasida PEN o'tkazgichini liniya oxirida va tarmoqlanishlarda takroriy zaminlashning asosiy maqsadi nima?",
+   "a": [
+    "PEN o'tkazgich uzilganda jihoz korpuslaridagi xavfli kuchlanishni kamaytirish",
+    "Fazalar orasidagi kuchlanishni 380 V dan 400 V gacha oshirib, uzoq iste'molchilarda kuchlanishni tiklash",
+    "Liniya simlarining salqiligini kamaytirish",
+    "Faza o'tkazgichlaridagi aktiv quvvat isrofini nolga tushirish"
+   ],
+   "e": "Takroriy zaminlash PEN uzilganda va qisqa tutashuvda korpuslardagi potensialni kamaytiradi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "0,38 kV havo liniyasi orqali P = 40 kVt, Q = 30 kvar yuklama uzatilmoqda. Liniyaning aktiv qarshiligi 0,133 Om, induktiv qarshiligi 0,09 Om. Kuchlanish yo'qotilishi taxminan qancha?",
+   "a": [
+    "21 V",
+    "14 V",
+    "36 V",
+    "12 V"
+   ],
+   "e": "ΔU = (P·R + Q·X)/U = (40·0,133 + 30·0,09)/0,38 ≈ 21 V."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "0,38 kV liniyada P = 40 kVt, Q = 30 kvar uzatilmoqda, bir faza o'tkazgichi qarshiligi R = 0,133 Om. Liniyadagi aktiv quvvat isrofi taxminan qancha?",
+   "a": [
+    "2,3 kVt",
+    "1,5 kVt",
+    "6,9 kVt",
+    "0,8 kVt"
+   ],
+   "e": "ΔP = (P² + Q²)·R/U² = (1600 + 900)·0,133/0,1444 ≈ 2300 Vt."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "0,4 kV havo liniyasini o'zini-o'zi ko'taruvchi izolyatsiyalangan simlar (SIP) bilan qayta qurishning ishlatishdagi asosiy afzalligi qaysi?",
+   "a": [
+    "Daraxt shoxlari tegishi, simlarning o'zaro tutashuvi va noqonuniy ulanishlar keskin kamayadi",
+    "Sim izolyatsiyalangani uchun liniyaga zaminlash va himoya talab qilinmaydi",
+    "Liniyaning aktiv qarshiligi alyuminiy yalang'och simga nisbatan o'n barobar kamayadi",
+    "Tayanchlarni umuman o'rnatmasdan, simlarni yerga yotqizish mumkin bo'ladi"
+   ],
+   "e": "Izolyatsiyalangan to'plangan simlar tashqi ta'sirlarga chidamli bo'lib, avariyalar va o'g'irlik holatlarini kamaytiradi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel liniyasi trassasi ko'rigida eng muhim tekshiriladigan holatlardan biri qaysi?",
+   "a": [
+    "Trassa ustida ruxsatsiz yer qazish yoki qurilish ishlari olib borilayotgani",
+    "Kabel o'tkazgichlaridagi tokning sinusoidal shakli",
+    "Kabel izolyatsiyasining dielektrik singdiruvchanligi",
+    "Kabel ulangan podstansiyadagi iste'molchilarning quvvat koeffitsiyenti va yuklama grafigi"
+   ],
+   "e": "Kabellarning ko'p shikastlanishi trassadagi ruxsatsiz yer ishlari natijasida yuz beradi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Elektrlashtirilgan transport relslari yaqinidan o'tgan metall qobiqli kabellarning tez yemirilishiga asosiy sabab nima va qanday himoya qo'llaniladi?",
+   "a": [
+    "Adashgan toklar ta'siridagi elektrokorroziya; katod himoyasi yoki drenaj qo'llaniladi",
+    "Kabelning induktiv qarshiligi ortishi; kabel kesimi kattalashtiriladi",
+    "Tuproqning qizib ketishi; kabel yuqoriga, havo liniyasiga o'tkaziladi",
+    "Relslardagi tebranish; kabel qobig'i qo'shimcha moy bilan to'ldiriladi"
+   ],
+   "e": "Adashgan toklar kabel qobig'idan tuproqqa chiqqan joylarda metallni yemiradi, katod himoyasi va elektr drenaj bu jarayonni to'xtatadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel liniyasining shikastlangan joyi impuls (lokatsion) usulida aniqlanmoqda. Impulsning tarqalish tezligi 160 m/mks, aks etgan impuls 5 mks dan keyin qaytdi. Shikast joyigacha masofa qancha?",
+   "a": [
+    "400 m",
+    "800 m",
+    "32 m",
+    "160 m"
+   ],
+   "e": "Impuls shikastgacha borib qaytgani uchun l = v·t/2 = 160·5/2 = 400 m."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabeldagi shikast o'tish qarshiligi juda katta bo'lgani sababli impuls usulida aniq ko'rinmayapti. Odatda qanday chora ko'riladi?",
+   "a": [
+    "Shikast joyini kuydirish (prozhig) qurilmasi yordamida o'tish qarshiligini kamaytirish",
+    "Kabelni butun uzunligi bo'ylab darhol qazib chiqarish",
+    "Kabelga nominal kuchlanishni berib, shikast joyidagi namlik qurib, o'z-o'zidan yo'qolishini kutish",
+    "Kabel uchlarini yerga ulab, bir sutka davomida tinch qoldirish"
+   ],
+   "e": "Kuydirish natijasida izolyatsiya ko'mirlanib, o'tish qarshiligi kamayadi va masofa o'lchash usullari aniq ishlay boshlaydi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel trassasida shikast joyini aniq (absolyut) aniqlash uchun qaysi usul qo'llaniladi?",
+   "a": [
+    "Akustik yoki induksion usul",
+    "Impuls reflektometriya usuli",
+    "Halqa (ko'prik) usuli",
+    "Tebranma razryad usuli"
+   ],
+   "e": "Nisbiy usullar masofani aniqlaydi, trassa ustida aniq joy akustik yoki induksion usul bilan topiladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Qovushqoq singdirilgan qog'oz izolyatsiyali kabel katta balandlik farqi bo'lgan nishab trassaga yotqizilishi kerak. Ishlatish nuqtai nazaridan qanday yechim to'g'ri?",
+   "a": [
+    "Oqmaydigan tarkib bilan singdirilgan yoki plastmassa izolyatsiyali kabel qo'llash",
+    "Odatdagi qovushqoq singdirilgan kabelni qalinroq zirh bilan qo'llash",
+    "Kabelni nominal kuchlanishdan pastroq kuchlanishda ishlatish",
+    "Kabelni faqat qishda ishlatib, yozda uzib qo'yish"
+   ],
+   "e": "Nishab trassada qovushqoq singdirish tarkibi pastga oqib, yuqori qismdagi izolyatsiya quriydi va teshiladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kuch kabel liniyasining kapital ta'mirida qaysi ishlar bajariladi?",
+   "a": [
+    "Shikastlangan kabel qismlari va muftalarni almashtirish, korroziyadan himoyani tiklash",
+    "Faqat kabel trassasini ko'zdan kechirish va belgilarni yangilash",
+    "Faqat kabel oxirgi muftalarini tozalash va bo'yash",
+    "Kabel ulangan iste'molchilarning hisoblagichlarini almashtirish"
+   ],
+   "e": "Kapital ta'mir liniyaning ishchi xususiyatlarini to'liq tiklashga qaratilgan bo'lib, kabel va muftalar almashtirishni o'z ichiga oladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Ta'mirdan keyin 10 kV kuch kabelining izolyatsiyasi qanday sinov bilan tekshiriladi?",
+   "a": [
+    "Oshirilgan to'g'rilangan (o'zgarmas) kuchlanish bilan sinab, oqish tokini nazorat qilish",
+    "Nominal kuchlanishdan past bo'lgan o'zgaruvchan kuchlanish bilan yuklama ostida tekshirish",
+    "Faqat o'tkazgich qarshiligini ommetr bilan o'lchash",
+    "Kabel qobig'i haroratini qo'l bilan tekshirish"
+   ],
+   "e": "Kuch kabellari ko'pincha oshirilgan to'g'rilangan kuchlanish bilan sinaladi, bunda oqish toki va uning barqarorligi baholanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel liniyalarida yuklamani nazorat qilishning asosiy sababi nima?",
+   "a": [
+    "Uzoq muddatli o'ta yuklanish izolyatsiyaning issiqlikdan tez qarishiga va teshilishiga olib keladi",
+    "O'ta yuklanishda kabel qobig'i magnitlanib, qo'shni kabellarni tortadi",
+    "Yuklama oshganda kabelning induktivligi nolga tushib, tarmoqda rezonans o'ta kuchlanishlari paydo bo'ladi",
+    "Yuklama oshsa, kabel kuchlanishi avtomatik ravishda ikki marta ortadi"
+   ],
+   "e": "Kabel izolyatsiyasining xizmat muddati ishchi haroratga bog'liq, ortiqcha qizish uni tez qaritadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel liniyalari bitta xandaqda bir-biriga juda yaqin yotqizilganda ularning ruxsat etilgan yuklamasi nima uchun kamaytiriladi?",
+   "a": [
+    "Kabellar bir-birini qizdirgani sababli issiqlik chiqarish yomonlashadi",
+    "Kabellar orasida rezonans hosil bo'lib, kuchlanish ortadi",
+    "Yaqin kabellar orasidagi sig'im tufayli aktiv qarshilik ikki marta kamayadi",
+    "Kabellar magnit maydonlari bir-birini to'liq yo'qotadi"
+   ],
+   "e": "Bir nechta kabel yonma-yon yotganda issiqlik almashinuvi yomonlashadi va tuzatish koeffitsiyenti bilan yuklama kamaytiriladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Ish paytida ekskavator 10 kV kabelning ustidagi himoya plitalarini ochib qo'ydi, lekin kabel shikastlanmagan. Ishlatuvchi tashkilot vakilining to'g'ri harakati qaysi?",
+   "a": [
+    "Ishni to'xtatib, kabelni tekshirish va keyingi ishlarni faqat qo'lda, nazorat ostida bajartirish",
+    "Ishni davom ettirishga ruxsat berish, chunki kabel shikastlanmagan",
+    "Kabelni darhol uzib, ochilgan plitalarni joyiga qo'ymasdan xandaqni tezda tuproq bilan ko'mib tashlash",
+    "Kabel ustiga beton quyib, ish joyini tark etish"
+   ],
+   "e": "Kabelga yaqin joyda mexanizmlar bilan ishlash xavfli, shuning uchun ish to'xtatilib, qo'lda va nazorat ostida bajariladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasidagi simni tayanchdan pastga tushirmasdan, kuchlanish ostida ta'mirlash ishlari qanday ataladi va qanday shart talab qiladi?",
+   "a": [
+    "Kuchlanish ostidagi ishlar; maxsus tayyorgarlik, ruxsatnoma va izolyatsiyalovchi vositalar kerak",
+    "Tezkor ishlar; har qanday elektromontyor naryadsiz bajaradi",
+    "Rejadan tashqari ishlar; faqat dispetcherning og'zaki ruxsati va bitta kuzatuvchi bo'lishi yetarli",
+    "Mavsumiy ishlar; faqat yozda va yoqimli ob-havoda bajariladi"
+   ],
+   "e": "Kuchlanish ostidagi ishlar maxsus o'qitilgan brigada, texnologik karta va izolyatsiyalovchi vositalar bilan bajariladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Qog'oz izolyatsiyali kabelni qishda, past haroratda yotqizishga to'g'ri kelgan. Qanday texnologik talabga rioya qilinadi?",
+   "a": [
+    "Kabel barabanda oldindan isitiladi, aks holda egishda izolyatsiya yorilishi mumkin",
+    "Kabel suvga botirib sovutiladi, aks holda qobig'i erib ketadi",
+    "Kabel faqat kuchlanish ostida, tok bilan qizdirilgan holda yotqiziladi",
+    "Kabel egilish radiusi ikki marta kamaytirilib yotqiziladi"
+   ],
+   "e": "Past haroratda qog'oz izolyatsiya mo'rtlashadi, shuning uchun kabel oldindan isitiladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari havo liniyalarining navbatdagi ko'rigida aniqlanadigan nuqsonlarga kiradi: 1) izolyatorlarning singanligi yoki ifloslanganligi; 2) simlarning tolalari uzilgani; 3) tayanchlarning og'ishi va chirishi; 4) kabel muftasi ichidagi moy sathi; 5) trassadagi xavfli daraxtlar; 6) transformator chulg'amining qisqa tutashuv kuchlanishi?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Ko'rikda izolyatorlar, simlar, tayanchlar va trassa holati vizual tekshiriladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari kabel shikast joyini aniqlashning nisbiy (masofani aniqlovchi) usullariga kiradi: 1) impuls usuli; 2) akustik usul; 3) halqa (ko'prik) usuli; 4) induksion usul; 5) tebranma razryad usuli?",
+   "a": [
+    "1, 3, 5",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Impuls, halqa va tebranma razryad usullari masofani, akustik va induksion usullar esa trassadagi aniq joyni beradi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari havo liniyasi simlarining salqiligi ortishiga olib keladi: 1) havo haroratining ko'tarilishi; 2) simda muz qatlami hosil bo'lishi; 3) oraliq uzunligining qisqarishi; 4) sim tortilish kuchining oshirilishi; 5) simdan katta yuklama toki o'tib qizishi?",
+   "a": [
+    "1, 2, 5",
+    "1, 3, 5",
+    "2, 4, 5",
+    "1, 2, 4"
+   ],
+   "e": "Qizish simni uzaytiradi, muz esa og'irlikni oshiradi; oraliq qisqarishi va tortilish oshishi salqilikni kamaytiradi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari kuch kabellarining shikastlanishiga keng tarqalgan sabablar hisoblanadi: 1) trassadagi yer ishlarida mexanik shikastlash; 2) mufta montajidagi sifatsizlik; 3) qobiqning korroziyasi; 4) kabelning nominal yuklamadan kam yuklanishi; 5) izolyatsiyaning qarishi va namlanishi?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Mexanik shikast, sifatsiz muftalar, korroziya va izolyatsiyaning namlanishi kabel avariyalarining asosiy sabablaridir."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari 0,38 kV havo liniyalaridagi kuchlanish yo'qotilishini kamaytirish choralari hisoblanadi: 1) sim kesimini oshirish; 2) iste'molchilar yaqinida reaktiv quvvatni kompensatsiyalash; 3) liniya uzunligini qisqartirish uchun TP ni yuklama markaziga yaqinlashtirish; 4) faza yuklamalarining nosimmetriyasini oshirish; 5) liniyani uzunroq trassaga o'tkazish?",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Kesim oshishi R ni, kompensatsiya Q ni, qisqa liniya esa qarshilikni kamaytirib kuchlanish yo'qotilishini pasaytiradi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Tayanch turlarini ularning vazifasi bilan moslashtiring: 1) oraliq; 2) anker; 3) burchak; 4) oxirgi va a) liniya yo'nalishi o'zgargan joyda simlarning natijaviy kuchini qabul qiladi; b) liniyaning boshida va oxirida simlarning bir tomonlama tortilishini doimiy qabul qiladi; c) to'g'ri qismda simlarni ushlab turadi; d) liniyani qismlarga bo'lib, sim uzilganda bir tomonlama tortilishni qabul qiladi",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Har bir tayanch turi liniyaning o'zidagi joyiga qarab qabul qiladigan kuchlar bilan farqlanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasi ko'rigi turlarini ularning maqsadi bilan moslashtiring: 1) rejali ko'rik; 2) navbatdan tashqari ko'rik; 3) tungi ko'rik; 4) muhandis-texnik xodim ko'rigi va a) toj razryadi va kontakt uchqunlanishini aniqlash; b) liniyaning umumiy holatini va avval bajarilgan ishlar sifatini baholash; c) jadval asosida liniyaning barcha elementlarini davriy tekshirish; d) bo'ron, muzlash yoki avtomatik uzilishdan keyin shikastlarni izlash",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Ko'rik turlari ularni o'tkazish sababi va aniqlanadigan nuqsonlar xarakteriga ko'ra farqlanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel shikast joyini aniqlash usullarini ularning prinsipi bilan moslashtiring: 1) impuls usuli; 2) halqa usuli; 3) akustik usul; 4) induksion usul va a) shikast joyidagi razryad tovushini trassa ustida eshitish; b) yuborilgan impuls va aks etgan impuls orasidagi vaqtni o'lchash; c) kabeldan o'tayotgan tovush chastotali tokning magnit maydonini qabul qilish; d) sog' va shikastlangan tomirlardan ko'prik sxemasi tuzib, qarshiliklar nisbatini o'lchash",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Usullar fizik prinsipi bo'yicha farqlanadi: vaqt, qarshilik nisbati, tovush yoki magnit maydon."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel liniyasi nuqsonini uning bartaraf etish usuli bilan moslashtiring: 1) muftaning ifloslanishi va namlanishi; 2) qobiqning adashgan toklardan korroziyasi; 3) kabel qismining mexanik shikastlanishi; 4) trassadagi ruxsatsiz qurilish va a) katod himoyasi yoki drenaj o'rnatish; b) shikastlangan qismni kesib, ikkita ulash muftasi bilan qo'shimcha bo'lak qo'yish; c) ishlarni to'xtatish va qo'riqlash zonasi talablarini bajartirish; d) muftani qayta montaj qilish yoki almashtirish",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Har bir nuqson turiga mos ta'mir yoki tashkiliy chora tanlanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasi elementlarini ularning materiali yoki tavsifi bilan moslashtiring: 1) AS rusumli sim; 2) A rusumli sim; 3) SIP; 4) shtirli izolyator va a) faqat alyuminiy tolalardan iborat yalang'och sim; b) alyuminiy tolalari va po'lat o'zakdan iborat sim; c) chinni yoki shishadan tayyorlanib, ilgakka buraladigan izolyator; d) izolyatsiyalangan va to'plamga o'ralgan o'zini-o'zi ko'taruvchi sim",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "AS po'lat-alyuminiy, A alyuminiy sim, SIP izolyatsiyalangan to'plam, shtirli izolyator esa ilgakka o'rnatiladi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel liniyasi shikastlanganda bajariladigan ishlarni to'g'ri ketma-ketlikda joylashtiring: 1) zarur bo'lsa, shikast joyini kuydirish; 2) qazish va muftalar o'rnatib ta'mirlash; 3) megaommetr bilan shikast turini aniqlash; 4) trassa ustida shikastning aniq joyini akustik usulda topish; 5) shikast zonasini impuls yoki halqa usulida aniqlash",
+   "a": [
+    "3, 1, 5, 4, 2",
+    "3, 5, 1, 4, 2",
+    "1, 3, 5, 4, 2",
+    "3, 1, 4, 5, 2"
+   ],
+   "e": "Avval shikast turi aniqlanadi, kerak bo'lsa kuydiriladi, so'ng masofa, keyin aniq joy topilib ta'mirlanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasida yog'och tayanchni temir-beton qo'shimcha tirgak (pristavka) bilan kuchaytirish ishlarini to'g'ri tartibda joylashtiring: 1) tirgakni o'rnatib, tayanch bilan bandaj qilish; 2) chuqurni qatlamlab to'ldirib zichlash; 3) liniyani uzib, yerga ulash; 4) chirigan qism yonida chuqur qazish",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Avval xavfsizlik ta'minlanadi, so'ng chuqur qaziladi, tirgak o'rnatilib bandaj qilinadi va chuqur zichlanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Havo liniyasidagi uzilgan simni presslash usulida ta'mirlash amallarini ketma-ketlikda joylashtiring: 1) sim uchlarini tozalab, kontakt pastasi surtish; 2) liniyani uzib, ish joyini yerga ulash; 3) gilzani pressda siqish; 4) uchlarni gilzaga kiritish; 5) simni tortib, salqilikni me'yorga keltirish",
+   "a": [
+    "2, 1, 4, 3, 5",
+    "2, 4, 1, 3, 5",
+    "1, 2, 4, 3, 5",
+    "2, 1, 3, 4, 5"
+   ],
+   "e": "Xavfsizlik ta'minlangach, sim uchlari tayyorlanadi, gilzaga kiritilib presslanadi va salqilik tiklanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Kabel muftasini montaj qilish bosqichlarini to'g'ri tartibda joylashtiring: 1) tomirlarni gilza bilan ulash; 2) kabel uchlarini qavatma-qavat kesib tayyorlash; 3) mufta korpusini o'rnatib germetiklash; 4) kabelni uzib, kuchlanish yo'qligini tekshirib, yerga ulash; 5) ulash joyida izolyatsiyani tiklash",
+   "a": [
+    "4, 2, 1, 5, 3",
+    "2, 4, 1, 5, 3",
+    "4, 1, 2, 5, 3",
+    "4, 2, 5, 1, 3"
+   ],
+   "e": "Xavfsizlik ta'minlangach, kabel uchlari kesib tayyorlanadi, tomirlar ulanadi, izolyatsiya tiklanib, korpus germetiklanadi."
+  },
+  {
+   "b": "Havodagi elektr uzatish va kuch kabel liniyalarini ishlatish va ta'mirlash",
+   "q": "Yangi yoki ta'mirlangan kabel liniyasini ishga tushirishdan oldingi bosqichlarni ketma-ketlikda joylashtiring: 1) oshirilgan to'g'rilangan kuchlanish bilan sinash; 2) fazalarni tekshirish (fazirovka); 3) kabelni yuklama ostiga qo'yish; 4) izolyatsiya qarshiligini megaommetr bilan o'lchash",
+   "a": [
+    "4, 1, 2, 3",
+    "1, 4, 2, 3",
+    "4, 2, 1, 3",
+    "2, 4, 1, 3"
+   ],
+   "e": "Avval izolyatsiya holati megaommetr bilan baholanadi, so'ng yuqori kuchlanish sinovi, fazirovka va yuklama beriladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Taqsimlovchi qurilma apparatlari qisqa tutashuv tokiga elektrodinamik chidamlilik bo'yicha qaysi kattalik asosida tekshiriladi?",
+   "a": [
+    "Qisqa tutashuvning zarba toki",
+    "Yuklamaning uzoq muddatli ishchi toki",
+    "Transformatorning salt ishlash toki",
+    "Qisqa tutashuv tokining issiqlik impulsi"
+   ],
+   "e": "Elektrodinamik kuchlar tokning oniy maksimal qiymatiga, ya'ni zarba tokiga bog'liq."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Qisqa tutashuv tokining davriy tashkil etuvchisi 10 kA, zarba koeffitsiyenti 1,8. Zarba toki taxminan qancha?",
+   "a": [
+    "25,5 kA",
+    "18,0 kA",
+    "14,1 kA",
+    "36,0 kA"
+   ],
+   "e": "i_zarba = √2·k_z·I = 1,41·1,8·10 ≈ 25,5 kA."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Apparatlarning termik chidamliligi qanday kattalik bo'yicha tekshiriladi?",
+   "a": [
+    "Qisqa tutashuv tokining issiqlik impulsi (I²·t)",
+    "Zarba tokining oniy qiymati",
+    "Nominal kuchlanishning amplituda qiymati",
+    "Yuklama tokining eng kichik qiymati"
+   ],
+   "e": "Qisqa tutashuv paytida ajralgan issiqlik tok kvadrati va uning davomiyligiga proporsional."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Vakuumli uzgichlar 6–35 kV taqsimlovchi qurilmalarda moyli uzgichlarni siqib chiqarishining asosiy sababi qaysi?",
+   "a": [
+    "Kommutatsion resursi katta, yong'in xavfi yo'q va xizmat ko'rsatish hajmi kam",
+    "Ularning yoyni so'ndirish kamerasi moy bilan to'ldirilgani uchun tokni tez uzadi",
+    "Ular ko'rinadigan uzilish hosil qilgani uchun ajratgichlarni keraksiz qiladi",
+    "Ular faqat o'zgarmas tok tarmoqlarida ishlay oladi va arzon turadi"
+   ],
+   "e": "Vakuumda yoy tez so'nadi, kontaktlar kam yemiriladi va moy yo'qligi yong'in xavfini bartaraf etadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Elegazli (SF6) uzgichni ishlatishda qaysi ko'rsatkich doimiy nazorat qilinadi?",
+   "a": [
+    "Kameradagi gaz bosimi yoki zichligi",
+    "Kontaktlar orasidagi moy sathi",
+    "Kamera ichidagi vakuum darajasi",
+    "Siqilgan havo rezervuaridagi namlik"
+   ],
+   "e": "Gaz bosimi pasaysa elegazning izolyatsiyalash va yoy so'ndirish qobiliyati kamayadi, shuning uchun zichlik relesi bilan nazorat qilinadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Kam moyli uzgichlarda (masalan, VMP) moy qanday vazifani bajaradi?",
+   "a": [
+    "Asosan yoyni so'ndirish muhiti vazifasini",
+    "Faqat tok o'tkazuvchi qismlarni yerdan izolyatsiyalashni",
+    "Uzgich yuritmasini moylash va sovutishni",
+    "Yoyni so'ndirish va korpusni yerdan izolyatsiyalashni teng darajada"
+   ],
+   "e": "Kam moyli uzgichlarda yerdan izolyatsiya qattiq dielektriklar bilan bajariladi, moy esa asosan yoy so'ndirish uchun xizmat qiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Moyli uzgich bir necha marta qisqa tutashuvni uzgandan keyin rejadan tashqari ta'mirga chiqarilishining sababi nima?",
+   "a": [
+    "Yoy ta'sirida kontaktlar kuyadi va moy uglerod bilan ifloslanib, dielektrik xossasini yo'qotadi",
+    "Har bir uzishdan keyin uzgich korpusi magnitlanib, qayta yoqilmaydi",
+    "Uzgich ruxsat etilgan nominal tokdan kichik tokni uzgani uchun yuritma sozlanishi buzilib qoladi",
+    "Qisqa tutashuvdan so'ng uzgich yuritmasi avtomatik ravishda bloklanib qoladi"
+   ],
+   "e": "Ruxsat etilgan qisqa tutashuv uzishlar soniga yetganda kontaktlar va moy holati tekshirilib, tiklanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Uzgichni tanlashda nominal uzish toki qanday shartni qanoatlantirishi kerak?",
+   "a": [
+    "O'rnatilgan joydagi qisqa tutashuv tokidan kichik bo'lmasligi",
+    "Tarmoqning nominal yuklama tokiga aynan teng bo'lishi",
+    "Qisqa tutashuv tokining yarmidan katta bo'lmasligi",
+    "Transformatorning salt ishlash tokidan kichik bo'lishi"
+   ],
+   "e": "Uzgich o'rnatilgan nuqtadagi eng katta qisqa tutashuv tokini ishonchli uzishi kerak."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Elektromagnit yuritmali uzgichlarni ishlatishda operativ tok manbaiga qanday asosiy talab qo'yiladi?",
+   "a": [
+    "Yoqish elektromagniti uchun katta tok bera oladigan quvvatli o'zgarmas tok manbai zarur",
+    "Faqat kichik quvvatli o'zgaruvchan tok yetarli bo'ladi",
+    "Yuritma operativ tok talab qilmaydi, u qo'lda yoqiladi",
+    "Yuritma faqat kuchlanish transformatoridan ta'minlanishi shart"
+   ],
+   "e": "Elektromagnit yuritmaning yoqish g'altagi bir necha yuz amper tok iste'mol qiladi, shuning uchun quvvatli akkumulyator batareyasi kerak."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Prujinali yuritmalarning elektromagnit yuritmalarga nisbatan afzalligi nimada?",
+   "a": [
+    "Yoqish energiyasi oldindan siqilgan prujinada to'planib, quvvatli operativ tok manbai talab qilinmaydi",
+    "Ular uzgichni yoqish uchun siqilgan havo ishlatadi va kompressor talab qiladi",
+    "Ular uzgichni faqat masofadan uzadi, yoqish esa umuman mumkin emas",
+    "Prujina uzgich kontaktlariga doimiy bosim berib, ularning yoydan yemirilishi va kuyishini butunlay to'xtatadi"
+   ],
+   "e": "Prujina kichik quvvatli dvigatel bilan taranglanadi va yoqish uchun energiyani o'zida saqlaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ikki transformatorli podstansiyada qisqa tutashuv tokini cheklash maqsadida 10 kV seksion uzgich normal rejimda ochiq holda ushlab turiladi. Bu qisqa tutashuv tokiga qanday ta'sir qiladi?",
+   "a": [
+    "Har bir seksiyada tok faqat bitta transformator orqali keladi, natijaviy qarshilik ortadi",
+    "Ikkala transformator parallel ulanib, tok ikki baravar ortadi",
+    "Qisqa tutashuv toki o'zgarmaydi, faqat kuchlanish ortadi",
+    "Qisqa tutashuv toki nolga tushib, himoya ishlamay qoladi"
+   ],
+   "e": "Alohida ishlash manbalarning parallel ulanishini istisno qiladi va qisqa tutashuv zanjiri qarshiligini oshiradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tok cheklovchi reaktor chiquvchi liniyaga o'rnatilganda qisqa tutashuv paytida yig'ma shinalarga qanday ijobiy ta'sir ko'rsatadi?",
+   "a": [
+    "Shinalarda qoldiq kuchlanish yuqori saqlanib, boshqa iste'molchilar normal ishlaydi",
+    "Shinalardagi kuchlanish nolga tushib, barcha liniyalar o'chadi",
+    "Shinalarga tushadigan elektrodinamik kuchlar o'n barobar ortadi",
+    "Shina tokining chastotasi reaktor tufayli ikki marta oshadi"
+   ],
+   "e": "Reaktorda kuchlanish katta qismi tushadi, shuning uchun shikast liniyada bo'lsa ham shinalarda qoldiq kuchlanish yuqori qoladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quruq betonli reaktorlar po'lat o'zaksiz yasalishining asosiy sababi nima?",
+   "a": [
+    "Katta qisqa tutashuv toklarida to'yinish bo'lmay, induktiv qarshilik o'zgarmas qolishi uchun",
+    "Po'lat o'zak reaktorni juda yengil qilib, qisqa tutashuvda kuchli tebranishlarga sabab bo'lgani uchun",
+    "O'zaksiz reaktorda chulg'am qarshiligi nolga teng bo'lishi uchun",
+    "Po'lat o'zak bilan reaktor faqat o'zgarmas tokda ishlagani uchun"
+   ],
+   "e": "Po'lat o'zak katta toklarda to'yinadi va induktivlik kamayadi, o'zaksiz reaktorning qarshiligi esa chiziqli bo'ladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Betonli reaktorlarni montaj qilish va ishlatishda ularning yaqinidagi po'lat konstruksiyalarga nisbatan qanday talab qo'yiladi?",
+   "a": [
+    "Reaktor yaqinida berk po'lat konturlar hosil qilmaslik, chunki kuchli magnit maydon ularni qizdiradi",
+    "Reaktorni barcha tomonidan po'lat panjara bilan to'liq o'rab chiqish",
+    "Reaktor fazalarini bitta po'lat asosga payvandlab mahkamlash",
+    "Reaktor ichiga po'lat armatura joylashtirib, mustahkamlikni oshirish"
+   ],
+   "e": "Reaktorning kuchli sochilish maydoni berk po'lat konturlarda uyurma toklar hosil qilib, ularni qizdiradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Nominal kuchlanishi 10 kV, nominal toki 600 A va reaktivligi 10% bo'lgan reaktor ortida qisqa tutashuv bo'ldi. Tizim qarshiligi hisobga olinmasa, qisqa tutashuv toki qancha bo'ladi?",
+   "a": [
+    "6,0 kA",
+    "0,6 kA",
+    "60 kA",
+    "3,5 kA"
+   ],
+   "e": "I_qt = I_nom·100/x% = 600·100/10 = 6000 A."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ajratgich (bo'lgich) va qisqa tutashtirgich (QT) ishlatiladigan soddalashtirilgan 35–110 kV podstansiyada qisqa tutashtirgichning vazifasi nima?",
+   "a": [
+    "Transformator shikastida sun'iy qisqa tutashuv hosil qilib, liniya boshidagi uzgichni ishga tushirish",
+    "Liniyadagi atmosfera o'ta kuchlanishini cheklab, uni yerga oqizish",
+    "Transformatorni yuklama ostida tarmoqdan uzish va avtomatik qayta ulash orqali uni zaxiradan tez ishga tushirish",
+    "Yer bilan tutashuvdagi sig'im tokini kompensatsiyalash"
+   ],
+   "e": "Podstansiyada uzgich bo'lmagani uchun QT sun'iy tutashuv hosil qilib, liniya boshidagi himoya va uzgichni ishga tushiradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Bo'lgich (otdelitel) qanday sharoitda o'z kontaktlarini ochadi?",
+   "a": [
+    "Ta'minlovchi liniya uzgichi uzilib, zanjirda tok yo'q bo'lgan pauza vaqtida",
+    "Qisqa tutashuv toki eng katta qiymatga yetgan paytda",
+    "Transformator nominal yuklama bilan ishlayotgan istalgan paytda",
+    "Faqat qisqa tutashtirgich yoqilishidan oldin"
+   ],
+   "e": "Bo'lgich yoy so'ndiruvchi qurilmaga ega emas, shuning uchun tok yo'qligida ochiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Neytrali izolyatsiyalangan 10 kV tarmoqda yerga tutashuv sig'im toki qanday qiymatdan oshganda uni kompensatsiyalash (yoy so'ndiruvchi g'altak o'rnatish) talab etiladi?",
+   "a": [
+    "20 A",
+    "5 A",
+    "50 A",
+    "100 A"
+   ],
+   "e": "Qoidalarga ko'ra 10 kV tarmoqlarda sig'im toki 20 A dan oshganda kompensatsiya qo'llaniladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Yoy so'ndiruvchi g'altak (DGR) qayerga ulanadi?",
+   "a": [
+    "Maxsus yerga ulovchi transformator yoki transformator neytrali bilan yer orasiga",
+    "Faza simlari orasiga ketma-ket, har bir liniya boshiga",
+    "Iste'molchi qurilmalarining metall korpuslari bilan 0,4 kV tarmoqning PEN o'tkazgichi orasiga",
+    "O'lchov transformatorining ikkilamchi chulg'amiga"
+   ],
+   "e": "DGR neytral va yer orasiga ulanib, yer bilan tutashuvda sig'im tokiga qarama-qarshi induktiv tok beradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Yoy so'ndiruvchi g'altakni sozlashda qaysi rejim afzal hisoblanadi?",
+   "a": [
+    "Rezonansga yaqin yoki biroz ortiqcha kompensatsiya",
+    "Ataylab katta kam kompensatsiya",
+    "G'altakni doimo eng kichik tok tarmog'iga qo'yish",
+    "G'altakni rezonansdan uzoq, istalgan tarmoqda qoldirish"
+   ],
+   "e": "Rezonansga yaqin sozlashda qoldiq tok minimal bo'lib, yoy o'z-o'zidan so'nadi; kam kompensatsiya xavfli rezonans o'ta kuchlanishlarga olib kelishi mumkin."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "10 kV kabel tarmog'ida yerga tutashuvlar ko'pincha yoyli tutashuvga aylanib, sog' fazalarda o'ta kuchlanishlar va ikki joyli tutashuvlarga olib kelyapti. Bunga eng samarali chora qaysi?",
+   "a": [
+    "Sig'im tokini yoy so'ndiruvchi g'altak bilan kompensatsiyalash",
+    "Tarmoq kabellarini havo liniyalariga almashtirish",
+    "Liniyalar sonini ko'paytirib, sig'im tokini oshirish",
+    "Tarmoq neytralini to'g'ridan-to'g'ri yerga ulash va himoyani o'chirish"
+   ],
+   "e": "Kompensatsiya qoldiq tokni kamaytirib, yoyning o'z-o'zidan so'nishini va o'ta kuchlanishlar pasayishini ta'minlaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tok transformatorining ikkilamchi zanjiridagi hisoblagichni almashtirishdan oldin nima qilish majburiy?",
+   "a": [
+    "Tok transformatorining ikkilamchi qisqichlarini maxsus qisqa tutashtiruvchi klemma bilan tutashtirish",
+    "Ikkilamchi zanjirni shunchaki uzib, hisoblagichni yechish",
+    "Ikkilamchi zanjirga hisoblagich o'rniga vaqtincha qo'shimcha yuklama rezistorini ketma-ket ulab qo'yish",
+    "Tok transformatorining birlamchi chulg'amini yerga ulash"
+   ],
+   "e": "Ikkilamchi zanjir uzilsa, tok transformatorida xavfli yuqori kuchlanish paydo bo'ladi va o'zak qiziydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tok transformatorining ikkilamchi chulg'ami yuklama ostida ochilib qolsa, qanday xavf yuzaga keladi?",
+   "a": [
+    "Ikkilamchi chulg'amda xavfli yuqori kuchlanish paydo bo'lib, o'zak qattiq qiziydi",
+    "Ikkilamchi tok ikki marta oshib, o'lchov asboblari kuyadi",
+    "Birlamchi zanjir toki to'xtab, iste'molchilar o'chadi",
+    "Transformatsiya koeffitsiyenti avtomatik ravishda kamayadi"
+   ],
+   "e": "Ikkilamchi magnitlovchi kuch yo'qolgach birlamchi tok o'zakni to'yintiradi, ikkilamchida katta EYuK paydo bo'ladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tijorat hisobi uchun qo'llaniladigan tok transformatorlariga odatda qaysi aniqlik sinfi talab etiladi?",
+   "a": [
+    "0,5S yoki 0,2S",
+    "10P",
+    "3,0",
+    "5P"
+   ],
+   "e": "Hisob uchun yuqori aniqlik sinflari, rele himoyasi uchun esa P sinfli chulg'amlar qo'llaniladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatsiya koeffitsiyenti 400/5 A bo'lgan tok transformatorining ikkilamchi zanjiridagi ampermetr 3,5 A ko'rsatmoqda. Birlamchi tok qancha?",
+   "a": [
+    "280 A",
+    "140 A",
+    "350 A",
+    "560 A"
+   ],
+   "e": "I₁ = I₂·k = 3,5·80 = 280 A."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "10000/100 V kuchlanish transformatorining ikkilamchi zanjirida voltmetr 98 V ko'rsatmoqda. Tarmoqdagi liniya kuchlanishi qancha?",
+   "a": [
+    "9,8 kV",
+    "10,2 kV",
+    "5,66 kV",
+    "9,98 kV"
+   ],
+   "e": "U₁ = U₂·k = 98·100 = 9800 V."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Kuchlanish transformatorining ikkilamchi zanjirida qanday holatga yo'l qo'yilmaydi?",
+   "a": [
+    "Ikkilamchi qisqichlarni qisqa tutashtirish",
+    "Ikkilamchi zanjirni ochiq qoldirish",
+    "Ikkilamchi chulg'amning bir nuqtasini yerga ulash",
+    "Ikkilamchi zanjirga voltmetr ulash"
+   ],
+   "e": "Kuchlanish transformatori salt rejimga yaqin ishlaydi, ikkilamchi qisqa tutashuv uni shikastlaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Neytrali izolyatsiyalangan 6–10 kV tarmoqda izolyatsiyani nazorat qilish uchun qanday kuchlanish transformatori ishlatiladi?",
+   "a": [
+    "Ochiq uchburchak qo'shimcha chulg'amiga ega uch fazali besh sterjenli (yoki uchta bir fazali) transformator",
+    "Faqat ikki fazaga ulangan ikki chulg'amli bir fazali transformator",
+    "Ikkilamchi chulg'ami yulduz ulangan, birlamchi neytrali izolyatsiyalangan uch sterjenli moyli transformator",
+    "Tok transformatori bilan birlashtirilgan kombinatsiyalangan o'lchov bloki"
+   ],
+   "e": "Ochiq uchburchak chulg'amida yerga tutashuvda nol ketma-ketlik kuchlanishi paydo bo'ladi va signal beriladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "O'lchov transformatorlari ikkilamchi chulg'amlarining bir nuqtasi yerga ulanishining sababi nima?",
+   "a": [
+    "Birlamchi va ikkilamchi chulg'amlar orasidagi izolyatsiya teshilganda xodimni yuqori kuchlanishdan himoyalash",
+    "Ikkilamchi zanjirda tokni ikki baravar oshirish",
+    "Ikkilamchi zanjirdagi o'lchov asboblari aniqligini yuqori sinfgacha oshirish va elektromagnit shovqinlarni yo'qotish",
+    "Transformator o'zagini magnitsizlantirish"
+   ],
+   "e": "Yerga ulash izolyatsiya teshilganda ikkilamchi zanjirda xavfli potensial paydo bo'lishining oldini oladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tok transformatorining ikkilamchi yuklamasi nominal qiymatdan oshib ketsa nima sodir bo'ladi?",
+   "a": [
+    "Xatoliklar ortib, transformator o'z aniqlik sinfidan chiqadi",
+    "Ikkilamchi tok avtomatik ravishda nolga tushadi",
+    "Birlamchi tok ikki marta kamayib, iste'molchilar ta'minoti uziladi",
+    "Transformatsiya koeffitsiyenti teskari tomonga o'zgaradi"
+   ],
+   "e": "Ikkilamchi yuklama ortsa magnitlovchi tok oshib, tok va burchak xatoliklari kattalashadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorning nominal kuchlanishlari 10 kV va 0,4 kV. Birlamchi chulg'am o'ramlari soni 1500 bo'lsa, ikkilamchi chulg'am o'ramlari soni qancha?",
+   "a": [
+    "60",
+    "37,5",
+    "25",
+    "104"
+   ],
+   "e": "k = 10/0,4 = 25, w₂ = 1500/25 = 60."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorning qisqa tutashuv kuchlanishi (u_k) nimani ifodalaydi?",
+   "a": [
+    "Bir chulg'am qisqa tutashtirilganda ikkinchisida nominal tok o'tishi uchun beriladigan kuchlanishning nominalga nisbati (%)",
+    "Transformator salt ishlaganda chulg'amlarda hosil bo'ladigan kuchlanishning nominalga nisbati",
+    "Qisqa tutashuv paytida transformator qisqichlarida qolgan kuchlanishning nominal kuchlanishga nisbati",
+    "Chulg'amlar orasidagi izolyatsiyani sinash kuchlanishining nominal kuchlanishga nisbati"
+   ],
+   "e": "u_k transformatorning qisqa tutashuv qarshiligini tavsiflaydi va qisqa tutashuv tokini belgilaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "1000 kVA, 10/0,4 kV transformatorning qisqa tutashuv kuchlanishi 5,5%. Tizim qarshiligi hisobga olinmasa, 0,4 kV qisqichlaridagi uch fazali qisqa tutashuv toki taxminan qancha?",
+   "a": [
+    "26 kA",
+    "1,4 kA",
+    "15 kA",
+    "79 kA"
+   ],
+   "e": "I_nom = 1000/(1,73·0,4) ≈ 1443 A; I_qt = 1443·100/5,5 ≈ 26 kA."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Bir xil quvvatli ikki transformatordan biri u_k = 5%, ikkinchisi u_k = 6,5% ga ega. Ular parallel ishlaganda yuklama qanday taqsimlanadi?",
+   "a": [
+    "u_k kichik bo'lgan transformator ko'proq yuklanadi",
+    "u_k katta bo'lgan transformator ko'proq yuklanadi",
+    "Yuklama u_k ga bog'liq bo'lmasdan teng taqsimlanadi",
+    "Yuklama faqat transformatorlarning sovutish turiga bog'liq"
+   ],
+   "e": "Parallel transformatorlar yuklamasi qisqa tutashuv kuchlanishlariga teskari proporsional taqsimlanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Har biri 1000 kVA bo'lgan ikki transformator parallel ishlamoqda: u_k1 = 5%, u_k2 = 6%. Umumiy yuklama 1800 kVA bo'lsa, birinchi transformator yuklamasi taxminan qancha?",
+   "a": [
+    "982 kVA",
+    "900 kVA",
+    "818 kVA",
+    "1080 kVA"
+   ],
+   "e": "S₁ = 1800·(1000/5)/(1000/5 + 1000/6) ≈ 982 kVA."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ulanish guruhlari turlicha bo'lgan ikki transformator parallelga ulansa qanday oqibat yuzaga keladi?",
+   "a": [
+    "Ikkilamchi kuchlanishlar faza bo'yicha siljigani sababli katta muvozanatlovchi tok oqadi",
+    "Transformatorlar yuklamani teng taqsimlab, normal ishlaydi",
+    "Faqat chastota o'zgaradi, kuchlanish va toklar o'zgarmaydi",
+    "Yuklama faqat quvvati katta transformatorga o'tib, kichigi salt rejimda ishlay boshlaydi va qiziydi"
+   ],
+   "e": "Guruhlar farqi ikkilamchi kuchlanishlar orasida 30° va undan katta siljish beradi, natijada qisqa tutashuvga yaqin muvozanatlovchi tok oqadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatsiya koeffitsiyentlari bir-biridan sezilarli farq qiluvchi ikki transformator parallel ulandi. Qanday hodisa kuzatiladi?",
+   "a": [
+    "Yuklama yo'q holatda ham transformatorlar orasida muvozanatlovchi tok oqadi",
+    "Muvozanatlovchi tok faqat yuklama nominaldan oshganda paydo bo'ladi",
+    "Transformatorlar ulanish guruhi avtomatik ravishda o'zgaradi",
+    "Transformatorlarning salt ishlash isrofi nolga tushadi"
+   ],
+   "e": "Ikkilamchi EYuK lar teng bo'lmagani uchun berk kontur bo'ylab muvozanatlovchi tok yuklamadan qat'i nazar oqadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "O'tuvchi quvvati 100 MVA bo'lgan 220/110 kV avtotransformatorning tipik (hisobiy) quvvati qancha?",
+   "a": [
+    "50 MVA",
+    "100 MVA",
+    "25 MVA",
+    "200 MVA"
+   ],
+   "e": "S_tip = S·(1 − 1/k) = 100·(1 − 110/220) = 50 MVA."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Avtotransformatorlar 10/0,4 kV tarqatish tarmoqlarida ishlatilmasligining asosiy sababi nima?",
+   "a": [
+    "Chulg'amlar elektr bog'langani uchun yuqori kuchlanish past kuchlanish tarmog'iga o'tish xavfi bor",
+    "Avtotransformatorlar faqat o'zgarmas tokda ishlaydi va 50 Hz tarmoqqa mos kelmaydi",
+    "Avtotransformatorning foydali ish koeffitsiyenti oddiy transformatornikidan doimo ancha past bo'lib, isroflar ikki barobar ortadi",
+    "Avtotransformatorda po'lat o'zak bo'lmagani uchun salt ishlash toki juda katta bo'ladi"
+   ],
+   "e": "Avtotransformator transformatsiya koeffitsiyenti kichik (odatda 2–3 gacha) bo'lganda tejamli va xavfsiz qo'llaniladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Avtotransformator neytrali qanday rejimda ishlatiladi?",
+   "a": [
+    "Bevosita (samarali) yerga ulangan holda",
+    "Doimo yerdan izolyatsiyalangan holda",
+    "Yoy so'ndiruvchi g'altak orqali yerga ulangan holda",
+    "Yuqori omli rezistor orqali yerga ulangan holda"
+   ],
+   "e": "Yer bilan tutashuvda o'rta kuchlanish tomonidagi o'ta kuchlanishni cheklash uchun avtotransformator neytrali bevosita yerga ulanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Avtotransformator o'tuvchi quvvatining bir qismi qanday yo'l bilan uzatilishi uni tejamli qiladi?",
+   "a": [
+    "Quvvatning bir qismi chulg'amlar orasidagi bevosita elektr bog'lanish orqali uzatiladi",
+    "Quvvat to'liq magnit maydon orqali uzatiladi, lekin o'zak kichikroq bo'ladi",
+    "Quvvatning bir qismi sovutish moyi orqali issiqlik ko'rinishida uzatiladi",
+    "Quvvatning hammasi ikkilamchi chulg'amdagi kondensatorlar orqali uzatiladi"
+   ],
+   "e": "Avtotransformatorda faqat tipik quvvat magnit yo'l bilan, qolgan qismi elektr bog'lanish orqali uzatiladi, shuning uchun material sarfi kam."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorning gaz relesi signalga ishladi, lekin transformator uzilmadi. Navbatchi xodimning to'g'ri harakati qaysi?",
+   "a": [
+    "Relega yig'ilgan gaz namunasini olib, uning rangi va yonuvchanligini tekshirish",
+    "Signalni e'tiborsiz qoldirib, rele kontaktlarini o'chirib qo'yish",
+    "Transformatorni zudlik bilan ikki baravar yuklama bilan yuklash",
+    "Kengaytirgichdagi barcha moyni to'kib, rele ichini yuvish"
+   ],
+   "e": "Gaz tarkibi va yonuvchanligi ichki shikast bor-yo'qligini ko'rsatadi; yonuvchan gaz transformatorni uzishni talab qiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Moy kengaytirgichining (konservator) asosiy vazifasi nima?",
+   "a": [
+    "Harorat o'zgarganda moy hajmi o'zgarishini qoplash va moyning havo bilan tegish yuzasini kamaytirish",
+    "Transformator chulg'amlarini majburiy sovutish va moyni mexanik aralashmalardan doimiy ravishda filtrlash",
+    "Qisqa tutashuv vaqtida moyni bakdan tashqariga chiqarib yuborish",
+    "Moyning teshilish kuchlanishini o'lchash va qayd etish"
+   ],
+   "e": "Kengaytirgich bak doimo moy bilan to'la bo'lishini va moyning havo bilan kam tegishini ta'minlaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformator havo quritgichidagi silikagel rangi ko'kdan pushti rangga o'zgargan. Bu nimani bildiradi?",
+   "a": [
+    "Silikagel namlikka to'yingan, uni almashtirish yoki quritish kerak",
+    "Moy harorati ruxsat etilgan qiymatdan oshgan",
+    "Transformatorda ichki qisqa tutashuv sodir bo'lgan",
+    "Silikagel to'liq quruq va ishchi holatda"
+   ],
+   "e": "Indikator silikagel namlikni yutib to'yinganda rangini o'zgartiradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Termosifon filtrining transformatordagi vazifasi nima?",
+   "a": [
+    "Moyni adsorbent orqali uzluksiz o'tkazib, uning qarishini sekinlashtirish",
+    "Bak ichidagi bosimni oshirib, moyni majburiy aylantirish",
+    "Gaz relesi uchun zaxira gaz yig'ish",
+    "Transformator chiqishidagi o'ta kuchlanishlarni cheklash"
+   ],
+   "e": "Termosifon filtrida moy issiqlik konveksiyasi hisobiga adsorbent orqali o'tib, kislota va namlikdan tozalanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tabiiy moy sovutishli (M) va puflagichli (D) transformatorlarda moy yuqori qatlamining ruxsat etilgan eng katta harorati qancha?",
+   "a": [
+    "95 °C",
+    "75 °C",
+    "105 °C",
+    "120 °C"
+   ],
+   "e": "Ishlatish qoidalariga ko'ra M va D sovutishli transformatorlarda moy yuqori qatlami harorati 95 °C dan oshmasligi kerak."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Qo'zg'atishsiz qayta ulagich (PBV) va yuklama ostida rostlagich (RPN) orasidagi asosiy farq nimada?",
+   "a": [
+    "PBV da tarmoqni almashtirish uchun transformator ikki tomondan uziladi, RPN esa yuklama ostida ishlaydi",
+    "PBV faqat past kuchlanish chulg'amida, RPN esa faqat neytralda o'rnatiladi",
+    "PBV kuchlanishni yuklama ostida avtomatik rostlaydi, RPN esa faqat transformator uzilganda qo'lda boshqariladi",
+    "PBV kuchlanishni ±50% gacha, RPN esa faqat ±2,5% gacha o'zgartiradi"
+   ],
+   "e": "Qo'zg'atishsiz qayta ulash faqat transformator kuchlanishsiz bo'lganda bajariladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "10/0,4 kV transformator ta'minlovchi 10 kV tarmoqda kuchlanish doimiy ravishda pasaygani sababli iste'molchilarda kuchlanish yetishmayapti. PBV yordamida qanday chora ko'riladi?",
+   "a": [
+    "Transformatorni uzib, yuqori kuchlanish chulg'amining o'ramlari kamroq bo'lgan (−2,5% yoki −5%) tarmog'iga o'tkazish",
+    "Transformatorni uzib, yuqori kuchlanish chulg'amining o'ramlari ko'proq bo'lgan (+5%) tarmog'iga o'tkazish",
+    "Transformatorni uzmasdan PBV dastagini yuklama ostida aylantirish",
+    "Past kuchlanish chulg'amidagi o'ramlarni kamaytirish uchun chulg'amni qisman qayta o'rash"
+   ],
+   "e": "Birlamchi o'ramlar kamaysa transformatsiya koeffitsiyenti kichrayadi va ikkilamchi kuchlanish ortadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformator chulg'ami izolyatsiyasi o'lchanganda R60 = 600 MOm, R15 = 500 MOm chiqdi. Absorbsiya koeffitsiyenti va xulosa qanday?",
+   "a": [
+    "1,2 — izolyatsiya namlangan, quritish masalasi ko'riladi",
+    "1,2 — izolyatsiya quruq, quritish talab etilmaydi",
+    "0,83 — izolyatsiya quruq va mustahkam",
+    "1,5 — izolyatsiya me'yoriy holatda"
+   ],
+   "e": "K_abs = R60/R15 = 1,2; 1,3 dan kichik qiymat izolyatsiya namlanganini ko'rsatadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Kuch transformatorining joriy ta'miri kapital ta'miridan nimasi bilan farq qiladi?",
+   "a": [
+    "Joriy ta'mirda aktiv qism bakdan chiqarilmaydi, kapital ta'mirda esa chiqarilib, chulg'am va o'zak tekshiriladi",
+    "Joriy ta'mirda chulg'amlar va o'zak to'liq almashtiriladi, kapital ta'mirda esa faqat moy tozalanib, qayta quyiladi",
+    "Joriy ta'mir faqat transformator yuklama ostida bo'lganda bajariladi",
+    "Kapital ta'mirda transformator uzilmaydi, joriy ta'mirda esa uziladi"
+   ],
+   "e": "Kapital ta'mir aktiv qismni ko'tarib, o'zak va chulg'amlarni ko'rik va ta'mirdan o'tkazishni o'z ichiga oladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorning salt ishlash isrofi 2 kVt, nominal yuklamadagi qisqa tutashuv isrofi 10 kVt. Qanday yuklama koeffitsiyentida foydali ish koeffitsiyenti eng katta bo'ladi?",
+   "a": [
+    "0,45",
+    "0,20",
+    "0,50",
+    "0,80"
+   ],
+   "e": "Eng yuqori FIK o'zgaruvchan isrof doimiy isrofga teng bo'lganda: β = √(P₀/P_k) = √0,2 ≈ 0,45."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "1000 kVA transformator nominal yuklamada cos φ = 0,8 bilan ishlamoqda. P₀ = 2,1 kVt, P_k = 11,6 kVt. FIK taxminan qancha?",
+   "a": [
+    "98,3%",
+    "98,6%",
+    "97,4%",
+    "99,7%"
+   ],
+   "e": "η = 800/(800 + 2,1 + 11,6) ≈ 0,983."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tarqatish transformatorlarida Y/Y_n-0 o'rniga Δ/Y_n-11 ulanish guruhi afzal ko'rilishining sababi nima?",
+   "a": [
+    "Nosimmetrik yuklamada kuchlanish kam buziladi va bir fazali qisqa tutashuv toki katta bo'ladi",
+    "Bu guruhda transformatsiya koeffitsiyenti √3 marta kamayib, transformatorning tannarxi sezilarli darajada pasayadi",
+    "Bu guruhda past kuchlanish tomonida neytral chiqarilmaydi va zaminlash talab qilinmaydi",
+    "Bu guruhda transformator salt ishlash isrofi butunlay yo'qoladi"
+   ],
+   "e": "Uchburchak chulg'am nol ketma-ketlik toklarini yopib, nol ketma-ketlik qarshiligini kamaytiradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ta'mirdan keyin transformatorni tarmoqqa salt ulashda differensial himoya noto'g'ri ishlab ketdi, ichki shikast aniqlanmadi. Ehtimoliy sabab nima?",
+   "a": [
+    "Magnitlovchi tokning keskin sakrashi (tok tebranishi) himoya sozlamasida hisobga olinmagan",
+    "Transformator moyining harorati 95 °C dan past bo'lgan",
+    "Transformator yuklamasi nolga teng bo'lgani uchun himoya doimo ishlaydi",
+    "Gaz relesi ulanmagan holda transformatorni ulash mumkin emas"
+   ],
+   "e": "Salt ulashda magnitlovchi tok nominal tokdan bir necha barobar oshadi va bu differensial himoyani noto'g'ri ishlatishi mumkin."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ishlayotgan transformator shovqini sezilarli kuchaygan, yuklama va kuchlanish odatdagidek. Bunga eng ehtimoliy sabab qaysi?",
+   "a": [
+    "Magnit o'tkazgich tunukalarining presslanishi bo'shashgan",
+    "Moy kengaytirgichidagi moy sathi me'yorda",
+    "Silikagel rangi o'zgarmagan",
+    "Transformator yuklamasi nominalning yarmiga teng"
+   ],
+   "e": "Bo'shashgan o'zak tunukalari magnitostriksiya ta'sirida kuchli tebranib, shovqinni oshiradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ikki transformatorni birinchi marta parallel ishlashga ulashdan oldin fazirovka (fazalash) nima uchun bajariladi?",
+   "a": [
+    "Ulanadigan qismlarning bir nomli fazalari mos kelishini tekshirish uchun",
+    "Transformatorlarning salt ishlash isrofini o'lchash uchun",
+    "Moyning teshilish kuchlanishini aniqlash uchun",
+    "Transformator bakining germetikligini sinash uchun"
+   ],
+   "e": "Fazalar mos kelmasa parallel ulash qisqa tutashuvga olib keladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari taqsimlovchi qurilmalarga qo'yiladigan asosiy talablarga kiradi: 1) elektr ta'minotining ishonchliligi; 2) xizmat ko'rsatish xavfsizligi va qulayligi; 3) iqtisodiy samaradorlik; 4) kengaytirish imkoniyati; 5) qisqa tutashuv toklarining iloji boricha katta bo'lishi?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "TQ ishonchli, xavfsiz, tejamli va kengaytirishga qulay bo'lishi kerak; katta qisqa tutashuv toki esa kamchilik hisoblanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari qisqa tutashuv toklarini cheklash usullariga kiradi: 1) tok cheklovchi reaktorlar o'rnatish; 2) past kuchlanish chulg'ami ajratilgan transformatorlar qo'llash; 3) transformatorlarni alohida ishlatish; 4) seksion uzgichlarni doimo yopiq ushlab, barcha manbalarni parallel ulash; 5) qisqa tutashuv kuchlanishi kattaroq transformatorlar tanlash?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4",
+    "2, 3, 4, 5"
+   ],
+   "e": "Reaktorlar, ajratilgan chulg'amlar, alohida ishlash va katta u_k zanjir qarshiligini oshiradi, manbalarni parallellash esa tokni oshiradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ishlatish qoidalariga ko'ra ajratgichlar bilan quyidagilardan qaysilarini ulash va uzishga ruxsat etiladi: 1) kuchlanish transformatorlari; 2) yerga tutashuv bo'lmaganda yoy so'ndiruvchi g'altaklar; 3) ruxsat etilgan quvvatdagi transformatorlarning magnitlovchi toki; 4) nominal yuklama bilan ishlayotgan liniya; 5) qisqa tutashuv sodir bo'lgan zanjir?",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "e": "Ajratgich bilan faqat kichik toklarni, jumladan kuchlanish transformatori va salt transformatorni uzishga ruxsat etiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari transformatorlarni parallel ishlatish shartlariga kiradi: 1) ulanish guruhlarining bir xilligi; 2) transformatsiya koeffitsiyentlarining teng (yo'l qo'yiladigan farq ±0,5% gacha) bo'lishi; 3) qisqa tutashuv kuchlanishlarining yaqinligi (farqi ±10% gacha); 4) sovutish turlarining bir xilligi; 5) quvvatlar nisbati 1:3 dan oshmasligi?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Sovutish turi parallel ishlashga ta'sir qilmaydi, qolgan to'rt shart yuklama to'g'ri taqsimlanishi uchun zarur."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari avtotransformatorga xos xususiyatlar hisoblanadi: 1) chulg'amlar orasida elektr va magnit bog'lanish mavjud; 2) material sarfi va isroflar bir xil quvvatli transformatornikidan kam; 3) neytrali izolyatsiyalangan tarmoqlarda keng qo'llaniladi; 4) transformatsiya koeffitsiyenti kichik bo'lganda tejamkorligi yuqori; 5) qisqa tutashuv qarshiligi oddiy transformatornikidan katta?",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 4, 5"
+   ],
+   "e": "Avtotransformator tejamli, ammo qisqa tutashuv qarshiligi kichik va u yerga samarali ulangan neytralli tarmoqlarda ishlatiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari gaz relesining ishga tushishiga sabab bo'lishi mumkin: 1) chulg'am o'ramlararo tutashuvi; 2) o'zakdagi \"po'lat yong'ini\"; 3) moy sathining keskin pasayishi; 4) past kuchlanish tarmog'idagi uzoq qisqa tutashuv; 5) bakdagi ichki yoyli razryad?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4",
+    "2, 3, 4, 5"
+   ],
+   "e": "Gaz relesi bak ichidagi gaz ajralishi va moy oqimiga sezgir, tashqi tutashuvlar esa boshqa himoyalar zonasida."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari transformator moyini ishlatish davomida sinashda aniqlanadigan ko'rsatkichlarga kiradi: 1) teshilish kuchlanishi; 2) kislota soni; 3) namlik miqdori; 4) dielektrik isroflar burchagi tangensi; 5) chulg'amlarning aktiv qarshiligi?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Chulg'am qarshiligi transformatorning o'zida o'lchanadi, qolganlari moy namunasining ko'rsatkichlaridir."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari tok transformatorlariga xizmat ko'rsatishdagi to'g'ri qoidalardir: 1) ikkilamchi zanjirni yuklama ostida ochmaslik; 2) ikkilamchi chulg'amni bir nuqtada yerga ulash; 3) ishlatilmayotgan ikkilamchi chulg'amni ochiq qoldirish; 4) ikkilamchi yuklamani nominaldan oshirmaslik; 5) asbobni almashtirishda avval ikkilamchi qisqichlarni tutashtirish?",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 5",
+    "1, 3, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Ishlatilmayotgan ikkilamchi chulg'am ham qisqa tutashtirilishi shart, aks holda xavfli kuchlanish paydo bo'ladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari transformatorning nonormal rejimi belgilariga kiradi: 1) moy sathining kengaytirgichda ko'rinmay qolishi; 2) yuklama o'zgarmagan holda moy haroratining keskin ortishi; 3) bakdan moy oqishi; 4) silikagel rangining ko'k bo'lishi; 5) odatdan tashqari shovqin va chirsillash?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Ko'k silikagel uning quruqligini bildiradi, qolgan belgilar transformatorda nosozlik borligini ko'rsatadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari vakuumli uzgichlarning afzalliklariga kiradi: 1) yong'in va portlash xavfi yo'q; 2) kommutatsion va mexanik resursi katta; 3) kontaktlar yemirilishi juda kam; 4) moy almashtirish tez-tez talab etiladi; 5) uzishda kommutatsion o'ta kuchlanishlar umuman bo'lmaydi?",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 5"
+   ],
+   "e": "Vakuumli uzgich moysiz va uzoq resursli, biroq tok kesilishi tufayli kommutatsion o'ta kuchlanishlar paydo bo'lishi mumkin."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Quyidagilardan qaysilari transformator izolyatsiyasini quritish usullariga kiradi: 1) bak devorlarida induksion isroflar hisobiga isitish; 2) nol ketma-ketlik toki bilan isitish; 3) vakuum ostida quritish; 4) chulg'amlarga oshirilgan o'zgarmas kuchlanish berish; 5) issiq havo puflash?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4",
+    "2, 3, 4, 5"
+   ],
+   "e": "Oshirilgan kuchlanish namlangan izolyatsiyani teshishi mumkin, qolgan usullar issiqlik va vakuum yordamida namlikni chiqaradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorlarning sovutish tizimi belgilarini ularning mazmuni bilan moslashtiring: 1) M; 2) D; 3) DS (DTs); 4) S (Ts) va a) moyning majburiy aylanishi va puflash bilan sovutish; b) tabiiy moy aylanishi va tabiiy havo bilan sovutish; c) moy-suv sovutkichlarida majburiy moy aylanishi bilan sovutish; d) radiatorlarni ventilyatorlar bilan puflab, moyning tabiiy aylanishi bilan sovutish",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "M — tabiiy, D — puflash, DS — majburiy moy aylanishi va puflash, S — moy-suv sovutish."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Uzgich turlarini ulardagi yoy so'ndirish muhiti bilan moslashtiring: 1) bakli moyli; 2) havoli; 3) elegazli; 4) vakuumli va a) siqilgan havo oqimi; b) oltingugurt geksaftoridi; c) katta hajmdagi moy, u yerdan izolyatsiya ham hisoblanadi; d) siyraklashgan muhitdagi metall bug'lari",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Uzgichlar yoyni so'ndirish muhiti bo'yicha tasniflanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformator elementlarini vazifasi bilan moslashtiring: 1) gaz relesi; 2) kengaytirgich; 3) termosifon filtri; 4) havo quritgichi va a) bakka kiruvchi havodagi namlikni yutish; b) moyni adsorbent orqali uzluksiz tozalash; c) ichki shikastda ajralgan gazga javob berish; d) moy hajmi o'zgarishini qoplash",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Har bir yordamchi element transformator moyi va izolyatsiyasini muhofaza qilishning alohida vazifasini bajaradi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorni parallel ishlatish shartlarining buzilishini oqibati bilan moslashtiring: 1) ulanish guruhlari turlicha; 2) transformatsiya koeffitsiyentlari farq qiladi; 3) qisqa tutashuv kuchlanishlari farq qiladi; 4) quvvatlar nisbati 1:3 dan katta va a) yuklama u_k ga teskari proporsional notekis taqsimlanadi; b) salt rejimda ham muvozanatlovchi tok oqadi; c) qisqa tutashuvga yaqin katta muvozanatlovchi tok paydo bo'ladi; d) kichik transformator u_k farqi tufayli tez o'ta yuklanadi",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Har bir shart buzilishi muvozanatlovchi tok yoki yuklamaning noto'g'ri taqsimlanishiga olib keladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Kommutatsiya apparatlarini ularning vazifasi bilan moslashtiring: 1) bo'lgich; 2) qisqa tutashtirgich; 3) yerga ulovchi pichoq; 4) yuklama ajratgichi va a) tok yo'q pauzada transformatorni liniyadan ajratadi; b) ish joyini yerga ulash uchun ajratgichga o'rnatiladi; c) sun'iy qisqa tutashuv hosil qiladi; d) yuklama tokini uzadi, ko'pincha saqlagich bilan birga ishlatiladi",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Har bir apparat ma'lum kommutatsiya vazifasini bajaradi va boshqasining o'rnini bosa olmaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformator himoyalarini ular aniqlaydigan shikast bilan moslashtiring: 1) gaz himoyasi; 2) differensial himoya; 3) maksimal tok himoyasi; 4) o'ta yuklanish himoyasi va a) tashqi qisqa tutashuvlarda zaxira sifatida ishlaydi; b) bak ichidagi gaz ajralishi va moy sathining pasayishi; c) himoya zonasi ichidagi fazalararo tutashuvlar, tok solishtirish asosida; d) simmetrik o'ta yuklanishda signal beradi",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Har bir himoya turi o'z prinsipiga ko'ra muayyan shikast turini aniqlaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ta'mir yoki sinov turini uning mazmuni bilan moslashtiring: 1) joriy ta'mir; 2) kapital ta'mir; 3) profilaktik sinov; 4) avariyadan keyingi ta'mir va a) aktiv qismni ko'tarib, chulg'am va o'zakni tiklash; b) aktiv qismni chiqarmasdan tashqi ko'rik, tozalash va nuqsonlarni bartaraf etish; c) belgilangan muddatda izolyatsiya va moy xossalarini o'lchash; d) himoya ishlagan shikastdan so'ng sababni aniqlab, buzilgan qismlarni tiklash",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Ta'mir turlari ish hajmi va o'tkazish sababi bo'yicha farqlanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "O'lchash asbobini u o'lchaydigan kattalik bilan moslashtiring: 1) megaommetr; 2) mikroommetr; 3) moy teshilish apparati; 4) klemmali tok o'lchagich va a) kontaktlarning o'tish qarshiligi; b) zanjirni uzmasdan o'tkazgichdagi tok; c) izolyatsiya qarshiligi; d) moyning elektr mustahkamligi",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Har bir asbob jihoz holatini baholashda o'ziga xos kattalikni o'lchaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Reaktor va g'altaklarni ularning qo'llanilish sohasi bilan moslashtiring: 1) liniya reaktori; 2) seksion reaktor; 3) yoy so'ndiruvchi g'altak; 4) shuntlovchi reaktor va a) uzun yuqori kuchlanishli liniyalarning ortiqcha zaryad quvvatini kompensatsiyalash; b) chiquvchi liniyadagi qisqa tutashuv tokini cheklash; c) shina seksiyalari orasidagi qisqa tutashuv tokini cheklash; d) yerga tutashuv sig'im tokini kompensatsiyalash",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Reaktor va g'altaklar o'rnatilish joyi va vazifasiga ko'ra turli maqsadlarda ishlatiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Bo'lgich va qisqa tutashtirgichli podstansiyada transformator ichida shikast bo'lganda jarayonlarni ketma-ketlikda joylashtiring: 1) liniya boshidagi uzgich himoya ta'sirida uziladi; 2) transformator himoyasi qisqa tutashtirgichni yoqadi; 3) tok yo'q pauzada bo'lgich transformatorni ajratadi; 4) avtomatik qayta ulash liniyani qayta ishga tushiradi",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "3, 2, 1, 4"
+   ],
+   "e": "QT sun'iy tutashuv yaratadi, liniya uzgichi uziladi, bo'lgich pauzada ochiladi va AQU liniyani tiklaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ikkinchi transformatorni parallel ishlashga kiritish amallarini to'g'ri tartibda joylashtiring: 1) fazirovka bajarish; 2) past kuchlanish tomonidagi uzgichni yoqib, parallelga ulash; 3) PBV tarmoqlari bir xil holatda ekanini tekshirish; 4) transformatorni yuqori kuchlanish tomondan ulab, salt holatda tekshirish; 5) yuklamalar taqsimotini tekshirish",
+   "a": [
+    "3, 4, 1, 2, 5",
+    "4, 3, 1, 2, 5",
+    "3, 1, 4, 2, 5",
+    "3, 4, 2, 1, 5"
+   ],
+   "e": "Avval sozlash holati tekshiriladi, transformator salt ulanadi, fazirovka qilinib parallelga ulanadi va yuklama taqsimoti nazorat qilinadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorni ta'mirga chiqarish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) ikkala tomondagi ajratgichlarni uzish; 2) har ikki tomondan kuchlanish yo'qligini tekshirib, yerga ulash; 3) past kuchlanish tomonidagi uzgichni o'chirish; 4) yuqori kuchlanish tomonidagi uzgichni o'chirish",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Avval yuklama past kuchlanish tomondan uziladi, so'ng yuqori kuchlanish tomondan, keyin ko'rinadigan uzilish yaratilib yerga ulanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformatorning kapital ta'miri bosqichlarini to'g'ri tartibda joylashtiring: 1) sinovlar o'tkazish; 2) aktiv qismni bakdan ko'tarish; 3) aktiv qismni bakka tushirib, tozalangan moy quyish; 4) moyni to'kish; 5) chulg'am va o'zakni tekshirib, nuqsonlarni bartaraf etish",
+   "a": [
+    "4, 2, 5, 3, 1",
+    "2, 4, 5, 3, 1",
+    "4, 5, 2, 3, 1",
+    "4, 2, 3, 5, 1"
+   ],
+   "e": "Moy to'kilgach aktiv qism ko'tariladi, ta'mirlanadi, joyiga tushirilib moy quyiladi va sinovdan o'tkaziladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "PBV yordamida transformator kuchlanishini rostlash amallarini to'g'ri tartibda joylashtiring: 1) yerga ulashni olib, transformatorni ulash; 2) chulg'am qarshiligini o'lchab, kontakt holatini tekshirish; 3) PBV dastagini kerakli holatga o'tkazib, qotirish; 4) transformatorni ikki tomondan uzib, yerga ulash",
+   "a": [
+    "4, 3, 2, 1",
+    "3, 4, 2, 1",
+    "4, 2, 3, 1",
+    "4, 3, 1, 2"
+   ],
+   "e": "PBV faqat kuchlanishsiz holatda qayta ulanadi, so'ng kontakt sifati qarshilik o'lchash bilan tekshiriladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ishlayotgan transformatordan moy namunasini olish amallarini ketma-ketlikda joylashtiring: 1) birinchi chiqqan moyni to'kib, jo'mrakni yuvish; 2) idishni germetik yopib, yorliq yopishtirish; 3) namuna olish jo'mragini tozalab artish; 4) toza quruq idishni moy bilan chayqab, namunani to'ldirish",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Namuna olishda ifloslantirmaslik uchun jo'mrak tozalanadi, turib qolgan moy to'kiladi va idish germetik yopiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Moyli uzgichni joriy ta'mir qilish bosqichlarini ketma-ketlikda joylashtiring: 1) kuygan kontaktlarni tozalash yoki almashtirish; 2) yuritma bilan bir necha marta sinab ko'rish; 3) uzgichni va uning yuritmasini kuchlanishdan ajratib, yerga ulash; 4) toza moy quyib, sath va zichlikni tekshirish; 5) moyni to'kib, kontaktlar va yoy so'ndirish kamerasini ko'rish",
+   "a": [
+    "3, 5, 1, 4, 2",
+    "5, 3, 1, 4, 2",
+    "3, 1, 5, 4, 2",
+    "3, 5, 4, 1, 2"
+   ],
+   "e": "Xavfsizlik ta'minlangach, uzgich ochilib kontaktlar tiklanadi, moy quyiladi va yuritma bilan sinab ko'riladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Tok transformatori ikkilamchi zanjiridagi elektr hisoblagichni almashtirish amallarini to'g'ri tartibda joylashtiring: 1) kuchlanish zanjirini uzish; 2) tok zanjiridagi qisqa tutashtirgichni olib tashlash; 3) sinov klemmalarida tok zanjirini qisqa tutashtirish; 4) eski hisoblagichni yechib, yangisini ulash; 5) kuchlanish zanjirini ulash",
+   "a": [
+    "3, 1, 4, 5, 2",
+    "1, 3, 4, 5, 2",
+    "3, 1, 4, 2, 5",
+    "3, 4, 1, 5, 2"
+   ],
+   "e": "Tok zanjiri hech qachon ochilmasligi uchun u oldindan tutashtiriladi va oxirida tutashtirgich olinadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Yoy so'ndiruvchi g'altak sozlanishini o'zgartirish amallarini to'g'ri tartibda joylashtiring: 1) g'altak tarmoqlari ulagichini yangi holatga o'tkazish; 2) tarmoqda yerga tutashuv yo'qligini tekshirish; 3) g'altakni qayta ulab, kompensatsiya rejimini tekshirish; 4) g'altakni ajratgich bilan uzish",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "G'altakni ajratgich bilan uzishga faqat yerga tutashuv yo'q paytda ruxsat etiladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Avariya holatida (masalan, ikkinchi transformator uzilganda) moyli transformatorni nominaldan ortiq yuklashga yo'l qo'yiladimi?",
+   "a": [
+    "Ha, qoidalarda belgilangan miqdor va vaqt chegarasida, moy va chulg'am haroratini nazorat qilgan holda",
+    "Yo'q, har qanday o'ta yuklanishda transformator darhol himoya bilan uzilishi shart",
+    "Ha, vaqt cheklovisiz, faqat moy sathi me'yorda bo'lsa bas",
+    "Faqat transformator kapital ta'mirdan chiqqanidan keyingi birinchi yilda"
+   ],
+   "e": "Avariya o'ta yuklanishi izolyatsiya resursini sarflaydi, shuning uchun u miqdor va vaqt bo'yicha cheklanadi va harorat nazorat qilinadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Ishlayotgan transformatorga moy quyilgandan yoki moy tizimida ish bajarilgandan keyin gaz himoyasi vaqtincha qaysi rejimga o'tkaziladi va nima uchun?",
+   "a": [
+    "Signalga — moy bilan kirgan havo relega yig'ilib, noto'g'ri uzishga sabab bo'lmasligi uchun",
+    "Uzishga — moy quyilgandan keyin ichki shikast ehtimoli eng yuqori bo'lgani uchun",
+    "Butunlay o'chiriladi — moy sathi o'zgarganda rele umuman ishlamagani uchun",
+    "Signalga — moy harorati keskin pasayib, rele kontaktlari va qalqovichlari muzlab qolishi mumkinligi uchun"
+   ],
+   "e": "Havo chiqib bo'lguncha gaz relesi noto'g'ri ishlashi mumkin, shuning uchun u vaqtincha signalga o'tkaziladi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Uzgich yuritmalarini ularning energiya manbai bilan moslashtiring: 1) prujinali; 2) elektromagnit; 3) pnevmatik; 4) qo'l yuritmasi va a) siqilgan havo rezervuari; b) operatorning mexanik kuchi; c) oldindan taranglangan prujina; d) quvvatli o'zgarmas tok manbaidan ta'minlanadigan yoqish g'altagi",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Yuritmalar uzgichni yoqish uchun kerakli energiyani olish usuli bo'yicha farqlanadi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformator pasport ko'rsatkichlarini ularning ma'nosi bilan moslashtiring: 1) S_nom; 2) u_k; 3) I₀; 4) P_k va a) nominal tokda chulg'amlarda ajraladigan isrof; b) nominal to'la quvvat; c) salt ishlash toki, nominal tokka nisbatan foizda; d) qisqa tutashuv kuchlanishi, nominal kuchlanishga nisbatan foizda",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Pasport ko'rsatkichlari transformatorning quvvati, qarshiligi va isroflarini tavsiflaydi."
+  },
+  {
+   "b": "Taqsimlovchi qurilmalarni ishlatish va elektr jihozlarini ta'mirlash hamda kuch va avtotransformatorlarni ishlatish",
+   "q": "Transformator chulg'ami izolyatsiya qarshiligini megaommetr bilan o'lchash amallarini to'g'ri tartibda joylashtiring: 1) o'lchangan chulg'amni yerga ulab, qoldiq zaryadni razryadlash; 2) transformatorni uzib, kuchlanish yo'qligini tekshirish; 3) megaommetrni ulab, R15 va R60 qiymatlarini qayd etish; 4) o'lchashdan oldin chulg'amni yerga ulab, razryadlash",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Kuchlanish yo'qligi tekshirilgach chulg'am razryadlanadi, o'lchov bajariladi va oxirida qoldiq zaryad yana razryadlanadi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Kuch kabeli markasining birinchi o'rnida turgan \"A\" harfi nimani bildiradi (masalan, AVVG, ASB)?",
+   "a": [
+    "Tok o'tkazuvchi tomir alyuminiydan",
+    "Kabel zirhi alyuminiy lentadan",
+    "Kabel qobig'i alyuminiydan",
+    "Izolyatsiya asbestdan tayyorlangan"
+   ],
+   "e": "Markaning boshidagi \"A\" harfi tomir materiali alyuminiy ekanini, uning yo'qligi esa mis tomirni bildiradi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "ASB markali kabelning tuzilishi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Alyuminiy tomir, qog'oz izolyatsiya, qo'rg'oshin qobiq, po'lat lenta zirh",
+    "Alyuminiy tomir, polivinilxlorid izolyatsiya, alyuminiy qobiq, zirhsiz",
+    "Mis tomir, rezina izolyatsiya, po'lat qobiq, simli zirh",
+    "Alyuminiy tomir, tikilgan polietilen izolyatsiya, mis ekran, shlang"
+   ],
+   "e": "S — qo'rg'oshin (svines) qobiq, B — po'lat lentali zirhni bildiradi, izolyatsiya esa singdirilgan qog'oz."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Tikilgan polietilen izolyatsiyali kabellarning PVX izolyatsiyali kabellarga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Uzoq muddatli ruxsat etilgan ishchi harorati yuqori, shuning uchun bir xil kesimda ko'proq tok o'tkazadi",
+    "Ularning tomirlari faqat misdan tayyorlangani uchun qarshiligi nolga yaqin",
+    "Ular ekran va metall qobiqsiz 35 kV gacha yuqori kuchlanishlarda ham bevosita yerga yotqizib ishlatiladi",
+    "Ularni ulash uchun mufta talab qilinmaydi, tomirlar bevosita buraladi"
+   ],
+   "e": "Tikilgan polietilen 90 °C gacha uzoq ishlashga chidaydi, bu kabelning o'tkazish qobiliyatini oshiradi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Uzunligi 100 m, kesimi 16 mm² bo'lgan alyuminiy o'tkazgichning qarshiligi qancha (ρ = 0,028 Om·mm²/m)?",
+   "a": [
+    "0,175 Om",
+    "0,109 Om",
+    "0,350 Om",
+    "1,750 Om"
+   ],
+   "e": "R = ρ·l/S = 0,028·100/16 = 0,175 Om."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Alyuminiy shinaga mis kabel uchligini bevosita bolt bilan ulash tavsiya etilmasligining sababi nima?",
+   "a": [
+    "Namlik ishtirokida galvanik juft hosil bo'lib, alyuminiy elektrokimyoviy korroziyaga uchraydi",
+    "Mis va alyuminiy bir-biriga magnit kuch bilan tortilib, kontakt bosimi haddan oshadi",
+    "Bunday ulanishda o'zgaruvchan tok o'zgarmas tokka aylanib qoladi",
+    "Misning qarshiligi alyuminiynikidan katta bo'lgani uchun ulanish erib ketadi"
+   ],
+   "e": "Turli metallar kontaktida elektrokimyoviy korroziya kuchayadi, shuning uchun mis-alyuminiy o'tish plastinkalari yoki uchliklari ishlatiladi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Elektr montajida bir tomirli qattiq mis o'tkazgich bilan ko'p tolali egiluvchan mis o'tkazgichni farqlash uchun qaysi belgi ishlatiladi?",
+   "a": [
+    "O'tkazgichning egiluvchanlik sinfi (masalan, PV1 va PV3)",
+    "Izolyatsiyaning rangi va qalinligi",
+    "O'tkazgichning nominal kuchlanishi",
+    "O'tkazgich markasidagi \"A\" harfining borligi"
+   ],
+   "e": "PV1 — bir simli qattiq, PV3 — ko'p tolali egiluvchan o'tkazgich ekanini bildiradi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Yuqori haroratda ishlaydigan jihozlar izolyatsiyasida keng qo'llaniladigan, issiqlikka eng chidamli tabiiy mineral izolyatsiya materiali qaysi?",
+   "a": [
+    "Slyuda",
+    "Elektrotexnik karton",
+    "Parafin",
+    "Polivinilxlorid"
+   ],
+   "e": "Slyuda yuqori haroratga va elektr maydonga chidamli bo'lib, issiq ishlaydigan qismlarni izolyatsiyalashda qo'llaniladi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Kabel tomirlarini ulashda va uchlarini rasmiylashtirishda ishlatiladigan issiqlikda kirishuvchi (termo-kirishuvchan) buyumlarning afzalligi qaysi?",
+   "a": [
+    "Qizdirilganda siqilib, ulanish joyini zich va germetik o'raydi",
+    "Ularni o'rnatish uchun kabel tomirlarini kavsharlash shart",
+    "Ular faqat o'zgarmas tok kabellari uchun ishlatiladi",
+    "Ular kabelning nominal kuchlanishini ikki marta oshiradi"
+   ],
+   "e": "Termo-kirishuvchan naychalar qizdirilganda diametri kichrayib, izolyatsiya va germetiklikni tiklaydi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Ko'p tolali mis o'tkazgich uchini apparat qisqichiga ulashda eng to'g'ri usul qaysi?",
+   "a": [
+    "Uchini mos uchlik bilan presslab ulash",
+    "Tolalarni shunchaki burab, qisqichga qisish",
+    "Tolalarning yarmini kesib, qolganini qisish",
+    "Uchini halqa qilib, izolyatsiya lentasi bilan bog'lash"
+   ],
+   "e": "Presslangan uchlik tolalarning tarqalib ketishini va kontakt qarshiligining oshishini oldini oladi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Nima uchun po'lat simlar faqat kichik yuklamali yoki maxsus liniyalarda ishlatiladi?",
+   "a": [
+    "Solishtirma qarshiligi katta, korroziyaga moyil va o'zgaruvchan tokda qo'shimcha isrof beradi",
+    "Po'lat simlar mexanik jihatdan mis va alyuminiy simlardan ancha zaif bo'lib, muz yuklamasiga chidamaydi",
+    "Po'lat simlarni tayanchlarga mahkamlab bo'lmaydi",
+    "Po'lat simlar faqat o'zgarmas tokni o'tkazadi"
+   ],
+   "e": "Po'latning yuqori qarshiligi va magnit xossalari katta isroflarga olib keladi, ammo mexanik mustahkamligi yuqori."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Quyidagilardan qaysilari alyuminiyning misga nisbatan xususiyatlariga kiradi: 1) zichligi ancha kichik; 2) solishtirma qarshiligi katta; 3) sirtida tez oksid parda hosil bo'ladi; 4) mexanik mustahkamligi yuqori; 5) bosim ostida \"oqishga\" moyil?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Alyuminiy yengil, ammo qarshiligi katta, oksidlanadi, bosim ostida oqadi va mexanik jihatdan misdan zaif."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Quyidagilardan qaysilari zirhli qog'oz izolyatsiyali kuch kabelining tarkibiy elementlariga kiradi: 1) tok o'tkazuvchi tomirlar; 2) belbog' izolyatsiya; 3) metall qobiq; 4) po'lat lentali zirh; 5) moy kengaytirgichi; 6) yoy so'ndirish kamerasi?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Kabel tomirlar, izolyatsiya, qobiq, yostiq, zirh va tashqi qoplamadan iborat."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Kabel markasidagi harflarni ularning ma'nosi bilan moslashtiring: 1) V (tomirdan keyin); 2) B; 3) G (oxirida); 4) Shv va a) zirh yoki himoya qoplamasi yo'q; b) polivinilxlorid izolyatsiya; c) polivinilxlorid shlang ko'rinishidagi tashqi qoplama; d) ikkita po'lat lentadan zirh",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Kabel markasi tomir, izolyatsiya, qobiq va himoya qoplamalari materialini ketma-ket ko'rsatadi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Izolyatsiya materialini uning asosiy qo'llanish sohasi bilan moslashtiring: 1) chinni; 2) transformator moyi; 3) elektrotexnik karton; 4) epoksid kompaund va a) transformator chulg'amlari orasidagi qattiq izolyatsiya; b) tayanch va osma izolyatorlar; c) quyma kabel muftalari va quruq transformatorlar; d) suyuq izolyatsiya va sovutish muhiti",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Har bir izolyatsiya materiali o'z fizik xossalariga ko'ra muayyan jihozlarda qo'llaniladi."
+  },
+  {
+   "b": "Elektrotexnik materiallar va montaj qilishda ishlatiladigan buyumlar",
+   "q": "Zirhli qog'oz izolyatsiyali kuch kabeli elementlarini ichkaridan tashqariga qarab ketma-ketlikda joylashtiring: 1) metall (qo'rg'oshin yoki alyuminiy) qobiq; 2) tok o'tkazuvchi tomir; 3) po'lat lentali zirh; 4) tomir va belbog' izolyatsiyasi; 5) bitumlangan yostiq; 6) tashqi kabel ipi qoplamasi",
+   "a": [
+    "2, 4, 1, 5, 3, 6",
+    "2, 4, 5, 1, 3, 6",
+    "2, 1, 4, 5, 3, 6",
+    "2, 4, 1, 3, 5, 6"
+   ],
+   "e": "Tomir izolyatsiyalanadi, germetik qobiq bilan o'raladi, yostiq ustidan zirh va tashqi qoplama qo'yiladi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "10 kV gacha kuch kabellari tuproqdagi xandaqqa yotqizilganda rejalashtirilgan sathdan kamida qancha chuqurlikda joylashtiriladi?",
+   "a": [
+    "0,7 m",
+    "0,3 m",
+    "1,5 m",
+    "2,0 m"
+   ],
+   "e": "Qoidalarga ko'ra 20 kV gacha kabellar 0,7 m chuqurlikda, ko'chalar kesishuvida esa 1 m chuqurlikda yotqiziladi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Xandaqqa yotqizilgan kabel ostiga va ustiga qum yoki mayin tuproq qatlami to'shalishining maqsadi nima?",
+   "a": [
+    "Kabelni o'tkir tosh va qattiq jismlar shikastlashidan himoyalash",
+    "Kabelning induktiv qarshiligini kamaytirish",
+    "Kabeldagi kuchlanishni bir tekis taqsimlash",
+    "Kabelni yer osti suvlari bilan doimiy sovutish"
+   ],
+   "e": "Yumshoq to'shama kabel qoplamalarini mexanik shikastlanishdan saqlaydi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Kabelni xandaqqa to'g'ri chiziq bo'ylab tarang emas, balki biroz to'lqinsimon (\"ilon izi\") qilib yotqizishning sababi nima?",
+   "a": [
+    "Tuproq siljishi va harorat deformatsiyalarida kabel tortilib shikastlanmasligi uchun zaxira uzunlik qoldiriladi",
+    "To'lqinsimon yotqizish kabelning induktivligini kamaytiradi",
+    "Bu usul kabel uzunligini qisqartirib, materialni tejaydi",
+    "To'lqinsimon yotqizilgan kabel tuproqqa issiqlikni yaxshiroq beradi, shuning uchun unga zirh va himoya plitasi talab qilinmaydi"
+   ],
+   "e": "Kabel uzunligining bir necha foiz zaxirasi tuproq cho'kishi va harorat o'zgarishida mexanik kuchlanishni bartaraf etadi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Kabel avtomobil yo'li ostidan o'tkazilayotganda qanday himoya qo'llaniladi?",
+   "a": [
+    "Kabel quvur yoki blok kanal ichidan o'tkaziladi",
+    "Kabel yo'l asfalti ustidan ochiq yotqiziladi",
+    "Kabel yo'l sathida qum bilan ko'miladi",
+    "Kabel yo'lga yetganda havo liniyasiga o'tkaziladi va qaytariladi"
+   ],
+   "e": "Quvurlar kabelni transport yuklamasidan himoya qiladi va keyinchalik almashtirishni osonlashtiradi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Kabelni barabandan tortib yotqizishda uning egilish radiusi nimaga qarab cheklanadi?",
+   "a": [
+    "Kabel turiga qarab tashqi diametrining belgilangan karrali qiymatiga",
+    "Faqat kabel uzunligiga, diametrga bog'liq emas",
+    "Faqat tok o'tkazuvchi tomir materialiga",
+    "Kabel nominal kuchlanishining kvadratiga"
+   ],
+   "e": "Kichik radiusda egish izolyatsiya va qobiqni shikastlaydi, shuning uchun eng kichik radius diametrga nisbatan me'yorlanadi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Kabel tomirlarini ulash usullaridan qaysi biri mexanik mustahkam va past o'tish qarshiligini ta'minlaydi hamda montajda eng keng qo'llaniladi?",
+   "a": [
+    "Gilza yordamida presslash",
+    "Tomirlarni bir-biriga burab, lenta bilan o'rash",
+    "Tomirlarni bolt bilan ustma-ust qo'yish",
+    "Tomirlarni kanop ip bilan bog'lash"
+   ],
+   "e": "Presslash tomirlar orasida zich kontakt hosil qiladi va sanoatda keng qo'llaniladi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "0,38 kV havo liniyasining tayanchida neytral (nol) sim fazaviy simlarga nisbatan qanday joylashtiriladi?",
+   "a": [
+    "Odatda fazaviy simlardan pastda",
+    "Odatda fazaviy simlardan yuqorida",
+    "Faqat fazaviy simlar orasida, o'rtada",
+    "Tayanchning qarama-qarshi tomonida, alohida traversda"
+   ],
+   "e": "Neytral sim fazalardan pastda joylashtirilsa, fazaviy sim uzilganda neytral bilan tutashuv va xavf kamayadi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Aholi yashaydigan hududda 1000 V gacha havo liniyasi simidan yer sathigacha eng kichik ruxsat etilgan masofa qancha?",
+   "a": [
+    "6 m",
+    "3,5 m",
+    "4,5 m",
+    "8 m"
+   ],
+   "e": "Qoidalarga ko'ra 1000 V gacha havo liniyalari simlarining yerdan eng kichik balandligi 6 m."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Havo liniyasi simlarini tortishda salqilik qanday aniqlanadi?",
+   "a": [
+    "Montaj paytidagi havo haroratiga mos montaj jadvalidagi salqilik bo'yicha",
+    "Har doim oraliq uzunligining 10% iga teng qilib",
+    "Simni maksimal tortib, salqiliksiz qilib",
+    "Faqat qishki eng past haroratga mos qilib, haroratdan qat'i nazar"
+   ],
+   "e": "Salqilik montaj vaqtidagi haroratga bog'liq, shuning uchun montaj jadvalidan olinadi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "SIP simlari bilan bajarilgan 0,4 kV liniyada izolyatsiyalangan tarmoqdan iste'molchiga shoxobcha qanday bajariladi?",
+   "a": [
+    "Izolyatsiyani yechmasdan teshib ulanadigan (pirsing) qisqichlar bilan",
+    "Izolyatsiyani uzun qismda yechib, simlarni burab ulash orqali",
+    "Simlarni kavsharlab, so'ng mastika bilan qoplash orqali",
+    "Yalang'och simga o'tish uchun tayanchga qo'shimcha izolyator o'rnatib"
+   ],
+   "e": "Teshib ulanadigan qisqichlar germetiklikni saqlab, izolyatsiyalangan sim tomiriga ishonchli kontakt beradi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Quyidagilardan qaysilari kuch kabellarini yotqizish usullariga kiradi: 1) tuproqdagi xandaqda; 2) kabel bloklarida; 3) tunnel va kanallarda; 4) tayanchlarga osma izolyatorlarda yalang'och holda; 5) estakada va galereyalarda?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 4",
+    "2, 3, 4, 5"
+   ],
+   "e": "Kabellar yerga, bloklarga, tunnel, kanal va estakadalarga yotqiziladi; yalang'och holda izolyatorlarga havo liniyasi simlari osiladi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Quyidagilardan qaysilari 1000 V gacha havo liniyasi montajida bajariladigan ishlarga kiradi: 1) tayanchlar uchun chuqur qazish; 2) tayanchlarni o'rnatib, shoqul bo'yicha tekislash; 3) izolyatorlarni ilgaklarga o'rnatish; 4) simlarni yoyib, ko'tarish va tortish; 5) simlarni izolyatorlarga mahkamlash; 6) kabel muftalarini moy bilan to'ldirish?",
+   "a": [
+    "1, 2, 3, 4, 5",
+    "1, 2, 3, 4, 6",
+    "2, 3, 4, 5, 6",
+    "1, 3, 4, 5, 6"
+   ],
+   "e": "Kabel muftalari havo liniyasi montajiga taalluqli emas, qolganlari asosiy montaj bosqichlaridir."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Kabel yotqizish usulini uning afzalligi bilan moslashtiring: 1) xandaqda; 2) blokda; 3) tunnelda; 4) lotok va stellajlarda (bino ichida) va a) ko'p sonli kabellarni kuzatish va almashtirish qulay, lekin qurilishi qimmat; b) eng arzon va oddiy usul, lekin ta'mir uchun qazish talab qiladi; c) yo'l va maydonlar ostida mexanik himoya va qayta tortish imkoni; d) ochiq, ko'rinadigan montaj, oson ko'rik",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Yotqizish usuli kabellar soni, hudud sharoiti va xizmat qulayligiga qarab tanlanadi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "Kabel liniyasini xandaqqa yotqizish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) kabel ustidan qum sepib, himoya plitasi yoki g'isht qo'yish; 2) xandaq tubiga qum to'shash; 3) xandaq qazish; 4) kabelni barabandan yoyib yotqizish; 5) xandaqni tuproq bilan ko'mib, trassani belgilash",
+   "a": [
+    "3, 2, 4, 1, 5",
+    "3, 4, 2, 1, 5",
+    "2, 3, 4, 1, 5",
+    "3, 2, 1, 4, 5"
+   ],
+   "e": "Xandaq qazilgach qum to'shalib, kabel yotqiziladi, himoyalanib ko'miladi va trassa belgilanadi."
+  },
+  {
+   "b": "Kabel liniyalarini va kuchlanishi 1000 V gacha bo'lgan havo liniyalarini montaj qilish",
+   "q": "0,4 kV havo liniyasini montaj qilish bosqichlarini to'g'ri tartibda joylashtiring: 1) simlarni izolyatorlarga mahkamlash; 2) trassani belgilash va tayanch o'rnini aniqlash; 3) simlarni tortib, salqilikni rostlash; 4) tayanchlarni o'rnatish va izolyatorlarni joylash; 5) simlarni yoyib ko'tarish",
+   "a": [
+    "2, 4, 5, 3, 1",
+    "2, 5, 4, 3, 1",
+    "4, 2, 5, 3, 1",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Trassa belgilangach tayanchlar o'rnatiladi, simlar ko'tarilib tortiladi va izolyatorlarga mahkamlanadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Zaminlash qurilmasi qaysi asosiy qismlardan iborat?",
+   "a": [
+    "Yerga ulagich (elektrodlar majmui) va zaminlash o'tkazgichlari",
+    "Yoy so'ndiruvchi g'altak va kuchlanish transformatori",
+    "Tok cheklovchi reaktor va o'ta kuchlanish cheklagichi",
+    "Kabel muftasi va oxirgi uchlik"
+   ],
+   "e": "Zaminlash qurilmasi yer bilan kontaktdagi elektrodlar va ularni jihozlarga ulovchi o'tkazgichlardan tashkil topadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Neytrali bevosita yerga ulangan 380/220 V tarmoqda transformator neytrali ulangan zaminlash qurilmasining qarshiligi yil davomida qancha bo'lishi kerak?",
+   "a": [
+    "4 Om dan oshmasligi",
+    "10 Om dan oshmasligi",
+    "0,5 Om dan oshmasligi",
+    "30 Om dan oshmasligi"
+   ],
+   "e": "Qoidalarga ko'ra 380/220 V tarmoqda transformator neytrali zaminlash qurilmasining qarshiligi 4 Om dan oshmasligi kerak."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Samarali yerga ulangan neytralli 110 kV va undan yuqori tarmoqlar podstansiyalarida zaminlash qurilmasi qarshiligiga qanday talab qo'yiladi?",
+   "a": [
+    "0,5 Om dan oshmasligi",
+    "4 Om dan oshmasligi",
+    "10 Om dan oshmasligi",
+    "2 Om dan oshmasligi"
+   ],
+   "e": "Katta yerga tutashuv toklarida xavfsiz potensiallarni ta'minlash uchun qarshilik 0,5 Om dan oshmasligi talab etiladi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Tabiiy yerga ulagich sifatida quyidagilardan qaysi birini ishlatish taqiqlanadi?",
+   "a": [
+    "Yonuvchan suyuqlik va gaz quvurlari",
+    "Bino temir-beton poydevorining armaturasi",
+    "Yerga yotqizilgan suv quvurlari",
+    "Kabellarning qo'rg'oshin qobig'i (boshqa ulagichlar bilan birga)"
+   ],
+   "e": "Yonuvchan gaz va suyuqlik quvurlarini yerga ulagich sifatida ishlatish portlash va yong'in xavfi sababli taqiqlanadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Sun'iy yerga ulagich montajida vertikal elektrodlarning yuqori uchlari va gorizontal ulovchi polosa odatda qanday chuqurlikda joylashtiriladi?",
+   "a": [
+    "0,5–0,7 m",
+    "0,1–0,2 m",
+    "1,5–2,0 m",
+    "3,0–3,5 m"
+   ],
+   "e": "Bu chuqurlikda tuproq namligi barqarorroq va elektrodlar mexanik shikastdan himoyalangan bo'ladi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Yerga ulagich elementlari va zaminlash o'tkazgichlari qanday usul bilan ulanadi?",
+   "a": [
+    "Payvandlash bilan, ulanish uzunligi polosa kengligidan kamida ikki marta katta qilib",
+    "Bolt bilan, har bir ulanishni prujinali shayba bilan tortib, ustidan bitum bilan bo'yab qo'yib",
+    "Kavsharlash bilan, qalay-qo'rg'oshin aralashmasida",
+    "Shunchaki ustma-ust qo'yib, tuproq bilan ko'mib"
+   ],
+   "e": "Yer ostidagi ulanishlar korroziyaga chidamli va ishonchli bo'lishi uchun ustma-ust payvandlanadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Har birining qarshiligi 40 Om bo'lgan 10 ta vertikal elektrod parallel ulandi, foydalanish koeffitsiyenti 0,6. Yerga ulagichning natijaviy qarshiligi taxminan qancha?",
+   "a": [
+    "6,7 Om",
+    "4,0 Om",
+    "2,4 Om",
+    "24 Om"
+   ],
+   "e": "R = R₁/(n·η) = 40/(10·0,6) ≈ 6,7 Om."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Vertikal elektrodlar bir-biriga juda yaqin joylashtirilsa, yerga ulagich qarshiligi kutilganidan katta chiqadi. Buning sababi nima?",
+   "a": [
+    "Elektrodlarning tok tarqalish maydonlari bir-birini to'sib, foydalanish koeffitsiyenti kamayadi",
+    "Elektrodlar orasida tuproq orqali qisqa tutashuv sodir bo'lib, ulardan biri umuman ishlamay qoladi",
+    "Yaqin elektrodlar tuproqni qizdirib, uni quritib yuboradi",
+    "Elektrodlar orasidagi masofa qarshilikka umuman ta'sir qilmaydi"
+   ],
+   "e": "Ekranlash tufayli har bir elektrod yerga tokni kamroq samara bilan tarqatadi, shuning uchun masofa odatda elektrod uzunligidan kam olinmaydi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Zaminlash qurilmasi qarshiligini o'lchash uchun yilning qaysi davri eng mos keladi?",
+   "a": [
+    "Tuproq eng quruq (yozda) yoki eng ko'p muzlagan (qishda) davr",
+    "Kuchli yomg'irdan keyin, tuproq namligi eng yuqori bo'lganda",
+    "Bahorda qor erishi davrida, istalgan kuni",
+    "Faqat zaminlash qurilmasi qurilgan kunning o'zida"
+   ],
+   "e": "Eng noqulay sharoitda o'lchangan qarshilik yil davomida me'yor bajarilishini kafolatlaydi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Yerga tutashuv joyi yaqinida yurgan odam ikki oyog'i orasida tushadigan kuchlanish qanday ataladi?",
+   "a": [
+    "Qadam kuchlanishi",
+    "Tegish kuchlanishi",
+    "Faza kuchlanishi",
+    "Qoldiq kuchlanish"
+   ],
+   "e": "Qadam kuchlanishi tok tarqalayotgan yer sirtidagi ikki nuqta, ya'ni qadam masofasi orasidagi potensiallar farqidir."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Podstansiyada zaminlash qurilmasini to'r (setka) ko'rinishida bajarish va potensialni tekislash nimaga xizmat qiladi?",
+   "a": [
+    "Tegish va qadam kuchlanishlarini xavfsiz qiymatlargacha kamaytirishga",
+    "Jihozlarning ishchi tokini oshirishga",
+    "Yerga tutashuv tokini butunlay yo'qotishga",
+    "Transformator neytralini izolyatsiyalashga"
+   ],
+   "e": "Gorizontal to'r yer sirtidagi potensiallar farqini kamaytirib, odam uchun xavfni pasaytiradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Ochiq yotqizilgan himoya (PE) zaminlash o'tkazgichlari qanday rang bilan belgilanadi?",
+   "a": [
+    "Sariq-yashil yo'l-yo'l",
+    "Ko'k (havorang)",
+    "Qizil",
+    "Faqat qora"
+   ],
+   "e": "Himoya o'tkazgichlari sariq-yashil chiziqlar bilan, neytral o'tkazgich esa ko'k rang bilan belgilanadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Elektr jihozining korpusi zaminlash magistraliga qanday ulanishi kerak?",
+   "a": [
+    "Har bir korpus magistralga alohida tarmoq orqali ulanadi",
+    "Korpuslar ketma-ket bir-biriga ulanib, oxirgisi magistralga ulanadi",
+    "Faqat bitta, eng katta jihoz korpusi ulanadi",
+    "Korpuslar faqat neytral ishchi o'tkazgichga ulanadi, zaminlash talab etilmaydi"
+   ],
+   "e": "Ketma-ket ulashda bitta ulanish uzilsa, undan keyingi barcha jihozlar zaminlashsiz qoladi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Kondensatsion issiqlik elektr stansiyasining (KES) asosiy xususiyati nima?",
+   "a": [
+    "Turbinada ishlagan bug' kondensatorda suvga aylantiriladi va asosan faqat elektr energiyasi ishlab chiqariladi",
+    "Turbinadan chiqqan bug' kondensatorga emas, iste'molchilarga issiqlik ta'minoti uchun to'liq va doimiy ravishda uzatiladi",
+    "Elektr energiyasi suvning potensial energiyasidan olinadi",
+    "Elektr energiyasi bevosita quyosh nurlanishidan olinadi"
+   ],
+   "e": "KES da bug'ning issiqligi kondensatorda sovutuvchi suvga beriladi, shuning uchun FIK nisbatan past bo'ladi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "KES larning FIK nisbatan past (taxminan 35–40%) bo'lishining asosiy sababi nima?",
+   "a": [
+    "Bug' issiqligining katta qismi kondensatorda sovutuvchi suv bilan atrof-muhitga chiqib ketadi",
+    "Generatorlarning FIK 50% dan oshmaydi",
+    "Qozon yoqilg'ining faqat yarmini yoqadi",
+    "Elektr energiyasining katta qismi o'z ehtiyojlariga sarflanadi"
+   ],
+   "e": "Kondensatordagi issiqlik yo'qotishlari KES dagi eng katta isrofni tashkil etadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Issiqlik elektr markazlarining (IEM) yoqilg'idan foydalanish samaradorligi KES nikidan yuqori bo'lishining sababi nima?",
+   "a": [
+    "Turbinada ishlagan bug' issiqligi iste'molchilarni isitish va texnologik ehtiyojlar uchun ishlatiladi",
+    "IEM larda bug' qozonlari ishlatilmaydi, issiqlik bevosita gaz turbinasi chiqindi gazlaridan olinadi",
+    "IEM larda generatorlar o'zgarmas tok ishlab chiqaradi",
+    "IEM lar faqat atom yoqilg'isida ishlaydi"
+   ],
+   "e": "Elektr va issiqlik energiyasini birgalikda ishlab chiqarish kondensatordagi isrofni keskin kamaytiradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Bug'-gaz qurilmalarining (BGQ) oddiy bug' turbinali bloklarga nisbatan FIK yuqori bo'lishining sababi nima?",
+   "a": [
+    "Gaz turbinasidan chiqqan issiq gazlar utilizator qozonida bug' hosil qilib, bug' turbinasini aylantiradi",
+    "Gaz turbinasi kondensatorsiz ishlagani uchun undagi barcha issiqlik isroflari butunlay yo'qoladi va FIK 90% ga yetadi",
+    "BGQ da generator ikki marta katta tezlikda aylanadi",
+    "BGQ da yoqilg'i sifatida faqat vodorod ishlatiladi"
+   ],
+   "e": "Ikki sikl birlashtirilgani sababli chiqindi gazlar issiqligi qo'shimcha elektr energiyasiga aylantiriladi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Suv-suvli energetik reaktorli (VVER turidagi) atom elektr stansiyasining sxemasi qanday?",
+   "a": [
+    "Ikki konturli: birinchi konturdagi radioaktiv suv bug' generatorida ikkinchi kontur suvini bug'ga aylantiradi",
+    "Bir konturli: reaktorda qaynagan suvdan hosil bo'lgan radioaktiv bug' separatorlardan o'tib, to'g'ridan-to'g'ri turbinaga beriladi",
+    "Uch konturli: birinchi konturda suyuq natriy, ikkinchisida havo aylanadi",
+    "Konturlarsiz: reaktor issiqligi bevosita termoelektrik generatorga uzatiladi"
+   ],
+   "e": "VVER da radioaktiv birinchi kontur turbinadan bug' generatori orqali ajratilgan."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Atom reaktorida boshqaruv sterjenlarining vazifasi nima?",
+   "a": [
+    "Neytronlarni yutib, zanjir reaksiyasi tezligini rostlash va to'xtatish",
+    "Neytronlarni sekinlashtirib, ularning yadroni bo'lish ehtimolini oshirish",
+    "Reaktordan issiqlikni olib chiqib, bug' generatoriga uzatish",
+    "Yadro yoqilg'isini boyitib, uning tarkibidagi U-235 ulushini oshirish"
+   ],
+   "e": "Bor yoki kadmiy saqlovchi sterjenlar neytronlarni yutib, reaktor quvvatini boshqaradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Termal neytronlarda ishlaydigan reaktorlarda sekinlatgich (moderator) sifatida nimalar ishlatiladi?",
+   "a": [
+    "Oddiy suv yoki grafit",
+    "Bor va kadmiy",
+    "Suyuq natriy va qo'rg'oshin",
+    "Uran-238 va plutoniy"
+   ],
+   "e": "Sekinlatgich tez neytronlarni termal energiyagacha sekinlashtiradi; bor va kadmiy esa neytron yutuvchilardir."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "AES lar energotizimning sutkalik yuklama grafigida qaysi qismni qoplash uchun ishlatiladi va nima uchun?",
+   "a": [
+    "Bazaviy qismni — kapital xarajatlari yuqori, yoqilg'i ulushi kichik va quvvatni tez o'zgartirish cheklangan",
+    "Cho'qqi qismini — reaktor quvvatini bir necha daqiqada keskin o'zgartirish, to'xtatib qayta ishga tushirish mumkin",
+    "Faqat tungi minimumni — kunduzi to'liq to'xtatiladi",
+    "Yarim cho'qqi qismini — chunki yoqilg'isi eng qimmat hisoblanadi"
+   ],
+   "e": "AES uzluksiz to'liq quvvatda ishlaganda iqtisodiy samarali bo'ladi, shuning uchun bazaviy yuklamani qoplaydi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Energotizimda yuklama grafigining cho'qqi qismini qoplash uchun qaysi stansiyalar eng mos keladi?",
+   "a": [
+    "Gidroelektr stansiyalari va gaz turbinali qurilmalar",
+    "Katta quvvatli AES bloklari",
+    "Katta bosimli bug' turbinali KES bloklari",
+    "Issiqlik iste'moliga bog'liq ishlaydigan IEM lar"
+   ],
+   "e": "GES va gaz turbinalari tez ishga tushadi va quvvatini tez o'zgartiradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Elektr stansiyasi bir sutkada 4800 MVt·soat energiya ishlab chiqardi, eng katta yuklama 250 MVt bo'ldi. Sutkalik yuklama grafigini to'ldirish koeffitsiyenti qancha?",
+   "a": [
+    "0,80",
+    "0,52",
+    "1,25",
+    "0,96"
+   ],
+   "e": "O'rtacha yuklama 4800/24 = 200 MVt; k = 200/250 = 0,8."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Shartli yoqilg'ining solishtirma sarfi 330 g/(kVt·soat) bo'lgan stansiyaning FIK taxminan qancha (1 kVt·soat = 123 g shartli yoqilg'i ekvivalenti)?",
+   "a": [
+    "37%",
+    "33%",
+    "27%",
+    "42%"
+   ],
+   "e": "η = 123/330 ≈ 0,37."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Energotizimda yuklamani parallel ishlayotgan agregatlar o'rtasida iqtisodiy taqsimlash qaysi prinsipga asoslanadi?",
+   "a": [
+    "Agregatlarning nisbiy yoqilg'i sarfi o'sishlari tengligiga",
+    "Agregatlarni nominal quvvatlariga mutanosib bir xil yuklashga",
+    "Eng yangi agregatni to'liq, qolganlarini salt yuklashga",
+    "Agregatlarni FIK ga teskari proporsional yuklashga"
+   ],
+   "e": "Nisbiy o'sishlar teng bo'lganda umumiy yoqilg'i sarfi minimal bo'ladi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Quyidagilardan qaysilari zaminlash qurilmasini montaj qilishda bajariladigan to'g'ri talablarga kiradi: 1) yer ostidagi ulanishlar payvandlanadi; 2) vertikal elektrodlar tuproqqa qoqib yoki burab kiritiladi; 3) yerga ulagich elementlari korroziyani kamaytirish uchun bo'yaladi; 4) yashirin ishlar ko'milishidan oldin dalolatnoma bilan qabul qilinadi; 5) ulagich o'tkazgichlari ko'rinadigan joyda ochiq yotqiziladi?",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Yer ostidagi elektrodlar bo'yalmaydi, chunki bo'yoq tuproq bilan kontaktni yomonlashtiradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Quyidagilardan qaysilari yerga ulagich qarshiligini kamaytirish choralari hisoblanadi: 1) elektrodlar sonini oshirish; 2) elektrodlarni uzunroq qilib, chuqurroq kiritish; 3) elektrodlar orasidagi masofani keskin kamaytirish; 4) tuproqni kimyoviy yoki tabiiy usulda yaxshilash; 5) tabiiy yerga ulagichlardan foydalanish?",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Elektrodlarni yaqinlashtirish ekranlash tufayli samarani pasaytiradi, qolgan choralar qarshilikni kamaytiradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Quyidagilardan qaysilari KES ning asosiy issiqlik-mexanik jihozlariga kiradi: 1) bug' qozoni; 2) bug' turbinasi; 3) kondensator; 4) ta'minlovchi nasos; 5) bug' generatori va birinchi kontur sirkulyatsion nasosi; 6) gidroturbina?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 6",
+    "1, 2, 4, 5"
+   ],
+   "e": "KES Renkin sikli bo'yicha qozon, turbina, kondensator va nasoslar bilan ishlaydi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Quyidagilardan qaysilari elektr stansiyasini iqtisodiy ishlatish yo'llariga kiradi: 1) o'z ehtiyojlariga sarfni kamaytirish; 2) agregatlarni FIK eng yuqori bo'lgan rejimda yuklash; 3) issiqlik izolyatsiyasini tiklash va isroflarni kamaytirish; 4) zaxira agregatlarni doimo salt rejimda aylantirish; 5) jihozlarni o'z vaqtida ta'mirlash?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Salt aylantirish ortiqcha yoqilg'i sarfiga olib keladi, qolganlari stansiya tejamkorligini oshiradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Elektr stansiyasi turini energiya manbai bilan moslashtiring: 1) KES; 2) IEM; 3) AES; 4) GES va a) og'ir yadrolarning bo'linish energiyasi; b) organik yoqilg'i, bug' kondensatorda sovitiladi; c) suv oqimining potensial va kinetik energiyasi; d) organik yoqilg'i, issiqlik va elektr birgalikda ishlab chiqariladi",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Stansiyalar birlamchi energiya manbai va ishlab chiqariladigan energiya turi bo'yicha farqlanadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "AES elementlarini vazifasi bilan moslashtiring: 1) yadro yoqilg'isi; 2) sekinlatgich; 3) issiqlik tashuvchi; 4) boshqaruv sterjenlari va a) neytronlarni yutib quvvatni rostlaydi; b) bo'linish reaksiyasida issiqlik ajratadi; c) tez neytronlarni termal energiyagacha sekinlashtiradi; d) reaktor faol zonasidan issiqlikni olib ketadi",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Reaktorda yoqilg'i, sekinlatgich, issiqlik tashuvchi va boshqaruv tizimi alohida vazifalarni bajaradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "KES jihozlarini vazifasi bilan moslashtiring: 1) bug' qozoni; 2) bug' turbinasi; 3) kondensator; 4) ta'minlovchi nasos va a) bug' energiyasini mexanik aylanishga aylantiradi; b) ishlagan bug'ni suvga aylantiradi; c) kondensatni qozonga yuqori bosim bilan qaytaradi; d) yoqilg'i issiqligida yuqori bosimli bug' hosil qiladi",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "Renkin siklida qozon, turbina, kondensator va nasos ketma-ket ishlaydi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Zaminlash bilan bog'liq tushunchalarni ta'rifi bilan moslashtiring: 1) tegish kuchlanishi; 2) qadam kuchlanishi; 3) tabiiy yerga ulagich; 4) sun'iy yerga ulagich va a) faqat zaminlash maqsadida o'rnatilgan elektrodlar; b) odam bir vaqtda tegib turgan ikki nuqta orasidagi kuchlanish; c) yer sirtida qadam masofasidagi ikki nuqta orasidagi kuchlanish; d) yer bilan kontaktdagi boshqa maqsadli metall konstruksiyalar",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Tegish va qadam kuchlanishlari odamga ta'sir qiluvchi potensiallar farqini, tabiiy va sun'iy ulagichlar esa elektrod turini bildiradi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Elektr stansiyasi iqtisodiy ko'rsatkichlarini mazmuni bilan moslashtiring: 1) yuklama grafigini to'ldirish koeffitsiyenti; 2) o'rnatilgan quvvatdan foydalanish soatlari; 3) solishtirma yoqilg'i sarfi; 4) o'z ehtiyojlari sarfi va a) 1 kVt·soat ishlab chiqarish uchun sarflangan shartli yoqilg'i; b) o'rtacha yuklamaning eng katta yuklamaga nisbati; c) stansiya mexanizmlari iste'mol qilgan energiya ulushi; d) yillik energiyaning o'rnatilgan quvvatga nisbati",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Bu ko'rsatkichlar stansiya jihozlaridan foydalanish va yoqilg'i tejamkorligini baholaydi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Sun'iy yerga ulagichni montaj qilish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) gorizontal polosani elektrodlarga payvandlash; 2) yashirin ishlarni dalolatnoma bilan qabul qilish; 3) xandaq qazish; 4) vertikal elektrodlarni tuproqqa kiritish; 5) xandaqni ko'mib, qarshilikni o'lchash",
+   "a": [
+    "3, 4, 1, 2, 5",
+    "3, 1, 4, 2, 5",
+    "4, 3, 1, 2, 5",
+    "3, 4, 1, 5, 2"
+   ],
+   "e": "Xandaq qazilib, elektrodlar kiritiladi, polosa payvandlanadi, yashirin ishlar qabul qilinadi, so'ng ko'milib o'lchanadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "KES issiqlik siklidagi ishchi jismning harakatini ketma-ketlikda joylashtiring: 1) bug' turbinada kengayib ish bajaradi; 2) ta'minlovchi nasos suvni qozonga beradi; 3) qozonda suv bug'ga aylanadi va bug' qizdirgichda qiziydi; 4) bug' kondensatorda suvga aylanadi",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Renkin siklida suv nasos orqali qozonga beriladi, bug'ga aylanadi, turbinada ishlaydi va kondensatsiyalanadi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "VVER turidagi AES da energiya aylanishlarini ketma-ketlikda joylashtiring: 1) ikkinchi kontur bug'i turbinani aylantiradi; 2) yadro bo'linishida issiqlik ajraladi; 3) birinchi kontur suvi issiqlikni bug' generatoriga olib boradi; 4) generator elektr energiyasi ishlab chiqaradi; 5) bug' generatorida ikkinchi kontur suvi bug'ga aylanadi",
+   "a": [
+    "2, 3, 5, 1, 4",
+    "2, 5, 3, 1, 4",
+    "3, 2, 5, 1, 4",
+    "2, 3, 1, 5, 4"
+   ],
+   "e": "Yadro issiqligi birinchi kontur orqali bug' generatoriga, u yerdan ikkinchi kontur bug'i bilan turbina va generatorga uzatiladi."
+  },
+  {
+   "b": "Zaminlash qurilmalarini montaj qilish va elektr stansiyalarida elektr energiya hosil qilish hamda ES ni ishlatishni iqtisodli tashkillashtirish",
+   "q": "Zaminlash qurilmasi qarshiligini o'lchash bosqichlarini to'g'ri tartibda joylashtiring: 1) asbob ko'rsatkichini olib, mavsumiy koeffitsiyent bilan tuzatish; 2) yordamchi tok va potensial elektrodlarini belgilangan masofada tuproqqa kiritish; 3) asbobni yerga ulagich va yordamchi elektrodlarga ulash; 4) o'lchanayotgan yerga ulagichni tekshirish uchun zarur bo'lsa ajratish va o'lchov joyini tanlash",
+   "a": [
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "O'lchov joyi tayyorlanib, yordamchi elektrodlar kiritiladi, asbob ulanib o'lchanadi va natija mavsumiy koeffitsiyent bilan tuzatiladi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Uch fazali o'zgaruvchan tok qurilmalarida C fazaning yalang'och shinasi qanday rangga bo'yaladi?",
+   "a": [
+    "Qizil",
+    "Yashil",
+    "Sariq",
+    "Ko'k"
+   ],
+   "e": "Fazalar A — sariq, B — yashil, C — qizil rang bilan belgilanadi, ko'k rang esa neytral o'tkazgichga tegishli."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Uzun yig'ma shinalarda temperatura kompensatorlari o'rnatilishining sababi nima?",
+   "a": [
+    "Harorat o'zgarganda shina uzunligi o'zgarib, izolyatorlar va apparat qisqichlariga mexanik kuch tushmasligi uchun",
+    "Shinalardagi tokni fazalar bo'yicha teng taqsimlash uchun",
+    "Shina va tayanch izolyatorlari orasidagi elektr mustahkamlikni oshirib, ifloslangan sirt bo'ylab razryadning oldini olish uchun",
+    "Shinalarning qisqa tutashuv toki ta'sirida magnitlanishini kamaytirish uchun"
+   ],
+   "e": "Kompensator shinaning issiqlikdan uzayishini qabul qiladi va izolyatorlarni sinishdan saqlaydi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Yalang'och alyuminiy shinalarning uzoq muddatli ruxsat etilgan qizish harorati odatda qancha qabul qilinadi?",
+   "a": [
+    "70 °C",
+    "40 °C",
+    "120 °C",
+    "200 °C"
+   ],
+   "e": "Yalang'och shina va simlar uchun uzoq muddatli ruxsat etilgan harorat 70 °C."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Kvars qumi bilan to'ldirilgan PN-2 turidagi saqlagichlarning tolali patronli PR-2 saqlagichlardan asosiy farqi nimada?",
+   "a": [
+    "Yoy qumning tor kanallarida tez sovib so'nadi, saqlagich tok cheklovchi xususiyatga ega",
+    "Yoy patron devoridan ajralgan gaz bosimi bilan so'ndiriladi va patron qayta yig'iladi",
+    "Ularning eriydigan qo'yilmasi misdan emas, faqat qo'rg'oshindan yasaladi",
+    "Ular faqat o'zgarmas tok zanjirlari uchun mo'ljallangan"
+   ],
+   "e": "Kvars to'ldirgichli saqlagich tok o'zining eng katta qiymatiga yetmasidan uni cheklab uzadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Ishga tushirish toki 120 A bo'lgan dvigatelni yengil ishga tushirish sharoitida himoyalash uchun saqlagich qo'yilmasining nominal toki kamida qancha bo'lishi kerak (α = 2,5)?",
+   "a": [
+    "48 A",
+    "24 A",
+    "120 A",
+    "300 A"
+   ],
+   "e": "I_q ≥ I_ishga tushirish/α = 120/2,5 = 48 A, eng yaqin standart qiymat tanlanadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Ketma-ket ulangan saqlagichlarning selektiv ishlashi uchun qanday shart bajarilishi kerak?",
+   "a": [
+    "Manbaga yaqin saqlagich qo'yilmasining toki keyingisidan kamida bir-ikki pog'ona katta bo'lishi",
+    "Barcha saqlagichlar bir xil nominal tokka ega bo'lishi",
+    "Manbaga yaqin saqlagich eng kichik nominal tokka ega bo'lishi",
+    "Saqlagichlar faqat parallel ulanishi"
+   ],
+   "e": "Shikast joyiga eng yaqin saqlagich birinchi bo'lib erib, yuqoridagilar butun qolishi kerak."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Kuygan saqlagich o'rniga kalibrlanmagan sim (qo'lbola qo'yilma) o'rnatish nima uchun qat'iyan taqiqlanadi?",
+   "a": [
+    "Himoya tok bo'yicha kalibrlanmagani sababli o'ta yuklanish va qisqa tutashuvda zanjir o'z vaqtida uzilmaydi",
+    "Kalibrlanmagan sim kuchlanishni ikki marta oshirib yuboradi",
+    "Bunday simda tok faqat bir yo'nalishda o'tadi",
+    "Kalibrlanmagan sim izolyatsiya qarshiligini o'lchashga xalaqit beradi"
+   ],
+   "e": "Nostandart qo'yilma himoya vazifasini bajarmaydi va yong'in hamda jihoz shikastiga olib keladi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "1000 V gacha qurilmada saqlagichni kuchlanish ostida almashtirishga majbur bo'lingan. Qanday talab bajarilishi kerak?",
+   "a": [
+    "Yuklama olinadi, almashtirish izolyatsiyalovchi qisqich yoki qo'lqop va ko'zoynak bilan bajariladi",
+    "Saqlagich yuklama ostida qo'l bilan, tezroq almashtiriladi",
+    "Saqlagich o'rniga vaqtincha mis sim qo'yilib, almashtirish rejali ta'mir paytigacha keyinga qoldiriladi",
+    "Almashtirish faqat ho'l qo'lqop bilan, yoy so'ndirish uchun bajariladi"
+   ],
+   "e": "Yuklama ostida patron chiqarilganda yoy paydo bo'lishi mumkin, shuning uchun yuklama olinadi va himoya vositalari ishlatiladi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Tashqi ochiq turdagi RLND ajratgichining ta'mirida qaysi ishlar asosiy hisoblanadi?",
+   "a": [
+    "Pichoqlar o'qdoshligini, kontakt bosimini va fazalarning bir vaqtda ulanishini rostlash",
+    "Yoy so'ndirish kamerasidagi moyni almashtirish",
+    "Ajratgich vakuum kamerasining germetikligini tekshirish",
+    "Uzish g'altagining qarshiligini o'lchash va almashtirish"
+   ],
+   "e": "Ajratgichning ishonchliligi pichoqlar va kontaktlarning to'g'ri rostlanganligiga bog'liq."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Ajratgich kontaktlarining holatini sonli baholash uchun qanday o'lchov o'tkaziladi?",
+   "a": [
+    "Kontaktlarning o'tish qarshiligini mikroommetr bilan o'lchash",
+    "Ajratgich izolyatorlari qarshiligini voltmetr bilan o'lchash",
+    "Pichoqlardagi tokni ampermetr bilan kuchlanishsiz o'lchash",
+    "Ajratgich yuritmasidagi moy sathini o'lchash"
+   ],
+   "e": "Kontakt yuzalarining holati o'tish qarshiligi orqali aniq baholanadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "0,4 kV avtomatik o'chirgichning issiqlik va elektromagnit ajratgichlari (rasseplitellari) qanday vazifalarni bajaradi?",
+   "a": [
+    "Issiqlik — o'ta yuklanishda vaqt kechikishi bilan, elektromagnit — qisqa tutashuvda bir zumda uzadi",
+    "Issiqlik — qisqa tutashuvda bir zumda, elektromagnit — o'ta yuklanishda vaqt kechikishi bilan sekin uzadi",
+    "Ikkalasi ham faqat kuchlanish pasayganda uzadi",
+    "Ikkalasi ham faqat yerga tutashuvda signal beradi"
+   ],
+   "e": "Bimetall ajratgich tok vaqt davomida qizdirganda, elektromagnit esa katta tokda darhol ishlaydi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Yoy so'ndirish kameralari bo'lmagan rubilnik bilan qanday kommutatsiya bajariladi?",
+   "a": [
+    "Faqat yuklamasiz zanjirni uzish va ulash",
+    "Nominal yuklama tokini uzish",
+    "Qisqa tutashuv tokini uzish",
+    "Dvigatelning ishga tushirish tokini uzish"
+   ],
+   "e": "Kamerasiz rubilnikda yuklama uzilganda yoy kontaktlarni kuydiradi va xodim uchun xavfli bo'ladi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Yopiq TQ dagi tayanch izolyatorlarda ko'rikda chang va kir qatlami aniqlandi. Bu nima uchun xavfli?",
+   "a": [
+    "Namlik bilan birga sirt bo'ylab oqish toki va razryad xavfi ortadi",
+    "Izolyatorning mexanik og'irligi oshib, shina egiladi",
+    "Chang shinadagi tokni ikki marta kamaytiradi",
+    "Kir qatlami izolyatorni magnitlab qo'yadi"
+   ],
+   "e": "Ifloslangan va namlangan sirt izolyatsiyaning sirt bo'ylab teshilish kuchlanishini kamaytiradi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Komplekt TQ shkaflarini rejali ta'mirlashda qaysi ish birinchi navbatda bajarilishi kerak?",
+   "a": [
+    "Shkafni kuchlanishdan ajratib, ko'rinadigan uzilish yaratish va yerga ulash",
+    "Izolyatorlarni kuchlanish ostida ho'l latta bilan artish",
+    "Barcha boltlarni kuchlanish ostida tortib chiqish",
+    "Rele himoyasini o'chirib, shkaf eshigini ochiq qoldirish"
+   ],
+   "e": "Har qanday ta'mir ish joyini xavfsiz tayyorlashdan boshlanadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari shinalarga texnik xizmat ko'rsatishga kiradi: 1) kontakt ulanishlar qizishini nazorat qilish; 2) bolt ulanishlarini tortish; 3) izolyatorlarni tozalash va butunligini tekshirish; 4) shinalarni moy bilan to'liq qoplash; 5) faza ranglarini tiklash?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Shinalar moy bilan qoplanmaydi; xizmat kontaktlar, izolyatorlar va belgilarni nazorat qilishdan iborat."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari saqlagichning noto'g'ri ishlashiga yoki ortiqcha qizishiga sabab bo'ladi: 1) patron kontaktlarining bo'shab qolishi; 2) nominal tokdan katta qo'yilma o'rnatilishi; 3) kontaktlarning oksidlanishi; 4) kvars qumi to'liq to'ldirilgan patron; 5) kalibrlanmagan qo'yilma?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Bo'sh va oksidlangan kontaktlar qiziydi, noto'g'ri qo'yilmalar esa himoya tanlovchanligini buzadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Quyidagilardan qaysilari kuchlanishi 1000 V dan yuqori TQ larda uchraydigan asosiy nuqsonlar hisoblanadi: 1) izolyatorlarning ifloslanishi va yorilishi; 2) kontaktlarning qizishi; 3) ajratgich pichoqlarining to'liq kirmasligi; 4) uzgich yuritmasining nosozligi; 5) shinalar rangining standartga mosligi?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Rangning standartga mosligi nuqson emas, qolganlari TQ ishonchliligini pasaytiradi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Saqlagich turini uning qo'llanish sohasi bilan moslashtiring: 1) PR-2; 2) PN-2; 3) PK (PKT); 4) PKN va a) 6–35 kV kuch transformatorlari va liniyalarini himoyalash; b) 1000 V gacha, gaz hosil qiluvchi tolali patronli; c) kuchlanish transformatorlarini himoyalash; d) 1000 V gacha, kvars qumli, katta qisqa tutashuv toklari uchun",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Saqlagich turi kuchlanish, himoyalanayotgan jihoz va yoyni so'ndirish usuliga qarab tanlanadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Neytral va himoya o'tkazgichlarini ularning rang belgisi bilan moslashtiring: 1) N; 2) PE; 3) PEN; 4) L1 va a) sariq-yashil va uchlarida ko'k belgilar; b) ko'k (havorang); c) sariq-yashil yo'l-yo'l; d) sariq (o'zgaruvchan tok shinasida)",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Rang belgilari o'tkazgichlar vazifasini ko'rinarli qiladi va xato ulanishning oldini oladi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "0,4 kV shkafidagi kuygan saqlagichni almashtirish amallarini to'g'ri tartibda joylashtiring: 1) saqlagich kuyish sababini aniqlab, bartaraf etish; 2) himoya vositalari bilan patronni chiqarib, mos nominaldagi yangisini o'rnatish; 3) yuklamani ulab, ishlashni tekshirish; 4) yuklamani o'chirish",
+   "a": [
+    "4, 1, 2, 3",
+    "1, 4, 2, 3",
+    "4, 2, 1, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Yuklama o'chirilib, kuyish sababi bartaraf etiladi, so'ng mos saqlagich qo'yilib ulanadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Ajratgichni ta'mirlash amallarini to'g'ri tartibda joylashtiring: 1) yuritma orqali bir necha marta ulab-uzib sinash; 2) ajratgichni ikki tomondan kuchlanishdan ajratib, yerga ulash; 3) kontaktlarni tozalab, moylash; 4) pichoqlar o'qdoshligi va kontakt bosimini rostlash; 5) o'tish qarshiligini o'lchash",
+   "a": [
+    "2, 3, 4, 1, 5",
+    "2, 4, 3, 1, 5",
+    "3, 2, 4, 1, 5",
+    "2, 3, 1, 4, 5"
+   ],
+   "e": "Xavfsizlik ta'minlangach kontaktlar tozalanadi, rostlanadi, yuritma bilan sinab ko'riladi va o'tish qarshiligi o'lchanadi."
+  },
+  {
+   "b": "Kuchlanishi 1000 V gacha va undan yuqori bo'lgan taqsimlash qurilmalarini ishlatish va ta'mirlash",
+   "q": "Shina bolt ulanishini qayta yig'ish amallarini ketma-ketlikda joylashtiring: 1) boltlarni prujinali shayba bilan me'yoriy kuchda tortish; 2) kontakt yuzalarini oksiddan tozalash; 3) yuzalarga kontakt pastasi surtish; 4) ulanishni yuklama ostida teplovizor bilan tekshirish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Tozalangan yuzaga pasta surtilib, boltlar tortiladi va yuklama ostida qizish tekshiriladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Elektr energetika tizimi deganda nima tushuniladi?",
+   "a": [
+    "Elektr stansiyalari, tarmoqlar va iste'molchilarning umumiy rejim bilan bog'langan majmui",
+    "Faqat bir hududdagi 110 kV va undan yuqori kuchlanishli liniyalar majmui",
+    "Bir hududdagi barcha korxonalar ichidagi transformator podstansiyalari va kabel liniyalarining yig'indisi",
+    "Faqat elektr stansiyalarining generatorlari va bug' qozonlari"
+   ],
+   "e": "Energotizimda ishlab chiqarish, uzatish, taqsimlash va iste'mol uzluksiz va bir vaqtda kechadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Birinchi toifali elektr iste'molchilari qanday ta'minlanishi kerak?",
+   "a": [
+    "Ikkita mustaqil manbadan, ta'minot faqat zaxirani avtomatik ulash vaqtiga uzilishi mumkin",
+    "Bitta manbadan, ta'mir uchun bir sutkagacha uzilishga ruxsat bilan",
+    "Ikkita manbadan, zaxirani navbatchi qo'lda ulaguncha uzilish bilan",
+    "Faqat avtonom dizel generatordan, tarmoqqa ulanmagan holda"
+   ],
+   "e": "Birinchi toifa iste'molchilarida uzilish odamlar hayotiga xavf yoki katta zarar keltiradi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Uchinchi toifali iste'molchilar uchun ta'minotdagi uzilishning ruxsat etilgan eng katta davomiyligi qancha?",
+   "a": [
+    "Bir sutka (24 soat)",
+    "Bir necha soniya",
+    "Bir hafta",
+    "Bir oy"
+   ],
+   "e": "Uchinchi toifa iste'molchilarini bitta manbadan ta'minlash va shikastni bir sutka ichida tiklash yetarli."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Ko'p qavatli turar joy binosidagi yong'in signalizatsiyasi, avariya yoritgichlari va liftlar qaysi toifaga kiritiladi?",
+   "a": [
+    "Birinchi toifaga",
+    "Ikkinchi toifaga",
+    "Uchinchi toifaga",
+    "Toifalanmaydigan iste'molchilarga"
+   ],
+   "e": "Odamlar xavfsizligini ta'minlovchi qurilmalar uzluksiz ta'minotni talab qiladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Elektr uzatish kuchlanishi 6 kV dan 10 kV ga oshirilsa (uzatilayotgan quvvat va liniya o'zgarmasa), liniyadagi quvvat isrofi qanday o'zgaradi?",
+   "a": [
+    "Taxminan 64% ga kamayadi",
+    "Taxminan 40% ga kamayadi",
+    "Taxminan 64% ga ortadi",
+    "O'zgarmaydi"
+   ],
+   "e": "Isrof kuchlanish kvadratiga teskari proporsional: (6/10)² = 0,36, ya'ni 64% kamayish."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Uch fazali tarmoqda liniya kuchlanishi 380 V, tok 100 A, cos φ = 0,85. Iste'molchining aktiv quvvati taxminan qancha?",
+   "a": [
+    "56 kVt",
+    "32 kVt",
+    "97 kVt",
+    "65 kVt"
+   ],
+   "e": "P = √3·U·I·cos φ = 1,73·0,38·100·0,85 ≈ 56 kVt."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Korxonaning aktiv quvvati 80 kVt, cos φ = 0,8. Quvvat koeffitsiyentini 0,95 gacha oshirish uchun kondensator batareyasining quvvati taxminan qancha bo'lishi kerak?",
+   "a": [
+    "34 kvar",
+    "60 kvar",
+    "26 kvar",
+    "12 kvar"
+   ],
+   "e": "Q_k = P·(tg φ₁ − tg φ₂) = 80·(0,75 − 0,33) ≈ 34 kvar."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Iste'molchilarda quvvat koeffitsiyentining pastligi tarmoq uchun nima sababdan zararli?",
+   "a": [
+    "Bir xil aktiv quvvatda tok ortib, isroflar va kuchlanish yo'qotilishi ko'payadi",
+    "Tarmoq chastotasi 50 Hz dan pasayib ketadi",
+    "Generatorlar aktiv quvvatni ortiqcha ishlab chiqaradi",
+    "Tarmoqda o'zgarmas tok tashkil etuvchisi paydo bo'ladi"
+   ],
+   "e": "Reaktiv quvvat oqimi to'la tokni oshirib, tarmoq elementlarini qo'shimcha yuklaydi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "O'zbekiston energotizimidagi o'zgaruvchan tokning nominal chastotasi qancha?",
+   "a": [
+    "50 Hz",
+    "60 Hz",
+    "400 Hz",
+    "25 Hz"
+   ],
+   "e": "MDH mamlakatlari energotizimlari kabi O'zbekistonda ham sanoat chastotasi 50 Hz."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "0,4 kV tarmoqlarda neytral qaysi rejimda, 6–35 kV tarmoqlarda esa odatda qaysi rejimda ishlatiladi?",
+   "a": [
+    "0,4 kV — bevosita yerga ulangan; 6–35 kV — izolyatsiyalangan yoki kompensatsiyalangan",
+    "0,4 kV — izolyatsiyalangan; 6–35 kV — bevosita yerga ulangan",
+    "Har ikki kuchlanishda neytral bevosita yerga ulanadi",
+    "Ikkala tarmoqda ham neytral yerdan ajratilgan holda ishlaydi, faqat izolyatsiya nazorati qo'llaniladi"
+   ],
+   "e": "Past kuchlanishda xavfsizlik uchun neytral yerga ulanadi, o'rta kuchlanishda esa bir fazali tutashuvda ishlashni davom ettirish uchun izolyatsiyalanadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Halqasimon (ikki tomonlama ta'minlanuvchi) tarqatish tarmog'ining radial tarmoqqa nisbatan afzalligi nimada?",
+   "a": [
+    "Bir qism shikastlanganda iste'molchilar boshqa tomondan ta'minot olishi mumkin",
+    "Tarmoqdagi qisqa tutashuv toklari doimo nolga teng bo'ladi",
+    "Tarmoqqa himoya apparatlari o'rnatish talab qilinmaydi",
+    "Tarmoq faqat bitta kabeldan iborat bo'lgani uchun eng arzon"
+   ],
+   "e": "Halqa sxemasi zaxira yo'l hisobiga ishonchlilikni oshiradi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "O'ta uzoq masofalarga katta quvvatlarni uzatishda o'zgarmas tok liniyalari qo'llanilishining asosiy sababi nima?",
+   "a": [
+    "Reaktiv quvvat va barqarorlik muammolari bo'lmaydi, katta masofada isroflar va xarajatlar kamroq",
+    "O'zgarmas tokni transformator bilan oson oshirish va pasaytirish mumkin",
+    "O'zgarmas tok liniyalarida izolyatsiya umuman talab qilinmaydi",
+    "O'zgarmas tok liniyalari o'zgartirgich podstansiyalarsiz bevosita generatorga ulanadi"
+   ],
+   "e": "O'zgarmas tok uzatishda induktiv qarshilik va sinxron ishlash barqarorligi cheklovlari bo'lmaydi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Yerga ulash tizimining TN-C-S belgisi nimani anglatadi?",
+   "a": [
+    "Manba neytrali yerga ulangan, tarmoqning bir qismida N va PE birlashgan (PEN), keyin ajratilgan",
+    "Manbada neytral yerdan izolyatsiyalangan, jihoz qobiqlari mahalliy ulagichga ulanadi",
+    "Manba neytrali yerga ulangan, iste'molchi korpuslari alohida yerga ulagichga ulangan",
+    "Butun tarmoq bo'ylab N va PE o'tkazgichlar birlashgan holda ishlaydi"
+   ],
+   "e": "TN-C-S da PEN o'tkazgich ma'lum nuqtadan N va PE ga ajratiladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Elektr qurilmalarining ishlash rejimlari orasida qaysi biri nonormal rejim hisoblanadi, ammo avariya hisoblanmaydi?",
+   "a": [
+    "O'ta yuklanish va neytrali izolyatsiyalangan tarmoqdagi bir fazali yerga tutashuv",
+    "Uch fazali metall qisqa tutashuv",
+    "Generator yoki transformator ichidagi shikast tufayli yuzaga kelgan yong'in va himoyaning ishlashi",
+    "Nominal yuklama bilan simmetrik ishlash"
+   ],
+   "e": "Nonormal rejimlar darhol uzishni talab qilmaydi, ammo cheklangan vaqt ichida bartaraf etilishi kerak."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Yuklama grafigi bo'yicha eng katta yuklamadan foydalanish soatlari soni (T_max) nimani ko'rsatadi?",
+   "a": [
+    "Yillik energiyani eng katta yuklama bilan ishlab olish uchun zarur bo'lgan shartli vaqtni",
+    "Iste'molchi yil davomida tarmoqqa ulangan va energiya iste'mol qilgan haqiqiy kalendar soatlar sonini",
+    "Transformatorning yildagi ta'mirlash vaqtini",
+    "Generator yil davomida salt ishlagan vaqtni"
+   ],
+   "e": "T_max = W_yil/P_max yuklamaning notekisligini tavsiflaydi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Korxonaning yillik elektr iste'moli 1 500 000 MVt·soat, eng katta yuklamasi 300 MVt. Eng katta yuklamadan foydalanish soatlari qancha?",
+   "a": [
+    "5000 soat",
+    "6000 soat",
+    "8760 soat",
+    "500 soat"
+   ],
+   "e": "T_max = 1 500 000/300 = 5000 soat."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Ikkinchi toifali iste'molchilarni zaxira manbaga ulash qanday bajarilishiga ruxsat etiladi?",
+   "a": [
+    "Navbatchi xodim yoki ko'chma brigadaning harakati bilan, qo'lda ulash vaqtiga uzilish bilan",
+    "Faqat avtomatik, uzilishsiz, uchinchi mustaqil manba bilan",
+    "Zaxira manba umuman talab etilmaydi, ta'mir bir haftagacha davom etadi",
+    "Faqat iste'molchining avtonom dizel generatori orqali"
+   ],
+   "e": "Ikkinchi toifa uchun ikkita manba tavsiya etiladi, ammo zaxirani qo'lda ulash vaqtiga uzilishga yo'l qo'yiladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Elektr qurilmasida TT tizimi qo'llanilganda iste'molchi korpuslari qanday yerga ulanadi?",
+   "a": [
+    "Manba neytralining yerga ulagichidan elektr jihatdan mustaqil alohida yerga ulagichga",
+    "PEN o'tkazgich orqali manba neytraliga, qo'shimcha takroriy zaminlash qilinmasdan ulanadi",
+    "Korpuslar yerga ulanmaydi, ular faqat ikki qavatli izolyatsiya bilan himoyalanadi",
+    "Faqat neytral ishchi o'tkazgich N ga"
+   ],
+   "e": "TT tizimida korpuslarning yerga ulagichi manba neytrali yerga ulagichidan mustaqil bo'ladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Elektr tarmoqlarining nominal kuchlanishlari bo'yicha qaysi guruhlash odatda qabul qilinadi?",
+   "a": [
+    "Past (1 kV gacha), o'rta (6–35 kV), yuqori (110–220 kV) va o'ta yuqori (330 kV va undan yuqori)",
+    "Past (10 kV gacha), o'rta (35–110 kV), yuqori (220 kV), o'ta yuqori (500 kV dan)",
+    "Past (0,4 kV), yuqori (6 kV dan yuqori barcha kuchlanishlar)",
+    "Maishiy (220–380 V) va sanoat (6 kV dan boshlab) kuchlanishlari"
+   ],
+   "e": "Tarmoqlar kuchlanish sinfiga ko'ra past, o'rta, yuqori va o'ta yuqori kuchlanishli turlarga bo'linadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Elektr energiyasini ishlab chiqarish va iste'mol qilishning qaysi xususiyati energotizimni boshqarishda hal qiluvchi ahamiyatga ega?",
+   "a": [
+    "Energiya katta hajmda saqlanmaydi, ishlab chiqarish va iste'mol har bir lahzada muvozanatda bo'lishi kerak",
+    "Elektr energiyasini omborlarda yillab saqlash mumkin",
+    "Iste'mol kun va yil davomida o'zgarmas bo'lgani uchun stansiyalar doimo nominal, bir xil quvvatda ishlaydi",
+    "Ishlab chiqarish iste'moldan doimo ikki marta ko'p bo'lishi kerak"
+   ],
+   "e": "Muvozanat buzilsa chastota o'zgaradi, shuning uchun ishlab chiqarish uzluksiz rostlanadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Quyidagilardan qaysilari birinchi toifali iste'molchilarning elektr ta'minotiga qo'yiladigan talablardir: 1) ikkita mustaqil o'zaro zaxiralovchi manba; 2) zaxirani avtomatik ulash qurilmasi; 3) bitta transformatorli podstansiyadan bitta liniya bilan ta'minlash; 4) alohida guruh uchun uchinchi mustaqil manba; 5) uzilish vaqti bir sutkagacha?",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Birinchi toifa ikki mustaqil manba va AVR, uning alohida guruhi esa qo'shimcha uchinchi manba talab qiladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Quyidagilardan qaysilari quvvat koeffitsiyentini oshirish usullariga kiradi: 1) kondensator batareyalarini o'rnatish; 2) asinxron dvigatellarning salt ishlashini cheklash; 3) kam yuklangan dvigatellarni kichikroq quvvatlisiga almashtirish; 4) transformatorlarni doimo salt rejimda ushlab turish; 5) sinxron dvigatellarni o'ta qo'zg'atish rejimida ishlatish?",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4",
+    "1, 3, 4, 5"
+   ],
+   "e": "Salt ishlayotgan transformator reaktiv quvvat iste'mol qiladi, qolgan choralar cos φ ni oshiradi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Quyidagilardan qaysilari elektr tarmoqlarining tuzilish sxemalariga kiradi: 1) radial; 2) magistral; 3) halqasimon; 4) ikki tomonlama ta'minlanuvchi; 5) kaskadli rezonans?",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Tarmoqlar radial, magistral, halqasimon va ikki tomonlama ta'minlanuvchi sxemalarda quriladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Iste'molchilarning toifasini misol bilan moslashtiring: 1) birinchi toifa; 2) birinchi toifaning alohida guruhi; 3) ikkinchi toifa; 4) uchinchi toifa va a) kichik maishiy xizmat ustaxonasi; b) shahar suv ta'minoti nasos stansiyasi; c) shifoxona operatsiya xonasi va reanimatsiya; d) yengil sanoatning ommaviy ishlab chiqarish sexi",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Toifa ta'minot uzilishining odamlar hayoti va iqtisodiyotga ta'siriga qarab belgilanadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Yerga ulash tizimini uning tavsifi bilan moslashtiring: 1) TN-C; 2) TN-S; 3) TT; 4) IT va a) manba neytrali izolyatsiyalangan yoki katta qarshilik orqali ulangan, korpuslar yerga ulangan; b) N va PE butun tarmoq bo'ylab ajratilgan; c) N va PE butun tarmoq bo'ylab bitta PEN o'tkazgichda birlashgan; d) korpuslar manbadan mustaqil alohida yerga ulagichga ulangan",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Tizim belgisidagi harflar manba neytrali va korpuslarning yerga ulanish usulini ko'rsatadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Tarmoq neytrali rejimini qo'llanish sohasi bilan moslashtiring: 1) bevosita yerga ulangan (0,4 kV); 2) izolyatsiyalangan; 3) yoy so'ndiruvchi g'altak orqali; 4) samarali yerga ulangan (110 kV va yuqori) va a) sig'im toki katta bo'lgan 6–35 kV tarmoqlar; b) izolyatsiya xarajatlarini kamaytirish talab etiladigan yuqori kuchlanishli tarmoqlar; c) to'rt simli tarmoqlar, iste'molchilar faza va liniya kuchlanishida; d) sig'im toki kichik bo'lgan 6–35 kV tarmoqlar",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Neytral rejimi xavfsizlik, ishonchlilik va izolyatsiya narxi talablariga ko'ra tanlanadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Elektr energiyasining stansiyadan iste'molchigacha yo'lini to'g'ri ketma-ketlikda joylashtiring: 1) yuqori kuchlanishli elektr uzatish liniyasi; 2) generator; 3) 10/0,4 kV transformator punkti; 4) oshiruvchi transformator; 5) tuman pasaytiruvchi podstansiyasi va 10 kV tarqatish tarmog'i",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Generator energiyasi kuchlanish oshirilib uzatiladi, so'ng bosqichma-bosqich pasaytirilib iste'molchiga yetkaziladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Seksiyalardan birining ta'minoti yo'qolganda AVR ishlash ketma-ketligini joylashtiring: 1) seksion uzgich yoqiladi; 2) seksiyada kuchlanish yo'qolganini kuchlanish relesi aniqlaydi; 3) ta'minot yo'qolgan kirish uzgichi uziladi; 4) iste'molchilar ikkinchi manbadan ta'minot oladi",
+   "a": [
+    "2, 3, 1, 4",
+    "2, 1, 3, 4",
+    "3, 2, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "AVR avval kuchlanish yo'qolganini aniqlaydi, ishchi kirishni uzadi va faqat shundan so'ng seksion uzgichni yoqadi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Quvvat koeffitsiyentini oshirish uchun kondensator qurilmasini tanlash bosqichlarini to'g'ri tartibda joylashtiring: 1) qurilmani o'rnatib, cos φ ni nazorat qilish; 2) standart quvvatli kondensator qurilmasini tanlash; 3) iste'molchining aktiv quvvati va hozirgi cos φ ni aniqlash; 4) talab qilinadigan kompensatsiya quvvatini hisoblash",
+   "a": [
+    "3, 4, 2, 1",
+    "4, 3, 2, 1",
+    "3, 2, 4, 1",
+    "3, 4, 1, 2"
+   ],
+   "e": "Avval mavjud ko'rsatkichlar aniqlanadi, so'ng kerakli quvvat hisoblanib, qurilma tanlanadi va natija tekshiriladi."
+  },
+  {
+   "b": "Elektr qurilmalari haqida umumiy ma'lumotlar",
+   "q": "Iste'molchini elektr tarmog'iga yangi ulash bosqichlarini to'g'ri tartibda joylashtiring: 1) montaj ishlarini bajarish; 2) kuchlanish berish; 3) texnik shartlarni olish; 4) qabul-topshirish sinovlari va ruxsat olish; 5) loyiha hujjatlarini ishlab chiqish va kelishish",
+   "a": [
+    "3, 5, 1, 4, 2",
+    "5, 3, 1, 4, 2",
+    "3, 1, 5, 4, 2",
+    "3, 5, 4, 1, 2"
+   ],
+   "e": "Ulanish texnik shartlardan boshlanib, loyiha, montaj, sinov va ruxsatdan so'ng kuchlanish beriladi."
+  }
+ ]
+}
