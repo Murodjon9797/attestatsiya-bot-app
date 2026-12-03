@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Ovqatlanish korxonalarida kalkulyatsiya va hisob",
+ "turi": "maxsus",
+ "manba": "Ovqatlanish korxonalarida kalkulyatsiya va hisob fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: 5 mazmun sohasi (hisob va birlamchi hujjatlar; brutto-netto va chiqim; retseptura va porsiya hisoblari; tannarx va kalkulyatsiya; ombor va realizatsiya hisobi) har biri 20%; kognitiv darajalar bilish 20%, qo'llash 60%, mulohaza 20%; test turlari Y1 (yagona javob), Y2 (bir nechta javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: Yusufxodjayeva F.M. Oziq-ovqat tovarshunosligi va taom tayyorlash (2024); Milliy taomlar texnologiyasi, ToshKTI (2025); Majidov Q.H. va boshq. Oziq-ovqat texnologiyasi asoslari (2020); Potapova I.I. Osnovy kalkulyatsii i ucheta (2018); Galiyeva N. va boshq. Kalkulyatsiya i uchet v obshchestvennom pitanii (2010)",
+ "kalit": "kalkulyatsiya tannarx brutto netto retseptura porsiya ustama ombor inventarizatsiya realizatsiya hisob umumiy ovqatlanish",
+ "savollar": [
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombordan oshxonaga (ishlab chiqarishga) xomashyo berilishini rasmiylashtiradigan asosiy birlamchi hujjat qaysi?",
+   "a": [
+    "Talabnoma-yuk xati",
+    "Tovar-transport yuk xati",
+    "Kalkulyatsiya kartasi",
+    "Qaytarish yuk xati"
+   ],
+   "e": "Ichki harakat, ya'ni ombordan oshxonaga xomashyo berish talabnoma-yuk xati bilan rasmiylashtiriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Menyu-talabnomada har bir xomashyo turining ombordan beriladigan miqdori qanday aniqlanadi?",
+   "a": [
+    "Rejalashtirilgan porsiyalar sonini bir porsiyadagi brutto me'yoriga ko'paytirib",
+    "Rejalashtirilgan porsiyalar sonini bir porsiyadagi netto me'yoriga ko'paytirib",
+    "Oldingi hafta haqiqiy sarfining kunlik o'rtachasiga teng qilib",
+    "Tayyor taom chiqish massasini porsiyalar soniga ko'paytirib"
+   ],
+   "e": "Omborda xomashyo ishlov berilmagan holda turadi, shuning uchun berish miqdori brutto me'yori bo'yicha hisoblanadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Omborxonadagi xomashyo uchun to'liq individual moddiy javobgarlik shartnomasi odatda kim bilan tuziladi?",
+   "a": [
+    "Ombor mudiri (omborchi) bilan",
+    "Korxona bosh hisobchisi bilan",
+    "Hisobchi-kalkulyator bilan",
+    "Korxonaning texnolog-muhandisi bilan"
+   ],
+   "e": "Ombor qimmatliklarini bevosita qabul qiluvchi, saqlovchi va beruvchi shaxs omborchi bo'lgani uchun shartnoma u bilan tuziladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Oy boshida omborda guruch qoldig'i 45 kg, oy davomida 120 kg kirim qilindi, oshxonaga 138 kg berildi. Oy oxiridagi hisob qoldig'i qancha?",
+   "a": [
+    "27 kg",
+    "63 kg",
+    "18 kg",
+    "93 kg"
+   ],
+   "e": "Qoldiq = 45 + 120 − 138 = 27 kg."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Yetkazib beruvchidan kelgan tovarni qabul qilishda yuk xatidagidan kam miqdor aniqlandi. Omborchining to'g'ri harakati qaysi?",
+   "a": [
+    "Farq bo'yicha dalolatnoma tuzib, yetkazib beruvchiga da'vo bildirish uchun asos yaratadi",
+    "Yuk xatidagi miqdorni imzolab qabul qiladi, farqni keyingi kirimda hisobga oladi",
+    "Kamomadni tabiiy kamayish me'yori hisobidan darhol hisobdan chiqaradi",
+    "Farqni o'z hisobidan qoplab, yuk xatini o'zgartirmasdan imzolaydi"
+   ],
+   "e": "Qabulda aniqlangan miqdor farqi dalolatnoma bilan qayd etiladi va yetkazib beruvchiga da'vo qilish asosi bo'ladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Kun oxirida oshxonada ishlatilmay qolgan va saqlash talabiga ko'ra omborga qaytariladigan xomashyo qaysi hujjat bilan rasmiylashtiriladi?",
+   "a": [
+    "Qaytarish yuk xati",
+    "Takroriy talabnoma-yuk xati",
+    "Inventarizatsiya ro'yxati",
+    "Hisobdan chiqarish dalolatnomasi"
+   ],
+   "e": "Oshxonadan omborga qaytarilgan xomashyo qaytarish yuk xati bilan rasmiylashtirilib, oshxona hisobotidan chiqariladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Tovar hisobotida: boshlang'ich qoldiq 2 400 000 so'm, kirim 5 600 000 so'm, oshxonaga berilgan 6 100 000 so'm, yetkazib beruvchiga qaytarilgan 300 000 so'm. Oxirgi qoldiq qancha?",
+   "a": [
+    "1 600 000 so'm",
+    "1 900 000 so'm",
+    "2 200 000 so'm",
+    "1 300 000 so'm"
+   ],
+   "e": "Qoldiq = 2 400 000 + 5 600 000 − 6 100 000 − 300 000 = 1 600 000 so'm, chunki qaytarish ham chiqim hisoblanadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Hujjatlarni ularning vazifasi bilan moslashtiring: 1) menyu-talabnoma; 2) talabnoma-yuk xati; 3) kalkulyatsiya kartasi; 4) inventarizatsiya ro'yxati va a) taomning sotish narxini belgilaydi; b) xomashyoning haqiqiy qoldig'ini qayd etadi; c) menyudagi taomlar bo'yicha xomashyo ehtiyojini hisoblaydi; d) ombordan oshxonaga berilgan xomashyoni rasmiylashtiradi.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-a, 2-d, 3-c, 4-b"
+   ],
+   "e": "Menyu-talabnoma ehtiyojni hisoblaydi, talabnoma-yuk xati berishni rasmiylashtiradi, kalkulyatsiya kartasi narxni, inventarizatsiya ro'yxati haqiqiy qoldiqni qayd etadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Yetkazib beruvchidan xomashyo qabul qilish bosqichlarini to'g'ri tartiblang: 1) tovar hisobotiga kirim sifatida yozish; 2) tovarni tortish va sanash orqali miqdorini tekshirish; 3) kuzatuv hujjatlarini (yuk xati, sifat hujjati) tekshirish; 4) yuk xatini imzolab, tovarni omborga joylash; 5) hisobotni hujjatlar bilan buxgalteriyaga topshirish.",
+   "a": [
+    "3, 2, 4, 1, 5",
+    "2, 3, 4, 1, 5",
+    "3, 2, 1, 4, 5",
+    "3, 4, 2, 1, 5"
+   ],
+   "e": "Avval hujjatlar, so'ng haqiqiy miqdor tekshiriladi, keyin yuk xati imzolanib, kirim hisobotga yoziladi va buxgalteriyaga topshiriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Moddiy javobgar shaxsning majburiyatlariga kiradiganlarni tanlang: 1) qimmatliklarni saqlash sharoitini ta'minlash; 2) kirim-chiqim hujjatlarini o'z vaqtida rasmiylashtirish; 3) taomlarning sotish narxini tasdiqlash; 4) inventarizatsiyada ishtirok etish; 5) korxona ustama foizini belgilash.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Narx va ustamani belgilash rahbariyat vakolati bo'lib, moddiy javobgar shaxs saqlash, hujjatlashtirish va inventarizatsiyaga javob beradi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Omborchi oshxonaga xomashyoni talabnomasiz, og'zaki kelishuv bilan berib turgan. Bu holatning hisob uchun asosiy oqibati qaysi?",
+   "a": [
+    "Berilgan xomashyo hujjat bilan asoslanmagani uchun inventarizatsiyada kamomad omborchi zimmasiga tushishi mumkin",
+    "Ombor qoldig'i hisob ma'lumotlarida haqiqiy qoldiqdan kam ko'rinib, ortiqcha aniqlanadi",
+    "Oshxonaning xomashyo sarfi hisobotda ko'payib, taom tannarxi oshib ketadi",
+    "Xomashyo chiqimi keyingi kunning menyu-talabnomasida avtomatik aks etadi"
+   ],
+   "e": "Hujjatsiz chiqim hisobdagi qoldiqni kamaytirmaydi, natijada haqiqiy qoldiq kam chiqib, kamomad moddiy javobgar shaxsga tegishli bo'ladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Umumiy ovqatlanish korxonasida operativ hisobning asosiy vazifasi qaysi?",
+   "a": [
+    "Xomashyo harakati va saqlanishini hujjatlar asosida kundalik nazorat qilish",
+    "Taomlarning texnologik retsepturasini ishlab chiqish va tasdiqlash",
+    "Oshpazlar mehnatini me'yorlash va ish haqini hisoblash",
+    "Menyuni mijozlar talabiga moslab haftalik rejalashtirish"
+   ],
+   "e": "Operativ hisob xomashyoning kirim, chiqim va qoldig'ini tezkor kuzatib, uning saqlanishini nazorat qiladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Oshxonaga (ishlab chiqarishga) olingan xomashyo va undan tayyorlangan mahsulot uchun moddiy javobgar shaxs odatda kim hisoblanadi?",
+   "a": [
+    "Ishlab chiqarish mudiri (oshpaz-brigadir)",
+    "Ombor mudiri (omborchi)",
+    "Kassir-operator",
+    "Zal administratori"
+   ],
+   "e": "Ombordan olingan xomashyo oshxonada ishlab chiqarish mudirining hisobotida turadi va u uchun u moddiy javobgar bo'ladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Menyu-talabnoma: palov 80 porsiya, bir porsiyaga guruch 115 g; guruchli sho'rva 50 porsiya, bir porsiyaga guruch 20 g. Ombordan beriladigan guruch miqdori qancha?",
+   "a": [
+    "10,2 kg",
+    "9,2 kg",
+    "17,55 kg",
+    "14,95 kg"
+   ],
+   "e": "80 × 0,115 + 50 × 0,020 = 9,2 + 1,0 = 10,2 kg."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiyada aniqlangan kamomad tabiiy kamayish me'yori doirasida bo'lsa, u qanday hisobga olinadi?",
+   "a": [
+    "Korxona xarajatlariga hisobdan chiqariladi",
+    "Moddiy javobgar shaxsdan to'liq undiriladi",
+    "Keyingi oy kirimi hisobidan qoplanadi",
+    "Kalkulyatsiya orqali taom narxiga qo'shiladi"
+   ],
+   "e": "Me'yor doirasidagi kamomad obyektiv yo'qotish sifatida xarajatlarga, me'yordan ortig'i esa aybdor shaxsga olib boriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Davr davomida ombordan 1 500 kg sabzavot chiqim qilindi; tabiiy kamayish me'yori chiqim miqdorining 0,4 % ini tashkil etadi. Inventarizatsiyada 9 kg kamomad aniqlandi. Me'yordan ortiq kamomad qancha?",
+   "a": [
+    "3 kg",
+    "6 kg",
+    "8,4 kg",
+    "15 kg"
+   ],
+   "e": "Me'yor = 1 500 × 0,004 = 6 kg, ortiqcha kamomad = 9 − 6 = 3 kg."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Holatlarni ular uchun tuziladigan hujjat bilan moslashtiring: 1) xomashyo yetkazib beruvchidan kelganda; 2) oshxonadan ishlatilmagan xomashyo qaytganda; 3) buzilgan mahsulot yaroqsiz deb topilganda; 4) davr oxirida haqiqiy qoldiq tekshirilganda va a) qaytarish yuk xati; b) hisobdan chiqarish dalolatnomasi; c) inventarizatsiya ro'yxati; d) tovar-transport yuk xati.",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Kirim yuk xati, qaytarish qaytarish yuk xati, yaroqsizlik dalolatnoma, haqiqiy qoldiq esa inventarizatsiya ro'yxati bilan rasmiylashtiriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombordagi inventarizatsiya bosqichlarini to'g'ri tartiblang: 1) haqiqiy qoldiqlarni tortish, sanash va ro'yxatga yozish; 2) rahbar buyrug'i bilan komissiya tuzish; 3) moddiy javobgar shaxsdan barcha hujjatlar topshirilgani haqida tilxat olish; 4) haqiqiy qoldiqni hisob ma'lumoti bilan solishtirish qaydnomasini tuzish; 5) natijalar bo'yicha qaror qabul qilib, hisobda aks ettirish.",
+   "a": [
+    "2, 3, 1, 4, 5",
+    "3, 2, 1, 4, 5",
+    "2, 1, 3, 4, 5",
+    "2, 3, 4, 1, 5"
+   ],
+   "e": "Komissiya tuzilgach tilxat olinadi, so'ng haqiqiy qoldiq aniqlanib, hisob bilan solishtiriladi va natija rasmiylashtiriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Birlamchi hujjatning majburiy rekvizitlariga kiradiganlarni tanlang: 1) hujjat nomi va tuzilgan sanasi; 2) xo'jalik operatsiyasining mazmuni va o'lchov birliklari; 3) mas'ul shaxslarning imzolari; 4) taomning kaloriyaligi; 5) hujjatni tuzgan korxona nomi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3",
+    "1, 3, 4, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Hujjat nomi, sana, operatsiya mazmuni, o'lchov birligi, korxona nomi va imzolar majburiy rekvizitlardir, kaloriyalik esa texnologik ko'rsatkich."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Oshxonaga xomashyo kunlik ehtiyojdan ancha ortiq miqdorda berib qo'yilishining asosiy xavfi nimada?",
+   "a": [
+    "Oshxonada hisobga olinmagan qoldiq to'planib, sifat buzilishi va suiiste'mol ehtimoli ortadi",
+    "Ombor qoldig'i hisob ma'lumotlarida haqiqiydan ko'p ko'rinib qoladi",
+    "Kalkulyatsiya kartasidagi porsiya tannarxi avtomatik ravishda oshadi",
+    "Menyu-talabnoma bekor qilinib, yangi retseptura tuzishga to'g'ri keladi"
+   ],
+   "e": "Ortiqcha berilgan xomashyo oshxonada nazoratsiz qoladi, bu esa buzilish va o'zlashtirish xavfini oshiradi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Oshxonaga talabnoma bo'yicha go'sht 12 kg (95 000 so'm/kg), piyoz 8 kg (5 000 so'm/kg), sabzi 10 kg (6 000 so'm/kg) berildi. Talabnomaning jami summasi qancha?",
+   "a": [
+    "1 240 000 so'm",
+    "1 200 000 so'm",
+    "1 180 000 so'm",
+    "1 248 000 so'm"
+   ],
+   "e": "12 × 95 000 + 8 × 5 000 + 10 × 6 000 = 1 140 000 + 40 000 + 60 000 = 1 240 000 so'm."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombor mudiri ishdan bo'shab, uning o'rniga yangi xodim tayinlandi. Qimmatliklarni topshirish to'g'ri tashkil etilishi uchun nima qilinadi?",
+   "a": [
+    "Qimmatliklarni topshirish-qabul qilish uchun inventarizatsiya o'tkaziladi",
+    "Qoldiqlar oxirgi tovar hisoboti ma'lumoti asosida qabul qilinadi",
+    "Yangi xodim keyingi rejali inventarizatsiyagacha javobgar bo'lmaydi",
+    "Qoldiqlar oldingi yillik inventarizatsiya natijasi bo'yicha o'tkaziladi"
+   ],
+   "e": "Moddiy javobgar shaxs almashganda inventarizatsiya majburiy bo'lib, haqiqiy qoldiq yangi shaxsga dalolatnoma bilan topshiriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Quyidagi holatlardan qaysilarida inventarizatsiya o'tkazish majburiy? 1) moddiy javobgar shaxs almashganda; 2) o'g'irlik yoki suiiste'mol aniqlanganda; 3) yong'in yoki tabiiy ofatdan keyin; 4) taom narxlari o'zgartirilganda; 5) yillik hisobot tuzishdan oldin; 6) yangi menyu tasdiqlanganda.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 3, 5, 6",
+    "2, 3, 5"
+   ],
+   "e": "Javobgar shaxs almashuvi, o'g'irlik, favqulodda hodisa va yillik hisobot oldidan inventarizatsiya majburiy, narx yoki menyu o'zgarishi esa asos emas."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Kun boshida oshxonada un qoldig'i 3 kg, ombordan 30 kg olindi, 4,5 kg omborga qaytarildi, kun oxirida oshxonada 2 kg qoldi. Kun davomida un sarfi qancha?",
+   "a": [
+    "26,5 kg",
+    "28,5 kg",
+    "23,5 kg",
+    "35,5 kg"
+   ],
+   "e": "Sarf = 3 + 30 − 4,5 − 2 = 26,5 kg."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiyada bir moddiy javobgar shaxsda bir davrda guruch kamomadi va shunga o'xshash yorma bo'yicha ortiqcha aniqlandi. Qayta navlash (peresortitsa) natijasidagi kamomad va ortiqcha qaysi shartda o'zaro qoplanishi mumkin?",
+   "a": [
+    "Bir davr, bir moddiy javobgar shaxs va o'xshash nomdagi tovarlar bo'yicha bo'lsa",
+    "Kamomad summasi ortiqcha summasidan kam bo'lgan har qanday holatda",
+    "Turli omborlardagi istalgan tovarlar bo'yicha rahbar ruxsati bilan",
+    "Faqat tabiiy kamayish me'yori to'liq qo'llanilgandan keyin"
+   ],
+   "e": "O'zaro qoplash faqat bir davr, bir moddiy javobgar shaxs va o'xshash nomli tovarlar bo'yicha yuzaga kelgan qayta navlash uchun ruxsat etiladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Hisob tushunchalarini ularning ta'rifi bilan moslashtiring: 1) kirim; 2) chiqim; 3) qoldiq; 4) kamomad va a) hisobdagi qoldiqdan haqiqiy qoldiqning kamligi; b) ma'lum sanada mavjud bo'lgan xomashyo miqdori; c) ombordan oshxona yoki boshqa joyga berilgan xomashyo; d) omborga qabul qilingan xomashyo.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Kirim qabul qilingan, chiqim berilgan xomashyo, qoldiq sanadagi mavjud miqdor, kamomad esa haqiqiy qoldiqning hisobdagidan kamligidir."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Menyu-talabnoma asosida ishlash bosqichlarini to'g'ri tartiblang: 1) ombordan xomashyoni talabnoma-yuk xati bilan berish; 2) ertangi kun menyusini rejalashtirish; 3) porsiyalar soni va retseptura me'yorlari bo'yicha xomashyo ehtiyojini hisoblash; 4) taomlarni tayyorlab, realizatsiya qilish; 5) kun yakunida oshxona sarfini hisobotda aks ettirish.",
+   "a": [
+    "2, 3, 1, 4, 5",
+    "3, 2, 1, 4, 5",
+    "2, 1, 3, 4, 5",
+    "2, 3, 1, 5, 4"
+   ],
+   "e": "Menyu rejalashtirilib, ehtiyoj hisoblangach xomashyo beriladi, taom tayyorlanib sotiladi va sarf hisobotda aks etadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Quyidagilardan qaysi biri birlamchi hujjat emas, balki analitik hisob registri hisoblanadi?",
+   "a": [
+    "Xomashyo nomlari bo'yicha ombor hisobi kartochkasi",
+    "Ombordan oshxonaga berish talabnoma-yuk xati",
+    "Oshxonadan omborga qaytarish yuk xati",
+    "Yetkazib beruvchining tovar-transport yuk xati"
+   ],
+   "e": "Ombor kartochkasi birlamchi hujjatlar ma'lumotini har bir xomashyo bo'yicha jamlaydigan hisob registridir."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombor hisobi kartochkasidagi yozuvlar: 1-mart qoldiq 18 kg, 3-mart kirim 50 kg, 4-mart chiqim 22 kg, 6-mart chiqim 31 kg, 7-mart kirim 20 kg. 7-mart holatiga qoldiq qancha?",
+   "a": [
+    "35 kg",
+    "15 kg",
+    "17 kg",
+    "53 kg"
+   ],
+   "e": "18 + 50 − 22 − 31 + 20 = 35 kg."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Buxgalter moddiy javobgar shaxsning tovar hisobotida bir kirim yozuviga hujjat ilova qilinmaganini aniqladi. Uning to'g'ri harakati qaysi?",
+   "a": [
+    "Hujjat bilan tasdiqlanmagan yozuvni qabul qilmay, hisobotni aniqlashtirish uchun qaytaradi",
+    "Yozuvni qabul qilib, hujjatni keyingi davr hisobotiga ilova qilishga ruxsat beradi",
+    "Hujjatni o'zi tuzib, moddiy javobgar shaxsga imzolatib oladi",
+    "Yozuvni o'chirmasdan, summani kamomad sifatida hisobdan chiqaradi"
+   ],
+   "e": "Hisob yozuvi faqat to'g'ri rasmiylashtirilgan birlamchi hujjat asosida qabul qilinadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Talabnoma-yuk xatida miqdor noto'g'ri yozilgani aniqlandi. Birlamchi hujjatdagi bunday xato qanday tuzatiladi?",
+   "a": [
+    "Noto'g'ri yozuv bir chiziq bilan o'chirilib, to'g'risi yoziladi va tuzatish imzolar bilan tasdiqlanadi",
+    "Noto'g'ri yozuv korrektor bilan o'chirilib, ustidan to'g'ri raqam yoziladi",
+    "Hujjat o'zgarishsiz qoldirilib, farq keyingi talabnomada hisobga olinadi",
+    "Tuzatishni faqat buxgalter mas'ul shaxslarni xabardor qilmasdan kiritadi"
+   ],
+   "e": "Birlamchi hujjatda xato yozuv o'qiladigan qilib o'chiriladi, to'g'risi yoziladi va tuzatish mas'ul shaxslar imzosi bilan tasdiqlanadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombor yetkazib beruvchidan sovutilgan mol go'shtini qabul qilmoqda. Yuk xatidan tashqari qaysi hujjat bo'lishi shart?",
+   "a": [
+    "Veterinariya ma'lumotnomasi (veterinariya-sanitariya xulosasi)",
+    "Go'sht uchun kalkulyatsiya kartasi",
+    "Yetkazib beruvchining tovar hisoboti",
+    "Fitosanitariya sertifikati"
+   ],
+   "e": "Hayvon mahsulotlari veterinariya nazoratidan o'tgani veterinariya hujjati bilan tasdiqlanadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ovqatlanish korxonasida jamoaviy (brigada) moddiy javobgarlik qachon joriy etiladi?",
+   "a": [
+    "Qimmatliklar bir necha xodim tomonidan birgalikda saqlanib, har birining javobgarligini ajratib bo'lmaganda",
+    "Har bir xodim alohida xonada mustaqil ravishda qimmatlik saqlaganda",
+    "Faqat korxona rahbari va bosh hisobchi o'rtasidagi kelishuv bo'yicha",
+    "Faqat inventarizatsiyada me'yordan ortiq kamomad aniqlangandan keyin"
+   ],
+   "e": "Birgalikda ishlanadigan va javobgarlikni shaxsan ajratib bo'lmaydigan joylarda (bufet, zal) jamoaviy javobgarlik qo'llaniladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Hisob jarayoni bosqichlarini to'g'ri tartiblang: 1) birlamchi hujjat tuzish; 2) hisob registrlariga yozish; 3) hisobot tuzish; 4) xo'jalik operatsiyasining sodir bo'lishi; 5) hisobot ko'rsatkichlarini tahlil qilish.",
+   "a": [
+    "4, 1, 2, 3, 5",
+    "1, 4, 2, 3, 5",
+    "4, 2, 1, 3, 5",
+    "4, 1, 3, 2, 5"
+   ],
+   "e": "Operatsiya hujjatlashtiriladi, registrlarda jamlanadi, hisobotda umumlashtiriladi va tahlil qilinadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiyada sariyog' kamomadi 3,2 kg aniqlandi, shundan 0,4 kg tabiiy kamayish me'yori doirasida hisobdan chiqarildi. Sariyog' narxi 90 000 so'm/kg bo'lsa, aybdor shaxsdan undiriladigan summa qancha?",
+   "a": [
+    "252 000 so'm",
+    "288 000 so'm",
+    "36 000 so'm",
+    "324 000 so'm"
+   ],
+   "e": "(3,2 − 0,4) × 90 000 = 2,8 × 90 000 = 252 000 so'm."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Talabnoma-yuk xatida ko'rsatiladigan ma'lumotlarni tanlang: 1) xomashyo nomi va o'lchov birligi; 2) taomlarning chiqish massasi; 3) so'ralgan va haqiqatda berilgan miqdor; 4) xomashyo narxi va summasi; 5) taomning sotish narxi; 6) bergan va qabul qilgan shaxslar imzolari.",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 6",
+    "1, 3, 4, 5",
+    "3, 4, 5, 6"
+   ],
+   "e": "Talabnoma-yuk xati xomashyo harakatini qayd etadi: nomi, birligi, miqdori, narxi, summasi va imzolar; taom chiqishi va narxi boshqa hujjatlarda bo'ladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Lavozimlarni ularning asosiy hisob vazifasi bilan moslashtiring: 1) ombor mudiri; 2) ishlab chiqarish mudiri; 3) hisobchi-kalkulyator; 4) kassir va a) kalkulyatsiya kartalarini tuzish va narxlarni hisoblash; b) ombordagi xomashyoning saqlanishi va kirim-chiqimi; c) pul tushumini qabul qilish va kassa hisobotini topshirish; d) oshxonaga olingan xomashyoning maqsadli sarflanishi.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Omborchi saqlash, ishlab chiqarish mudiri oshxonadagi sarf, kalkulyator narx, kassir esa tushum uchun javob beradi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Oshxonada buzilgan xomashyoni hisobdan chiqarish bosqichlarini to'g'ri tartiblang: 1) komissiya tomonidan mahsulot holatini ko'zdan kechirish; 2) hisobdan chiqarish dalolatnomasini tuzib, rahbarga tasdiqlatish; 3) zarur hollarda laboratoriya (sanitariya) xulosasini olish; 4) mahsulotni yo'q qilish yoki utilizatsiyaga topshirish; 5) dalolatnoma asosida hisobda aks ettirish.",
+   "a": [
+    "1, 3, 2, 4, 5",
+    "3, 1, 2, 4, 5",
+    "1, 2, 3, 4, 5",
+    "1, 3, 4, 2, 5"
+   ],
+   "e": "Avval komissiya ko'rigi va xulosa olinadi, so'ng tasdiqlangan dalolatnoma asosida mahsulot yo'q qilinib, hisobda aks ettiriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Menyu-talabnomada mastava 60 porsiya bo'lib, bir porsiyaga guruch 30 g belgilangan edi. Buyurtma 75 porsiyaga oshirildi. Ombordan qo'shimcha qancha guruch berilishi kerak?",
+   "a": [
+    "0,45 kg",
+    "2,25 kg",
+    "1,8 kg",
+    "4,5 kg"
+   ],
+   "e": "(75 − 60) × 0,030 = 0,45 kg."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiyada tovar hisobotidagi qoldiq haqiqiy qoldiqdan ko'p chiqdi. Quyidagilardan qaysi biri bu farqning sababi bo'lishi mumkin?",
+   "a": [
+    "Oshxonaga xomashyo talabnomasiz, hujjatsiz berilgan",
+    "Yetkazib beruvchidan kelgan tovar kirim qilinmay qolgan",
+    "Oshxonadan qaytarilgan xomashyo chiqim sifatida yozilgan",
+    "Bir talabnoma-yuk xati hisobotda ikki marta yozilgan"
+   ],
+   "e": "Hujjatsiz chiqim hisobdagi qoldiqni kamaytirmaydi, shuning uchun hisob qoldig'i haqiqiydan ko'p bo'lib qoladi; qolgan holatlar aksincha ortiqchaga olib keladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Tayyor taomlar sifatini tatib ko'rib baholash (brakeraj) natijalari qaysi hujjatda qayd etiladi?",
+   "a": [
+    "Tayyor mahsulot sifatini baholash (brakeraj) jurnalida",
+    "Nazorat ishlovi (nazorat o'lchovi) dalolatnomasida",
+    "Oshxonaning ishlab chiqarish hisobotida",
+    "Menyu-talabnomaning ilovasida"
+   ],
+   "e": "Har bir partiya taomning sifati brakeraj komissiyasi tomonidan maxsus jurnalda qayd etiladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Hisob turlarini misol bilan moslashtiring: 1) operativ hisob; 2) buxgalteriya hisobi; 3) statistik hisob; 4) soliq hisobi va a) ombor mudiri tomonidan kunlik qoldiqni tezkor kuzatish; b) barcha operatsiyalarni hujjat asosida uzluksiz, pul ifodasida aks ettirish; c) tarmoq bo'yicha ommaviy ko'rsatkichlarni to'plash va umumlashtirish; d) to'lanadigan soliqlar bazasini aniqlash.",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "Operativ hisob tezkor nazorat, buxgalteriya yalpi pulli aks ettirish, statistik ommaviy ma'lumot, soliq hisobi esa soliq bazasi uchun xizmat qiladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Xomashyoni ombordan menyu-talabnoma asosida berishning nazorat nuqtai nazaridan asosiy afzalligi nimada?",
+   "a": [
+    "Berilayotgan miqdor rejalashtirilgan porsiyalar va retseptura me'yorlariga bog'lanadi",
+    "Ombordagi xomashyo qoldig'ini inventarizatsiyasiz aniqlash mumkin bo'ladi",
+    "Taom tannarxi kalkulyatsiya kartasisiz ham aniqlanadi",
+    "Oshxonaga berilgan xomashyo uchun moddiy javobgarlik bekor qilinadi"
+   ],
+   "e": "Menyu-talabnoma berish miqdorini porsiya soni va me'yorlar bilan cheklab, ortiqcha berishning oldini oladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiyada hisob bo'yicha shakar qoldig'i 40 kg, haqiqiy qoldiq 41,5 kg aniqlandi. Shakar narxi 13 000 so'm/kg. Natija qanday rasmiylashtiriladi?",
+   "a": [
+    "19 500 so'mlik ortiqcha kirim qilinib, daromadga olinadi",
+    "19 500 so'mlik ortiqcha kamomadlarni qoplash uchun hisobdan tashqari saqlanadi",
+    "13 000 so'mlik ortiqcha kirim qilinib, daromadga olinadi",
+    "19 500 so'mlik ortiqcha yetkazib beruvchiga qaytarilishi lozim"
+   ],
+   "e": "Ortiqcha 1,5 × 13 000 = 19 500 so'm bo'lib, u kirim qilinadi va korxona daromadiga olinadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombordagi xomashyo chiqimini asoslovchi hujjatlarni tanlang: 1) oshxonaga berish talabnoma-yuk xati; 2) yetkazib beruvchiga qaytarish yuk xati; 3) yetkazib beruvchining tovar-transport yuk xati; 4) yaroqsiz mahsulotni hisobdan chiqarish dalolatnomasi; 5) oshxonadan omborga qaytarish yuk xati; 6) bufetga tovar berish yuk xati.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 4, 5",
+    "1, 3, 4, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Oshxona va bufetga berish, yetkazib beruvchiga qaytarish hamda hisobdan chiqarish ombor chiqimi; kelgan yuk va oshxonadan qaytish esa ombor kirimidir."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiya natijalarini ularni rasmiylashtirish usuli bilan moslashtiring: 1) tabiiy kamayish me'yori doirasidagi kamomad; 2) aybdori aniqlangan me'yordan ortiq kamomad; 3) aniqlangan ortiqcha; 4) aybdori aniqlanmagan me'yordan ortiq kamomad va a) muomala xarajatlariga hisobdan chiqariladi; b) moddiy javobgar shaxsdan undiriladi; c) kirim qilinib, daromadga olinadi; d) rahbar qarori bilan zarar sifatida moliyaviy natijaga olib boriladi.",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Me'yordagi kamomad xarajatga, aybdorniki undirishga, ortiqcha daromadga, aybdorsiz ortiqcha kamomad esa qaror bilan zararga olib boriladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ovqatlanish korxonasida to'liq moddiy javobgarlik shartnomasi tuzilishi mumkin bo'lgan lavozimlarni tanlang: 1) omborchi; 2) bufetchi; 3) kassir; 4) idish yuvuvchi; 5) ishlab chiqarish mudiri; 6) farrosh.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 5, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "Qimmatlik yoki pulni bevosita qabul qilib saqlaydigan xodimlar bilan shartnoma tuziladi, yordamchi xodimlar bilan esa tuzilmaydi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiya boshlanishidan oldin moddiy javobgar shaxsdan tilxat olinishining maqsadi nima?",
+   "a": [
+    "Barcha kirim-chiqim hujjatlari topshirilib, keyinchalik hujjatsiz yozuv qo'shilmasligini ta'minlash",
+    "Moddiy javobgar shaxs inventarizatsiyada qatnashmasligini rasmiylashtirish",
+    "Komissiya tarkibiga moddiy javobgar shaxsning roziligini olish",
+    "Aniqlanadigan kamomadni oldindan uning hisobidan undirishga rozilik olish"
+   ],
+   "e": "Tilxat hisob ma'lumotlari inventarizatsiya sanasiga to'liq ekanini va keyin qo'shimcha hujjat kiritilmasligini kafolatlaydi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Bufetda jamoaviy moddiy javobgarlik joriy etilgan. Inventarizatsiyada 300 000 so'm kamomad aniqlandi; A xodim 20 kun, B xodim 10 kun ishlagan (stavkalar teng). Kamomad ishlangan vaqtga mutanosib taqsimlansa, A xodim ulushi qancha?",
+   "a": [
+    "200 000 so'm",
+    "150 000 so'm",
+    "100 000 so'm",
+    "300 000 so'm"
+   ],
+   "e": "A ulushi = 300 000 × 20 / 30 = 200 000 so'm."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Oshxonadan omborga xomashyo qaytarish bosqichlarini to'g'ri tartiblang: 1) qaytarish yuk xatini ikki tomon imzolaydi; 2) oshxonada ortib qolgan xomashyo miqdori va sifati aniqlanadi; 3) omborchi xomashyoni tortib qabul qiladi; 4) xomashyo tovar hisobotida kirim, oshxona hisobotida chiqim sifatida aks etadi.",
+   "a": [
+    "2, 3, 1, 4",
+    "2, 1, 3, 4",
+    "3, 2, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval qoldiq aniqlanadi, omborchi tortib qabul qiladi, hujjat imzolanadi va shundan keyin ikkala hisobotda aks etadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiya hujjatlarini ularning vazifasi bilan moslashtiring: 1) inventarizatsiya ro'yxati; 2) solishtirish qaydnomasi; 3) moddiy javobgar shaxs tilxati; 4) rahbar buyrug'i va a) komissiya tarkibi va muddatini belgilaydi; b) haqiqiy qoldiqlar qayd etiladi; c) hisob va haqiqiy qoldiq farqlari ko'rsatiladi; d) barcha hujjatlar topshirilganini tasdiqlaydi.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Ro'yxatda haqiqiy qoldiq, qaydnomada farqlar, tilxatda hujjatlar topshirilgani, buyruqda esa komissiya belgilanadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Oshxonada oy boshida xomashyo qoldig'i 350 000 so'm, oy davomida ombordan 8 400 000 so'mlik xomashyo olindi, 120 000 so'mlik qaytarildi, oy oxiridagi qoldiq 410 000 so'm. Oy davomida sarflangan xomashyo qiymati qancha?",
+   "a": [
+    "8 220 000 so'm",
+    "8 340 000 so'm",
+    "7 870 000 so'm",
+    "8 460 000 so'm"
+   ],
+   "e": "Sarf = 350 000 + 8 400 000 − 120 000 − 410 000 = 8 220 000 so'm."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Qaysi hujjatlarda tuzatish kiritishga yo'l qo'yilmaydi va xato bo'lsa hujjat qayta tuziladi?",
+   "a": [
+    "Kassa va bank hujjatlarida",
+    "Talabnoma-yuk xatlarida",
+    "Ombor hisobi kartochkalarida",
+    "Menyu-talabnomalarda"
+   ],
+   "e": "Kassa va bank hujjatlarida tuzatish taqiqlanadi, xato bo'lsa hujjat bekor qilinib, yangisi tuziladi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Menyu-talabnoma bo'yicha 18 kg go'sht berilishi kerak, omborda esa 15 kg qolgan. Hisob nuqtai nazaridan to'g'ri yo'l qaysi?",
+   "a": [
+    "Haqiqatda berilgan miqdor hujjatda ko'rsatilib, menyu yoki porsiyalar soni tuzatiladi",
+    "Talabnomaga to'liq 18 kg yozilib, yetishmagan qismi ertasi kuni beriladi",
+    "Yetishmagan miqdor o'rniga oshpaz istalgan mahsulotni hujjatsiz ishlatadi",
+    "Talabnoma o'zgarmaydi, farq inventarizatsiyada kamomad sifatida ko'rsatiladi"
+   ],
+   "e": "Hujjatda faqat haqiqatda berilgan miqdor aks etishi va reja shunga mos tuzatilishi kerak."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Yuk xatida go'sht 50 kg ko'rsatilgan, qabulda tortilganda 49,2 kg chiqdi. Go'sht narxi 95 000 so'm/kg. Yetkazib beruvchiga bildiriladigan da'vo summasi qancha?",
+   "a": [
+    "76 000 so'm",
+    "95 000 so'm",
+    "760 000 so'm",
+    "4 674 000 so'm"
+   ],
+   "e": "Da'vo = (50 − 49,2) × 95 000 = 0,8 × 95 000 = 76 000 so'm."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombor mudiri vazifasini hisobchi-kalkulyator vazifasi bilan bitta shaxsga qo'shib berish nega tavsiya etilmaydi?",
+   "a": [
+    "Qimmatlikni saqlash va uning hisobini yuritish bir qo'lda jamlanib, ichki nazorat zaiflashadi",
+    "Hisobchi-kalkulyator retsepturalarni tasdiqlash huquqidan mahrum bo'ladi",
+    "Omborchi kalkulyatsiya kartasidan foydalanish huquqiga ega emas",
+    "Bunday holatda tovar hisoboti tuzish talab etilmay qoladi"
+   ],
+   "e": "Vazifalarni ajratish tamoyili saqlovchi shaxs o'z hisobini o'zi nazorat qilmasligini ta'minlaydi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Ombordan xomashyoni menyu-talabnoma asosida berishning afzalliklarini tanlang: 1) berilayotgan xomashyo menyu va porsiyalar soniga bog'lanadi; 2) taom tannarxini hisoblashga zarurat qolmaydi; 3) xomashyoning me'yordan ortiq berilishi cheklanadi; 4) oshxona sarfini me'yor bilan solishtirish osonlashadi; 5) inventarizatsiya o'tkazish talab etilmaydi.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 3",
+    "3, 4, 5",
+    "1, 4, 5"
+   ],
+   "e": "Menyu-talabnoma berishni rejaga bog'laydi va sarfni nazorat qilishni osonlashtiradi, lekin kalkulyatsiya va inventarizatsiyani almashtirmaydi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Yetkazib beruvchiga qaytariladigan tara (yashik, bidon, idish) omborda qanday hisobga olinadi?",
+   "a": [
+    "Tovardan alohida, tara turlari bo'yicha miqdor va qiymatda",
+    "Tovar qiymatiga qo'shilib, umumiy summada",
+    "Faqat miqdorda, qiymati ko'rsatilmasdan",
+    "Hisobga olinmaydi, faqat yuk xatida qayd etiladi"
+   ],
+   "e": "Qaytariladigan tara mustaqil qimmatlik sifatida tovardan alohida, turlari bo'yicha hisobga olinadi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Inventarizatsiyada hisob bo'yicha guruch 52 kg, haqiqatda 49 kg; un hisob bo'yicha 80 kg, haqiqatda 80,6 kg. Guruch narxi 18 000 so'm/kg, un narxi 7 000 so'm/kg. Natija qanday rasmiylashtiriladi?",
+   "a": [
+    "54 000 so'm kamomad va 4 200 so'm ortiqcha alohida aks ettiriladi",
+    "49 800 so'm sof kamomad sifatida bitta yozuvda aks ettiriladi",
+    "43 200 so'm kamomad, chunki un ortiqchasi guruch kamomadini qoplaydi",
+    "54 000 so'm kamomad, un ortiqchasi esa hisobga olinmaydi"
+   ],
+   "e": "Guruch va un o'xshash nomdagi tovarlar emas, shuning uchun 3 × 18 000 kamomad va 0,6 × 7 000 ortiqcha o'zaro qoplanmaydi."
+  },
+  {
+   "b": "Hisob va birlamchi hujjatlar",
+   "q": "Moddiy javobgar shaxsning tovar hisobotini tuzish bosqichlarini to'g'ri tartiblang: 1) chiqim hujjatlarini yozib, jami chiqimni chiqarish; 2) boshlang'ich qoldiqni oldingi hisobotdan ko'chirish; 3) hujjatlarni ilova qilib, hisobotni buxgalteriyaga topshirish; 4) kirim hujjatlarini sana tartibida yozib, jami kirimni chiqarish; 5) oxirgi qoldiqni hisoblash.",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Hisobot boshlang'ich qoldiqdan boshlanadi, keyin kirim va chiqim jamlanib, oxirgi qoldiq chiqariladi va hujjatlar bilan topshiriladi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Retsepturadagi \"brutto\" massasi nimani anglatadi?",
+   "a": [
+    "Birlamchi ishlov berilmagan, chiqindilari bilan birga olingan xomashyo massasi",
+    "Birlamchi ishlovdan keyin chiqindisi ajratilgan yarim tayyor mahsulot massasi",
+    "Issiqlik ishlovidan keyin bir porsiyaga solinadigan tayyor mahsulot massasi",
+    "Xomashyoning qadoq (tara) bilan birga tortilgan umumiy massasi"
+   ],
+   "e": "Brutto — tozalash va kesishdan oldingi, chiqindilarni ham o'z ichiga olgan xomashyo massasi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Retsepturadagi \"netto\" massasi qaysi bosqichdagi mahsulot massasiga to'g'ri keladi?",
+   "a": [
+    "Sovuq (birlamchi) ishlovdan keyingi, chiqindisiz mahsulot massasi",
+    "Issiqlik ishlovidan keyingi porsiyalangan mahsulot massasi",
+    "Omborga qabul qilingan, qadoqsiz xomashyo massasi",
+    "Tayyor taomning garnir va sous bilan umumiy massasi"
+   ],
+   "e": "Netto — tozalash, kesish kabi sovuq ishlovdan keyin chiqindisi ajratilgan, issiqlik ishloviga tayyor mahsulot massasi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Xomashyoning sovuq ishlovdagi chiqindi foizi qaysi massaga nisbatan hisoblanadi?",
+   "a": [
+    "Brutto massasiga",
+    "Netto massasiga",
+    "Tayyor mahsulot massasiga",
+    "Chiqindi massasining o'ziga"
+   ],
+   "e": "Chiqindi foizi = (brutto − netto) / brutto × 100, ya'ni brutto massasiga nisbatan."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Issiqlik ishlovidagi yo'qotish foizi odatda qaysi massaga nisbatan belgilanadi?",
+   "a": [
+    "Issiqlik ishloviga tushadigan netto massasiga",
+    "Ishlov berilmagan xomashyoning brutto massasiga",
+    "Issiqlik ishlovidan chiqqan tayyor massaga",
+    "Brutto va netto massalari yig'indisiga"
+   ],
+   "e": "Issiqlik ishlovida yo'qotish netto (yarim tayyor mahsulot) massasiga nisbatan foizda ifodalanadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "10 kg kartoshka (brutto) tozalandi, chiqindi me'yori 25 %. Netto massasi qancha?",
+   "a": [
+    "7,5 kg",
+    "8,0 kg",
+    "2,5 kg",
+    "12,5 kg"
+   ],
+   "e": "Netto = 10 × (100 − 25) / 100 = 7,5 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Retseptura bo'yicha 9 kg netto sabzi kerak, chiqindi me'yori 25 %. Ombordan qancha brutto sabzi olinishi kerak?",
+   "a": [
+    "12 kg",
+    "11,25 kg",
+    "6,75 kg",
+    "10,8 kg"
+   ],
+   "e": "Brutto = 9 × 100 / (100 − 25) = 12 kg; 9 × 1,25 ko'paytirish esa tipik xato."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovida 12 kg piyoz tozalanib, 10,2 kg netto olindi. Haqiqiy chiqindi foizi qancha?",
+   "a": [
+    "15 %",
+    "17,6 %",
+    "85 %",
+    "1,8 %"
+   ],
+   "e": "Chiqindi foizi = (12 − 10,2) / 12 × 100 = 15 %."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "5 kg netto mol go'shti qaynatildi, issiqlik ishlovidagi yo'qotish 38 %. Tayyor go'sht massasi qancha?",
+   "a": [
+    "3,1 kg",
+    "3,62 kg",
+    "1,9 kg",
+    "3,38 kg"
+   ],
+   "e": "Tayyor massa = 5 × (100 − 38) / 100 = 3,1 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Banket uchun 1,5 kg qaynatilgan (tayyor) go'sht kerak, qaynatishdagi yo'qotish 40 %. Qancha netto go'sht qaynatilishi kerak?",
+   "a": [
+    "2,5 kg",
+    "2,1 kg",
+    "0,9 kg",
+    "3,75 kg"
+   ],
+   "e": "Netto = 1,5 × 100 / (100 − 40) = 2,5 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "100 porsiya qovurilgan kartoshka tayyorlanadi, bir porsiya chiqishi 150 g. Qovurishda yo'qotish 25 %, tozalashdagi chiqindi 20 %. Qancha brutto kartoshka kerak?",
+   "a": [
+    "25 kg",
+    "22,5 kg",
+    "27,27 kg",
+    "20 kg"
+   ],
+   "e": "Tayyor 15 kg; netto = 15 / 0,75 = 20 kg; brutto = 20 / 0,8 = 25 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovida 40 kg baliqdan 26 kg netto olindi. Netto bo'yicha chiqish koeffitsiyenti qancha?",
+   "a": [
+    "0,65",
+    "0,35",
+    "1,54",
+    "0,74"
+   ],
+   "e": "Chiqish koeffitsiyenti = netto / brutto = 26 / 40 = 0,65."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Brutto 20 kg xomashyodan 4,4 kg chiqindi ajraldi, issiqlik ishlovidan keyin 12,48 kg tayyor mahsulot olindi. Issiqlik ishlovidagi yo'qotish foizi (netto ga nisbatan) qancha?",
+   "a": [
+    "20 %",
+    "15,6 %",
+    "22 %",
+    "25 %"
+   ],
+   "e": "Netto = 15,6 kg, yo'qotish = 3,12 kg, 3,12 / 15,6 × 100 = 20 %."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Pishirishda guruch massasi 2,4 marta ortadi. 6 kg pishgan guruch olish uchun qancha quruq guruch kerak?",
+   "a": [
+    "2,5 kg",
+    "14,4 kg",
+    "3,6 kg",
+    "2,4 kg"
+   ],
+   "e": "Quruq guruch = 6 / 2,4 = 2,5 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Kartoshka chiqindisi sentabrda 25 %, martda 40 % ga teng. 30 kg netto kartoshka uchun martda sentabrga nisbatan qancha ko'p brutto kerak bo'ladi?",
+   "a": [
+    "10 kg",
+    "4,5 kg",
+    "12 kg",
+    "7,5 kg"
+   ],
+   "e": "Martda 30 / 0,6 = 50 kg, sentabrda 30 / 0,75 = 40 kg, farq 10 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Suyakli mol go'shtini bo'laklarga ajratishda suyak 26 %, pay va tozalash chiqindisi 2 % ni tashkil etadi. 50 kg go'shtdan qancha suyaksiz go'sht (netto) olinadi?",
+   "a": [
+    "36 kg",
+    "37 kg",
+    "39 kg",
+    "14 kg"
+   ],
+   "e": "Netto = 50 × (100 − 26 − 2) / 100 = 36 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "40 porsiya uchun har porsiyaga 160 g netto tovuq kerak, tovuqni ishlashdagi chiqindi 30 %. Qancha brutto tovuq olish kerak?",
+   "a": [
+    "9,14 kg",
+    "8,32 kg",
+    "6,4 kg",
+    "9,6 kg"
+   ],
+   "e": "Netto 6,4 kg; brutto = 6,4 / 0,7 ≈ 9,14 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "30 kg lavlagi (brutto) ishlandi: tozalash chiqindisi 20 %, qaynatishdagi yo'qotish 5 %. Tayyor lavlagi massasi qancha?",
+   "a": [
+    "22,8 kg",
+    "22,5 kg",
+    "24 kg",
+    "22,86 kg"
+   ],
+   "e": "Netto = 30 × 0,8 = 24 kg, tayyor = 24 × 0,95 = 22,8 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovida 25 kg kartoshkadan 18,5 kg netto olindi, me'yoriy chiqindi 25 %. Natija qanday baholanadi?",
+   "a": [
+    "Haqiqiy chiqindi 26 %, me'yordan 1 foiz punkt ortiq",
+    "26 % chiqindi — me'yordan bir punkt past, tejamkor ishlov",
+    "Chiqindi 35,1 % bo'lib, belgilangan me'yor 10 punktga oshgan",
+    "74 % — xomashyoning asosiy qismi yo'qotilgan"
+   ],
+   "e": "Chiqindi = (25 − 18,5) / 25 × 100 = 26 %, bu 25 % me'yordan 1 punkt ortiq."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "10 kg suyakli go'sht: chiqindi (suyak) 26 %, issiqlik ishlovidagi yo'qotish 38 %. Tayyor mahsulotning brutto ga nisbatan chiqish koeffitsiyenti taxminan qancha?",
+   "a": [
+    "0,46",
+    "0,36",
+    "0,62",
+    "0,74"
+   ],
+   "e": "0,74 × 0,62 ≈ 0,46; foizlarni oddiy ayirish (1 − 0,26 − 0,38 = 0,36) xato, chunki ularning asosi har xil."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Issiqlik ishlovidagi massa yo'qotishiga ta'sir etuvchi omillarni tanlang: 1) issiqlik ishlov usuli (qaynatish, qovurish); 2) mahsulot bo'lagining kattaligi; 3) xomashyoning xarid narxi; 4) ishlov davomiyligi va harorati; 5) xomashyo yetkazib beruvchining nomi; 6) xomashyoning kimyoviy tarkibi (namlik, yog').",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6",
+    "2, 4, 6"
+   ],
+   "e": "Yo'qotish usul, bo'lak o'lchami, rejim va mahsulot tarkibiga bog'liq, narx va yetkazib beruvchi nomi esa bevosita ta'sir qilmaydi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Quyidagilardan sovuq ishlovdagi chiqindiga kiradiganlarini tanlang: 1) kartoshka po'sti va ko'zchalari; 2) qaynatishda bug'langan namlik; 3) piyozning quruq po'sti va ildiz tubi; 4) baliqning tangachasi va ichak-chavog'i; 5) qovurishda ajralib chiqqan yog' va sharbat.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 3",
+    "1, 3, 5",
+    "2, 4, 5"
+   ],
+   "e": "Po'st, tangacha, ichak-chavoq sovuq ishlov chiqindisi; namlik bug'lanishi va sharbat ajralishi issiqlik ishlovidagi yo'qotishdir."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Quyidagi formulalardan to'g'rilarini tanlang (B — brutto, N — netto, T — tayyor massa, c — chiqindi %, t — issiqlik yo'qotishi %): 1) N = B × (100 − c) / 100; 2) B = N × 100 / (100 − c); 3) B = N × (100 + c) / 100; 4) T = N × (100 − t) / 100; 5) c = (B − N) / N × 100.",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Chiqindi foizi brutto ga, yo'qotish netto ga nisbatan olinadi; 3- va 5-formulalar asosni noto'g'ri tanlaydi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Brutto 20 kg sabzi, chiqindi 20 %. Quyidagi tasdiqlardan to'g'rilarini tanlang: 1) netto 16 kg; 2) chiqindi massasi 4 kg; 3) netto 16,67 kg; 4) netto bo'yicha chiqish koeffitsiyenti 0,8; 5) chiqindi massasi netto ning 25 % iga teng.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 4",
+    "2, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Netto 16 kg, chiqindi 4 kg, koeffitsiyent 0,8 va 4 / 16 = 25 %, shuning uchun to'rtala tasdiq to'g'ri."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Tushunchalarni ta'rifi bilan moslashtiring: 1) brutto; 2) netto; 3) chiqish; 4) chiqindi va a) tayyor taomning bir porsiyadagi massasi; b) sovuq ishlovda ajratiladigan yeyilmaydigan yoki ishlatilmaydigan qism; c) ishlov berilmagan xomashyo massasi; d) sovuq ishlovdan keyingi mahsulot massasi.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Brutto — xom massa, netto — tozalangan massa, chiqish — tayyor porsiya massasi, chiqindi — ajratilgan qism."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Xomashyoni uning sovuq ishlovdagi asosiy chiqindisi bilan moslashtiring: 1) kartoshka; 2) baliq; 3) suyakli mol go'shti; 4) piyoz va a) suyak va pay; b) quruq po'st va ildiz tubi; c) po'st va ko'zchalar; d) tangacha, ichak-chavoq, bosh.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Har bir xomashyoning tabiiy tuzilishiga ko'ra chiqindisi farq qiladi: kartoshkada po'st, baliqda tangacha va ichak, go'shtda suyak, piyozda quruq po'st."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Formulani u hisoblaydigan kattalik bilan moslashtiring: 1) (B − N) / B × 100; 2) N / B; 3) N × (100 − t) / 100; 4) N × 100 / (100 − c) va a) brutto massa; b) chiqindi foizi; c) tayyor mahsulot massasi; d) netto bo'yicha chiqish koeffitsiyenti.",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Birinchi formula chiqindi foizini, ikkinchisi koeffitsiyentni, uchinchisi tayyor massani, to'rtinchisi brutto ni beradi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Xomashyoga ishlov berishda massa o'zgarishi bosqichlarini to'g'ri tartiblang: 1) issiqlik ishlovi; 2) tozalash (sovuq ishlov); 3) xomashyoni tortish (brutto); 4) porsiyalash va tayyor massani o'lchash; 5) netto massani tortish.",
+   "a": [
+    "3, 2, 5, 1, 4",
+    "3, 5, 2, 1, 4",
+    "2, 3, 5, 1, 4",
+    "3, 2, 1, 5, 4"
+   ],
+   "e": "Avval brutto tortiladi, tozalangach netto o'lchanadi, so'ng issiqlik ishlovi va porsiyalashda tayyor massa aniqlanadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Berilgan tayyor taom chiqishidan kerakli xomashyo miqdorini hisoblash bosqichlarini tartiblang: 1) brutto ni chiqindi foizi bo'yicha topish; 2) bir porsiya tayyor massasini porsiyalar soniga ko'paytirish; 3) netto ni issiqlik yo'qotishi bo'yicha topish; 4) brutto miqdorini talabnomaga yozish.",
+   "a": [
+    "2, 3, 1, 4",
+    "2, 1, 3, 4",
+    "3, 2, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Hisob teskari yo'nalishda boradi: umumiy tayyor massa, so'ng netto, keyin brutto aniqlanadi va talabnomaga yoziladi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovi (nazorat o'lchovi) dalolatnomasi qanday maqsadda tuziladi?",
+   "a": [
+    "Xomashyoga ishlov berishdagi haqiqiy chiqindi va yo'qotishlarni aniqlash uchun",
+    "Ombordagi xomashyoning haqiqiy qoldig'ini davriy tekshirish uchun",
+    "Tayyor taomning ta'mi va tashqi ko'rinishini baholash uchun",
+    "Yetkazib beruvchidan kelgan tovar miqdorini qabul qilish uchun"
+   ],
+   "e": "Nazorat ishlovi xomashyoni tortib, ishlab va qayta tortib, haqiqiy chiqindi va yo'qotish foizlarini belgilaydi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Netto bo'yicha chiqish koeffitsiyenti qanday aniqlanadi?",
+   "a": [
+    "Netto massaning brutto massaga nisbati sifatida",
+    "Brutto massaning netto massaga nisbati sifatida",
+    "Chiqindi og'irligining tozalangan mahsulotga nisbati sifatida",
+    "Tayyor massaning chiqindi massasiga nisbati sifatida"
+   ],
+   "e": "Koeffitsiyent = N / B bo'lib, u 1 kg xomashyodan qancha netto chiqishini ko'rsatadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Xomashyoga ishlov berishdagi massa balansi qaysi tenglama bilan to'g'ri ifodalanadi?",
+   "a": [
+    "Brutto = tayyor massa + chiqindi + issiqlik ishlovidagi yo'qotish",
+    "Brutto = netto + issiqlikda yo'qotilgan massa",
+    "Netto = brutto + chiqindi − termik yo'qotish",
+    "Tayyor massa = B − chiqindi + bug'lanish"
+   ],
+   "e": "Xomashyo massasi tayyor mahsulot, sovuq ishlov chiqindisi va issiqlik ishlovidagi yo'qotishga to'liq taqsimlanadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Quyidagilardan qaysi biri oziq-ovqat maqsadida qayta foydalaniladigan chiqindiga misol bo'ladi?",
+   "a": [
+    "Go'shtni bo'laklashda ajratilgan suyak (bulyon uchun)",
+    "Kartoshkaning tozalangan po'sti va ko'zchalari",
+    "Piyozning quruq tashqi po'sti",
+    "Baliqning tangachasi"
+   ],
+   "e": "Suyakdan bulyon tayyorlanadi, qolgan chiqindilar esa oziq-ovqat maqsadida ishlatilmaydi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Go'shtni qovurishda massa kamayishining asosiy sababi nima?",
+   "a": [
+    "Namlikning bug'lanishi, sharbat va yog'ning ajralib chiqishi",
+    "Go'shtdagi suyak va paylarning issiqlikda erib ketishi",
+    "Oqsillarning yog'ga aylanib, idishga yopishib qolishi",
+    "Ziravorlar va tuzning mahsulot massasini kamaytirishi"
+   ],
+   "e": "Qizdirilganda oqsillar denaturatsiyalanib, suv va eriydigan moddalar sharbat holida ajraladi, yog' eriydi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Retsepturalar to'plamidagi chiqindi va yo'qotish me'yorlari qanday xomashyo uchun belgilangan?",
+   "a": [
+    "Standart talablariga javob beradigan sifatli xomashyo uchun",
+    "Har qanday sifatdagi, shu jumladan nostandart xomashyo uchun",
+    "Faqat muzlatilgan va qayta ishlangan yarim tayyor mahsulot uchun",
+    "Korxona o'zi tanlagan yetkazib beruvchining xomashyosi uchun"
+   ],
+   "e": "Me'yorlar standart sifatli xomashyoga mo'ljallangan, sifat boshqacha bo'lsa haqiqiy chiqindi nazorat ishlovi bilan aniqlanadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Kartoshkaning chiqindi me'yori kuzdan bahorga qarab bosqichma-bosqich oshirib boriladi. Buning asosiy sababi nima?",
+   "a": [
+    "Uzoq saqlashda tuganak so'lib, po'sti qalinlashib, nuqsonlari ko'payadi",
+    "Bahorda kartoshkaning xarid narxi pasayib, ko'proq olish mumkin bo'ladi",
+    "Bahorda porsiya chiqishi me'yorlari kattalashtiriladi",
+    "Yangi hosil kartoshkasi tozalash mashinasida tozalanmaydi"
+   ],
+   "e": "Saqlash davomida namlik yo'qolib, po'st qalinlashadi va shikastlar ko'payadi, shuning uchun bir xil netto uchun ko'proq brutto kerak bo'ladi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "15 kg baliq (brutto) olindi, chiqindi 45 %. Har porsiyaga 125 g netto baliq ketsa, necha porsiya tayyorlash mumkin?",
+   "a": [
+    "66 porsiya",
+    "120 porsiya",
+    "54 porsiya",
+    "72 porsiya"
+   ],
+   "e": "Netto = 15 × 0,55 = 8,25 kg; 8,25 / 0,125 = 66 porsiya."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "8 kg netto tovuq go'shti dimlanganda 6 kg tayyor mahsulot olindi. Issiqlik ishlovidagi yo'qotish foizi qancha?",
+   "a": [
+    "25 %",
+    "33,3 %",
+    "75 %",
+    "14,3 %"
+   ],
+   "e": "Yo'qotish = (8 − 6) / 8 × 100 = 25 %."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Makaron qaynatilganda massasi 3 marta ortadi. 4 kg quruq makarondan 250 g lik garnir necha porsiya chiqadi?",
+   "a": [
+    "48 porsiya",
+    "16 porsiya",
+    "32 porsiya",
+    "36 porsiya"
+   ],
+   "e": "Pishgan makaron 4 × 3 = 12 kg; 12 / 0,25 = 48 porsiya."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Oshpaz 30 kg netto kartoshka uchun 25 % chiqindini netto ga nisbatan olib, brutto = 30 × 1,25 deb hisobladi. Bu xato natijasida u to'g'ri hisobga nisbatan qancha kam xomashyo oldi?",
+   "a": [
+    "2,5 kg",
+    "7,5 kg",
+    "10 kg",
+    "1,5 kg"
+   ],
+   "e": "To'g'ri brutto 30 / 0,75 = 40 kg, xato hisob 37,5 kg, farq 2,5 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "17 kg netto sabzi olish kerak, chiqindi me'yori 15 %. Bunda qancha chiqindi ajraladi?",
+   "a": [
+    "3 kg",
+    "2,55 kg",
+    "20 kg",
+    "14,45 kg"
+   ],
+   "e": "Brutto = 17 / 0,85 = 20 kg, chiqindi = 20 − 17 = 3 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Muzlatilgan baliq filesi 12 kg olindi, eritishdagi yo'qotish 5 %. Har porsiyaga 95 g eritilgan file ketsa, necha porsiya chiqadi?",
+   "a": [
+    "120 porsiya",
+    "126 porsiya",
+    "114 porsiya",
+    "132 porsiya"
+   ],
+   "e": "Eritilgan file 12 × 0,95 = 11,4 kg; 11,4 / 0,095 = 120 porsiya."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nima uchun xomashyo tannarxi kalkulyatsiyada netto emas, brutto miqdori bo'yicha hisoblanadi?",
+   "a": [
+    "Xomashyo chiqindisi bilan birga brutto massada sotib olinadi va to'lanadi",
+    "Netto massani kalkulyatsiya kartasida ko'rsatish taqiqlangan",
+    "Brutto massa doimo tayyor taom massasiga teng bo'ladi",
+    "Chiqindilar sotilib, ularning qiymati porsiyaga qo'shiladi"
+   ],
+   "e": "Korxona xomashyoni chiqindisi bilan birga kilogrammiga to'laydi, shuning uchun xarajat brutto bo'yicha olinadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Retseptura bo'yicha netto me'yor o'zgarmagan holda xomashyoning chiqindi foizi ortdi. Bu porsiya tannarxiga qanday ta'sir qiladi?",
+   "a": [
+    "Brutto me'yor ortib, porsiya tannarxi oshadi",
+    "Netto kamayib, porsiya tannarxi pasayadi",
+    "Brutto o'zgarmay, faqat chiqish massasi kamayadi",
+    "Tannarx o'zgarmaydi, chunki netto me'yor saqlangan"
+   ],
+   "e": "Bir xil netto uchun ko'proq brutto kerak bo'ladi, brutto narxi to'langani uchun tannarx oshadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Talaba sovuq ishlov chiqindisi 25 % va issiqlik yo'qotishi 40 % ni qo'shib, tayyor chiqish brutto ning 35 % i deb hisobladi. Uning xatosi nimada?",
+   "a": [
+    "Foizlar turli massalarga nisbatan olingani uchun ularni to'g'ridan-to'g'ri qo'shib bo'lmaydi",
+    "Issiqlik yo'qotishi foizi doimo chiqindi foizidan kichik bo'lishi kerak",
+    "Chiqindi foizini tayyor massaga nisbatan olish kerak edi",
+    "Ikkala foiz ham netto massasiga nisbatan olinishi kerak edi"
+   ],
+   "e": "To'g'ri chiqish 0,75 × 0,60 = 0,45 bo'ladi, chunki chiqindi brutto ga, yo'qotish esa netto ga nisbatan olinadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovida netto me'yorga mos chiqdi, lekin tayyor taom chiqishi me'yordan sezilarli kam. Muammo qaysi bosqichda yuzaga kelgan bo'lishi ehtimoli yuqori?",
+   "a": [
+    "Issiqlik ishlovi bosqichida (rejim buzilishi, haddan ortiq qovurish)",
+    "Xomashyoni ombordan qabul qilish bosqichida",
+    "Sovuq ishlovda tozalash bosqichida",
+    "Xomashyoni yetkazib beruvchidan xarid qilish bosqichida"
+   ],
+   "e": "Netto me'yorda bo'lgani uchun sovuq ishlov to'g'ri, yo'qotish esa issiqlik ishlovida ortgan."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Bir necha nazorat ishlovida haqiqiy chiqindi me'yordan doimiy ravishda past chiqmoqda. Bu holatdan qanday xulosa chiqariladi?",
+   "a": [
+    "Oshxonaga brutto me'yor bo'yicha ortiqcha xomashyo berilmoqda, mahalliy me'yorni qayta ko'rib chiqish kerak",
+    "Oshxona xodimlari xomashyoni yetarlicha tozalamayotgani uchun jazolanishi kerak",
+    "Retseptura bo'yicha netto me'yorni kamaytirib, porsiyani kichraytirish kerak",
+    "Xomashyo sifati pastligi sababli yetkazib beruvchini almashtirish kerak"
+   ],
+   "e": "Chiqindi kam bo'lsa bir xil netto uchun kamroq brutto yetadi, me'yor bo'yicha berilgan ortiqcha xomashyo nazoratsiz qoladi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovi natijasida brutto 30 kg, netto 24 kg, chiqindi 4,5 kg qayd etildi. Bu ma'lumotlar haqida to'g'ri xulosa qaysi?",
+   "a": [
+    "Massa balansi buzilgan: 1,5 kg hisobga olinmagan, tortish yoki qayd qilishni tekshirish kerak",
+    "Ma'lumotlar to'g'ri, chunki chiqindi foizi 15 % me'yor doirasida",
+    "Ma'lumotlar to'g'ri, 1,5 kg farq issiqlik ishlovidagi yo'qotishdir",
+    "Massa balansi to'g'ri, faqat chiqindi foizi netto ga nisbatan hisoblanishi kerak"
+   ],
+   "e": "Sovuq ishlovda brutto = netto + chiqindi bo'lishi kerak, 24 + 4,5 = 28,5 ≠ 30, issiqlik ishlovi esa hali bo'lmagan."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "A yetkazib beruvchi kartoshkani 5 600 so'm/kg dan, chiqindi 30 % bilan; B yetkazib beruvchi 6 300 so'm/kg dan, chiqindi 20 % bilan taklif qilmoqda. 1 kg netto narxi bo'yicha qaysi taklif arzonroq?",
+   "a": [
+    "B, chunki 1 kg netto 7 875 so'm, A da esa 8 000 so'm",
+    "A, chunki 1 kg brutto narxi B ga nisbatan 700 so'm arzon",
+    "A, chunki 1 kg netto 7 280 so'm, B da esa 7 560 so'm",
+    "Ikkalasi teng, chunki narx farqi chiqindi farqini qoplaydi"
+   ],
+   "e": "Netto narxi = brutto narx / (1 − chiqindi): 5 600 / 0,7 = 8 000 va 6 300 / 0,8 = 7 875 so'm."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Pishirish yoki ivitishda massasi ortadigan jarayonlarni tanlang: 1) guruchni qaynatish; 2) go'shtni qovurish; 3) makaronni qaynatish; 4) quritilgan mevani ivitish; 5) baliqni qaynatish; 6) no'xatni ivitib qaynatish.",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 6",
+    "1, 3, 5, 6",
+    "3, 4, 6"
+   ],
+   "e": "Yorma, makaron, quruq meva va dukkaklilar suv yutib massasi ortadi, go'sht va baliq esa issiqlikda massa yo'qotadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovi o'tkazishga asos bo'ladigan holatlarni tanlang: 1) xomashyo yangi yetkazib beruvchidan kela boshladi; 2) retsepturalar to'plamida me'yori bo'lmagan yangi mahsulot ishlatilmoqda; 3) chiqindi me'yordan doimiy ortmoqda; 4) taomning sotish narxi o'zgardi; 5) kassa hisobotida farq aniqlandi.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Nazorat ishlovi xomashyo sifati, yangi mahsulot yoki chiqindi me'yori shubha uyg'otganda o'tkaziladi, narx va kassa bilan bog'liq emas."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Bir xil brutto massada netto massaning ortishiga olib keladigan omillarni tanlang: 1) xomashyo sifatining yuqoriligi; 2) chiqindi foizining kamayishi; 3) issiqlik ishlovidagi yo'qotishning ortishi; 4) to'g'ri tozalash texnologiyasi va jihozlari; 5) uzoq saqlanib so'lgan sabzavot.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Netto sovuq ishlov natijasi bo'lib, sifat, chiqindi foizi va tozalash texnologiyasiga bog'liq; issiqlik yo'qotishi netto dan keyingi bosqich."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "10 kg kartoshkaning (brutto) chiqindi foizini olinadigan netto massa bilan moslashtiring: 1) 20 %; 2) 25 %; 3) 30 %; 4) 35 % va a) 6,5 kg; b) 7,0 kg; c) 7,5 kg; d) 8,0 kg.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Netto = 10 × (100 − c) / 100: 8,0; 7,5; 7,0; 6,5 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Issiqlik ishlovidagi yo'qotish foizini 1 kg tayyor mahsulot olish uchun kerakli netto massa bilan moslashtiring: 1) 20 %; 2) 25 %; 3) 37,5 %; 4) 50 % va a) 1,60 kg; b) 2,00 kg; c) 1,25 kg; d) 1,33 kg.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Netto = 1 / (1 − t): 1/0,8 = 1,25; 1/0,75 ≈ 1,33; 1/0,625 = 1,6; 1/0,5 = 2 kg."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Kattalikni u qaysi asosda ifodalanishi bilan moslashtiring: 1) chiqindi foizi; 2) chiqish koeffitsiyenti; 3) brutto massa; 4) issiqlik yo'qotishi foizi va a) netto massaga nisbatan foiz; b) o'lchovsiz nisbat (birdan kichik yoki katta); c) kilogramm yoki gramm; d) brutto massaga nisbatan foiz.",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Chiqindi brutto ga, yo'qotish netto ga nisbatan foizda, koeffitsiyent o'lchovsiz, massa esa kg yoki g da ifodalanadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Aniqlangan holatni uning ehtimoliy sababi bilan moslashtiring: 1) netto me'yordan kam, tayyor/netto nisbati me'yorda; 2) netto me'yorda, tayyor massa me'yordan kam; 3) brutto bo'yicha berilgan xomashyo qayta tortilganda kam chiqdi; 4) chiqindi va yo'qotish me'yorda, lekin porsiyalar soni rejadan kam va a) issiqlik ishlovi rejimi buzilgan; b) xomashyo sifati past yoki tozalash noto'g'ri; c) ombordan berishda kam tortib berilgan; d) porsiyalashda me'yordan ko'p solingan.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Har bir bosqichdagi farq o'sha bosqich muammosini ko'rsatadi: sovuq ishlov, issiqlik ishlovi, berish va porsiyalash."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Nazorat ishlovi bosqichlarini to'g'ri tartiblang: 1) issiqlik ishlovidan keyin tayyor massani tortish; 2) komissiya tayinlash; 3) dalolatnoma tuzib, haqiqiy foizlarni hisoblash; 4) xomashyoni ishlovgacha tortish; 5) sovuq ishlov berib, netto va chiqindini tortish.",
+   "a": [
+    "2, 4, 5, 1, 3",
+    "2, 5, 4, 1, 3",
+    "4, 2, 5, 1, 3",
+    "2, 4, 5, 3, 1"
+   ],
+   "e": "Komissiya xomashyoni tortadi, ishlaydi, netto va chiqindini, so'ng tayyor massani o'lchaydi va natijani dalolatnomada hisoblaydi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Chiqindi foizini aniqlash bosqichlarini to'g'ri tartiblang: 1) chiqindi massasini topish (B − N); 2) brutto massani tortish; 3) natijani 100 ga ko'paytirish; 4) chiqindi massasini brutto massaga bo'lish; 5) sovuq ishlovdan keyin netto massani tortish.",
+   "a": [
+    "2, 5, 1, 4, 3",
+    "2, 5, 1, 3, 4",
+    "5, 2, 1, 4, 3",
+    "2, 1, 5, 4, 3"
+   ],
+   "e": "Brutto va netto tortilgach, ularning farqi brutto ga bo'linib, 100 ga ko'paytiriladi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Muzlatilgan go'shtga birlamchi ishlov berish bosqichlarini to'g'ri tartiblang: 1) yuvish va quritish; 2) eritish (defrostatsiya); 3) yirik qismlarga bo'lish; 4) qismlarni suyakdan ajratish; 5) pay va chiqindidan tozalash, saralash.",
+   "a": [
+    "2, 1, 3, 4, 5",
+    "1, 2, 3, 4, 5",
+    "2, 1, 4, 3, 5",
+    "2, 3, 1, 4, 5"
+   ],
+   "e": "Go'sht avval eritiladi, yuviladi, qismlarga bo'linadi, suyakdan ajratiladi va tozalanib saralanadi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Kartoshkaga birlamchi ishlov berish bosqichlarini to'g'ri tartiblang: 1) qo'lda qo'shimcha tozalash (ko'zcha va qoldiq po'st); 2) yuvish; 3) saralash va kalibrlash; 4) kesish; 5) mashinada tozalash.",
+   "a": [
+    "3, 2, 5, 1, 4",
+    "2, 3, 5, 1, 4",
+    "3, 2, 1, 5, 4",
+    "3, 5, 2, 1, 4"
+   ],
+   "e": "Kartoshka saralanadi, yuviladi, mashinada tozalanadi, qo'lda tozalab olinadi va kesiladi."
+  },
+  {
+   "b": "Brutto-netto va chiqim",
+   "q": "Haqiqiy chiqindi me'yordan oshganda ko'riladigan choralarni to'g'ri tartiblang: 1) nazorat ishlovi o'tkazib, haqiqiy foizni aniqlash; 2) sababini (xomashyo sifati, texnologiya) tahlil qilish; 3) yetkazib beruvchiga da'vo bildirish yoki texnologiyani tuzatish; 4) sarf hisobotida me'yordan ortiq chiqindi belgilarini aniqlash; 5) natijani takroriy nazorat ishlovi bilan tekshirish.",
+   "a": [
+    "4, 1, 2, 3, 5",
+    "1, 4, 2, 3, 5",
+    "4, 2, 1, 3, 5",
+    "4, 1, 3, 2, 5"
+   ],
+   "e": "Muammo belgisi aniqlangach o'lchov bilan tasdiqlanadi, sababi tahlil qilinib bartaraf etiladi va natija qayta tekshiriladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Umumiy ovqatlanish korxonasida taomlar uchun xomashyo sarfi me'yorlarini belgilovchi asosiy me'yoriy-texnologik hujjat qaysi?",
+   "a": [
+    "Taom va kulinariya mahsulotlari retsepturalari to'plami",
+    "Korxonaning tovar hisoboti va unga ilovalar",
+    "Menyu-talabnoma va talabnoma-yuk xatlari",
+    "Kalkulyatsiya kartalari jurnali"
+   ],
+   "e": "Xomashyoning brutto, netto me'yorlari va taom chiqishi retsepturalar to'plamida belgilanadi, boshqa hujjatlar unga tayanadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retsepturalar to'plamida mavjud bo'lmagan yangi (firma) taom uchun korxonada qaysi hujjat ishlab chiqiladi?",
+   "a": [
+    "Texnik-texnologik karta",
+    "Kalkulyatsiya kartasi",
+    "Menyu-talabnoma",
+    "Nazorat ishlovi dalolatnomasi"
+   ],
+   "e": "Yangi taomning retsepturasi, texnologiyasi va sifat talablari texnik-texnologik kartada belgilanib, rahbar tomonidan tasdiqlanadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retsepturada ko'rsatilgan taom \"chiqishi\" nimani bildiradi?",
+   "a": [
+    "Bir porsiya tayyor taomning massasi yoki hajmi",
+    "Bir porsiya uchun olinadigan xomashyoning brutto massasi",
+    "Sovuq ishlovdan keyingi xomashyo massasi",
+    "Taomni tayyorlash uchun sarflanadigan umumiy vaqt"
+   ],
+   "e": "Chiqish — iste'molchiga beriladigan tayyor porsiyaning g yoki ml dagi miqdori."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura bo'yicha xomashyo me'yorini boshqa porsiyalar soniga qayta hisoblash koeffitsiyenti qanday topiladi?",
+   "a": [
+    "Kerakli porsiyalar sonini retseptura mo'ljallangan porsiyalar soniga bo'lib",
+    "Retseptura mo'ljallangan porsiyalar sonini kerakli porsiyalar soniga bo'lib",
+    "Kerakli porsiyalar soniga retseptura porsiyalari sonini qo'shib",
+    "Porsiya chiqishini porsiyalar soniga ko'paytirib"
+   ],
+   "e": "K = kerakli porsiyalar soni / retseptura porsiyalari soni, har bir me'yor shu koeffitsiyentga ko'paytiriladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Palov retsepturasida bir porsiyaga sabzi brutto 130 g belgilangan. 60 porsiya uchun ombordan qancha sabzi olinadi?",
+   "a": [
+    "7,8 kg",
+    "78 kg",
+    "0,78 kg",
+    "6,5 kg"
+   ],
+   "e": "60 × 130 g = 7 800 g = 7,8 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura 100 porsiyaga mo'ljallangan bo'lib, unda un 6 kg ko'rsatilgan. 35 porsiya uchun qancha un kerak?",
+   "a": [
+    "2,1 kg",
+    "0,21 kg",
+    "21 kg",
+    "1,71 kg"
+   ],
+   "e": "6 × 35 / 100 = 2,1 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura 250 g chiqishli porsiya uchun 80 g netto go'sht ko'zda tutadi. Korxona chiqishni 300 g ga oshirdi. Bir porsiyaga netto go'sht qancha bo'ladi?",
+   "a": [
+    "96 g",
+    "66,7 g",
+    "130 g",
+    "100 g"
+   ],
+   "e": "80 × 300 / 250 = 96 g."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura 250 g chiqishli 100 porsiyaga suyakli go'sht 21 kg ko'zda tutadi. 300 g chiqishli 60 porsiya uchun qancha go'sht kerak?",
+   "a": [
+    "15,12 kg",
+    "12,6 kg",
+    "25,2 kg",
+    "10,5 kg"
+   ],
+   "e": "K = (60 × 300) / (100 × 250) = 0,72; 21 × 0,72 = 15,12 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Salat retsepturasi 1 kg tayyor mahsulotga tuzilgan, unda bodring 700 g. 150 g dan 35 porsiya salat uchun qancha bodring kerak?",
+   "a": [
+    "3,675 kg",
+    "24,5 kg",
+    "1,05 kg",
+    "5,25 kg"
+   ],
+   "e": "Jami chiqish 35 × 0,15 = 5,25 kg; bodring 0,7 × 5,25 = 3,675 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Bir porsiyaga go'sht 150 g, guruch 120 g ketadi. Omborda go'sht 12 kg, guruch 15 kg bor. Mavjud xomashyodan maksimal necha porsiya tayyorlash mumkin?",
+   "a": [
+    "80 porsiya",
+    "125 porsiya",
+    "100 porsiya",
+    "205 porsiya"
+   ],
+   "e": "Go'sht 12 / 0,15 = 80, guruch 15 / 0,12 = 125 porsiyaga yetadi, cheklovchi xomashyo go'sht."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retsepturada bir porsiyaga piyoz brutto 47 g, chiqindi 16 %. Bir porsiyaga netto piyoz qancha?",
+   "a": [
+    "39,5 g",
+    "40,5 g",
+    "54,5 g",
+    "31,0 g"
+   ],
+   "e": "47 × 0,84 ≈ 39,5 g; 47 / 1,16 ≈ 40,5 g esa foiz asosini noto'g'ri olish natijasi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Taom chiqishi 300 g: garnir 150 g, sous 50 g, qolgani qaynatilgan go'sht. Qaynatishda yo'qotish 40 % bo'lsa, bir porsiyaga qancha netto go'sht kerak?",
+   "a": [
+    "166,7 g",
+    "140 g",
+    "100 g",
+    "250 g"
+   ],
+   "e": "Tayyor go'sht 300 − 150 − 50 = 100 g; netto = 100 / 0,6 ≈ 166,7 g."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Almashtirish me'yoriga ko'ra 1 dona tuxum o'rniga 40 g melanj ishlatiladi. Har biriga 2 dona tuxumdan 200 porsiya omlet uchun qancha melanj kerak?",
+   "a": [
+    "16 kg",
+    "8 kg",
+    "160 kg",
+    "10 kg"
+   ],
+   "e": "200 × 2 = 400 dona; 400 × 40 g = 16 000 g = 16 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Sho'rvaga 80 porsiya × 75 g, pyurega 50 porsiya × 150 g netto kartoshka kerak, chiqindi 25 %. Ombordan qancha brutto kartoshka olinadi?",
+   "a": [
+    "18 kg",
+    "16,875 kg",
+    "13,5 kg",
+    "10,125 kg"
+   ],
+   "e": "Netto 6 + 7,5 = 13,5 kg; brutto = 13,5 / 0,75 = 18 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura 10 porsiyaga tuzilgan, oshxonaga 45 porsiya buyurtma tushdi. Qayta hisoblash koeffitsiyenti qancha?",
+   "a": [
+    "4,5",
+    "0,22",
+    "45",
+    "3,5"
+   ],
+   "e": "K = 45 / 10 = 4,5."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "1 litr sous retsepturasida un 50 g. 120 porsiya taomga har biriga 50 g sous berilsa, sous uchun qancha un kerak?",
+   "a": [
+    "300 g",
+    "3 000 g",
+    "600 g",
+    "250 g"
+   ],
+   "e": "Sous 120 × 0,05 = 6 l; un 6 × 50 = 300 g."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Oshxonada 18,5 kg netto go'sht bor, bir porsiyaga 120 g netto ketadi. Necha to'liq porsiya chiqadi va qancha go'sht ortib qoladi?",
+   "a": [
+    "154 porsiya, 20 g ortadi",
+    "154 porsiya, 80 g ortadi",
+    "155 porsiya, 100 g yetmaydi",
+    "150 porsiya chiqib, yarim kilogramm qoladi"
+   ],
+   "e": "18 500 / 120 = 154 to'liq porsiya, 154 × 120 = 18 480 g, ortgan qism 20 g."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "10 kg go'sht retseptura bo'yicha 300 g chiqishli 100 porsiyaga mo'ljallangan. Shu go'shtdan 250 g chiqishli porsiyalar tayyorlansa, necha porsiya chiqadi?",
+   "a": [
+    "120 porsiya",
+    "83 porsiya",
+    "100 porsiya",
+    "125 porsiya"
+   ],
+   "e": "Porsiyalar soni chiqishga teskari proporsional: 100 × 300 / 250 = 120."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Sho'rva retsepturasi 1 000 g tayyor mahsulotga go'sht brutto 200 g ko'zda tutadi. 400 g dan 75 porsiya sho'rva uchun qancha go'sht kerak?",
+   "a": [
+    "6 kg",
+    "15 kg",
+    "8 kg",
+    "3 kg"
+   ],
+   "e": "Jami chiqish 75 × 0,4 = 30 kg; go'sht 30 × 0,2 = 6 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Omlet retsepturasi bir porsiyaga 2 dona tuxum va 30 ml sut. 75 porsiya uchun xomashyo qancha?",
+   "a": [
+    "150 dona tuxum va 2,25 l sut",
+    "Tuxum 150 dona, sut esa 22,5 litr",
+    "75 ta tuxum hamda 2 250 ml sut",
+    "150 tuxum, 225 ml sut"
+   ],
+   "e": "75 × 2 = 150 dona tuxum, 75 × 30 ml = 2 250 ml = 2,25 l sut."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Texnologik kartada ko'rsatiladigan ma'lumotlarni tanlang: 1) xomashyo nomi, brutto va netto me'yori; 2) tayyorlash texnologiyasi; 3) tayyor taom chiqishi; 4) yetkazib beruvchi rekvizitlari; 5) sifat (organoleptik) talablari; 6) omborchining imzosi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5"
+   ],
+   "e": "Texnologik karta me'yor, texnologiya, chiqish va sifat talablarini belgilaydi, yetkazib beruvchi va omborchi ma'lumoti unga kirmaydi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Xomashyo miqdorini qayta hisoblash talab etiladigan holatlarni tanlang: 1) porsiyalar soni o'zgarganda; 2) porsiya chiqishi o'zgarganda; 3) xomashyo almashtiruvchi mahsulot bilan almashtirilganda; 4) kassir almashtirilganda; 5) xomashyoning chiqindi foizi o'zgarganda.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 2, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Porsiya soni, chiqish, almashtirish va chiqindi foizi xomashyo miqdoriga ta'sir qiladi, xodim almashinuvi esa ta'sir etmaydi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "250 g chiqishli 100 porsiyaga mo'ljallangan retseptura 250 g chiqishli 40 porsiyaga qayta hisoblanmoqda. To'g'ri tasdiqlarni tanlang: 1) qayta hisoblash koeffitsiyenti 0,4; 2) har bir xomashyo me'yori 0,4 ga ko'paytiriladi; 3) brutto ham, netto ham bir xil koeffitsiyentda o'zgaradi; 4) bir porsiya chiqishi 0,4 marta kamayadi; 5) jami tayyor mahsulot 10 kg bo'ladi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 2, 3",
+    "2, 3, 4"
+   ],
+   "e": "Porsiya chiqishi o'zgarmaydi, faqat porsiyalar soni 0,4 marta kamayadi; jami chiqish 40 × 0,25 = 10 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Mahsulotlarni almashtirishga oid to'g'ri qoidalarni tanlang: 1) ekvivalent miqdor almashtirish me'yorlari jadvali bo'yicha olinadi; 2) taomning sifati va ozuqaviy qiymati saqlanishi kerak; 3) istalgan mahsulot teng massada almashtirilishi mumkin; 4) almashtirish hujjatlarda qayd etiladi; 5) narx farqi kalkulyatsiyada hisobga olinadi.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 4, 5"
+   ],
+   "e": "Almashtirish jadval bo'yicha, sifatni saqlagan holda va hujjatlashtirilib bajariladi; teng massada istalgancha almashtirish mumkin emas."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Hujjatni uning mazmuni bilan moslashtiring: 1) retsepturalar to'plami; 2) texnologik karta; 3) texnik-texnologik karta; 4) kalkulyatsiya kartasi va a) korxonada ma'lum taom uchun to'plam asosida tuziladigan me'yor va texnologiya; b) yangi, to'plamda yo'q taomning tasdiqlangan me'yor va talablari; c) xomashyo qiymati va taomning sotish narxi hisobi; d) taomlarning tarmoq bo'yicha umumiy me'yoriy retsepturalari.",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "To'plam umumiy me'yorlarni, texnologik karta korxona taomini, TTK yangi taomni, kalkulyatsiya kartasi esa narxni belgilaydi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Qayta hisoblash holatini koeffitsiyent bilan moslashtiring: 1) 100 porsiyadan 40 porsiyaga; 2) 250 g chiqishdan 300 g chiqishga; 3) 10 porsiyadan 45 porsiyaga; 4) 1 kg chiqishdan 200 g li 35 porsiyaga va a) 4,5; b) 7; c) 0,4; d) 1,2.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "40/100 = 0,4; 300/250 = 1,2; 45/10 = 4,5; 35 × 0,2 / 1 = 7."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura asosini n porsiyaga qayta hisoblash formulasi bilan moslashtiring (m — bir porsiya chiqishi, kg): 1) 1 porsiyaga; 2) 100 porsiyaga; 3) 1 kg chiqishga; 4) 10 porsiyaga va a) me'yor × n / 10; b) me'yor × n × m; c) me'yor × n; d) me'yor × n / 100.",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Me'yor retseptura asosiga bo'linib, kerakli porsiyalar soniga yoki jami chiqishga ko'paytiriladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura bo'yicha n porsiyaga xomashyo miqdorini aniqlash bosqichlarini tartiblang: 1) jami brutto ni talabnomaga yozish; 2) retsepturadan bir porsiya brutto me'yorini olish; 3) porsiya chiqishi o'zgargan bo'lsa, me'yorni koeffitsiyent bilan tuzatish; 4) porsiyalar soniga ko'paytirish; 5) grammni kilogrammga o'tkazish.",
+   "a": [
+    "2, 3, 4, 5, 1",
+    "2, 4, 3, 5, 1",
+    "3, 2, 4, 5, 1",
+    "2, 3, 4, 1, 5"
+   ],
+   "e": "Me'yor olinib, chiqishga moslashtiriladi, porsiyalar soniga ko'paytirilib kg ga o'tkaziladi va talabnomaga yoziladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Yangi taom uchun texnik-texnologik karta ishlab chiqish bosqichlarini tartiblang: 1) taomni sinov uchun tayyorlash; 2) retsepturani loyihalash; 3) tortishlar orqali chiqindi, yo'qotish va chiqishni aniqlash; 4) kartani rahbar tomonidan tasdiqlash; 5) organoleptik baholash (degustatsiya).",
+   "a": [
+    "2, 1, 3, 5, 4",
+    "1, 2, 3, 5, 4",
+    "2, 1, 5, 3, 4",
+    "2, 3, 1, 5, 4"
+   ],
+   "e": "Retseptura loyihalanib, sinov tayyorlanadi, tortish orqali me'yorlar va sifat baholanadi, so'ng karta tasdiqlanadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Korxona retsepturadagi xomashyo me'yorini o'zboshimchalik bilan kamaytirishi mumkinmi?",
+   "a": [
+    "Yo'q, me'yor o'zgarishi texnologik hujjatda asoslanib, belgilangan tartibda tasdiqlanishi kerak",
+    "Ha, agar oshpaz taomning ta'mi o'zgarmasligiga kafolat bersa",
+    "Ha, faqat xomashyo narxi oshgan davrda vaqtincha",
+    "Yo'q, retseptura me'yorlari hech qachon o'zgartirilmaydi"
+   ],
+   "e": "Me'yorlar faqat texnologik hujjat (TTK yoki tasdiqlangan karta) asosida rasmiy o'zgartiriladi, o'zboshimcha kamaytirish taqiqlanadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura hisoblarida \"mahsulotlarni almashtirish\" deganda nima tushuniladi?",
+   "a": [
+    "Yetishmagan mahsulot o'rniga me'yoriy jadval bo'yicha ekvivalent miqdordagi boshqa mahsulotni ishlatish",
+    "Retsepturadagi barcha mahsulotlarni arzonroq analoglari bilan teng massada almashtirish",
+    "Bir taom retsepturasini boshqa taom retsepturasi bilan almashtirib qo'llash",
+    "Ombordagi eskirgan mahsulotni yangi kelgan mahsulot bilan almashtirib qo'yish"
+   ],
+   "e": "Almashtirish taom sifatini saqlagan holda jadvalda belgilangan ekvivalent nisbatda bajariladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Tarqatish liniyasida porsiya massasiga rioya qilinishini tekshirish uchun qaysi usul qo'llaniladi?",
+   "a": [
+    "Tasodifiy tanlangan porsiyalarni nazorat tortish",
+    "Oshpazning porsiyani ko'z bilan baholashi",
+    "Kun oxiridagi kassa tushumini sanash",
+    "Ombor qoldig'ini inventarizatsiya qilish"
+   ],
+   "e": "Nazorat tortishida porsiyalar tortilib, ularning o'rtacha massasi retseptura chiqishi bilan solishtiriladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retsepturadagi brutto va netto me'yorlari hisobda qanday maqsadda ishlatiladi?",
+   "a": [
+    "Brutto ombordan berish va kalkulyatsiya uchun, netto esa taomni tayyorlash texnologiyasi uchun",
+    "Netto ombordan berish va kalkulyatsiya uchun, brutto esa tayyorlash texnologiyasi uchun",
+    "Ikkalasi ham faqat taomning kaloriyaligini hisoblash uchun",
+    "Brutto faqat inventarizatsiya, netto faqat brakeraj uchun"
+   ],
+   "e": "Xomashyo brutto holida beriladi va to'lanadi, netto esa oshpaz ishlatadigan tozalangan mahsulot miqdorini belgilaydi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retsepturalar to'plamida retsepturalar ko'pincha qaysi asosda beriladi?",
+   "a": [
+    "Bir porsiya, 10 yoki 100 porsiya, yoki 1 kg (10 kg) tayyor mahsulotga",
+    "Faqat bir kunlik ishlab chiqarish hajmiga",
+    "Faqat 1 kg brutto xomashyoga nisbatan",
+    "Faqat korxona o'rindiqlari soniga"
+   ],
+   "e": "Retseptura porsiya yoki massa birligiga tuziladi, kerakli hajmga koeffitsiyent orqali o'tkaziladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Lag'mon retsepturasida bir porsiya xamir uchun un 110 g belgilangan. 85 porsiya uchun qancha un kerak?",
+   "a": [
+    "9,35 kg",
+    "93,5 kg",
+    "0,935 kg",
+    "7,73 kg"
+   ],
+   "e": "85 × 110 g = 9 350 g = 9,35 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Bir porsiya manti 4 dona, har donaga 25 g netto qiyma ketadi. 120 porsiya uchun suyakli go'sht (suyak chiqindisi 26 %) qancha olinadi?",
+   "a": [
+    "16,22 kg",
+    "15,12 kg",
+    "12 kg",
+    "3,12 kg"
+   ],
+   "e": "Netto 120 × 4 × 25 = 12 kg; brutto = 12 / 0,74 ≈ 16,22 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Kompot retsepturasi 1 000 ml ga quritilgan meva 40 g va shakar 100 g. 200 ml dan 150 stakan kompot uchun xomashyo qancha?",
+   "a": [
+    "Meva 1,2 kg, shakar 3 kg",
+    "6 kg quruq meva va 15 kg qand",
+    "Quritilgan meva 120 g, shakar 300 g",
+    "Meva 1,2 kg, shakarning o'zi 30 kg"
+   ],
+   "e": "Jami 150 × 0,2 = 30 l; meva 30 × 40 = 1 200 g, shakar 30 × 100 = 3 000 g."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Omborda 20 kg kartoshka (brutto) bor, chiqindi 30 %. Pyurening bir porsiyasiga 150 g netto kartoshka ketsa, necha to'liq porsiya tayyorlash mumkin?",
+   "a": [
+    "93 porsiya",
+    "133 porsiya",
+    "173 porsiya",
+    "40 porsiya"
+   ],
+   "e": "Netto 20 × 0,7 = 14 kg; 14 / 0,15 ≈ 93 porsiya."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Nazorat tortishida beshta porsiyaning o'rtacha massasi 280 g chiqdi, retseptura chiqishi 300 g. Bu natija qanday baholanadi?",
+   "a": [
+    "Porsiyalar me'yordan taxminan 6,7 % kam, iste'molchi huquqi buzilmoqda",
+    "Porsiyalar me'yordan 20 % kam, bu ruxsat etilgan chegarada",
+    "Porsiyalar me'yorda, chunki farq garnir hisobiga qoplanadi",
+    "Porsiyalar me'yordan 7,1 % ko'p, xomashyo ortiqcha sarflanmoqda"
+   ],
+   "e": "(300 − 280) / 300 ≈ 6,7 % kam solinmoqda, bu iste'molchi zarariga ishlash belgisi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Korxona porsiya chiqishini 300 g dan 250 g ga kamaytirdi, lekin sotish narxini va xomashyo berishni o'zgartirmadi. Buning oqibati qanday?",
+   "a": [
+    "Iste'molchi kam mahsulotga to'liq narx to'laydi, oshxonada esa hisobga olinmagan xomashyo ortiqchasi to'planadi",
+    "Porsiya tannarxi oshib, korxona zarar ko'radi",
+    "Xomashyo kamroq berilgani uchun ombor qoldig'i ortadi",
+    "Hisobda nomuvofiqlik yuzaga kelmaydi, faqat taomning tashqi ko'rinishi o'zgaradi"
+   ],
+   "e": "Chiqish kamaygan, lekin xomashyo eski me'yorda berilgani uchun ortiqcha xomashyo nazoratsiz qoladi va iste'molchi zarar ko'radi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Oshxonaga xomashyo xato ravishda netto me'yori bo'yicha berildi. Buning amaliy oqibati qaysi?",
+   "a": [
+    "Tozalashdan keyin xomashyo yetishmay, porsiyalar me'yordan kam chiqadi",
+    "Xomashyo ortiqcha bo'lib, oshxonada hisobsiz qoldiq to'planadi",
+    "Taom tannarxi oshib, sotish narxi qayta hisoblanadi",
+    "Porsiyalar me'yorda chiqadi, chunki netto va brutto farqi oshpaz tomonidan qoplanadi"
+   ],
+   "e": "Netto miqdordagi xomashyo tozalangach undan ham kamayadi, natijada taomga yetmaydi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retsepturani 100 porsiyaga yozish 1 porsiyaga yozishga nisbatan qanday afzallikka ega?",
+   "a": [
+    "Kichik me'yorlarni yaxlitlashdagi xatolar kamayadi va kalkulyatsiya aniqroq bo'ladi",
+    "Taomni tayyorlash vaqti 100 marta qisqaradi",
+    "Xomashyo chiqindisi foizi 100 porsiyada kamayadi",
+    "Porsiya chiqishini nazorat qilish zarurati yo'qoladi"
+   ],
+   "e": "Grammning kasr qismlari 100 porsiyada butun songa yaqinlashib, yaxlitlash xatosi kamayadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Nima uchun to'plamda yo'q yangi taom uchun texnik-texnologik karta tuzmasdan uni sotish mumkin emas?",
+   "a": [
+    "Xomashyo me'yori va chiqish tasdiqlanmagani uchun sarfni nazorat qilish va narxni asoslash imkonsiz bo'ladi",
+    "Bunday taomni menyuga kiritish uchun faqat oshpazning roziligi yetarli",
+    "Yangi taom faqat ombor hisobotida ko'rsatilsa yetarli bo'ladi",
+    "Texnik-texnologik karta faqat eksport mahsulotlari uchun talab qilinadi"
+   ],
+   "e": "Tasdiqlangan me'yorsiz xomashyo sarfini hisoblash, nazorat qilish va kalkulyatsiya qilish mumkin emas."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura bo'yicha mahsulot almashtirilgandan keyin kalkulyatsiya kartasi nima uchun qayta ko'rib chiqiladi?",
+   "a": [
+    "Almashtiruvchi mahsulot narxi va miqdori farq qilgani uchun xomashyo qiymati o'zgaradi",
+    "Almashtirish natijasida porsiya chiqishi doimo ikki baravar ortadi",
+    "Kalkulyatsiya kartasi faqat bir marta ishlatilishga mo'ljallangan",
+    "Almashtirishdan keyin ustama foizi avtomatik nolga tushadi"
+   ],
+   "e": "Ekvivalent miqdor va narx boshqacha bo'lgani uchun porsiya tannarxi o'zgaradi va narx qayta asoslanadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura 10 porsiyadan 60 porsiyaga qayta hisoblanmoqda. Qaysi yondashuv to'g'ri?",
+   "a": [
+    "Asosiy xomashyo bilan birga tuz, ziravor va yog' ham bir xil koeffitsiyentda ko'paytiriladi",
+    "Faqat asosiy xomashyo ko'paytiriladi, tuz va ziravor o'zgarmaydi",
+    "Faqat brutto ko'paytiriladi, netto esa 10 porsiyadagidek qoladi",
+    "Go'sht va sabzavot 6 marta, qo'shimcha komponentlar 3 marta oshiriladi"
+   ],
+   "e": "Qayta hisoblashda retsepturaning barcha komponentlari bir xil koeffitsiyentga (6) ko'paytiriladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Menyuda taom chiqishi 350 g deb ko'rsatilgan, texnologik kartada esa 300 g. Bu nomuvofiqlikning asosiy xavfi nimada?",
+   "a": [
+    "Iste'molchiga noto'g'ri ma'lumot berilib, nazorat tortishida korxona javobgarlikka tortiladi",
+    "Ombordan beriladigan xomashyo avtomatik ravishda 350 g ga moslashadi",
+    "Kalkulyatsiya kartasi menyuga qarab o'z-o'zidan tuzatiladi",
+    "Bu farq faqat brakeraj jurnalida aks etib, boshqa oqibatga olib kelmaydi"
+   ],
+   "e": "Menyudagi chiqish texnologik hujjatga mos bo'lishi shart, aks holda iste'molchi aldangan bo'ladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Oshxonaga xomashyo 60 porsiya tushlik uchun berildi, lekin kun davomida 48 porsiya sotildi va ortiqcha taom tayyorlanmadi. Hisobda to'g'ri yondashuv qaysi?",
+   "a": [
+    "Sarflanmagan xomashyo qaytarish yuk xati bilan omborga qaytariladi yoki oshxona qoldig'ida ko'rsatiladi",
+    "Xomashyo 60 porsiyaga to'liq sarflangan deb hisobdan chiqariladi",
+    "Ortgan xomashyo keyingi kun hujjatsiz ishlatiladi",
+    "Farq tabiiy kamayish sifatida korxona xarajatiga olinadi"
+   ],
+   "e": "Haqiqiy sarf sotilgan porsiyaga mos bo'lishi kerak, ishlatilmagan xomashyo qaytariladi yoki qoldiq sifatida hisobda qoladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Ko'p porsiyaga qayta hisoblashdagi tipik xatolarni tanlang: 1) talabnomaga brutto o'rniga netto ni porsiyalar soniga ko'paytirib yozish; 2) grammni kilogrammga o'tkazishda 1000 ga bo'lmaslik; 3) bir xil chiqishda koeffitsiyentni porsiyalar soni nisbatidan olish; 4) porsiya chiqishi o'zgarganini hisobga olmaslik; 5) retseptura me'yorini koeffitsiyentga to'g'ri ko'paytirish.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "3- va 5-bandlar to'g'ri usul, qolganlari esa xomashyo miqdorini buzadigan xatolardir."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Bir porsiyaga go'sht 150 g, guruch 120 g, sabzi 130 g ketadi. Omborda go'sht 9 kg, guruch 9 kg, sabzi 6,5 kg. To'g'ri tasdiqlarni tanlang: 1) go'sht 60 porsiyaga yetadi; 2) guruch 75 porsiyaga yetadi; 3) sabzi 50 porsiyaga yetadi; 4) maksimal 60 porsiya tayyorlash mumkin; 5) cheklovchi xomashyo — sabzi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4",
+    "1, 2, 3, 4",
+    "2, 3, 5"
+   ],
+   "e": "Go'sht 60, guruch 75, sabzi 50 porsiyaga yetadi, shuning uchun maksimal 50 porsiya va cheklovchi sabzi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Porsiya massasiga rioya qilinishini ta'minlaydigan choralarni tanlang: 1) o'lchov idishlari (cho'mich, qolip)dan foydalanish; 2) nazorat tortishlarini o'tkazish; 3) tekshiruv natijalarini jurnalda qayd etish; 4) taom narxini oshirish; 5) porsiyani ko'z bilan chamalash.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 5",
+    "2, 3, 4",
+    "1, 3, 5"
+   ],
+   "e": "Standart o'lchov idishlari, nazorat tortishi va qayd etish porsiya aniqligini ta'minlaydi, chamalash esa aksincha xatoga yo'l ochadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Bir porsiyaga guruch 120 g ketadi. Porsiyalar sonini kerakli guruch miqdori bilan moslashtiring: 1) 25 porsiya; 2) 40 porsiya; 3) 65 porsiya; 4) 85 porsiya va a) 7,8 kg; b) 3,0 kg; c) 10,2 kg; d) 4,8 kg.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "25 × 0,12 = 3,0; 40 × 0,12 = 4,8; 65 × 0,12 = 7,8; 85 × 0,12 = 10,2 kg."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Xatoni uning oqibati bilan moslashtiring: 1) ombordan brutto o'rniga netto miqdorida xomashyo olindi; 2) porsiyalar soni ko'paytirildi, lekin xomashyo qayta hisoblanmadi; 3) porsiya chiqishi kamaytirildi, narx o'zgartirilmadi; 4) almashtiruvchi mahsulot ekvivalentsiz, teng massada qo'yildi va a) iste'molchi kam mahsulotga to'liq narx to'laydi; b) taomning tarkibi va ozuqaviy qiymati buziladi; c) tozalashdan keyin xomashyo yetmay qoladi; d) har porsiyadagi xomashyo me'yordan kam bo'ladi.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Har bir xato o'z bosqichida muayyan buzilishga olib keladi: xomashyo yetishmasligi, porsiya kamligi, narx adolatsizligi va tarkib buzilishi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Tushunchani ta'rifi bilan moslashtiring: 1) retseptura; 2) porsiya; 3) chiqish; 4) almashtirish va a) iste'molchiga bir marta beriladigan taom miqdori; b) bir taom uchun xomashyo tarkibi va me'yorlari ro'yxati; c) mahsulotni ekvivalent nisbatda boshqasi bilan almashtirish; d) tayyor porsiyaning belgilangan massasi yoki hajmi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Retseptura tarkib va me'yorni, porsiya berish miqdorini, chiqish uning massasini, almashtirish esa ekvivalent o'rinbosarni bildiradi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Hisob ko'rsatkichini u olinadigan manba bilan moslashtiring: 1) bir porsiyaga xomashyo me'yori; 2) xomashyoning xarid narxi; 3) rejalashtirilgan porsiyalar soni; 4) haqiqiy chiqindi foizi va a) menyu-reja; b) nazorat ishlovi dalolatnomasi; c) retseptura yoki texnologik karta; d) yetkazib beruvchining yuk xati.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Me'yor retsepturadan, narx yuk xatidan, porsiyalar soni menyu-rejadan, haqiqiy chiqindi nazorat ishlovidan olinadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Taomni tayyorlashdan iste'molchiga berishgacha bo'lgan bosqichlarni tartiblang: 1) taomni tayyorlash; 2) tayyor taom sifatini baholash (brakeraj); 3) o'lchov idishi bilan porsiyalash; 4) iste'molchiga berish; 5) porsiyani nazorat tortish.",
+   "a": [
+    "1, 2, 3, 5, 4",
+    "1, 3, 2, 5, 4",
+    "1, 2, 5, 3, 4",
+    "1, 3, 5, 2, 4"
+   ],
+   "e": "Tayyor taom avval brakerajdan o'tadi, so'ng porsiyalanib, nazorat tortishidan keyin beriladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Yetishmagan mahsulotni almashtirish bosqichlarini tartiblang: 1) almashtirish jadvalidan ekvivalent miqdorni aniqlash; 2) xomashyo yetishmasligini aniqlash; 3) ishlab chiqarish mudirining ruxsatini olish; 4) talabnoma va kalkulyatsiyaga tuzatish kiritish; 5) taomni tayyorlash.",
+   "a": [
+    "2, 1, 3, 4, 5",
+    "1, 2, 3, 4, 5",
+    "2, 1, 3, 5, 4",
+    "2, 4, 1, 3, 5"
+   ],
+   "e": "Yetishmovchilik aniqlangach ekvivalent topiladi, ruxsat olinadi, hujjatlar tuzatiladi va shundan keyin taom tayyorlanadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Ombordan xomashyo buyurtma qilishgacha bo'lgan rejalashtirish bosqichlarini tartiblang: 1) xomashyo ehtiyojini retseptura bo'yicha hisoblash; 2) yetishmaydigan miqdorga yetkazib beruvchiga buyurtma berish; 3) menyu-rejani porsiyalar soni bilan tuzish; 4) ehtiyojni ombordagi qoldiq bilan solishtirish.",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Menyu-reja asosida ehtiyoj hisoblanadi, qoldiq bilan solishtiriladi va faqat yetishmagan qismga buyurtma beriladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Taom bo'yicha hujjatlarning tuzilish ketma-ketligini tartiblang: 1) kalkulyatsiya kartasi; 2) texnologik karta; 3) narxi ko'rsatilgan menyu; 4) menyu-talabnoma; 5) kunlik realizatsiya hisoboti.",
+   "a": [
+    "2, 1, 3, 4, 5",
+    "1, 2, 3, 4, 5",
+    "2, 1, 4, 3, 5",
+    "2, 3, 1, 4, 5"
+   ],
+   "e": "Me'yorlar texnologik kartada belgilanadi, ular asosida narx hisoblanib menyuga kiritiladi, so'ng xomashyo beriladi va sotuv hisobga olinadi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Porsiyalarni nazorat tortish bosqichlarini tartiblang: 1) o'rtacha porsiya massasini hisoblash; 2) har bir porsiyani tortib, idish massasini ayirish; 3) natijani me'yor bilan solishtirib, qayd etish; 4) bir nechta porsiyani tasodifiy tanlab olish; 5) aniqlangan farq bo'yicha choralar ko'rish.",
+   "a": [
+    "4, 2, 1, 3, 5",
+    "2, 4, 1, 3, 5",
+    "4, 1, 2, 3, 5",
+    "4, 2, 3, 1, 5"
+   ],
+   "e": "Porsiyalar tanlanib, sof massasi aniqlanadi, o'rtachasi me'yor bilan solishtirilib qayd etiladi va choralar ko'riladi."
+  },
+  {
+   "b": "Retseptura va porsiya hisoblari",
+   "q": "Retseptura 100 porsiyaga suyakli go'sht 16,2 kg ko'zda tutadi. Bolalar porsiyasining chiqishi kattalar porsiyasining yarmiga teng qilib belgilangan. 80 ta bolalar porsiyasi uchun qancha go'sht kerak?",
+   "a": [
+    "6,48 kg",
+    "12,96 kg",
+    "8,1 kg",
+    "3,24 kg"
+   ],
+   "e": "K = 80 / 100 × 0,5 = 0,4; 16,2 × 0,4 = 6,48 kg."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Umumiy ovqatlanish korxonasida \"kalkulyatsiya\" deganda nima tushuniladi?",
+   "a": [
+    "Taom birligining xomashyo qiymati va sotish narxini belgilangan tartibda hisoblash",
+    "Taom tayyorlash uchun xomashyo massasini brutto va netto bo'yicha hisoblash",
+    "Ombordagi xomashyo qoldig'ini qiymat ifodasida aniqlash",
+    "Kun davomida sotilgan porsiyalar sonini kassa ma'lumoti bilan solishtirish"
+   ],
+   "e": "Kalkulyatsiya — taom (porsiya) birligi narxini xomashyo qiymati va ustama asosida hisoblashdir."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Taomning sotish narxi qaysi asosiy hujjatda hisoblanadi va qayd etiladi?",
+   "a": [
+    "Kalkulyatsiya kartasida",
+    "Texnologik kartada",
+    "Menyu-talabnomada",
+    "Tovar hisobotida"
+   ],
+   "e": "Xomashyo to'plami qiymati, ustama va sotish narxi kalkulyatsiya kartasida hisoblanadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiya kartasida xomashyo to'plami qiymati qanday hosil qilinadi?",
+   "a": [
+    "Har bir xomashyoning brutto me'yorini uning narxiga ko'paytirib, natijalarni jamlash orqali",
+    "Har bir xomashyoning netto me'yorini sotish narxiga ko'paytirib jamlash orqali",
+    "Tayyor taom chiqishini o'rtacha xomashyo narxiga ko'paytirish orqali",
+    "Xomashyo narxlarining oddiy o'rtachasini porsiyalar soniga ko'paytirish orqali"
+   ],
+   "e": "Har bir xomashyo qiymati = brutto me'yor × narx, ularning yig'indisi xomashyo to'plami qiymatini beradi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Umumiy ovqatlanishda taom narxiga qo'shiladigan savdo ustamasi qaysi xarajatlarni qoplashga mo'ljallangan?",
+   "a": [
+    "Ishlab chiqarish va muomala xarajatlarini hamda korxona foydasini",
+    "Faqat xomashyo xarid narxidagi o'zgarishlarni",
+    "Faqat yetkazib beruvchiga to'lanadigan transport xarajatlarini",
+    "Faqat inventarizatsiyada aniqlangan kamomadlarni"
+   ],
+   "e": "Ustama ish haqi, ijara, kommunal va boshqa xarajatlarni qoplab, foyda shakllantirishga xizmat qiladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiyada ustama foizi qaysi summaga nisbatan belgilanadi?",
+   "a": [
+    "Xomashyo to'plamining qiymatiga",
+    "Taomning sotish narxiga",
+    "Korxonaning oylik tushumiga",
+    "Ombordagi xomashyo qoldig'iga"
+   ],
+   "e": "Sotish narxi = xomashyo qiymati × (100 + ustama %) / 100, ya'ni ustama xomashyo qiymatiga nisbatan olinadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiya kartasini kim tasdiqlaydi?",
+   "a": [
+    "Korxona rahbari",
+    "Ombor mudiri",
+    "Kassir-operator",
+    "Yetkazib beruvchi vakili"
+   ],
+   "e": "Karta kalkulyator tomonidan tuziladi, ishlab chiqarish mudiri imzolaydi va rahbar tasdiqlaydi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "100 porsiya palov kalkulyatsiyasi: guruch 12 kg × 18 000, go'sht 16 kg × 95 000, sabzi 13 kg × 6 000, piyoz 5 kg × 5 000, o'simlik moyi 4 l × 22 000 so'm, ziravor va tuz 15 000 so'm. Bir porsiyaning xomashyo tannarxi qancha?",
+   "a": [
+    "19 420 so'm",
+    "19 270 so'm",
+    "194 200 so'm",
+    "1 942 so'm"
+   ],
+   "e": "Xomashyo to'plami 1 942 000 so'm, 100 ga bo'linganda 19 420 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Bir porsiyaning xomashyo tannarxi 19 420 so'm, ustama 60 %. Sotish narxi qancha?",
+   "a": [
+    "31 072 so'm",
+    "48 550 so'm",
+    "32 367 so'm",
+    "11 652 so'm"
+   ],
+   "e": "19 420 × 1,6 = 31 072 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Porsiyaning xomashyo qiymati 12 500 so'm, sotish narxi 20 000 so'm. Ustama foizi qancha?",
+   "a": [
+    "60 %",
+    "37,5 %",
+    "160 %",
+    "62,5 %"
+   ],
+   "e": "Ustama = (20 000 − 12 500) / 12 500 × 100 = 60 %."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Taomning sotish narxi 27 000 so'm, ustama 80 %. Porsiyaning xomashyo qiymati qancha?",
+   "a": [
+    "15 000 so'm",
+    "5 400 so'm",
+    "21 600 so'm",
+    "48 600 so'm"
+   ],
+   "e": "Xomashyo qiymati = 27 000 / 1,8 = 15 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Ustama 50 % bo'lgan oshxona taomlarini sotish narxlarida hisobga oladi. Oy davomidagi tushum 9 000 000 so'm. Hisoblangan ustama darajasi bo'yicha amalga oshirilgan ustama summasi qancha?",
+   "a": [
+    "3 000 000 so'm",
+    "4 500 000 so'm",
+    "6 000 000 so'm",
+    "2 250 000 so'm"
+   ],
+   "e": "Hisoblangan daraja = 50 / 150 ≈ 33,33 %; 9 000 000 × 50 / 150 = 3 000 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Go'shtning 30 kg li partiyasi 90 000 so'mdan, 20 kg li partiyasi 100 000 so'mdan olindi. Kalkulyatsiya uchun o'rtacha tortilgan narx qancha?",
+   "a": [
+    "94 000 so'm/kg",
+    "95 000 so'm/kg",
+    "96 000 so'm/kg",
+    "92 000 so'm/kg"
+   ],
+   "e": "(30 × 90 000 + 20 × 100 000) / 50 = 94 000 so'm/kg."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "250 g chiqishli porsiya narxi 24 000 so'm. Narx chiqishga mutanosib hisoblansa, 300 g chiqishli porsiya narxi qancha bo'ladi?",
+   "a": [
+    "28 800 so'm",
+    "20 000 so'm",
+    "29 000 so'm",
+    "30 000 so'm"
+   ],
+   "e": "24 000 × 300 / 250 = 28 800 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Salatning 1 kg uchun shartli narxi 60 000 so'm. 150 g li porsiya narxi qancha?",
+   "a": [
+    "9 000 so'm",
+    "6 000 so'm",
+    "90 000 so'm",
+    "400 000 so'm"
+   ],
+   "e": "60 000 × 0,15 = 9 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "250 g li porsiya narxi 30 000 so'm. Taomning 100 g uchun shartli narxi qancha?",
+   "a": [
+    "12 000 so'm",
+    "7 500 so'm",
+    "75 000 so'm",
+    "8 333 so'm"
+   ],
+   "e": "30 000 / 2,5 = 12 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Porsiyaning xomashyo qiymati 14 000 so'm, sotish narxi 35 000 so'm. Sotish narxida xomashyo ulushi qancha?",
+   "a": [
+    "40 %",
+    "60 %",
+    "150 %",
+    "250 %"
+   ],
+   "e": "14 000 / 35 000 × 100 = 40 %."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyator 100 porsiyalik kartada go'shtni brutto 16 kg o'rniga netto 11,84 kg bo'yicha (95 000 so'm/kg) hisobladi. Bir porsiyaning xomashyo qiymati qanchaga kam ko'rsatilgan?",
+   "a": [
+    "3 952 so'm",
+    "395 200 so'm",
+    "39 520 so'm",
+    "4 160 so'm"
+   ],
+   "e": "(16 − 11,84) × 95 000 / 100 = 3 952 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "100 porsiya kotlet uchun xomashyo 1 650 000 so'm, garnir 320 000 so'm, sous 80 000 so'm. Ustama 70 % bo'lsa, garnir va sousli bir porsiyaning sotish narxi qancha?",
+   "a": [
+    "34 850 so'm",
+    "28 050 so'm",
+    "29 286 so'm",
+    "14 350 so'm"
+   ],
+   "e": "(1 650 000 + 320 000 + 80 000) / 100 = 20 500 so'm; 20 500 × 1,7 = 34 850 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "100 porsiya uchun 16 kg go'sht ishlatiladi. Go'sht narxi 95 000 dan 105 000 so'm/kg ga oshdi, ustama 60 %. Bir porsiyaning sotish narxi qanchaga oshadi?",
+   "a": [
+    "2 560 so'm",
+    "1 600 so'm",
+    "16 000 so'm",
+    "160 000 so'm"
+   ],
+   "e": "Xomashyo 16 × 10 000 / 100 = 1 600 so'm ga oshadi, sotish narxi 1 600 × 1,6 = 2 560 so'm ga oshadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kunda 120 porsiya taom sotildi: sotish narxi 31 000 so'm, porsiya xomashyo qiymati 19 400 so'm. Kunlik ustama summasi qancha?",
+   "a": [
+    "1 392 000 so'm",
+    "3 720 000 so'm",
+    "2 328 000 so'm",
+    "1 160 000 so'm"
+   ],
+   "e": "120 × (31 000 − 19 400) = 120 × 11 600 = 1 392 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Suyakli go'sht 95 000 so'm/kg, bo'laklashdagi chiqindi 26 %. 1 kg suyaksiz go'sht (netto) qiymati qancha?",
+   "a": [
+    "128 378 so'm",
+    "119 700 so'm",
+    "70 300 so'm",
+    "95 000 so'm"
+   ],
+   "e": "1 kg netto uchun 1 / 0,74 kg brutto kerak: 95 000 / 0,74 ≈ 128 378 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Bufet mahsuloti uchun to'liq tannarx usuli qo'llanadi: xomashyo 18 000, mehnat xarajati 6 000, umumiy xarajatlar 4 000 so'm, rentabellik 25 %. Sotish narxi qancha?",
+   "a": [
+    "35 000 so'm",
+    "22 500 so'm",
+    "34 000 so'm",
+    "37 333 so'm"
+   ],
+   "e": "Tannarx 28 000 so'm; 28 000 × 1,25 = 35 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Menyu narxi raqobat sababli 40 000 so'mdan oshmasligi kerak, ustama 60 %. Porsiyaning xomashyo qiymati ko'pi bilan qancha bo'lishi mumkin?",
+   "a": [
+    "25 000 so'm",
+    "16 000 so'm",
+    "24 000 so'm",
+    "64 000 so'm"
+   ],
+   "e": "Xomashyo qiymati = 40 000 / 1,6 = 25 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiya kartasining rekvizitlarini tanlang: 1) taom nomi va retseptura raqami; 2) xomashyo nomi, brutto me'yori, narxi va summasi; 3) porsiya tannarxi, ustama va sotish narxi; 4) omborchining imzosi; 5) taom chiqishi; 6) yetkazib beruvchi nomi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 2, 5, 6",
+    "2, 3, 5"
+   ],
+   "e": "Kartada taom, retseptura, xomashyo qatorlari, chiqish va narx hisobi bo'ladi, omborchi va yetkazib beruvchi ma'lumoti bo'lmaydi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Ustama hisobidan qoplanadigan xarajatlarni tanlang: 1) xodimlar ish haqi; 2) kommunal xarajatlar; 3) xomashyo to'plami qiymati; 4) korxona foydasi; 5) bino ijarasi.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 4, 5",
+    "1, 4, 5"
+   ],
+   "e": "Xomashyo qiymati kalkulyatsiyaning o'zida hisobga olinadi, ustama esa qolgan xarajatlar va foydani qoplaydi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Yangi kalkulyatsiya kartasi tuzishga asos bo'ladigan holatlarni tanlang: 1) xomashyo xarid narxi o'zgardi; 2) ustama foizi o'zgardi; 3) retseptura yoki chiqish o'zgardi; 4) oshpaz boshqa smenaga o'tdi; 5) xomashyo almashtiruvchi bilan almashtirildi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "1, 3, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Narx, ustama, me'yor yoki tarkib o'zgarsa karta qayta tuziladi, xodimlar almashinuvi esa asos emas."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "100 porsiyaga xomashyo to'plami 1 500 000 so'm, ustama 80 %. To'g'ri tasdiqlarni tanlang: 1) porsiya xomashyo tannarxi 15 000 so'm; 2) sotish narxi 27 000 so'm; 3) bir porsiyadagi ustama summasi 12 000 so'm; 4) sotish narxida xomashyo ulushi taxminan 55,6 %; 5) sotish narxi 18 000 so'm.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3",
+    "1, 2, 5",
+    "2, 3, 4"
+   ],
+   "e": "15 000 × 1,8 = 27 000; ustama 12 000; 15 000 / 27 000 ≈ 55,6 %."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kattalikni uning formulasi bilan moslashtiring (X — porsiya xomashyo qiymati, S — sotish narxi, N — ustama %): 1) porsiya xomashyo tannarxi; 2) sotish narxi; 3) ustama foizi; 4) narxdagi xomashyo ulushi va a) X × (100 + N) / 100; b) (S − X) / X × 100; c) X / S × 100; d) 100 porsiyalik to'plam qiymati / 100.",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Tannarx to'plamni 100 ga bo'lishdan, narx ustama qo'shishdan, foiz va ulush esa tegishli nisbatlardan topiladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiya kartasidagi xomashyoni qator summasi bilan moslashtiring: 1) go'sht 16 kg × 95 000; 2) guruch 12 kg × 18 000; 3) sabzi 13 kg × 6 000; 4) o'simlik moyi 4 l × 22 000 va a) 216 000 so'm; b) 88 000 so'm; c) 1 520 000 so'm; d) 78 000 so'm.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "16 × 95 000 = 1 520 000; 12 × 18 000 = 216 000; 13 × 6 000 = 78 000; 4 × 22 000 = 88 000."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Porsiya xomashyo qiymati 20 000 so'm. Ustama foizini sotish narxi bilan moslashtiring: 1) 50 %; 2) 65 %; 3) 80 %; 4) 100 % va a) 36 000 so'm; b) 40 000 so'm; c) 30 000 so'm; d) 33 000 so'm.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "20 000 × 1,5 = 30 000; × 1,65 = 33 000; × 1,8 = 36 000; × 2 = 40 000 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiya kartasini tuzish bosqichlarini tartiblang: 1) xomashyo narxlarini kiritish; 2) retsepturadan 100 porsiyaga brutto me'yorlarini ko'chirish; 3) har bir xomashyo summasini hisoblash; 4) xomashyo to'plami qiymatini jamlash; 5) porsiya tannarxini topib, ustama qo'shish; 6) kartani imzolash va tasdiqlash.",
+   "a": [
+    "2, 1, 3, 4, 5, 6",
+    "1, 2, 3, 4, 5, 6",
+    "2, 1, 4, 3, 5, 6",
+    "2, 3, 1, 4, 5, 6"
+   ],
+   "e": "Me'yorlar va narxlar kiritilib, qator summalari va jami hisoblanadi, porsiya narxi topilib, karta tasdiqlanadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiyada \"shartli narx\" deganda nima tushuniladi?",
+   "a": [
+    "Taomning shartli o'lchov birligi (100 g, 1 kg yoki shartli porsiya) uchun hisoblangan narxi",
+    "Yetkazib beruvchi bilan kelishilmagan, taxminiy xarid narxi",
+    "Inventarizatsiyada kamomadni baholash uchun ishlatiladigan jarima narxi",
+    "Ustama qo'shilmagan holdagi ombor narxi"
+   ],
+   "e": "Shartli narx turli chiqishdagi porsiyalar narxini hisoblash va solishtirish uchun bir birlikka keltirilgan narxdir."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Taomlar sotish narxlarida hisobga olinganda amalga oshirilgan ustamani aniqlash uchun ishlatiladigan hisoblangan ustama darajasi formulasi qaysi?",
+   "a": [
+    "N / (100 + N) × 100",
+    "N / (100 − N) × 100",
+    "(100 + N) / N × 100",
+    "N × (100 + N) / 100"
+   ],
+   "e": "Sotish narxi 100 + N deb olinganda undagi ustama ulushi N / (100 + N) ga teng."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiya kartasi odatda qanday asosda tuziladi va porsiya narxi qanday topiladi?",
+   "a": [
+    "100 (yoki 10) porsiyaga tuzilib, jami summa porsiyalar soniga bo'linadi",
+    "Bir kunlik sotuv hajmiga tuzilib, tushumga bo'linadi",
+    "1 kg brutto xomashyoga tuzilib, porsiya massasiga ko'paytiriladi",
+    "Bir oylik xarid hajmiga tuzilib, ish kunlari soniga bo'linadi"
+   ],
+   "e": "Aniqlik uchun karta 100 yoki 10 porsiyaga tuziladi va natija porsiyalar soniga bo'linadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyatsiya kartasida xomashyo narxi sifatida qaysi narx olinadi?",
+   "a": [
+    "Yetkazib beruvchi hujjatlarida qayd etilgan amaldagi xarid narxi",
+    "Ombor mudiri belgilagan taxminiy narx",
+    "Bir yil oldingi inventarizatsiyadagi baholash narxi",
+    "Taomning menyudagi sotish narxi"
+   ],
+   "e": "Xomashyo qiymati hujjatlar bilan tasdiqlangan amaldagi xarid narxlarida hisoblanadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Nima uchun kalkulyatsiya kartasida tuzilgan sana albatta ko'rsatiladi?",
+   "a": [
+    "Karta qaysi xarid narxlari asosida tuzilgani va qachondan amal qilishini aniqlash uchun",
+    "Sana bo'lmasa xomashyo me'yorlari avtomatik bekor qilinadi",
+    "Sana faqat arxivga topshirish tartibi uchun kerak bo'ladi",
+    "Sana ustama foizini hisoblash formulasida ishtirok etadi"
+   ],
+   "e": "Narxlar o'zgarib turgani uchun karta sanasi uning qaysi narxlarda va qaysi davrda amal qilishini ko'rsatadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Ovqatlanish korxonasida \"tannarx\" tushunchasi nimani ifodalaydi?",
+   "a": [
+    "Mahsulot tayyorlash va sotish uchun sarflangan xarajatlarning pul ifodasini",
+    "Taomning menyuda ko'rsatilgan sotish narxini",
+    "Ombordagi xomashyoning natural miqdorini",
+    "Korxona olgan sof foyda summasini"
+   ],
+   "e": "Tannarx — mahsulot birligiga to'g'ri keladigan xarajatlarning pul ifodasi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "10 porsiyalik kalkulyatsiya kartasida xomashyo to'plami 186 000 so'm, ustama 75 %. Bir porsiyaning sotish narxi qancha?",
+   "a": [
+    "32 550 so'm",
+    "325 500 so'm",
+    "26 040 so'm",
+    "31 000 so'm"
+   ],
+   "e": "186 000 / 10 = 18 600 so'm; 18 600 × 1,75 = 32 550 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "A taom: 100 porsiyaga xomashyo 1 800 000 so'm, chiqishi 300 g. B taom: 100 porsiyaga 1 650 000 so'm, chiqishi 250 g. 100 g tayyor mahsulot xomashyo qiymati bo'yicha qaysi taom tejamliroq?",
+   "a": [
+    "A taom, chunki 100 g uchun 6 000 so'm, B da esa 6 600 so'm",
+    "B taom, chunki 100 porsiya xomashyosi 150 000 so'm arzon",
+    "B arzonroq: uning 100 grammi 5 500 so'm turadi",
+    "Ikkalasi teng, chunki porsiya narxlari chiqishga mutanosib"
+   ],
+   "e": "A: 18 000 / 3 = 6 000 so'm, B: 16 500 / 2,5 = 6 600 so'm, shuning uchun A tejamliroq."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Sotish narxida xomashyo ulushi 60 % ni tashkil qiladi. Bu qanday ustama foiziga mos keladi?",
+   "a": [
+    "66,7 %",
+    "40 %",
+    "60 %",
+    "150 %"
+   ],
+   "e": "Ustama = 40 / 60 × 100 ≈ 66,7 % (xomashyo qiymatiga nisbatan)."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Xomashyo qiymati 20 000 so'm, ustama 50 %, kuniga 100 porsiya sotilmoqda. Ustama 40 % ga tushirilsa, oldingi kunlik ustama summasini saqlash uchun kuniga necha porsiya sotish kerak?",
+   "a": [
+    "125 porsiya",
+    "107 porsiya",
+    "120 porsiya",
+    "140 porsiya"
+   ],
+   "e": "Oldin 100 × 10 000 = 1 000 000 so'm; endi porsiyadan 8 000 so'm, 1 000 000 / 8 000 = 125 porsiya."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Xomashyo xarid narxlari 15 % ga oshdi, lekin kalkulyatsiya kartalari va menyu narxlari yangilanmadi. Bu korxonaga qanday ta'sir qiladi?",
+   "a": [
+    "Amalda olinadigan ustama summasi kamayib, xarajatlarni qoplash imkoniyati pasayadi",
+    "Ombordagi xomashyo qoldig'i hisobda avtomatik ravishda kamayadi",
+    "Porsiya chiqishi avtomatik ravishda 15 % ga kamayadi",
+    "Korxonaning foydasi oshadi, chunki narxlar o'zgarmagan"
+   ],
+   "e": "Narx o'zgarmay xomashyo qimmatlashsa, narx va xomashyo qiymati orasidagi farq — ustama qisqaradi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Nima uchun restoranlarda ustama foizi oddiy oshxonalarga nisbatan odatda yuqoriroq belgilanadi?",
+   "a": [
+    "Xizmat ko'rsatish darajasi, interyer va xodimlar soni bilan bog'liq xarajatlar yuqori bo'lgani uchun",
+    "Restoranlarda xomashyo xarid narxlari doimo pastroq bo'lgani uchun",
+    "Restoranlarda retseptura me'yorlari kamroq bo'lgani uchun",
+    "Restoranlarda kalkulyatsiya kartasi tuzilmagani uchun"
+   ],
+   "e": "Ustama xarajatlar va foydani qoplaydi, restoranning xizmat xarajatlari yuqori bo'lgani uchun ustama ham yuqori."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Kalkulyator ikki partiya go'shtning (10 kg × 80 000 va 40 kg × 100 000 so'm) oddiy o'rtacha narxini kalkulyatsiyaga kiritdi. Bu qanday xatoga olib keladi?",
+   "a": [
+    "Narx 90 000 so'm deb olinib, haqiqiy o'rtacha 96 000 so'mdan pasaytiriladi va tannarx kam ko'rsatiladi",
+    "Narx 96 000 so'm deb olinib, tannarx haqiqiydan ortiq ko'rsatiladi",
+    "Oddiy va tortilgan o'rtacha teng bo'lgani uchun xato yuzaga kelmaydi",
+    "Kalkulyatsiyaga 90 000 so'm kirib, porsiya qiymati oshirib yuboriladi"
+   ],
+   "e": "Tortilgan o'rtacha (800 000 + 4 000 000) / 50 = 96 000 so'm, oddiy o'rtacha 90 000 so'm uni kam ko'rsatadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Nima uchun ziravor va tuz kabi kam miqdordagi xomashyo ham kalkulyatsiya kartasida hisobga olinadi?",
+   "a": [
+    "Ularning qiymati ham xarajat bo'lib, ko'p porsiyada sezilarli summani tashkil etadi",
+    "Ular retsepturada ko'rsatilmasa taom sertifikatlanmaydi",
+    "Ular ustama foizini hisoblashning asosi hisoblanadi",
+    "Ular hisobga olinmasa porsiya chiqishi o'zgarib qoladi"
+   ],
+   "e": "Har qanday sarflangan xomashyo qiymati tannarxga kirishi kerak, aks holda tannarx kam ko'rsatiladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Taom narxini porsiya chiqishiga mutanosib qayta hisoblash qachon to'g'ri bo'ladi?",
+   "a": [
+    "Retsepturadagi barcha komponentlar chiqishga mutanosib ravishda o'zgarganda",
+    "Faqat garnir miqdori o'zgarib, asosiy mahsulot o'zgarmaganda",
+    "Faqat sous miqdori kamaytirilganda",
+    "Faqat ustama foizi o'zgarganda"
+   ],
+   "e": "Agar faqat bir komponent o'zgarsa, xomashyo qiymati mutanosib o'zgarmaydi va karta qatorlab qayta hisoblanadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Porsiyaning xomashyo tannarxini oshiradigan omillarni tanlang: 1) xomashyo xarid narxining oshishi; 2) chiqindi foizining ortishi; 3) brutto me'yorining kamayishi; 4) qimmatroq almashtiruvchi mahsulot ishlatilishi; 5) ustama foizining oshishi.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 5",
+    "1, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Narx, chiqindi va qimmat almashtiruvchi xomashyo qiymatini oshiradi; ustama esa tannarxga emas, sotish narxiga ta'sir qiladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "200 g li porsiya narxi 18 000 so'm. Shartli narx bo'yicha to'g'ri tasdiqlarni tanlang: 1) 100 g ning narxi 9 000 so'm; 2) 1 kg ning narxi 90 000 so'm; 3) 250 g li porsiya 22 500 so'm; 4) 150 g li porsiya 12 000 so'm; 5) 300 g li porsiya 27 000 so'm.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 2, 3",
+    "2, 3, 4, 5"
+   ],
+   "e": "100 g = 9 000 so'm bo'lgani uchun 150 g = 13 500 so'm, qolgan tasdiqlar to'g'ri."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Sotish narxida xomashyo ulushi rejadagidan oshib ketishi sabablarini tanlang: 1) ustama foizi oshirilgan; 2) xomashyo me'yordan ortiq sarflanmoqda; 3) xarid narxi oshib, sotish narxi yangilanmagan; 4) sotish narxi oshirilgan; 5) chiqindi me'yordan ortiq chiqmoqda.",
+   "a": [
+    "2, 3, 5",
+    "1, 2, 3",
+    "2, 3, 4",
+    "1, 3, 5"
+   ],
+   "e": "Ortiqcha sarf, yangilanmagan narx va ortiqcha chiqindi ulushni oshiradi; ustama va narxning oshishi esa uni kamaytiradi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Holatni uning kalkulyatsiyaga ta'siri bilan moslashtiring: 1) go'sht narxi oshdi; 2) ustama foizi kamaytirildi; 3) porsiya chiqishi barcha komponentlar bo'yicha mutanosib oshirildi; 4) arzonroq ekvivalent mahsulot ishlatildi va a) faqat bitta xomashyo qatori summasi oshadi; b) barcha xomashyo qatorlari mutanosib oshadi; c) xomashyo qiymati o'zgarmay, sotish narxi pasayadi; d) xomashyo to'plami qiymati kamayadi.",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Har bir o'zgarish kartaning muayyan qismiga ta'sir qiladi: alohida qator, ustama, barcha qatorlar yoki jami qiymat."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Atamani ta'rifi bilan moslashtiring: 1) kalkulyatsiya; 2) porsiya xomashyo tannarxi; 3) ustama; 4) sotish narxi va a) xomashyo qiymatiga qo'shilib, xarajat va foydani qoplovchi summa; b) iste'molchi to'laydigan, menyuda ko'rsatiladigan narx; c) bir porsiyaga to'g'ri keladigan xomashyo qiymati; d) taom birligi narxini hisoblash jarayoni.",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Kalkulyatsiya — jarayon, tannarx — porsiya xomashyo qiymati, ustama — qo'shimcha summa, sotish narxi — yakuniy narx."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Ustama 50 %. 100 porsiyalik xomashyo to'plami qiymatini bir porsiyaning sotish narxi bilan moslashtiring: 1) 1 200 000 so'm; 2) 1 600 000 so'm; 3) 2 000 000 so'm; 4) 900 000 so'm va a) 24 000 so'm; b) 13 500 so'm; c) 30 000 so'm; d) 18 000 so'm.",
+   "a": [
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "12 000 × 1,5 = 18 000; 16 000 × 1,5 = 24 000; 20 000 × 1,5 = 30 000; 9 000 × 1,5 = 13 500 so'm."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Ustama foizini hisoblangan ustama darajasi bilan moslashtiring: 1) 25 %; 2) 50 %; 3) 60 %; 4) 100 % va a) 37,5 %; b) 50 %; c) 20 %; d) 33,33 %.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "N / (100 + N): 25/125 = 20 %; 50/150 ≈ 33,33 %; 60/160 = 37,5 %; 100/200 = 50 %."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Bir porsiya narxini hisoblashda ko'rsatkichlarni aniqlanish tartibida joylashtiring: 1) sotish narxi; 2) porsiya xomashyo tannarxi; 3) ustama summasi; 4) xomashyo to'plami qiymati.",
+   "a": [
+    "4, 2, 3, 1",
+    "4, 3, 2, 1",
+    "2, 4, 3, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "To'plam qiymatidan porsiya tannarxi, undan ustama topilib, ular qo'shilganda sotish narxi hosil bo'ladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Xomashyo narxi o'zgarganda bajariladigan ishlarni tartiblang: 1) menyudagi narxni yangilash; 2) yangi xarid narxini hujjat asosida aniqlash; 3) yangi kalkulyatsiya kartasini tasdiqlash; 4) kalkulyatsiyani qayta hisoblash.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Yangi narx aniqlanib, karta qayta hisoblanadi va tasdiqlanadi, shundan keyingina menyu narxi o'zgartiriladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Ustama foizini aniqlash bosqichlarini tartiblang: 1) ustama summasini xomashyo qiymatiga bo'lish; 2) sotish narxi va xomashyo qiymatini aniqlash; 3) natijani 100 ga ko'paytirish; 4) ustama summasini (sotish narxi − xomashyo qiymati) topish.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Narx va qiymat aniqlanib, farqi topiladi, xomashyo qiymatiga bo'linadi va foizga aylantiriladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Turli narxdagi partiyalar bo'yicha o'rtacha tortilgan narxni aniqlash bosqichlarini tartiblang: 1) jami summani jami miqdorga bo'lish; 2) o'rtacha narxni kalkulyatsiyaga kiritish; 3) har bir partiya summasini (miqdor × narx) hisoblash; 4) partiyalar summalari va miqdorlarini jamlash.",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Har partiya summasi topilib jamlanadi, jami miqdorga bo'linadi va natija kalkulyatsiyaga kiritiladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Yarim tayyor mahsulotning 1 kg netto qiymatini aniqlash bosqichlarini tartiblang: 1) netto chiqish koeffitsiyentini topish; 2) 1 kg brutto narxini koeffitsiyentga bo'lish; 3) haqiqiy chiqindi foizini nazorat ishlovi natijasidan olish; 4) natijani yarim tayyor mahsulot kalkulyatsiyasiga kiritish.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Chiqindi foizidan koeffitsiyent topiladi, brutto narx unga bo'linib netto narx olinadi va kalkulyatsiyaga kiritiladi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Porsiya tannarxi keskin oshganda uning sababini tahlil qilish bosqichlarini tartiblang: 1) eski va yangi kartani xomashyo qatorlari bo'yicha solishtirish; 2) choralarni belgilash (yetkazib beruvchi, almashtirish, narx); 3) eng katta o'zgarish bergan xomashyoni aniqlash; 4) o'zgarish sababini (narx yoki me'yor) aniqlash.",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 4, 3, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Qatorlar solishtirilib, asosiy o'zgarish va uning sababi aniqlangandan keyin choralar belgilanadi."
+  },
+  {
+   "b": "Tannarx va kalkulyatsiya",
+   "q": "Porsiyaning xomashyo qiymati 19 420 so'm, ustama 60 % bo'yicha narx 31 000 so'mga yaxlitlangan. Talabalarga 10 % chegirma berilsa, chegirmali narxda ustama xomashyo qiymatiga nisbatan necha foizni tashkil etadi?",
+   "a": [
+    "43,7 %",
+    "50 %",
+    "54 %",
+    "30,4 %"
+   ],
+   "e": "Chegirmali narx 27 900 so'm; (27 900 − 19 420) / 19 420 × 100 ≈ 43,7 %."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetda tovar realizatsiyasi inventarizatsiya ma'lumotlari asosida qanday aniqlanadi?",
+   "a": [
+    "Boshlang'ich qoldiq + kirim − hujjatli boshqa chiqim − oxirgi qoldiq",
+    "Kirim va oxirgi qoldiq yig'indisidan boshlang'ich qoldiqni ayirib",
+    "Oxirgi qoldiq + kirim − boshlang'ich qoldiq − hujjatli boshqa chiqim",
+    "Davr kirimidan faqat hujjatli chiqimni ayirib, qoldiqlarni hisobga olmasdan"
+   ],
+   "e": "Tovar balansiga ko'ra mavjud resurslardan hujjatli chiqim va oxirgi qoldiq ayirilsa, realizatsiya topiladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Ombordan oshxonaga xomashyo berishda qaysi tamoyilga amal qilinadi?",
+   "a": [
+    "Avval kelgan, saqlash muddati yaqinlashgan partiya birinchi bo'lib beriladi",
+    "Oxirgi kelgan, eng yangi partiya birinchi bo'lib beriladi",
+    "Eng qimmat narxdagi partiya birinchi bo'lib beriladi",
+    "Oshpaz tanlagan istalgan partiya beriladi"
+   ],
+   "e": "\"Birinchi kelgan — birinchi chiqadi\" tamoyili muddati o'tishi va buzilishning oldini oladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Tabiiy kamayish me'yorlari qaysi holatda qo'llaniladi?",
+   "a": [
+    "Faqat inventarizatsiyada haqiqiy kamomad aniqlangan holatda, uning miqdori doirasida",
+    "Har oy oxirida kamomad bo'lishidan qat'i nazar avtomatik ravishda",
+    "Faqat moddiy javobgar shaxs yozma ariza bergan holatda",
+    "Inventarizatsiyada ortiqcha aniqlangan holatda uni kamaytirish uchun"
+   ],
+   "e": "Tabiiy kamayish me'yori faqat haqiqatda aniqlangan kamomadni hisobdan chiqarish uchun ishlatiladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oshxonaning ishlab chiqarish hisobotida xomashyo sarfi asosan qanday aniqlanadi?",
+   "a": [
+    "Sotilgan taomlar sonini retseptura me'yorlariga ko'paytirib",
+    "Ombordan olingan xomashyoning barchasini sarflangan deb hisoblab",
+    "Kassa tushumini o'rtacha xomashyo narxiga bo'lib",
+    "Oshpazning og'zaki ma'lumoti asosida"
+   ],
+   "e": "Me'yoriy sarf = sotilgan porsiyalar soni × retseptura me'yori; bu haqiqiy sarfni nazorat qilish asosidir."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Korxona xodimlarini ovqatlantirish uchun berilgan taomlar hisobda qanday aks ettiriladi?",
+   "a": [
+    "Alohida hujjat (jurnal) bilan rasmiylashtirilib, mijozlarga realizatsiyadan ajratib hisobga olinadi",
+    "Mijozlarga realizatsiya bilan birga kassa orqali o'tkaziladi",
+    "Hisobga olinmaydi, chunki taom korxona ichida qoladi",
+    "Inventarizatsiyada kamomad sifatida hisobdan chiqariladi"
+   ],
+   "e": "Ichki iste'mol alohida hujjatlanadi, aks holda tayyorlangan va sotilgan taomlar soni mos kelmaydi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Ombordagi tovar hisoboti ma'lumotlarini buxgalteriya ma'lumotlari bilan davriy solishtirishdan (sverka) asosiy maqsad nima?",
+   "a": [
+    "Hisob xatolari va hujjatlarning yo'qolishini erta aniqlash",
+    "Xomashyoning sotish narxini qayta belgilash",
+    "Retseptura me'yorlarini tasdiqlash",
+    "Yetkazib beruvchilar ro'yxatini yangilash"
+   ],
+   "e": "Solishtirish ikki hisob o'rtasidagi tafovutni o'z vaqtida topib, xatoni tuzatish imkonini beradi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kun oxirida sotilmay qolgan tayyor taom hisobda qanday rasmiylashtiriladi?",
+   "a": [
+    "Qoldiq sifatida qayd etilib, saqlash muddati doirasida o'tkaziladi, yaroqsizi dalolatnoma bilan hisobdan chiqariladi",
+    "Sotilgan deb hisoblanib, kassa tushumiga qo'shiladi",
+    "Hujjatsiz xodimlarga tarqatilib, hisobdan tushiriladi",
+    "Tabiiy kamayish me'yori hisobidan avtomatik hisobdan chiqariladi"
+   ],
+   "e": "Tayyor mahsulot qoldig'i hisobda turadi, yaroqsiz qismi esa komissiya dalolatnomasi bilan chiqariladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Umumiy ovqatlanish korxonasining tovar oboroti qanday tarkibiy qismlardan iborat?",
+   "a": [
+    "O'z ishlab chiqarish mahsulotlari va xarid tovarlari realizatsiyasidan",
+    "Faqat oshxonada tayyorlangan taomlar realizatsiyasidan",
+    "Ombordan oshxonaga berilgan xomashyo qiymatidan",
+    "Yetkazib beruvchilardan olingan tovarlar qiymatidan"
+   ],
+   "e": "Tovar oborotiga o'zi tayyorlagan taomlar va qayta sotiladigan xarid tovarlari tushumi kiradi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Realizatsiya qilingan taomlar soni birinchi navbatda qaysi manbadan aniqlanadi?",
+   "a": [
+    "Kassa cheklari va kunlik kassa (Z) hisoboti ma'lumotlaridan",
+    "Ombordan olingan xomashyo miqdoridan",
+    "Kalkulyatsiya kartalaridan",
+    "Menyu-talabnomadagi rejalashtirilgan porsiyalardan"
+   ],
+   "e": "Sotilgan porsiyalar soni kassa hujjatlari bilan tasdiqlanadi va me'yoriy sarf shu asosda hisoblanadi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetda boshlang'ich qoldiq 3 200 000 so'm, kirim 11 500 000 so'm, omborga qaytarilgan 400 000 so'm, oxirgi qoldiq 2 900 000 so'm (sotish narxlarida). Realizatsiya summasi qancha?",
+   "a": [
+    "11 400 000 so'm",
+    "11 800 000 so'm",
+    "12 200 000 so'm",
+    "8 200 000 so'm"
+   ],
+   "e": "3 200 000 + 11 500 000 − 400 000 − 2 900 000 = 11 400 000 so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "140 porsiya palov sotildi, retseptura bo'yicha porsiyaga guruch 120 g. Oshxonada guruchning haqiqiy sarfi 18 kg. Natija qanday baholanadi?",
+   "a": [
+    "1,2 kg (taxminan 7,1 %) ortiqcha sarf",
+    "1,2 kg (taxminan 7,1 %) tejash",
+    "1,8 kg (10 %) ortiqcha sarf",
+    "Me'yordan 16,8 kg ko'p ishlatilgan"
+   ],
+   "e": "Me'yoriy sarf 140 × 0,12 = 16,8 kg; 18 − 16,8 = 1,2 kg ortiqcha, 1,2 / 16,8 ≈ 7,1 %."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oshxonada kun boshida kartoshka 4 kg, ombordan 50 kg olindi, 2 kg qaytarildi, kun oxirida 3 kg qoldi. 320 porsiya garnir sotildi, me'yor porsiyaga 150 g. Sarf natijasi qanday?",
+   "a": [
+    "Haqiqiy sarf 49 kg, me'yordan 1 kg ortiq",
+    "50 kg ishlatilgan, ortiqcha 2 kg",
+    "Sarf 47 kg bo'lib, 1 kg tejalgan",
+    "49 kg sarflangan, bu me'yordan bir kilogramm kam"
+   ],
+   "e": "Haqiqiy 4 + 50 − 2 − 3 = 49 kg, me'yoriy 320 × 0,15 = 48 kg, ortiqcha 1 kg."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kunlik realizatsiya: palov 140 × 31 000, sho'rva 90 × 18 000, salat 60 × 9 000 so'm. Kassa hisobotida 6 420 000 so'm. Solishtirish natijasi qanday?",
+   "a": [
+    "80 000 so'm kassa kamomadi",
+    "80 000 so'm kassa ortiqchasi",
+    "140 000 so'm kassa kamomadi",
+    "Farq yo'q, tushum mos keladi"
+   ],
+   "e": "Realizatsiya 4 340 000 + 1 620 000 + 540 000 = 6 500 000 so'm, kassada 80 000 so'm kam."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kunda 150 porsiya taom tayyorlandi, kassa bo'yicha 132 porsiya sotildi, 6 porsiya xodimlarga jurnal bo'yicha berildi, kun oxirida 8 porsiya qoldi. Necha porsiya hisobga olinmagan?",
+   "a": [
+    "4 porsiya",
+    "12 porsiya",
+    "18 porsiya",
+    "10 porsiya"
+   ],
+   "e": "150 − 132 − 6 − 8 = 4 porsiya hujjat bilan asoslanmagan."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Omborda guruch 84 kg, o'rtacha kunlik sarf 12 kg, minimal zaxira 3 kunlik sarfga teng. Necha kundan keyin qoldiq minimal zaxira darajasiga tushadi?",
+   "a": [
+    "4 kun",
+    "7 kun",
+    "3 kun",
+    "10 kun"
+   ],
+   "e": "Minimal zaxira 36 kg; (84 − 36) / 12 = 4 kun."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oylik realizatsiya rejasi 180 000 000 so'm, haqiqiy realizatsiya 171 000 000 so'm. Reja necha foizga bajarilgan?",
+   "a": [
+    "95 %",
+    "105,3 %",
+    "5 %",
+    "90 %"
+   ],
+   "e": "171 / 180 × 100 = 95 %."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kunlik tushum 6 500 000 so'm, mijozlar soni 250 kishi. O'rtacha chek qancha?",
+   "a": [
+    "26 000 so'm",
+    "16 250 so'm",
+    "2 600 so'm",
+    "260 000 so'm"
+   ],
+   "e": "6 500 000 / 250 = 26 000 so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bir porsiya kabobga brutto 160 g go'sht ketadi. Oshxonada go'shtning haqiqiy sarfi 24 kg, kassa bo'yicha 142 porsiya sotilgan. Qancha go'sht hujjat bilan asoslanmagan holda sarflangan?",
+   "a": [
+    "1,28 kg",
+    "8 kg",
+    "0,8 kg",
+    "1,6 kg"
+   ],
+   "e": "24 kg 150 porsiyaga yetadi; 150 − 142 = 8 porsiya, 8 × 0,16 = 1,28 kg."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufet tovarlari sotish narxida hisobga olinadi, ustama 25 %. Oylik realizatsiya 10 000 000 so'm bo'lsa, sotilgan tovarlarning xarid qiymati qancha?",
+   "a": [
+    "8 000 000 so'm",
+    "7 500 000 so'm",
+    "12 500 000 so'm",
+    "2 000 000 so'm"
+   ],
+   "e": "Xarid qiymati = 10 000 000 / 1,25 = 8 000 000 so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetda (sotish narxlarida) boshlang'ich qoldiq 2 000 000, kirim 6 000 000, kassa tushumi 6 900 000 so'm. Inventarizatsiyada haqiqiy qoldiq 1 040 000 so'm. Natija qanday?",
+   "a": [
+    "60 000 so'm kamomad",
+    "60 000 so'm ortiqcha",
+    "Kamomad hisob qoldig'iga teng — 1 100 000 so'm",
+    "160 000 so'mlik yetishmovchilik"
+   ],
+   "e": "Hisob qoldig'i 2 000 000 + 6 000 000 − 6 900 000 = 1 100 000 so'm, haqiqiy 1 040 000, kamomad 60 000 so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Guruchning ortiqcha sarfi 1,2 kg, guruch narxi 18 000 so'm/kg. Ortiqcha sarf qiymati qancha?",
+   "a": [
+    "21 600 so'm",
+    "15 000 so'm",
+    "216 000 so'm",
+    "302 400 so'm"
+   ],
+   "e": "1,2 × 18 000 = 21 600 so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oshxonada oy davomida xomashyoning haqiqiy sarfi 8 220 000 so'm, sotilgan taomlar bo'yicha me'yoriy sarf 8 000 000 so'm. Natija qanday baholanadi?",
+   "a": [
+    "220 000 so'm (2,75 %) ortiqcha sarf",
+    "220 000 so'm (2,68 %) tejash",
+    "220 000 so'm (2,68 %) ortiqcha sarf",
+    "Me'yordan 2,2 mln so'm ko'p xarajat"
+   ],
+   "e": "8 220 000 − 8 000 000 = 220 000 so'm, bu me'yoriy sarfning 2,75 % i."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufet bo'yicha davr tovar oboroti 12 000 000 so'm, tabiiy kamayish me'yori oborotning 0,15 % i. Inventarizatsiyada 30 000 so'm kamomad aniqlandi. Moddiy javobgar shaxsga qancha summa olib boriladi?",
+   "a": [
+    "12 000 so'm",
+    "18 000 so'm",
+    "30 000 so'm",
+    "48 000 so'm"
+   ],
+   "e": "Me'yor 12 000 000 × 0,0015 = 18 000 so'm; 30 000 − 18 000 = 12 000 so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Guruchning kunlik sarfi 12 kg, keyingi yetkazib berish 5 kundan keyin bo'ladi va undan keyin ham 2 kunlik minimal zaxira qolishi kerak. Hozirgi qoldiq 30 kg. Qancha guruch buyurtma qilish kerak?",
+   "a": [
+    "54 kg",
+    "60 kg",
+    "84 kg",
+    "30 kg"
+   ],
+   "e": "Ehtiyoj 5 × 12 + 2 × 12 = 84 kg, qoldiq 30 kg, buyurtma 84 − 30 = 54 kg."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetda 40 dona tovarning sotish narxi 12 000 so'mdan 10 000 so'mga pasaytirildi. Qayta baholash dalolatnomasida tovar qoldig'ining kamayish summasi qancha?",
+   "a": [
+    "80 000 so'm",
+    "400 000 so'm",
+    "480 000 so'm",
+    "2 000 so'm"
+   ],
+   "e": "40 × (12 000 − 10 000) = 80 000 so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oshxonada bir necha oy davomida xomashyoning haqiqiy sarfi me'yoriy sarfdan muntazam ortiq chiqmoqda. Buning eng ehtimoliy sabablari qaysi?",
+   "a": [
+    "Porsiyalarni me'yordan ko'p solish, chiqindining ortishi yoki sotuvning to'liq qayd etilmasligi",
+    "Ustama foizining past belgilangani va menyu narxlarining arzonligi",
+    "Kalkulyatsiya kartalarining 100 porsiyaga tuzilgani",
+    "Yetkazib beruvchilarning tez-tez almashib turishi va xarid narxining pasayishi"
+   ],
+   "e": "Natural sarfning me'yordan oshishi porsiyalash, ishlov yoki hisobga olinmagan sotuv bilan bog'liq bo'ladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Sotilgan porsiyalar soni normal, ammo xomashyoning haqiqiy sarfi me'yoriy sarfdan sezilarli kam chiqdi. Bu holat nimani anglatishi mumkin?",
+   "a": [
+    "Porsiyalarga xomashyo kam solinayotgan bo'lishi yoki hisobda xato borligini",
+    "Oshxona xodimlari mahorati oshib, chiqindi nolga tushganini",
+    "Ustama foizini darhol pasaytirish zarurligini",
+    "Ombor qoldig'i hisobda haqiqiydan kam ekanligini"
+   ],
+   "e": "Me'yordan kam sarf iste'molchi zarariga porsiyani kamaytirish yoki hisob xatosi belgisi bo'lib, tekshirilishi kerak."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kassa tushumi realizatsiya hisobotidagi summadan doimiy ravishda ko'p chiqmoqda. Bu nimadan dalolat berishi mumkin?",
+   "a": [
+    "Hisobotda aks etmagan taomlar hujjatsiz olingan xomashyodan tayyorlanib sotilayotganidan",
+    "Taomlarning bir qismi xodimlarga jurnal bo'yicha berilganidan",
+    "Kalkulyatsiya kartalari o'z vaqtida tasdiqlanganidan",
+    "Tabiiy kamayish me'yori to'g'ri qo'llanganidan"
+   ],
+   "e": "Hisobotda yo'q sotuv hisobdan tashqari xomashyo borligini ko'rsatadi, bu nazorat buzilishi belgisi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Omborda xomashyoni haddan ortiq katta zaxirada saqlashning salbiy oqibati qaysi?",
+   "a": [
+    "Aylanma mablag'lar band bo'lib, buzilish va tabiiy kamayish yo'qotishlari ortadi",
+    "Xomashyoning xarid narxi avtomatik ravishda pasayadi",
+    "Inventarizatsiya o'tkazish zarurati yo'qoladi",
+    "Retseptura me'yorlari qayta hisoblanishi shart bo'lib qoladi"
+   ],
+   "e": "Ortiqcha zaxira pulni muzlatadi, saqlash xarajatlari va yo'qotish xavfini oshiradi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Ombordan xomashyo berishda \"birinchi kelgan — birinchi chiqadi\" tamoyili buzilsa, hisobda qanday oqibat yuzaga keladi?",
+   "a": [
+    "Eski partiyalar muddati o'tib, hisobdan chiqarish dalolatnomalari va yo'qotishlar ko'payadi",
+    "Ustama foizi o'z-o'zidan oshib ketadi",
+    "Kalkulyatsiya kartalari bekor qilinadi",
+    "Kassa tushumi realizatsiya hisobotidan ko'p chiqadi"
+   ],
+   "e": "Eski xomashyo ishlatilmay qolib, yaroqsiz holga keladi va uni hisobdan chiqarish yo'qotishga aylanadi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Omborchi inventarizatsiyada kamomad bo'lmasa ham har oy tabiiy kamayish me'yori bo'yicha xomashyoni hisobdan chiqarib boradi. Bu amaliyot nima uchun noto'g'ri?",
+   "a": [
+    "Hisobdagi qoldiq sun'iy kamayib, haqiqiy ortiqcha yashiriladi va nazoratsiz qoladi",
+    "Tabiiy kamayish faqat yetkazib beruvchi hisobidan qoplanishi kerak",
+    "Bu amaliyot kalkulyatsiya kartalarini bekor qiladi",
+    "Tabiiy kamayish me'yorlari faqat tayyor taomlarga qo'llaniladi"
+   ],
+   "e": "Me'yor faqat aniqlangan kamomadga qo'llanadi, oldindan hisobdan chiqarish yashirin ortiqcha hosil qiladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Ombor va bufetlarda vaqti-vaqti bilan oldindan ogohlantirilmagan (to'satdan) inventarizatsiya o'tkazilishining ahamiyati nimada?",
+   "a": [
+    "Moddiy javobgar shaxs kamomad yoki ortiqchani oldindan yashira olmagani uchun haqiqiy holat aniqlanadi",
+    "Rejali yillik inventarizatsiyani o'tkazish zarurati butunlay yo'qoladi",
+    "Tabiiy kamayish me'yorlarini qo'llash talab etilmaydi",
+    "Inventarizatsiya komissiyasini tuzish shart bo'lmaydi"
+   ],
+   "e": "Kutilmagan tekshiruv qoldiqlarni sun'iy tartibga keltirish imkonini bermaydi va nazorat samaradorligini oshiradi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufet tovarlarini sotish narxlarida hisobga olishning nazorat nuqtai nazaridan asosiy afzalligi nimada?",
+   "a": [
+    "Realizatsiyani qoldiqlar orqali tez aniqlab, uni bevosita kassa tushumi bilan solishtirish mumkin",
+    "Xarid narxlarini hisobda ko'rsatish butunlay talab etilmaydi",
+    "Inventarizatsiya o'tkazish zarurati yo'qoladi",
+    "Ustama summasini hisoblash zarurati qolmaydi"
+   ],
+   "e": "Sotish narxidagi tovar balansi kassada bo'lishi kerak bo'lgan summani beradi va solishtirishni osonlashtiradi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oy davomida sotilgan porsiyalar soni 10 % ga oshdi, go'sht sarfi esa 18 % ga oshdi (retseptura o'zgarmagan). Bundan qanday xulosa chiqariladi?",
+   "a": [
+    "Go'sht me'yordan ortiq sarflanmoqda, porsiyalash va chiqindi nazorati kerak",
+    "Bu normal holat, chunki sotuv oshganda sarf doimo tezroq oshadi",
+    "Go'shtni tejash hisobiga sotuv ko'paygan",
+    "Ustama foizini pasaytirish kerakligini ko'rsatadi"
+   ],
+   "e": "Me'yor o'zgarmasa sarf sotuvga mutanosib o'sishi kerak, tezroq o'sish ortiqcha sarf belgisidir."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetda tovar narxi pasaytirildi, lekin qayta baholash dalolatnomasi tuzilmadi. Navbatdagi inventarizatsiyada qanday holat yuzaga keladi?",
+   "a": [
+    "Qoldiq yangi past narxda baholanib, hisobdagi eski narxga nisbatan soxta kamomad chiqadi",
+    "Qoldiq eski narxda baholanib, soxta ortiqcha chiqadi",
+    "Farq yuzaga kelmaydi, chunki tovar miqdori o'zgarmagan",
+    "Kassa tushumi realizatsiya hisobotidan ko'p chiqadi"
+   ],
+   "e": "Hisobda tovar eski yuqori narxda turadi, haqiqiy qoldiq esa yangi narxda baholanadi, farq kamomad ko'rinishini oladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oshxona hisobotida go'sht sarfi me'yordan ortiq, kartoshka sarfi esa me'yordan kam chiqdi, tushum esa mos. Ehtimoliy sabab qaysi?",
+   "a": [
+    "Garnir yoki taom tarkibida mahsulotlar hujjatsiz almashtirilgan",
+    "Kassa tushumi noto'g'ri hisoblangan",
+    "Ustama foizi taomlar bo'yicha har xil belgilangan",
+    "Kalkulyatsiya kartasi 100 porsiyaga tuzilgan"
+   ],
+   "e": "Bir mahsulot ortiq, boshqasi kam sarflanishi retsepturadan tashqari, rasmiylashtirilmagan almashtirish belgisidir."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kunlik realizatsiya 6 500 000 so'm bo'lib, shundan palov 4 340 000 so'mni tashkil etdi. Palovning realizatsiyadagi ulushi qancha?",
+   "a": [
+    "66,8 %",
+    "33,2 %",
+    "149,8 %",
+    "43,4 %"
+   ],
+   "e": "4 340 000 / 6 500 000 × 100 ≈ 66,8 %."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetdagi tovarlarning o'rtacha qoldig'i 1 500 000 so'm, o'rtacha kunlik realizatsiya 300 000 so'm. Tovar aylanishi necha kunni tashkil etadi?",
+   "a": [
+    "5 kun",
+    "0,2 kun",
+    "20 kun",
+    "4,5 kun"
+   ],
+   "e": "Aylanish = o'rtacha qoldiq / kunlik realizatsiya = 1 500 000 / 300 000 = 5 kun."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Inventarizatsiya ro'yxatida haqiqiy qoldiqlar qanday ko'rsatiladi?",
+   "a": [
+    "Har bir xomashyo nomi bo'yicha miqdorda, narxi va summasi bilan",
+    "Faqat barcha xomashyoning umumiy summasida",
+    "Faqat hisob ma'lumotidan ko'chirilgan miqdorda",
+    "Faqat kamomad aniqlangan xomashyo bo'yicha"
+   ],
+   "e": "Ro'yxatda har bir nom bo'yicha haqiqatda tortilgan yoki sanalgan miqdor, narx va summa qayd etiladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oshxonada inventarizatsiya o'tkazilganda aniqlanadigan qoldiqlarni tanlang: 1) xomashyo; 2) yarim tayyor mahsulotlar; 3) tayyor taomlar; 4) kassadagi pul; 5) asosiy vositalar (qozon, plita).",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3"
+   ],
+   "e": "Oshxona tovar-moddiy inventarizatsiyasi xomashyo, yarim tayyor va tayyor mahsulotni qamraydi; pul va asosiy vositalar alohida inventarizatsiya qilinadi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Xomashyo haqiqiy sarfining me'yoriy sarfdan ortishiga olib keladigan sabablarni tanlang: 1) porsiyalarni me'yordan ko'p solish; 2) chiqindining me'yordan ortishi; 3) sotilgan taomlarning bir qismi hisobga olinmagani; 4) ustama foizining oshirilgani; 5) xomashyo xarid narxining oshgani.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 5",
+    "2, 3, 4",
+    "1, 3, 5"
+   ],
+   "e": "Natural sarfga porsiyalash, chiqindi va hisobga olinmagan sotuv ta'sir qiladi, ustama va narx esa kilogrammdagi sarfni o'zgartirmaydi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kassa tushumi realizatsiya hisobotidagi summadan kam chiqishining mumkin bo'lgan sabablarini tanlang: 1) xaridorga qaytim ortiqcha berilgan; 2) tushumning bir qismi kassaga kiritilmagan; 3) taom narxi kassada noto'g'ri kiritilgan; 4) xomashyo chiqindisi ortgan; 5) retseptura o'zgartirilgan.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Kassa kamomadi pul bilan ishlashdagi xatolar bilan bog'liq, chiqindi va retseptura esa xomashyo sarfiga ta'sir qiladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetning tovar balansini tuzishda ishtirok etadigan ko'rsatkichlarni tanlang: 1) boshlang'ich qoldiq; 2) davr kirimi; 3) realizatsiya; 4) qaytarish va hisobdan chiqarish; 5) oxirgi qoldiq; 6) ustama foizi.",
+   "a": [
+    "1, 2, 3, 4, 5",
+    "1, 2, 3, 5",
+    "1, 2, 4, 5, 6",
+    "1, 2, 3, 5, 6"
+   ],
+   "e": "Tovar balansi: boshlang'ich qoldiq + kirim = realizatsiya + boshqa chiqim + oxirgi qoldiq; ustama foizi unga kirmaydi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "\"Birinchi kelgan — birinchi chiqadi\" tamoyilining afzalliklarini tanlang: 1) muddati o'tgan mahsulotlar kamayadi; 2) hisobdan chiqarish holatlari kamayadi; 3) taom tannarxi har doim pasayadi; 4) xomashyo sifati saqlanadi; 5) inventarizatsiya o'tkazish shart bo'lmaydi.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Tamoyil yo'qotish va buzilishni kamaytiradi, lekin tannarxni har doim pasaytirmaydi va inventarizatsiyani almashtirmaydi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufetda boshlang'ich qoldiq 3 200 000, kirim 11 500 000, omborga qaytarilgan 400 000, oxirgi qoldiq 2 900 000 so'm. To'g'ri tasdiqlarni tanlang: 1) realizatsiya 11 400 000 so'm; 2) kassa tushumi 11 350 000 so'm bo'lsa, 50 000 so'm kamomad bor; 3) realizatsiya 11 800 000 so'm; 4) davr uchun tovar resurslari 14 700 000 so'm; 5) qaytarilgan tovar realizatsiyaga qo'shiladi.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 3, 4",
+    "1, 4, 5"
+   ],
+   "e": "Resurslar 3,2 + 11,5 = 14,7 mln, realizatsiya 14,7 − 0,4 − 2,9 = 11,4 mln, kassada 50 000 so'm kam."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Ombor zaxiralarini boshqarishdagi to'g'ri choralarni tanlang: 1) minimal va maksimal zaxira me'yorlarini belgilash; 2) kunlik sarf tezligini kuzatish; 3) imkon qadar har doim katta hajmda xarid qilish; 4) saqlash muddatlarini nazorat qilish; 5) buyurtmani faqat qoldiq butunlay tugagach berish.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Zaxira me'yorlari, sarf tezligi va muddat nazorati uzluksiz va yo'qotishsiz ta'minotni beradi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Ko'rsatkichni uning hisoblash formulasi bilan moslashtiring: 1) bufet realizatsiyasi; 2) me'yoriy sarf; 3) oshxonadagi haqiqiy sarf; 4) o'rtacha chek va a) sotilgan porsiyalar × retseptura me'yori; b) tushum / mijozlar soni; c) boshlang'ich qoldiq + kirim − boshqa chiqim − oxirgi qoldiq; d) kun boshidagi qoldiq + olingan − qaytarilgan − kun oxiridagi qoldiq.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Realizatsiya tovar balansidan, me'yoriy sarf retsepturadan, haqiqiy sarf oshxona qoldiqlaridan, o'rtacha chek tushumdan topiladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Aniqlangan holatni xulosa bilan moslashtiring: 1) haqiqiy sarf me'yoriy sarfdan ko'p; 2) haqiqiy sarf me'yoriy sarfdan kam; 3) kassa tushumi realizatsiya hisobidan kam; 4) haqiqiy qoldiq hisobdagi qoldiqdan ko'p va a) xomashyoning ortiqcha sarfi; b) inventarizatsiyada ortiqcha; c) kassa kamomadi; d) tejash yoki porsiyalarni kam solish.",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Har bir solishtirish natijasi o'ziga xos xulosaga olib keladi: ortiqcha sarf, tejash, kassa kamomadi yoki ortiqcha."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Hujjatni uning mazmuni bilan moslashtiring: 1) oshxonaning ishlab chiqarish hisoboti; 2) kunlik kassa (Z) hisoboti; 3) ombor tovar hisoboti; 4) xodimlarni ovqatlantirish jurnali va a) ombordagi xomashyo kirimi, chiqimi va qoldig'i; b) kun davomida kassa orqali o'tgan tushum; c) ichki iste'molga berilgan taomlar; d) oshxonadagi xomashyo harakati va sotilgan taomlar bo'yicha sarf.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Har bir hisobot o'z hisob obyektini aks ettiradi: oshxona sarfi, kassa tushumi, ombor harakati va ichki iste'mol."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Palovga porsiyaga 120 g guruch ketadi. Sotilgan porsiyalar sonini me'yoriy guruch sarfi bilan moslashtiring: 1) 75 porsiya; 2) 110 porsiya; 3) 140 porsiya; 4) 95 porsiya va a) 16,8 kg; b) 11,4 kg; c) 9,0 kg; d) 13,2 kg.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "75 × 0,12 = 9,0; 110 × 0,12 = 13,2; 140 × 0,12 = 16,8; 95 × 0,12 = 11,4 kg."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Xomashyo qoldig'i va kunlik sarfni zaxira yetadigan kunlar soni bilan moslashtiring: 1) 84 kg va 12 kg/kun; 2) 45 kg va 9 kg/kun; 3) 60 kg va 20 kg/kun; 4) 100 kg va 25 kg/kun va a) 4 kun; b) 3 kun; c) 7 kun; d) 5 kun.",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "84/12 = 7; 45/9 = 5; 60/20 = 3; 100/25 = 4 kun."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kunlik ma'lumotlarni hisobga olinmagan porsiyalar soni bilan moslashtiring (tayyorlangan / sotilgan / xodimlarga / qoldiq): 1) 150 / 132 / 6 / 8; 2) 120 / 110 / 4 / 6; 3) 200 / 180 / 10 / 7; 4) 90 / 80 / 3 / 2 va a) 0; b) 3; c) 4; d) 5.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Tayyorlangan − sotilgan − xodimlarga − qoldiq: 4; 0; 3; 5 porsiya."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufet ma'lumotlarini (mln so'm: boshlang'ich qoldiq + kirim − oxirgi qoldiq) realizatsiya bilan moslashtiring: 1) 2 + 8 − 3; 2) 1 + 9 − 2; 3) 3 + 6 − 4; 4) 4 + 7 − 5 va a) 6 mln; b) 5 mln; c) 8 mln; d) 7 mln.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "2 + 8 − 3 = 7; 1 + 9 − 2 = 8; 3 + 6 − 4 = 5; 4 + 7 − 5 = 6 mln so'm."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Oshxonada kunlik xomashyo sarfini nazorat qilish bosqichlarini tartiblang: 1) haqiqiy sarfni qoldiqlar va kirim orqali hisoblash; 2) kun boshidagi qoldiq va ombordan olingan xomashyoni yozish; 3) kun oxiridagi qoldiqni tortib aniqlash; 4) haqiqiy sarfni me'yoriy sarf bilan solishtirish.",
+   "a": [
+    "2, 3, 1, 4",
+    "2, 1, 3, 4",
+    "3, 2, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Boshlang'ich qoldiq va kirim yozilib, oxirgi qoldiq tortiladi, haqiqiy sarf hisoblanib me'yor bilan solishtiriladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Bufet realizatsiyasini nazorat qilish bosqichlarini tartiblang: 1) farqni rasmiylashtirish; 2) realizatsiyani kassa tushumi bilan solishtirish; 3) oxirgi qoldiqni inventarizatsiya qilish; 4) tovar balansidan realizatsiyani hisoblash.",
+   "a": [
+    "3, 4, 2, 1",
+    "4, 3, 2, 1",
+    "3, 2, 4, 1",
+    "3, 4, 1, 2"
+   ],
+   "e": "Haqiqiy qoldiq aniqlanib, realizatsiya hisoblanadi, kassa bilan solishtiriladi va farq rasmiylashtiriladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Xomashyo buyurtmasini rejalashtirish bosqichlarini tartiblang: 1) qoldiqni minimal zaxira me'yori bilan solishtirish; 2) o'rtacha kunlik sarfni aniqlash; 3) buyurtma hajmini hisoblash; 4) yetkazib beruvchiga buyurtma berish; 5) kelgan tovarni qabul qilish.",
+   "a": [
+    "2, 1, 3, 4, 5",
+    "1, 2, 3, 4, 5",
+    "2, 3, 1, 4, 5",
+    "2, 1, 4, 3, 5"
+   ],
+   "e": "Sarf tezligidan zaxira me'yori aniqlanadi, qoldiq bilan solishtirilib buyurtma hajmi hisoblanadi, buyurtma beriladi va qabul qilinadi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Xomashyo va mahsulotning korxonadagi harakat zanjirini tartiblang: 1) oshxonaga berish; 2) taom realizatsiyasi; 3) yetkazib beruvchidan xarid; 4) taom tayyorlash; 5) omborga kirim qilish.",
+   "a": [
+    "3, 5, 1, 4, 2",
+    "3, 1, 5, 4, 2",
+    "5, 3, 1, 4, 2",
+    "3, 5, 4, 1, 2"
+   ],
+   "e": "Xomashyo xarid qilinib omborga kirim qilinadi, oshxonaga beriladi, taom tayyorlanib sotiladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Inventarizatsiya natijalarini hisobda aks ettirish bosqichlarini tartiblang: 1) rahbar qarorini qabul qilish; 2) tabiiy kamayish me'yorini qo'llash; 3) natijalarni hisobda aks ettirish; 4) hisob va haqiqiy qoldiq farqlarini aniqlash; 5) me'yordan ortiq kamomad bo'yicha moddiy javobgar shaxsdan tushuntirish xati olish.",
+   "a": [
+    "4, 2, 5, 1, 3",
+    "4, 5, 2, 1, 3",
+    "2, 4, 5, 1, 3",
+    "4, 2, 1, 5, 3"
+   ],
+   "e": "Farq aniqlanib, me'yor qo'llanadi, ortiq kamomad bo'yicha tushuntirish olinadi, rahbar qaror qiladi va hisobda aks ettiriladi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Sotilgan taomlar bo'yicha me'yoriy xomashyo sarfini hisoblash bosqichlarini tartiblang: 1) kassa ma'lumotidan sotilgan porsiyalar sonini aniqlash; 2) porsiyalar sonini me'yorga ko'paytirish; 3) natijalarni xomashyo turlari bo'yicha jamlash; 4) retsepturadan bir porsiya me'yorini olish.",
+   "a": [
+    "1, 4, 2, 3",
+    "1, 2, 4, 3",
+    "2, 1, 4, 3",
+    "1, 4, 3, 2"
+   ],
+   "e": "Sotilgan porsiyalar va me'yor aniqlanib, ko'paytiriladi va xomashyo turlari bo'yicha jamlanadi."
+  },
+  {
+   "b": "Ombor va realizatsiya hisobi",
+   "q": "Kun oxirida sotilmagan tayyor taom bilan ishlash bosqichlarini tartiblang: 1) hisobotda aks ettirish; 2) saqlash muddatini tekshirish; 3) sotilmagan taom miqdorini aniqlash; 4) yaroqlisini qoldiq sifatida o'tkazish, yaroqsizini dalolatnoma bilan hisobdan chiqarish.",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Miqdor aniqlanib, muddati tekshiriladi, tegishli tartibda rasmiylashtiriladi va hisobotda aks ettiriladi."
+  }
+ ]
+}

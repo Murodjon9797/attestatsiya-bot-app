@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Nazorat kassa mashinalari bilan ishlash",
+ "turi": "maxsus",
+ "manba": "Nazorat kassa mashinalari bilan ishlash fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: onlayn-NKM va virtual kassa tizimlarining huquqiy-nazariy asoslari (7,5%), kassa apparatlarining tuzilishi va ishlash prinsipi (17,5%), chek rekvizitlari, MXIK va markirovka (17,5%), kassir-operatorning kunlik ish tartibi (17,5%), kassa hisobotlari, intizomi va inkassatsiya (15%), xatolar, nosozliklar va javobgarlik (25%); test turlari: Y1 (yagona javob), Y2 (bir nechta to'g'ri javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: VM 943-son qarori (2019) va unga ilovalar; O'zbekiston Respublikasi Soliq kodeksi (2020); Sharipov B. D. Nazorat kassa mashinalari bilan ishlash (2022); Maxmudov A., Qurbanov Z. N. Nazorat kassa mashinalari (2003); fanning o'quv dasturi (KTRI, 2024)",
+ "kalit": "kassa NKM onlayn-kassa virtual kassa fiskal chek MXIK markirovka Z-hisobot inkassatsiya kassir",
+ "savollar": [
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Vazirlar Mahkamasining 2019-yil 23-noyabrdagi 943-son qarori asosan qaysi masalani tartibga soladi?",
+   "a": [
+    "Onlayn nazorat-kassa mashinalari va virtual kassa tizimi qo'llanilishini ta'minlash tartibini",
+    "Naqd pul muomalasi va tijorat banklari orqali inkassatsiyani tashkil etish tartibini",
+    "Tovarlarni raqamli markirovkalash va kuzatib borish milliy tizimini joriy etish tartibini",
+    "Elektron hisob-fakturalar almashinuvi va ularni soliq organida hisobga olish tartibini"
+   ],
+   "e": "943-son qaror onlayn-NKM va virtual kassa tizimini qo'llash chora-tadbirlarini, unga ilovalar esa texnik talablar va nizomni belgilaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Onlayn-NKMni an'anaviy (offlayn) kassa apparatidan prinsipial farqlovchi belgi qaysi?",
+   "a": [
+    "Har bir chek ma'lumoti fiskal belgi bilan aloqa kanali orqali soliq organi axborot tizimiga uzatiladi",
+    "Smena yakunida Z-hisobot olinmaydi, chunki barcha ma'lumotlar tarmoqda saqlanadi",
+    "Chek faqat elektron shaklda beriladi, qog'oz chek chop etish imkoniyati mavjud emas",
+    "Kassa soliq organida ro'yxatdan o'tkazilmaydi, faqat fiskal ma'lumotlar operatoriga shartnoma asosida ulanadi"
+   ],
+   "e": "Onlayn-NKMning asosiy mohiyati - fiskal ma'lumotlarning aloqa kanali orqali soliq organiga uzluksiz uzatilishi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Kuryerlik yetkazib berish xizmati alohida kassa apparati o'rnatmasdan, sotuv paytida xaridorga elektron chek yuborishni istaydi. Talabga qaysi yechim mos keladi?",
+   "a": [
+    "Ro'yxatdan o'tkazilgan virtual kassa tizimi",
+    "Fiskal xotirasiz an'anaviy elektron kassa",
+    "Integratsiyalashgan POS-terminalning bank slipi",
+    "Mobil ilova orqali yuboriladigan to'lov kvitansiyasi"
+   ],
+   "e": "Virtual kassa alohida apparatsiz dasturiy yechim sifatida ishlab, fiskal chekni elektron shaklda shakllantiradi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Fiskal ma'lumotlar operatori (FMO) kassa tizimida qanday vazifani bajaradi?",
+   "a": [
+    "Kassalardan fiskal ma'lumotlarni qabul qilib saqlaydi va soliq organining axborot tizimiga uzatadi",
+    "Kassa apparatlarini o'rnatadi, ta'mirlaydi va korpusga himoya plombasini qo'yadi",
+    "Bank kartalari bilan to'lovlarni avtorizatsiya qilib, mablag'ni sotuvchining bank hisob raqamiga o'tkazadi",
+    "Savdo nuqtalaridan naqd tushumni yig'ib, xizmat ko'rsatuvchi bankka yetkazib beradi"
+   ],
+   "e": "FMO kassa va soliq organi o'rtasidagi vositachi bo'lib, fiskal ma'lumotlarni qabul qiladi, saqlaydi va uzatadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Onlayn-NKMlarning keng joriy etilishi soliq ma'muriyatchiligida qanday asosiy samara beradi?",
+   "a": [
+    "Tushum soliq organiga deyarli real vaqtda ma'lum bo'lib, yashirin aylanma qisqaradi va nazorat masofadan olib boriladi",
+    "Soliq to'lovchilar soliq hisobotlarini topshirish majburiyatidan to'liq ozod bo'lib, hisobotlar avtomatik bekor qilinadi",
+    "Naqd pul bilan hisob-kitoblar butunlay taqiqlanib, savdoda faqat naqdsiz to'lovlar qoldiriladi",
+    "Kassirlar bilan to'liq moddiy javobgarlik shartnomasi tuzish ehtiyoji o'z-o'zidan yo'qoladi"
+   ],
+   "e": "Fiskal ma'lumotlarning operativ kelib tushishi aylanmani shaffof qiladi va kameral nazoratni masofadan yuritishga imkon beradi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Ulgurji savdo korxonasi mahsulotni faqat yuridik shaxslarga, to'lov topshiriqnomasi asosida bank hisob raqamiga pul o'tkazish yo'li bilan sotadi. Ushbu operatsiyalar bo'yicha qaysi xulosa to'g'ri?",
+   "a": [
+    "Hisob-kitob naqd pul yoki to'lov kartasisiz bank o'tkazmasi orqali bo'lgani uchun hujjatlashtirish hisob-faktura bilan amalga oshiriladi",
+    "Har bir bank o'tkazmasi bo'yicha onlayn-NKMda fiskal chek chop etilib, xaridorga pochta orqali yuborilishi shart",
+    "Bank o'tkazmalari bo'yicha virtual kassada qaytarish cheki shakllantirilib, oy oxirida jamlanma Z-hisobot olinadi",
+    "Operatsiyalar soliq nazoratidan tashqarida bo'lgani sababli ular faqat ichki buyruq bilan rasmiylashtiriladi"
+   ],
+   "e": "NKM naqd pul va to'lov kartalari bilan hisob-kitoblarda qo'llaniladi, korxonalararo bank o'tkazmalari esa hisob-faktura bilan rasmiylashtiriladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Tarixda birinchi mexanik kassa apparatini kim va qachon ixtiro qilgan?",
+   "a": [
+    "Jeyms Ritti, AQSH, 1879-yil",
+    "Jon Patterson, AQSH, 1884-yil",
+    "Uilyam Barrouz, AQSH, 1885-yil",
+    "Charlz Bebbij, Angliya, 1822-yil"
+   ],
+   "e": "Restoran egasi Jeyms Ritti 1879-yilda xodimlar o'g'irligiga qarshi \"buzilmas kassir\" deb nomlangan mexanik kassani patentlagan."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Jon Pattersonning kassa texnikasi tarixidagi asosiy hissasi nimadan iborat?",
+   "a": [
+    "Ritti patentini sotib olib NCR kompaniyasini tuzgan va kassa apparatlarini sanoat miqyosida ishlab chiqarishni yo'lga qo'ygan",
+    "Birinchi bo'lib kassa apparatiga fiskal xotira blokini o'rnatib, soliq organlari uchun ma'lumot saqlashni joriy etgan",
+    "Termal bosma qurilmani ixtiro qilib, kassa lentasiga bo'yoqsiz chop etish texnologiyasini birinchi qo'llagan",
+    "Shtrix-kodni skanerlash usulini yaratib, uni do'kon kassalariga birinchi marta integratsiya qilgan"
+   ],
+   "e": "J. Patterson 1884-yilda Ritti kompaniyasini sotib olib, National Cash Register (NCR) firmasini tashkil etgan."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "An'anaviy elektron kassa apparatlarida fiskal xotiraning asosiy vazifasi nima edi?",
+   "a": [
+    "Smena yakunlari ma'lumotlarini tuzatib bo'lmaydigan tarzda uzoq muddat saqlash",
+    "Har bir chekni aloqa kanali orqali soliq organiga real vaqtda yuborish",
+    "Tovarlar bazasi va narxlarni saqlab, kassirga tez tanlash imkonini berish",
+    "Bank kartasi ma'lumotlarini shifrlab, to'lov tizimiga xavfsiz uzatish"
+   ],
+   "e": "Fiskal xotira smena yakunlarini o'zgartirib bo'lmaydigan shaklda saqlab, soliq nazorati uchun asos bo'lgan."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Tadbirkor xorijdan arzon kassa apparati olib keldi, biroq uning modeli O'zbekistonda qo'llanishga ruxsat etilgan nazorat-kassa mashinalari davlat reyestrida yo'q. Vaziyatni qanday baholash kerak?",
+   "a": [
+    "Apparatni soliq organida ro'yxatdan o'tkazib bo'lmaydi, chunki faqat reyestrga kiritilgan modellar qo'llanadi",
+    "Apparatni xizmat ko'rsatish markazida plombalatgandan keyin vaqtincha qo'llash mumkin bo'ladi",
+    "Apparat qog'oz chek chiqarsa, reyestrga kiritilmagan bo'lsa ham savdoda ishlatish mumkin",
+    "Apparatni faqat naqdsiz to'lovlar uchun ishlatib, naqd savdoni qo'lda hisobga olish mumkin"
+   ],
+   "e": "Hududda qo'llanadigan NKM modeli davlat reyestrida bo'lishi, aks holda u ro'yxatdan o'tkazilmasligi kerak."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Soliq organlarida axborot texnologiyalarini joriy etishning soliq to'lovchi uchun eng bevosita amaliy natijasi qaysi?",
+   "a": [
+    "Ro'yxatdan o'tish, hisobot topshirish va kassa ma'lumotlarini ko'rish shaxsiy kabinet orqali masofadan bajariladi",
+    "Soliq to'lovchi soliq organi bilan har qanday yozishmani faqat qog'oz shaklda olib borishga o'tadi",
+    "Kassa apparatini qayta ro'yxatdan o'tkazish uchun har yili hududiy soliq inspeksiyasiga shaxsan borish talab etiladi",
+    "Soliq stavkalari har bir soliq to'lovchi uchun axborot tizimi tomonidan individual belgilanadi"
+   ],
+   "e": "Elektron soliq xizmatlari, jumladan shaxsiy kabinet, soliq to'lovchiga ko'p amallarni masofadan bajarish imkonini beradi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Soliq organining ma'lumotlarni ishlashga mo'ljallangan yagona kompyuter tizimi kassa ma'lumotlarini qanday maqsadda tahlil qiladi?",
+   "a": [
+    "Tushumlar dinamikasini solishtirib, xavf darajasi yuqori soliq to'lovchilarni aniqlash va tekshiruvlarni maqsadli rejalashtirish uchun",
+    "Har bir kassirning ish haqini hisoblab, uni tashkilotning bank hisob raqamidan avtomatik o'tkazish uchun",
+    "Do'kondagi tovar narxlarini davlat nomidan belgilab, kassalarga majburiy narx ro'yxatini yuborish uchun",
+    "Xaridorlarning shaxsiy xaridlar tarixini to'plab, ularning daromad deklaratsiyasini o'rniga topshirish uchun"
+   ],
+   "e": "Markazlashgan ma'lumotlar xatarlarni tahlil qilish va soliq nazoratini maqsadli yo'naltirish uchun ishlatiladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "O'zbekistonning milliy banklararo to'lov kartalari tizimlari juftini ko'rsating.",
+   "a": [
+    "UzCard va HUMO",
+    "Visa va Mastercard",
+    "Payme va Click",
+    "UnionPay va Mir"
+   ],
+   "e": "UzCard va HUMO milliy to'lov tizimlari bo'lib, Payme va Click ular ustida ishlaydigan to'lov xizmatlaridir."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Xaridor olgan chekdagi QR-kodni soliq organining mobil ilovasi orqali skanerlashi umumiy soliq nazorati nuqtai nazaridan qanday ahamiyatga ega?",
+   "a": [
+    "Xaridor chek fiskal ma'lumotlar bazasida qayd etilganini tekshiradi va jamoatchilik nazoratida ishtirok etadi",
+    "Xaridor chek summasini kartasidan qayta yechib olib, to'lovni ikkinchi marta tasdiqlaydi",
+    "Sotuvchining kassa smenasi ushbu skanerlashdan keyingina yopilib, Z-hisobot shakllanadi",
+    "Chekdagi QQS summasi xaridorning hisobiga o'tkazilib, sotuvchi QQS to'lashdan ozod bo'ladi"
+   ],
+   "e": "QR-kod chekning haqiqiyligini mustaqil tekshirish va chek bermaslik holatlarini aniqlashga xizmat qiladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Nima sababdan an'anaviy kassalardan onlayn-NKMga o'tishda kassir ishidagi xatolar va suiiste'mollarni yashirish qiyinlashdi?",
+   "a": [
+    "Har bir operatsiya chek darajasida fiskal belgi bilan tashqi tizimga uzatilgani uchun keyinchalik o'zgartirib bo'lmaydi",
+    "Onlayn-NKMda kassir faqat naqdsiz to'lovlarni qabul qilgani uchun naqd pul bilan bog'liq xatolar yo'qoladi",
+    "Onlayn-NKM har bir xaridorni kamera orqali suratga olib, uning tasvirini chek bilan birga saqlaydi",
+    "Onlayn-NKMda chek bekor qilish va qaytarish operatsiyalari texnik jihatdan butunlay o'chirib qo'yilgan"
+   ],
+   "e": "Chek darajasidagi ma'lumotlar tashqi tizimda saqlanadi, shu sababli ularni keyin o'zgartirish yoki yashirish imkoni yo'q."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Onlayn-NKM qo'llanishiga oid quyidagi funksiyalardan qaysilari kassaga majburiy texnik talab sifatida xos? 1) xaridor so'ramasa chek chop etmaslik rejimi; 2) ma'lumotlarni fiskal ma'lumotlar operatoriga uzatish; 3) kassirga Z-hisobot summalarini qo'lda tahrirlash imkonini berish; 4) chekda tekshirish uchun QR-kod chop etish; 5) aloqa uzilganda ma'lumotni saqlab, keyin avtomatik yuborish; 6) har bir chek uchun fiskal belgi shakllantirish",
+   "a": [
+    "2, 4, 5, 6",
+    "2, 3, 4, 6",
+    "1, 2, 4, 5",
+    "1, 4, 5, 6"
+   ],
+   "e": "Fiskal belgi, uzatish, offlayn rejimda saqlash va QR-kod majburiy funksiyalar, tahrirlash va chek bermaslik esa taqiqlangan."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Fiskal ma'lumotlar operatoriga xos vazifalarni tanlang: 1) kassalardan fiskal ma'lumotlarni qabul qilish; 2) ma'lumotlarni belgilangan muddat davomida saqlash; 3) ma'lumotlarni soliq organi axborot tizimiga uzatish; 4) kassa korpusini plombalash; 5) kassaga ma'lumot qabul qilinganligi haqida tasdiq yuborish; 6) soliq to'lovchiga moliyaviy sanksiya qo'llash",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5, 6"
+   ],
+   "e": "FMO ma'lumotni qabul qiladi, saqlaydi, uzatadi va tasdiq yuboradi; plombalash TXKMga, sanksiya esa soliq organiga tegishli."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Onlayn-NKM tizimiga o'tishning tadbirkor uchun foydali jihatlarini tanlang: 1) kassa kitobi yuritish majburiyatining avtomatik bekor bo'lishi; 2) tushumni to'lov turlari kesimida tahlil qilish; 3) tekshiruvlarda chek ma'lumotlarini tez taqdim etish; 4) kassir tomonidan fiskal ma'lumotlarni o'chirish imkoniyati; 5) savdoni masofadan, real vaqtda kuzatish; 6) tovar qoldig'i hisobini kassa ma'lumotlari bilan bog'lash",
+   "a": [
+    "2, 3, 5, 6",
+    "1, 2, 5, 6",
+    "2, 3, 4, 5",
+    "1, 2, 3, 6"
+   ],
+   "e": "Masofaviy nazorat, ombor hisobi bilan bog'lash, tekshiruvga tayyorlik va tahlil foydali, kassa kitobi majburiyati esa saqlanib qoladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Ishtirokchini uning vazifasi bilan moslashtiring: 1) Soliq qo'mitasi; 2) fiskal ma'lumotlar operatori; 3) texnik xizmat ko'rsatish markazi; 4) xizmat ko'rsatuvchi bank va a) POS-terminal orqali naqdsiz to'lovlarni ta'minlash; b) kassa qo'llanishini nazorat qilish va sanksiya qo'llash; c) fiskal ma'lumotlarni qabul qilib, soliq organiga uzatish; d) kassani o'rnatish, ta'mirlash va plombalash",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Nazorat soliq organida, ma'lumot uzatish FMOda, texnik xizmat TXKMda, ekvayring esa bankda."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Kassa texnikasi rivojlanish bosqichini uning tavsifi bilan moslashtiring: 1) mexanik kassa; 2) fiskal xotirali elektron kassa; 3) onlayn-NKM; 4) virtual kassa va a) apparatsiz dasturiy yechim, chek elektron shaklda; b) smena yakunlari ichki fiskal xotirada saqlanadi; c) summa mexanik hisoblagichda yig'ilib, tortma qulf bilan ochiladi; d) har bir chek fiskal belgi bilan tarmoq orqali uzatiladi",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Rivojlanish mexanik hisoblagichdan ichki fiskal xotiraga, so'ng tarmoqqa ulangan va dasturiy kassalarga o'tgan."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Elektron to'lov usulini uning texnik xususiyati bilan moslashtiring: 1) POS-terminal orqali karta to'lovi; 2) QR-to'lov; 3) NFC kontaktsiz to'lov; 4) internet-ekvayring va a) xaridor telefoni bilan kassadagi kodni skanerlab to'laydi; b) karta yoki telefon terminalga yaqinlashtiriladi; c) karta terminalga qo'yilib PIN-kod kiritiladi; d) onlayn do'kon saytida karta rekvizitlari kiritiladi",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Har bir usul to'lov ma'lumotini uzatish kanali bilan farqlanadi: kontaktli, QR, NFC va internet orqali."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Onlayn-NKMda sotilgan tovar haqidagi ma'lumotning harakatini ketma-ket joylashtiring: 1) fiskal modul chekka fiskal belgi beradi; 2) FMO ma'lumotni soliq organi axborot tizimiga uzatadi; 3) kassir to'lovni qabul qilib chekni yopadi; 4) kassa ma'lumotni aloqa moduli orqali FMOga jo'natadi; 5) xaridor QR-kod orqali chekni tekshiradi",
+   "a": [
+    "3, 1, 4, 2, 5",
+    "3, 4, 1, 2, 5",
+    "1, 3, 4, 2, 5",
+    "3, 1, 2, 4, 5"
+   ],
+   "e": "Chek avval yopilib fiskal belgi oladi, so'ng FMO orqali soliq organiga yetadi va shundan keyin tekshirilishi mumkin."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa tizimlarining huquqiy hamda nazariy asoslari",
+   "q": "Kassa texnikasining tarixiy rivojlanish bosqichlarini ketma-ket joylashtiring: 1) elektromexanik kassa apparatlari; 2) mexanik kassa apparatlari; 3) onlayn nazorat-kassa mashinalari; 4) fiskal xotirali elektron kassa apparatlari; 5) virtual kassa tizimlari",
+   "a": [
+    "2, 1, 4, 3, 5",
+    "2, 4, 1, 3, 5",
+    "1, 2, 4, 3, 5",
+    "2, 1, 4, 5, 3"
+   ],
+   "e": "Kassa texnikasi mexanikdan elektromexanik va elektronga, so'ng onlayn va dasturiy (virtual) yechimlarga rivojlangan."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Onlayn-NKM tarkibidagi fiskal modulning asosiy vazifasi qaysi?",
+   "a": [
+    "Chek ma'lumotlariga fiskal belgi berib, ularni himoyalangan xotirada saqlash",
+    "Tovarlar bazasini saqlab, narxlarni kassir va xaridor displeyiga chiqarib berish",
+    "Chekni termal qog'ozga chop etib, kesish mexanizmini boshqarish",
+    "Bank kartasidan mablag' yechishni to'lov tizimi bilan tasdiqlash"
+   ],
+   "e": "Fiskal modul har bir chekni kriptografik fiskal belgi bilan tasdiqlaydi va ma'lumotlarni o'zgartirib bo'lmaydigan tarzda saqlaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassa apparatidagi termal bosma qurilmaning ishlash prinsipi nimaga asoslangan?",
+   "a": [
+    "Maxsus qoplamali qog'oz qizdirilgan nuqtalarda qorayadi",
+    "Bo'yoq lentasi igna zarbalari bilan qog'ozga bosiladi",
+    "Siyoh tomchilari qog'ozga mikrosoplolardan purkaladi",
+    "Toner kukuni lazer nuri bilan qog'ozga qizdirib yopishtiriladi"
+   ],
+   "e": "Termal printer bo'yoqsiz ishlaydi: termoboshcha qizdirgan nuqtalarda termoqog'ozning qatlami qorayadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassir yangi kassa lentasini o'rnatgandan keyin cheklar butunlay oq (matnsiz) chiqa boshladi, printer esa qog'ozni normal tortmoqda. Ehtimoliy sabab qaysi?",
+   "a": [
+    "Rulon teskari o'rnatilgan, termal qatlam termoboshchaga qaramagan",
+    "Printer kartriji bo'shab qolgan va uni almashtirish kerak bo'ladi",
+    "Fiskal modul to'lib qolgani sababli chek matni bloklangan",
+    "Aloqa uzilgani uchun chek matni chop etishga yuborilmagan"
+   ],
+   "e": "Termal qatlam teskari tomonda bo'lsa, qizdirish qog'ozda iz qoldirmaydi va chek oq chiqadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Barcha cheklarda bir xil joyda uzunasiga ketgan ingichka oq chiziq paydo bo'ldi. Bu nosozlik ko'proq nima bilan bog'liq?",
+   "a": [
+    "Termoboshchaning bitta nuqta elementi kuygan yoki ifloslangan",
+    "Kassa lentasining termal qatlami muddati o'tib qolgan",
+    "Lentani tortuvchi valik sirpanib, qog'oz notekis yurmoqda",
+    "Printerga keladigan kuchlanish me'yordan yuqori bo'lmoqda"
+   ],
+   "e": "Doimiy bir joydagi uzunasiga oq chiziq termoboshchaning bitta isituvchi nuqtasi ishlamayotganini bildiradi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Nima uchun buxgalteriya hujjatlariga ilova qilinadigan termal cheklar uchun nusxa (skan) olib qo'yish tavsiya etiladi?",
+   "a": [
+    "Termal qatlam vaqt o'tishi, issiqlik va yorug'lik ta'sirida oqarib, matn o'qilmay qoladi",
+    "Termal cheklar soliq organi tomonidan bir yildan keyin avtomatik bekor qilinadi",
+    "Termal chekda fiskal belgi chop etilmagani uchun u buxgalteriyada boshlang'ich hujjat hisoblanmaydi",
+    "Termal qog'oz namlikda kengayib, chekdagi QR-kod boshqa ma'lumotni ko'rsata boshlaydi"
+   ],
+   "e": "Termal chek tasviri barqaror emas, shu sababli uzoq saqlanadigan ma'lumot nusxa ko'rinishida ham saqlanadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassa apparatida xaridor tomonga qaratilgan alohida displey bo'lishining asosiy maqsadi nima?",
+   "a": [
+    "Xaridor skanerlangan tovar narxi va jami summani kassir bilan bir vaqtda ko'ra olishi",
+    "Kassir xaridor kartasidagi qoldiqni ko'rib, unga mos to'lov usulini tavsiya qila olishi",
+    "Fiskal ma'lumotlar operatoridan kelgan tasdiq kodini xaridorga ko'rsatish",
+    "Kassa smenasi ochilgan vaqtni va kassir ismini doimiy ko'rsatib turish"
+   ],
+   "e": "Xaridor displeyi hisob-kitobning shaffofligini ta'minlab, narx bo'yicha nizolarning oldini oladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Simli internet tortilmagan qishloq do'konida onlayn-NKMni fiskal ma'lumotlar operatoriga ulash uchun qaysi aloqa moduli eng maqbul?",
+   "a": [
+    "SIM-kartali mobil aloqa (GPRS/LTE) moduli",
+    "Ethernet portli simli tarmoq moduli",
+    "Bluetooth orqali ulanuvchi qisqa masofali modul",
+    "USB orqali ulanadigan RS-232 adapteri"
+   ],
+   "e": "Simli tarmoq bo'lmagan joyda mobil operator tarmog'i orqali ishlovchi GPRS/LTE moduli eng ishonchli kanal hisoblanadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Do'kon markirovkalangan tovarlarni (DataMatrix bilan) sota boshladi, biroq kassadagi skaner ularning kodini o'qimayapti, oddiy shtrix-kodlarni esa yaxshi o'qiydi. Eng asosli xulosa qaysi?",
+   "a": [
+    "Kassaga ulangan skaner chiziqli kodlarni o'qiydigan 1D lazer skaneri, uni 2D skanerga almashtirish kerak",
+    "Tovarlardagi DataMatrix kodlari soxta, chunki haqiqiy kodni har qanday skaner o'qiy oladi",
+    "Kassa aloqa moduli ishlamayapti, shuning uchun skaner ikki o'lchamli kodni qabul qilmayapti",
+    "Skanerga DataMatrix kodini o'qish uchun avval tovarning MXIK kodini qo'lda kiritish kerak"
+   ],
+   "e": "Ikki o'lchamli DataMatrix kodini faqat tasvirni o'qiydigan 2D skaner tanib oladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "2D (imidj) skanerning 1D lazer skanerga nisbatan amaliy afzalligi qaysi?",
+   "a": [
+    "Kodni tasvir sifatida o'qigani uchun telefon ekranidagi QR-kod va DataMatrixni ham taniydi",
+    "Faqat chiziqli kodlarni o'qigani uchun soxta kodlarni avtomatik rad etadi",
+    "Kodni o'qish uchun tovarni skanerga tekkizish talab qilinib, xatolik kamayadi",
+    "Kassaga ulanmasdan mustaqil ravishda fiskal belgi shakllantira oladi"
+   ],
+   "e": "2D skaner kamera tamoyilida ishlaydi va chiziqli hamda ikki o'lchamli kodlarning barchasini, jumladan ekrandagisini ham o'qiydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "EAN-13 shtrix-kodining 478 bilan boshlanishi odatda nimani bildiradi?",
+   "a": [
+    "Kod O'zbekistondagi GS1 milliy tashkiloti tomonidan berilganini",
+    "Tovar O'zbekistonda markirovka qilinishi shart ekanini",
+    "Tovarning MXIK katalogidagi guruh raqami 478 ekanini",
+    "Tovar vaznli bo'lib, kodda uning og'irligi berilganini"
+   ],
+   "e": "EAN-13ning dastlabki raqamlari prefiks bo'lib, 478 O'zbekiston GS1 tashkilotiga ajratilgan."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "EAN-13 kodining dastlabki 12 raqami 478123456789. Nazorat (13-) raqam qaysi?",
+   "a": [
+    "2",
+    "8",
+    "4",
+    "0"
+   ],
+   "e": "Toq o'rindagi raqamlar yig'indisi 28 ga, juft o'rindagilar yig'indisining uch baravari 60 ga teng, jami 88, nazorat raqami 10-8=2."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Nima sababdan POS-terminalni kassaga integratsiyalangan rejimda ulash tavsiya etiladi?",
+   "a": [
+    "Chek summasi terminalga avtomatik uzatilib, summani qo'lda terishdagi xatolar yo'qoladi",
+    "Integratsiyada bank sliplari fiskal chek o'rnini bosib, alohida chek talab qilinmaydi",
+    "Integratsiyada karta to'lovlari bank orqali o'tmasdan to'g'ridan-to'g'ri kassaga tushadi",
+    "Integratsiyalangan terminal ekvayring shartnomasi tuzilmasa ham ishlay oladi"
+   ],
+   "e": "Integratsiyada summa kassadan terminalga avtomatik beriladi, to'lov turi chekda to'g'ri aks etadi va inson xatosi kamayadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Xaridor karta bilan to'lagach, kassir unga faqat POS-terminal chiqargan bank slipini berdi. Bu holatni qanday baholaysiz?",
+   "a": [
+    "Noto'g'ri, slip faqat bank operatsiyasini tasdiqlaydi, fiskal chek alohida berilishi shart",
+    "To'g'ri, karta to'lovida bank slipi fiskal chek vazifasini to'liq bajaradi",
+    "To'g'ri, agar slipda do'kon nomi va STIR ko'rsatilgan bo'lsa, chek shart emas",
+    "Noto'g'ri, slip faqat xaridor talab qilgandagina beriladi, fiskal chek esa sotuvchida qoladi"
+   ],
+   "e": "Bank slipi fiskal belgiga ega emas, shu sababli naqdsiz to'lovda ham fiskal chek berilishi shart."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Elektron tarozi qadoqlangan vaznli mahsulotga yorliq chop etdi va undagi shtrix-kod 2 raqami bilan boshlanadi. Bu kod qanday xususiyatga ega?",
+   "a": [
+    "Do'kon ichida ishlatiladigan, tovar kodi bilan vazn yoki narxni o'z ichiga olgan ichki kod",
+    "Ishlab chiqaruvchi zavod bergan xalqaro GTIN kodi bo'lib, mahsulot vaznini o'z ichiga olmaydi",
+    "Tovarning raqamli markirovka kodi bo'lib, uni sotuvda muomaladan chiqarish kerak",
+    "Mahsulotning MXIK kodi bo'lib, kassada katalogdan qidirib topishni talab qiladi"
+   ],
+   "e": "20-29 prefiksli kodlar korxona ichida ishlatiladi va tarozi ularga mahsulot kodi bilan vazn yoki narxni kiritadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Elektron tarozida pishloq 0,746 kg tortildi, 1 kg narxi 38 000 so'm. Yorliqda qanday summa chiqishi kerak?",
+   "a": [
+    "28 348 so'm",
+    "28 120 so'm",
+    "27 348 so'm",
+    "28 500 so'm"
+   ],
+   "e": "0,746 kg x 38 000 so'm = 28 348 so'm."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Sotuvchi idishga solingan salatni tortdi: tarozi 1,250 kg ko'rsatdi, idishning o'zi 0,050 kg, 1 kg narxi 42 000 so'm. \"Tara\" funksiyasi to'g'ri qo'llanganda xaridor qancha to'laydi?",
+   "a": [
+    "50 400 so'm",
+    "52 500 so'm",
+    "54 600 so'm",
+    "50 200 so'm"
+   ],
+   "e": "Netto vazn 1,250-0,050=1,200 kg, 1,200 x 42 000 = 50 400 so'm."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassaga ulangan savdo tarozisidan foydalanishning majburiy sharti qaysi?",
+   "a": [
+    "Tarozi belgilangan tartibda metrologik qiyoslashdan o'tgan bo'lishi",
+    "Tarozi faqat kassa ishlab chiqaruvchisining modeli bo'lishi",
+    "Tarozi fiskal modulga ega bo'lib, alohida chek chiqarishi",
+    "Tarozi har smena oxirida Z-hisobot chop etishi"
+   ],
+   "e": "O'lchov vositasi sifatida tarozining aniqligi metrologik qiyoslash bilan tasdiqlangan bo'lishi kerak."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Onlayn-NKMni soliq organida ro'yxatdan o'tkazish odatda qanday tarzda amalga oshiriladi?",
+   "a": [
+    "Elektron shaklda, soliq to'lovchining shaxsiy kabineti orqali",
+    "Faqat qog'oz ariza bilan, notarial tasdiqdan keyin",
+    "Fiskal ma'lumotlar operatoriga og'zaki murojaat orqali",
+    "Xizmat ko'rsatuvchi bankning filiali orqali, rahbar pasporti bilan"
+   ],
+   "e": "Kassa texnikasini ro'yxatdan o'tkazish elektron soliq xizmatlari, ya'ni shaxsiy kabinet orqali bajariladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "\"Fiskallashtirish\" jarayonining mohiyati nimadan iborat?",
+   "a": [
+    "Fiskal modulni muayyan soliq to'lovchi va kassa apparati bilan bog'lab, fiskal rejimga o'tkazish",
+    "Kassadagi barcha tovarlarga MXIK kodlarini biriktirib, tovarlar bazasini tasdiqlash",
+    "Kassa korpusini plombalab, uni xizmat ko'rsatish markazi hisobiga qo'yish",
+    "Smena yakunida tushumni bankka topshirib, inkassatsiya qaydnomasini rasmiylashtirish"
+   ],
+   "e": "Fiskallashtirishda FM soliq to'lovchi STIRi va kassa raqamiga bog'lanib, shundan keyin fiskal cheklar chiqara boshlaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Texnik xizmat ko'rsatish markazining (TXKM) vakolatiga kiradigan ish qaysi?",
+   "a": [
+    "Kassani o'rnatish, sozlash, ta'mirlash va plombalash",
+    "Kassa intizomi buzilishi bo'yicha korxonaga jarima qo'llash",
+    "Kassadan kelgan fiskal ma'lumotlarni saqlash",
+    "Kassa limitini belgilash va tushumni qabul qilish"
+   ],
+   "e": "TXKM kassaning texnik holati uchun javob beradi: o'rnatish, xizmat ko'rsatish, ta'mirlash va plombalash."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Smena boshida kassir kassa korpusidagi himoya plombasi uzilganini payqadi. To'g'ri harakat qaysi?",
+   "a": [
+    "Kassadan foydalanmasdan rahbarga xabar berish va texnik xizmat ko'rsatish markazini chaqirish",
+    "Plombani yopishqoq lenta bilan tiklab, smena oxirida rahbarga og'zaki xabar berish",
+    "Kassani o'chirib-yoqib, xato chiqmasa odatdagidek savdoni davom ettirish",
+    "Savdoni qo'lda yozib borib, keyin barcha sotuvlarni bitta chek bilan rasmiylashtirish"
+   ],
+   "e": "Plombasi buzilgan kassa texnik jihatdan ishonchsiz hisoblanadi va TXKM tekshiruvisiz ishlatilmaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Do'kon boshqa manzilga ko'chdi va kassani ham yangi joyga olib o'tdi. Kassaga nisbatan qanday rasmiy harakat zarur?",
+   "a": [
+    "Kassa ro'yxat ma'lumotlaridagi o'rnatilgan joy manzilini belgilangan tartibda o'zgartirish",
+    "Kassani yangi joyda shunchaki yoqib, avtomatik yangilanishini kutish",
+    "Faqat fiskal modulni almashtirib, eski modulni soliq organiga topshirish",
+    "Kassani ro'yxatdan chiqarmasdan yangi manzil uchun ikkinchi kassa sotib olish"
+   ],
+   "e": "Kassaning qo'llanish joyi ro'yxat ma'lumotlarining bir qismi, shu sababli manzil o'zgarsa u yangilanishi kerak."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Yuridik shaxsning soliq to'lovchi identifikatsiya raqami (STIR) necha xonali bo'ladi?",
+   "a": [
+    "9",
+    "12",
+    "14",
+    "10"
+   ],
+   "e": "O'zbekistonda STIR 9 xonali raqam bo'lib, chekda sotuvchini identifikatsiya qiladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassaning tovarlar bazasidagi tovar kartochkasini to'g'ri to'ldirish nuqtai nazaridan eng to'liq to'plam qaysi?",
+   "a": [
+    "Tovar nomi, MXIK kodi, o'lchov birligi, narxi, QQS stavkasi va shtrix-kodi",
+    "Tovar nomi, ishlab chiqaruvchi manzili, xarid narxi va yetkazib beruvchi telefoni",
+    "Tovar nomi, narxi, kassir ismi, sotuv vaqti va xaridor telefon raqami",
+    "Shtrix-kod, omborda saqlash joyi, tovar rangi va qadoq hajmi"
+   ],
+   "e": "Chekda aks etadigan va soliq hisobiga ta'sir qiluvchi rekvizitlar tovar kartochkasida oldindan belgilanadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassa apparati elektr tarmog'iga uzluksiz quvvat manbai (UPS) orqali ulanishining asosiy foydasi qaysi?",
+   "a": [
+    "Kuchlanish to'satdan o'chganda joriy chekni yakunlash va kassani to'g'ri o'chirish imkoniyati qoladi",
+    "UPS fiskal modul xotirasini kengaytirib, offlayn rejimda saqlanishi mumkin bo'lgan cheklar sonini oshiradi",
+    "UPS aloqa moduliga zaxira internet kanali vazifasini bajarib, FMO bilan aloqani ta'minlaydi",
+    "UPS kassa printerining tezligini oshirib, chek chop etishni bir necha barobar tezlashtiradi"
+   ],
+   "e": "UPS qisqa muddatli quvvat zaxirasi beradi, bu ochiq chek va xotiradagi ma'lumotlarning buzilishini oldini oladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Savdo paytida kassa displeyida \"Qog'oz tugadi\" xabari chiqdi va chek yarim chop etilib to'xtadi. Kassirning eng to'g'ri harakati qaysi?",
+   "a": [
+    "Yangi lenta o'rnatib, kassa ko'rsatmasiga ko'ra chekni davom ettirish va uning fiskal yakunlanganini tekshirish",
+    "Kassani darhol o'chirib-yoqib, shu tovarlarni yangi chek bilan qayta skanerlash",
+    "Yarim chekni xaridorga berib, qolgan qismini keyinroq qo'lda yozib berish",
+    "Shu chekni annulyatsiya qilib, xaridordan to'lovni boshqa kassada qayta olish"
+   ],
+   "e": "Lenta tugaganda chek fiskal jihatdan yakunlangan bo'lishi mumkin, shu sababli takror chekni oldini olish uchun uning holati tekshiriladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Nima sababdan fiskal modul kassa korpusi ichida plomba bilan himoyalangan holda joylashtiriladi?",
+   "a": [
+    "Fiskal ma'lumotlarni ruxsatsiz almashtirish yoki o'zgartirishga urinishning oldini olish uchun",
+    "Fiskal modulni sovutish uchun korpus ichida maxsus havo oqimi zarur bo'lgani uchun",
+    "Fiskal modul faqat qorong'ida ishlaydigan optik sensorga ega bo'lgani uchun",
+    "Plomba aloqa modulining signalini kuchaytirib, FMO bilan uzluksiz bog'lanishni ta'minlagani uchun"
+   ],
+   "e": "Plomba va yopiq korpus fiskal modulga ruxsatsiz kirish izini aniqlash va ma'lumotlar yaxlitligini saqlashga xizmat qiladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassa dasturiy ta'minotini yangilash bo'yicha qaysi yondashuv to'g'ri?",
+   "a": [
+    "Faqat ishlab chiqaruvchi tasdiqlagan versiyani TXKM yoki rasmiy kanal orqali o'rnatish",
+    "Internetdagi istalgan yangi versiyani kassir mustaqil yuklab o'rnatishi",
+    "Yangilashni fiskal modulni vaqtincha olib qo'yib, so'ng qayta ulab bajarish",
+    "Dasturni yangilamasdan, faqat sana va vaqtni har oy qo'lda to'g'rilab turish"
+   ],
+   "e": "Ruxsatsiz dastur o'rnatish kassaning texnik talablarga mosligini va fiskal ma'lumotlar yaxlitligini buzishi mumkin."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Elektron tarozi bilan ishlashda \"PLU\" kodi nimani anglatadi?",
+   "a": [
+    "Tarozi xotirasida mahsulotga biriktirilgan qisqa raqam",
+    "Mahsulotning milliy katalogdagi 17 xonali kodi",
+    "Tarozining metrologik qiyoslash guvohnomasidagi raqami",
+    "Mahsulot partiyasining markirovka seriya raqami"
+   ],
+   "e": "PLU - tarozi yoki kassa bazasida mahsulot va uning narxini tez chaqirish uchun ishlatiladigan ichki kod."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassa apparatidagi pul qutisi (tortma) odatda qachon avtomatik ochiladi?",
+   "a": [
+    "Naqd to'lovli chek yopilganda kassa signal berganda",
+    "Kassir har bir tovarni skanerlaganida",
+    "Smena davomida har bir soat oxirida",
+    "Bank terminali har bir karta to'lovini tasdiqlaganda"
+   ],
+   "e": "Tortma kassadan signal olib, naqd hisob-kitob yakunlanganda ochiladi, bu nazoratsiz ochishning oldini oladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Onlayn-NKM chekni yopish jarayonida bloklarning ishlash tartibi to'g'ri tavsiflangan javobni toping.",
+   "a": [
+    "Kassa dasturi chek ma'lumotini fiskal modulga beradi, modul fiskal belgini qaytaradi, so'ng chek chop etiladi",
+    "Printer chekni chop etadi, keyin skaner chekdagi QR-kodni o'qib, fiskal modulga yuboradi",
+    "Fiskal ma'lumotlar operatori chekka fiskal belgi beradi, kassa esa uni faqat chop etadi",
+    "Aloqa moduli avval chekni bankka yuboradi, bank tasdiqlagach fiskal modul uni saqlaydi"
+   ],
+   "e": "Fiskal belgi kassaning o'zidagi fiskal modulda hosil bo'ladi va chop etiladigan chekka kiritiladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Fiskal modul xotira resursi tugashiga yaqinlashgani haqida kassa ogohlantirdi. Qaysi qaror to'g'ri?",
+   "a": [
+    "Yuborilmagan ma'lumotlar yo'qligini tekshirib, modulni belgilangan tartibda TXKM orqali almashtirish",
+    "Ogohlantirishni e'tiborsiz qoldirib, kassa o'zi bloklanguncha savdoni davom ettirish",
+    "Eski cheklarni fiskal moduldan o'chirib, joy bo'shatish uchun xotirani tozalash",
+    "Fiskal modulni boshqa do'kondagi bo'sh kassa modulidan vaqtincha almashtirib qo'yish"
+   ],
+   "e": "Fiskal modul faqat ro'yxatdan o'tish tartibida va barcha ma'lumotlar uzatilgandan keyin almashtiriladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Do'konda kassir Bluetooth orqali ulangan simsiz skanerdan foydalanmoqda va skaner vaqti-vaqti bilan kodlarni kassaga yubormay qolmoqda. Eng ehtimoliy sabab qaysi?",
+   "a": [
+    "Skaner va kassa orasidagi masofa yoki to'siqlar simsiz aloqaning cheklangan radiusidan oshgan",
+    "Fiskal modul simsiz skanerdan kelgan kodlarni soliq talabiga ko'ra rad etmoqda",
+    "Tovarlardagi shtrix-kodlar Bluetooth skaner uchun mos bo'lmagan formatda chop etilgan",
+    "Kassa GPRS moduli ishlamagani uchun skaner signalini qabul qila olmayapti"
+   ],
+   "e": "Bluetooth qisqa masofali aloqa bo'lib, masofa va to'siqlar ulanish uzilishiga olib keladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassa ichki soati bir sutka orqada qolib sozlangani aniqlandi. Bu holat fiskal ma'lumotlarga qanday ta'sir qiladi?",
+   "a": [
+    "Cheklar va smena hisobotlari noto'g'ri sana bilan qayd etilib, tushum boshqa kunga tegishli bo'lib qoladi",
+    "Fiskal modul vaqtni tarmoqdan mustaqil olgani uchun chek sanasi o'zgarmay qoladi",
+    "Faqat xaridor displeyidagi soat noto'g'ri ko'rinadi, chekdagi sana esa FMOdan olinadi",
+    "Cheklar avtomatik ravishda bekor qilinib, qaytarish cheklari shakllana boshlaydi"
+   ],
+   "e": "Chek sanasi kassa soati bo'yicha qayd etiladi, shu sababli noto'g'ri soat tushumning davrlar bo'yicha hisobini buzadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Onlayn-NKMning asosiy bloklarini tanlang: 1) fiskal modul; 2) POS-terminal; 3) 2D shtrix-kod skaneri; 4) termal bosma qurilma; 5) aloqa moduli; 6) kassir va xaridor displeyi",
+   "a": [
+    "1, 4, 5, 6",
+    "1, 2, 4, 5",
+    "1, 3, 4, 6",
+    "3, 4, 5, 6"
+   ],
+   "e": "POS-terminal va skaner periferiya vositalari bo'lib, kassaning asosiy bloklariga kirmaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "2D skaner o'qiy oladigan kodlarni tanlang: 1) PDF417; 2) karta magnit tasmasi; 3) DataMatrix; 4) RFID metka; 5) QR-kod; 6) EAN-13 chiziqli kodi",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 3, 4, 5",
+    "2, 3, 5, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "2D skaner chiziqli va ikki o'lchamli optik kodlarni o'qiydi, magnit tasma va RFID uchun boshqa o'quvchilar kerak."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Termal chekning oqarib ketishini tezlashtiradigan omillarni tanlang: 1) plastifikatorli PVX papka bilan uzoq kontakt; 2) to'g'ridan-to'g'ri quyosh nuri; 3) qog'oz konvertda saqlash; 4) spirt yoki yog' ta'siri; 5) quruq, salqin va qorong'i joyda saqlash; 6) yuqori harorat",
+   "a": [
+    "1, 2, 4, 6",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Issiqlik, yorug'lik, plastifikator va erituvchilar termal qatlamni buzadi, salqin qorong'i joy va qog'oz konvert esa uni saqlaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassani ro'yxatdan o'tkazish va fiskallashtirishda talab qilinadigan ma'lumotlarni tanlang: 1) soliq to'lovchining STIRi; 2) fiskal modul raqami; 3) kassa apparatining zavod raqami; 4) kassa o'rnatiladigan joy manzili; 5) kassa limiti miqdori; 6) kunlik tushum rejasi",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "Ro'yxat ma'lumotlari kassani soliq to'lovchi, FM va savdo nuqtasi bilan bog'laydi, tushum rejasi va limit esa unga tegishli emas."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Texnik xizmat ko'rsatish markazining vazifalarini tanlang: 1) nosozliklarni ta'mirlash; 2) kassani o'rnatish va ishga tushirish; 3) plombalash; 4) Z-hisobot summalarini tahrirlash; 5) davriy texnik xizmat ko'rsatish; 6) kassa intizomi buzilishi uchun jarima qo'llash",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 5, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6"
+   ],
+   "e": "TXKM texnik xizmatlar bilan shug'ullanadi, sanksiya qo'llash va fiskal ma'lumotni tahrirlash uning vakolatiga kirmaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "POS-terminalni kassaga integratsiyalashning natijalarini tanlang: 1) kassir xatolari kamayadi; 2) bank slipi fiskal chek o'rnini bosadi; 3) summani terminalga qo'lda qayta terish zaruriyati yo'qoladi; 4) smena oxirida terminal va kassa hisobotlarini solishtirish osonlashadi; 5) to'lov turi chekda avtomatik belgilanadi; 6) karta to'lovi bankni chetlab o'tadi",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 5",
+    "1, 3, 4, 6",
+    "1, 2, 4, 5"
+   ],
+   "e": "Integratsiya avtomatlashtirish va nazoratni yaxshilaydi, lekin fiskal chek majburiyati va bank orqali to'lov saqlanadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kassa blokini uning vazifasi bilan moslashtiring: 1) fiskal modul; 2) termal printer; 3) xaridor displeyi; 4) GPRS moduli va a) fiskal belgi berish va himoyalangan saqlash; b) mobil tarmoq orqali ma'lumot uzatish; c) narx va jami summani ko'rsatish; d) chekni qog'ozga chop etish",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Har bir blok o'z funksiyasini bajaradi: FM fiskallashtiradi, printer chop etadi, displey ko'rsatadi, modul uzatadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Periferiya vositasini uning vazifasi bilan moslashtiring: 1) 2D skaner; 2) POS-terminal; 3) elektron tarozi; 4) pul qutisi va a) vaznli mahsulot massasini o'lchab narxni hisoblash; b) shtrix-kod va markirovka kodini o'qish; c) naqd pulni saqlash va chek yopilganda ochilish; d) bank kartasi bilan to'lovni qabul qilish",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir periferiya kassa bilan integratsiyalashib, savdo jarayonining alohida bosqichini avtomatlashtiradi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Nosozlik belgisini uning ehtimoliy sababi bilan moslashtiring: 1) chek butunlay oq chiqadi; 2) chekda uzunasiga oq chiziq bor; 3) cheklar FMOga yuborilmay to'planmoqda; 4) skaner DataMatrixni o'qimaydi va a) aloqa kanali uzilgan; b) skaner faqat chiziqli kodlarni o'qiydi; c) lenta teskari o'rnatilgan; d) termoboshchaning bir nuqtasi ishdan chiqqan",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Har bir belgi aniq blok nosozligini ko'rsatadi: lenta, termoboshcha, aloqa yoki skaner turi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Kod turini uning qo'llanishi bilan moslashtiring: 1) EAN-13; 2) DataMatrix; 3) chekdagi QR-kod; 4) 20-29 prefiksli kod va a) chekning haqiqiyligini tekshirish; b) do'kon ichidagi vaznli tovar yorlig'i; c) tovar birligini raqamli markirovkalash; d) chakana tovarning standart shtrix-kodi",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Kodlar vazifasiga ko'ra farqlanadi: tovar turini, alohida nusxani, chekni yoki ichki vaznli tovarni identifikatsiya qiladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Tushunchani uning mazmuni bilan moslashtiring: 1) davlat reyestri; 2) fiskallashtirish; 3) plomba; 4) ro'yxatdan chiqarish va a) korpusni ruxsatsiz ochishdan himoya; b) faoliyat to'xtatilganda kassani hisobdan olish; c) fiskal modulni soliq to'lovchi bilan bog'lash; d) qo'llanishga ruxsat etilgan modellar ro'yxati",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "Kassaning hayot sikli reyestrdan tanlashdan boshlanib, fiskallashtirish, plombalash va ro'yxatdan chiqarish bilan tugaydi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Aloqa turini uning xususiyati bilan moslashtiring: 1) Ethernet; 2) Wi-Fi; 3) GPRS/LTE; 4) Bluetooth va a) kabel orqali lokal tarmoqqa ulanish; b) qisqa masofada periferiya qurilmalarini ulash; c) SIM-karta orqali mobil tarmoqqa ulanish; d) simsiz router orqali lokal tarmoqqa ulanish",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Ethernet simli, Wi-Fi simsiz lokal, GPRS/LTE mobil, Bluetooth esa qisqa masofali aloqa turidir."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Yangi onlayn-NKMni ishga tushirish bosqichlarini ketma-ket joylashtiring: 1) TXKM orqali kassani o'rnatish va fiskal modulni ulash; 2) kassani soliq organida ro'yxatdan o'tkazib fiskallashtirish; 3) davlat reyestridagi modelni tanlab sotib olish; 4) birinchi smenani ochib, savdoni boshlash",
+   "a": [
+    "3, 1, 2, 4",
+    "3, 2, 1, 4",
+    "1, 3, 2, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Avval ruxsat etilgan model tanlanadi, o'rnatiladi, ro'yxatdan o'tkazilib fiskallashtiriladi, shundan keyingina savdo boshlanadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Termal lentani almashtirish amallarini ketma-ket joylashtiring: 1) qog'oz uchini chiqish tirqishidan chiqarish; 2) eski rulon qoldig'ini olib tashlash; 3) yangi rulonni termal qatlami termoboshchaga qaratib joylash; 4) printer qopqog'ini ochish; 5) qopqoqni yopib, test chek chop etish",
+   "a": [
+    "4, 2, 3, 1, 5",
+    "4, 3, 2, 1, 5",
+    "2, 4, 3, 1, 5",
+    "4, 2, 1, 3, 5"
+   ],
+   "e": "Lenta to'g'ri tomoni bilan joylashtirilib, uchi chiqarilgach qopqoq yopiladi va natija test chek bilan tekshiriladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Onlayn-NKMda bitta sotuv jarayonida ma'lumotning ichki harakatini ketma-ket joylashtiring: 1) aloqa moduli ma'lumotni FMOga uzatadi; 2) fiskal modul chekka fiskal belgi beradi; 3) skaner tovar kodini o'qiydi; 4) kassa dasturi bazadan tovar nomi va narxini oladi; 5) printer chekni chop etadi",
+   "a": [
+    "3, 4, 2, 5, 1",
+    "3, 4, 5, 2, 1",
+    "4, 3, 2, 5, 1",
+    "3, 2, 4, 5, 1"
+   ],
+   "e": "Kod o'qilgach narx bazadan olinadi, chek fiskallashtiriladi, chop etiladi va FMOga uzatiladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Vaznli mahsulotni tarozi orqali sotish bosqichlarini ketma-ket joylashtiring: 1) kassada yorliqdagi shtrix-kodni skanerlash; 2) bo'sh idishni qo'yib \"tara\" tugmasini bosish; 3) PLU kodini tanlab yorliq chop etish; 4) mahsulotni idishga solib tortish",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "3, 2, 4, 1"
+   ],
+   "e": "Avval idish vazni chiqariladi, so'ng mahsulot tortilib yorliq chop etiladi va kassada skanerlanadi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Integratsiyalangan POS-terminal orqali to'lov bosqichlarini ketma-ket joylashtiring: 1) bank operatsiyani avtorizatsiya qiladi; 2) kassa chek summasini terminalga uzatadi; 3) kassa fiskal chekni yopadi va chop etadi; 4) xaridor kartani tegizadi va kerak bo'lsa PIN-kod kiritadi",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Fiskal chek bank to'lovni tasdiqlagandan keyin yopiladi, aks holda rad etilgan to'lovga chek chiqib qoladi."
+  },
+  {
+   "b": "Onlayn-NKM va virtual kassa apparatlarining tuzilishi hamda ishlash prinsipi",
+   "q": "Smena davomida kassa plombasi buzilgani aniqlangandagi harakatlarni ketma-ket joylashtiring: 1) kassadan foydalanishni to'xtatish; 2) TXKM mutaxassisini chaqirish; 3) ta'mir va tekshiruvdan keyin qayta plombalab ishga tushirish; 4) holatni rahbarga xabar qilish",
+   "a": [
+    "1, 4, 2, 3",
+    "4, 1, 2, 3",
+    "1, 2, 4, 3",
+    "1, 4, 3, 2"
+   ],
+   "e": "Avval xavfli kassadan foydalanish to'xtatiladi, rahbar xabardor qilinadi, mutaxassis tekshiradi va shundan keyin kassa qayta ishga tushadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Quyidagilardan qaysi biri fiskal chekning majburiy rekviziti hisoblanmaydi?",
+   "a": [
+    "Xaridorning familiyasi va pasport ma'lumotlari",
+    "Sotuvchining nomi va STIRi",
+    "Chekning fiskal belgisi",
+    "Chekni tekshirish uchun QR-kod"
+   ],
+   "e": "Chakana chekda xaridor shaxsi ko'rsatilmaydi, sotuvchi va chekni identifikatsiya qiluvchi ma'lumotlar esa majburiy."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chekdagi fiskal belgi nimani anglatadi?",
+   "a": [
+    "Chek ma'lumotlaridan fiskal modulda kriptografik usulda hosil qilingan va ularning o'zgarmaganini tasdiqlovchi kod",
+    "Chekning smena ichidagi tartib raqami bo'lib, har bir yangi chekda bittaga oshib boradigan hisoblagich",
+    "Kassa apparatining zavod raqami bo'lib, ishlab chiqaruvchi tomonidan korpusga va chekka qo'yiladigan belgi",
+    "Do'konning soliq organidagi ro'yxat raqami bo'lib, barcha cheklarda bir xil ko'rinishda chiqadigan kod"
+   ],
+   "e": "Fiskal belgi chek ma'lumotlaridan hisoblanadi, shu sababli har bir chek uchun noyob va soxtalashtirishdan himoyalangan bo'ladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chekdagi QR-kod asosan qanday ma'lumotni kodlaydi?",
+   "a": [
+    "Chekni soliq tizimida tekshirish uchun kerakli identifikatorlarni",
+    "Tovarlarning ishlab chiqaruvchi tomonidan berilgan GTIN kodlarini",
+    "Do'konning reklama sahifasi va chegirma kuponlarini",
+    "Xaridorning bank kartasi raqami va to'lov tasdig'ini"
+   ],
+   "e": "QR-kodda FM raqami, chek raqami, sana, summa va fiskal belgi kabi tekshirish uchun zarur ma'lumotlar bo'ladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chekdagi jami summa 224 000 so'm bo'lib, unga 12 foizli QQS kiritilgan. Chekda ko'rsatiladigan QQS summasi qancha?",
+   "a": [
+    "24 000 so'm",
+    "26 880 so'm",
+    "22 400 so'm",
+    "29 217 so'm"
+   ],
+   "e": "Narx ichidagi QQS = 224 000 x 12 / 112 = 24 000 so'm."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Tovar narxi QQS bilan birga 89 600 so'm (QQS stavkasi 12 foiz). Tovarning QQSsiz qiymati qancha?",
+   "a": [
+    "80 000 so'm",
+    "78 848 so'm",
+    "79 600 so'm",
+    "77 913 so'm"
+   ],
+   "e": "QQSsiz qiymat = 89 600 x 100 / 112 = 80 000 so'm."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor bitta chekda uch xil tovar oldi: 33 600, 56 000 va 246 400 so'm (hammasi 12 foizli QQS bilan). Chekdagi umumiy QQS summasi qancha?",
+   "a": [
+    "36 000 so'm",
+    "40 320 so'm",
+    "33 600 so'm",
+    "32 143 so'm"
+   ],
+   "e": "Jami 336 000 so'm, QQS = 336 000 x 12 / 112 = 36 000 so'm."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Milliy elektron katalogdagi mahsulot (xizmat) identifikatsiya kodi (MXIK) necha xonali?",
+   "a": [
+    "17",
+    "13",
+    "14",
+    "9"
+   ],
+   "e": "MXIK 17 xonali ierarxik kod bo'lib, tovar va xizmatlarni yagona tasnif bo'yicha identifikatsiya qiladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "MXIK kodining tuzilishiga oid qaysi fikr to'g'ri?",
+   "a": [
+    "Kod ierarxik: boshlang'ich raqamlar umumiy guruhni, keyingilari aniqroq pozitsiyani bildiradi",
+    "Kod tasodifiy raqamlardan iborat bo'lib, har yili soliq organi tomonidan to'liq qayta yangilanadi",
+    "Kodning birinchi uch raqami doimo ishlab chiqaruvchi mamlakat prefiksini bildiradi",
+    "Kod ishlab chiqaruvchi tomonidan beriladi va mahsulot qadog'iga chop etiladi"
+   ],
+   "e": "MXIK tasniflagich kodi bo'lib, guruhdan aniq tovar pozitsiyasigacha bosqichma-bosqich aniqlashtiriladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "MXIK kodi bilan tovar qadog'idagi EAN-13 shtrix-kodining asosiy farqi nimada?",
+   "a": [
+    "MXIK tovar turini milliy tasniflagichda belgilaydi, EAN-13 esa aniq ishlab chiqaruvchi mahsulotini identifikatsiya qiladi",
+    "MXIK faqat import tovarlar uchun, EAN-13 esa faqat mahalliy ishlab chiqarilgan tovarlar uchun qo'llaniladi",
+    "MXIK tovar narxini o'z ichiga oladi, EAN-13 esa faqat mahsulotning saqlash muddatini kodlaydi",
+    "MXIK kodini faqat 2D skaner o'qiydi, EAN-13 kodini esa kassir qo'lda terishi lozim"
+   ],
+   "e": "Bir xil MXIK ostida turli ishlab chiqaruvchilarning ko'plab GTIN kodli mahsulotlari bo'lishi mumkin."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Do'kon yangi turdagi tovar oldi, biroq kassa bazasida unga mos MXIK kiritilmagan. Kassir sotuvni qanday tashkil etishi to'g'ri?",
+   "a": [
+    "Ma'mur katalogdan aniq kodni topib kartochkaga kiritgach sotish",
+    "Tovarni bazadagi o'xshash boshqa tovar kodi ostida sotish",
+    "Tovarni MXIK ko'rsatilmagan \"erkin narx\" pozitsiyasida vaqtincha sotish",
+    "Tovarni chekka kiritmasdan, alohida daftarda hisobga olish"
+   ],
+   "e": "Har bir sotiladigan tovar chekda o'zining to'g'ri MXIK kodi bilan aks etishi kerak."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Kassir shakarni bazadagi \"qandolat mahsulotlari\" kodi bilan sotib yubordi, summa esa to'g'ri. Bu xatoning asosiy salbiy oqibati nima?",
+   "a": [
+    "Soliq organiga sotilgan tovar turi bo'yicha noto'g'ri ma'lumot ketib, tovar aylanmasi hisobi buziladi",
+    "Chek summasi noto'g'ri bo'lgani uchun xaridordan qo'shimcha to'lov olishga to'g'ri keladi",
+    "Kassa smenasi avtomatik yopilib, kassir yangi smena ochishga majbur bo'ladi",
+    "Shakar markirovkalangan tovar bo'lgani uchun uning DataMatrix kodi bloklanadi"
+   ],
+   "e": "MXIK tovar turini aks ettiradi, uni noto'g'ri qo'llash tovar harakati va soliq tahlilini buzadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Raqamli markirovka kodi (DataMatrix) oddiy EAN-13 shtrix-kodidan nimasi bilan farq qiladi?",
+   "a": [
+    "U har bir tovar birligi uchun noyob bo'lib, alohida nusxani kuzatish imkonini beradi",
+    "U faqat tovar turini bildiradi va bir partiyadagi barcha qadoqlarda bir xil bo'ladi",
+    "U faqat lazerli 1D skaner bilan o'qiladi va kassaga qo'lda kiritilmaydi",
+    "U tovar narxini saqlaydi, shu sababli kassa bazasida narx belgilash shart emas"
+   ],
+   "e": "Markirovka kodida GTIN bilan birga individual seriya raqami bo'lib, har bir dona alohida identifikatsiyalanadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "O'zbekistonda tovarlarni raqamli markirovkalash va kuzatib borishning milliy axborot tizimi qanday nomlanadi?",
+   "a": [
+    "Asl belgisi",
+    "Soliq servis",
+    "Yagona interaktiv davlat xizmatlari",
+    "Elektron hisob-faktura tizimi"
+   ],
+   "e": "\"Asl belgisi\" - markirovkalangan tovarlar harakatini kuzatuvchi milliy axborot tizimidir."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Kassir sigaret qutisidagi DataMatrix kodi shikastlangani sababli uni o'qiy olmadi. To'g'ri harakat qaysi?",
+   "a": [
+    "Tovarni sotmasdan ajratib qo'yish va ma'murni chaqirish",
+    "Shu turdagi boshqa qutining kodini ikki marta skanerlash",
+    "Qutini oddiy EAN-13 kodi bo'yicha markirovkasiz sotish",
+    "Chekka markirovka kodini kassir o'zi taxminan kiritish"
+   ],
+   "e": "Markirovkalangan tovar faqat o'zining haqiqiy kodi skanerlanib sotiladi, aks holda tovar harakati buziladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor bir xil sigaretdan uchta qutini oldi. Kassir bitta qutining kodini uch marta skanerlasa, nima yuz beradi?",
+   "a": [
+    "Bir kod bir necha marta muomaladan chiqarilishga urinilib, qolgan ikki quti tizimda sotilmagan bo'lib qoladi",
+    "Kassa uch dona tovarni to'g'ri hisoblaydi, chunki bir xil turdagi qutilar kodi bir xil bo'ladi",
+    "Uchala quti ham tizimda sotilgan deb belgilanadi, chunki kassa kod miqdorini avtomatik ko'paytiradi",
+    "Kassa chekni yopib, keyingi smenada qolgan qutilar kodini avtomatik tarzda qo'shib qo'yadi"
+   ],
+   "e": "Har bir quti alohida noyob kodga ega, shu sababli har birining kodi alohida skanerlanishi shart."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Restoranda ofitsiant xaridorga to'lovdan oldin buyurtmalar ro'yxati va summasi yozilgan \"hisob\" (schet) qog'ozini berdi. Bu hujjat haqida to'g'ri xulosa qaysi?",
+   "a": [
+    "U fiskal chek hisoblanmaydi, to'lovdan keyin alohida fiskal chek berilishi kerak",
+    "U fiskal chek hisoblanadi, chunki unda taomlar va jami summa ko'rsatilgan",
+    "U fiskal chek o'rnini bosadi, agar unga ofitsiant imzo qo'ysa",
+    "U faqat karta to'lovida fiskal chek bo'lib, naqd to'lovda esa alohida fiskal chek kerak"
+   ],
+   "e": "Oldindan beriladigan hisob ma'lumot uchun bo'lib, fiskal belgisiz hujjat hisoblanadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chekda tovar nomi qanday ko'rsatilishi talabga mos keladi?",
+   "a": [
+    "Tovarni aniq tanib olish mumkin bo'lgan nom bilan, masalan \"Sut 3,2% 1 l\"",
+    "Umumlashtirilgan tarzda, masalan \"Tovar 1\", \"Tovar 2\" kabi tartib raqamli ko'rinishida",
+    "Faqat tovarning ichki ombor kodi bilan, nomsiz ko'rinishda",
+    "Faqat tovar guruhi bilan, masalan \"Oziq-ovqat\" yozuvi ostida"
+   ],
+   "e": "Chekdagi nom xaridor va nazorat organi uchun sotilgan tovarni aniq ko'rsatishi kerak."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Fiskal chek xaridorga qachon berilishi kerak?",
+   "a": [
+    "Hisob-kitob amalga oshirilgan paytda, so'ralmasa ham",
+    "Faqat xaridor chekni og'zaki talab qilgan holda",
+    "Smena oxirida barcha xaridlar bo'yicha jamlanib",
+    "Xarid summasi belgilangan miqdordan oshganda"
+   ],
+   "e": "Chek hisob-kitob vaqtida majburiy beriladi, xaridorning talabiga bog'liq emas."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor 3 ta ko'ylak oldi, har biri 45 000 so'm, chekka 10 foizli chegirma qo'llandi. Chekdagi to'lanadigan summa va uning ichidagi 12 foizli QQS qanday bo'ladi?",
+   "a": [
+    "121 500 so'm, QQS 13 018 so'm",
+    "135 000 so'm, QQS 14 464 so'm",
+    "121 500 so'm, QQS 14 580 so'm",
+    "121 500 so'm, QQS 12 150 so'm"
+   ],
+   "e": "3 x 45 000 = 135 000, chegirmadan keyin 121 500 so'm, QQS = 121 500 x 12 / 112 = 13 017,86 = 13 018 so'm."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor naqd 100 000 so'm va karta orqali 56 000 so'm to'lab, jami 156 000 so'mlik xarid qildi. Chekda to'lov turlari qanday aks etishi kerak?",
+   "a": [
+    "Naqd 100 000 va naqdsiz 56 000 so'm alohida",
+    "Faqat jami 156 000 so'm, to'lov turi \"aralash\" deb",
+    "Butun summa naqdsiz to'lov sifatida 156 000 so'm",
+    "Ikki alohida chek: biri naqd, biri karta uchun"
+   ],
+   "e": "Aralash to'lovda bitta chekda har bir to'lov turi va uning summasi alohida ko'rsatiladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Nima uchun chekda to'lov turi (naqd yoki naqdsiz) aniq ko'rsatilishi soliq nazorati uchun muhim?",
+   "a": [
+    "Kassadagi naqd qoldiqni va bank orqali kelgan tushumni alohida solishtirish imkonini beradi",
+    "To'lov turiga qarab QQS stavkasi o'zgargani uchun soliq summasi to'g'ri hisoblanadi",
+    "Naqd to'lovlar bo'yicha cheklar soliq organiga yuborilmagani uchun ularni alohida ajratish kerak",
+    "Naqdsiz to'lovlarda MXIK kodi talab qilinmagani uchun cheklarni farqlash kerak"
+   ],
+   "e": "To'lov turlari bo'yicha ma'lumot kassa qoldig'i va ekvayring tushumini mustaqil tekshirishga xizmat qiladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Virtual kassadan xarid qilgan xaridor qog'oz chek olmadi. Unga chek qanday ko'rinishda taqdim etilishi mumkin?",
+   "a": [
+    "Elektron shaklda: havola, SMS yoki ekrandagi QR-kod orqali",
+    "Faqat keyingi xaridda qog'ozga chop etilgan holda",
+    "Bank slipi ko'rinishida, karta to'lovining bank tasdig'i sifatida",
+    "Oy oxirida sotuvchi tuzgan jamlanma hisobot shaklida"
+   ],
+   "e": "Virtual kassa chekni elektron shaklda shakllantirib, xaridorga raqamli kanal orqali yetkazadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Do'kon egasi chek oxiriga reklama matni va aksiya haqidagi ma'lumotni qo'shmoqchi. Bunga qanday baho beriladi?",
+   "a": [
+    "Qo'shimcha matn majburiy rekvizitlarni to'sib qo'ymasa, ruxsat etiladi",
+    "Chekda majburiy rekvizitlardan boshqa har qanday matn qat'iyan taqiqlanadi",
+    "Reklama matni faqat fiskal belgi o'rniga joylashtirilsa ruxsat etiladi",
+    "Reklama faqat soliq organi bilan kelishilgan holda QR-kod ichiga kiritiladi"
+   ],
+   "e": "Ixtiyoriy ma'lumotlar chekda bo'lishi mumkin, lekin majburiy rekvizitlar to'liq va o'qiladigan qolishi kerak."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Markirovkalangan tovarni sotganda chekka uning DataMatrix kodi kiritilishining asosiy maqsadi nima?",
+   "a": [
+    "Tovar birligining muomaladan chiqqanini tizimda qayd etish",
+    "Chekdagi QQS summasini aniq hisoblash",
+    "Xaridorni markirovka tizimida ro'yxatdan o'tkazish",
+    "Tovar narxini ishlab chiqaruvchiga avtomatik yuborish"
+   ],
+   "e": "Sotuvda kod chek orqali FMOga va undan markirovka tizimiga borib, nusxa \"sotilgan\" holatiga o'tadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor markirovkalangan dori vositasini qonuniy asosda qaytardi. Kassada qaysi amal markirovka tizimi nuqtai nazaridan to'g'ri?",
+   "a": [
+    "Qaytarish chekida o'sha tovarning DataMatrix kodini skanerlash",
+    "Qaytarishni oddiy pozitsiya sifatida, kodsiz rasmiylashtirish",
+    "Tovarni qaytarishsiz, xaridorga boshqa dori berib almashtirish",
+    "Kodni skanerlamasdan, smena oxirida Z-hisobotga qo'shish"
+   ],
+   "e": "Qaytarish chekida kod ko'rsatilsa, tovar nusxasi tizimda qayta muomalaga qaytadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Markirovkalangan tovarlarni sotishda qaysi tovar turini sotish uchun kassada DataMatrix kodini skanerlash talab qilinmaydi?",
+   "a": [
+    "Markirovka majburiy etib belgilanmagan tovar guruhlari",
+    "Mahalliy korxonalarda ishlab chiqarilgan tamaki mahsulotlari",
+    "Kichik qadoqdagi alkogolli ichimliklar",
+    "Dorixonada sotiladigan retseptsiz dorilar"
+   ],
+   "e": "DataMatrix skanerlash faqat majburiy markirovkalanadigan tovar guruhlariga tegishli."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor xarid paytida kassir chekdagi tovar narxini peshtaxtadagi narx yorlig'idan yuqori ko'rsatganini payqadi. Bu holat ko'proq qaysi xatoni ko'rsatadi?",
+   "a": [
+    "Kassa tovarlar bazasidagi narx yorliqdagi narx bilan muvofiqlashtirilmagan",
+    "Fiskal modul chek summasini QQS bilan ikki marta oshirib yuborgan",
+    "FMO chek ma'lumotlarini qabul qilish jarayonida summani o'zgartirib yuborgan",
+    "Skaner tovarning DataMatrix kodini EAN-13 kodi o'rniga o'qigan"
+   ],
+   "e": "Narxlar kassa bazasidan olinadi, shu sababli yorliq va baza nomuvofiqligi chekda farq beradi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chek raqami va smena raqamining chekda ko'rsatilishi qanday amaliy maqsadga xizmat qiladi?",
+   "a": [
+    "Chekni smena ichida aniq topish va hisobotlar bilan solishtirish imkonini beradi",
+    "Xaridorga keyingi xaridda chegirma olish huquqini beradi",
+    "Kassirning ish haqini sotilgan cheklar soniga qarab hisoblashga imkon beradi",
+    "Chekni boshqa kassada qayta chop etish uchun kalit vazifasini bajaradi"
+   ],
+   "e": "Chek va smena raqamlari operatsiyani hisobotlar, qaytarishlar va tekshiruvlar uchun aniq identifikatsiyalaydi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chegirma chekda qanday aks ettirilishi to'g'ri?",
+   "a": [
+    "Tovarning asl narxi, chegirma summasi va yakuniy summa ko'rinadigan tarzda",
+    "Faqat chegirmadan keyingi summa, chegirma haqida ma'lumotsiz",
+    "Chegirma alohida qaytarish cheki bilan rasmiylashtirilgan holda",
+    "Chegirma summasi kassir tomonidan chekning orqa tomoniga qo'lda yozilgan holda"
+   ],
+   "e": "Chekda chegirma aniq ko'rsatilsa, xaridor va nazoratchi uchun yakuniy narxning shakllanishi tushunarli bo'ladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "QQS to'lovchisi bo'lmagan, aylanmadan olinadigan soliqni to'lovchi do'kon kassasini sozlashda QQS bo'yicha qanday parametr to'g'ri tanlanadi?",
+   "a": [
+    "\"QQSsiz\" belgisi, ya'ni chekda QQS ajratilmaydi",
+    "12 foizli QQS stavkasi, barcha do'konlar kabi",
+    "QQS stavkasini har bir chekda kassir tanlaydi",
+    "Aylanma solig'i stavkasi QQS o'rnida ko'rsatiladi"
+   ],
+   "e": "QQS to'lovchisi bo'lmagan subyekt chekda QQS summasini ajratmaydi, aks holda soxta QQS majburiyati yuzaga keladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor ikki hafta oldingi chekni QR-kod orqali tekshirganda, \"chek topilmadi\" degan javob oldi. Eng asosli xulosa qaysi?",
+   "a": [
+    "Chek fiskal tizimga yetib bormagan yoki soxta bo'lishi mumkin, xaridor soliq organiga murojaat qilishga haqli",
+    "Cheklar tizimda faqat bir hafta saqlangani uchun bunday javob odatiy hisoblanadi",
+    "Xaridor chekni noto'g'ri skanerlagan, chunki QR-kod faqat sotuv kuni ishlaydi",
+    "Chek naqd to'lov bilan berilgani uchun u soliq tizimiga umuman yuborilmaydi"
+   ],
+   "e": "Haqiqiy fiskal chek tizimda topilishi kerak, topilmasligi qoidabuzarlik belgisi bo'lishi mumkin."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Kassir bitta pozitsiyada 5 dona tovarni miqdor bilan kiritish o'rniga 5 ta alohida qator qilib skanerladi. Bu chek haqida to'g'ri xulosa qaysi?",
+   "a": [
+    "Summa va QQS to'g'ri, chek faqat ko'rinishi jihatidan uzunroq",
+    "Chek noto'g'ri, chunki QQS har bir qatorda qayta qo'shiladi",
+    "Chek bekor qilinishi shart, chunki bir tovar faqat bir qatorda bo'ladi",
+    "Summa to'g'ri, ammo soliq tizimi bunday chekni qabul qilmaydi"
+   ],
+   "e": "Alohida qatorlar yoki miqdor ko'rsatkichi summa va soliqni o'zgartirmaydi, faqat chek tuzilishi farq qiladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Tamaki mahsulotlari blokini (10 quti) qabul qilib, qutilarni donalab sotmoqchi bo'lgan do'konda kassir uchun qaysi qoida asosiy?",
+   "a": [
+    "Har bir sotilgan qutining o'z kodi skanerlanadi",
+    "Blok kodi bir marta skanerlanib, qutilar kodsiz sotiladi",
+    "Birinchi quti kodi skanerlanib, qolganlari miqdor bilan",
+    "Blok kodi har bir quti uchun qayta-qayta skanerlanadi"
+   ],
+   "e": "Donalab sotishda har bir iste'mol qadog'ining noyob kodi alohida muomaladan chiqariladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Nima uchun soliq organi chekdagi har bir pozitsiya bo'yicha MXIK ma'lumotini oladi?",
+   "a": [
+    "Tovar turlari bo'yicha aylanmani tahlil qilib, kirim va sotuv nomuvofiqligini aniqlash uchun",
+    "Har bir xaridorning xarid odatlarini o'rganib, unga individual soliq stavkasini belgilash uchun",
+    "Kassirlarning ish samaradorligini baholab, ularning malaka toifasini belgilash uchun",
+    "Do'kon narxlarini nazorat qilib, ularni davlat tomonidan bir xil darajada ushlab turish uchun"
+   ],
+   "e": "MXIK bo'yicha ma'lumot sotuvni elektron hisob-fakturalar orqali kirim qilingan tovarlar bilan solishtirishga imkon beradi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chekda fiskal modulning seriya raqami ko'rsatilishi nima uchun zarur?",
+   "a": [
+    "Chekni qaysi kassa qurilmasi fiskallashtirganini aniqlash uchun",
+    "Xaridorga tovarning kafolat muddatini hisoblash imkonini berish uchun",
+    "Chek summasidagi QQSni to'g'ri taqsimlash uchun",
+    "Tovarning markirovka kodini tekshirish uchun"
+   ],
+   "e": "FM raqami chekni aniq fiskal qurilma va u orqali ro'yxatdagi kassa hamda soliq to'lovchi bilan bog'laydi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Fiskal chekning majburiy rekvizitlarini tanlang: 1) tekshirish uchun QR-kod; 2) chek berilgan sana va vaqt; 3) sotuvchining nomi va STIRi; 4) xaridorning telefon raqami; 5) do'konning reklama shiori; 6) fiskal belgi",
+   "a": [
+    "1, 2, 3, 6",
+    "2, 3, 4, 6",
+    "1, 3, 5, 6",
+    "1, 2, 4, 6"
+   ],
+   "e": "Sotuvchi, vaqt, fiskal belgi va QR-kod majburiy, xaridor telefoni va reklama esa ixtiyoriy ma'lumotlardir."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "O'zbekistonda majburiy raqamli markirovkalanadigan tovar guruhlarini tanlang: 1) yangi uzilgan meva-sabzavotlar; 2) tamaki mahsulotlari; 3) alkogolli ichimliklar; 4) dori vositalari; 5) pivo; 6) qadoqlanmagan non",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 3, 5",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Tamaki, alkogol, pivo va dori vositalari markirovkalanadigan guruhlarga kiradi, qadoqlanmagan meva va non esa kirmaydi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "MXIKni to'g'ri qo'llash qoidalarini tanlang: 1) kodni kassir sotuv paytida o'zi tanlaydi; 2) kod tovar kartochkasida oldindan saqlanadi; 3) bir umumiy kod turli tovarlar uchun ishlatiladi; 4) har bir tovar katalogdagi aniq pozitsiyaga biriktiriladi; 5) assortiment yangilanganda kodlar qayta tekshiriladi; 6) chekda har bir pozitsiya bo'yicha kod aks etadi",
+   "a": [
+    "2, 4, 5, 6",
+    "2, 3, 4, 6",
+    "1, 4, 5, 6",
+    "1, 2, 5, 6"
+   ],
+   "e": "Kod har bir tovarga aniq va oldindan biriktiriladi hamda muntazam tekshiriladi, umumiy kod va kassir tanlovi xatoga olib keladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Markirovka kodi (DataMatrix) tarkibidagi asosiy ma'lumotlarni tanlang: 1) tovar nusxasining individual seriya raqami; 2) kassirning familiyasi; 3) tovarning GTIN kodi; 4) kriptografik tekshiruv qismi; 5) xaridorning STIRi",
+   "a": [
+    "1, 3, 4",
+    "1, 3, 5",
+    "2, 3, 4",
+    "1, 4, 5"
+   ],
+   "e": "Kod tovar turini, nusxa noyobligini va kodning haqiqiyligini tasdiqlaydi, xaridor va kassir ma'lumotlari unda bo'lmaydi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "QQS bo'yicha to'g'ri mulohazalarni tanlang: 1) QQS to'lovchisi bo'lmagan subyekt ham chekda 12 foiz QQS ajratadi; 2) 12 foizli QQS chakana narx ichiga kiritilgan bo'ladi; 3) narx ichidagi QQS summa x 0,12 formulasi bilan topiladi; 4) chekda QQS summasi alohida ko'rsatiladi; 5) narx ichidagi QQS summa x 12 / 112 formulasi bilan topiladi; 6) QQSdan ozod tovarlarda chekda \"QQSsiz\" belgisi qo'yiladi",
+   "a": [
+    "2, 4, 5, 6",
+    "2, 3, 4, 6",
+    "1, 2, 4, 5",
+    "1, 4, 5, 6"
+   ],
+   "e": "QQS narx ichida bo'lgani uchun 12/112 nisbatda ajratiladi, to'lovchi bo'lmagan va ozod qilingan holatlarda esa ajratilmaydi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Markirovkalangan tovarni sotishda kassirning to'g'ri harakatlarini tanlang: 1) kodni chekka kiritish; 2) sotuvdan keyin kod tizimda \"sotilgan\" deb belgilanishini ta'minlash; 3) shikastlangan kodni taxminan qo'lda yozish; 4) bitta kodni bir xil tovarlarning barchasi uchun ishlatish; 5) qaytarishda tovar kodini qayta skanerlash; 6) har bir birlikning kodini alohida skanerlash",
+   "a": [
+    "1, 2, 5, 6",
+    "1, 2, 3, 6",
+    "2, 4, 5, 6",
+    "1, 2, 3, 5"
+   ],
+   "e": "Har bir nusxa o'z kodi bilan sotiladi va qaytariladi, taxminiy kod yoki bitta kodni takrorlash taqiqlanadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chek rekvizitini uning vazifasi bilan moslashtiring: 1) STIR; 2) fiskal belgi; 3) MXIK; 4) QR-kod va a) chek ma'lumotlari haqiqiyligini kriptografik tasdiqlash; b) tovar turini milliy katalog bo'yicha belgilash; c) xaridorga chekni mustaqil tekshirish imkonini berish; d) sotuvchini identifikatsiya qilish",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Har bir rekvizit chekning alohida jihatini - sotuvchi, haqiqiylik, tovar turi va tekshirishni ta'minlaydi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Kodni uning xonalar soni bilan moslashtiring: 1) MXIK; 2) EAN-13; 3) yuridik shaxs STIRi; 4) jismoniy shaxsning JShShIRi va a) 13 xonali; b) 14 xonali; c) 17 xonali; d) 9 xonali",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "MXIK 17, EAN-13 13, STIR 9, JShShIR esa 14 xonali raqamdan iborat."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chek summasini (12 foizli QQS bilan) undagi QQS summasi bilan moslashtiring: 1) 56 000 so'm; 2) 112 000 so'm; 3) 33 600 so'm; 4) 168 000 so'm va a) 18 000 so'm; b) 12 000 so'm; c) 3 600 so'm; d) 6 000 so'm",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Har bir summa uchun QQS = summa x 12 / 112 formulasi bilan hisoblanadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Markirovka tushunchasini uning mazmuni bilan moslashtiring: 1) GTIN; 2) seriya raqami; 3) agregatsiya; 4) muomaladan chiqarish va a) sotuvda kod holatining \"sotilgan\"ga o'zgarishi; b) tovar turining global raqami; c) tovar nusxasining noyobligini ta'minlovchi qism; d) iste'mol qadoqlari kodlarini guruh qadog'i kodiga bog'lash",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "GTIN turni, seriya raqami nusxani belgilaydi, agregatsiya qadoqlarni bog'laydi, sotuv esa kodni muomaladan chiqaradi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Vaziyatni to'g'ri harakat bilan moslashtiring: 1) yangi tovarning MXIK kodi bazada yo'q; 2) DataMatrix kodi o'qilmaydi; 3) yorliqdagi narx bazadagidan farq qiladi; 4) xaridor qog'oz o'rniga elektron chek so'raydi va a) tovarni sotmasdan ma'murga murojaat qilish; b) narxni ma'mur orqali bazada muvofiqlashtirish; c) katalogdan kodni topib kartochkaga kiritish; d) chekni QR-kod yoki havola orqali taqdim etish",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Har bir vaziyatda xato tovar bazasi yoki markirovka darajasida bartaraf etiladi, chek esa to'g'ri shaklda beriladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Hujjat turini uning maqsadi bilan moslashtiring: 1) fiskal chek; 2) bank slipi; 3) restoran hisobi (schet); 4) qaytarish cheki va a) xaridorga mablag' qaytarilganini tasdiqlash; b) to'lovgacha buyurtma summasini ko'rsatish; c) hisob-kitobni soliq nuqtai nazaridan tasdiqlash; d) karta operatsiyasini bank tomonidan tasdiqlash",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Faqat fiskal va qaytarish cheklari fiskal hujjat bo'lib, slip va schet boshqa maqsadga xizmat qiladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Yangi tovarni kassa bazasiga kiritish bosqichlarini ketma-ket joylashtiring: 1) milliy katalogdan mos MXIKni qidirib topish; 2) tovar turini aniqlash; 3) tovar kartochkasini MXIK, o'lchov birligi va QQS bilan to'ldirish; 4) kartochkani kassaga yuklab sotuvga chiqarish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Tovar turi aniqlangach kod topiladi, kartochka to'ldiriladi va shundan keyin tovar sotuvga chiqadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Markirovkalangan tovarni kassada sotish bosqichlarini ketma-ket joylashtiring: 1) ma'lumot FMO orqali markirovka tizimiga yetib, kod \"sotilgan\" holatiga o'tadi; 2) xaridordan to'lov qabul qilinadi; 3) chek fiskal belgi va markirovka kodi bilan yopiladi; 4) kassir tovardagi DataMatrix kodini skanerlaydi",
+   "a": [
+    "4, 2, 3, 1",
+    "2, 4, 3, 1",
+    "4, 3, 2, 1",
+    "4, 2, 1, 3"
+   ],
+   "e": "Kod skanerlanib to'lov olingach chek yopiladi, so'ng ma'lumot tizimga borib kod holati o'zgaradi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Xaridor chekni tekshirish bosqichlarini ketma-ket joylashtiring: 1) soliq organining mobil ilovasini ochish; 2) chekdagi QR-kodni skanerlash; 3) tizimdagi summa va sana chekdagi bilan solishtirish; 4) nomuvofiqlik bo'lsa ilova orqali murojaat yuborish",
+   "a": [
+    "1, 2, 3, 4",
+    "2, 1, 3, 4",
+    "1, 3, 2, 4",
+    "1, 2, 4, 3"
+   ],
+   "e": "Ilova ochilib QR skanerlanadi, ma'lumotlar solishtiriladi va faqat nomuvofiqlik bo'lsa murojaat qilinadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Markirovkalangan tovarning ishlab chiqarishdan sotuvgacha yo'lini ketma-ket joylashtiring: 1) kassada sotilib, kod muomaladan chiqariladi; 2) chakana do'kon tovarni elektron hujjat bilan qabul qiladi; 3) kodlar qadoqqa surtilib, tovar muomalaga kiritiladi; 4) ishlab chiqaruvchi tizimdan markirovka kodlarini buyurtma qiladi",
+   "a": [
+    "4, 3, 2, 1",
+    "3, 4, 2, 1",
+    "4, 2, 3, 1",
+    "4, 3, 1, 2"
+   ],
+   "e": "Kod buyurtma qilinib surtiladi, tovar muomalaga kiradi, do'konga yetib boradi va sotuvda muomaladan chiqadi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Chegirma qo'llangan chekni rasmiylashtirish bosqichlarini ketma-ket joylashtiring: 1) chekni yopib, xaridorga berish; 2) chegirmani qo'llab, yakuniy summani ko'rsatish; 3) tovarlarni skanerlash; 4) to'lovni qabul qilish",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Chegirma pozitsiyalar kiritilgach va to'lovdan oldin qo'llanadi, chek to'lovdan keyin yopiladi."
+  },
+  {
+   "b": "Kassa cheki rekvizitlari, tovarlar klassifikatsiyasi va markirovka",
+   "q": "Restoranda hisob-kitob bosqichlarini ketma-ket joylashtiring: 1) mehmonga oldindan hisob (schet) taqdim etiladi; 2) fiskal chek chop etilib mehmonga beriladi; 3) buyurtma kassa tizimiga kiritiladi; 4) mehmon to'lovni amalga oshiradi",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Fiskal chek oldindan hisob va to'lovdan keyin, hisob-kitob yakunida beriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Smena boshida kassaga maydalash (qaytim) uchun 200 000 so'm kiritildi. Bu summa kassada qanday operatsiya bilan rasmiylashtiriladi?",
+   "a": [
+    "\"Kassaga pul kiritish\" (vnesenie) operatsiyasi bilan, tushum sifatida emas",
+    "Sotuv cheki bilan \"boshqa tovarlar\" pozitsiyasida tushum sifatida",
+    "Qaytarish cheki bilan, keyin smena oxirida avtomatik bekor qilinadi",
+    "Rasmiylashtirilmaydi, faqat kassir daftarida qayd etib qo'yiladi"
+   ],
+   "e": "Vnesenie kassadagi naqd pulni ko'paytiradi, lekin tushumga kirmaydi va soliq bazasini o'zgartirmaydi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Smenada: kiritilgan qaytim puli 200 000, naqd sotuv 3 450 000, naqd qaytarish 120 000, kun o'rtasida olib qo'yilgan (izyatie) 2 000 000 so'm. Kassa tortmasida qancha naqd pul bo'lishi kerak?",
+   "a": [
+    "1 530 000 so'm",
+    "1 330 000 so'm",
+    "1 770 000 so'm",
+    "3 530 000 so'm"
+   ],
+   "e": "200 000 + 3 450 000 - 120 000 - 2 000 000 = 1 530 000 so'm."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xarid summasi 87 300 so'm, xaridor 100 000 so'mlik kupyura berdi. Qaytim qancha?",
+   "a": [
+    "12 700 so'm",
+    "13 700 so'm",
+    "12 300 so'm",
+    "13 300 so'm"
+   ],
+   "e": "100 000 - 87 300 = 12 700 so'm."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Chek summasi 356 000 so'm. Xaridor 300 000 so'mni karta bilan, qolganini naqd 60 000 so'mlik kupyuralar bilan to'ladi. Qaytim qancha bo'ladi?",
+   "a": [
+    "4 000 so'm",
+    "56 000 so'm",
+    "6 000 so'm",
+    "44 000 so'm"
+   ],
+   "e": "Naqd qismi 356 000 - 300 000 = 56 000 so'm, qaytim 60 000 - 56 000 = 4 000 so'm."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Chek summasi 245 500 so'm. Xaridor avval 100 000 so'm naqd berdi, qolganini karta bilan to'lamoqchi. POS-terminalga qancha summa yuborilishi kerak?",
+   "a": [
+    "145 500 so'm",
+    "154 500 so'm",
+    "245 500 so'm",
+    "144 500 so'm"
+   ],
+   "e": "Karta orqali qolgan qism to'lanadi: 245 500 - 100 000 = 145 500 so'm."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor 163 450 so'mlik xarid uchun 200 000 so'm berdi. Qaytim qancha?",
+   "a": [
+    "36 550 so'm",
+    "37 550 so'm",
+    "36 450 so'm",
+    "46 550 so'm"
+   ],
+   "e": "200 000 - 163 450 = 36 550 so'm."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Smena ochilishidan oldin kassirning ish joyini tayyorlash bo'yicha qaysi harakat birinchi navbatdagi tekshiruvga kiradi?",
+   "a": [
+    "Kassa, printer, skaner va terminal ishlashini, lenta zaxirasini tekshirish",
+    "Kechagi smena Z-hisobotini qayta chop etib rahbarga topshirish",
+    "Kassadagi tovar narxlarini kassir o'z xohishiga ko'ra bazada qayta yangilab chiqish",
+    "Kassa limitini oshirish uchun bankka ariza tayyorlab qo'yish"
+   ],
+   "e": "Smena oldidan jihozlar va sarf materiallari tekshiriladi, aks holda savdo vaqtida uzilishlar bo'ladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir hali yopilmagan chekda xato tovarni skanerlab qo'ydi. To'g'ri harakat qaysi?",
+   "a": [
+    "Chek yopilguncha shu pozitsiyani o'chirish (storno)",
+    "Chekni yopib, keyin to'liq qaytarish cheki chiqarish",
+    "Smena oxirida Z-hisobotdan shu summani ayirish",
+    "Xato tovarni xaridorga qo'shimcha sifatida berish"
+   ],
+   "e": "Yopilmagan chekdagi pozitsiya oddiy o'chirish bilan tuzatiladi, fiskal hujjat hali shakllanmagan."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Chek fiskallashtirilib chop etilgandan keyin xaridor bir tovardan voz kechdi. Kassir uchun qaysi rasmiylashtirish usuli to'g'ri?",
+   "a": [
+    "Shu tovar bo'yicha qaytarish chekini rasmiylashtirib, pulni qaytarish",
+    "Chop etilgan chekni yirtib tashlab, yangisini o'sha raqam bilan chiqarish",
+    "Chekni qo'lda tuzatib, kassir imzosi bilan tasdiqlab berish",
+    "Keyingi xaridor chekidan shu summani ayirib qo'yish"
+   ],
+   "e": "Fiskal belgi olgan chekni o'zgartirib bo'lmaydi, unga nisbatan faqat qaytarish cheki rasmiylashtiriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir naqd to'lovni noto'g'ri belgilab, chekda to'lov turini \"karta\" deb yopdi. Vaziyatni to'g'ri tuzatish usuli qaysi?",
+   "a": [
+    "Xato chekka nisbatan qaytarish cheki chiqarib, to'g'ri to'lov turi bilan yangi chek berish",
+    "Faqat smena oxirida naqd va karta summalarini Z-hisobotda qo'lda almashtirish",
+    "Xaridordan karta orqali qo'shimcha to'lov olib, naqd pulni unga qaytarish",
+    "Chekni o'zgartirmasdan qoldirib, kassa kitobida izoh yozib qo'yish"
+   ],
+   "e": "To'lov turi fiskal ma'lumot bo'lgani uchun u faqat qaytarish va yangi to'g'ri chek orqali tuzatiladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor karta bilan to'langan tovarni qaytarib, pulni naqd berishni so'radi. Kassirning to'g'ri yo'li qaysi?",
+   "a": [
+    "Mablag'ni to'lov amalga oshirilgan kartaga qaytarish",
+    "Xaridor iltimosiga ko'ra pulni naqd qaytarib berish",
+    "Pulni qaytarmasdan, faqat boshqa tovar berish",
+    "Naqd qaytarib, karta to'lovini terminalda bekor qilish"
+   ],
+   "e": "Qaytarish asl to'lov usuliga mos ravishda amalga oshiriladi, aks holda kassadagi naqd va bank hisobi nomuvofiq bo'ladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor 3 ta tovar oldi: 120 000, 85 000 va 40 000 so'm, jami 245 000 so'mni karta bilan to'ladi. Ertasi kuni 85 000 so'mlik tovarni qaytardi. Qaysi summa qaysi usulda qaytariladi?",
+   "a": [
+    "85 000 so'm kartaga",
+    "85 000 so'm naqd pul bilan kassadan",
+    "245 000 so'm, chek to'liq bekor qilinib kartaga",
+    "75 893 so'm, QQSsiz qiymati kartaga"
+   ],
+   "e": "Faqat qaytarilgan tovar summasi asl to'lov usuli bo'yicha qaytariladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Ikki bir xil tovar har biri 50 000 so'mdan, chekka 10 foizli chegirma bilan 90 000 so'mga sotildi. Xaridor bittasini qaytardi. Qancha summa qaytarilishi kerak?",
+   "a": [
+    "45 000 so'm",
+    "50 000 so'm",
+    "40 000 so'm",
+    "55 000 so'm"
+   ],
+   "e": "Qaytarishda xaridor amalda to'lagan, chegirmadan keyingi narx qaytariladi: 90 000 / 2 = 45 000 so'm."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Qaytarish chekini rasmiylashtirishda asl chekka havola (uning raqami yoki fiskal belgisi) ko'rsatilishi nima uchun muhim?",
+   "a": [
+    "Qaytarish aynan qaysi sotuvga tegishli ekanini tasdiqlab, soxta qaytarishlarning oldini oladi",
+    "Qaytarish summasi asl chekdagi QQS stavkasidan ikki baravar ko'p hisoblanishi uchun kerak",
+    "Asl chek raqami kiritilmasa, kassa qaytarishni naqd pul kiritish deb qabul qiladi",
+    "Asl chek raqami xaridorning shaxsini aniqlash uchun soliq organiga yuboriladi"
+   ],
+   "e": "Asl chek bilan bog'lanish qaytarishni haqiqiy sotuvga asoslanganini ko'rsatadi va nazoratni ta'minlaydi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Naqd pul qabul qilishda xaridor bergan kupyurani qaytim berib bo'lguncha alohida (tortmaga solmasdan) ushlab turish qoidasi nimaga xizmat qiladi?",
+   "a": [
+    "Berilgan kupyura nominali bo'yicha nizo yuzaga kelsa, uni darhol ko'rsatish imkonini beradi",
+    "Kupyuraning haqiqiyligini detektorda tekshirish uchun qo'shimcha vaqt yaratadi",
+    "Kassa tortmasi chek yopilmaguncha texnik jihatdan ochilmagani uchun majburiy hisoblanadi",
+    "Kassa tortmasidagi kupyuralarni nominal bo'yicha saralashni smena oxiriga qoldirish imkonini beradi"
+   ],
+   "e": "Kupyura ko'z oldida tursa, \"katta pul bergan edim\" kabi nizolar tez va xolis hal qilinadi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "POS-terminal karta to'lovini \"rad etildi\" deb javob berdi, chek esa hali yopilmagan. Kassir qanday harakat qilishi kerak?",
+   "a": [
+    "Chekni yopmasdan, xaridorga boshqa karta yoki naqd to'lovni taklif qilish",
+    "Chekni karta to'lovi bilan yopib, xaridordan keyin to'lashni so'rash",
+    "Chekni naqd to'lov bilan yopib, kassadagi yetishmagan pulni o'zi to'ldirib qo'yish",
+    "Chekni bekor qilmasdan, smenani yopib, yangi smenada qayta urinish"
+   ],
+   "e": "To'lov tasdiqlanmaguncha chek yopilmaydi, aks holda tushum amalda bo'lmagan to'lov bilan qayd etiladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Integratsiyalanmagan terminalda kassir avval fiskal chekni \"karta\" bilan yopdi, so'ng bank to'lovni rad etdi va xaridor ketib qoldi. Vaziyatni qanday baholash va tuzatish kerak?",
+   "a": [
+    "Tushum amalda kelmagan, shu chekka nisbatan qaytarish cheki rasmiylashtirilib, holat rahbarga bildiriladi",
+    "Chek to'g'ri yopilgan, bank keyinroq to'lovni avtomatik ravishda o'zi undirib olishi kutiladi",
+    "Kassir summani o'z hisobidan naqd kiritib, chekni o'zgarishsiz qoldirishi kerak bo'ladi",
+    "Chekni o'chirib yuborish uchun kassani zavod sozlamalariga qaytarish talab qilinadi"
+   ],
+   "e": "To'lov bo'lmagan chek tushumni sun'iy oshiradi, uni qaytarish cheki bilan to'g'rilash kerak; bu integratsiya muhimligini ko'rsatadi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor yo'qotgan chekning nusxasini so'radi va kassir kassadan chek nusxasini (dublikat) chop etdi. Bu harakat haqida to'g'ri fikr qaysi?",
+   "a": [
+    "Nusxa yangi sotuv emas, u tushumni ikkinchi marta qayd etmaydi",
+    "Nusxa yangi fiskal chek bo'lib, tushum avtomatik ikki baravar bo'ladi",
+    "Nusxa chop etilgach asl chek fiskal tizimda bekor qilinadi",
+    "Nusxa faqat qaytarish cheki shaklida chiqariladi"
+   ],
+   "e": "Chek nusxasi mavjud hujjatning qayta tasviri bo'lib, yangi hisob-kitob operatsiyasini hosil qilmaydi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor kassaga 500 000 so'm berdi: chek summasi 3 ta 12 500 so'mlik va 2 ta 48 000 so'mlik tovardan iborat. Qaytim qancha?",
+   "a": [
+    "366 500 so'm",
+    "376 500 so'm",
+    "366 000 so'm",
+    "352 500 so'm"
+   ],
+   "e": "Chek summasi 3 x 12 500 + 2 x 48 000 = 133 500 so'm, qaytim 500 000 - 133 500 = 366 500 so'm."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir kassadagi naqd pulning bir qismini smena o'rtasida katta kassaga topshirdi. Bu harakat kassada qanday aks ettiriladi?",
+   "a": [
+    "\"Kassadan pul olish\" (izyatie) operatsiyasi bilan",
+    "Naqd to'lov bo'yicha qaytarish cheki bilan",
+    "Kassada qayd etmasdan, faqat kassa daftariga izoh bilan",
+    "Yangi smena ochish va avvalgisini yopish orqali"
+   ],
+   "e": "Izyatie naqd qoldiqni kamaytiradi, lekin tushumni o'zgartirmaydi va kassa hisobini muvofiq saqlaydi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir qaytimni berishda nima uchun summani ovoz chiqarib aytishi tavsiya etiladi?",
+   "a": [
+    "Xaridor bilan hisob-kitobni oshkora qilib, tushunmovchilik ehtimolini kamaytiradi",
+    "Kassa dasturi ovozli buyruq orqali qaytim summasini avtomatik tasdiqlaydi",
+    "Bu qoida faqat karta to'lovlari uchun majburiy, naqd to'lovda esa umuman talab etilmaydi",
+    "Qaytimni ovoz chiqarib aytish fiskal chekni yopish sharti hisoblanadi"
+   ],
+   "e": "Pul summasini aytib, xaridor ko'zi oldida sanab berish xatolar va nizolarni oldini oladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassada qaytim uchun mayda pul tugab qoldi. Eng to'g'ri tashkiliy yechim qaysi?",
+   "a": [
+    "Katta kassa yoki rahbar orqali mayda pulni \"pul kiritish\" operatsiyasi bilan olish",
+    "Xaridorga qaytimni keyingi xaridda berishni va'da qilib, chekni yopish",
+    "Qaytim o'rniga xaridorga kichik tovar berib, uni chekka kiritmaslik",
+    "Chek summasini yaxlitlab oshirib, xaridordan qaytim so'ramaslik"
+   ],
+   "e": "Maydalash puli rasmiy kiritish operatsiyasi bilan kassaga qo'shiladi, qaytim esa to'liq beriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor xarid uchun 120 000 so'mlik tovar tanladi va 50 000 so'mni naqd, 70 000 so'mni karta bilan to'lamoqchi. Chekni yopish qaysi tartibda to'g'ri?",
+   "a": [
+    "Bitta chekda ikkala to'lov turini summalari bilan ko'rsatib yopish",
+    "Tovarlarni ikki chekka bo'lib, birini naqd, birini karta bilan yopish",
+    "Butun summani karta deb yopib, naqd qismini kassaga alohida kiritish",
+    "Chekni naqd to'lov sifatida yopib, kartadagi qismini terminalda keyin o'tkazish"
+   ],
+   "e": "Aralash to'lov bitta chekda har bir to'lov turining summasi bilan rasmiylashtiriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir xaridor uzatgan 200 000 so'mlik kupyurada himoya ipi ko'rinmasligini payqadi. Unga birinchi navbatda nima qilish tavsiya etiladi?",
+   "a": [
+    "Kupyurani detektorda tekshirib, shubha qolsa qabul qilmaslik",
+    "Kupyurani qabul qilib, keyin bankka topshirganda aniqlash",
+    "Kupyurani darhol yirtib, xaridorga boshqasini berishni aytish",
+    "Kupyurani qabul qilib, qaytimni kamroq berish"
+   ],
+   "e": "Shubhali kupyura avval tekshiriladi, haqiqiyligi tasdiqlanmasa qabul qilinmaydi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Smena davomiyligi belgilangan chegaradan oshgani haqida kassa ogohlantirdi va chek chiqarishni to'xtatdi. Kassirning to'g'ri harakati qaysi?",
+   "a": [
+    "Z-hisobot olib smenani yopish va yangi smena ochish",
+    "Kassani o'chirib-yoqib, smenani davom ettirish",
+    "Kassa soatini orqaga surib, smenani uzaytirish",
+    "Savdoni chek chiqarmasdan davom ettirish"
+   ],
+   "e": "Smena uzunligi cheklangan, kassani ishlashda davom ettirish uchun joriy smena Z-hisobot bilan yopiladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir sotuv paytida bitta tovarni ikki marta skanerlab qo'ydi, chek hali yopilmagan. To'g'ri tuzatish qaysi?",
+   "a": [
+    "Ortiqcha qatorni o'chirish yoki miqdorni bittaga kamaytirish",
+    "Chekni yopib, keyin ortiqcha urilgan summani xaridorga naqd qaytarish",
+    "Ikkinchi tovarni xaridorga bepul qo'shib berish",
+    "Chekni yopib, smena oxirida izoh yozish"
+   ],
+   "e": "Yopilmagan chekda pozitsiya yoki miqdor erkin tuzatiladi, fiskal hujjat hali yaratilmagan."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor kartasidan bir xarid uchun mablag' ikki marta yechilgani haqida shikoyat qildi. Kassir avval nimani tekshirishi kerak?",
+   "a": [
+    "Terminal va kassa hisobotlarida shu summa bo'yicha operatsiyalar sonini",
+    "Xaridor kartasining amal qilish muddati va qoldig'ini",
+    "Smena davomidagi naqd qaytarishlar umumiy summasini",
+    "Fiskal modul xotirasining bo'sh joyi hajmini"
+   ],
+   "e": "Ikki marta yechilganini terminal jurnali va chekdagi to'lovlarni solishtirish orqali aniqlash mumkin."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor 60 000 so'mlik xaridga 100 000 so'm berdi, kassir esa qaytimni 140 000 so'm deb hisobladi va chekni yopdi. Bu xato qaysi tipik hisoblash xatosiga o'xshaydi?",
+   "a": [
+    "Ayirish o'rniga qo'shish amalini bajarish",
+    "QQSni narxga qo'shib hisoblash",
+    "Chegirmani ikki marta qo'llash",
+    "Xaridor bergan kupyura nominalini noto'g'ri o'qish"
+   ],
+   "e": "To'g'ri qaytim 100 000 - 60 000 = 40 000 so'm, 140 000 esa qo'shish natijasidir."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir smena davomida kassa joyidan vaqtincha uzoqlashishi kerak bo'lib qoldi. To'g'ri harakat qaysi?",
+   "a": [
+    "Kassa dasturidan chiqib (bloklab), tortmani yopib, kalitni o'zida saqlash",
+    "Kassa ochiq qoldirilib, qo'shni kassirdan qarab turishni so'rash",
+    "Smenani Z-hisobot bilan yopib, qaytganda yangi smena ochish",
+    "Barcha naqd pulni o'zi bilan olib chiqib ketish"
+   ],
+   "e": "Kassirning to'liq moddiy javobgarligi uning yo'qligida kassaga boshqalar kirishining oldini olishni talab qiladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir smena davomida qaytarish cheklari soni odatdagidan keskin ko'payganini payqagan rahbar nimani tahlil qilishi kerak?",
+   "a": [
+    "Qaytarishlarning asl cheklar bilan bog'liqligi va qaytarilgan tovar haqiqatda omborga qaytganini",
+    "Kassaning aloqa moduli tezligi va fiskal ma'lumotlarni uzatish vaqtini",
+    "Kassa lentasining sifati va chop etilgan cheklar uzunligini",
+    "Xaridorlar kartalari qaysi bankka tegishli ekanligini"
+   ],
+   "e": "Asossiz qaytarishlar naqd pulni o'zlashtirish usuli bo'lishi mumkin, shu sababli ular hujjat va tovar bilan solishtiriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor kassadan ketgach, kassir uning to'lovi uchun chekni yopmaganini (chek ochiq qolganini) payqadi. Pul esa kassada. Qaysi harakat to'g'ri?",
+   "a": [
+    "Chekni darhol to'lov turi bilan yopib, holatni rahbarga bildirish",
+    "Ochiq chekni bekor qilib, pulni kassadan olib qo'yish",
+    "Chekni keyingi xaridor tovarlari bilan birga yopish",
+    "Smena oxirigacha kutib, pulni ortiqcha deb qayd etish"
+   ],
+   "e": "Hisob-kitob amalda bo'lgani uchun u chek bilan qayd etilishi, kechikish sababi esa rahbarga ma'lum qilinishi kerak."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Do'konda chek bilan almashtirish so'raldi: xaridor 75 000 so'mlik ko'ylakni qaytarib, o'rniga 92 000 so'mlik ko'ylak oldi va farqni naqd to'ladi. Kassada eng to'g'ri rasmiylashtirish qaysi?",
+   "a": [
+    "75 000 so'mlik qaytarish cheki va 92 000 so'mlik yangi sotuv cheki, xaridor 17 000 so'm qo'shimcha to'laydi",
+    "Faqat 17 000 so'mlik bitta sotuv cheki, qaytarish rasmiylashtirilmaydi",
+    "Faqat 92 000 so'mlik sotuv cheki, qaytarilgan ko'ylak hisobdan chiqarilmaydi",
+    "17 000 so'mlik qaytarish cheki, chunki xaridor pul qaytarib olmaydi"
+   ],
+   "e": "Almashtirish qaytarish va yangi sotuvdan iborat, har biri o'z chekiga ega bo'lib, farq to'lov orqali qoplanadi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xaridor chek hali yopilmagan paytda barcha tanlagan tovarlaridan voz kechdi va pul to'lamadi. Kassada qaysi amal to'g'ri?",
+   "a": [
+    "Joriy chekni to'liq bekor qilish (annulyatsiya)",
+    "Chekni yopib, so'ng qaytarish cheki chiqarish",
+    "Chekni ochiq qoldirib, keyingi xaridorga ishlatish",
+    "Smenani yopib, yangi smenada ishni davom ettirish"
+   ],
+   "e": "To'lov bo'lmagan va yopilmagan chek bekor qilinadi, qaytarish cheki faqat yopilgan sotuv uchun rasmiylashtiriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassa lentasida rulon tugayotganini bildiruvchi rangli chiziq paydo bo'ldi, kassa oldida navbat bor. Eng maqbul harakat qaysi?",
+   "a": [
+    "Joriy chekni yakunlab, keyingi xaridor oldidan lentani almashtirish",
+    "Chekni o'rtasida to'xtatib, lentani darhol almashtirish",
+    "Lenta butunlay tugaguncha va kassa xato berguncha ishlash",
+    "Lenta tugaguncha cheklarni chop etmasdan, faqat elektron ko'rinishda yopish"
+   ],
+   "e": "Lentani cheklar oralig'ida almashtirish chekning chala chop etilishi va qayta rasmiylashtirish xatolarining oldini oladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Smena ochishdagi tayyorgarlik harakatlarini tanlang: 1) tovar narxlarini o'z xohishiga ko'ra o'zgartirish; 2) maydalash pulini \"pul kiritish\" operatsiyasi bilan kiritish; 3) kassa lentasi zaxirasini tekshirish; 4) kechagi smena cheklarini qayta chop etish; 5) smena ochilganini kassada rasmiylashtirish; 6) jihozlarning ishlashini tekshirish",
+   "a": [
+    "2, 3, 5, 6",
+    "3, 4, 5, 6",
+    "1, 2, 5, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "Jihozlar, lenta, maydalash puli va smenani ochish tayyorgarlikka kiradi, eski cheklarni chop etish va narxni o'zgartirish esa kiritilmaydi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir tomonidan qaytarish chekini rasmiylashtirishda bajarilishi kerak bo'lgan amallarni tanlang: 1) qaytarishni keyingi smenada rasmiylashtirish; 2) pulni asl to'lov usuli bo'yicha qaytarish; 3) qaytarilayotgan tovarni ko'zdan kechirish; 4) asl chekni yoki uning ma'lumotlarini aniqlash; 5) qaytarish summasini xaridor to'lagan haqiqiy narx bo'yicha belgilash; 6) karta to'lovini naqd bilan qaytarish",
+   "a": [
+    "2, 3, 4, 5",
+    "2, 3, 4, 6",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6"
+   ],
+   "e": "Qaytarish asl chekka asoslanadi, tovar tekshiriladi va pul haqiqiy narx bo'yicha asl usulda darhol qaytariladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Naqd pul qabul qilishning to'g'ri qoidalarini tanlang: 1) qaytimni sanamasdan berish; 2) qaytim berilguncha kupyurani alohida tutish; 3) olingan summani ovoz chiqarib aytish; 4) kupyurani tekshirish; 5) chekni faqat so'ralsa berish; 6) qaytim summasini xaridor ko'zi oldida sanab berish",
+   "a": [
+    "2, 3, 4, 6",
+    "1, 3, 4, 6",
+    "2, 3, 5, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Ochiqlik, tekshiruv va xaridor oldida sanash nizolarning oldini oladi, chek esa doimo beriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Aralash to'lovga oid to'g'ri fikrlarni tanlang: 1) aralash to'lov faqat 1 mln so'mdan ortiq xaridda ruxsat etiladi; 2) bitta chekda bir nechta to'lov turi ko'rsatiladi; 3) har bir to'lov turining summasi alohida qayd etiladi; 4) naqd qismida qaytim berilishi mumkin; 5) to'lov turlari yig'indisi chek summasiga teng bo'lishi kerak; 6) karta qismi bo'yicha alohida fiskal chek chiqariladi",
+   "a": [
+    "2, 3, 4, 5",
+    "2, 3, 5, 6",
+    "1, 2, 4, 5",
+    "3, 4, 5, 6"
+   ],
+   "e": "Aralash to'lov bitta chekda turlari va summalari bilan aks etadi, ularning yig'indisi chek jamiga teng bo'ladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Fiskal chek yopilgandan keyin aniqlangan xatoni tuzatishning to'g'ri usullarini tanlang: 1) to'g'ri ma'lumotlar bilan yangi chek chiqarish; 2) chekni qo'lda tuzatib imzolash; 3) Z-hisobotdagi summani qo'lda o'zgartirish; 4) holatni rahbarga bildirish; 5) noto'g'ri chekka nisbatan qaytarish chekini chiqarish; 6) xato bo'yicha izohni hujjatlashtirish",
+   "a": [
+    "1, 4, 5, 6",
+    "1, 2, 4, 5",
+    "3, 4, 5, 6",
+    "1, 2, 4, 6"
+   ],
+   "e": "Fiskal ma'lumotlar o'zgartirilmaydi, xato qaytarish va yangi chek bilan tuzatilib hujjatlashtiriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassa tortmasidagi naqd pul miqdorini oshiradigan operatsiyalarni tanlang: 1) aralash to'lovdagi naqd qism; 2) \"pul olish\" (izyatie); 3) naqd qaytarish; 4) naqd to'lovli sotuv; 5) \"pul kiritish\" (vnesenie); 6) karta bilan to'langan sotuv",
+   "a": [
+    "1, 4, 5",
+    "4, 5, 6",
+    "1, 3, 4",
+    "1, 2, 5"
+   ],
+   "e": "Naqd sotuv, vnesenie va aralash to'lovning naqd qismi tortmani to'ldiradi, karta to'lovi esa naqdga ta'sir qilmaydi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Operatsiyani uning kassadagi ta'siri bilan moslashtiring: 1) vnesenie; 2) izyatie; 3) qaytarish cheki; 4) storno (yopilmagan chekda) va a) fiskal hujjat yaratmasdan pozitsiyani o'chiradi; b) naqd va tushumni kamaytiradi; c) naqdni oshiradi, tushumga ta'sir qilmaydi; d) naqdni kamaytiradi, tushumga ta'sir qilmaydi",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Vnesenie va izyatie faqat naqd qoldiqni, qaytarish esa ham naqdni, ham tushumni o'zgartiradi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xato vaziyatini uni tuzatish usuli bilan moslashtiring: 1) yopilmagan chekda xato tovar; 2) yopilgan chekda noto'g'ri to'lov turi; 3) xaridor tovardan keyinroq voz kechdi; 4) xaridor chekni yo'qotdi va a) qaytarish cheki va yangi to'g'ri chek; b) chek nusxasini chop etish; c) pozitsiyani o'chirish (storno); d) tovar bo'yicha qaytarish cheki",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Tuzatish usuli chek fiskallashtirilgan yoki yo'qligiga va xato turiga bog'liq."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Xarid summasini qaytim bilan moslashtiring (xaridor 100 000 so'm bergan): 1) 87 300 so'm; 2) 63 450 so'm; 3) 91 750 so'm; 4) 58 200 so'm va a) 36 550 so'm; b) 8 250 so'm; c) 12 700 so'm; d) 41 800 so'm",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Qaytim 100 000 dan xarid summasini ayirish bilan topiladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "To'lov usulini qaytarish usuli bilan moslashtiring: 1) to'liq naqd to'lov; 2) to'liq karta to'lovi; 3) aralash to'lov (naqd va karta); 4) QR orqali mobil to'lov va a) har bir qism o'z to'lov turi bo'yicha; b) to'lov amalga oshirilgan kartaga; c) mablag' to'lov amalga oshirilgan mobil hamyon yoki hisobga; d) kassadan naqd pul bilan",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Qaytarish asl to'lov usuli bo'yicha amalga oshiriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Smena bosqichini unga xos harakat bilan moslashtiring: 1) smena oldidan; 2) smena ochilishida; 3) smena davomida; 4) smena yopilishida va a) Z-hisobot olish; b) jihozlar va lenta zaxirasini tekshirish; c) maydalash pulini kiritish; d) har bir hisob-kitob bo'yicha chek berish",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Har bir smena bosqichi o'z majburiy harakatlariga ega."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassir tushunchasini uning mazmuni bilan moslashtiring: 1) annulyatsiya; 2) qaytarish (vozvrat); 3) chek nusxasi; 4) aralash to'lov va a) mavjud chekni qayta chop etish; b) yopilmagan yoki joriy chekni butunlay bekor qilish; c) bir chekda naqd va naqdsiz to'lovning birga qo'llanishi; d) sotilgan tovar uchun mablag'ni qaytarishni rasmiylashtirish",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Annulyatsiya joriy chekni bekor qiladi, qaytarish esa yopilgan sotuv bo'yicha mablag'ni qaytaradi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kassirning smena ochish amallarini ketma-ket joylashtiring: 1) kassa dasturida smenani ochish; 2) jihozlar va kassa lentasini tekshirish; 3) maydalash pulini kiritish (vnesenie); 4) birinchi xaridorga xizmat ko'rsatish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Jihozlar tekshirilib smena ochiladi, unga maydalash puli kiritiladi va shundan keyin savdo boshlanadi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Naqd to'lovli sotuv bosqichlarini ketma-ket joylashtiring: 1) xaridordan pulni qabul qilib, summani aytish; 2) jami summani xaridorga e'lon qilish; 3) chekni naqd to'lov bilan yopish; 4) chek va qaytimni berish; 5) tovarlarni skanerlash",
+   "a": [
+    "5, 2, 1, 3, 4",
+    "5, 1, 2, 3, 4",
+    "2, 5, 1, 3, 4",
+    "5, 2, 3, 1, 4"
+   ],
+   "e": "Summa e'lon qilinib pul olingach chek yopiladi va chek qaytim bilan birga beriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Qaytarish (vozvrat) amalini bajarish bosqichlarini ketma-ket joylashtiring: 1) qaytarish chekini rasmiylashtirish; 2) mablag'ni asl to'lov usuli bo'yicha qaytarish; 3) xaridordan asl chek va tovarni qabul qilish; 4) tovarni va qaytarish asosini tekshirish",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Avval hujjat va tovar qabul qilinib tekshiriladi, qaytarish cheki chiqarilgach pul qaytariladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Aralash to'lovni rasmiylashtirish bosqichlarini ketma-ket joylashtiring: 1) qolgan summani POS-terminal orqali o'tkazish; 2) chekni ikkala to'lov turi bilan yopish; 3) xaridordan naqd qismni qabul qilib, kassaga kiritish; 4) chek summasini aniqlash",
+   "a": [
+    "4, 3, 1, 2",
+    "3, 4, 1, 2",
+    "4, 1, 3, 2",
+    "4, 3, 2, 1"
+   ],
+   "e": "Summa aniqlangach naqd qism olinadi, qolgani karta bilan to'lanadi va chek ikkala to'lov bilan yopiladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "To'lov turi xato ko'rsatilgan chekni tuzatish bosqichlarini ketma-ket joylashtiring: 1) holatni rahbarga bildirib hujjatlashtirish; 2) xatoni aniqlab, asl chekni topish; 3) to'g'ri to'lov turi bilan yangi chek chiqarish; 4) xato chekka nisbatan qaytarish chekini rasmiylashtirish",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Xato chek avval qaytarish bilan neytrallashtiriladi, keyin to'g'ri chek beriladi va holat hujjatlashtiriladi."
+  },
+  {
+   "b": "Kassir-operatorning kunlik ish tartibi va asosiy kassa amaliyotlari",
+   "q": "Kartali to'lov rad etilgandan keyingi kassir harakatlarini ketma-ket joylashtiring: 1) terminal javobini ko'rib, chekni yopmasdan to'xtatish; 2) chekni yangi to'lov turi bilan yopish; 3) xaridorga boshqa to'lov usulini taklif qilish; 4) xaridor tanlagan yangi usulda to'lovni qabul qilish",
+   "a": [
+    "1, 3, 4, 2",
+    "3, 1, 4, 2",
+    "1, 4, 3, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Rad javobidan keyin chek ochiq qoladi, yangi usul bilan to'lov olingach yopiladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "X-hisobotning Z-hisobotdan asosiy farqi nimada?",
+   "a": [
+    "X-hisobot smenani yopmaydi va hisoblagichlarni nolga tushirmaydi",
+    "X-hisobot fiskal xotiraga yoziladi, Z-hisobot esa yozilmaydi",
+    "X-hisobot faqat karta to'lovlarini, Z-hisobot faqat naqdni ko'rsatadi",
+    "X-hisobot smenada bir marta, Z-hisobot esa istalgancha olinadi"
+   ],
+   "e": "X-hisobot joriy holatni ko'rsatuvchi oraliq hisobot bo'lib, smena davom etaveradi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Z-hisobot olinganda kassada nima sodir bo'ladi?",
+   "a": [
+    "Smena yopilib, uning yakunlari fiskal ma'lumot sifatida qayd etiladi va smena hisoblagichlari nollanadi",
+    "Smena davom etadi, faqat ekranga joriy tushum summasi chiqarilib, ma'lumotlar o'zgarishsiz qoladi",
+    "Kassadagi barcha cheklar o'chirilib, fiskal modul xotirasi keyingi smena uchun tozalanadi",
+    "Kassa avtomatik ravishda soliq organi ro'yxatidan chiqarilib, keyingi smena uchun qayta fiskallashtirish talab etiladi"
+   ],
+   "e": "Z-hisobot smena yakunlarini o'zgarmas shaklda qayd etadi va yangi smena uchun hisoblagichlarni nollaydi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassir kun o'rtasida X-hisobot o'rniga adashib Z-hisobot olib qo'ydi. Vaziyatni qanday baholaysiz?",
+   "a": [
+    "Smena yopildi va buni bekor qilib bo'lmaydi; yangi smena ochilib, holat rahbarga bildiriladi",
+    "Z-hisobotni kassa menyusidan bekor qilib, ma'lumotlarni avvalgi holatiga qaytarish mumkin",
+    "Z-hisobot olingani uchun kun oxirigacha kassada savdo qilish taqiqlanadi",
+    "Kassani TXKMga olib borib, fiskal modulni almashtirish talab etiladi"
+   ],
+   "e": "Z-hisobot fiskal ma'lumot bo'lib, uni bekor qilib bo'lmaydi; savdo yangi smenada davom etadi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Smena yakunlari: naqd sotuv 4 200 000, karta orqali sotuv 2 800 000, naqd qaytarish 150 000, smena boshida kiritilgan maydalash puli 300 000 so'm, pul olish bo'lmagan. Kassa tortmasida qancha naqd bo'lishi kerak?",
+   "a": [
+    "4 350 000 so'm",
+    "4 050 000 so'm",
+    "7 150 000 so'm",
+    "4 650 000 so'm"
+   ],
+   "e": "300 000 + 4 200 000 - 150 000 = 4 350 000 so'm, karta tushumi tortmaga kirmaydi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Smena bo'yicha: naqd sotuv 4 200 000, karta 2 800 000, qaytarishlar (naqd) 150 000 so'm. Smenaning sof tushumi qancha?",
+   "a": [
+    "6 850 000 so'm",
+    "7 000 000 so'm",
+    "7 150 000 so'm",
+    "4 050 000 so'm"
+   ],
+   "e": "Sof tushum = 4 200 000 + 2 800 000 - 150 000 = 6 850 000 so'm."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Soat 12:00 da olingan X-hisobotda naqd sotuv 1 900 000 so'm edi. Undan keyin smena oxirigacha 1 300 000 so'mlik naqd sotuv va 50 000 so'mlik naqd qaytarish bo'ldi. Z-hisobotdagi naqd sof tushum qancha bo'ladi?",
+   "a": [
+    "3 150 000 so'm",
+    "1 250 000 so'm",
+    "3 200 000 so'm",
+    "3 250 000 so'm"
+   ],
+   "e": "X-hisobot hisoblagichlarni nollamaydi, shu sababli Z jami smenani qamraydi: 1 900 000 + 1 300 000 - 50 000 = 3 150 000 so'm."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa limiti odatda kim tomonidan belgilanadi?",
+   "a": [
+    "Korxonaga kassa xizmati ko'rsatuvchi bank tomonidan",
+    "Fiskal ma'lumotlar operatori tomonidan",
+    "Kassir tomonidan har smena boshida",
+    "Kassani ro'yxatdan o'tkazgan texnik xizmat ko'rsatish markazi tomonidan"
+   ],
+   "e": "Kassada saqlanadigan naqd pul limiti xizmat ko'rsatuvchi bank tomonidan korxona hisob-kitobi asosida belgilanadi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kun oxirida kassadagi naqd qoldiq 7 800 000 so'm, belgilangan kassa limiti 2 000 000 so'm. Kassa intizomiga ko'ra bankka kamida qancha summa topshirilishi kerak?",
+   "a": [
+    "5 800 000 so'm",
+    "7 800 000 so'm",
+    "2 000 000 so'm",
+    "9 800 000 so'm"
+   ],
+   "e": "Limitdan ortiq qism bankka topshiriladi: 7 800 000 - 2 000 000 = 5 800 000 so'm."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Inkassatorga tushumni topshirishdan oldin kassir birinchi navbatda nimani tekshirishi shart?",
+   "a": [
+    "Inkassatorning xizmat guvohnomasi va vakolatini tasdiqlovchi hujjatini",
+    "Inkassatsiya avtomobilining texnik ko'rik guvohnomasini",
+    "Inkassatorning shaxsiy bank kartasi raqamini",
+    "Xizmat ko'rsatuvchi bank filialining ish vaqtini"
+   ],
+   "e": "Tushum faqat shaxsi va vakolati hujjat bilan tasdiqlangan inkassatorga topshiriladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Inkassatsiya qilinadigan naqd pul sumkaga joylanayotganda unga qanday hujjat ilova qilinadi?",
+   "a": [
+    "Topshirilayotgan summa ko'rsatilgan ilova qaydnoma",
+    "Smena davomidagi barcha cheklarning nusxalari",
+    "Kassirning to'liq moddiy javobgarlik shartnomasi",
+    "Kassa apparatining ro'yxatdan o'tganlik kartochkasi"
+   ],
+   "e": "Ilova qaydnoma sumkadagi summani tasdiqlaydi va bank qabul qilishda uni hisoblangan pul bilan solishtiradi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Do'konda inkassatsiya xizmati bilan shartnoma yo'q. Tushumni bankka topshirishning qonuniy usuli qaysi?",
+   "a": [
+    "Vakolatli xodim tushumni bank kassasiga naqd pul topshirish e'loni bilan topshiradi",
+    "Kassir tushumni o'zining shaxsiy kartasiga o'tkazib, keyin korxona hisobiga o'tkazadi",
+    "Tushum oyning oxirigacha kassada jamlanib, bir marta yirik summa bilan topshiriladi",
+    "Tushum ta'minotchilarga naqd to'lov sifatida beriladi va bankka topshirilmaydi"
+   ],
+   "e": "Inkassatsiya bo'lmasa, naqd pul korxona xodimi tomonidan bank kassasiga belgilangan hujjat bilan topshiriladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kirim kassa orderi qachon rasmiylashtiriladi?",
+   "a": [
+    "Kassaga naqd pul kelib tushganda",
+    "Kassadan naqd pul berilganda",
+    "Tovar omborga qabul qilinganda",
+    "Kassa apparati ro'yxatdan o'tkazilganda"
+   ],
+   "e": "Kirim kassa orderi kassaga kelib tushgan naqd pulni hujjatlashtiradi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kirim kassa orderining kvitansiyasi kimga beriladi?",
+   "a": [
+    "Pulni topshirgan shaxsga",
+    "Bosh buxgalterga saqlash uchun",
+    "Soliq inspektoriga",
+    "Inkassatorga"
+   ],
+   "e": "Kvitansiya pul topshirgan shaxs uchun pul kassaga qabul qilinganligini tasdiqlovchi hujjat bo'ladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Chiqim kassa orderi bo'yicha xodimga naqd pul berishda kassir nima qilishi shart?",
+   "a": [
+    "Oluvchining shaxsini hujjat bo'yicha tekshirib, orderga uning imzosini olish",
+    "Pulni oluvchining og'zaki iltimosi bilan, ordersiz berib keyin rasmiylashtirish",
+    "Pulni berib, orderga faqat kassirning o'z imzosini qo'yish",
+    "Pulni berishdan oldin X-hisobot chop etib, uni orderga ilova qilish"
+   ],
+   "e": "Chiqim kassa orderi bo'yicha pul faqat shaxsni tasdiqlovchi hujjat ko'rsatilgach va oluvchi imzosi bilan beriladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa kitobini yuritish talabiga ko'ra uning varaqlari qanday bo'lishi kerak?",
+   "a": [
+    "Raqamlangan, ip o'tkazilgan va muhr bilan mustahkamlangan",
+    "Alohida bo'sh varaqlar, kerak bo'lganda almashtiriladigan",
+    "Faqat elektron shaklda, chop etilmagan holda",
+    "Qalam bilan to'ldirilib, keyin o'chirib yangilanadigan"
+   ],
+   "e": "Kassa kitobi varaqlarini almashtirishning oldini olish uchun u raqamlanadi, tikiladi va muhrlanadi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa kitobida xato yozuv aniqlandi. Uni tuzatishning to'g'ri usuli qaysi?",
+   "a": [
+    "Xato yozuvni o'qiladigan qilib chizib, to'g'risini yozish va kassir hamda bosh buxgalter imzosi bilan tasdiqlash",
+    "Xato yozuvni korrektor bilan bo'yab, ustidan to'g'ri summani yozib qo'yish",
+    "Xato yozilgan varaqni kitobdan yirtib olib, o'rniga yangi varaq qo'shish",
+    "Xatoni tuzatmasdan, keyingi kunning yozuvida farqni qo'shib yoki ayirib qo'yish"
+   ],
+   "e": "Kassa kitobida o'chirish va izsiz tuzatish taqiqlanadi, tuzatish imzolar bilan tasdiqlanadi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa kitobi bo'yicha: kun boshidagi qoldiq 1 250 000; kirim kassa orderlari 4 300 000 va 650 000; chiqim kassa orderlari 3 900 000 va 450 000 so'm. Kun oxiridagi qoldiq qancha?",
+   "a": [
+    "1 850 000 so'm",
+    "600 000 so'm",
+    "2 750 000 so'm",
+    "1 950 000 so'm"
+   ],
+   "e": "1 250 000 + 4 950 000 - 4 350 000 = 1 850 000 so'm."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Savdo nuqtasida onlayn-NKM orqali olingan kunlik tushum korxonaning kassa kitobida qanday aks ettiriladi?",
+   "a": [
+    "Z-hisobot ma'lumotlari asosida kirim kassa orderi bilan",
+    "Har bir chek bo'yicha alohida chiqim kassa orderi bilan",
+    "Faqat X-hisobot asosida, order rasmiylashtirmasdan",
+    "Bank ko'chirmasi kelgandan keyin, oy oxirida yaxlit"
+   ],
+   "e": "Smena tushumi Z-hisobot asosida kirim kassa orderi bilan kassaga kirim qilinadi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa orderlarini ro'yxatga olish jurnalining vazifasi nima?",
+   "a": [
+    "Barcha kirim va chiqim orderlarini raqami va sanasi bo'yicha ro'yxatga olib, ularning yo'qolishi yoki takrorlanishining oldini olish",
+    "Kassa apparatining texnik xizmat ko'rsatilgan sanalarini va TXKM mutaxassislari imzolarini qayd etish",
+    "Smenada berilgan cheklar soni va ularning fiskal belgilarini kassir tomonidan qo'lda yozib borish",
+    "Kassirlarning ish vaqtini, kelish-ketish soatlarini va dam olish kunlarini hisobga olish"
+   ],
+   "e": "Jurnal orderlarning to'liqligini va ketma-ket raqamlanishini nazorat qilishga xizmat qiladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Nima uchun kassir smenani yopishdan oldin X-hisobot olib, kassadagi pulni sanab chiqishi tavsiya etiladi?",
+   "a": [
+    "Farq aniqlansa, smena yopilmasdan sababini topishga imkon qoladi",
+    "X-hisobotsiz Z-hisobot texnik jihatdan chop etilmaydi",
+    "X-hisobot olingan smenada kamomad avtomatik qoplanadi",
+    "X-hisobot Z-hisobot o'rniga soliq organiga yuboriladi"
+   ],
+   "e": "Oraliq solishtirish xatolarni smena yakunlanmasidan oldin aniqlash va tuzatishga imkon beradi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassir bankka topshirish uchun 50 000 so'mlik kupyuralardan 3 ta to'liq pachka (har birida 100 dona) va 10 000 so'mlik 47 dona kupyura tayyorladi. Topshiriladigan jami summa qancha?",
+   "a": [
+    "15 470 000 so'm",
+    "15 047 000 so'm",
+    "1 547 000 so'm",
+    "15 470 500 so'm"
+   ],
+   "e": "3 x 100 x 50 000 = 15 000 000, 47 x 10 000 = 470 000, jami 15 470 000 so'm."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa limitidan ortiq naqd pulni kassada saqlash nima uchun kassa intizomining buzilishi hisoblanadi?",
+   "a": [
+    "Ortiqcha naqd pul o'g'irlik xavfini oshiradi va pul mablag'larining bank nazoratidan tashqarida qolishiga olib keladi",
+    "Ortiqcha naqd pul kassa apparatining fiskal xotirasini to'ldirib, cheklar chop etilishini to'xtatib qo'yadi",
+    "Ortiqcha naqd pul tufayli QQS stavkasi avtomatik oshib, soliq summasi ko'payib ketadi",
+    "Ortiqcha naqd pul kassirning ish haqidan ushlab qolinadigan summa sifatida hisoblanadi"
+   ],
+   "e": "Limit naqd pul xavfsizligini va mablag'larning rasmiy bank aylanmasida bo'lishini ta'minlaydi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Inkassator sumkani qabul qilib olgandan keyin kassirda qanday hujjat qolishi kerak?",
+   "a": [
+    "Topshirilgan summa va sumka raqami bo'yicha inkassator imzosi qo'yilgan tasdiq",
+    "Inkassatorning shaxsiy pasporti nusxasi",
+    "Bankning tushumni hisoblagani haqidagi yakuniy ko'chirmasi",
+    "Fiskal modul ma'lumotlari chop etilgan nusxa"
+   ],
+   "e": "Imzoli tasdiq tushum aynan shu summada inkassatorga topshirilganini isbotlaydi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Bank sumkani ochib qayta sanaganda, ilova qaydnomadagi summadan 50 000 so'm kam chiqdi. Bu holat haqida to'g'ri fikr qaysi?",
+   "a": [
+    "Farq bank tomonidan dalolatnoma bilan qayd etilib, korxonaga xabar beriladi va javobgar aniqlanadi",
+    "Bank farqni o'z hisobidan qoplab, korxona hisobiga qaydnomadagi to'liq summani yozadi",
+    "Farq kassirning keyingi smenasida avtomatik ravishda Z-hisobotdan ayirib qo'yiladi",
+    "Farq soliq organiga yuborilib, QQS summasi shu farq miqdorida kamaytiriladi"
+   ],
+   "e": "Qayta sanashda aniqlangan farq rasmiy hujjat bilan qayd etiladi va korxona javobgarlikni aniqlaydi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa kitobining ko'chirma (ikkinchi) varag'i qanday vazifani bajaradi?",
+   "a": [
+    "Kassirning kunlik hisoboti sifatida hujjatlar bilan birga buxgalteriyaga topshiriladi",
+    "Soliq organiga kassa limiti hisobini tasdiqlash uchun yuboriladi",
+    "Inkassatsiya sumkasiga ilova qaydnoma sifatida joylanadi",
+    "Xaridorlar bilan nizolarda chek o'rnida ko'rsatiladi"
+   ],
+   "e": "Ko'chirma varaq kassir hisoboti bo'lib, kirim va chiqim orderlari bilan buxgalteriyaga topshiriladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassir kirim kassa orderisiz 300 000 so'mni kassaga qabul qilib, uni kassa kitobida aks ettirmadi. Bu qanday holat hisoblanadi?",
+   "a": [
+    "Kassaga kirim qilinmagan pul - kassa intizomining buzilishi",
+    "Bu odatiy amaliyot, chunki kichik summalar kassa orderlari bilan rasmiylashtirilmaydi",
+    "Bu ortiqcha emas, balki maydalash puli hisoblanadi",
+    "Bu faqat kassir uchun qulaylik, qoidabuzarlik emas"
+   ],
+   "e": "Kassaga kelgan har qanday naqd pul hujjatlashtirilib kirim qilinishi shart."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa hisobotlarini tahlil qilgan rahbar bir kassirda kartali to'lovlar ulushi doimo boshqalarnikidan keskin past ekanini aniqladi. Eng asosli taxmin qaysi?",
+   "a": [
+    "Kassir karta to'lovlarini qabul qilishdan bosh tortayotgan yoki naqd tushumni boshqa yo'l bilan yashirayotgan bo'lishi mumkin",
+    "Kassir ishlaydigan kassaning fiskal modulida karta to'lovlari umuman qayd etilmaydi",
+    "Kartali to'lovlar ertalabki smenada texnik jihatdan qabul qilinmaydi",
+    "Karta to'lovlarining past ulushi faqat X-hisobot ko'p olinganligidan dalolat beradi"
+   ],
+   "e": "Ko'rsatkichdagi g'ayrioddiy farq kassir faoliyatini qo'shimcha tekshirishga asos bo'ladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Buxgalter Z-hisobotdagi naqd tushum (4 350 000 so'm) bilan kirim kassa orderidagi summani (4 530 000 so'm) solishtirib, 180 000 so'm farq topdi. Farqning eng ehtimoliy sababi qaysi?",
+   "a": [
+    "Orderni yozishda ikki raqamning o'rni almashib qolgan, chunki farq 9 ga qoldiqsiz bo'linadi",
+    "Smena davomida 180 000 so'mlik qaytarish cheki Z-hisobotga kiritilmay qolgan",
+    "Kassir maydalash pulini tushum sifatida orderga qo'shib yuborgan",
+    "Z-hisobot noto'g'ri hisoblangan, chunki fiskal modul qoldiqni yaxlitlaydi"
+   ],
+   "e": "Qo'shni raqamlar o'rin almashganda (35 va 53) farq doimo 9 ga karrali bo'ladi, bu hisobdagi tipik transpozitsiya xatosidir."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Z-hisobotda karta orqali tushum 2 800 000 so'm, bank terminali yakuniy hisobotida esa 2 850 000 so'm. Bu nomuvofiqlik nimani ko'rsatishi mumkin?",
+   "a": [
+    "50 000 so'mlik karta to'lovi bo'yicha fiskal chek chiqarilmagan bo'lishi mumkin",
+    "Bank ekvayring komissiyasini terminal summasiga qo'shib ko'rsatgan",
+    "Kassadagi naqd pul 50 000 so'mga ortiqcha bo'lib chiqishi kerak",
+    "Z-hisobot naqd va karta summalarini o'zaro adashtirib yuborgan"
+   ],
+   "e": "Terminal summasining kassa hisobotidan ko'pligi pul olingan, ammo fiskal chek berilmagan operatsiya belgisi bo'lishi mumkin."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "X va Z hisobotlarga xos xususiyatlarni tanlang: 1) Z-hisobotni bekor qilish mumkin; 2) Z-hisobot smenani yopadi; 3) X-hisobot hisoblagichlarni nollaydi; 4) Z-hisobot yakunlari fiskal ma'lumot sifatida qayd etiladi; 5) X-hisobot kassirga joriy tushumni ko'rsatadi; 6) X-hisobot smena davomida bir necha marta olinishi mumkin",
+   "a": [
+    "2, 4, 5, 6",
+    "2, 3, 4, 6",
+    "1, 4, 5, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "X oraliq va nollanmaydigan hisobot, Z esa yopuvchi va bekor qilinmaydigan hisobotdir."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa intizomi talablarini tanlang: 1) har bir kirim va chiqimni order bilan rasmiylashtirish; 2) kassada korxonaga tegishli bo'lmagan shaxsiy pulni saqlash; 3) kassa limitiga rioya qilish; 4) limitdan ortiq naqdni bankka topshirish; 5) kassa kitobini kundalik yuritish; 6) tushumni ta'minotchilarga ordersiz to'lash",
+   "a": [
+    "1, 3, 4, 5",
+    "3, 4, 5, 6",
+    "1, 2, 3, 5",
+    "1, 2, 4, 5"
+   ],
+   "e": "Limit, bankka topshirish, orderlar va kassa kitobi kassa intizomining asosini tashkil qiladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Inkassatsiya jarayonida bajariladigan to'g'ri harakatlarni tanlang: 1) inkassator imzosi bilan topshirish tasdig'ini olish; 2) sumkani muhrsiz topshirish; 3) inkassator vakolatini hujjat bo'yicha tekshirish; 4) summani inkassator kelganidan keyin taxminan yozish; 5) sumkaga ilova qaydnomani joylash; 6) pulni nominal bo'yicha saralab sanash",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 2, 3, 6",
+    "1, 3, 4, 5",
+    "1, 2, 5, 6"
+   ],
+   "e": "Vakolatni tekshirish, saralash, qaydnoma va imzoli tasdiq inkassatsiyaning majburiy elementlaridir."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa kitobini yuritish qoidalarini tanlang: 1) varaqlar raqamlanadi va tikiladi; 2) har kun oxirida qoldiq chiqariladi; 3) xatolarni korrektor bilan tuzatish mumkin; 4) yozuvlar kassa orderlari asosida qilinadi; 5) varaqlarni yirtib almashtirish mumkin; 6) tuzatishlar imzolar bilan tasdiqlanadi",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "1, 2, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "Kassa kitobi hujjatli, kundalik va izli tuzatish qoidalari asosida yuritiladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kirim kassa orderi bilan rasmiylashtiriladigan operatsiyalarni tanlang: 1) xo'jalik ehtiyojlari uchun avans berish; 2) bankdan olingan naqd pulni kassaga kirim qilish; 3) savdo tushumini kassaga kirim qilish; 4) hisobdor shaxsdan sarflanmagan avans qoldig'ini qaytarib olish; 5) xodimga ish haqi berish; 6) tushumni inkassatorga topshirish",
+   "a": [
+    "2, 3, 4",
+    "2, 3, 5",
+    "3, 4, 6",
+    "1, 2, 4"
+   ],
+   "e": "Kassaga pul kelib tushadigan barcha operatsiyalar kirim, pul chiqadiganlari esa chiqim orderi bilan rasmiylashtiriladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Hisobotni uning xususiyati bilan moslashtiring: 1) X-hisobot; 2) Z-hisobot; 3) kassir hisoboti (kassa kitobi ko'chirmasi); 4) terminal yakuniy hisoboti va a) kunlik kirim va chiqim orderlari asosida tuziladi; b) smenani yopib, yakunni fiskal qayd etadi; c) smena davomida oraliq holatni ko'rsatadi; d) karta operatsiyalari jamini bank bo'yicha ko'rsatadi",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Har bir hisobot o'z manbasi va vazifasiga ega: kassa, buxgalteriya yoki bank."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Hujjatni uning qo'llanish holati bilan moslashtiring: 1) kirim kassa orderi; 2) chiqim kassa orderi; 3) ilova qaydnoma; 4) naqd pul topshirish e'loni va a) kassaga naqd pul kelganda; b) kassadan naqd pul berilganda; c) inkassatsiya sumkasiga joylanganda; d) xodim tushumni bank kassasiga o'zi topshirganda",
+   "a": [
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-b, 3-d, 4-c"
+   ],
+   "e": "Har bir kassa hujjati pul harakatining yo'nalishi va kanalini qayd etadi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Ma'lumotlarni kassa kitobi hisobi bilan moslashtiring (kun boshi qoldig'i 1 000 000 so'm): 1) kirim 2 000 000, chiqim 1 500 000; 2) kirim 3 500 000, chiqim 4 000 000; 3) kirim 600 000, chiqim 1 200 000; 4) kirim 1 800 000, chiqim 700 000 va a) 500 000 so'm; b) 400 000 so'm; c) 1 500 000 so'm; d) 2 100 000 so'm",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Kun oxiridagi qoldiq = boshlang'ich qoldiq + kirim - chiqim."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa intizomi tushunchasini uning mazmuni bilan moslashtiring: 1) kassa limiti; 2) inkassatsiya; 3) kassa kitobi; 4) kassa reviziyasi va a) barcha kassa operatsiyalarini kundalik qayd etuvchi registr; b) kun oxirida kassada qoldirilishi mumkin bo'lgan maksimal naqd; c) naqd pulni bank xizmati orqali olib ketish; d) kassadagi naqdni hujjatlar bilan to'satdan solishtirish",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Ushbu tushunchalar birgalikda naqd pulning saqlanishi, hisobi va nazoratini ta'minlaydi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Operatsiyani rasmiylashtiruvchi hujjat bilan moslashtiring: 1) xodimga xizmat safari avansini berish; 2) savdo tushumini kassaga kirim qilish; 3) tushumni inkassatorga topshirish; 4) smena savdo yakunini qayd etish va a) chiqim kassa orderi; b) Z-hisobot; c) ilova qaydnoma bilan chiqim kassa orderi; d) kirim kassa orderi",
+   "a": [
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Avans va inkassatsiya kassadan chiqim, tushum esa kirim sifatida rasmiylashtiriladi, savdo yakuni esa Z-hisobotda qayd etiladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Smenani yopish bosqichlarini ketma-ket joylashtiring: 1) natijalarni solishtirib, farq bo'lsa rahbarga bildirish; 2) Z-hisobot olish; 3) X-hisobot olish; 4) tortmadagi naqd pulni sanash",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 4, 2, 1",
+    "3, 1, 4, 2"
+   ],
+   "e": "Avval oraliq hisobot va sanash bilan natija tekshiriladi, keyin smena Z-hisobot bilan yopiladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Inkassatsiya bosqichlarini ketma-ket joylashtiring: 1) pulni nominal bo'yicha saralab sanash; 2) ilova qaydnomani to'ldirish; 3) inkassator vakolatini tekshirish; 4) topshirish tasdig'iga imzo olish; 5) sumkani ilova qaydnoma bilan muhrlab topshirish",
+   "a": [
+    "1, 2, 3, 5, 4",
+    "3, 1, 2, 5, 4",
+    "1, 3, 2, 5, 4",
+    "1, 2, 5, 3, 4"
+   ],
+   "e": "Pul oldindan tayyorlanib qaydnoma to'ldiriladi, inkassator kelganda vakolati tekshirilib, sumka topshiriladi va tasdiq olinadi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kunlik tushumni kassa kitobida aks ettirish bosqichlarini ketma-ket joylashtiring: 1) kirim kassa orderini rasmiylashtirish; 2) kassa kitobiga yozuv kiritish; 3) Z-hisobotni olish; 4) kun oxiridagi qoldiqni chiqarish",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Z-hisobot asosida order tuziladi, u kassa kitobiga yoziladi va kun yakunida qoldiq chiqariladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Chiqim kassa orderi bo'yicha pul berish bosqichlarini ketma-ket joylashtiring: 1) rahbar va bosh buxgalter imzolagan orderni qabul qilish; 2) pulni sanab berish; 3) orderga oluvchining imzosini olish; 4) oluvchi shaxsni hujjat bo'yicha tekshirish",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Tasdiqlangan order bo'yicha shaxs tekshiriladi, imzo olinadi va shundan keyin pul beriladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Limitdan ortiq naqd pulni bankka topshirish bosqichlarini ketma-ket joylashtiring: 1) limitdan ortiq summani hisoblash; 2) pulni bank kassasiga topshirib, tasdiqlovchi hujjat olish; 3) chiqim kassa orderini rasmiylashtirish; 4) kun oxiridagi qoldiqni aniqlash",
+   "a": [
+    "4, 1, 3, 2",
+    "1, 4, 3, 2",
+    "4, 3, 1, 2",
+    "4, 1, 2, 3"
+   ],
+   "e": "Qoldiq va ortiqcha summa aniqlangach, chiqim rasmiylashtirilib pul bankka topshiriladi."
+  },
+  {
+   "b": "Kassa hisobotlari, intizomi va pul mablag'lari inkassatsiyasi",
+   "q": "Kassa kitobidagi xatoni tuzatish bosqichlarini ketma-ket joylashtiring: 1) kassir va bosh buxgalter imzosi bilan tasdiqlash; 2) xato yozuvni aniqlash; 3) xato yozuvni o'qiladigan qilib bitta chiziq bilan chizish; 4) to'g'ri yozuvni yonida yozish",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Xato aniqlanib o'qiladigan qilib chiziladi, to'g'risi yoziladi va tuzatish imzolar bilan tasdiqlanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Savdo paytida onlayn-NKMning internet aloqasi uzildi. Kassa qanday ishlashi kerak?",
+   "a": [
+    "Chek chiqarishni davom ettirib, ma'lumotlarni xotirada to'playdi va aloqa tiklangach ularni avtomatik yuboradi",
+    "Chek chiqarishni darhol to'xtatadi va aloqa tiklanmaguncha har qanday operatsiyani bloklaydi",
+    "Cheklarni fiskal belgisiz chop etadi, aloqa tiklangach esa ularni qayta fiskallashtiradi",
+    "Faqat karta to'lovlarini qabul qiladi, chunki naqd to'lovlar aloqasiz qayd etilmaydi"
+   ],
+   "e": "Onlayn-NKM offlayn rejimda fiskal ma'lumotlarni saqlab, aloqa tiklanganda sinxronlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa uzoq vaqt aloqasiz ishlab, yuborilmagan cheklar soni ko'payib borayotgani haqida ogohlantirmoqda. Kassirning to'g'ri harakati qaysi?",
+   "a": [
+    "Rahbarni xabardor qilib, aloqa kanalini tiklash choralarini zudlik bilan ko'rish",
+    "Ogohlantirishni e'tiborsiz qoldirib, kassa bloklanguncha ishlashni davom ettirish",
+    "Yuborilmagan cheklarni kassa xotirasidan o'chirib, hisoblagichni nollash",
+    "Smenani yopmasdan kassani zavod sozlamalariga qaytarib qayta yoqish"
+   ],
+   "e": "Offlayn rejim chegaralangan, belgilangan muddat yoki hajm oshsa kassa bloklanishi mumkin."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Do'konda elektr o'chdi, kassada UPS yo'q, xaridorlar esa naqd pul bilan xarid qilmoqchi. Qaysi yondashuv qonuniy?",
+   "a": [
+    "Elektr tiklanguncha yoki ro'yxatdagi zaxira kassa ishga tushguncha savdoni to'xtatish",
+    "Savdoni chek bermasdan davom ettirib, keyin barcha xaridlarni bitta chek bilan rasmiylashtirish",
+    "Xaridorlarga qo'lda yozilgan kvitansiya berib, ularni kassa chekiga tenglashtirish",
+    "Sotuvlarni daftarga yozib, ertasi kuni ularning faqat jami summasini kassaga kiritish"
+   ],
+   "e": "Hisob-kitob fiskal cheksiz amalga oshirilishi mumkin emas, shu sababli kassa ishlamasa savdo to'xtatiladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Elektr chek yopilish jarayonida o'chib, keyin tiklandi. Kassir xaridordan pulni olgan, lekin chek chiqmagan. Avval nimani tekshirishi kerak?",
+   "a": [
+    "Oxirgi chek fiskallashtirilgan-fiskallashtirilmaganini kassa ma'lumotlari bo'yicha",
+    "Kassa soati va sanasini, chunki u elektr o'chganda nolga qaytadi",
+    "Xaridorning bank kartasi qoldig'ini terminal orqali",
+    "Kassa limitini, chunki elektr o'chganda u qayta hisoblanadi"
+   ],
+   "e": "Chek fiskal modulda yopilgan bo'lsa, qayta urish ikkilangan tushumga olib keladi, shu sababli avval uning holati aniqlanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Aloqasiz rejimda chiqarilgan chek ma'lumotlari bir kundan keyin FMOga yetib bordi. Chekdagi sotuv vaqti tizimda qanday aks etadi?",
+   "a": [
+    "Chekning haqiqiy chiqarilgan vaqti bilan, chunki u fiskal modulda qayd etilgan",
+    "Ma'lumot FMOga yetib kelgan vaqt bilan, sotuv sanasi o'zgaradi",
+    "Keyingi smenaning ochilgan vaqti bilan, chunki chek o'sha smenaga o'tadi",
+    "Vaqtsiz, faqat summa bilan, chunki offlayn chekda vaqt bo'lmaydi"
+   ],
+   "e": "Fiskal belgi va vaqt sotuv paytida shakllanadi, uzatish kechikishi ularni o'zgartirmaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Fiskal modulni almashtirish yoki kassa dasturini qayta o'rnatishdan oldin nimaga ishonch hosil qilish shart?",
+   "a": [
+    "Barcha fiskal ma'lumotlar FMOga yuborilgan va yuborilmagan hujjatlar qolmaganiga",
+    "Kassadagi naqd pul to'liq inkassatsiya qilinganiga va kassa limiti nolga tengligiga",
+    "Tovarlar bazasidagi barcha narxlar oxirgi marta yangilanganiga",
+    "Kassir to'liq moddiy javobgarlik shartnomasini qayta imzolaganiga"
+   ],
+   "e": "Yuborilmagan ma'lumotlar bilan modulni almashtirish fiskal ma'lumotlarning yo'qolishiga olib kelishi mumkin."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Nima uchun onlayn-NKMda aloqasiz (offlayn) ishlash rejimi nazarda tutilgan?",
+   "a": [
+    "Aloqa uzilishi savdoni to'xtatmasligi, ammo fiskal ma'lumotlar yo'qolmasdan keyin uzatilishi uchun",
+    "Tadbirkor xohlagan vaqtda ma'lumotlarni soliq organidan vaqtincha yashira olishi uchun",
+    "Kassir offlayn rejimda cheklarni fiskal belgisiz chiqarib, ishni tezlashtirishi uchun",
+    "Soliq organi offlayn cheklarni nazoratdan tashqarida qoldirib, yukni kamaytirishi uchun"
+   ],
+   "e": "Offlayn rejim biznes uzluksizligi va fiskal ma'lumotlar yaxlitligi o'rtasidagi muvozanatni ta'minlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa ishlayotganda to'satdan \"qotib qoldi\", kassir uni qayta yoqdi. Oxirgi xaridorning chekini qayta urishdan oldin qaysi amal to'g'ri?",
+   "a": [
+    "Oxirgi chek raqami va holatini tekshirib, chek yopilgan bo'lsa uning nusxasini chop etish",
+    "Kassa holatini tekshirmasdan, xaridor tovarlarini darhol yangi chek bilan urish",
+    "Smenani Z-hisobot bilan yopib, yangi smenada xaridor tovarlarini qayta urish",
+    "Oxirgi chekni annulyatsiya qilish uchun TXKM mutaxassisini kutish"
+   ],
+   "e": "Chek allaqachon fiskallashtirilgan bo'lishi mumkin, shu sababli qayta urishdan oldin uning holati tekshiriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Chek fiskallashtirildi, lekin printerda qog'oz tiqilib, chek yirtilib chiqdi. Xaridorga nima beriladi?",
+   "a": [
+    "Shu chekning kassadan chop etilgan nusxasi",
+    "Xuddi shu tovarlar bilan yangi sotuv cheki",
+    "Qo'lda yozilgan va imzolangan kvitansiya",
+    "Bank slipi, chunki chek yaroqsiz bo'ldi"
+   ],
+   "e": "Fiskal operatsiya bajarilgan, shu sababli yangi chek emas, balki mavjud chekning nusxasi beriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Do'kondagi Wi-Fi router ishdan chiqdi, kassada esa SIM-kartali zaxira modem bor. Bu holatda qaysi yechim maqbul?",
+   "a": [
+    "Kassani zaxira mobil aloqa kanaliga o'tkazib, ma'lumot uzatishni davom ettirish",
+    "Kassani o'chirib, router tuzatilguncha savdoni to'xtatish",
+    "Ma'lumotlarni fleshkaga ko'chirib, soliq inspeksiyasiga olib borish",
+    "Cheklarni chop etmasdan, faqat ekranda ko'rsatib yopish"
+   ],
+   "e": "Zaxira aloqa kanali ma'lumotlarning FMOga uzluksiz uzatilishini ta'minlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassaga ulangan skaner ishdan chiqdi. Oddiy (markirovkasiz) tovarlarni sotishni davom ettirish uchun to'g'ri yo'l qaysi?",
+   "a": [
+    "Tovar shtrix-kodini yoki ichki kodini klaviaturadan qo'lda kiritish",
+    "Tovarlarni kassadagi \"boshqa tovar\" umumiy pozitsiyasi bilan bitta narxda sotish",
+    "Cheklarni skaner tuzatilgunga qadar keyinga qoldirish",
+    "Tovarlarni narx bo'yicha bitta jami qator bilan urish"
+   ],
+   "e": "Kod qo'lda kiritilganda tovar o'z nomi, MXIKi va narxi bilan to'g'ri aks etadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "POS-terminal bankka ulana olmayapti, kassaning o'zi esa ishlamoqda. Kassir xaridorlarga nima taklif qilishi to'g'ri?",
+   "a": [
+    "To'lovni naqd pul bilan yoki boshqa ishlaydigan naqdsiz usul bilan amalga oshirishni",
+    "Karta to'lovini chekda qayd etib, pulni bank keyinroq undirishini kutishni",
+    "Tovarni hozir olib ketib, to'lovni ertaga karta bilan amalga oshirishni",
+    "Chekni naqd to'lov deb yopib, pulni keyin kartadan o'tkazib olishni"
+   ],
+   "e": "Bank avtorizatsiyasisiz karta to'lovi amalga oshmaydi, shu sababli chek faqat haqiqiy to'lov usuli bilan yopiladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Smenani yopishda kassadagi kutilgan naqd summa 4 350 000 so'm, sanab chiqilgan summa esa 4 310 000 so'm. Natija qanday baholanadi?",
+   "a": [
+    "40 000 so'm kamomad",
+    "40 000 so'm ortiqcha",
+    "Farq 400 000 so'mlik kamomadni tashkil etadi",
+    "Kassa natijasi 4 000 so'm yetishmovchilik"
+   ],
+   "e": "Haqiqiy summa kutilganidan 4 350 000 - 4 310 000 = 40 000 so'm kam, bu kamomad."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir 5 000 so'm qaytim o'rniga xaridorga adashib 50 000 so'm berib yubordi va xaridor ketib qoldi. Smena oxirida qanday natija kutiladi?",
+   "a": [
+    "45 000 so'm kamomad",
+    "50 000 so'm kamomad",
+    "45 000 so'm ortiqcha",
+    "Faqat 5 000 so'mlik qaytim farqi"
+   ],
+   "e": "Ortiqcha berilgan summa 50 000 - 5 000 = 45 000 so'm bo'lib, u kassada kamomad sifatida chiqadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa reviziyasida naqd pul kutilganidan 30 000 so'm ko'p chiqdi. Ortiqcha bilan qanday harakat qilinadi?",
+   "a": [
+    "Dalolatnoma bilan qayd etilib, korxona daromadiga kirim qilinadi",
+    "Kassirga mehnatiga rag'bat sifatida qaytarib beriladi",
+    "Keyingi kun kamomad chiqsa, uni qoplash uchun kassada qoldiriladi",
+    "Hisobga olinmasdan, xayriya qutisiga solib qo'yiladi"
+   ],
+   "e": "Ortiqcha ham kamomad kabi rasmiylashtiriladi va kirim qilinadi, uni yashirish yoki kassirga berish mumkin emas."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir dushanba kuni 20 000 so'm kamomadni seshanba kungi 20 000 so'm ortiqcha bilan \"yopib\", hech birini rasmiylashtirmadi. Bu yondashuvni qanday baholaysiz?",
+   "a": [
+    "Noto'g'ri, har bir kunning natijasi alohida rasmiylashtiriladi, o'zaro qoplash mumkin emas",
+    "To'g'ri, chunki ikki kun natijasida kassa balansi baribir nolga teng bo'ldi",
+    "To'g'ri, agar farq bir hafta ichida qoplansa, rasmiylashtirish shart emas",
+    "Noto'g'ri, chunki ortiqcha summani kassir o'zi olishi kerak edi"
+   ],
+   "e": "Kamomad va ortiqcha turli davrlarga tegishli, ularni bir-biriga qoplash hisobni buzadi va suiiste'molni yashiradi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassaning to'satdan reviziyasi (inventarizatsiyasi) qanday tashkil etiladi?",
+   "a": [
+    "Rahbar buyrug'i bilan tuzilgan komissiya tomonidan kassir ishtirokida",
+    "Kassir tomonidan mustaqil, o'zi qulay deb bilgan vaqtda",
+    "Faqat soliq inspektori tomonidan, kassir ishtirokisiz",
+    "Fiskal ma'lumotlar operatori xodimi tomonidan masofadan"
+   ],
+   "e": "Reviziya komissiya tomonidan, moddiy javobgar shaxs ishtirokida o'tkaziladi va dalolatnoma bilan rasmiylashtiriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Reviziya boshlanishidan oldin kassirdan qanday tilxat olinadi?",
+   "a": [
+    "Barcha kirim va chiqim hujjatlari topshirilgani va hisobga olinmagan pul yo'qligi haqida",
+    "Kassir reviziya natijasiga qanday bo'lmasin rozi ekani haqida",
+    "Kassir kassa apparatining texnik holati uchun javob berishi haqida",
+    "Kassirning shaxsiy pullari kassada saqlanayotgani haqida"
+   ],
+   "e": "Tilxat reviziya natijasi to'liq hujjatlar asosida aniqlanishini va keyingi bahslarning oldini olishni ta'minlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir bilan to'liq individual moddiy javobgarlik to'g'risidagi shartnoma qanday shaklda tuziladi?",
+   "a": [
+    "Yozma shaklda, ish beruvchi va kassir imzosi bilan",
+    "Og'zaki shaklda, ishga qabul qilish suhbatida",
+    "Faqat soliq organi tasdig'i bilan, notarial shaklda",
+    "Kassir shaxsiy kabinetida elektron belgi qo'yish bilan"
+   ],
+   "e": "To'liq moddiy javobgarlik faqat yozma shartnoma asosida yuzaga keladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Qaysi shaxs bilan to'liq individual moddiy javobgarlik shartnomasini tuzish mumkin emas?",
+   "a": [
+    "O'n sakkiz yoshga to'lmagan xodim bilan",
+    "Tajribasi bir yildan kam bo'lgan kassir bilan",
+    "Yarim stavkada ishlovchi kassir bilan",
+    "Oliy ma'lumotga ega bo'lmagan kassir bilan"
+   ],
+   "e": "Voyaga yetmaganlar bilan to'liq moddiy javobgarlik shartnomasi tuzilmaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Bitta kassa tortmasidan bir smenada uch kassir bitta parol bilan navbatma-navbat foydalanmoqda. Kamomad chiqsa, qanday muammo yuzaga keladi?",
+   "a": [
+    "Kamomad aynan qaysi kassir tufayli bo'lganini aniqlab bo'lmaydi va individual javobgarlik qo'llab bo'lmaydi",
+    "Kamomad avtomatik ravishda uch kassirga teng bo'linib, ish haqidan ushlab qolinadi",
+    "Kamomad soliq organiga yuborilib, korxonaga moliyaviy sanksiya qo'llanadi",
+    "Kamomad faqat smenani ochgan kassirga yuklanib, boshqalar javobgar bo'lmaydi"
+   ],
+   "e": "Individual moddiy javobgarlik pul faqat bir kassir qo'lida bo'lishini va uning shaxsiy kirish huquqini talab qiladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir smena oxirida 15 000 so'm kamomadni payqab, uni o'z cho'ntagidan to'ldirib qo'ydi va hech kimga aytmadi. Bu harakat haqida to'g'ri fikr qaysi?",
+   "a": [
+    "Noto'g'ri, chunki kamomad sababi aniqlanmay qoladi va tizimli xatolar yashiriladi",
+    "To'g'ri, chunki kassir moddiy javobgar va zararni ixtiyoriy qoplagan",
+    "To'g'ri, agar summa kassa limitining bir foizidan oshmasa",
+    "Noto'g'ri, chunki kamomadni faqat bank qoplashi kerak edi"
+   ],
+   "e": "Kamomad rasmiylashtirilishi kerak, aks holda uning sababi tahlil qilinmaydi va takroriy xatolar oldi olinmaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kamomad aniqlangach, ma'muriyat birinchi navbatda kassirdan nima talab qiladi?",
+   "a": [
+    "Kamomad sabablari bo'yicha yozma tushuntirish xati",
+    "Kamomad summasining ikki baravarini to'lash",
+    "Ishdan o'z xohishi bilan bo'shash arizasi",
+    "Kassa apparatini ta'mirlash uchun to'lov"
+   ],
+   "e": "Tushuntirish xati kamomad sababini aniqlash va javobgarlik bo'yicha asosli qaror qabul qilish uchun zarur."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Smena yakunida kassa ma'lumotlariga ko'ra: maydalash puli 200 000, naqd sotuv 2 600 000, naqd qaytarish 150 000, sanab chiqilgan summa 2 700 000 so'm. Natija qanday?",
+   "a": [
+    "50 000 so'm ortiqcha",
+    "50 000 so'm kamomad",
+    "100 000 so'm ortiqcha",
+    "250 000 so'mlik yetishmovchilik"
+   ],
+   "e": "Kutilgan summa 200 000 + 2 600 000 - 150 000 = 2 650 000 so'm, haqiqatda 2 700 000, ya'ni 50 000 so'm ortiqcha."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir karta orqali to'langan 120 000 so'mlik xaridni chekda \"naqd\" deb yopib qo'ydi. Smena oxirida kassada qanday natija chiqadi?",
+   "a": [
+    "Naqd pul kutilganidan 120 000 so'm kam (kamomad) ko'rinadi",
+    "Naqd pul kutilganidan 120 000 so'm ko'p (ortiqcha) ko'rinadi",
+    "Naqd va karta summalari baribir to'g'ri chiqadi",
+    "Faqat karta tushumi 240 000 so'mga oshadi"
+   ],
+   "e": "Kassa 120 000 so'm naqd kelgan deb hisoblaydi, tortmada esa bu pul yo'q, natijada kamomad paydo bo'ladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir smena boshida maydalash uchun 300 000 so'mni tortmaga qo'ydi, lekin uni \"pul kiritish\" operatsiyasi bilan rasmiylashtirmadi. Smena oxirida nima kuzatiladi?",
+   "a": [
+    "Kassada 300 000 so'm ortiqcha chiqadi",
+    "Kassada 300 000 so'm kamomad chiqadi",
+    "Tushum 300 000 so'mga ko'p ko'rsatiladi",
+    "Natija o'zgarmaydi, chunki bu tushum emas"
+   ],
+   "e": "Kassa hisobida bu pul yo'q, tortmada esa bor, shu sababli u ortiqcha sifatida aniqlanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Xaridor naqd to'lagan tovarni qaytardi, kassir pulni qaytarib berdi, lekin qaytarish chekini rasmiylashtirmadi. Bu xato natijasi qanday?",
+   "a": [
+    "Kassada qaytarilgan summa miqdorida kamomad, tushum esa sun'iy yuqori ko'rinadi",
+    "Kassada qaytarilgan summa miqdorida ortiqcha, tushum esa haqiqatdagidan past ko'rinadi",
+    "Natija o'zgarmaydi, chunki tovar omborga qaytdi",
+    "Faqat QQS summasi oshadi, naqd qoldiq to'g'ri chiqadi"
+   ],
+   "e": "Pul tortmadan chiqdi, ammo kassa buni bilmaydi, shuning uchun kamomad va ortiqcha tushum yuzaga keladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir moddiy javobgarligi doirasida aniqlangan zarar odatda qanday tartibda qoplanadi?",
+   "a": [
+    "Kassirning roziligi bilan ixtiyoriy yoki ish haqidan qonunda belgilangan doirada ushlab qolish, nizo bo'lsa sud orqali",
+    "Rahbarning og'zaki ko'rsatmasi bilan kassirning butun oylik maoshidan bir martada ushlab qolinadi",
+    "Soliq organi kassirdan zarar summasini jarima sifatida undirib, korxonaga o'tkazadi",
+    "Zarar kassirning keyingi smenalaridagi tushumdan cheklarsiz sotuv orqali qoplanadi"
+   ],
+   "e": "Zararni undirish mehnat qonunchiligida belgilangan cheklovlar va tartibga rioya qilingan holda amalga oshiriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa reviziyasi natijalari qanday hujjat bilan rasmiylashtiriladi?",
+   "a": [
+    "Komissiya a'zolari va kassir imzolagan dalolatnoma bilan",
+    "Reviziya paytida kassa apparatidan chop etilgan X-hisobot bilan",
+    "Kassirning og'zaki hisobi bilan",
+    "Bankning hisob raqami ko'chirmasi bilan"
+   ],
+   "e": "Dalolatnoma haqiqiy qoldiq, hisob qoldig'i va farqni qayd etuvchi rasmiy hujjat hisoblanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Nima uchun kassa reviziyasi oldindan e'lon qilinmasdan, to'satdan o'tkaziladi?",
+   "a": [
+    "Kassirga kamomadni vaqtincha yashirish yoki hujjatlarni moslashtirish imkonini bermaslik uchun",
+    "Reviziya faqat smena tugashidan oldin, kassa yopilmagan paytda o'tkazilishi mumkin bo'lgani uchun",
+    "Oldindan e'lon qilingan reviziya natijalari soliq organi tomonidan qabul qilinmagani uchun",
+    "Kassirning ish vaqtidan tashqari reviziyaga qatnashishi mehnat qonunchiligida taqiqlangani uchun"
+   ],
+   "e": "Kutilmagan tekshiruv kassadagi pulning haqiqiy holatini xolis aniqlashga imkon beradi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Savdo nuqtasida xaridorga fiskal chek berilmasligi soliq qonunchiligi nuqtai nazaridan qanday baholanadi?",
+   "a": [
+    "Soliq to'lovchiga moliyaviy sanksiya qo'llanadigan, takrorlanganda og'irroq oqibatlarga olib keladigan qoidabuzarlik",
+    "Faqat xaridor yozma shikoyat bergan holatdagina e'tiborga olinadigan, sanksiyasiz qoidabuzarlik",
+    "Kassirning shaxsiy intizomiy xatosi bo'lib, soliq organi bunga aralashmaydigan holat",
+    "Agar tushum keyinchalik deklaratsiyada ko'rsatilsa, qoidabuzarlik hisoblanmaydigan holat"
+   ],
+   "e": "Chek bermaslik tushumni yashirish xavfini tug'diradi va Soliq kodeksiga ko'ra moliyaviy sanksiyaga sabab bo'ladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Do'kon kassasi soliq organida ro'yxatdan o'tkazilmagan, lekin u chek chiqarib bermoqda. Bu holat qanday baholanadi?",
+   "a": [
+    "Bunday chek fiskal hisoblanmaydi, kassa qo'llanilmagan holat kabi javobgarlikka sabab bo'ladi",
+    "Chek chiqarilayotgani uchun qoidabuzarlik yo'q, ro'yxat faqat rasmiyatchilik",
+    "Qoidabuzarlik faqat kassa reyestrga kiritilmagan model bo'lsa yuzaga keladi",
+    "Ro'yxatdan o'tkazish bir yil ichida amalga oshirilsa, javobgarlik qo'llanmaydi"
+   ],
+   "e": "Ro'yxatdan o'tmagan kassa ma'lumotlari soliq tizimiga tushmaydi, shu sababli uning cheki fiskal ahamiyatga ega emas."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir xaridordan 250 000 so'm olib, chekda 150 000 so'm summa ko'rsatdi. Bu harakatning mohiyati nimada?",
+   "a": [
+    "Tushumning bir qismini yashirish, ya'ni chek bermaslikka tenglashtiriladigan qoidabuzarlik",
+    "Chegirma qo'llash, chunki xaridor bilan kelishuv asosida summa kamaytirilgan",
+    "Texnik xato bo'lib, faqat smena oxirida tuzatilishi lozim bo'lgan holat",
+    "To'g'ri amaliyot, agar farq keyingi chekda ko'rsatib qo'yilsa"
+   ],
+   "e": "Chekdagi summa to'lovdan kam bo'lsa, farq soliq nazoratidan yashiriladi va bu jiddiy qoidabuzarlik hisoblanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa qoidabuzarliklari uchun soliq sanksiyasi va ma'muriy jarima o'rtasidagi asosiy farq nimada?",
+   "a": [
+    "Soliq sanksiyasi soliq to'lovchiga, ma'muriy jarima esa aybdor mansabdor yoki jismoniy shaxsga qo'llanadi",
+    "Soliq sanksiyasi faqat jismoniy shaxslarga, ma'muriy jarima esa faqat yuridik shaxslarga nisbatan qo'llanadi",
+    "Soliq sanksiyasi faqat sud qarori bilan, ma'muriy jarima esa kassirning roziligi bilan qo'llanadi",
+    "Ikkalasi ham bir xil tushuncha bo'lib, faqat turli hujjatlarda turlicha nomlanadi"
+   ],
+   "e": "Bir qoidabuzarlik uchun korxona soliq javobgarligiga, aybdor xodim esa ma'muriy javobgarlikka tortilishi mumkin."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Xaridor \"chek kerak emas\" dedi va kassir chek chiqarmasdan pulni oldi. Bu holatni qanday baholaysiz?",
+   "a": [
+    "Qoidabuzarlik, chunki chek berish xaridorning xohishiga bog'liq bo'lmagan majburiyat",
+    "Qoidabuzarlik emas, chunki xaridor o'z huquqidan ixtiyoriy voz kechdi",
+    "Qoidabuzarlik emas, agar summa 100 000 so'mdan kam bo'lsa",
+    "Qoidabuzarlik faqat karta to'lovida, naqd to'lovda esa emas"
+   ],
+   "e": "Hisob-kitobni fiskal chek bilan rasmiylashtirish sotuvchining majburiyati bo'lib, xaridor undan ozod qila olmaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Banknotaning haqiqiyligini yorug'likka tutib tekshirganda qaysi himoya belgisi ko'rinadi?",
+   "a": [
+    "Suv belgisi",
+    "Mikromatn",
+    "Relyefli bosma",
+    "Rangi o'zgaruvchi bo'yoq"
+   ],
+   "e": "Suv belgisi qog'oz ichida shakllantiriladi va faqat yorug'likka tutganda ko'rinadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir kupyurani ultrabinafsha detektorda tekshirdi: butun qog'oz bir tekis yorqin ko'k nur chiqardi, himoya tolalari ko'rinmadi. Eng asosli xulosa qaysi?",
+   "a": [
+    "Kupyura oddiy oqartirilgan qog'ozda tayyorlangan soxta bo'lishi mumkin",
+    "Kupyura haqiqiy, chunki u ultrabinafsha nurda yorug'landi",
+    "Kupyura eskirgan, lekin haqiqiy, uni qabul qilish mumkin",
+    "Detektor noto'g'ri ishlayapti, chunki haqiqiy kupyura UV nurda umuman nur chiqarmaydi"
+   ],
+   "e": "Banknota qog'ozi UV nurda xira bo'lib, faqat maxsus elementlar yorug'lanadi; butun qog'ozning porlashi oddiy qog'oz belgisi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir xaridor bergan kupyuraning soxta ekanidan qattiq shubhalandi. Uning eng to'g'ri harakati qaysi?",
+   "a": [
+    "Kupyurani qabul qilmasdan, xotirjamlik bilan rahbarni chaqirish va belgilangan tartibda xabar berish",
+    "Kupyurani qabul qilib, uni smena oxirida bankka topshirishda aralashtirib yuborish",
+    "Xaridorni ommaviy tarzda ayblab, kupyurani yirtib tashlash",
+    "Kupyurani qabul qilib, keyingi xaridorga qaytim sifatida berib yuborish"
+   ],
+   "e": "Shubhali kupyura qabul qilinmaydi, nizo kuchaytirilmaydi va holat rahbar orqali vakolatli organlarga bildiriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Bilib turib soxta pul belgilarini muomalaga chiqarish qanday javobgarlikka sabab bo'ladi?",
+   "a": [
+    "Jinoiy javobgarlikka",
+    "Faqat intizomiy javobgarlikka",
+    "Faqat moddiy javobgarlikka",
+    "Faqat soliq sanksiyasiga"
+   ],
+   "e": "Soxta pul yasash va uni bilib turib muomalaga chiqarish jinoyat sifatida baholanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir ehtiyotsizlik bilan soxta kupyurani qabul qilib, bu bankda aniqlandi. Korxona nuqtai nazaridan zarar qanday baholanadi?",
+   "a": [
+    "Kassaning kamomadi sifatida, u kassirning moddiy javobgarligi doirasida ko'rib chiqiladi",
+    "Bankning zarari sifatida, chunki kupyura bankda aniqlangan",
+    "Soliq organining zarari sifatida, chunki pul davlat belgisi hisoblanadi",
+    "Zarar sifatida qaralmaydi, chunki kupyura nominali chekda ko'rsatilgan"
+   ],
+   "e": "Soxta kupyura to'lov vositasi emas, shu sababli u kassadagi haqiqiy pulning kamayishi sifatida baholanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Soliq organi xodimlari oddiy xaridor sifatida xarid qilib, chek berilishini tekshirmoqda. Bunday nazorat usulining mohiyati nimada?",
+   "a": [
+    "Chek berish intizomini real savdo sharoitida, oldindan ogohlantirmasdan tekshirish",
+    "Kassirning bilim darajasini test savollari orqali aniqlash",
+    "Kassa apparatining texnik holatini TXKM bilan birga tekshirish",
+    "Korxona buxgalteriya hujjatlarini yillik hisobot bilan solishtirish"
+   ],
+   "e": "Nazorat xaridi chek berish majburiyati amalda qanday bajarilayotganini xolis aniqlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Soliq organi masofadan tahlil qilib, kafe kassasi har kuni soat 15:00 dan keyin chek chiqarmasligini aniqladi, holbuki kafe kechgacha ishlaydi. Bu tahlil nimaga asos bo'ladi?",
+   "a": [
+    "Chek berilmayotgan bo'lishi mumkinligi sababli maqsadli tekshiruv o'tkazishga",
+    "Kafeni avtomatik ravishda tugatish va kassani ro'yxatdan chiqarishga",
+    "Kafening QQS stavkasini keyingi oydan boshlab oshirishga",
+    "Kassirni tekshiruv o'tkazmasdan ishdan bo'shatishga"
+   ],
+   "e": "Fiskal ma'lumotlar tahlili xavfli soliq to'lovchilarni aniqlab, tekshiruvni maqsadli yo'naltirishga xizmat qiladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir xaridorning qaytargan tovarini omborga qaytarmasdan, qaytarish chekini rasmiylashtirib pulni o'zlashtirdi. Bunday suiiste'molni aniqlashning eng samarali usuli qaysi?",
+   "a": [
+    "Qaytarish cheklarini asl cheklar, xaridor imzolari va omborga qaytgan tovarlar bilan solishtirish",
+    "Kassa lentasining sarfini oylik me'yor bilan solishtirib, ortiqcha sarfni hisoblash",
+    "Kassirning smenadagi X-hisobotlar sonini boshqa kassirlarniki bilan solishtirish",
+    "Fiskal modulning xotira hajmini tekshirib, to'lib qolganini aniqlash"
+   ],
+   "e": "Soxta qaytarish hujjat, tovar va asl chek o'rtasidagi nomuvofiqlik orqali aniqlanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Elektr kuchlanishi tez-tez keskin o'zgarib turadigan bozor rastasida kassaning ishdan chiqishini oldini olishning eng to'g'ri usuli qaysi?",
+   "a": [
+    "Kassani kuchlanish stabilizatori va UPS orqali tarmoqqa ulash",
+    "Kassani har soatda o'chirib, sovutib qayta yoqish",
+    "Kassani faqat akkumulyatorsiz, to'g'ridan-to'g'ri rozetkaga ulash",
+    "Kassani kuchlanish tushganda qo'lda yozilgan cheklar bilan almashtirish"
+   ],
+   "e": "Stabilizator va UPS kuchlanish sakrashlari va uzilishlaridan qurilma va fiskal ma'lumotlarni himoya qiladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Fiskal modul ishdan chiqdi va kassa chek chiqara olmayapti. Do'konda boshqa ro'yxatdagi kassa yo'q. Qaysi qaror to'g'ri?",
+   "a": [
+    "TXKMga murojaat qilib, kassa tiklanguncha hisob-kitoblarni to'xtatish",
+    "Kassa tuzalguncha savdoni davom ettirib, cheklarni keyin bitta jami chek bilan urish",
+    "Fiskal modulni boshqa do'kon kassasidan vaqtincha olib o'rnatish",
+    "Savdoni bank slipi bilan davom ettirib, naqd to'lovni rad etish"
+   ],
+   "e": "Fiskal chek berib bo'lmasa, hisob-kitob o'tkazilmaydi; nosozlik TXKM orqali bartaraf etiladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir kassadagi tushumni shaxsiy ehtiyoji uchun \"qarzga\" olib, keyingi kun qaytarib qo'yishni rejaladi. Bu holat qanday baholanadi?",
+   "a": [
+    "Moddiy javobgar shaxs tomonidan ishonib topshirilgan mablag'ni o'zboshimchalik bilan ishlatish, ya'ni jiddiy qoidabuzarlik",
+    "Qaytarib qo'yilsa, qoidabuzarlik bo'lmaydigan oddiy shaxsiy kelishuv",
+    "Kassa limitidan oshmasa, ruxsat etiladigan amaliyot",
+    "Faqat soliq organiga xabar berilsa, ruxsat etiladigan harakat"
+   ],
+   "e": "Kassadagi pul korxonaga tegishli bo'lib, uni shaxsiy maqsadda olish kamomad yaratadi va javobgarlikka sabab bo'ladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir kasallik sababli bir haftaga ishdan qoldi, uning o'rniga boshqa kassir ishlashi kerak. To'g'ri tashkiliy yo'l qaysi?",
+   "a": [
+    "Komissiya ishtirokida kassani sanab, dalolatnoma bilan yangi kassirga topshirish",
+    "Kassa kalitini va parolini yangi kassirga og'zaki topshirish",
+    "Kassani sanamasdan yopib, kassir qaytguncha savdoni to'xtatish",
+    "Yangi kassirni avvalgi kassirning paroli bilan ishlatish"
+   ],
+   "e": "Moddiy javobgar shaxs almashganda qoldiq dalolatnoma bilan topshiriladi, bu javobgarlik chegarasini aniqlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Nima uchun kassir kassa apparatiga faqat o'zining shaxsiy paroli (login) bilan kirishi kerak?",
+   "a": [
+    "Har bir operatsiya muayyan kassirga bog'lanib, xatolar va javobgarlik aniq belgilanishi uchun",
+    "Shaxsiy parol bo'lmasa kassa fiskal modulni tanimay, chek chiqarishni texnik jihatdan bloklagani uchun",
+    "Soliq organi har bir kassirning parolini shaxsan tasdiqlashi talab etilgani uchun",
+    "Umumiy parol kassa limitini avtomatik ravishda kamaytirib yuborgani uchun"
+   ],
+   "e": "Shaxsiy kirish operatsiyalarning muallifini aniqlaydi va individual moddiy javobgarlikni amalda ta'minlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Aloqa uzilganda onlayn-NKMdagi to'g'ri harakatlarni tanlang: 1) fiskal modulni almashtirish; 2) aloqa tiklangach ma'lumotlar yuborilganini tekshirish; 3) yuborilmagan hujjatlar sonini kuzatish; 4) chek berishni davom ettirish; 5) cheklarni qo'lda yozish; 6) aloqani tiklash choralarini ko'rish",
+   "a": [
+    "2, 3, 4, 6",
+    "2, 3, 4, 5",
+    "1, 2, 4, 6",
+    "2, 3, 5, 6"
+   ],
+   "e": "Offlayn rejimda savdo fiskal chek bilan davom etadi, aloqa tiklanib ma'lumot uzatilishi nazorat qilinadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Banknotalarning himoya belgilarini tanlang: 1) mikromatn; 2) suv belgisi; 3) old va orqa tomonning bir xil rangi; 4) banknotaning o'ziga xos hidi; 5) himoya ipi; 6) ultrabinafsha nurda yorug'lanuvchi elementlar",
+   "a": [
+    "1, 2, 5, 6",
+    "2, 4, 5, 6",
+    "1, 2, 3, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Suv belgisi, himoya ipi, mikromatn va UV elementlar banknotaning standart himoya vositalaridir."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa reviziyasini o'tkazish qoidalarini tanlang: 1) oldindan ogohlantirmasdan o'tkaziladi; 2) kassir ishtirokisiz o'tkaziladi; 3) komissiya tomonidan o'tkaziladi; 4) natijalar dalolatnoma bilan rasmiylashtiriladi; 5) kassir ishtirok etadi; 6) natijalar faqat og'zaki e'lon qilinadi",
+   "a": [
+    "1, 3, 4, 5",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "Reviziya to'satdan, komissiya va kassir ishtirokida o'tkazilib, dalolatnoma bilan rasmiylashtiriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassada kamomadga olib keladigan xatolarni tanlang: 1) naqd to'lovni chek chiqarmasdan qabul qilish; 2) soxta kupyurani qabul qilish; 3) naqd pulni qaytarish chekisiz qaytarish; 4) maydalash pulini \"pul kiritish\" operatsiyasisiz qo'yish; 5) qaytimni ortiq berish; 6) karta to'lovini chekda \"naqd\" deb yopish",
+   "a": [
+    "2, 3, 5, 6",
+    "2, 3, 4, 5",
+    "1, 3, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "Tortmadagi haqiqiy pulni hisobdagidan kamaytiradigan xatolar kamomad beradi, hisobga olinmagan pul kiritilishi esa ortiqcha yaratadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassada ortiqcha paydo bo'lishiga olib keladigan holatlarni tanlang: 1) naqd to'lovni chek chiqarmasdan qabul qilish; 2) maydalash pulini rasmiylashtirmasdan kiritish; 3) qaytimni ortiq berish; 4) qaytarish cheki chiqarilib, pul xaridorga berilmay qolishi; 5) naqd to'lovni chekda \"karta\" deb yopish; 6) soxta kupyurani qabul qilish",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Hisobda aks etmagan pul tortmada bo'lsa yoki hisobdagi chiqim amalda bo'lmasa, ortiqcha yuzaga keladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "To'liq individual moddiy javobgarlikni samarali qo'llash shartlarini tanlang: 1) xodim pul qiymatliklari bilan bevosita ishlaydi; 2) yozma shartnoma tuzilgan; 3) shartnoma voyaga yetmagan xodim bilan tuzilgan; 4) kassaga boshqa shaxslar kirishi cheklangan; 5) og'zaki kelishuv yetarli; 6) kassirga pulni alohida saqlash sharoiti yaratilgan",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 4, 5",
+    "2, 3, 4, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "Javobgarlik yozma shartnoma, lavozim xususiyati va pulning faqat kassir nazoratida bo'lishiga asoslanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Soliq nazorati nuqtai nazaridan qoidabuzarlik hisoblanadigan holatlarni tanlang: 1) yo'qolgan chek o'rniga nusxa chop etish; 2) xaridorga chek bermaslik; 3) fiskal belgisiz hujjatni chek sifatida berish; 4) chekda to'langan summadan kam summa ko'rsatish; 5) ro'yxatdan o'tmagan kassadan foydalanish; 6) chekka reklama matni qo'shish",
+   "a": [
+    "2, 3, 4, 5",
+    "1, 2, 3, 4",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Tushumni to'liq qayd etmaslikka olib keladigan harakatlar qoidabuzarlik, nusxa va reklama esa ruxsat etilgan amallar."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Elektr to'satdan o'chganda kassirning to'g'ri harakatlarini tanlang: 1) quvvat tiklangach oxirgi chek holatini tekshirish; 2) o'chish davridagi sotuvlarni ertaga bitta chek bilan urish; 3) savdoni cheksiz davom ettirish; 4) kassani to'g'ri o'chirish; 5) UPS quvvatida ochiq chekni yakunlash; 6) holatni rahbarga bildirish",
+   "a": [
+    "1, 4, 5, 6",
+    "1, 3, 4, 5",
+    "1, 2, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Ochiq chekni yakunlash, xavfsiz o'chirish, keyin tekshirish va xabar berish fiskal ma'lumotlar yaxlitligini saqlaydi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa reviziyasida tekshiriladigan ma'lumot va hujjatlarni tanlang: 1) kirim va chiqim kassa orderlari; 2) kassirning shaxsiy telefoni; 3) kassa apparati hisobotlari; 4) kassa kitobidagi qoldiq; 5) xaridorlarning ism-sharifi ro'yxati; 6) kassadagi haqiqiy naqd pul",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 4, 6",
+    "1, 3, 5, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Reviziya haqiqiy qoldiqni hisob registrlari va boshlang'ich hujjatlar bilan solishtiradi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Nosozlikni kassirning to'g'ri harakati bilan moslashtiring: 1) internet aloqasi uzildi; 2) chek yopilayotganda elektr o'chdi; 3) fiskallashtirilgan chek printerda yirtildi; 4) kassa plombasi buzilgan va a) quvvat tiklangach oxirgi chek holatini tekshirish; b) chekning nusxasini chop etib berish; c) kassadan foydalanmay TXKMni chaqirish; d) offlayn rejimda chek berishni davom ettirish",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "Har bir nosozlikda fiskal ma'lumotlar yaxlitligini saqlaydigan aniq harakat tanlanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Banknota himoya belgisini uni tekshirish usuli bilan moslashtiring: 1) suv belgisi; 2) lyuminessent elementlar; 3) mikromatn; 4) relyefli bosma va a) barmoq uchi bilan sirtni sezish; b) ultrabinafsha detektorda ko'rish; c) kupyurani yorug'likka tutib ko'rish; d) lupa yordamida kattalashtirib ko'rish",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Har bir himoya belgisi o'ziga mos usul - yorug'lik, UV nur, kattalashtirish yoki sezish orqali tekshiriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Smena ma'lumotlarini (kutilgan va sanalgan summa) natija bilan moslashtiring: 1) 3 200 000 va 3 150 000 so'm; 2) 5 000 000 va 5 120 000 so'm; 3) 2 400 000 va 2 380 000 so'm; 4) 1 800 000 va 1 830 000 so'm va a) 120 000 so'm ortiqcha; b) 30 000 so'm ortiqcha; c) 20 000 so'm kamomad; d) 50 000 so'm kamomad",
+   "a": [
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Sanalgan summa kutilganidan kam bo'lsa kamomad, ko'p bo'lsa ortiqcha bo'ladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Qoidabuzarlikni javobgarlik turi bilan moslashtiring: 1) korxona tomonidan xaridorga chek berilmasligi; 2) kassir aybi bilan yuzaga kelgan kamomad; 3) soxta pulni bilib turib muomalaga chiqarish; 4) kassa intizomi talablarini buzgan mansabdor shaxs va a) jinoiy javobgarlik; b) ma'muriy javobgarlik; c) moddiy javobgarlik; d) soliq qonunchiligi bo'yicha moliyaviy sanksiya",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Javobgarlik turi qoidabuzarlik subyekti va xavflilik darajasiga qarab belgilanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Hujjatni uning maqsadi bilan moslashtiring: 1) inventarizatsiya dalolatnomasi; 2) tushuntirish xati; 3) to'liq moddiy javobgarlik shartnomasi; 4) kassa topshirish-qabul qilish dalolatnomasi va a) reviziyada aniqlangan qoldiq va farqni qayd etish; b) kamomad sabablari bo'yicha kassir izohini olish; c) kassir almashganda qoldiqni qayd etish; d) kassirning javobgarlik majburiyatini belgilash",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Har bir hujjat kassa nazorati va javobgarlik zanjirining alohida bosqichini rasmiylashtiradi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Offlayn rejim tushunchasini uning mazmuni bilan moslashtiring: 1) fiskal modul xotirasi; 2) yuborilmagan hujjatlar navbati; 3) sinxronlash; 4) bloklanish va a) FMOga hali yetmagan cheklar ro'yxati; b) offlayn chegarasi oshganda chek chiqarishning to'xtashi; c) aloqa tiklangach to'plangan ma'lumotlarning uzatilishi; d) offlayn cheklarni fiskal belgi bilan saqlash joyi",
+   "a": [
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "Offlayn ishlash saqlash, navbat, sinxronlash va cheklov mexanizmlari orqali boshqariladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Detektor turini u tekshiradigan belgi bilan moslashtiring: 1) ultrabinafsha detektor; 2) infraqizil detektor; 3) magnit detektor; 4) optik lupa va a) UV nurda yorug'lanuvchi tolalar va belgilar; b) faqat IQ nurda ko'rinadigan tasvir qismlari; c) mayda bosma va naqshlarning aniqligi; d) bo'yoqdagi magnit xossali elementlar",
+   "a": [
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-a, 2-d, 3-b, 4-c"
+   ],
+   "e": "Har bir detektor banknotaning o'ziga xos fizik xossasiga asoslangan himoya elementini tekshiradi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kamomad holatidagi ishtirokchini uning vazifasi bilan moslashtiring: 1) kassir; 2) inventarizatsiya komissiyasi; 3) korxona rahbari; 4) bosh buxgalter va a) natijani buxgalteriya hisobida aks ettirish; b) javobgarlik va undirish bo'yicha qaror qabul qilish; c) kamomad sababi bo'yicha tushuntirish berish; d) pulni sanab, dalolatnoma tuzish",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Kamomadni rasmiylashtirishda har bir ishtirokchining vakolati va mas'uliyati aniq taqsimlanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassir xatosini uning kassadagi oqibati bilan moslashtiring: 1) naqd qaytarish chekisiz pul berildi; 2) maydalash puli rasmiylashtirilmadi; 3) naqd to'lov chekda \"karta\" deb yopildi; 4) bitta xarid uchun ikki marta chek urildi va a) tushum sun'iy oshib, naqd kamomad ko'rinadi; b) rasmiylashtirilgan summa miqdorida naqd ortiqcha; c) naqd ortiqcha, karta tushumi esa oshib ko'rinadi; d) naqd kamomad, tushum esa sun'iy yuqori",
+   "a": [
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Xatoning yo'nalishi naqd pul tortmada borligi va kassa hisobida qanday qayd etilganiga bog'liq."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Aloqa uzilganda kassirning harakatlarini ketma-ket joylashtiring: 1) offlayn rejimda chek berishni davom ettirish; 2) router yoki SIM-karta holatini tekshirib, aloqani tiklash; 3) yuborilmagan cheklar FMOga ketganini tekshirish; 4) kassa ekranidagi aloqa yo'qligi haqidagi xabarni payqash",
+   "a": [
+    "4, 1, 2, 3",
+    "4, 2, 1, 3",
+    "1, 4, 2, 3",
+    "4, 1, 3, 2"
+   ],
+   "e": "Uzilish aniqlangach savdo offlayn davom etadi, aloqa tiklanib, ma'lumotlar uzatilgani tekshiriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Chek yopilayotganda elektr o'chgandagi harakatlarni ketma-ket joylashtiring: 1) xaridorga kutib turishni so'rash; 2) quvvat tiklangach kassani yoqish; 3) chek yopilgan bo'lsa nusxa, yopilmagan bo'lsa yangi chek berish; 4) oxirgi chekning fiskal holatini tekshirish",
+   "a": [
+    "1, 2, 4, 3",
+    "2, 1, 4, 3",
+    "1, 4, 2, 3",
+    "1, 2, 3, 4"
+   ],
+   "e": "Avval xaridor xabardor qilinadi, kassa yoqilgach chek holati aniqlanib, mos hujjat beriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa reviziyasi bosqichlarini ketma-ket joylashtiring: 1) naqd pulni sanash; 2) kassirdan hujjatlar topshirilgani haqida tilxat olish; 3) rahbar buyrug'i bilan komissiya tuzish; 4) natijani dalolatnoma bilan rasmiylashtirish; 5) sanalgan summani hisob ma'lumotlari bilan solishtirish",
+   "a": [
+    "3, 2, 1, 5, 4",
+    "3, 1, 2, 5, 4",
+    "2, 3, 1, 5, 4",
+    "3, 2, 5, 1, 4"
+   ],
+   "e": "Komissiya tuzilib tilxat olingach pul sanaladi, hisob bilan solishtiriladi va dalolatnoma tuziladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kamomadni rasmiylashtirish va undirish bosqichlarini ketma-ket joylashtiring: 1) reviziyada kamomadni aniqlash; 2) dalolatnoma tuzish; 3) rahbarning javobgarlik bo'yicha qarori; 4) zararni qonunda belgilangan tartibda qoplash; 5) kassirdan tushuntirish xati olish",
+   "a": [
+    "1, 2, 5, 3, 4",
+    "1, 5, 2, 3, 4",
+    "2, 1, 5, 3, 4",
+    "1, 2, 3, 5, 4"
+   ],
+   "e": "Kamomad aniqlanib hujjatlashtiriladi, kassir izohi olinadi, qaror chiqariladi va shundan keyin zarar qoplanadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Shubhali kupyura bilan ishlash bosqichlarini ketma-ket joylashtiring: 1) himoya belgilarini ko'z bilan tekshirish; 2) belgilangan tartibda vakolatli organlarga xabar berish; 3) rahbarni chaqirish; 4) kupyurani detektorda tekshirish",
+   "a": [
+    "1, 4, 3, 2",
+    "4, 1, 3, 2",
+    "1, 3, 4, 2",
+    "1, 4, 2, 3"
+   ],
+   "e": "Avval vizual va asbobiy tekshiruv o'tkaziladi, shubha tasdiqlansa rahbar orqali vakolatli organlarga xabar beriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassa qotib qolgandagi harakatlarni ketma-ket joylashtiring: 1) kassani qayta yoqish; 2) kerak bo'lsa chekni qayta urish yoki nusxasini berish; 3) kassa javob bermayotganini aniqlash; 4) oxirgi chek raqami va holatini tekshirish",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Qayta yoqilgach avval oxirgi chek holati aniqlanadi, takror tushumning oldini olish uchun keyin harakat qilinadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassadagi ortiqchani rasmiylashtirish bosqichlarini ketma-ket joylashtiring: 1) dalolatnoma tuzish; 2) reviziyada ortiqchani aniqlash; 3) kirim kassa orderini tuzish; 4) ortiqchani korxona daromadi sifatida hisobda aks ettirish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Ortiqcha aniqlanib dalolatnoma bilan qayd etilgach kirim qilinadi va hisobda daromad sifatida aks etadi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Kassirni ishga qabul qilish va kassani topshirish bosqichlarini ketma-ket joylashtiring: 1) shaxsiy parol (login) berib, ishga ruxsat etish; 2) mehnat shartnomasini tuzish va buyruq chiqarish; 3) to'liq moddiy javobgarlik shartnomasini tuzish; 4) kassani dalolatnoma bilan qabul qilib olish",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Avval mehnat munosabati va moddiy javobgarlik rasmiylashtirilib, kassa qabul qilingach kassirga ishlashga ruxsat beriladi."
+  },
+  {
+   "b": "Kassa amaliyotida xatolar, texnik nosozliklar va javobgarlik",
+   "q": "Fiskal modul ishdan chiqqandagi harakatlarni ketma-ket joylashtiring: 1) TXKMga murojaat qilish; 2) eski moduldagi ma'lumotlarni uzatish va modulni almashtirish; 3) chek chiqmasligini aniqlab, hisob-kitoblarni to'xtatish; 4) yangi modulni ro'yxatdan o'tkazib, kassani qayta ishga tushirish",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Savdo to'xtatilgach mutaxassis chaqiriladi, ma'lumotlar saqlanib modul almashtiriladi va kassa qayta ro'yxatdan o'tadi."
+  }
+ ]
+}
