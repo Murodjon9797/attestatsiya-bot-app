@@ -111,31 +111,31 @@ class QuestionBank:
 
 # ---------------- yo'nalishlar bo'yicha guruhlash va qidiruv ----------------
 CATEGORIES: list[tuple[str, str, list[str]]] = [
-    ("til", "🗣 Tillar", ["ingliz_tili", "rus_tili", "nemis_tili", "fransuz_tili", "xitoy_tili", "koreys_tili", "fors_tili", "turk_tili", "ona_tili_adabiyot"]),
-    ("ijt", "🏛 Ijtimoiy fanlar", ["tarix", "davlat_va_huquq_asoslari", "tarbiya", "chaqiruvga_qadar_tayyorgarlik", "biznes_asoslari", "falsafa", "jinoyat_protsessual"]),
+    ("til", "🗣 Tillar", ["ingliz_tili", "rus_tili", "nemis_tili", "fransuz_tili", "xitoy_tili", "koreys_tili", "fors_tili", "turk_tili", "ona_tili_adabiyot", "qoraqalpoq_tili", "ozbek_davlat_tili"]),
+    ("ijt", "🏛 Ijtimoiy fanlar", ["tarix", "davlat_va_huquq_asoslari", "tarbiya", "chaqiruvga_qadar_tayyorgarlik", "biznes_asoslari", "falsafa", "jinoyat_protsessual", "davlat_huquq_nazariyasi", "ekologik_huquq", "fuqarolik_huquqi", "konstitutsiyaviy_huquq", "mehnat_huquqi"]),
     ("it", "💻 Axborot texnologiyalari", [
         "shaxsiy_kompyuter_arxitekturasi", "dasturlash", "algoritmlar", "malumotlar_bazasi", "kompyuter_tarmoqlari", "kiberxavfsizlik",
         "dasturiy_taminotni_testlash", "iqtisodiyotda_axborot_kommunikatsiya_tex",
         "qishloq_xojaligida_axborot_kommunikatsio", "qurilishda_axborot_texnologiyalari",
-        "texnik_tizimlarda_at", "tibbiyotda_axborot_texnologiyalari", "muhandislik_grafikasi", "raqamli_axborot", "web_dasturlash", "operatsion_tizimlar", "tarmoq_iot", "modellashtirish_3d", "media_savodxonlik"]),
+        "texnik_tizimlarda_at", "tibbiyotda_axborot_texnologiyalari", "muhandislik_grafikasi", "raqamli_axborot", "web_dasturlash", "operatsion_tizimlar", "tarmoq_iot", "modellashtirish_3d", "media_savodxonlik", "axborot_texnologiyalari_asoslari"]),
     ("muh", "⚙️ Muhandislik va texnika", [
         "amaliy_matematika", "hisob", "mexanika", "texnik_mexanika", "elektrotexnika", "elektr_jihozlari", "qurilish", "payvandlash",
         "konstruksion_materiallar", "metrologiya", "chizma_geometriya", "issiqlik_texnikasi_va_gidroenergetika",
-        "radiotexnika_antenna", "geodeziya", "mehnat_muhofazasi", "kon_ishi", "neft_gaz", "gaz_chang_tozalash", "suv_kip", "texnologik_loyihalash"]),
+        "radiotexnika_antenna", "geodeziya", "mehnat_muhofazasi", "kon_ishi", "neft_gaz", "gaz_chang_tozalash", "suv_kip", "texnologik_loyihalash", "fv_huquqiy_asoslar", "avtomatika_kip", "bino_elektr_taminoti", "quduq_geofizikasi", "elektr_mashinalari", "elektr_stansiya_tarmoqlari", "elektr_olchashlar", "elektrotexnik_materiallar", "foydali_qazilmalarni_boyitish", "gaz_taminoti", "hayot_faoliyati_xavfsizligi", "interyer_pardozlash", "kimyo_sanoati_xomashyolari", "kimyoviy_ishlab_chiqarish", "laboratoriya_jihozlari", "magistral_gaz_quvurlari", "maishiy_texnika", "metallar_texnologiyasi", "metallurgiya_jihozlari", "muqobil_energiya", "qurilish_fizikasi", "qurilish_materiallari", "qurilish_chizmachiligi", "sanoat_elektr_jihozlari", "suyuqlik_gaz_xususiyatlari", "sanitar_texnik_chilangarlik", "tokarlik_frezalash", "gisht_tosh_terish"]),
     ("tib", "🩺 Tibbiyot", [
         "hamshiralik_ishi", "terapiyada_hamshiralik_ishi", "xirurgiya_hamshiralik", "akusherlik_ginekologiya", "pediatriya_hamshiralik", "farmakologiya", "anatomiya_fiziologiya_patologiya",
         "lotin_tili_va_tibbiy_terminologiya", "mikrobiologiya_virusologiya_va_immunolog", "yuqumli_kasalliklar", "klinik_laboratoriya", "reabilitatsiya", "tor_klinik", "stomatologiya", "farmatsiya", "favqulodda", "dezinfeksiya", "biofizika", "bioetika", "oziq_mikrobiologiya",
         "tibbiy_biologiya_umumiy_genetika", "tibbiy_psixologiya_va_shaxslararo_muloqo",
-        "umumiy_gigiyena_va_ekologiya", "jamiyat_sogliqni_saqlash_va_tibbiy_stati", "valeologiya"]),
+        "umumiy_gigiyena_va_ekologiya", "jamiyat_sogliqni_saqlash_va_tibbiy_stati", "valeologiya", "biokimyo", "farmakognoziya", "gematologiya", "gistologiya", "klinik_diagnostika", "nutritsiologiya", "oftalmologiya", "otorinolaringologiya", "teri_tanosil", "tibbiy_kimyo", "xalq_tabobati"]),
     ("tr", "🚆 Transport", [
         "temir_yol_umumiy_kursi", "temir_yollardan_texnik_foydalanish_qoida", "tashishlarni_tashkil_etish",
-        "vagon_konteyner", "yol_harakati_qoidalari_va_harakat_xavfsi", "avtomobillar_tuzilishi", "avtomobil_yollari"]),
+        "vagon_konteyner", "yol_harakati_qoidalari_va_harakat_xavfsi", "avtomobillar_tuzilishi", "avtomobil_yollari", "avtomobillar_txk", "logistika", "lokomotivlar", "stansiya_navbatchisi"]),
     ("qx", "🌱 Qishloq xo'jaligi va biologiya", [
-        "biologiya", "botanika_va_osimliklar_fiziologiyasi", "osimlikshunoslik", "ekologiya", "traktorlar", "melioratsiya", "tuproqshunoslik", "veterinariya", "asalarichilik", "kinologiya", "osimlik_himoyasi", "dendrologiya", "kooperativ"]),
-    ("iqt", "📈 Iqtisodiyot va boshqaruv", ["iqtisodiyot_nazariyasi", "menejment_asoslari", "buxgalteriya_hisobi", "moliya_bank", "audit_tahlil", "marketing_savdo", "sifat_menejmenti"]),
-    ("xiz", "✂️ Yengil sanoat, dizayn va xizmat", ["tikuvchilik", "kompyuter_grafikasi", "pazandachilik", "mehmonxona_turizm", "toqimachilik", "kostyum", "vinochilik"]),
-    ("ped", "🎵 San'at va pedagogika", ["maktabgacha_pedagogika", "musiqiy_talim", "pedagogik_mahorat", "psixologiya", "mtt_metodika", "kutubxonashunoslik", "rasm_rangtasvir", "inklyuziv_talim"]),
-    ("um", "📘 Umumta'lim fanlari", ["matematika", "fizika", "kimyo", "informatika", "jismoniy_tarbiya", "geografiya", "analitik_kimyo"]),
+        "biologiya", "botanika_va_osimliklar_fiziologiyasi", "osimlikshunoslik", "ekologiya", "traktorlar", "melioratsiya", "tuproqshunoslik", "veterinariya", "asalarichilik", "kinologiya", "osimlik_himoyasi", "dendrologiya", "kooperativ", "davlat_kadastri", "dehqonchilik_melioratsiya", "gidromeliorativ_mashinalar", "hayvonlarni_oziqlantirish", "muhofaza_hududlar", "paxtachilik", "qx_elektrlashtirish", "qx_mashinalari", "sabzavotchilik", "urugchilik_seleksiya", "uzumchilik", "veterinariya_akusherligi"]),
+    ("iqt", "📈 Iqtisodiyot va boshqaruv", ["iqtisodiyot_nazariyasi", "menejment_asoslari", "buxgalteriya_hisobi", "moliya_bank", "audit_tahlil", "marketing_savdo", "sifat_menejmenti", "bank_ishi", "davlat_byudjeti", "iqtisodiy_tahlil", "nazorat_kassa_mashinalari", "soliq", "ulgurji_savdo"]),
+    ("xiz", "✂️ Yengil sanoat, dizayn va xizmat", ["tikuvchilik", "kompyuter_grafikasi", "pazandachilik", "mehmonxona_turizm", "turizm", "toqimachilik", "kostyum", "vinochilik", "ovqatlanish_kalkulyatsiya", "oziq_ovqat_tovarshunosligi", "sut_pasterizatsiya", "tabiiy_tolalar", "taom_tayyorlash", "tikuv_buyumlarini_loyihalash", "ovqatlanish_sanitariya", "ovqatlanish_uskunalari", "milliy_pazandachilik"]),
+    ("ped", "🎵 San'at va pedagogika", ["maktabgacha_pedagogika", "musiqiy_talim", "pedagogik_mahorat", "psixologiya", "mtt_metodika", "kutubxonashunoslik", "rasm_rangtasvir", "inklyuziv_talim", "badiiy_ijodiy_faoliyat", "bibliografiya", "bolalar_jismoniy_tarbiyasi", "ilk_qadam", "mtt_kompyuter_savodxonligi", "mtt_meyoriy_hujjatlar", "mtt_bolalar_psixologiyasi", "nutq_ostirish", "sport_psixologiyasi", "sport_pedagogik_mahorat", "tabiat_bilan_tanishtirish", "tasviriy_faoliyat_metodikasi"]),
+    ("um", "📘 Umumta'lim fanlari", ["matematika", "fizika", "kimyo", "informatika", "jismoniy_tarbiya", "geografiya", "analitik_kimyo", "kartografiya", "umumiy_kimyo", "tasviriy_sanat_chizmachilik"]),
 ]
 
 # Qidiruvda qo'shimcha kalit so'zlar (foydalanuvchi boshqacha yozishi mumkin)
