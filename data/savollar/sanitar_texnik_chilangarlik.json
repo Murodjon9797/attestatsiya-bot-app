@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Texnologik quvurlar va sanitar-texnik tizimi uzel va detallarni tayyorlashda chilangarlik, elektrochilangarlik va elektrogazpayvandlash ishlari texnologiyasi",
+ "turi": "maxsus",
+ "manba": "Texnologik quvurlar va sanitar-texnik tizimi uzel va detallarni tayyorlashda chilangarlik, elektrochilangarlik va elektrogazpayvandlash ishlari texnologiyasi fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: 10 mazmun sohasi (elektr yoyi va payvandlash usullari; yoy tuzilishi, ko'rsatkichlari va FIK; chokdagi metallurgik jarayonlar va kristallanish; payvand birikmalar, chizmada belgilash va qirralarni tayyorlash; qo'lda yoyli payvandlash posti; gaz alangasida ishlov berish usullari va ish o'rni; gaz alangasida ishlov berish ashyolari; qo'shimcha sim, flyuslar, yonuvchi gazlar va kislorod; asetilen generatorlari; saqlagichlar, shlanglar va ballonlar — har biri 10%), kognitiv darajalar 20/60/20%, Y1–Y4 test turlari. Adabiyotlar: Abralov M.A., Ermatov Z.D., Dunyashin N.S. «Qo'lda yoyli payvandlash jihozlari» (2022); Dunyashin N.S., Ermatov Z.D. «Elektr-gaz payvandlash ishlari» (2022); Abralov M.A., Dunyashin N.S. va b. «Avtomatik va yarim avtomatik payvandlash jihozlari va texnologiyasi» (2021); Abralov M.A., Abdulhakimov Sh.A. «Payvandlash ishlari asoslari» (2021); Abralov M.M. «Payvand birikmalarning defektoskopiyasi ishlari asoslari» (2021)",
+ "kalit": "payvandlash elektr yoyi elektrod chok gaz payvandlash asetilen kislorod gorelka reduktor ballon saqlagich flyus elektrogazpayvandchi chilangar",
+ "savollar": [
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Kontakt (qarshilik bilan) payvandlash fizik belgilariga ko'ra qaysi sinfga kiradi?",
+   "a": [
+    "Termomexanik sinfga",
+    "Termik sinfga",
+    "Mexanik sinfga",
+    "Diffuziyali payvandlash sinfiga"
+   ],
+   "e": "Kontakt payvandlashda tok issiqligi bilan qizdirish va bosim (siqish kuchi) birga qo'llanadi, shuning uchun u termomexanik sinfga mansub."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Payvandlash yoyining ustunida elektr tokini asosan qaysi zaryadli zarrachalar tashiydi?",
+   "a": [
+    "Katoddan chiqadigan elektronlar va gaz ionlanishidan hosil bo'lgan ionlar",
+    "Elektrod uchidan ajralib detalga o'tuvchi erigan metall tomchilari",
+    "Yoy zonasidagi neytral gaz molekulalari va metall bug'lari",
+    "Elektrod qoplamasi erishidan hosil bo'lgan shlak zarrachalari"
+   ],
+   "e": "Yoy ustuni ionlashgan gaz (plazma) bo'lib, undagi tokni asosan elektronlar, qisman ionlar tashiydi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Yoy kuchlanishi Uy = a + b·l ifoda bilan aniqlanadi (a = 10 V, b = 2 V/mm). Yoy uzunligi 4 mm bo'lsa, yoy kuchlanishi qancha bo'ladi?",
+   "a": [
+    "18 V",
+    "8 V",
+    "12 V",
+    "48 V"
+   ],
+   "e": "Uy = 10 + 2·4 = 18 V; 8 V faqat ustundagi pasayish, 48 V esa (a + b)·l deb hisoblash xatosi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Payvandlash toki 200 A, yoy kuchlanishi 25 V, yoyning effektiv FIK 0,75 bo'lsa, detalga beriladigan effektiv issiqlik quvvati qancha?",
+   "a": [
+    "3,75 kW",
+    "5,00 kW",
+    "6,67 kW",
+    "1,25 kW"
+   ],
+   "e": "q = η·U·I = 0,75·25·200 = 3750 W; 5 kW yoyning to'liq quvvati, 1,25 kW esa yo'qotilgan quvvat."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Payvandchi elektrod diametridan ancha uzun yoyda ishlaganda qanday oqibat kuzatiladi?",
+   "a": [
+    "Yoy beqarorlashadi, sachrash va havodan azot hamda kislorod yutilishi ortib, erish chuqurligi kamayadi",
+    "Yoy kuchlanishi kamayib, erish chuqurligi ortadi, chok esa tor va baland shaklga kelib, ostki kesik xavfi yo'qoladi",
+    "Yoy barqarorlashib, chok metali havo ta'siridan qisqa yoydagiga nisbatan yaxshiroq himoyalanadi",
+    "Tok kuchi keskin oshib, elektrod tez-tez detalga yopishib qoladi va qisqa tutashuv yuz beradi"
+   ],
+   "e": "Uzun yoyda issiqlik tarqaladi, himoya buziladi va chok metali azot, kislorod bilan to'yinadi, erish chuqurligi esa kamayadi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Diametri 4 mm bo'lgan elektrod bilan normal (qisqa) yoyda payvandlashda yoy uzunligi taxminan qancha bo'lishi tavsiya etiladi?",
+   "a": [
+    "2–4 mm, ya'ni elektrod diametriga yaqin yoki undan kichik",
+    "6–8 mm, ya'ni elektrod diametridan 1,5–2 marta katta",
+    "10–12 mm, bunda uzun yoy metallni chuqurroq eritadi",
+    "0,2–0,4 mm, ya'ni elektrod diametrining o'ndan biricha"
+   ],
+   "e": "Normal yoy uzunligi taxminan (0,5…1,0)·d oralig'ida bo'lib, 4 mm elektrod uchun 2–4 mm ni tashkil etadi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Yoy yoqish paytida elektrod detalga yopishib qoldi. Payvandchining to'g'ri harakati qaysi?",
+   "a": [
+    "Tutqichni keskin yon tomonga burab elektrodni ajratadi, uddalay olmasa elektrodni tutqichdan bo'shatadi",
+    "Tok kuchini oshirib, yopishgan joyni eritib yuborish uchun elektrodni detalga bosib turadi",
+    "Manbani o'chirmasdan elektrodni qo'lqopsiz qo'l bilan ushlab, detaldan keskin tortib ajratadi va ishni davom ettiradi",
+    "Elektrodni detalga qisib, qisqa tutashuv o'z-o'zidan to'xtaguncha bir necha soniya kutadi"
+   ],
+   "e": "Yopishgan elektrod qisqa tutashuv hosil qilib manba va elektrodni qizdiradi, shuning uchun uni burab ajratish yoki tutqichdan bo'shatish kerak."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Payvandchi tok kuchini 100 A dan 300 A ga oshirdi. Niqobdagi svetofiltrni qanday almashtirish kerak?",
+   "a": [
+    "Qoraroq, ya'ni raqami kattaroq svetofiltr o'rnatiladi",
+    "Ochroq, ya'ni raqami kichikroq svetofiltr o'rnatiladi",
+    "Svetofiltr o'zgarmaydi, chunki nurlanish faqat yoy uzunligiga bog'liq",
+    "Svetofiltr oldidagi rangsiz himoya oynasi olib qo'yiladi"
+   ],
+   "e": "Tok kuchi ortishi bilan yoy yorug'ligi va nurlanishi kuchayadi, shuning uchun zichroq (raqami katta) filtr tanlanadi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Metall rezervuar ichida qo'lda yoyli payvandlash ishlarini bajarishda qaysi talab majburiy hisoblanadi?",
+   "a": [
+    "Dielektrik gilamcha va kalish, tashqarida kuzatuvchi, salt yurish kuchlanishi cheklagichi",
+    "Rezervuar korpusini yerdan ajratib qo'yish va payvandchining ishni yolg'iz, imkon qadar tez bajarishi",
+    "Faqat o'zgaruvchan tok manbaidan foydalanib, manba korpusini yerga ulamaslik",
+    "Shamollatishni o'chirib, yoyning tashqi havo oqimidan og'ishiga yo'l qo'ymaslik"
+   ],
+   "e": "Yopiq metall idishda elektr toki urishi va havo yetishmasligi xavfi yuqori, shuning uchun izolyatsiya, kuzatuvchi va kuchlanish cheklagichi talab etiladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Kukunli sim bilan qo'shimcha himoya gazi va flyussiz payvandlashda yoy zonasi nima hisobiga himoyalanadi?",
+   "a": [
+    "Sim ichidagi o'zak tarkibiy qismlari parchalanib hosil qilgan gaz va shlak hisobiga",
+    "Simning tashqi mis qoplamasi erib, havo kislorodini bog'lashi hisobiga",
+    "Payvandlash manbaining yuqori salt yurish kuchlanishi hisobiga",
+    "Sim sirtidagi moylovchi qatlam yonib hosil qilgan gaz hisobiga"
+   ],
+   "e": "Kukunli sim o'zagidagi gaz va shlak hosil qiluvchi moddalar elektrod qoplamasi vazifasini bajaradi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Flyus ostida avtomatik payvandlash qo'lda yoyli payvandlashga nisbatan ancha unumdor bo'lishining asosiy sababi nima?",
+   "a": [
+    "Yuqori tok zichligi qo'llanadi, yoy issiqligi flyus qatlami ostida kam yo'qoladi va metall sachramaydi",
+    "Yoy ochiq yonib, issiqlik nurlanish orqali detalga ko'proq uzatiladi va chok tez soviydi",
+    "Ingichka sim kichik tokda eriydi, shu sababli elektrod metali sezilarli tejaladi",
+    "Usul barcha fazoviy holatlarda payvandlashga imkon berib, detalni aylantirish va kantovka qilish talab etilmaydi"
+   ],
+   "e": "Flyus ostida yoy yopiq yonadi, katta tokda chuqur eritadi va issiqlik hamda metall yo'qotilishi kam bo'ladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Qalinligi 100 mm bo'lgan po'lat qismlarni vertikal holatda bir o'tishda payvandlash uchun qaysi usul eng mos keladi?",
+   "a": [
+    "Elektroshlakli payvandlash",
+    "Flyus ostida avtomatik payvandlash",
+    "Ko'p qatlamli qo'lda yoyli payvandlash",
+    "Karbonat angidrid gazida yarim avtomatik payvandlash"
+   ],
+   "e": "Elektroshlakli payvandlash qalin metallarni vertikal holatda bir o'tishda payvandlash uchun mo'ljallangan."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Devor qalinligi 1,5 mm bo'lgan zanglamas po'lat quvurchani yuqori sifat bilan payvandlash uchun qaysi usul eng maqbul?",
+   "a": [
+    "Volfram elektrod bilan argon muhitida yoyli payvandlash",
+    "Flyus ostida eriydigan sim bilan avtomatik payvandlash",
+    "Elektroshlakli payvandlash",
+    "Diametri 5 mm qalin qoplamali elektrod bilan qo'lda payvandlash"
+   ],
+   "e": "Argon-yoyli payvandlash kichik tokda barqaror yoy beradi va yupqa legirlangan metallni oksidlanishdan yaxshi himoyalaydi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Elektr yoyi deb qanday hodisaga aytiladi?",
+   "a": [
+    "Elektrodlar orasidagi ionlashgan gaz muhitida yuz beradigan kuchli va uzoq davom etuvchi elektr razryadi",
+    "Elektrod va detal tutashgan joyda o'tish qarshiligidan katta tok o'tganda ko'p miqdorda issiqlik ajralib chiqishi",
+    "Elektr o'tkazuvchan suyuq shlak vannasidan tok o'tganda issiqlik ajralib chiqishi",
+    "Ikki elektrod orasida yuz beradigan qisqa muddatli impulsli uchqunli razryad"
+   ],
+   "e": "Yoy uzluksiz yonadigan gaz razryadi bo'lib, kontakt va elektroshlakli jarayonlardagi qarshilik issiqligidan farq qiladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Elektr yoyidan payvandlashdan tashqari yana qaysi texnologik jarayonlarda foydalaniladi?",
+   "a": [
+    "Metallarni havo-yoyli va plazmali kesishda, sirtni eritib qoplashda",
+    "Metallarni sovuq holatda bosim bilan shtamplash va cho'zishda",
+    "Detallarni ultratovush yordamida yog'sizlantirish va tozalashda",
+    "Metallarni ishqalanish issiqligi bilan bosim ostida biriktirishda"
+   ],
+   "e": "Yoy issiqligi kesish (havo-yoyli, plazmali) va naplavka jarayonlarida ham keng qo'llanadi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Qo'lda yoyli payvandlashda o'zgaruvchan tokning o'zgarmas tokka nisbatan afzalligi nimada?",
+   "a": [
+    "Manba (transformator) sodda va arzon, FIK yuqori, magnit puflash kam namoyon bo'ladi",
+    "Yoy barqarorroq yonadi va qutblanishni tanlash imkoniyati paydo bo'ladi",
+    "Yupqa listlar va rangli metallarni kuydirmasdan payvandlash osonlashadi",
+    "Barcha turdagi qoplamali elektrodlar bilan bir xil sifatli chok olinadi"
+   ],
+   "e": "Transformatorlar arzon va tejamli, o'zgaruvchan tokda esa magnit puflash kuchsiz bo'ladi; yoy barqarorligi esa o'zgarmas tokda yuqori."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Ustaxona devori yonida yog'och taxtalar saqlanadi, shu joyda yoyli payvandlash bajarilishi kerak. To'g'ri yo'l qaysi?",
+   "a": [
+    "Yonuvchan materiallarni olib chiqish yoki yonmaydigan qalqon bilan to'sib, o't o'chirgichni tayyorlash",
+    "Tok kuchini kamaytirib, uchqun va sachrash deyarli hosil bo'lmaydigan rejimda ishlashning o'zi yetarli hisoblanadi",
+    "Uzun yoyda ishlash, chunki bunda metall tomchilari uzoqqa sachramaydi",
+    "Faqat o'zgarmas tokda ishlab, yoyni yog'och tomondan teskari og'dirish"
+   ],
+   "e": "Uchqun va erigan metall tomchilari yong'in chiqarishi mumkin, shu sababli yonuvchan materiallar olib chiqiladi yoki ishonchli to'siladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Plazma yoyining oddiy erkin yoydan asosiy farqi nimada?",
+   "a": [
+    "Yoy sovutiladigan soplo orqali siqilib, ustun harorati va energiya zichligi keskin ortadi",
+    "Yoy erkin yonib, ustun diametri kattalashadi va harorat bir tekis taqsimlanadi",
+    "Yoy faqat o'zgaruvchan tokda yonib, soplo uni sovutgani uchun ustundagi harorat oddiy yoynikidan past bo'ladi",
+    "Yoy elektrod bilan detal orasida emas, faqat ikki ko'mir elektrod orasida yonadi"
+   ],
+   "e": "Soplo va gaz oqimi yoyni siqadi, natijada plazma oqimi juda yuqori harorat va zichlikka ega bo'ladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Yoyli payvandlashning gaz alangasi bilan payvandlashga nisbatan asosiy afzalligi nima bilan izohlanadi?",
+   "a": [
+    "Issiqlik kichik maydonda yuqori zichlikda to'planib, metall tez va mahalliy eriydi",
+    "Issiqlik katta yuzaga bir tekis taqsimlanib, detal sekin va bir maromda qiziydi",
+    "Metall erish haroratigacha qizimay, faqat plastik holatga kelib birikadi",
+    "Issiqlik detal ichida tok o'tishidan hosil bo'lib, sirt qatlamlar qizimaydi"
+   ],
+   "e": "Yoy issiqligining konsentratsiyasi alangadan yuqori, shuning uchun termik ta'sir zonasi tor va unumdorlik yuqori bo'ladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Elektrod diametri 4 mm, tok kuchini hisoblash koeffitsienti K = 45 A/mm bo'lsa, payvandlash toki qancha (I = K·d)?",
+   "a": [
+    "180 A",
+    "90 A",
+    "720 A",
+    "225 A"
+   ],
+   "e": "I = 45·4 = 180 A; 720 A d² ga ko'paytirish, 225 A esa (d + 1) ga ko'paytirish xatosidan kelib chiqadi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Termik sinfga mansub payvandlash usullarini tanlang: 1) elektroshlakli; 2) ishqalanish bilan; 3) elektron-nurli; 4) kontakt nuqtali; 5) lazerli; 6) portlatib payvandlash.",
+   "a": [
+    "1, 3, 5",
+    "1, 3, 4",
+    "1, 2, 5",
+    "3, 4, 5"
+   ],
+   "e": "Elektroshlakli, elektron-nurli va lazerli usullarda metall faqat issiqlik bilan eritiladi; kontakt — termomexanik, ishqalanish va portlatish — mexanik sinf."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Payvandlash yoyiga oid to'g'ri fikrlarni tanlang: 1) yoy ustuni tok o'tkazuvchi ionlashgan gaz (plazma) hisoblanadi; 2) anod va katod dog'larida harorat ustun markazidagidan yuqori; 3) yoy kuchli ultrabinafsha va infraqizil nurlar chiqaradi; 4) yoy uzunligi ortganda yoy kuchlanishi ortadi; 5) yoy faqat o'zgarmas tokda yona oladi.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "e": "Elektrod dog'lari harorati ustun markazidan past, yoy esa o'zgaruvchan tokda ham yonadi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Qo'lda yoyli payvandlashda elektr xavfsizligini ta'minlaydigan choralarni tanlang: 1) manba korpusini yerga ulash; 2) izolyatsiyasi shikastlangan kabelni lenta bilan o'rab ishlatishda davom etish; 3) elektrod tutqich dastasi izolyatsiyasining butunligi; 4) nam kiyimda ishlamaslik va dielektrik gilamchadan foydalanish; 5) elektrodni qo'lqopsiz qo'l bilan almashtirish; 6) salt yurish kuchlanishini cheklovchi qurilma qo'llash.",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 2, 3, 6",
+    "1, 3, 4, 5",
+    "3, 4, 5, 6"
+   ],
+   "e": "Shikastlangan kabel almashtirilishi, elektrod esa faqat quruq qo'lqopda almashtirilishi kerak."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Flyus ostida avtomatik payvandlashda mexanizatsiyalashgan amallarni tanlang: 1) elektrod simini yoy zonasiga uzatish; 2) yoyni chok bo'ylab siljitish; 3) qirralarni tozalash va yig'ish; 4) chokni vizual nazorat qilish; 5) flyusni yoy zonasiga berish.",
+   "a": [
+    "1, 2, 5",
+    "1, 2, 3",
+    "1, 4, 5",
+    "2, 3, 5"
+   ],
+   "e": "Avtomatik payvandlashda sim uzatish, yoyni siljitish va flyus berish mexanizmlar bilan bajariladi, tayyorlash va nazorat esa alohida amallardir."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Olim va uning payvandlash rivojidagi hissasini moslashtiring: 1) V.V. Petrov; 2) N.N. Benardos; 3) N.G. Slavyanov; 4) Ye.O. Paton va a) eriydigan metall elektrod bilan payvandlashni taklif etgan; b) flyus ostida avtomatik payvandlashni ishlab chiqib sanoatga joriy etgan; c) elektr yoyini kashf etib, metallarni eritish mumkinligini ko'rsatgan; d) ko'mir elektrod bilan yoyli payvandlash usulini taklif etgan.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Petrov yoyni kashf etgan, Benardos ko'mir elektrodni, Slavyanov metall elektrodni taklif qilgan, Paton esa flyus ostida avtomatik payvandlashni yaratgan."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Payvandlash usulini uning issiqlik manbaiga moslashtiring: 1) elektron-nurli; 2) lazerli; 3) diffuziyali; 4) termitli va a) yuqori energiyali monoxromatik yorug'lik nuri; b) alyuminiy kukuni bilan temir oksidi reaksiyasidan ajraladigan issiqlik; c) vakuumda tezlashtirilgan elektronlar oqimining kinetik energiyasi; d) vakuumda qizdirish va siqishda atomlarning o'zaro diffuziyasi.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Elektron-nurli usulda elektronlar energiyasi, lazerli usulda yorug'lik nuri, diffuziyalida qizdirish va bosim, termitlida esa ekzotermik reaksiya issiqligi ishlatiladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Yoyli payvandlash usulini yoy zonasini himoyalash usuliga moslashtiring: 1) qoplamali elektrod bilan qo'lda; 2) flyus ostida avtomatik; 3) karbonat angidridda yarim avtomatik; 4) volfram elektrod bilan argonda va a) eritilgan flyus va shlak qatlami; b) elektrod qoplamasidan hosil bo'lgan gaz va shlak; c) inert gaz, elektrod esa erimaydi; d) faol gaz, elektrod sim uzluksiz uzatiladi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Qoplamali elektrodda himoyani qoplama, flyus ostida flyus, CO2 da faol gaz, argon-yoyli usulda esa inert gaz beradi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Elektrodni tegizib yoy yoqishda kechadigan hodisalarni to'g'ri ketma-ketlikda joylashtiring: 1) elektrod uzoqlashtirilganda kontakt joyidagi metall bug'lanib, gaz ionlashadi; 2) elektrod detalga tegib, qisqa tutashuv yuz beradi; 3) barqaror yoy ustuni shakllanadi; 4) kontakt nuqtasida katta tok zichligi tufayli metall tez qiziydi.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval qisqa tutashuv, so'ng kontaktning qizishi, keyin uzoqlashtirishda ionlanish va nihoyat barqaror yoy hosil bo'ladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Qo'lda yoyli payvandlashni boshlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) yoyni yoqish; 2) manba korpusining yerga ulanganini va kabellar izolyatsiyasini tekshirish; 3) niqobni yuzga tushirish; 4) yoyni chok bo'ylab siljitish; 5) elektrodni tutqichga qisish.",
+   "a": [
+    "2, 5, 3, 1, 4",
+    "2, 3, 5, 1, 4",
+    "5, 2, 1, 3, 4",
+    "2, 5, 1, 3, 4"
+   ],
+   "e": "Avval xavfsizlik tekshiriladi, so'ng elektrod o'rnatiladi, ko'z himoyalangandan keyingina yoy yoqiladi va chok bajariladi."
+  },
+  {
+   "b": "Elektr tokida payvandlash turlari, usullari. Elektr yoyi va uning payvandlashda qo'llanilishi",
+   "q": "Po'lat elektrod bilan payvandlashdagi haroratlarni o'sish tartibida joylashtiring: 1) po'latning erish harorati; 2) yoy ustuni markazidagi harorat; 3) katod dog'idagi harorat; 4) anod dog'idagi harorat.",
+   "a": [
+    "1, 3, 4, 2",
+    "1, 4, 3, 2",
+    "3, 1, 4, 2",
+    "1, 3, 2, 4"
+   ],
+   "e": "Po'lat taxminan 1500 °C da eriydi, katod dog'i ~2400 °C, anod dog'i ~2600 °C, yoy ustuni markazi esa 6000–7000 °C gacha qiziydi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Payvandlash yoyi tuzilishiga ko'ra qaysi sohalardan tashkil topadi?",
+   "a": [
+    "Katod sohasi, yoy ustuni va anod sohasi",
+    "Yadro, tiklovchi zona va mash'al zonasi",
+    "Erish zonasi, termik ta'sir zonasi va asosiy metall",
+    "Katod dog'i, krater va payvandlash vannasi"
+   ],
+   "e": "Yoy elektrodlarga tutash katod va anod sohalaridan hamda ular orasidagi yoy ustunidan iborat."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Yoydagi katod dog'ining asosiy vazifasi nimadan iborat?",
+   "a": [
+    "Elektronlar emissiyasi manbai bo'lib, yoy ustunini erkin elektronlar bilan ta'minlaydi",
+    "Musbat ionlarni chiqarib, yoy ustunini asosan ionlar bilan to'ldiradi",
+    "Elektronlarni qabul qilib, yoyda eng ko'p issiqlik ajraladigan joy bo'ladi",
+    "Erigan metall tomchilarini shakllantirib, ularni vannaga yo'naltiradi"
+   ],
+   "e": "Katoddan termoelektron va avtoelektron emissiya hisobiga elektronlar chiqib, yoy ustunini tok tashuvchilar bilan ta'minlaydi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Ko'mir elektrod bilan o'zgarmas tokda payvandlashda yoy issiqligining taxminan qancha qismi anod sohasida ajraladi?",
+   "a": [
+    "43 %",
+    "36 %",
+    "21 %",
+    "64 %"
+   ],
+   "e": "Klassik ma'lumotlarga ko'ra issiqlikning ~43 % anodda, ~36 % katodda va ~21 % yoy ustunida ajraladi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Qo'lda yoyli payvandlashning odatdagi rejimlarida yoy statik volt-amper xarakteristikasining qaysi qismida yonadi?",
+   "a": [
+    "Qattiq qismida, bunda yoy kuchlanishi tok kuchiga deyarli bog'liq bo'lmaydi",
+    "Pasayuvchi qismida, bunda tok ortishi bilan kuchlanish ham keskin ortadi",
+    "O'suvchi qismida, bunda tok ortishi bilan kuchlanish kamayib boradi",
+    "O'suvchi qismida, chunki qo'lda payvandlashda tok zichligi eng yuqori bo'ladi"
+   ],
+   "e": "Qo'lda payvandlashdagi o'rtacha tok zichligida yoy VAX ning qattiq (gorizontal) qismida yonadi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "O'suvchi statik xarakteristikali yoy qaysi payvandlash jarayoniga xos?",
+   "a": [
+    "Ingichka sim bilan yuqori tok zichligida himoya gazida yoki flyus ostida payvandlashga",
+    "Ko'mir elektrod bilan kichik tok kuchida ochiq yoyda payvandlashga",
+    "Qoplamali elektrod bilan o'rtacha tokda qo'lda yoyli payvandlashga",
+    "Yoy yoqilayotgan paytdagi kichik tokli o'tish rejimiga"
+   ],
+   "e": "Tok zichligi juda katta bo'lganda yoy kuchlanishi tok bilan ortadi, bu ingichka simli mexanizatsiyalashgan payvandlashga xos."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Qo'lda yoyli payvandlash manbaining tashqi xarakteristikasi nima uchun tik pasayuvchi bo'lishi kerak?",
+   "a": [
+    "Yoy uzunligi qo'l harakati tufayli o'zgarganda tok kuchi kam o'zgaradi va qisqa tutashuv toki cheklanadi",
+    "Yoy uzunligi o'zgarganda kuchlanish o'zgarmay qolib, tok kuchi esa keskin o'zgarishi uchun",
+    "Elektrod erish tezligi yoy uzunligiga avtomatik moslashib, yoyning o'z-o'zini rostlashi ta'minlanishi uchun",
+    "Yoy faqat statik xarakteristikaning o'suvchi qismida yonishini ta'minlash uchun"
+   ],
+   "e": "Tik pasayuvchi xarakteristikada yoy uzunligi tebranishi tokni deyarli o'zgartirmaydi, qisqa tutashuv toki esa xavfsiz chegarada bo'ladi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Elektrod qoplamasiga kaliy va natriy birikmalari qo'shilishining asosiy maqsadi nima?",
+   "a": [
+    "Ionlanish potensiali past bo'lgan bu elementlar yoy oralig'ini oson ionlashtirib, yoy barqarorligini oshiradi",
+    "Bu elementlar chok metalini legirlab, uning mustahkamligi va qattiqligini oshiradi",
+    "Bu elementlar chok metalini kislorodsizlantirib, vannada g'ovaklar va shlak qo'shilmalari paydo bo'lishining oldini oladi",
+    "Bu elementlar shlak qovushqoqligini oshirib, uning chok sirtidan oson ko'chishini ta'minlaydi"
+   ],
+   "e": "K va Na ning ionlanish potensiali (4–5 V) temir va havo gazlarinikidan past, shuning uchun ular yoyni barqarorlashtiradi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Magnit puflash (yoyning bir tomonga og'ishi) asosan nima sababdan yuzaga keladi?",
+   "a": [
+    "Yoy atrofidagi magnit maydon tok ulanish joyi va ferromagnit massalar tufayli nosimmetrik bo'lishidan",
+    "Ustaxonadagi havo oqimi tezligi oshib, yoy ustunini mexanik ravishda og'dirishidan",
+    "Elektrod qoplamasining bir tomonlama erib, elektrod uchida yoyni og'diruvchi \"kozirek\" hosil qilishidan",
+    "O'zgaruvchan tok chastotasi oshib, yoy ustunining tebranishi kuchayishidan"
+   ],
+   "e": "Magnit puflash yoy toki maydonining nosimmetrikligi natijasidir; qoplama \"kozirek\"i ham yoyni og'diradi, lekin u magnit hodisa emas."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Uzun detalning chetida o'zgarmas tokda payvandlashda yoy doimo bir tomonga og'moqda. Qaysi choralar samarali?",
+   "a": [
+    "O'zgaruvchan tokka o'tish, tok o'tkazgich ulanish joyini o'zgartirish va elektrodni og'ish tomoniga qiyalatish",
+    "Yoyni uzaytirib, tok kuchini oshirish va payvandlash tezligini kamaytirish",
+    "Teskari qutblanishdan to'g'ri qutblanishga o'tib, yoyni imkon qadar uzaytirish va tok kuchini bosqichma-bosqich oshirib borish",
+    "Elektrod diametrini oshirib, detalni payvandlash stolidan ajratib qo'yish"
+   ],
+   "e": "Magnit puflash o'zgaruvchan tokda kuchsiz bo'ladi, ulanish joyi va elektrod qiyaligi esa maydon nosimmetrikligini kompensatsiya qiladi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Chastotasi 50 Hz bo'lgan o'zgaruvchan tokda yoy bir soniyada necha marta so'nib, qayta yonadi?",
+   "a": [
+    "100 marta",
+    "50 marta",
+    "25 marta",
+    "200 marta"
+   ],
+   "e": "Har bir davrda tok ikki marta nol orqali o'tadi, 50 davrda esa bu 100 marta takrorlanadi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Chok oxirida payvandchi elektrodni keskin uzoqlashtirib yoyni uzdi. Qanday nuqson yuzaga kelishi mumkin va uning oldi qanday olinadi?",
+   "a": [
+    "Kraterda chuqurcha va yoriq paydo bo'ladi; yoyni qisqartirib, kraterni metall bilan to'ldirib so'ng uzish kerak",
+    "Chok oxiri kengayib ketadi; yoy uzilishidan oldin tok kuchini oshirib, chok oxirini tekislab, so'ng yoyni tez uzish kerak",
+    "Ostki kesik hosil bo'ladi; elektrodni yanada tezroq uzoqlashtirib, yoyni so'ndirish kerak",
+    "Shlak qo'shilmasi hosil bo'ladi; yoyni uzaytirib, asta-sekin so'ndirish kerak"
+   ],
+   "e": "Kraterni to'ldirmasdan yoy uzilsa, unda kirishish chuqurchasi, g'ovak va yoriqlar paydo bo'ladi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Qoplamali elektrodning eritib qoplash koeffitsienti αq = 8,5 g/(A·soat). 180 A tokda 0,5 soat davomida chokka qancha metall o'tadi?",
+   "a": [
+    "765 g",
+    "1530 g",
+    "382,5 g",
+    "45,9 kg"
+   ],
+   "e": "G = αq·I·t = 8,5·180·0,5 = 765 g; 45,9 kg vaqtni minutda olish xatosidan kelib chiqadi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Elektrodning erish koeffitsienti αe = 10 g/(A·soat), eritib qoplash koeffitsienti αq = 8,5 g/(A·soat). Metallning sachrash va kuyishga yo'qotilish koeffitsienti qancha?",
+   "a": [
+    "15 %",
+    "17,6 %",
+    "85 %",
+    "1,5 %"
+   ],
+   "e": "ψ = (αe − αq)/αe·100 % = 1,5/10·100 % = 15 %; 17,6 % αq ga bo'lish xatosi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Payvandlash yoyining effektiv FIK deganda qanday nisbat tushuniladi?",
+   "a": [
+    "Detalga kiritilgan issiqlik quvvatining yoy elektr quvvatiga nisbati",
+    "Asosiy metallni eritishga sarflangan issiqlikning detalga kiritilgan issiqlikka nisbati",
+    "Eritilgan elektrod metali massasining tok kuchi va vaqt ko'paytmasiga nisbati",
+    "Manba chiqishidagi quvvatning tarmoqdan iste'mol qilinadigan quvvatga nisbati"
+   ],
+   "e": "ηe = q/(U·I) yoy issiqligining qancha qismi detalga o'tishini ko'rsatadi; boshqa variantlar erishning termik FIK, erish koeffitsienti va manba FIK dir."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Effektiv issiqlik quvvati 3,75 kW, payvandlash tezligi 9 m/soat bo'lsa, chiziqli (pog'on) energiya qancha bo'ladi?",
+   "a": [
+    "15 kJ/sm",
+    "1,5 kJ/sm",
+    "250 J/sm",
+    "4,2 kJ/sm"
+   ],
+   "e": "v = 900 sm/3600 s = 0,25 sm/s, q/v = 3750/0,25 = 15 000 J/sm = 15 kJ/sm."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Tok kuchi va yoy kuchlanishi o'zgarmagan holda payvandlash tezligi ikki marta oshirilsa, nima o'zgaradi?",
+   "a": [
+    "Chiziqli energiya ikki marta kamayadi, chok eni va erish chuqurligi kamayadi",
+    "Chiziqli energiya ikki marta ortadi, chok kengayib, erish chuqurligi ortadi",
+    "Chiziqli energiya o'zgarmaydi, faqat chok kuchaytmasining balandligi ortadi",
+    "Chiziqli energiya to'rt marta kamayadi, lekin erish chuqurligi ortadi"
+   ],
+   "e": "Chiziqli energiya q/v tezlikka teskari proporsional bo'lgani uchun tezlik oshganda metallga beriladigan issiqlik kamayadi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Payvandlash oxirida elektrod qoplamasi qizarib, yorilib tusha boshladi. Buning asosiy sababi nima?",
+   "a": [
+    "Tok kuchi ushbu diametr uchun ortiqcha bo'lib, elektrod sterjeni Joul issiqligidan qizib ketgan",
+    "Yoy juda qisqa bo'lib, tomchilar ko'p marta qisqa tutashuv hosil qilgan",
+    "Teskari qutblanishda katodda ortiqcha issiqlik ajralib, qoplama qizigan",
+    "Qoplama juda yupqa bo'lib, gaz hosil qiluvchi moddalar ko'p ajralib chiqqan"
+   ],
+   "e": "Elektrodning tok o'tuvchi qismi tok kuchi katta bo'lganda qizib ketadi va qoplama muddatidan oldin parchalanadi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Payvandlash manbaining salt yurish kuchlanishi nima uchun yoy kuchlanishidan ancha yuqori bo'lishi kerak?",
+   "a": [
+    "Sovuq oraliqni ionlashtirib, yoyni oson yoqish va o'zgaruvchan tokda qayta yonishini ta'minlash uchun",
+    "Yoy yonayotgan paytda tok kuchini sezilarli oshirib, erish chuqurligini va eritib qoplash unumdorligini ko'paytirish uchun",
+    "Payvandchini elektr toki urishidan qo'shimcha himoyalash uchun",
+    "Elektrodning erish tezligini kamaytirib, uni tejash uchun"
+   ],
+   "e": "Yoy yoqish uchun kerakli kuchlanish yonib turgan yoy kuchlanishidan katta, shuning uchun salt yurish kuchlanishi yetarli bo'lishi zarur."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Tik pasayuvchi xarakteristikali manbadan qo'lda payvandlashda yoy qisqartirilsa, yoy kuchlanishi va tok kuchi qanday o'zgaradi?",
+   "a": [
+    "Kuchlanish kamayadi, tok kuchi esa biroz ortadi",
+    "Kuchlanish ortadi, tok kuchi esa keskin kamayadi",
+    "Ikkala ko'rsatkich ham bir vaqtda sezilarli pasayadi",
+    "Kuchlanish o'zgarmaydi, tok kuchi ikki barobar ortadi"
+   ],
+   "e": "Yoy qisqarganda uning kuchlanishi pasayadi va ish nuqtasi tik xarakteristika bo'ylab biroz katta tok tomonga siljiydi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Elektrodni \"burchak oldinga\" (chok yo'nalishiga og'dirib) payvandlash \"burchak orqaga\" payvandlashga nisbatan qanday natija beradi?",
+   "a": [
+    "Erish chuqurligi kamayib, chok kengroq va pastroq bo'ladi",
+    "Erish chuqurligi ortib, chok tor va baland bo'ladi",
+    "Erish chuqurligi ham, chok eni ham deyarli o'zgarmaydi",
+    "Yoy qisqarib, elektrod detalga tez-tez yopishib qoladi"
+   ],
+   "e": "\"Burchak oldinga\" holatida yoy bosimi suyuq metallni oldinga suradi, natijada erish sayozroq, chok esa kengroq bo'ladi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Shift holatida payvandlashda erigan elektrod tomchisini vannaga ko'chishiga yordam beradigan kuchlarni tanlang: 1) og'irlik kuchi; 2) elektromagnit kuch (pinch-effekt); 3) tomchi vannaga tekkandagi sirt taranglik kuchi; 4) tomchi ichida CO hosil bo'lishidan paydo bo'ladigan gaz bosimi; 5) shlakning qovushqoqlik kuchi.",
+   "a": [
+    "2, 3, 4",
+    "1, 2, 4",
+    "2, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Shiftda og'irlik kuchi tomchini vannadan uzoqlashtiradi, elektromagnit kuch, sirt taranglik va gaz bosimi esa ko'chirishga yordam beradi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Teskari qutblanishda payvandlash maqsadga muvofiq bo'lgan holatlarni tanlang: 1) yupqa po'lat listlarni kuydirmasdan payvandlash; 2) qalin uglerodli po'latni qo'lda maksimal chuqurlikda eritish; 3) qizishga sezgir legirlangan po'latlar; 4) asosiy qoplamali (UONI-13/45 tipidagi) elektrodlar bilan ishlash; 5) ko'mir elektrod bilan payvandlash.",
+   "a": [
+    "1, 3, 4",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "e": "Teskari qutblanishda detalga kamroq issiqlik beriladi va asosiy qoplamali elektrodlar barqaror yonadi; ko'mir elektrod faqat to'g'ri qutblanishda ishlatiladi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Yoy barqarorligini oshiradigan omillarni tanlang: 1) manbaning salt yurish kuchlanishi yetarli bo'lishi; 2) yoy uzunligini haddan tashqari oshirish; 3) o'zgarmas tokdan foydalanish; 4) nam qoplamali elektrod ishlatish; 5) magnit puflashni bartaraf etish; 6) kuchli havo oqimida ishlash.",
+   "a": [
+    "1, 3, 5",
+    "1, 2, 3",
+    "1, 3, 4",
+    "3, 5, 6"
+   ],
+   "e": "Yetarli salt yurish kuchlanishi, o'zgarmas tok va magnit puflashning yo'qligi yoyni barqaror qiladi; uzun yoy, nam qoplama va havo oqimi esa beqarorlashtiradi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Qo'lda yoyli payvandlash rejimining asosiy parametrlarini tanlang: 1) elektrod diametri; 2) payvandlash tok kuchi; 3) yoy kuchlanishi (uzunligi); 4) himoya gazi sarfi; 5) elektrod simining uzatish tezligi; 6) tok turi va qutblanishi.",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 4, 6",
+    "1, 2, 3, 5",
+    "2, 3, 5, 6"
+   ],
+   "e": "Himoya gazi sarfi va sim uzatish tezligi mexanizatsiyalashgan gazli payvandlash parametrlari bo'lib, qo'lda payvandlashga xos emas."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Atamani uning ta'rifiga moslashtiring: 1) to'g'ri qutblanish; 2) teskari qutblanish; 3) bevosita ta'sirli yoy; 4) bilvosita ta'sirli yoy va a) elektrod \"+\" ga, detal \"−\" ga ulanadi; b) elektrod \"−\" ga, detal \"+\" ga ulanadi; c) yoy ikki elektrod orasida yonadi, detal zanjirga ulanmaydi; d) yoy elektrod bilan detal orasida yonadi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "To'g'ri qutblanishda elektrod katod, teskarida anod bo'ladi; bevosita yoyda detal zanjirga kiradi, bilvositada esa kirmaydi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Elektrod metalining ko'chish turini uning sharoitiga moslashtiring: 1) yirik tomchili; 2) qisqa tutashuvli; 3) mayda tomchili (oqimli); 4) impulsli boshqariladigan va a) argonda yuqori tok zichligi va teskari qutblanishda; b) kichik tok va qisqa yoyda tomchi vannaga tegib ko'chadi; c) kichik tok zichligi va uzun yoyda tomchilar og'irlik kuchi ta'sirida ko'chadi; d) har bir tok impulsida bittadan tomchi ajratiladi.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Tok zichligi oshgani sari ko'chish yirik tomchilidan mayda tomchili oqimga o'tadi, qisqa yoyda esa tomchi qisqa tutashuv orqali o'tadi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Ko'rsatkichni uning ta'rifiga moslashtiring: 1) erish koeffitsienti; 2) eritib qoplash koeffitsienti; 3) yo'qotish koeffitsienti; 4) chiziqli energiya va a) 1 A tokda 1 soatda chokka o'tgan metall massasi; b) sachrash, kuyish va bug'lanishga yo'qotilgan metallning eritilgan metallga nisbati; c) effektiv issiqlik quvvatining payvandlash tezligiga nisbati; d) 1 A tokda 1 soatda eritilgan elektrod metali massasi.",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "αe eritilgan, αq esa chokka o'tgan metall bo'yicha, ψ ular farqining ulushi, chiziqli energiya esa q/v orqali aniqlanadi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Elektrod uchidan metall tomchisining ko'chish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) elektrod uchida suyuq metall qatlami hosil bo'ladi; 2) tomchi bo'yni elektromagnit kuch ta'sirida ingichkalanib uziladi; 3) tomchi kattalashib, elektrod uchida osilib turadi; 4) tomchi yoy oralig'idan o'tib vannaga qo'shiladi.",
+   "a": [
+    "1, 3, 2, 4",
+    "1, 2, 3, 4",
+    "3, 1, 2, 4",
+    "1, 3, 4, 2"
+   ],
+   "e": "Avval suyuq qatlam, so'ng tomchi o'sishi, bo'yinning siqilib uzilishi va nihoyat tomchining vannaga o'tishi kuzatiladi."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "O'zgaruvchan tokda tok nol orqali o'tishi bilan bog'liq hodisalarni to'g'ri ketma-ketlikda joylashtiring: 1) tok nolga yaqinlashib, yoy so'nadi; 2) manba kuchlanishi qayta yonish kuchlanishigacha ortadi; 3) yoy qayta yonib, tok teskari yo'nalishda ortadi; 4) yoy oralig'i soviy boshlab, qisman deionlashadi.",
+   "a": [
+    "1, 4, 2, 3",
+    "1, 2, 4, 3",
+    "4, 1, 2, 3",
+    "1, 4, 3, 2"
+   ],
+   "e": "Yoy so'ngach oraliq soviydi va deionlashadi, shuning uchun qayta yonish uchun kuchlanish yetarli darajaga ko'tarilishi kerak."
+  },
+  {
+   "b": "Payvandlash yoyi tuzilishi, xossalari va turlari. Payvandlash yoyining asosiy ko'rsatkichlari va foydali ish koeffitsienti",
+   "q": "Yoy statik volt-amper xarakteristikasi qismlarini tok zichligi ortib borish tartibida joylashtiring: 1) o'suvchi qism; 2) pasayuvchi qism; 3) qattiq (gorizontal) qism.",
+   "a": [
+    "2, 3, 1",
+    "3, 2, 1",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "e": "Kichik tok zichligida xarakteristika pasayuvchi, o'rtacha zichlikda qattiq, juda katta zichlikda esa o'suvchi bo'ladi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Himoyasi yomon bo'lgan uzun yoyda payvandlanganda chok metaliga havodan azot o'tishi qanday oqibatga olib keladi?",
+   "a": [
+    "Mo'rt nitridlar hosil bo'lib, plastiklik va zarbiy qovushoqlik keskin pasayadi",
+    "Chok metali kislorodsizlanib, uning plastikligi va cho'ziluvchanligi ortadi",
+    "Donalar chegarasida oson eriydigan evtektika hosil bo'lib, issiq yoriqlar ko'payadi",
+    "Chok metalida uglerod miqdori ortib, u havoda sovishda ham toblanib qoladi"
+   ],
+   "e": "Azot temir bilan nitridlar hosil qiladi, ular chokni mo'rt qiladi va eskirishga moyilligini oshiradi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvandchi namlangan qoplamali elektrodlar bilan ishladi. Chokda qaysi nuqsonlar ko'payishi kutiladi va sababi nima?",
+   "a": [
+    "G'ovaklar va sovuq yoriqlar, chunki suv bug'i parchalanib, vodorod vannaga yutiladi",
+    "Issiq yoriqlar, chunki namlik chokdagi oltingugurt miqdorini oshiradi",
+    "Chala erish, chunki namlik yoy haroratini bir necha barobar pasaytiradi",
+    "Ostki kesiklar, chunki suv bug'i yoy uzunligini keskin qisqartiradi"
+   ],
+   "e": "Namlikdan ajralgan vodorod kristallanishda pufakchalar hosil qiladi va toblangan zonada sovuq yoriqlarga sabab bo'ladi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Chok metalida oltingugurt miqdori yuqori bo'lsa, issiq yoriqlar paydo bo'lishining mexanizmi qanday?",
+   "a": [
+    "Donalar chegarasida oson eriydigan FeS evtektikasi hosil bo'lib, kristallanish oxirida suyuq qatlam saqlanib qoladi",
+    "Fe3P fosfidlari hosil bo'lib, chok metali past haroratda mo'rt holatga o'tadi",
+    "Azot bilan barqaror birikmalar hosil bo'lib, chok metali keskin qattiqlashadi",
+    "Oltingugurt uglerodni oksidlab, vannada CO pufakchalari ko'payadi va ular kristallanish oxirida donalar chegarasini yorib yuboradi"
+   ],
+   "e": "FeS evtektikasi asosiy metalldan ancha past haroratda eriydi va kirishish kuchlanishlari ta'sirida donalar chegarasi bo'ylab yoriq ochiladi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Fosfor miqdori me'yordan oshgan chok metalida qanday nuqson namoyon bo'ladi?",
+   "a": [
+    "Sovuq mo'rtlik: past haroratda zarbiy qovushoqlik keskin kamayadi",
+    "Qizil mo'rtlik: yuqori haroratda donalar chegarasi bo'ylab yoriqlar ochiladi",
+    "Chok metali kislorodsizlanib, g'ovaklar soni ortib ketadi",
+    "Chok metalining korroziyaga chidamliligi keskin oshib, plastikligi saqlanadi"
+   ],
+   "e": "Fosfor ferritni mo'rtlashtirib, ayniqsa past haroratda zarbiy qovushoqlikni pasaytiradi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvandlash vannasini cho'ktirish usulida kislorodsizlantirish uchun elektrod qoplamasiga qaysi tarkibiy qismlar kiritiladi?",
+   "a": [
+    "Ferromarganets, ferrosilitsiy, ferrotitan",
+    "Ferroxrom, ferronikel, ferromolibden",
+    "Bo'r, marmar, plavik shpati",
+    "Suyuq shisha, kraxmal, dekstrin"
+   ],
+   "e": "Mn, Si, Ti kislorodga temirdan kuchliroq moyil bo'lib, FeO ni qaytaradi; bo'r va marmar gaz-shlak hosil qiluvchi, suyuq shisha esa bog'lovchi hisoblanadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Elektrod tipi E46 belgisidagi \"46\" soni nimani ifodalaydi?",
+   "a": [
+    "Chok metalining kafolatlangan eng kichik vaqtinchalik qarshiligini (46 kgf/mm², ≈450 MPa)",
+    "Chok metalidagi o'rtacha uglerod miqdorini foizning yuzdan bir ulushlarida",
+    "Elektrod uchun tavsiya etiladigan eng katta payvandlash tokini (460 A)",
+    "Chok metalining kafolatlangan eng kichik nisbiy uzayishini foizlarda"
+   ],
+   "e": "E harfidan keyingi son chok metalining cho'zilishdagi eng kichik mustahkamlik chegarasini kgf/mm² da ko'rsatadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Po'lat tarkibi: C = 0,18 %, Mn = 1,4 %, Cr = 0,3 %, Ni = 0,3 %. Ce = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15 bo'yicha uglerod ekvivalenti va xulosa (chegara 0,45 %) qaysi?",
+   "a": [
+    "≈0,49 %; oldindan qizdirish tavsiya etiladi",
+    "≈0,41 %; oldindan qizdirish talab etilmaydi",
+    "≈0,49 %; po'lat yaxshi payvandlanadi, qizdirishsiz ishlash mumkin",
+    "≈0,47 %; faqat payvanddan keyin toblash kerak"
+   ],
+   "e": "Ce = 0,18 + 0,233 + 0,06 + 0,02 ≈ 0,49 % > 0,45 %, demak po'lat toblanishga moyil va uni oldindan qizdirish lozim."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Chok shakli koeffitsienti ψ = B/H. Chok eni 12 mm, erish chuqurligi 4 mm bo'lsa, ψ qancha?",
+   "a": [
+    "3,0",
+    "0,33",
+    "8,0",
+    "48"
+   ],
+   "e": "ψ = 12/4 = 3; 0,33 teskari nisbat, 8 esa ayirma, 48 ko'paytma."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvandlash vannasi juda tor va chuqur (shakl koeffitsienti kichik) bo'lsa, qaysi xavf ortadi?",
+   "a": [
+    "Chok markazida qo'shilmalar to'planib, bo'ylama issiq yoriqlar paydo bo'lishi",
+    "Chok sirtida ostki kesiklar va oqmalar hosil bo'lishi",
+    "Chok metalining tez sovib, unda azot miqdori kamayib ketishi",
+    "Termik ta'sir zonasining keskin kengayib, unda donalar yiriklashishi va qattiqlik ortishi"
+   ],
+   "e": "Tor va chuqur vannada qarama-qarshi o'sayotgan kristallar markazda uchrashib, u yerda eng oson eriydigan qo'shilmalar to'planadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvand birikmada qoldiq kuchlanishlarni kamaytirish uchun payvanddan keyin uglerodli po'latga qanday termik ishlov beriladi?",
+   "a": [
+    "Yuqori haroratli bo'shatish: taxminan 600–650 °C da tutib, sekin sovutish",
+    "Toblash: kritik haroratdan yuqori qizdirib, suvda tez sovutish",
+    "Sementitlash: uglerodli muhitda qizdirib, sirtni uglerodga to'yintirish",
+    "Past haroratli bo'shatish: 150–200 °C da qisqa tutib, havoda sovutish"
+   ],
+   "e": "Yuqori bo'shatishda metallning oquvchanlik chegarasi pasayib, qoldiq kuchlanishlar plastik deformatsiya hisobiga yo'qoladi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvandlash shlakining metallurgik vazifasi nimadan iborat?",
+   "a": [
+    "Vannani havodan himoyalash, oksidlar va zararli qo'shimchalarni o'ziga olish, chokni sekin sovutish",
+    "Chok metalini uglerod bilan to'yintirib, uning mustahkamligi va qattiqligini oshirish",
+    "Yoy ustuniga elektronlar yetkazib berib, yoyni o'zgaruvchan tokda ham ishonchli qayta yonadigan qilib barqarorlashtirish",
+    "Vanna metalini tezroq sovutib, chokda mayda donali strukturani ta'minlash"
+   ],
+   "e": "Shlak qatlami suyuq metallni himoyalaydi, rafinirlaydi va sovish tezligini kamaytiradi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Ko'p qatlamli payvandlashda har bir keyingi qatlam oldingi qatlam strukturasiga qanday ta'sir qiladi?",
+   "a": [
+    "Oldingi qatlamni qayta qizdirib, uning ustunsimon strukturasini qisman maydalaydi",
+    "Oldingi qatlamni toblab, uning qattiqligini keskin oshiradi",
+    "Oldingi qatlam strukturasiga ta'sir etmaydi, faqat chok kesimini oshiradi",
+    "Oldingi qatlamdagi donalarni yiriklashtirib, plastiklikni kamaytiradi"
+   ],
+   "e": "Keyingi qatlam issiqligi oldingi qatlamni normallashtiruvchi termik ishlov kabi ta'sir qilib, strukturasini yaxshilaydi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Yoy bo'ylab harakatlanayotgan manba atrofida detal yuzasidagi izotermalar qanday shaklda bo'ladi?",
+   "a": [
+    "Yoy oldida zich joylashgan, orqasida cho'zilgan ellipssimon shaklda",
+    "Yoy markaziga nisbatan teng uzoqlikdagi konsentrik aylanalar shaklida",
+    "Yoy oldida cho'zilgan, orqasida zich joylashgan ellipssimon shaklda",
+    "Chok o'qiga parallel to'g'ri chiziqlar ko'rinishida"
+   ],
+   "e": "Manba harakatlangani uchun oldidagi metall endi qizimoqda, orqadagi metall esa sekin soviydi, shu sababli izotermalar orqaga cho'ziladi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Chok metalida kislorod miqdori ortishi uning xossalariga qanday ta'sir qiladi?",
+   "a": [
+    "FeO va boshqa oksid qo'shilmalari hosil bo'lib, mustahkamlik, plastiklik va zarbiy qovushoqlik pasayadi",
+    "Oksidlar donalarni maydalab, chokning plastikligi va zarbiy qovushoqligini oshiradi",
+    "Kislorod uglerodni bog'lab, chok metalini toblanishga moyil qilmaydi, natijada uning mexanik xossalari yaxshilanadi",
+    "Kislorod faqat chok rangini o'zgartiradi, mexanik xossalarga ta'sir ko'rsatmaydi"
+   ],
+   "e": "Oksidlar va ularning qo'shilmalari metallning bog'lanishini buzib, uning barcha mexanik xossalarini pasaytiradi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Karbonat angidrid gazida Sv-08G2S simi bilan payvandlashda simdagi marganets va kremniyning vazifasi nima?",
+   "a": [
+    "Vannani kislorodsizlantirib, CO2 ning oksidlovchi ta'sirini qoplash va g'ovaklarning oldini olish",
+    "Yoy barqarorligini oshirib, metall sachrashini butunlay yo'qotish",
+    "Chokni uglerod bilan boyitib, uning qattiqligini oshirish",
+    "Simni saqlashda korroziyadan himoyalab, uni mis qoplamasiz va moylamasdan uzoq saqlash imkonini berish"
+   ],
+   "e": "Yuqori haroratda CO2 parchalanib, vannani oksidlaydi, Mn va Si esa FeO ni qaytarib, CO pufakchalari hosil bo'lishiga yo'l qo'ymaydi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvand chok kesimida ko'rinadigan qatlam-qatlam tuzilishning (kristallanish qatlamliligi) sababi nima?",
+   "a": [
+    "Kristallanish uzlukli kechadi: ajralgan yashirin issiqlik kristallar o'sishini davriy ravishda to'xtatib turadi",
+    "Chokning har bir qatlami alohida elektrod bilan, qatlamlar orasida to'liq sovutish va shlakdan tozalash bilan bajariladi",
+    "Shlak zarrachalari kristallanish davomida qatlamlar orasiga to'planib qoladi",
+    "Suyuq vanna og'irlik kuchi ta'sirida zichligi bo'yicha tabaqalanadi"
+   ],
+   "e": "Kristallanish fronti yashirin issiqlik ajralishi va issiqlik olib ketilishi muvozanatiga ko'ra to'lqinsimon, uzlukli harakatlanadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Kam legirlangan po'latni payvandlashdan keyin chokning sovish tezligi haddan oshsa, termik ta'sir zonasida nima kuzatiladi?",
+   "a": [
+    "Toblanish strukturalari hosil bo'lib, qattiqlik ortadi va plastiklik pasayadi",
+    "Donalar yiriklashib, qattiqlik va mustahkamlik kamayadi",
+    "Struktura o'zgarmay, faqat qoldiq kuchlanishlar kamayadi",
+    "Ferrit ulushi ortib, mustahkamlik keskin kamayadi"
+   ],
+   "e": "Tez sovishda austenit martensit va beynitga aylanib, zona qattiq va mo'rt bo'ladi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvandlash vannasidagi metallurgik reaksiyalarning po'lat eritish pechlaridagi jarayonlardan asosiy farqi nimada?",
+   "a": [
+    "Reaksiyalar juda yuqori haroratda, qisqa vaqtda va kichik hajmda kechib, muvozanatga to'liq erishilmaydi",
+    "Reaksiyalar nisbatan past haroratda uzoq davom etib, katta hajmdagi suyuq metallda to'liq kimyoviy muvozanatga yetadi",
+    "Reaksiyalar faqat qattiq holatda diffuziya orqali kechadi",
+    "Reaksiyalar faqat shlak va havo orasida kechib, metall tarkibi o'zgarmaydi"
+   ],
+   "e": "Vanna hajmi kichik va mavjudlik vaqti soniyalar bilan o'lchanadi, shu sababli reaksiyalar oxirigacha bormaydi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Chok kesimida eritilgan asosiy metall yuzasi 30 mm², elektroddan o'tgan metall yuzasi 45 mm². Chok metalida asosiy metallning ulushi qancha?",
+   "a": [
+    "40 %",
+    "67 %",
+    "60 %",
+    "33 %"
+   ],
+   "e": "γ = 30/(30 + 45) = 0,4; 67 % asosiy metallni elektrod metaliga bo'lish xatosi, 60 % esa elektrod metali ulushi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Xrom-nikelli zanglamas po'latni payvandlashda termik ta'sir zonasida kristallitlararo korroziyaga moyillik paydo bo'lishining sababi nima?",
+   "a": [
+    "Taxminan 500–800 °C oralig'ida donalar chegarasida xrom karbidlari ajralib, chegaraoldi zonada xrom kamayadi",
+    "Nikel donalar chegarasida tanlab oksidlanib, himoya plyonkasini buzadi",
+    "Chokka havodan azot o'tib, donalar ichida va chegaralarida mo'rt nitridlar hosil bo'ladi, bu esa korroziyani tezlashtiradi",
+    "Donalar yiriklashib, po'lat magnit xossalarini butunlay yo'qotadi"
+   ],
+   "e": "Xrom karbid tarkibiga o'tgach, chegara yaqinidagi qatlamda Cr miqdori passivlik uchun yetarli bo'lmay qoladi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Qoplamali elektrod qoplamasining vazifalarini tanlang: 1) yoy barqarorligini oshirish; 2) yoy zonasini gaz va shlak bilan himoyalash; 3) vannani kislorodsizlantirish va legirlash; 4) payvandlash tezligini oshirish uchun chokni tez sovutish; 5) elektrod sterjenini qizib ketishdan to'liq saqlash; 6) chokni uglerod bilan to'yintirib toblash.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 6"
+   ],
+   "e": "Qoplama ionlovchi, himoyalovchi, kislorodsizlantiruvchi va legirlovchi vazifalarni bajaradi; shlak esa chokni sekin sovutadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Chok metalida vodorod miqdorini kamaytiradigan choralarni tanlang: 1) elektrodlarni qoplama turiga mos rejimda quritish (prokalka); 2) qirralarni zang, moy va namlikdan tozalash; 3) yoyni uzaytirish; 4) asosiy qoplamali elektrodlar qo'llash; 5) sellyulozali qoplamali elektrodlar qo'llash; 6) yomg'irli havoda ochiq maydonda himoyasiz payvandlash.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 5",
+    "1, 3, 4",
+    "2, 4, 6"
+   ],
+   "e": "Vodorod manbalari — namlik, zang, organik moddalar; sellyulozali qoplama esa aksincha ko'p vodorod beradi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvandlashdagi sovuq yoriqlarning asosiy sabablarini tanlang: 1) chokda diffuzion vodorodning ko'pligi; 2) termik ta'sir zonasida toblanish strukturalari hosil bo'lishi; 3) katta qoldiq cho'zuvchi kuchlanishlar; 4) donalar chegarasida FeS evtektikasi; 5) oldindan qizdirish qo'llanilishi; 6) asosiy qoplamali elektrodlardan foydalanish.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 6"
+   ],
+   "e": "Sovuq yoriqlar vodorod, toblangan struktura va cho'zuvchi kuchlanishlar birgalikda ta'sir qilganda paydo bo'ladi; FeS esa issiq yoriqlar sababidir."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvand birikma mexanik xossalarini aniqlovchi buzuvchi sinovlarni tanlang: 1) statik cho'zilishga sinash; 2) statik egishga sinash; 3) ultratovushli defektoskopiya; 4) zarbiy egilishga sinash; 5) kapillyar (rangli) nazorat; 6) qattiqlikni o'lchash.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "Ultratovushli va kapillyar usullar buzmaydigan nazorat usullari bo'lib, mexanik xossalarni emas, nuqsonlarni aniqlaydi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Elektrod qoplamasi turini uning xususiyatiga moslashtiring: 1) kislotali (A); 2) asosiy (B); 3) rutilli (R); 4) sellyulozali (C) va a) organik moddalar ko'p, quvur ildizini va vertikal choklarni yuqoridan pastga payvandlashda qulay; b) kalsiy karbonat va plavik shpati asosida, past vodorodli, odatda o'zgarmas tok teskari qutblanishda ishlatiladi; c) temir va marganets oksidlari asosida, zangga kam sezgir, lekin zaharli marganets birikmalari ko'p ajraladi; d) titan dioksidi asosida, yoy barqaror, chok sirti tekis, shlak oson ko'chadi.",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Qoplama turi asosiy tarkibiy qismi bilan belgilanadi: kislotali — rudalar, asosiy — karbonatlar va ftoridlar, rutilli — TiO2, sellyulozali — organik moddalar."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Kam uglerodli po'lat termik ta'sir zonasi qismini uning tavsifiga moslashtiring: 1) o'ta qizish zonasi; 2) normallanish zonasi; 3) chala qayta kristallanish zonasi; 4) qayta kristallanish zonasi va a) Ac1–Ac3 oralig'ida qizib, struktura notekis bo'ladi; b) Ac3 dan ~1100 °C gacha qizib, mayda donali, eng yaxshi xossali bo'ladi; c) ~1100 °C dan yuqori qizib, yirik donali, zarbiy qovushoqligi past bo'ladi; d) Ac1 dan past haroratda deformatsiyalangan donalar qayta tiklanadi.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Erish chegarasidan uzoqlashgan sari maksimal harorat pasayadi va zonalar ketma-ket almashadi: o'ta qizish, normallanish, chala va to'liq qayta kristallanish."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Metallurgik jarayonni uning mohiyatiga moslashtiring: 1) cho'ktirish orqali kislorodsizlantirish; 2) diffuzion kislorodsizlantirish; 3) legirlash; 4) desulfuratsiya va a) vanna metalidagi FeO shlakka o'tib, u yerda bog'lanadi; b) kislorodga moyilligi temirnikidan yuqori elementlar FeO ni bevosita suyuq metallda qaytaradi; c) oltingugurt MnS va CaS ko'rinishida shlakka chiqariladi; d) qoplama yoki sim orqali chokka kerakli elementlar kiritiladi.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Cho'ktirishda oksid metall ichida qaytariladi, diffuzionda esa shlakka o'tadi; legirlash va desulfuratsiya qoplama hamda sim tarkibi orqali amalga oshadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvandlash vannasining kristallanish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) erish chegarasidagi chala erigan donalarda kristallanish boshlanadi; 2) chok markazida oxirgi suyuq hajmlar qotib, qo'shilmalar to'planadi; 3) ustunsimon kristallar issiqlik olib ketilishiga teskari yo'nalishda o'sadi; 4) yoy uzoqlashib, vanna dumidagi metall harorati likvidusgacha pasayadi.",
+   "a": [
+    "4, 1, 3, 2",
+    "1, 4, 3, 2",
+    "4, 3, 1, 2",
+    "4, 1, 2, 3"
+   ],
+   "e": "Harorat likvidusgacha tushgach, kristallar erish chegarasidagi donalardan boshlanib markazga o'sadi, oxirida markaz qotadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Qoplamali elektrod bilan payvandlashdagi jarayonlarni to'g'ri ketma-ketlikda joylashtiring: 1) qoplama erib shlak hosil qiladi va tomchilarni qoplaydi; 2) tomchilar vanna bilan aralashib, vannada kislorodsizlanish va shlak bilan o'zaro ta'sir davom etadi; 3) qoplama qizib, undagi gaz hosil qiluvchi moddalar parchalanadi; 4) vanna kristallanib, shlak qobig'i chok sirtida qotadi.",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Qoplama avval qizib gaz ajratadi, so'ng eriydi, keyin metallurgik jarayonlar vannada davom etadi va kristallanish bilan yakunlanadi."
+  },
+  {
+   "b": "Payvandlash chokida metallurgik jarayonlar va mexanik xususiyatlari. Payvandlash vannasining kristallanish jarayoni",
+   "q": "Payvand birikmani statik egishga sinash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) namunani darz paydo bo'lguncha yoki belgilangan burchakkacha egish; 2) namunani payvand birikmadan kesib olish; 3) egilish burchagini o'lchab, natijani baholash; 4) kuchaytmani asosiy metall sathigacha olib tashlash.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval namuna kesiladi va kuchaytmasi olinadi, so'ng egiladi va egilish burchagi bo'yicha plastiklik baholanadi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Gaz yoki plazma bilan kesib tayyorlangan qirralar payvandlashdan oldin nima uchun mexanik tozalanadi?",
+   "a": [
+    "Kesishdan qolgan okalina, shlak va toblangan qatlamni olib tashlash uchun",
+    "Qirralarda uglerod miqdorini oshirib, chok mustahkamligini ko'tarish uchun",
+    "Qirra sirtini g'adir-budur qilib, shlakning yopishishini kuchaytirish uchun",
+    "To'mtoqlash qismini butunlay yo'qotib, tirqishni nolga keltirish uchun"
+   ],
+   "e": "Termik kesishdan keyin qirrada oksidlar va qattiq toblangan qatlam qoladi, ular g'ovak, qo'shilma va yoriqlarga sabab bo'ladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qo'lda yoyli payvandlashda V-simon qirralarning umumiy ochilish burchagi odatda qancha qilib tayyorlanadi?",
+   "a": [
+    "50 ± 4° (har bir qirra 25 ± 2°)",
+    "90 ± 5° (har bir qirra 45°)",
+    "20 ± 2° (har bir qirra 10°)",
+    "120 ± 10° (har bir qirra 60°)"
+   ],
+   "e": "GOST 5264-80 da V-simon tayyorlashda har bir qirra 25 ± 2° ga qiya kesiladi, bu elektrodni ildizgacha yetkazish uchun yetarli."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qirralarni qiya kesishda to'mtoqlash (qirra uchida tekis qism) qoldirilishining maqsadi nima?",
+   "a": [
+    "Chok ildizida metall kuyib teshilishining oldini olish",
+    "Qo'shimcha metall sarfini oshirib, chok mustahkamligini ko'tarish",
+    "Yig'ishda qirralar orasidagi tirqishni butunlay yo'qotish",
+    "Chok kuchaytmasini balandroq va kengroq hosil qilish"
+   ],
+   "e": "Juda o'tkir qirra yoy ta'sirida oson eriydi va oqib tushadi, to'mtoqlash esa ildiz qatlamini barqaror bajarishga imkon beradi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qalinligi 30 mm list uchun X-simon tayyorlash V-simon tayyorlashga nisbatan qanday afzallik beradi?",
+   "a": [
+    "Eritib qoplanadigan metall hajmi taxminan ikki barobar kamayadi va burchak deformatsiyasi kichik bo'ladi",
+    "Bir tomondan payvandlash imkonini berib, detalni aylantirish zaruriyatini yo'qotadi",
+    "Qirralarni tayyorlash soddalashib, to'mtoqlash va tirqish talab etilmaydi, chok bir tomondan bitta o'tishda bajariladi",
+    "Chok ildizida kuyib teshilish xavfi butunlay yo'qolib, ildiz qatlami talab qilinmaydi"
+   ],
+   "e": "Ikki tomonlama simmetrik tayyorlashda kesim yuzasi kichrayadi va choklar navbatma-navbat bajarilib, deformatsiya muvozanatlashadi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Egri chiziqli (U-simon) qirra tayyorlash qaysi hollarda qo'llanadi va uning o'ziga xosligi nimada?",
+   "a": [
+    "Qalin metallarda: eritiladigan metall hajmi V-simonga nisbatan kam, ammo qirrani mexanik ishlash murakkab",
+    "Yupqa metallarda: qirrani kesish oddiy, qo'shimcha metall talab etilmaydi va kuyib teshilish xavfi kamayadi",
+    "Faqat tavr birikmalarda: chok ildizini to'liq eritish uchun qo'llanadi",
+    "Faqat ustma-ust birikmalarda: list chetlarini tekislash uchun qo'llanadi"
+   ],
+   "e": "U-simon tayyorlash qalin metallarda chok kesimini kamaytiradi, lekin uni faqat mexanik ishlash (frezalash, randalash) bilan olish mumkin."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Payvandlashdan oldin qirralar va ularga tutash yuzalar qanday tozalanadi?",
+   "a": [
+    "Zang, okalina, moy va namlikdan yaltiroq metallgacha, qirradan kamida 20 mm kenglikda",
+    "Faqat qirraning o'z yuzasi tozalanadi, tutash yuzalar esa tozalanmaydi",
+    "Faqat moydan tozalanadi, chunki zang va okalina yoyda kuyib ketadi",
+    "Qirradan 2–3 mm kenglikda faqat bo'yoq qatlami olib tashlanadi"
+   ],
+   "e": "Ifloslik va oksidlar chokda g'ovak, shlak qo'shilmalari va yoriqlarni keltirib chiqaradi, shuning uchun tutash zona ham tozalanadi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Burchak chokning kateti k = 10 mm. Teng yonli chokning hisobiy balandligi (β·k, β = 0,7) qancha?",
+   "a": [
+    "7 mm",
+    "14 mm",
+    "5 mm",
+    "10 mm"
+   ],
+   "e": "a = 0,7·k = 0,7·10 = 7 mm; 14 mm k·√2 deb, 5 mm esa k/2 deb olish xatosi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Tavr birikmadagi burchak chokni \"qayiqcha\" holatida payvandlashning afzalligi nimada?",
+   "a": [
+    "Chok pastki holatda bajarilib, katta katetni bir o'tishda olish mumkin va ostki kesik xavfi kamayadi",
+    "Chok shift holatida bajarilib, suyuq metall sirt taranglik hisobiga vertikal devorga yaxshi yopishadi",
+    "Vertikal devorga ko'proq issiqlik berilib, faqat uning erish chuqurligi ortadi",
+    "Payvandlash ikki tomondan bir vaqtda bajarilib, deformatsiya yo'qoladi"
+   ],
+   "e": "Detalni 45° ga burib qo'yganda vanna gorizontal joylashadi va metall ikkala devorga bir tekis taqsimlanadi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chizmada ko'rinadigan payvand chok qanday chiziq bilan tasvirlanadi?",
+   "a": [
+    "Asosiy yaxlit chiziq bilan",
+    "Shtrix chiziq bilan",
+    "Nuqta-tire (punktir) chizig'i bilan",
+    "Ingichka to'lqinsimon chiziq bilan"
+   ],
+   "e": "GOST 2.312-72 ga ko'ra ko'rinadigan chok yaxlit asosiy chiziq, ko'rinmaydigan chok esa shtrix chiziq bilan tasvirlanadi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chokning old (ko'rinadigan) tomonidagi shartli belgisi chiqarish chizig'i tokchasining qayerida yoziladi?",
+   "a": [
+    "Tokchaning ustida",
+    "Tokchaning ostida",
+    "Chiqarish chizig'i strelkasi yonida",
+    "Chizmaning asosiy yozuvida"
+   ],
+   "e": "Old tomondagi chok belgisi tokcha ustida, teskari tomondagisi esa tokcha ostida yoziladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chok shartli belgisidagi yordamchi belgi — aylanacha nimani bildiradi?",
+   "a": [
+    "Chok yopiq chiziq bo'ylab (kontur bo'yicha) bajariladi",
+    "Chok buyumni o'rnatish joyida, montajda bajariladi",
+    "Chok kuchaytmasi asosiy metall sathigacha olib tashlanadi",
+    "Chok uzlukli, qismlari shaxmat tartibida joylashadi"
+   ],
+   "e": "Aylanacha chokning yopiq kontur bo'ylab uzluksiz bajarilishini ko'rsatadi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chizmada \"GOST 5264-80-T1-▲6\" yozuvi nimani bildiradi?",
+   "a": [
+    "Qo'lda yoyli payvandlashda qirrasi qiya kesilmagan bir tomonlama tavr birikma, chok kateti 6 mm",
+    "Flyus ostida payvandlangan ikki tomonlama tavr birikma, chok qalinligi 6 mm",
+    "Qo'lda yoyli payvandlashda uchma-uch birikma, qirralar orasidagi tirqish 6 mm",
+    "Qo'lda yoyli payvandlashda bitta qirrasi qiya kesilgan bir tomonlama tavr birikma, chok uzunligi 6 mm"
+   ],
+   "e": "T — tavr birikma, T1 — qiyalashsiz bir tomonlama chok, ▲6 — burchak chok kateti 6 mm."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chok belgisidagi \"50 Z 100\" yozuvi nimani bildiradi?",
+   "a": [
+    "Uzlukli shaxmat tartibli chok: har bir qismi 50 mm, qadami 100 mm",
+    "Uzlukli zanjirsimon chok: har bir qismi 50 mm, qadami 100 mm",
+    "Uzlukli shaxmat tartibli chok: har bir qismi 100 mm, oraliq 50 mm",
+    "Nuqtali chok: nuqta diametri 50 mm, nuqtalar oralig'i 100 mm"
+   ],
+   "e": "Z belgisi shaxmat tartibini, undan oldingi son qism uzunligini, keyingi son esa qadamni bildiradi; zanjirsimon tartib \"/\" bilan belgilanadi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chok belgisidagi singan chiziq (bayroqcha) shaklidagi yordamchi belgi nimani bildiradi?",
+   "a": [
+    "Chok buyumni o'rnatish joyida, montaj vaqtida bajariladi",
+    "Chok yopiq kontur bo'ylab uzluksiz bajariladi",
+    "Chok kuchaytmasi olib tashlanib, sirti silliqlanadi",
+    "Chok ikki tomonlama, simmetrik qilib bajariladi"
+   ],
+   "e": "Bu belgi montaj chokini ko'rsatadi, ya'ni chok zavodda emas, o'rnatish joyida bajariladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Uchma-uch birikmaning ustma-ust birikmaga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Kuch oqimi tekis uzatilib, kuchlanish konsentratsiyasi kam va metall sarfi kichik bo'ladi",
+    "Qirralarni yig'ishda aniqlik talab etilmaydi, katta tirqishlarga yo'l qo'yiladi",
+    "Qirralarni tayyorlash talab etilmay, har qanday qalinlik bir o'tishda payvandlanadi",
+    "Birikma faqat burchak choklar bilan bajarilib, payvandchi malakasi kam talab qilinadi"
+   ],
+   "e": "Uchma-uch birikmada kuch chizig'i og'ishmaydi, ustma-ust birikmada esa ekssentrisitet va konsentratsiya paydo bo'ladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Yig'ishda qo'yiladigan prixvatkalarning vazifasi nima va asosiy chok bajarilganda ular bilan nima bo'ladi?",
+   "a": [
+    "Detallarni belgilangan tirqish bilan qotiradi; asosiy chok bajarilganda ular to'liq qayta eritiladi",
+    "Chokning yuk ko'taruvchanligini oshiradi; asosiy chok ularni chetlab o'tib, ular oralig'ida bajariladi",
+    "Deformatsiyani oshiradi; payvanddan keyin kesib tashlanadi",
+    "Chok ildizini himoyalaydi; ular ustida shlak qoldiriladi"
+   ],
+   "e": "Prixvatka detallarning o'zaro holatini saqlaydi va asosiy chok tarkibiga to'liq qayta eritilib kiradi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qalinligi 3 mm po'lat listlarni qo'lda yoyli uchma-uch payvandlashda elektrod diametri qancha tanlanishi maqsadga muvofiq?",
+   "a": [
+    "3 mm",
+    "5 mm",
+    "6 mm",
+    "1 mm"
+   ],
+   "e": "Yupqa metallarda elektrod diametri taxminan metall qalinligiga teng olinadi, katta diametr kuyib teshilishga olib keladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qalinligi 2 mm po'lat listlarni uchma-uch payvandlashda qirralar qanday tayyorlanadi?",
+   "a": [
+    "Qiya kesilmaydi: kichik tirqish bilan yoki qirralari bukilib (bortlanib) yig'iladi",
+    "V-simon qilib, umumiy 50° burchak bilan qiya kesiladi",
+    "X-simon qilib, ikki tomondan simmetrik qiya kesiladi",
+    "U-simon qilib, egri chiziqli ariqcha frezalanadi"
+   ],
+   "e": "Yupqa metall butun qalinligi bo'yicha qiyalashsiz eriydi, qiya kesish esa kuyib teshilishga olib keladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chok kuchaytmasi (qavariqligi) haddan tashqari katta bo'lsa, qanday oqibatga olib keladi?",
+   "a": [
+    "Chok chegarasida kuchlanish konsentratsiyasi ortib, o'zgaruvchan yuklamada mustahkamlik pasayadi",
+    "Chokning statik va dinamik mustahkamligi kuchaytma balandligiga proporsional ravishda oshadi va birikma ishonchliligi ortadi",
+    "Chok ildizidagi chala erish o'z-o'zidan yo'qolib, birikma sifati yaxshilanadi",
+    "Chok tez sovib, birikmadagi qoldiq kuchlanishlar sezilarli kamayadi"
+   ],
+   "e": "Chok va asosiy metall orasidagi keskin o'tish kuchlanish to'planuvchisi bo'lib, charchoq mustahkamligini pasaytiradi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qalinligi 10 mm, tirqishi b = 2 mm, to'mtoqlashi c = 2 mm, har bir qirra qiyaligi 25° bo'lgan V-simon tayyorlangan birikmaning kuchaytmasiz kesim yuzasi F = b·s + (s − c)²·tg25° (tg25° ≈ 0,466) qancha?",
+   "a": [
+    "≈ 49,8 mm²",
+    "≈ 29,8 mm²",
+    "≈ 66,6 mm²",
+    "≈ 96,3 mm²"
+   ],
+   "e": "F = 2·10 + 8²·0,466 ≈ 20 + 29,8 = 49,8 mm²; 29,8 mm² tirqishni hisobga olmaslik, 66,6 mm² esa (s − c) o'rniga s olish xatosi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "GOST 5264-80 bo'yicha payvand birikmalarning asosiy turlarini tanlang: 1) uchma-uch; 2) tavr; 3) parchinli; 4) ustma-ust; 5) burchakli; 6) rezbali.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "1, 4, 5, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "Standart C (uchma-uch), U (burchakli), T (tavr) va N (ustma-ust) birikmalarini belgilaydi; parchinli va rezbali birikmalar payvand birikma emas."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chizmadagi chok shartli belgisiga kiritiladigan ma'lumotlarni tanlang: 1) standart raqami; 2) birikmaning harf-raqamli belgisi; 3) payvandlash usulining shartli belgisi; 4) burchak chok kateti; 5) payvandchining razryadi; 6) payvandlash tok kuchi qiymati.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4, 6",
+    "1, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Belgida standart, birikma belgisi, usul, katet va yordamchi belgilar ko'rsatiladi; rejim parametrlari va payvandchi ma'lumoti texnologik hujjatda beriladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qirralarni qiya kesish (V, X, U shaklida) qanday maqsadlarda bajariladi: 1) metallni butun qalinligi bo'yicha eritish; 2) elektrodni chok ildiziga yetkazish imkonini berish; 3) qiyalashsiz tayyorlashga nisbatan qo'shimcha metall sarfini kamaytirish; 4) chokni ko'p qatlamli bajarish imkonini berish; 5) payvandlash deformatsiyalarini butunlay yo'qotish.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "1, 4, 5",
+    "2, 3, 4"
+   ],
+   "e": "Qiya kesish to'liq eritish va ildizga kirish uchun zarur, lekin u qo'shimcha metall sarfini oshiradi va deformatsiyani yo'qotmaydi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Metallni payvandlashga tayyorlash amallariga kiradigan ishlarni tanlang: 1) metallni to'g'rilash; 2) belgilash (razmetka); 3) kesish va qirralarga ishlov berish; 4) chokni defektoskopiya qilish; 5) yig'ish va prixvatkalash; 6) tayyor chokni bo'yash.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3, 4",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Defektoskopiya va bo'yash payvanddan keyingi amallar, tayyorlash esa to'g'rilash, belgilash, kesish, ishlov berish va yig'ishni o'z ichiga oladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Standart raqamini u tartibga soladigan payvand birikmalarga moslashtiring: 1) GOST 5264-80; 2) GOST 14771-76; 3) GOST 8713-79; 4) GOST 16037-80 va a) flyus ostida payvandlash; b) himoya gazida yoyli payvandlash; c) po'lat quvurlarning payvand birikmalari; d) qo'lda yoyli payvandlash.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "GOST 5264-80 qo'lda yoyli, 14771-76 himoya gazida, 8713-79 flyus ostida payvandlash va 16037-80 po'lat quvurlar birikmalarini belgilaydi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Payvand birikma turini uning tavsifiga moslashtiring: 1) uchma-uch; 2) tavr; 3) ustma-ust; 4) burchakli va a) bir detal ikkinchisining yuzasiga uchi bilan tik yoki qiya tutashadi; b) detallar yuzalari parallel bo'lib, biri ikkinchisining ustiga qisman qo'yiladi; c) detallar uchlari bir tekislikda bir-biriga qaratilib tutashadi; d) detallar burchak ostida joylashib, chetlari bo'yicha tutashadi.",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Birikma turi detallarning o'zaro joylashuvi bilan aniqlanadi: uchma-uchda bir tekislikda, tavrda tik, ustma-ustda parallel, burchaklida chetlari bo'yicha."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Chokning fazoviy holatini uning tavsifiga moslashtiring: 1) pastki; 2) vertikal; 3) gorizontal; 4) shift va a) chok vertikal tekislikda gorizontal yo'nalishda joylashadi; b) chok payvandchi boshi ustida, vanna osilib turadi; c) chok gorizontal tekislikda payvandchi ostida joylashadi; d) chok vertikal tekislikda pastdan yuqoriga yoki yuqoridan pastga yo'naladi.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Fazoviy holat chok tekisligi va yo'nalishiga ko'ra aniqlanadi; eng murakkabi shift holati, chunki suyuq metall pastga oqishga intiladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "V-simon tayyorlangan uchma-uch birikmani ko'p qatlamli payvandlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) to'ldiruvchi qatlamlarni bajarish; 2) prixvatkalarni qo'yish; 3) ildiz qatlamini bajarish; 4) qoplovchi (yuza) qatlamni bajarish; 5) ildiz qatlamini shlakdan tozalab, ko'zdan kechirish.",
+   "a": [
+    "2, 3, 5, 1, 4",
+    "2, 3, 1, 5, 4",
+    "3, 2, 5, 1, 4",
+    "2, 5, 3, 1, 4"
+   ],
+   "e": "Avval yig'ib prixvatkalanadi, ildiz qatlami bajarilib tozalanadi, so'ng to'ldiruvchi va oxirida qoplovchi qatlamlar qo'yiladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "GOST 2.312-72 bo'yicha chok shartli belgisi elementlarini yozilish tartibida joylashtiring: 1) burchak chok kateti belgisi va o'lchami; 2) standart raqami; 3) yordamchi belgilar; 4) birikmaning harf-raqamli belgisi; 5) payvandlash usulining shartli belgisi.",
+   "a": [
+    "2, 4, 5, 1, 3",
+    "2, 5, 4, 1, 3",
+    "4, 2, 5, 1, 3",
+    "2, 4, 5, 3, 1"
+   ],
+   "e": "Belgida avval standart, so'ng birikma belgisi, payvandlash usuli, katet va oxirida yordamchi belgilar yoziladi."
+  },
+  {
+   "b": "Payvandlash, payvand birikma va choklari, ularni chizmalarda belgilanishi. Metallarni payvandlashga tayyorlash",
+   "q": "Qo'lda yoyli payvandlashda uchma-uch birikma qirralarini tayyorlash shakllarini qo'llaniladigan metall qalinligi ortib borish tartibida joylashtiring: 1) X-simon; 2) qiyalashsiz; 3) V-simon.",
+   "a": [
+    "2, 3, 1",
+    "3, 2, 1",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "e": "Yupqa metall qiyalashsiz, o'rtacha qalinlik V-simon, qalin metall esa ikki tomonlama X-simon tayyorlanadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash kabinasi devorlari pol bilan qanday holatda quriladi va buning sababi nima?",
+   "a": [
+    "Devorning pastki qismi bilan pol orasida taxminan 150–200 mm oraliq qoldiriladi, bu havo almashinuvini yaxshilaydi",
+    "Devorlar polga zich tutashtiriladi, bu uchqun va erigan metall tomchilarining kabinadan tashqariga chiqishiga yo'l qo'ymaydi",
+    "Devorlar poldan 0,5 m chuqurlikka o'rnatiladi, bu kabinaning mustahkamligini oshiradi",
+    "Devorning pastki qismi rezina qatlam bilan qoplanadi, bu elektr izolyatsiyasini ta'minlaydi"
+   ],
+   "e": "Pol oldidagi oraliq orqali toza havo kirib, payvandlash aerozoli so'rg'ich bilan chiqariladi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash kabinasining ichki devorlari qanday bo'yoq bilan bo'yaladi?",
+   "a": [
+    "Ultrabinafsha nurlarni yutuvchi xira (mat) och kulrang bo'yoq bilan",
+    "Yorug'likni yaxshi qaytaruvchi yaltiroq oq emal bilan",
+    "Issiqlikni yaxshi yutuvchi qora moyli bo'yoq bilan",
+    "Nurni qaytaruvchi ko'zgusimon alyuminiy qoplama bilan"
+   ],
+   "e": "Mat qoplama yoy nurlarini qaytarmasdan yutadi va payvandchi ko'zini aks nurlardan saqlaydi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash manbai korpusini yerga ulashning asosiy maqsadi nima?",
+   "a": [
+    "Izolyatsiya buzilganda korpusda paydo bo'ladigan xavfli kuchlanishdan payvandchini himoyalash",
+    "Yoy barqarorligini oshirib, magnit puflashni kamaytirish",
+    "Payvandlash tokini oshirib, manba FIK ni ko'tarish",
+    "Teskari sim o'rnida korpusdan foydalanish imkonini berish"
+   ],
+   "e": "Yerga ulash korpusga o'tgan kuchlanishni yerga oqizib, odamni tok urishidan himoyalaydi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash transformatorini uzoq tanaffus vaqtida tarmoqdan uzib qo'yish nima uchun tavsiya etiladi?",
+   "a": [
+    "Salt yurishda ham manba tarmoqdan quvvat oladi va tutqichda kuchlanish saqlanib qoladi",
+    "Salt yurishda transformator chulg'amlaridan katta tok o'tib, ular bir necha daqiqada qizib eriydi",
+    "Salt yurishda yoy o'z-o'zidan yonib, ish joyida yong'in chiqaradi",
+    "Salt yurishda tarmoq kuchlanishi ikki barobar oshib ketadi"
+   ],
+   "e": "Salt yurishdagi yo'qotishlar va elektrod tutqichdagi kuchlanish xavfi sababli uzoq tanaffusda manba o'chiriladi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Katta sexda ochiq joyda payvandlash bajarilmoqda. Atrofdagi ishchilarni yoy nurlanishidan himoyalash uchun nima qilinadi?",
+   "a": [
+    "Ish joyi yonmaydigan ko'chma to'siqlar (shirmalar) bilan o'raladi",
+    "Atrofdagilarga oddiy quyosh ko'zoynaklari tarqatiladi",
+    "Payvandlash faqat kechki smenada bajariladi",
+    "Payvandlash toki minimal qiymatgacha kamaytiriladi"
+   ],
+   "e": "Yoy nuri bir necha metrdan ham ko'zni shikastlashi mumkin, shuning uchun ochiq postlar to'siqlar bilan ajratiladi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Alohida drosselli payvandlash transformatorida drossel magnit o'tkazgichidagi havo oralig'i oshirilsa, tok qanday o'zgaradi?",
+   "a": [
+    "Drosselning induktiv qarshiligi kamayib, payvandlash toki ortadi",
+    "Drosselning induktiv qarshiligi ortib, payvandlash toki kamayadi",
+    "Salt yurish kuchlanishi ortib, payvandlash toki o'zgarmaydi",
+    "Tok o'zgarmaydi, faqat yoy kuchlanishi ortadi"
+   ],
+   "e": "Havo oralig'i ortishi magnit qarshilikni oshiradi va induktivlikni kamaytiradi, natijada tok ortadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "5 minutlik siklda yoy 3 minut yonib, 2 minut tanaffus bo'lsa, ishlash davomiyligi (PV) qancha?",
+   "a": [
+    "60 %",
+    "40 %",
+    "67 %",
+    "150 %"
+   ],
+   "e": "PV = 3/(3 + 2)·100 % = 60 %; 40 % tanaffus ulushi, 150 % esa 3/2 nisbati."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Manbaning nominal toki PV = 60 % da 315 A. Uzluksiz ishlashda (PV = 100 %) ruxsat etilgan tok qancha (I2 = I1·√(PV1/PV2))?",
+   "a": [
+    "≈ 244 A",
+    "≈ 189 A",
+    "≈ 407 A",
+    "≈ 525 A"
+   ],
+   "e": "I = 315·√0,6 ≈ 244 A; 189 A ildizsiz 0,6 ga ko'paytirish, 407 A esa nisbatni teskari olish xatosi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash to'g'rilagichlarining aylanuvchi o'zgartgichlarga (generatorlarga) nisbatan afzalligi nimada?",
+   "a": [
+    "Aylanuvchi qismlari yo'q, FIK yuqori, salt yurishda kam energiya sarflaydi va shovqinsiz ishlaydi",
+    "Elektr tarmog'i bo'lmagan dala sharoitida mustaqil ishlay oladi",
+    "Ular faqat o'zgaruvchan tok berib, magnit puflashni butunlay yo'qotadi va har qanday elektrod bilan ishlaydi",
+    "Tarmoq kuchlanishining har qanday o'zgarishiga mutlaqo sezgir emas"
+   ],
+   "e": "To'g'rilagichlar statik qurilma bo'lib, mexanik yo'qotishlarsiz ishlaydi, shu sababli tejamli va ishonchli."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash invertorining massasi va o'lchamlari kichik bo'lishining asosiy sababi nima?",
+   "a": [
+    "Tok yuqori chastotaga o'zgartirilib, transformator yuqori chastotada ishlaydi va uning o'zagi kichik bo'ladi",
+    "Invertorda transformator umuman bo'lmay, to'g'rilangan tarmoq toki to'g'ridan-to'g'ri yoyga beriladi va rostlanadi",
+    "Korpus alyuminiydan yasalib, chulg'amlar o'rniga rezistorlar o'rnatiladi",
+    "Invertor faqat 50 A gacha bo'lgan kichik toklarda ishlashga mo'ljallangan"
+   ],
+   "e": "Transformator o'lchami chastotaga teskari bog'liq, shuning uchun o'n kilogerts chastotada uning massasi keskin kamayadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash manbaini elektr tarmog'iga ulash va undagi nosozliklarni bartaraf etish kim tomonidan bajariladi?",
+   "a": [
+    "Elektrotexnik xodim (elektr montyor); payvandchi faqat payvandlash zanjiri bilan ishlaydi",
+    "Payvandchining o'zi tomonidan, ish boshlashdan oldin, agar u elektr xavfsizligi bo'yicha yo'riqnomadan o'tgan bo'lsa",
+    "Payvandchi yordamchisi tomonidan, usta ruxsati bilan",
+    "Sexdagi har qanday malakali chilangar tomonidan"
+   ],
+   "e": "Tarmoq kuchlanishi bilan ishlash elektr xavfsizligi bo'yicha ruxsatnomasi bor elektrotexnik xodimga yuklatiladi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash paytida elektrod tutqich dastasi qizib ketmoqda. Buning ehtimoliy sababi nima?",
+   "a": [
+    "Elektrod yoki kabel ulanish joyidagi kontakt bo'shab, o'tish qarshiligi ortgan",
+    "Elektrod diametri tok kuchiga nisbatan juda kichik tanlangan",
+    "Payvandchi qisqa yoyda ishlab, yoy kuchlanishi pasaygan",
+    "Manba teskari qutblanishga ulangan"
+   ],
+   "e": "Bo'sh kontaktda o'tish qarshiligi katta bo'lib, unda ajraladigan issiqlik tutqichni qizdiradi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash kabeli sifatida qanday o'tkazgich ishlatiladi?",
+   "a": [
+    "Ko'p tolali mis o'zakli, rezina izolyatsiyali egiluvchan kabel",
+    "Bir tolali alyuminiy o'zakli, qattiq izolyatsiyali montaj simi",
+    "Izolyatsiyasiz po'lat tros yoki armatura",
+    "Ekranlangan koaksial kabel"
+   ],
+   "e": "Egiluvchanlik va katta tok o'tkazish uchun ko'p tolali mis o'zak va pishiq rezina izolyatsiya kerak."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Detalni manbaga ulovchi teskari sim sifatida nimadan foydalanish taqiqlanadi?",
+   "a": [
+    "Bino metall konstruksiyalari, quvurlar va relslar kabi tasodifiy o'tkazgichlardan",
+    "Payvandlash kabeli bilan bir xil kesimdagi maxsus mis kabeldan",
+    "Qisqichi bo'lgan egiluvchan izolyatsiyalangan kabeldan",
+    "Payvandlash stoliga mahkam ulangan mis shinadan"
+   ],
+   "e": "Tasodifiy o'tkazgichlarda ishonchsiz kontaktlar qizib, uchqun va yong'in chiqarishi hamda tokni boshqa joylarga tarqatishi mumkin."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash kabelining kesimini tanlash asosan nimaga bog'liq?",
+   "a": [
+    "Payvandlash tok kuchi va kabel uzunligiga",
+    "Elektrod markasi va qoplama turiga",
+    "Payvandlanadigan metall qalinligiga",
+    "Tok qutblanishi va chok holatiga"
+   ],
+   "e": "Kabel kesimi uning qizimasligi va uzunligi bo'yicha kuchlanish yo'qotilishi ruxsat etilgan chegarada bo'lishi uchun tok va uzunlikka qarab tanlanadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash postida mahalliy so'ruvchi ventilyatsiya qanday joylashtiriladi?",
+   "a": [
+    "Payvandlash joyiga yaqin, aerozol payvandchining nafas zonasiga yetmasdan so'rilib ketadigan qilib",
+    "Kabina shiftida, ish joyidan imkon qadar uzoqroqda, toki so'rg'ich havo oqimi yoyni va gaz himoyasini buzmasin",
+    "Pol sathida, payvandchining orqa tomonida",
+    "Kabinaga kirish eshigi tepasida"
+   ],
+   "e": "Mahalliy so'rg'ich zararli moddalarni hosil bo'lgan joyida ushlab qoladi, shuning uchun manbaga yaqin o'rnatiladi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Elektrogazpayvandchining maxsus kiyimi qanday materialdan tikiladi?",
+   "a": [
+    "Brezent yoki olovbardosh tarkib singdirilgan qalin matodan, cho'ntaklari yopiq qilib",
+    "Sintetik neylon matodan, yengil, havo o'tkazuvchan va terni tez quritadigan bo'lishi uchun",
+    "Rezina qoplamali matodan, suv o'tkazmasligi uchun",
+    "Junli trikotajdan, issiqlik saqlashi uchun"
+   ],
+   "e": "Sintetika uchqundan erib teriga yopishadi, brezent esa uchqun va sachragan metallga chidamli."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Postda faqat UONI-13/45 tipidagi elektrodlar bilan ishlash rejalashtirilgan. Qaysi manba tanlanadi?",
+   "a": [
+    "Tik pasayuvchi xarakteristikali payvandlash to'g'rilagichi",
+    "Ballast reostatsiz qattiq xarakteristikali ko'p postli to'g'rilagich",
+    "Harakatlanuvchi chulg'amli oddiy payvandlash transformatori",
+    "Qattiq xarakteristikali yarim avtomat manbai"
+   ],
+   "e": "Asosiy qoplamali elektrodlar o'zgarmas tok teskari qutblanishda ishlaydi, qo'lda payvandlash esa tik pasayuvchi xarakteristika talab qiladi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Ko'p postli tizimning bir postli tizimga nisbatan asosiy kamchiligi nimada?",
+   "a": [
+    "Ballast reostatlarda energiyaning katta qismi issiqlikka aylanib, tizim FIK past bo'ladi",
+    "Har bir postga alohida manba kerak bo'lib, uskuna narxi ortadi",
+    "Postlar orasidagi masofa kamida 50 m bo'lishi talab etiladi",
+    "Postlarda faqat o'zgaruvchan tokda ishlash mumkin bo'ladi"
+   ],
+   "e": "Reostatlarda kuchlanishning bir qismi so'nadi, natijada elektr energiyasi samarasiz sarflanadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandlash stoliga qo'yiladigan talablardan qaysi biri to'g'ri?",
+   "a": [
+    "Stol yerga ulangan, ustki qismi po'lat plitadan, kichik detallar uchun javon va so'rg'ichga ega bo'ladi",
+    "Stol yog'ochdan yasaladi, ustki qismi esa payvandchini tokdan himoyalovchi elektr izolyatsiyalovchi qatlam bilan qoplanadi",
+    "Stolning ustki qismi rezina bilan qoplanib, detallar sirpanmasligi ta'minlanadi",
+    "Stol shisha tolali plastikdan yasalib, uning ustida payvandlash bajariladi"
+   ],
+   "e": "Po'lat plita detal bilan ishonchli elektr kontakt va yong'in xavfsizligini ta'minlaydi, stol esa yerga ulanadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Bir postli qo'lda yoyli payvandlash posti tarkibiga kiradigan jihozlarni tanlang: 1) payvandlash manbai; 2) elektrod tutqich va payvandlash kabellari; 3) asetilen generatori; 4) payvandlash stoli va mahalliy so'rg'ich; 5) kislorod reduktori; 6) himoya niqobi.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 6",
+    "1, 2, 4, 5",
+    "2, 4, 5, 6"
+   ],
+   "e": "Asetilen generatori va kislorod reduktori gaz payvandlash postining jihozlari hisoblanadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Elektrod tutqichga qo'yiladigan talablarni tanlang: 1) elektrodni turli burchaklarda ishonchli qisishi; 2) dastasi issiqlik va tok o'tkazmaydigan materialdan bo'lishi; 3) elektrodni tez almashtirish imkoniyati; 4) massasi kamida 2 kg bo'lishi; 5) kontakt qismining payvandlashda qizib turishi; 6) nominal tokda qizib ketmasligi.",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 4, 6",
+    "1, 3, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "Tutqich yengil, izolyatsiyalangan, qizimaydigan bo'lishi va elektrodni tez almashtirish hamda turli burchakda qisishga imkon berishi kerak."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Ko'p postli payvandlash tizimiga xos belgilarni tanlang: 1) bitta manbadan bir nechta post ta'minlanadi; 2) manba qattiq tashqi xarakteristikaga ega; 3) har bir post ballast reostat orqali ulanadi; 4) har bir postning o'z transformatori bo'ladi; 5) postlar faqat navbatma-navbat ishlatiladi.",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "e": "Ko'p postli manba qattiq xarakteristikali bo'lib, postlar bir vaqtda ishlaydi, har birining tok kuchi va tushuvchi xarakteristikasi esa ballast reostat bilan hosil qilinadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Manba turini uning ishlash xususiyatiga moslashtiring: 1) payvandlash transformatori; 2) payvandlash to'g'rilagichi; 3) payvandlash o'zgartgichi; 4) payvandlash agregati va a) tarmoqning o'zgaruvchan tokini yarim o'tkazgichli ventillar orqali o'zgarmas tokka aylantiradi; b) tarmoq kuchlanishini payvandlash uchun zarur kuchlanishgacha pasaytirib, o'zgaruvchan tok beradi; c) elektr dvigateli aylantiradigan generatordan o'zgarmas tok oladi; d) ichki yonuv dvigateli aylantiradigan generator bo'lib, tarmoqsiz ishlaydi.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Transformator kuchlanishni pasaytiradi, to'g'rilagich tokni to'g'rilaydi, o'zgartgich va agregat esa generatorni mos ravishda elektr dvigateli yoki ichki yonuv dvigateli bilan aylantiradi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Manbani tok kuchini rostlash usuliga moslashtiring: 1) harakatlanuvchi chulg'amli transformator; 2) alohida drosselli transformator; 3) ko'p postli to'g'rilagich posti; 4) invertorli manba va a) drossel magnit o'tkazgichidagi havo oralig'ini o'zgartirish; b) birlamchi va ikkilamchi chulg'amlar orasidagi masofani o'zgartirish; c) elektron boshqaruv sxemasi parametrlarini o'zgartirish; d) postdagi ballast reostat pog'onalarini almashtirish.",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Har bir manba turida tok magnit sochilish, drossel induktivligi, ballast qarshilik yoki elektron boshqaruv orqali rostlanadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Payvandchi asbobini uning vazifasiga moslashtiring: 1) shlak ko'chiruvchi bolg'a; 2) po'lat cho'tka; 3) universal shablon; 4) zubilo va a) chok va qirralar o'lchamlarini nazorat qilish; b) chok sirti va qirralarni zang va shlak qoldiqlaridan tozalash; c) qotgan shlak qobig'ini chokdan ko'chirish; d) sachragan metall va nuqsonli joylarni kesib olib tashlash.",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Bolg'a shlakni ko'chiradi, cho'tka tozalaydi, shablon o'lchaydi, zubilo esa ortiqcha metallni kesib tashlaydi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Shaxsiy himoya vositasini u himoya qiladigan omilga moslashtiring: 1) svetofiltrli niqob; 2) brezent kostyum; 3) dielektrik gilamcha; 4) respirator va a) payvandlash aerozolidan; b) elektr toki urishidan; c) uchqun va erigan metall sachrashidan; d) yoy nurlanishidan ko'z va yuzni.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Niqob nurlanishdan, kostyum uchqundan, gilamcha tokdan, respirator esa aerozoldan himoyalaydi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Harakatlanuvchi chulg'amli transformatorda tok kuchini oshirishdagi jarayonlarni to'g'ri ketma-ketlikda joylashtiring: 1) payvandlash toki ortadi; 2) rostlash vinti aylantiriladi; 3) magnit sochilish oqimi va induktiv qarshilik kamayadi; 4) chulg'amlar orasidagi masofa kamayadi.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Vint chulg'amni siljitadi, masofa kamayishi sochilish va induktiv qarshilikni kamaytiradi, natijada tok ortadi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Qo'lda payvandlashda chok davomida elektrodni almashtirish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) elektrod qoldig'ini tutqichdan chiqarib, maxsus idishga tashlash; 2) yoyni uzib, kraterni to'ldirish; 3) yangi elektrodni tutqichga qisish; 4) yangi elektrod bilan yoyni krater oldida yoqib, kraterga qaytib chokni davom ettirish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval yoy to'g'ri uziladi, so'ng elektrod almashtiriladi va yoy krater oldida yoqilib, chok uzilishsiz davom ettiriladi."
+  },
+  {
+   "b": "Qo'lda yoyli payvandlash posti jihozlari va asbob-anjomlari",
+   "q": "Shikastlangan elektrod tutqichni almashtirish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) yangi tutqichni kabelga ulab, kontaktni mahkamlash; 2) manbani o'chirish; 3) izolyatsiyani tekshirib, manbani yoqish; 4) eski tutqichni kabeldan ajratish.",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Har qanday almashtirish manba o'chirilgan holda bajariladi, ulanish tekshirilgandan keyingina manba yoqiladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Metallni kislorod oqimida kesish mumkin bo'lishining asosiy shartlaridan biri qaysi?",
+   "a": [
+    "Metallning kislorodda yonish harorati uning erish haroratidan past bo'lishi",
+    "Metallning erish harorati uning oksidlari erish haroratidan past bo'lishi",
+    "Metallning issiqlik o'tkazuvchanligi iloji boricha yuqori bo'lishi",
+    "Metall tarkibida uglerod miqdori 1,5 % dan ko'p bo'lishi"
+   ],
+   "e": "Metall erimasdan oldin kislorodda yonishi kerak, aks holda u eriydi va kesik o'rniga erigan jo'yak hosil bo'ladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Sanitar-texnik tizimlardagi termoplastik (masalan, polipropilen) quvurlarni ulashda ochiq gaz alangasi o'rniga odatda nima qo'llanadi va nima uchun?",
+   "a": [
+    "Issiq havo yoki qizdirilgan asbob, chunki ochiq alanga plastmassani kuydirib, uning parchalanishiga olib keladi",
+    "Kislorod-asetilen alangasi, chunki u plastmassani eng tez va bir tekis eritib, chokni mustahkam va germetik qiladi",
+    "Elektr yoyi, chunki termoplastlar tokni yaxshi o'tkazadi va tez eriydi",
+    "Oksidlovchi alanga, chunki u plastmassa sirtini tozalab, birikishni yaxshilaydi"
+   ],
+   "e": "Termoplastlar 200–300 °C atrofida payvandlanadi, yuqori haroratli ochiq alanga esa ularni kuydiradi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Shisha va kvars buyumlarga ishlov berishda gaz alangasidan foydalanishning afzalligi nimada?",
+   "a": [
+    "Qizdirishni yumshoq va asta boshqarib, termik zarba va yorilishni kamaytirish mumkin",
+    "Alanga materialdan tok o'tkazib, uni ichki hajmidan bir tekis qizdiradi",
+    "Shisha alangada kislorod bilan metall kabi yonib, oksidlari puflab chiqariladi va kesik chizig'i bo'ylab bo'linadi",
+    "Alanga shishani kristall holatga o'tkazib, uning mustahkamligini oshiradi"
+   ],
+   "e": "Mo'rt metallmas materiallar keskin qizdirishda yoriladi, alanga esa qizish tezligini oson boshqarishga imkon beradi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Qo'zg'almas (statsionar) gaz payvandlash posti gaz bilan qanday ta'minlanadi?",
+   "a": [
+    "Markazlashgan gaz quvurlaridan postdagi saqlagich va ventillar orqali",
+    "Faqat post yonida turgan ballonlardan, reduktorsiz",
+    "Post ichiga o'rnatilgan asetilen generatoridan to'g'ridan-to'g'ri",
+    "Boshqa sexdan keltiriladigan ko'chma aravachadagi ballonlardan"
+   ],
+   "e": "Statsionar postlar gaz taqsimlash tarmog'idan ta'minlanadi, har bir post esa o'z saqlagichi orqali ulanadi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Ko'chma gaz payvandlash posti qanday jihozlanadi?",
+   "a": [
+    "Aravachada kislorod va yonuvchi gaz ballonlari reduktorlar, shlanglar va gorelka bilan joylashtiriladi",
+    "Postga ko'p postli payvandlash to'g'rilagichi, ballast reostatlar va elektrod quritish pechi o'rnatiladi",
+    "Post sexning gaz taqsimlash tarmog'iga qattiq po'lat quvur bilan ulanadi",
+    "Postda statsionar asetilen generatori va gazgolder joylashtiriladi"
+   ],
+   "e": "Ko'chma post montaj va ta'mirlash ishlari uchun mo'ljallangan bo'lib, gaz ballonlardan beriladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Kislorod va yonuvchi gaz ballonlari ish o'rnida ochiq olov manbalaridan kamida qancha masofada joylashtiriladi?",
+   "a": [
+    "5 m",
+    "1 m",
+    "10 m",
+    "0,5 m"
+   ],
+   "e": "Ballonlar ochiq olovdan kamida 5 m, isitish asboblaridan esa kamida 1 m uzoqlikda bo'lishi kerak."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Ko'chma asetilen generatori payvandlash joyi va ochiq olov manbalaridan kamida qancha masofada o'rnatiladi?",
+   "a": [
+    "10 m",
+    "3 m",
+    "1 m",
+    "50 m"
+   ],
+   "e": "Generatordan asetilen sizib chiqishi mumkinligi sababli u payvandlash joyidan kamida 10 m uzoqda joylashtiriladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Gaz payvandchi stoli ustiga shamot g'isht terilishining maqsadi nima?",
+   "a": [
+    "Detal ostidan issiqlik olib ketilishini kamaytirish va stolni qizib ketishdan saqlash",
+    "Detalni elektr toki manbaiga ishonchli ulash",
+    "Alanga yonishini barqarorlashtirish va yadroni uzaytirish",
+    "Uchqun va erigan metall tomchilarini o'chirib, ularning stol atrofiga sachrashiga yo'l qo'ymaslik"
+   ],
+   "e": "Olovbardosh g'isht issiqlikni yomon o'tkazadi, shu sababli detal tez qiziydi va stol shikastlanmaydi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Kislorod quvurlari va armaturasini montaj qilishda qaysi talab majburiy hisoblanadi?",
+   "a": [
+    "Quvurlar va armatura moy-yog'lardan tozalangan (yog'sizlantirilgan) bo'lishi",
+    "Quvurlar ichki tomondan korroziyadan himoya uchun moylanishi",
+    "Kislorod quvuri asetilen quvuri bilan bitta umumiy qobiqda yotqizilishi",
+    "Quvurlarning ulanish joylari rezina shlang bo'laklari bilan almashtirilishi"
+   ],
+   "e": "Siqilgan kislorod bilan moy tegishi o'z-o'zidan alangalanish va portlashga olib keladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Asetilen quvurlari va armaturasi uchun mis va misning ulushi yuqori bo'lgan qotishmalar nima uchun ishlatilmaydi?",
+   "a": [
+    "Asetilen mis bilan zarbadan va qizishdan portlaydigan asetilenidlar hosil qiladi",
+    "Mis asetilenni polimerlab, quvurni smola bilan to'ldiradi",
+    "Mis asetilen ta'sirida tez korroziyaga uchrab, quvur teshiladi",
+    "Mis quvurlarda asetilen bosimi ikki barobar oshib ketadi"
+   ],
+   "e": "Mis asetilenidi zarba yoki qizishda o'z-o'zidan portlaydi, shuning uchun asetilen armaturasi po'lat yoki misi kam qotishmalardan tayyorlanadi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Gaz payvandlashning o'ng usulini chap usulga nisbatan qaysi afzalligi tufayli qalin metallar uchun tanlanadi?",
+   "a": [
+    "Alanga tayyor chokka yo'naltirilib, issiqlikdan yaxshi foydalaniladi, unumdorlik yuqori va gaz sarfi kamroq bo'ladi",
+    "Alanga hali payvandlanmagan qirralarni oldindan qizdirib, qalin metallni ham kuydirmasdan bir o'tishda to'liq eritadi",
+    "Qo'shimcha sim alanga oldida harakatlanib, chok tashqi ko'rinishi chiroyli chiqadi",
+    "Payvandchi vannani yaxshi ko'radi va gorelkani tebratish talab qilinmaydi"
+   ],
+   "e": "O'ng usulda alanga vanna va chokni qamrab, metallni sekin sovutadi va qalin metallarda unumdorlikni oshiradi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Chap usulda qalinligi 6 mm po'latni gaz bilan payvandlash uchun qo'shimcha sim diametri d = S/2 + 1 formula bo'yicha qancha?",
+   "a": [
+    "4 mm",
+    "3 mm",
+    "7 mm",
+    "2,5 mm"
+   ],
+   "e": "d = 6/2 + 1 = 4 mm; 3 mm o'ng usul formulasi (d = S/2) bilan olingan natija."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Kam uglerodli po'latni gaz bilan payvandlashda asetilen sarfi 1 mm qalinlikka 120 l/soat. Qalinligi 4 mm list uchun gorelka quvvati (asetilen sarfi) qancha?",
+   "a": [
+    "480 l/soat",
+    "30 l/soat",
+    "124 l/soat",
+    "1920 l/soat"
+   ],
+   "e": "V = 120·4 = 480 l/soat; 30 l/soat bo'lish, 1920 l/soat esa qalinlikni kvadratga ko'tarish xatosi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Qalinroq metallni gaz bilan payvandlashda gorelka mundshtugining metall sirtiga qiyalik burchagi qanday o'zgartiriladi?",
+   "a": [
+    "Kattalashtiriladi: qalinlik ortgani sari burchak oshiriladi",
+    "Kichraytiriladi: qalinlik ortgani sari burchak kamaytiriladi",
+    "O'zgarmaydi: har qanday qalinlikda 45° saqlanadi",
+    "Faqat 90° qilib, gorelka metallga tik tutiladi"
+   ],
+   "e": "Burchak katta bo'lganda alanga issiqligi metallga ko'proq konsentratsiyalanib, qalin metall tezroq qiziydi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Kislorodli kesishda kesgich juda tez surilsa, nima kuzatiladi?",
+   "a": [
+    "Kesuvchi kislorod oqimi orqada qolib, kesikning pastki qismida chala kesilish yuz beradi",
+    "Kesik kengayib ketadi va yuqori qirralar to'liq erib ketadi",
+    "Kislorod sarfi ortib, kesik sirti juda silliq chiqadi",
+    "Kesikning yuqori qismi erib, pastki qismi toza kesiladi"
+   ],
+   "e": "Tezlik oshganda metall butun qalinlik bo'yicha yonib ulgurmaydi va kesik oxirigacha o'tmay qoladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Asetilen o'rnini bosuvchi gazlar (propan-butan, tabiiy gaz) qaysi ishlarda cheklovsiz qo'llanadi va nima uchun?",
+   "a": [
+    "Kislorodli kesish, kavsharlash va qizdirishda, chunki bu ishlarda juda yuqori alanga harorati talab qilinmaydi",
+    "Qalin po'latni payvandlashda, chunki ularning alanga harorati asetilennikidan yuqori va issiqlik konsentratsiyasi katta",
+    "Faqat cho'yanni payvandlashda, chunki ular uglerodlovchi alanga beradi",
+    "Faqat alyuminiy va titanni payvandlashda, chunki ular inert gaz hisoblanadi"
+   ],
+   "e": "O'rinbosar gazlar alangasi asetilennikidan sovuqroq, lekin kesish va kavsharlash uchun yetarli va arzon."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Gaz payvandchi ko'zoynagi svetofiltri qanday tanlanadi?",
+   "a": [
+    "Gorelkaning asetilen sarfiga qarab: sarf ortgani sari zichroq filtr tanlanadi",
+    "Faqat payvandlanadigan metall turiga qarab, gaz sarfidan qat'i nazar",
+    "Payvandchining ko'rish qobiliyatiga qarab, rangsiz oyna bilan",
+    "Barcha ishlar uchun eng to'q filtr bitta qilib tanlanadi"
+   ],
+   "e": "Alanga yorqinligi gorelka quvvatiga bog'liq, shu sababli filtr zichligi asetilen sarfiga ko'ra tanlanadi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Gaz payvandlashda metallni alanganing qaysi qismi bilan qizdirish kerak?",
+   "a": [
+    "Tiklovchi (o'rta) zona bilan, yadro uchidan taxminan 2–6 mm masofada",
+    "Yadro ichi bilan, uni metall sirtiga tegizib",
+    "Mash'al (tashqi zona) uchi bilan, metalldan uzoqroqda",
+    "Yadro asosi bilan, mundshtukka eng yaqin joyida"
+   ],
+   "e": "Tiklovchi zonada harorat eng yuqori (~3150 °C) va muhit metallni oksidlanishdan saqlaydi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Yopiq xonada gaz payvandlash ishlari bajarilganda havo almashinuviga qanday talab qo'yiladi va nima uchun?",
+   "a": [
+    "Umumiy va mahalliy ventilyatsiya ta'minlanadi, chunki alangada azot oksidlari va uglerod oksidi hosil bo'ladi",
+    "Ventilyatsiya o'chiriladi, chunki havo oqimi alangani og'dirib yuboradi",
+    "Faqat bitta deraza ochiladi, chunki alanga mahsulotlari zararsiz",
+    "Xonaga qo'shimcha kislorod beriladi, chunki alanga havo kislorodini sarflab, payvandchining nafas olishi qiyinlashadi"
+   ],
+   "e": "Alanga zararli gazlar hosil qiladi, kislorod bilan boyitilgan havo esa yong'in xavfini keskin oshiradi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Nima uchun yupqa po'lat listlarni gaz bilan payvandlashda yoyli payvandlashga nisbatan deformatsiya kattaroq bo'ladi?",
+   "a": [
+    "Alanga issiqligi kam konsentratsiyalangan bo'lib, qizish zonasi keng va qizdirish uzoqroq davom etadi",
+    "Alanga harorati yoy haroratidan yuqori bo'lib, metall kuchli qizib ketadi",
+    "Gaz payvandlashda metall to'liq erimay, faqat plastik holatda bosim bilan biriktirilib, keyin notekis soviydi",
+    "Alanga detalni sovutib, unda katta harorat farqlarini hosil qiladi"
+   ],
+   "e": "Keng zona qizishi va sekin sovishi kattaroq hajmning kengayib-kirishishiga va deformatsiyaga olib keladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Oddiy kislorodli kesishga yaroqli metallarni tanlang: 1) kam uglerodli po'lat; 2) kulrang cho'yan; 3) alyuminiy; 4) o'rta uglerodli po'lat; 5) mis; 6) yuqori xromli zanglamas po'lat.",
+   "a": [
+    "1, 4",
+    "1, 2, 4",
+    "1, 4, 6",
+    "1, 3, 4"
+   ],
+   "e": "Cho'yan yonmasdan eriydi, alyuminiy va xromli po'lat qiyin eriydigan oksid hosil qiladi, mis esa issiqlikni juda yaxshi o'tkazadi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Gaz payvandlashning yoyli payvandlashga nisbatan afzalliklarini tanlang: 1) yupqa po'lat va kichik diametrli quvurlarni payvandlash qulay; 2) elektr energiyasi talab etilmaydi; 3) issiqlik konsentratsiyasi yuqori va termik ta'sir zonasi tor; 4) cho'yan, mis, latunni payvandlash va kavsharlash qulay; 5) qalin metallarda unumdorlik yuqori; 6) qizdirish tezligini oson boshqarish mumkin.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Gaz alangasi yumshoq va boshqariluvchan, lekin issiqlik konsentratsiyasi past bo'lgani uchun qalin metallarda unumdorlik kam."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Qo'zg'almas gaz payvandlash postining jihozlarini tanlang: 1) shamot g'isht terilgan payvandlash stoli; 2) post saqlagichi va gaz ventillari; 3) mahalliy so'ruvchi ventilyatsiya; 4) payvandlash transformatori; 5) gorelka va shlanglar to'plami; 6) ballast reostat.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Transformator va ballast reostat yoyli payvandlash postiga tegishli."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Gaz alangasida ishlov berish usulini uning mohiyatiga moslashtiring: 1) gaz payvandlash; 2) kavsharlash; 3) eritib qoplash; 4) gaz-alangali metallizatsiya va a) asosiy metall erimasdan, undan past haroratda eriydigan qotishma bilan biriktiriladi; b) detal sirtiga maxsus xossali metall qatlami eritib qoplanadi; c) eritilgan metall kukuni yoki simi gaz oqimi bilan sirtga purkaladi; d) qirralar va qo'shimcha metall eritilib, umumiy vanna orqali biriktiriladi.",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Payvandlashda asosiy metall eriydi, kavsharlashda erimaydi; qoplashda qatlam eritiladi, metallizatsiyada esa zarrachalar purkaladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Alanga turini uning tavsifiga moslashtiring: 1) normal asetilen-kislorod alangasi; 2) oksidlovchi alanga; 3) uglerodlovchi alanga; 4) propan-kislorod alangasi va a) kislorod ortiqcha, yadro qisqargan va o'tkirlashgan, latunni payvandlashda qo'llanadi; b) kislorodning asetilenga nisbati ~1,1–1,2, uglerodli po'latni payvandlash uchun; c) asetilen ortiqcha, yadro chegarasi xira, cho'yan payvandlash va qattiq qotishma qoplashda; d) kislorodning yonuvchi gazga nisbati ~3,5, asosan kesish va kavsharlashda.",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Alanga turi gazlar nisbati bilan belgilanadi va payvandlanadigan metallga qarab tanlanadi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Termik kesish turini uning mohiyatiga moslashtiring: 1) ajratuvchi kislorodli kesish; 2) yuzaki kislorodli kesish; 3) kislorod-flyusli kesish; 4) kislorod nayzasi bilan kesish va a) kesish zonasiga temir kukuni puflanib, qo'shimcha issiqlik beriladi va qiyin eriydigan oksidlar suyultiriladi; b) metall sirtidan ariqcha ko'rinishida qatlam olib tashlanadi; c) kislorod ingichka po'lat quvur orqali berilib, quvurning o'zi yonadi va beton hamda qalin metallni teshadi; d) detal butun qalinligi bo'yicha ikki qismga bo'linadi.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Kislorod-flyusli kesish cho'yan va zanglamas po'latni, kislorod nayzasi esa betonni teshish imkonini beradi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Gaz alangasida ishlov berish usulini uning qo'llanilishiga moslashtiring: 1) alanga bilan tozalash; 2) alanga bilan to'g'rilash; 3) alanga bilan sirtni toblash; 4) mahalliy qizdirish va a) payvandlash deformatsiyalarini mahalliy qizdirib-sovutish orqali bartaraf etish; b) quvurni bukishdan oldin bukiladigan joyni plastik holatga keltirish; c) konstruksiyalarni bo'yashdan oldin zang, okalina va eski bo'yoqdan tozalash; d) sirtni tez qizdirib suvda sovutish orqali qattiqligini oshirish.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Alanga tozalash, to'g'rilash, toblash va quvurlarni bukishdan oldin qizdirish kabi yordamchi ishlarda keng ishlatiladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Kislorodli kesish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) kesuvchi kislorod ventilini ochish; 2) qizdiruvchi alangani yoqib sozlash; 3) kesish boshlanadigan joyni yonish haroratigacha qizdirish; 4) kesgichni kesish chizig'i bo'ylab bir tekis surish.",
+   "a": [
+    "2, 3, 1, 4",
+    "2, 1, 3, 4",
+    "3, 2, 1, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Metall avval yonish haroratigacha qizdiriladi, shundan keyingina kesuvchi kislorod berilib, kesgich suriladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Ko'chma postni ishga tayyorlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) gorelkani yoqish; 2) reduktorni ballonga ulash; 3) ballon ventilini qisqa muddat ochib, shtutserni puflash; 4) shlanglarni reduktor va gorelkaga ulash.",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 4, 2, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Avval shtutser chang va namlikdan puflanadi, so'ng reduktor va shlanglar ulanadi, oxirida gorelka yoqiladi."
+  },
+  {
+   "b": "Metall va metallmas materiallarga gaz alangasida ishlov berish usullari. Gaz payvandchining ish o'rnini tashkil qilish",
+   "q": "Ikki listni gaz bilan payvandlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) gorelkani chok bo'ylab siljitib, qo'shimcha simni vannaga kiritib borish; 2) qirralarni tozalash va yig'ish; 3) chok oxirida kraterni to'ldirib, alangani asta uzoqlashtirish; 4) chok boshini qizdirib, payvandlash vannasini hosil qilish; 5) prixvatkalar qo'yish.",
+   "a": [
+    "2, 5, 4, 1, 3",
+    "2, 4, 5, 1, 3",
+    "5, 2, 4, 1, 3",
+    "2, 5, 1, 4, 3"
+   ],
+   "e": "Tayyorlash va prixvatkalashdan keyin vanna hosil qilinadi, chok bajariladi va krater to'ldirilib, alanga asta olib qochiladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Injektorli gorelkalarning injektorsiz gorelkalarga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Ular past bosimli asetilen bilan, masalan past bosimli generatordan olinganida ham barqaror ishlaydi",
+    "Ular kislorodsiz, faqat havo hisobiga to'liq yonuvchi alanga hosil qiladi",
+    "Injektor gaz tezligini oshirgani uchun ularda teskari zarba umuman yuz bermaydi, hatto uchlik qizib ketganda ham",
+    "Ular faqat yuqori bosimli asetilen bilan ishlab, alanga quvvatini oshiradi"
+   ],
+   "e": "Kislorod oqimi injektorda siyraklanish hosil qilib, past bosimli asetilenni so'rib oladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Injektorsiz (teng bosimli) gorelkaning normal ishlashi uchun qanday shart bajarilishi kerak?",
+   "a": [
+    "Asetilen va kislorod gorelkaga bir-biriga yaqin, o'rtacha bosimlarda berilishi",
+    "Asetilen juda past bosimda, kislorod esa yuqori bosimda berilishi",
+    "Kislorod umuman berilmasdan, asetilen havo bilan aralashishi",
+    "Gorelkaga faqat propan-butan aralashmasi berilishi"
+   ],
+   "e": "Injektorsiz gorelkada so'rish bo'lmaydi, shuning uchun gazlar aralashtirish kamerasiga taxminan teng bosimlarda kiradi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelka uchligining (nakonechnik) raqami nimaga qarab tanlanadi?",
+   "a": [
+    "Payvandlanadigan metallning qalinligi va turiga, ya'ni zarur gaz sarfiga qarab",
+    "Ballondagi gaz bosimiga qarab, metall qalinligidan qat'i nazar",
+    "Ulanadigan shlanglarning uzunligiga qarab",
+    "Payvandlash fazoviy holatiga qarab, qalinlikdan qat'i nazar"
+   ],
+   "e": "Uchlik raqami ortishi bilan gaz sarfi va alanga quvvati ortadi, bu metall qalinligi va issiqlik o'tkazuvchanligiga mos tanlanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelkada teskari zarba (alanganing gorelka ichiga kirishi) yuz bersa, birinchi navbatda nima qilinadi?",
+   "a": [
+    "Darhol asetilen ventili, so'ng kislorod ventili yopiladi va uchlik suvda sovutiladi",
+    "Avval kislorod ventili, so'ng asetilen ventili yopiladi va gorelka havoda sovutiladi",
+    "Kislorod bosimi oshirilib, alanga uchlikdan tashqariga haydab chiqariladi",
+    "Gorelka shlangdan ajratilib, ventillar ochiq holda qoldiriladi"
+   ],
+   "e": "Yonuvchi gaz berilishini to'xtatish alangani so'ndiradi, sovutish esa takroriy zarbaning oldini oladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelka yoqilganda alanga mundshtukdan uzilib, o'chib qolmoqda. Buning ehtimoliy sababi nima?",
+   "a": [
+    "Gaz aralashmasining chiqish tezligi juda katta: bosim ortiqcha yoki uchlik raqami kerakligidan kichik",
+    "Gaz aralashmasining chiqish tezligi alanga tarqalish tezligidan kichik",
+    "Mundshtuk qizib ketgan, uning teshigi kengaygan va aralashma tezligi alanga tarqalish tezligidan pasaygan",
+    "Asetilen ventili yopiq bo'lib, faqat kislorod chiqmoqda"
+   ],
+   "e": "Chiqish tezligi yonish tezligidan ancha katta bo'lsa, alanga mundshtukdan ajralib ketadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Yangi yoki uzoq ishlatilmagan shlanglarni gorelkaga ulashdan oldin nima uchun ular o'z gazi bilan puflanadi?",
+   "a": [
+    "Shlangdagi chang, namlik va havo-gaz aralashmasini chiqarib, teskari zarba va tiqilishning oldini olish uchun",
+    "Shlangni ichki tomondan moylab, uning elastikligini tiklash uchun",
+    "Shlangdagi bosimni ballon bosimigacha oshirib, uning mustahkamligi va germetikligini ish oldidan sinab ko'rish uchun",
+    "Shlangni sovutib, uning qizib ketishining oldini olish uchun"
+   ],
+   "e": "Shlangda qolgan havo yonuvchi gaz bilan portlovchi aralashma hosil qiladi, chang esa uchlik teshiklarini tiqib qo'yadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Teskari ta'sirli reduktorda ballon gazi bosimi reduksiyalovchi klapanga qanday ta'sir qiladi?",
+   "a": [
+    "Klapanni o'rindiqqa bosib, uni yopishga intiladi",
+    "Klapanni o'rindiqdan itarib, uni ochishga intiladi",
+    "Klapanga ta'sir qilmay, faqat ish manometriga uzatiladi",
+    "Membranani bukib, klapanni doim ochiq holatda ushlab turadi"
+   ],
+   "e": "Teskari ta'sirli reduktorda gaz bosimi klapanni yopishga yo'naltirilgan, bu konstruksiya ishonchli va keng tarqalgan."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Ish bosimini oshirish uchun reduktorning rostlash vinti qanday buraladi va natijada nima sodir bo'ladi?",
+   "a": [
+    "Soat strelkasi bo'yicha buraladi: asosiy prujina siqilib, klapan ko'proq ochiladi",
+    "Soat strelkasiga teskari buraladi: asosiy prujina bo'shab, klapan ko'proq ochiladi",
+    "Soat strelkasi bo'yicha buraladi: qaytaruvchi prujina siqilib, klapan yopiladi",
+    "Rostlash vinti emas, ballon ventili ko'proq ochilib bosim oshiriladi"
+   ],
+   "e": "Vint burab kiritilganda asosiy prujina membrana orqali klapanni ochadi va ish kamerasidagi bosim ortadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Ballon reduktoridagi ikki manometr nimani ko'rsatadi?",
+   "a": [
+    "Biri ballondagi (kirish) bosimni, ikkinchisi ish kamerasidagi (chiqish) bosimni",
+    "Biri kislorod bosimini, ikkinchisi asetilen bosimini",
+    "Biri gaz haroratini, boshqasi sarfni l/soat da",
+    "Ikkalasi ham ish bosimini, biri zaxira sifatida"
+   ],
+   "e": "Yuqori bosim manometri ballondagi gaz miqdorini, past bosim manometri esa gorelkaga beriladigan ish bosimini nazorat qiladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Ballon ventilini ochishda payvandchi nima uchun reduktorning old tomonida emas, yon tomonida turishi kerak?",
+   "a": [
+    "Reduktor yoki manometr yorilib ketganda gaz oqimi va bo'laklar zarbasidan saqlanish uchun",
+    "Ventilni ochishda kalitni burash qulayroq bo'lishi va manometr ko'rsatishini yaxshi ko'rish uchun",
+    "Reduktordagi gaz harorati pasayishini kuzatib turish uchun",
+    "Ballonni yiqilishdan qo'l bilan ushlab turish uchun"
+   ],
+   "e": "Ventil keskin ochilganda reduktor gidravlik zarbadan shikastlanishi mumkin, shuning uchun uning qarshisida turish xavfli."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Katta gaz sarfida kislorod reduktori muzlab qoldi. Qanday harakat to'g'ri?",
+   "a": [
+    "Reduktor iliq suv yoki bug' bilan isitiladi; ochiq olov bilan isitish taqiqlanadi",
+    "Reduktor gorelka alangasi bilan qisqa vaqt qizdiriladi",
+    "Reduktor korpusiga bolg'a bilan urib, muz qatlami tushiriladi",
+    "Rostlash vinti oxirigacha burab kiritilib, gaz sarfi oshiriladi"
+   ],
+   "e": "Gaz kengayganda soviydi va namlik muzlaydi; kislorod muhitida ochiq olov yong'in xavfini keskin oshiradi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Qo'l kesgichining gorelkadan asosiy konstruktiv farqi nimada?",
+   "a": [
+    "Qizdiruvchi alanga kanallaridan tashqari, markaziy kanal orqali alohida ventilli kesuvchi kislorod beriladi",
+    "Kesgichda injektor va aralashtirish kamerasi bo'lmaydi, qizdiruvchi gazlar mundshtukdan chiqqach ochiq havoda aralashadi",
+    "Kesgich faqat propan bilan ishlaydi va kislorod talab qilmaydi",
+    "Kesgichda aralashtirish kamerasi bo'lmay, asetilen alohida yonadi"
+   ],
+   "e": "Kesgichda qizdiruvchi alanga va undan mustaqil boshqariladigan kesuvchi kislorod oqimi bo'ladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelkadagi asetilen nippelining rezbasi nima uchun chap qilib tayyorlanadi?",
+   "a": [
+    "Kislorod va asetilen shlanglarini adashtirib ulashga yo'l qo'ymaslik uchun",
+    "Chap rezba mustahkamroq bo'lib, yuqori bosimga chidagani uchun",
+    "Chap rezba teskari zarba alangasini to'xtatgani uchun",
+    "Gaz oqimini burab, uni kislorod bilan yaxshi aralashtirish uchun"
+   ],
+   "e": "Yonuvchi gaz ulanishlari chap rezbali bo'lib, kislorod ulanishlaridan farqlanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Injektorli gorelkada so'rish (injeksiya) mavjudligi qanday tekshiriladi?",
+   "a": [
+    "Asetilen shlangi ajratilib, kislorod ochilganda asetilen nippeliga tekkizilgan barmoq so'rilishni sezishi kerak",
+    "Kislorod shlangi ajratilib, asetilen ventili ochilganda kislorod nippeliga tekkizilgan barmoq gaz chiqishini sezishi kerak",
+    "Gorelka suvli idishga botirilib, ventillar yopiq holda pufakchalar chiqishi kuzatiladi",
+    "Gorelka yoqilib, alanga uzunligi chizg'ich bilan o'lchanadi"
+   ],
+   "e": "To'g'ri ishlaydigan injektor kislorod oqimi hisobiga asetilen kanalida siyraklanish hosil qiladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gaz armaturasi va ulanishlarining germetikligi qanday tekshiriladi?",
+   "a": [
+    "Ulanish joylariga sovunli emulsiya surtilib, pufakchalar paydo bo'lishi bo'yicha",
+    "Ulanish joylariga gugurt alangasi tutilib, alanga og'ishi bo'yicha",
+    "Ulanish joylarini hidlab, gaz hidi bo'yicha",
+    "Ulanish joylariga qo'l tekkizib, sovuq oqim bo'yicha"
+   ],
+   "e": "Ochiq alanga bilan tekshirish portlashga olib kelishi mumkin, sovunli emulsiya esa xavfsiz va aniq usul."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Ish davomida gorelka uchligi qizib ketdi. Uni qanday sovutish kerak?",
+   "a": [
+    "Asetilen ventilini yopib, kislorod ventilini biroz ochiq qoldirgan holda uchlik suvga botiriladi",
+    "Ikkala ventil ham to'liq ochiq holda uchlik suvga botiriladi",
+    "Kislorod ventili yopilib, asetilen ventili ochiq qoldirilgan holda uchlik havoda yoki suvda sovutiladi",
+    "Gorelka o'chirilmasdan alanga quvvati maksimal oshiriladi"
+   ],
+   "e": "Kichik kislorod oqimi gorelka kanallariga suv kirishiga yo'l qo'ymaydi, asetilenni yopish esa yonishni to'xtatadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelka mundshtugining teshigi tiqilib qolsa, u qanday tozalanadi?",
+   "a": [
+    "Mis yoki alyuminiydan yasalgan maxsus yumshoq igna bilan",
+    "Po'lat parma bilan teshikni biroz kattalashtirib",
+    "Mundshtukni detal sirtiga urib, tiqilmani chiqarib",
+    "Kislorod bosimini maksimal oshirib, teshikni puflab"
+   ],
+   "e": "Qattiq asbob teshik shaklini buzadi va alanga shaklini o'zgartiradi, yumshoq igna esa uni shikastlamaydi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelka ventillari yopiq bo'lsa ham reduktorning ish manometri ko'rsatishi asta-sekin ortib bormoqda. Bu nimani bildiradi?",
+   "a": [
+    "Reduksiyalovchi klapan zich yopilmayapti (klapan yoki o'rindiq shikastlangan), reduktor ta'mirga beriladi",
+    "Rostlash prujinasi bo'shagan, vintni yanada burab kiritish kerak",
+    "Ballondagi bosim tushib, ish bosimi avtomatik oshirilmoqda",
+    "Bu reduktorning normal ishlashi bo'lib, ish kamerasidagi gaz harorati asta ortishi bilan bog'liq va xavf tug'dirmaydi"
+   ],
+   "e": "Klapan zich yopilmasa, gaz ish kamerasiga oqib kelaveradi va bosim ballon bosimigacha ko'tarilishi mumkin."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelkaning quvvati qaysi kattalik bilan ifodalanadi?",
+   "a": [
+    "Bir soatdagi asetilen sarfi bilan (l/soat)",
+    "Kislorodning ballondagi bosimi bilan (MPa)",
+    "Alanga yadrosining uzunligi bilan (mm)",
+    "Gorelkaning massasi bilan (kg)"
+   ],
+   "e": "Gorelka va uning uchliklari bir soatda o'tkazadigan asetilen hajmi bo'yicha tavsiflanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Qalinroq metallni kesish uchun kesgichda qanday o'zgartirish kiritiladi?",
+   "a": [
+    "Kattaroq raqamli ichki (kesuvchi) mundshtuk o'rnatilib, kesuvchi kislorod bosimi oshiriladi",
+    "Kichikroq raqamli mundshtuk o'rnatilib, kesuvchi kislorod oqimi ingichkalashtiriladi va bosimi kamaytiriladi",
+    "Faqat asetilen sarfi oshirilib, kesuvchi kislorod o'chiriladi",
+    "Kesgich o'rniga gorelkaning eng katta uchligi o'rnatiladi"
+   ],
+   "e": "Qalin metallni butun qalinlik bo'yicha yondirish uchun kesuvchi kislorod oqimining sarfi va bosimi oshirilishi kerak."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gorelkada teskari zarbaga olib keladigan sabablarni tanlang: 1) mundshtukning qizib ketishi; 2) mundshtuk teshigining tiqilishi; 3) aralashma chiqish tezligining juda katta bo'lishi; 4) mundshtukni metallga juda yaqin tutish; 5) asetilen bosimining me'yordan yuqori bo'lishi; 6) kislorod ventilining to'liq ochilishi.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 4, 6"
+   ],
+   "e": "Teskari zarba aralashma chiqish tezligi alanga tarqalish tezligidan kichik bo'lganda yuz beradi, bunga qizish, tiqilish va metallga yaqin tutish sabab bo'ladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Gaz reduktorining konstruktiv elementlarini tanlang: 1) asosiy (rostlash) prujinasi; 2) qaytaruvchi prujina; 3) membrana; 4) injektor; 5) reduksiyalovchi klapan; 6) aralashtirish kamerasi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "1, 3, 5, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "Injektor va aralashtirish kamerasi gorelkaning qismlari, reduktor esa prujinalar, membrana va klapandan iborat."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Kislorodli kesish sifatiga bevosita ta'sir qiluvchi parametrlarni tanlang: 1) kesuvchi kislorod bosimi va tozaligi; 2) kesish tezligi; 3) qizdiruvchi alanga quvvati; 4) mundshtukdan metallgacha bo'lgan masofa; 5) asetilen reduktori yuqori bosim manometrining shkala chegarasi; 6) kislorod ballonining sig'imi.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 6",
+    "1, 2, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Kesik sifati kislorod oqimi, alanga, tezlik va masofaga bog'liq; manometr shkalasi va ballon sig'imi kesish jarayoniga ta'sir qilmaydi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Injektorli gorelka qismini uning vazifasiga moslashtiring: 1) injektor; 2) aralashtirish kamerasi; 3) mundshtuk; 4) ventillar va a) gazlar sarfini rostlash va berkitish; b) kislorod oqimi bilan siyraklanish hosil qilib, asetilenni so'rib olish; c) gazlarni bir jinsli aralashmaga keltirish; d) yonuvchi aralashmani chiqarib, alanga shakli va barqarorligini ta'minlash.",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Injektor so'radi, kamera aralashtiradi, mundshtuk alanga hosil qiladi, ventillar esa sarfni boshqaradi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Reduktor turini uning belgisiga moslashtiring: 1) kislorod reduktori; 2) asetilen reduktori; 3) propan reduktori; 4) ikki kamerali (ikki pog'onali) reduktor va a) oq korpusli, ballonga tirak vintli xomut bilan biriktiriladi; b) bosimni ikki bosqichda pasaytirib, ish bosimini barqarorroq saqlaydi; c) havorang korpusli, ballonga o'ng rezbali qo'shma gayka bilan biriktiriladi; d) qizil korpusli, ballonga chap rezbali qo'shma gayka bilan biriktiriladi.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Reduktorlar gaz turiga ko'ra rangi va ulanish usuli bilan farqlanadi, ikki pog'onali reduktor esa bosimni barqarorroq saqlaydi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Ashyoni gaz payvandlash postidagi vazifasiga moslashtiring: 1) asetilen generatori; 2) suvli saqlagich; 3) reduktor; 4) gorelka va a) gaz bosimini pasaytirib, uni barqaror saqlaydi; b) teskari zarba alangasini generator yoki quvurga o'tkazmaydi; c) gazlarni aralashtirib, payvandlash alangasini hosil qiladi; d) kalsiy karbid va suvdan asetilen ishlab chiqaradi.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Generator gaz ishlab chiqaradi, saqlagich himoyalaydi, reduktor bosimni boshqaradi, gorelka esa alanga hosil qiladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Kesgich turini uning xususiyatiga moslashtiring: 1) qo'l injektorli kesgichi; 2) mashina kesgichi; 3) kerosin-kislorodli kesgich; 4) kesuvchi qo'shimcha (vstavka) va a) gorelka dastasiga o'rnatilib, uni kesgichga aylantiradi; b) suyuq yoqilg'i bug'larining kislorodda yonishi hisobiga ishlaydi; c) kesish mashinasiga o'rnatilib, mexanik harakatlantiriladi; d) payvandchi qo'lida boshqariladi va injektor prinsipida ishlaydi.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Kesgichlar yoqilg'i turi, boshqarish usuli va konstruksiyasiga ko'ra farqlanadi; vstavka gorelka dastasidan foydalanishga imkon beradi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Injektorli gorelkani yoqish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) asetilen ventilini ochish; 2) kislorod ventilini biroz ochish; 3) chiqayotgan aralashmani yoqish; 4) ventillar bilan alangani normal holatga sozlash.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "1, 3, 2, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval kislorod biroz ochilib injektorda siyraklanish hosil qilinadi, so'ng asetilen ochilib, aralashma yoqiladi va alanga sozlanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Ish tugagach gaz payvandlash ashyolarini o'chirish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) gorelkaning kislorod ventilini yopish; 2) gorelkaning asetilen ventilini yopish; 3) ballon ventillarini yopish; 4) reduktor rostlash vintlarini bo'shatish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 1, 4, 3",
+    "3, 2, 1, 4"
+   ],
+   "e": "Alanga asetilenni yopish bilan so'ndiriladi, so'ng kislorod yopiladi, keyin ballonlar berkitilib, reduktor prujinalari bo'shatiladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan ashyolar",
+   "q": "Kislorodning ballondan alangagacha o'tish yo'lidagi ashyolarni to'g'ri ketma-ketlikda joylashtiring: 1) gorelka injektori; 2) ballon ventili; 3) reduktor; 4) shlang; 5) aralashtirish kamerasi; 6) mundshtuk.",
+   "a": [
+    "2, 3, 4, 1, 5, 6",
+    "2, 4, 3, 1, 5, 6",
+    "3, 2, 4, 1, 5, 6",
+    "2, 3, 4, 5, 1, 6"
+   ],
+   "e": "Gaz ventildan reduktorga, shlang orqali gorelka injektoriga, so'ng aralashtirish kamerasi va mundshtukka o'tadi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Sv-08G2S payvandlash simi markasiga ko'ra uning tarkibi qanday?",
+   "a": [
+    "~0,08 % C, ~2 % Mn, ~1 % gacha Si",
+    "~8 % C, ~2 % Mn va ~2 % Si",
+    "~0,8 % C, ~2 % Si, ~1 % gacha Mn",
+    "~0,08 % C, ~2 % Si, ~1 % gacha Mn"
+   ],
+   "e": "\"Sv\" — payvandlash simi, 08 — uglerod yuzdan bir ulushlarda, G2 — ~2 % marganets, S — ~1 % gacha kremniy."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Sv-08A simi markasining oxiridagi \"A\" harfi nimani bildiradi?",
+   "a": [
+    "Oltingugurt va fosfor miqdori kamaytirilgan, yuqori sifatli po'lat ekanini",
+    "Markada azot qo'shilganini anglatishini",
+    "Simda alyuminiy kislorodsizlantiruvchi sifatida borligini",
+    "Sim faqat avtomatik va yarim avtomatik payvandlash uchun mo'ljallangan, gaz payvandlashda ishlatilmasligini"
+   ],
+   "e": "Marka oxiridagi A zararli qo'shimchalar kamaytirilganini bildiradi; markaning o'rtasidagi A esa po'latlarda azotni ifodalaydi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Kam uglerodli po'latni gaz bilan payvandlashda qo'shimcha material sifatida odatda nima ishlatiladi?",
+   "a": [
+    "Sv-08, Sv-08A tipidagi kam uglerodli payvandlash simi",
+    "Sv-12X13 tipidagi xromli zanglamas sim",
+    "M1 markali mis sim",
+    "SvAK5 markali alyuminiy-kremniyli sim"
+   ],
+   "e": "Qo'shimcha sim tarkibi asosiy metallga yaqin bo'lishi kerak, kam uglerodli po'lat uchun esa Sv-08 tipidagi simlar qo'llanadi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Kulrang cho'yanni gaz bilan payvandlashda qo'shimcha material sifatida nima ishlatiladi?",
+   "a": [
+    "Kremniy miqdori oshirilgan cho'yan chiviqlar",
+    "Kam uglerodli po'lat sim",
+    "Mis yoki latun sim",
+    "Alyuminiy-kremniyli sim"
+   ],
+   "e": "Kremniy uglerodning grafit ko'rinishida ajralishiga yordam berib, chokda oq (qattiq) cho'yan hosil bo'lishining oldini oladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Sv-04X19N9 simining tarkibi va qo'llanish sohasi qaysi?",
+   "a": [
+    "~0,04 % C, ~19 % Cr, ~9 % Ni; xrom-nikelli zanglamas po'latlar uchun",
+    "~0,4 % C, ~19 % Cr, ~9 % Ni; uglerodli asbobsozlik po'latlari uchun",
+    "~0,04 % C, ~19 % Ni, ~9 % Cr; nikel qotishmalari uchun",
+    "~4 % C, ~19 % Cr, ~9 % Ni; kulrang cho'yan uchun"
+   ],
+   "e": "Sondan keyingi harf element, undan keyingi son uning foizini bildiradi: X — xrom, N — nikel."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Alyuminiyni gaz bilan payvandlashda flyus nima uchun majburiy?",
+   "a": [
+    "Al2O3 pardasi (~2050 °C) metalldan ancha yuqori haroratda eriydi, flyus uni oson eriydigan shlakka o'tkazadi",
+    "Flyus alyuminiyning erish haroratini oshirib, suyuq vannaning oqib ketishiga va kuyib teshilishga yo'l qo'ymaydi",
+    "Alyuminiy alangada yonib ketadi, flyus esa uni yonishdan butunlay saqlaydi",
+    "Flyus chokni uglerod bilan to'yintirib, uning mustahkamligini oshiradi"
+   ],
+   "e": "Alyuminiy ~660 °C da eriydi, qiyin eriydigan oksid pardasi esa metall birikishiga to'sqinlik qiladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Sanoatda texnik kislorod asosan qanday usulda olinadi?",
+   "a": [
+    "Havoni chuqur sovutib suyultirish va rektifikatsiya qilish orqali",
+    "Suvni elektroliz qilish orqali",
+    "Kalsiy karbidni suv bilan parchalash orqali",
+    "Kaliy permanganatni qizdirib parchalash orqali"
+   ],
+   "e": "Suyuq havodan azot (−196 °C) va kislorod (−183 °C) qaynash haroratlari farqi asosida ajratiladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Sig'imi 40 l bo'lgan ballonda 15 MPa (150 kgf/sm²) bosimdagi kislorod normal sharoitda taxminan qancha hajmni egallaydi?",
+   "a": [
+    "≈ 6 m³",
+    "≈ 0,6 m³",
+    "≈ 60 m³",
+    "≈ 0,27 m³"
+   ],
+   "e": "V ≈ 40 l·150 = 6000 l = 6 m³; 0,27 m³ sig'imni bosimga bo'lish xatosi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Texnik kislorodning 1-navi tozaligi kamida qancha bo'lishi kerak?",
+   "a": [
+    "99,7 %",
+    "99,5 %",
+    "99,2 %",
+    "95,0 %"
+   ],
+   "e": "Texnik kislorod 1-navda 99,7 %, 2-navda 99,5 %, 3-navda 99,2 % tozalikda ishlab chiqariladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Kesish uchun ishlatiladigan kislorod tozaligi 99,5 % dan 98 % gacha pasaysa, nima kuzatiladi?",
+   "a": [
+    "Kesish tezligi pasayadi, kislorod sarfi ortadi va kesik sifati yomonlashadi",
+    "Kesish tezligi ortadi, lekin kislorod sarfi ham sezilarli ortadi",
+    "Faqat qizdiruvchi alanga harorati ortib, kesik sifati yaxshilanadi",
+    "Kesik sifati yaxshilanib, faqat boshlang'ich qizdirish vaqti uzayadi"
+   ],
+   "e": "Aralashma gazlar metall yonishini sekinlashtiradi, shuning uchun kislorod tozaligi kesish samaradorligini belgilaydi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Gaz alangasida ishlov berishda kislorodning asosiy vazifasi nima?",
+   "a": [
+    "Yonuvchi gaz yonishini jadallashtirib yuqori haroratli alanga hosil qilish va kesishda metallni yondirish",
+    "Payvandlash vannasini atrof havodan himoyalab, azot va vodorod yutilishi hamda oksidlanishning oldini olish va chok sifatini oshirish",
+    "Alangani sovutib, uning haroratini metall erish haroratiga moslash",
+    "Chok metalini legirlab, uning mustahkamligini oshirish"
+   ],
+   "e": "Toza kislorodda yonish havodagiga nisbatan tez va yuqori haroratda kechadi, kesishda esa metall aynan kislorodda yonadi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Asetilen qanday sharoitda tashqi kislorodsiz ham portlab parchalanishi mumkin?",
+   "a": [
+    "Bosimi taxminan 0,15 MPa dan va harorati 450–500 °C dan yuqori bo'lganda",
+    "Bosimi 0,01 MPa dan past bo'lganda, istalgan haroratda",
+    "Harorati 50 °C dan oshganda, bosimdan qat'i nazar",
+    "Faqat suv bilan to'g'ridan-to'g'ri aralashganda"
+   ],
+   "e": "Asetilen endotermik birikma bo'lib, yuqori bosim va haroratda uglerod va vodorodga portlash bilan parchalanadi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Ballonda asetilen nima uchun g'ovak massaga shimdirilgan asetonda eritilgan holda saqlanadi?",
+   "a": [
+    "Erigan asetilen yuqori bosimda ham xavfsiz bo'ladi, g'ovak massa esa parchalanish portlashining tarqalishini to'xtatadi",
+    "Aseton asetilenni sovutib, uni suyuq holatga o'tkazadi va hajmini keskin kamaytiradi, bu ballonga ko'proq gaz sig'dirishga imkon beradi",
+    "G'ovak massa asetilendagi namlik va zararli qo'shimchalarni yutib, uni tozalaydi",
+    "Aseton asetilenning alanga haroratini oshirib, payvandlash unumdorligini ko'taradi"
+   ],
+   "e": "Asetonda eritilgan va kapillyarlarga taqsimlangan asetilen erkin gaz holatidagidan ancha barqaror."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Propan-butanning po'latni payvandlashda asetilenga nisbatan asosiy kamchiligi nimada?",
+   "a": [
+    "Alanga harorati pastroq va issiqlik konsentratsiyasi kam bo'lib, po'latni payvandlash unumdorligi past",
+    "Narxi asetilendan bir necha barobar yuqori bo'lib, tejamsiz",
+    "Ballonda asetilendan ancha yuqori bosimda saqlanib, portlash xavfi katta va maxsus yuqori bosimli shlanglar talab qilinadi",
+    "Alangasi ko'rinmas bo'lib, uni sozlash mumkin bo'lmaydi"
+   ],
+   "e": "Propan alangasi asetilen alangasidan taxminan 400 °C sovuqroq, shuning uchun u ko'proq kesish va kavsharlashda ishlatiladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Propan-butan sizib chiqqanda nima uchun ayniqsa xavfli hisoblanadi?",
+   "a": [
+    "Havodan og'ir bo'lib, chuqur, yerto'la va quduqlarda to'planib, portlovchi aralashma hosil qiladi",
+    "Havodan yengil bo'lib, shift ostida to'planadi va elektr yoritgichlar uchqunidan alangalanib portlaydi",
+    "Kislorod bilan aralashmasdan ham o'z-o'zidan portlaydi",
+    "Suvda yaxshi erib, kanalizatsiya orqali tarqaladi"
+   ],
+   "e": "Og'ir gaz past joylarda uzoq vaqt saqlanib qoladi, shuning uchun bunday joylarda propan bilan ishlash alohida ehtiyotkorlik talab qiladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Misni gaz bilan payvandlash uchun qo'shimcha simga fosfor yoki kremniy kiritilishining maqsadi nima?",
+   "a": [
+    "Vannani kislorodsizlantirib, chokda g'ovak va mo'rtlik paydo bo'lishining oldini olish",
+    "Misning issiqlik o'tkazuvchanligini kamaytirib, vannani qizdirishni tezlashtirish va gaz sarfini qisqartirish",
+    "Chokni qattiqlashtirib, uni toblanishga moyil qilish",
+    "Sim erish haroratini misnikidan yuqori qilish"
+   ],
+   "e": "Mis oksidi Cu2O chokni mo'rt qiladi, fosfor va kremniy esa uni qaytarib, sof chok olishga yordam beradi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Normal alangada kislorodning asetilenga nisbati 1,15 ga teng. Asetilen sarfi 400 l/soat bo'lsa, kislorod sarfi qancha?",
+   "a": [
+    "460 l/soat",
+    "348 l/soat",
+    "1000 l/soat",
+    "600 l/soat"
+   ],
+   "e": "V(O2) = 1,15·400 = 460 l/soat; 1000 l/soat to'liq yonish uchun nazariy 2,5 hajm bo'yicha hisob."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Asetilenning to'liq yonishi uchun 1 hajmiga 2,5 hajm kislorod kerak. Normal alangada bu kislorod qanday ta'minlanadi?",
+   "a": [
+    "Taxminan 1–1,2 hajmi ballondan beriladi, qolgan ~1,5 hajmi atrof havodan olinadi",
+    "To'liq 2,5 hajm ballondan beriladi, havo kislorodi ishtirok etmaydi",
+    "Taxminan 1,5 hajmi ballondan, 1 hajmi atrof havodan olinadi",
+    "To'liq 2,5 hajm atrof havodan olinadi, ballon kislorodi faqat kesishda kerak"
+   ],
+   "e": "Yonishning birinchi bosqichi ballon kislorodi hisobiga yadro yaqinida, ikkinchi bosqichi esa mash'alda havo kislorodi hisobiga kechadi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Gaz payvandlashda kukunsimon flyus qanday qo'llaniladi?",
+   "a": [
+    "Qirralar va qo'shimcha simga surtiladi yoki qizdirilgan sim uchi flyusga botirib olinadi",
+    "Chok to'liq sovigandan keyin uning sirtiga sepiladi",
+    "Ballondagi kislorodga oldindan aralashtirib beriladi",
+    "Elektrod qoplamasi kabi simga presslab qoplanadi va sim payvandlash vannasiga shu holda kiritiladi"
+   ],
+   "e": "Flyus payvandlash zonasiga qizdirilgan sim yoki qirralar orqali kiritilib, vannada oksidlarni eritadi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Metallni kesishda kerosin bug'larini yonuvchi sifatida qo'llashning afzalligi nimada?",
+   "a": [
+    "Suyuq yoqilg'i arzon va tashishda qulay bo'lib, gaz ballonlari yoki generator talab etilmaydi",
+    "Kerosin bug'larining kislorodli alangasi asetilen alangasidan yuqori harorat beradi va qizdirish tezlashadi",
+    "Kerosin kesuvchi kislorod sarfini butunlay yo'qotadi",
+    "Kerosin bug'lari zararsiz bo'lib, ventilyatsiya talab etilmaydi"
+   ],
+   "e": "Kerosin-kislorodli kesish olis va qiyin joylarda gaz yetkazish muammosini hal qiladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Gaz payvandlash flyuslariga qo'yiladigan talablarni tanlang: 1) erish harorati asosiy metallnikidan past bo'lishi; 2) oksidlarni eritib, oson eriydigan shlak hosil qilishi; 3) shlak zichligi metallnikidan kichik bo'lib, sirtga qalqib chiqishi; 4) chok metalini kimyoviy legirlashi; 5) chokdan oson ajralishi; 6) yuqori qovushqoqlikka ega bo'lishi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Flyus oksidlarni eritib, suyuq va yengil shlak hosil qilishi va oson tozalanishi kerak; uning vazifasi legirlash emas."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Asetilenga xos xossalarni tanlang: 1) havodan biroz yengil; 2) havo bilan keng chegaralarda portlovchi aralashma hosil qiladi; 3) texnik asetilen qo'shimchalar tufayli o'tkir hidga ega; 4) suyultirilgan holda yuqori bosimda xavfsiz saqlanadi; 5) kislorod bilan yonuvchi gazlar orasida eng yuqori alanga haroratini beradi; 6) kalsiy karbid bilan suv reaksiyasida issiqlik yutilishi bilan hosil bo'ladi.",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Asetilenni suyultirish xavfli, karbid bilan suv reaksiyasi esa ko'p issiqlik ajralishi bilan kechadi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Kislorodga oid to'g'ri fikrlarni tanlang: 1) kislorod o'zi yonmaydi, lekin yonishni keskin jadallashtiradi; 2) kislorod bilan boyitilgan kiyim uchqundan oson alangalanadi; 3) kislorod havodan yengil; 4) kislorod rangsiz va hidsiz gaz; 5) kislorod −183 °C da suyuqlikka aylanadi; 6) kislorod inert gaz bo'lib, himoya muhiti sifatida ishlatiladi.",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Kislorod havodan og'ir va kuchli oksidlovchi, shuning uchun u himoya gazi bo'la olmaydi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Payvandlash simi markasidagi harfni u ifodalaydigan legirlovchi elementga moslashtiring: 1) G; 2) S; 3) M; 4) D va a) mis; b) molibden; c) kremniy; d) marganets.",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "G — marganets, S — kremniy, M — molibden, D — mis; D harfi mis uchun qabul qilingan."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Gaz bilan payvandlanadigan metallni odatda qo'llaniladigan flyusga moslashtiring: 1) mis va latun; 2) kulrang cho'yan; 3) alyuminiy; 4) kam uglerodli po'lat va a) xlorid-ftoridli tuzlar (KCl, NaCl, LiCl, NaF) asosidagi flyus; b) bura va bor kislotasi asosidagi flyus; c) odatda flyussiz payvandlanadi; d) bura bilan natriy karbonat va bikarbonat aralashmasi.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Flyus tarkibi metall oksidlari tabiatiga mos tanlanadi; kam uglerodli po'latda oksidlar alanga ostida o'zi suyuq shlak hosil qiladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Yonuvchi gazni uning olinishi yoki saqlanishiga moslashtiring: 1) asetilen; 2) propan-butan; 3) tabiiy gaz (metan); 4) vodorod va a) postlarga shahar gaz tarmog'i quvurlaridan beriladi; b) suyultirilgan holda ballonda saqlanib, bug'lanib gazga aylanadi; c) suvni elektroliz qilib olinadi, alangasi deyarli ko'rinmaydi; d) kalsiy karbidni suv bilan parchalab olinadi.",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Asetilen karbiddan, vodorod elektrolizdan olinadi, propan suyultirilgan holda, tabiiy gaz esa quvurlar orqali yetkaziladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Yonuvchi gazlarni kislorod bilan aralashmadagi alanga harorati ortib borish tartibida joylashtiring: 1) asetilen; 2) propan-butan; 3) tabiiy gaz (metan).",
+   "a": [
+    "3, 2, 1",
+    "2, 3, 1",
+    "3, 1, 2",
+    "1, 2, 3"
+   ],
+   "e": "Metan alangasi ~2000–2200 °C, propan ~2700–2800 °C, asetilen esa ~3100–3200 °C haroratga ega."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Havodan kislorod olish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) gazsimon kislorodni kompressor bilan ballonlarga to'ldirish; 2) havoni siqish va namlik hamda karbonat angidriddan tozalash; 3) suyuq havoni rektifikatsiya qilib, kislorodni ajratish; 4) havoni chuqur sovutib suyultirish.",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Havo avval siqilib tozalanadi, so'ng suyultiriladi, rektifikatsiyada ajratiladi va kislorod ballonlarga to'ldiriladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Kulrang cho'yan detaldagi yoriqni gaz bilan payvandlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) detalni oldindan qizdirish; 2) nuqsonli joyni ochib, qirralarni tayyorlash; 3) uglerodlovchi alangada flyus va cho'yan chiviq bilan payvandlash; 4) detalni sekin sovutish.",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Yoriq avval ochiladi, so'ng detal qizdiriladi, payvandlanadi va oq cho'yan hamda yoriq hosil bo'lmasligi uchun sekin sovutiladi."
+  },
+  {
+   "b": "Gaz alangasida payvandlash uchun qo'shimcha sim, flyuslar, yonuvchi gazlar, kislorod",
+   "q": "Alyuminiy detallarni gaz bilan payvandlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) flyus qoldiqlarini issiq suv va cho'tka bilan yuvish; 2) qirralarni yog'sizlantirib, oksid pardasidan tozalash; 3) flyusni qirralar va simga surtish; 4) payvandlash.",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Tozalangan qirralarga flyus surtilib payvandlanadi, so'ng korroziya chaqiruvchi flyus qoldiqlari yuvib tashlanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Kalsiy karbidning suv bilan reaksiyasi qaysi tenglama bilan ifodalanadi?",
+   "a": [
+    "CaC2 + 2H2O → C2H2 + Ca(OH)2 + issiqlik",
+    "CaC2 + H2O → C2H2 + CaO − issiqlik",
+    "CaC2 + 2H2O → CH4 + CaCO3 + issiqlik",
+    "CaC2 + N2 → CaCN2 + C"
+   ],
+   "e": "Karbid suv bilan parchalanib asetilen va kalsiy gidroksid (ohak suti) hosil qiladi, reaksiya kuchli ekzotermik."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Kalsiy karbid sanoatda qanday olinadi?",
+   "a": [
+    "So'ndirilmagan ohak (CaO) va koksni elektr pechlarida juda yuqori haroratda eritib",
+    "Ohaktoshni suvda eritib, eritmani bug'latish orqali",
+    "Asetilenni metall kalsiy bilan reaksiyaga kiritib",
+    "Gipsni ko'mir bilan aralashtirib, havoda yoqish orqali"
+   ],
+   "e": "CaO + 3C → CaC2 + CO reaksiyasi 1900 °C dan yuqori haroratda elektr yoyli pechlarda amalga oshiriladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "1 kg texnik karbiddan amalda 250 l asetilen olinadi. Gorelka 500 l/soat sarflasa, 4 soatlik uzluksiz ish uchun qancha karbid kerak?",
+   "a": [
+    "8 kg",
+    "2 kg",
+    "4 kg",
+    "0,125 kg"
+   ],
+   "e": "Jami sarf 500·4 = 2000 l, karbid 2000/250 = 8 kg; 2 kg bir soatlik ehtiyoj."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Generatorda karbidni parchalash uchun nazariy zarur bo'lganidan ancha ko'p suv ishlatiladi. Buning sababi nima?",
+   "a": [
+    "Reaksiya issiqligini olib ketib, asetilenning qizib parchalanishi va polimerlanishining oldini olish uchun",
+    "Suv reaksiyada to'liq sarflanib, asetilen tozaligini oshirishi uchun",
+    "Ortiqcha suv karbid bo'laklarini yiriklashtirib, reaksiyani tezlashtirishi va gaz chiqishini oshirishi uchun",
+    "Suv asetilen bosimini 1,5 MPa gacha ko'tarishi uchun"
+   ],
+   "e": "Reaksiyada ko'p issiqlik ajraladi, uni ortiqcha suv yutadi va gaz xavfsiz haroratda qoladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Past bosimli asetilen generatorlari qanday bosimgacha ishlaydi?",
+   "a": [
+    "0,01 MPa gacha",
+    "0,15–0,2 MPa",
+    "1,5 MPa gacha",
+    "0,5–0,7 MPa"
+   ],
+   "e": "Past bosimli generatorlar 0,01 MPa (0,1 kgf/sm²) gacha bosimda asetilen beradi va injektorli gorelkalar bilan ishlaydi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Generatordan chiqqan karbid ili (ohak suti) qanday utilizatsiya qilinadi?",
+   "a": [
+    "Maxsus il chuqurlariga to'kiladi; tindirilgandan keyin qurilishda ohak sifatida ishlatilishi mumkin",
+    "Kanalizatsiya tarmog'iga suv bilan aralashtirib to'kiladi",
+    "Ochiq yerga sepilib, quyoshda quritiladi",
+    "Generatorda qoldirilib, keyingi zaryadda karbid bilan qayta ishlatiladi, chunki u reaksiyani sekinlashtirib sovutadi"
+   ],
+   "e": "Il tarkibida asetilen qoldig'i bo'ladi va u kanalizatsiyada portlovchi aralashma hosil qilishi mumkin."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Generator unumdorligi 1,25 m³/soat. Har biri 450 l/soat sarflaydigan nechta gorelkani bir vaqtda ta'minlay oladi?",
+   "a": [
+    "2 ta",
+    "3 ta",
+    "1 ta",
+    "4 ta"
+   ],
+   "e": "1250/450 ≈ 2,78, ya'ni to'liq ta'minlanadigan gorelkalar soni 2 ta; 3 ta deb yaxlitlash generatorni o'ta yuklaydi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Ballondagi asetilenning generator asetileniga nisbatan afzalligi nimada?",
+   "a": [
+    "Gaz toza va quruq, bosimi barqaror, ish joyida karbid va il bilan ishlash talab etilmaydi",
+    "Ballon asetileni generator asetilenidan bir necha barobar arzon",
+    "Ballon asetileni past bosimda bo'lgani uchun faqat injektorsiz gorelkalarda xavfsiz ishlatiladi",
+    "Ballon asetileni alangasining harorati generator asetilenidan 1000 °C yuqori"
+   ],
+   "e": "Erigan asetilen tozalangan va quritilgan bo'ladi, ballon esa ko'chma ishlar uchun qulay."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Suzuvchi qo'ng'iroqli gazgolderda asetilen bosimi nima bilan belgilanadi?",
+   "a": [
+    "Qo'ng'iroqning massasi (og'irligi) bilan",
+    "Gazgolderdagi suv harorati bilan",
+    "Savatdagi karbid miqdori bilan",
+    "Ulangan gorelka quvvati bilan"
+   ],
+   "e": "Qo'ng'iroq gaz ustida suzib turadi va uning og'irligi gazgolderdagi bosimni deyarli o'zgarmas ushlab turadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Postlarda katta kislorod sarfi talab qilinganda ballonlardan qanday foydalaniladi?",
+   "a": [
+    "Bir nechta ballon rampaga (kollektorga) birlashtirilib, umumiy reduktor orqali gaz beriladi",
+    "Ballonlar bir-biriga ketma-ket shlang bilan ulanib, oxirgisiga reduktor o'rnatiladi",
+    "Bitta ballon reduktori maksimal ochilib, ish bosimi oshiriladi",
+    "Ballonlar isitilib, ulardagi gaz bosimi ko'tariladi"
+   ],
+   "e": "Rampa bir vaqtda bir nechta ballondan gaz olishga va ularni navbat bilan almashtirishga imkon beradi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Nima uchun bitta asetilen ballonidan juda katta sarfda gaz olish tavsiya etilmaydi?",
+   "a": [
+    "Katta sarfda asetilen bilan birga aseton ham chiqib ketadi, shuning uchun bir nechta ballon ulanadi",
+    "Katta sarfda ballon qizib ketib, asetilen o'z-o'zidan yonadi",
+    "Katta sarfda ballondagi bosim keskin tushib, reduktor membranasi yirtiladi va ballon ventili ishdan chiqadi",
+    "Katta sarfda ballondagi g'ovak massa suyuqlanib, ventilni tiqib qo'yadi"
+   ],
+   "e": "Asetilen asetondan cheklangan tezlikda ajraladi, katta sarfda esa aseton bug'lari va tomchilari gorelkaga o'tadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Ko'chma generator unumdorligi ulangan gorelka sarfidan kam bo'lsa, nima kuzatiladi?",
+   "a": [
+    "Bosim pasayib, alanga quvvati kamayadi va aralashma tezligi pasayishi sababli teskari zarba xavfi ortadi",
+    "Generatorda gaz yetishmagani sababli bosim keskin ortib, saqlovchi membrana yorilib ketadi va gaz atmosferaga chiqadi",
+    "Alanga quvvati ortib, gorelka uchligi kengayadi",
+    "Generatordagi suv qaynab, asetilen tozaligi oshadi"
+   ],
+   "e": "Gaz yetishmasa uchlikdan chiqish tezligi kamayadi, bu esa alanganing gorelka ichiga kirishiga sharoit yaratadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Propan-butan ballonidan katta sarfda gaz olinganda ballon sirti sovib, qirov bilan qoplanadi. Buning sababi nima?",
+   "a": [
+    "Suyuq propanning bug'lanishi uchun issiqlik sarflanib, ballon va undagi suyuqlik soviydi",
+    "Ballonda bosim keskin ortib, gaz kristallanadi",
+    "Propan ballon devori bilan kimyoviy reaksiyaga kirib, issiqlik yutadi",
+    "Reduktor muzlab, sovuqlik ballonga uzatiladi"
+   ],
+   "e": "Bug'lanish issiqlik yutadigan jarayon bo'lib, katta sarfda bug'lanish va sovish jadallashadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "CaC2 ning molyar massasi 64 g/mol. 1 kg toza karbiddan normal sharoitda nazariy jihatdan qancha asetilen olinadi (1 mol gaz = 22,4 l)?",
+   "a": [
+    "≈ 350 l",
+    "≈ 22,4 l",
+    "≈ 2,86 l",
+    "≈ 1434 l"
+   ],
+   "e": "n = 1000/64 ≈ 15,6 mol, V = 15,6·22,4 ≈ 350 l; 1434 l molyar massani 22,4 ga ko'paytirish xatosi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Statsionar asetilen generatorlari qayerga o'rnatiladi?",
+   "a": [
+    "Alohida, yaxshi shamollatiladigan va portlash xavfi hisobga olingan maxsus binoga (asetilen stansiyasiga)",
+    "Payvandlash sexining markaziga, gaz quvurlari qisqa bo'lishi va bosim yo'qolmasligi uchun postlarga yaqinroq joyga",
+    "Binoning yerto'lasiga, yong'indan himoyalangan joyga",
+    "Ochiq maydonda bevosita payvandlash postlari yoniga"
+   ],
+   "e": "Statsionar generatorlar portlash xavfi yuqori bo'lgani uchun asosiy ishlab chiqarish binolaridan ajratilgan holda joylashtiriladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Kalsiy karbid saqlangan baraban ochiq qolib ketdi. Qanday xavf yuzaga keladi?",
+   "a": [
+    "Havo namligi bilan karbid reaksiyaga kirib asetilen ajraladi va baraban ichida portlovchi aralashma hosil bo'ladi",
+    "Karbid havo kislorodi bilan sekin oksidlanib yonadi, baraban qizib ketadi va undagi karbid kalsiy oksidiga aylanadi",
+    "Karbid havodagi azot bilan zaharli gaz hosil qiladi",
+    "Karbid havoda suyuqlanib, barabandan oqib chiqadi"
+   ],
+   "e": "Nam havo bilan sekin reaksiya natijasida asetilen to'planadi, karbid esa sifatini yo'qotadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Texnik karbid tarkibida ~80 % CaC2 bor. Toza CaC2 dan nazariy 372 l/kg asetilen chiqsa, 1 kg texnik karbiddan nazariy qancha asetilen chiqadi?",
+   "a": [
+    "≈ 298 l",
+    "≈ 372 l",
+    "≈ 465 l",
+    "≈ 74 l"
+   ],
+   "e": "372·0,8 ≈ 298 l; 465 l 0,8 ga bo'lish, 74 l esa qo'shimchalar ulushiga ko'paytirish xatosi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Generatorda karbidning suv bilan reaksiyasi tezligi asosan nimaga bog'liq?",
+   "a": [
+    "Karbid granulalarining o'lchami, suv harorati va karbid tozaligiga",
+    "Faqat gazgolder hajmiga",
+    "Saqlagich turiga va undagi suv sathiga",
+    "Ulangan gorelka uchligining raqamiga"
+   ],
+   "e": "Mayda granulalar va iliq suv reaksiyani tezlashtiradi, qo'shimchalar esa asetilen chiqishini kamaytiradi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Generatorni qayta zaryadlash uchun ochish qachon mumkin?",
+   "a": [
+    "Karbid to'liq parchalanib, gaz ajralishi to'xtagandan va bosim atmosfera bosimigacha tushgandan keyin",
+    "Ish davomida istalgan paytda, gorelkani o'chirmasdan",
+    "Gorelka yonib turgan holatda, bosimni saqlab turish uchun",
+    "Karbid hali qizib turgan va gaz ajralayotgan paytda, chunki bunda ilni to'kish va savatni tozalash osonroq bo'ladi"
+   ],
+   "e": "Bosim ostida yoki gaz ajralayotganda ochilsa, asetilen chiqib havo bilan portlovchi aralashma hosil qiladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Ballondagi asetilen miqdori nima uchun manometr ko'rsatishi bo'yicha emas, ballonni tortish orqali aniqlanadi?",
+   "a": [
+    "Asetilen asetonda erigan bo'lib, bosim haroratga va erish darajasiga bog'liq, massa farqi esa gaz miqdorini aniq ko'rsatadi",
+    "Asetilen ballonlariga konstruktiv jihatdan manometrli reduktor ulab bo'lmaydi",
+    "Asetilen ballonidagi bosim gaz sarflanguncha doimo o'zgarmas bo'lib qoladi",
+    "Bosimni manometr bilan o'lchash asetilenni g'ovak massadagi asetondan ajratib yuboradi va parchalanish portlashiga olib keladi"
+   ],
+   "e": "Erigan gaz bosimi harorat bilan sezilarli o'zgaradi, shuning uchun to'la va bo'sh ballon massalari farqi bo'yicha hisoblanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Asetilen generatorlarini tasniflash belgilarini tanlang: 1) unumdorligi bo'yicha; 2) beriladigan asetilen bosimi bo'yicha; 3) o'rnatilishi (ko'chma yoki statsionar) bo'yicha; 4) karbid va suvning o'zaro ta'sir prinsipi bo'yicha; 5) ulanadigan gorelka turi bo'yicha; 6) payvandlanadigan metall turi bo'yicha.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4, 5",
+    "2, 3, 4, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Generatorlar unumdorlik, bosim, o'rnatilish va ishlash prinsipi bo'yicha tasniflanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Kalsiy karbid bilan ishlashdagi xavfsizlik talablarini tanlang: 1) karbid omboriga suv quvurlari va suvli isitish tizimini o'tkazmaslik; 2) karbid changini oddiy generatorga solmaslik; 3) barabanni po'lat bolg'a bilan urib ochish; 4) karbid bilan ishlaganda himoya ko'zoynagi va respiratordan foydalanish; 5) karbid qoldiqlarini kanalizatsiyaga tashlash; 6) karbid omborida chekish va ochiq olovni taqiqlash.",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 6",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Karbidni namlikdan, uchqundan va olovdan saqlash kerak; chang esa juda tez reaksiyaga kirib, qizish va bosim sakrashiga olib keladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Ko'chma asetilen generatoridan foydalanishda taqiqlanadigan holatlarni tanlang: 1) generatorni shamollatilmaydigan yopiq xonada ishlatish; 2) bitta saqlagichga ikki gorelkani ulash; 3) ilni maxsus il chuqurga to'kish; 4) generatorga mis detallar o'rnatish; 5) ish tugagach generatorni yuvish; 6) birinchi gaz porsiyasini atmosferaga chiqarib yuborish.",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 4, 6"
+   ],
+   "e": "Har bir gorelka alohida saqlagich orqali ulanadi, mis asetilen bilan portlovchi birikma hosil qiladi, yopiq xonada esa gaz to'planadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Generator ishlash prinsipini uning tavsifiga moslashtiring: 1) \"karbid suvga\"; 2) \"suv karbidga\"; 3) \"siqib chiqarish\" (botirish); 4) \"suv karbidga\" va \"siqib chiqarish\" birikmasi va a) karbid savati suvga botiriladi, bosim ortganda gaz suvni siqib chiqarib, karbid bilan aloqani to'xtatadi; b) suv karbidga beriladi, bosim ortganda suv retortadan siqib chiqarilib, reaksiya sekinlashadi; c) karbid porsiyalab katta hajmdagi suvga tushiriladi, gaz eng toza va yaxshi sovigan bo'ladi; d) suv karbidli savatga beriladi, karbid qizib ketishi mumkin.",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Generator tizimi karbid va suvning qaysi biri ikkinchisiga berilishi hamda gaz ajralishini rostlash usuli bilan farqlanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Asetilen generatori qismini uning vazifasiga moslashtiring: 1) gazgolder; 2) suvli saqlagich; 3) saqlovchi klapan (membrana); 4) seksiyali karbid savati va a) bosim ruxsat etilgandan oshganda gazni atmosferaga chiqaradi; b) asetilenni to'plab, uning hosil bo'lishi va sarfi orasidagi farqni tekislaydi; c) karbidni bosqichma-bosqich reaksiyaga kiritib, gaz bir tekis ajralishini ta'minlaydi; d) teskari zarba alangasini va havoni generatorga o'tkazmaydi.",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Gazgolder gaz zaxirasini, saqlagich alangadan himoyani, klapan ortiqcha bosimdan himoyani, savat esa reaksiyaning bir tekisligini ta'minlaydi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Gazni ballondagi saqlanish holatiga moslashtiring: 1) kislorod; 2) asetilen; 3) propan-butan va a) suyultirilgan holda, ustida bug' fazasi bilan; b) gazsimon holda taxminan 15 MPa bosimda; c) g'ovak massaga shimdirilgan asetonda erigan holda.",
+   "a": [
+    "1-b, 2-c, 3-a",
+    "1-c, 2-b, 3-a",
+    "1-b, 2-a, 3-c",
+    "1-a, 2-c, 3-b"
+   ],
+   "e": "Kislorod siqilgan gaz, asetilen erigan gaz, propan-butan esa suyultirilgan gaz sifatida saqlanadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Ko'chma generatorni ishga tayyorlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) karbidni savatga solib, savatni generatorga o'rnatish; 2) korpusga nazorat jo'mragi sathigacha suv quyish; 3) gorelkani ulab yoqish; 4) birinchi gaz porsiyasini atmosferaga chiqarib yuborish; 5) saqlagichdagi suv sathini tekshirish.",
+   "a": [
+    "2, 5, 1, 4, 3",
+    "2, 1, 5, 4, 3",
+    "5, 2, 1, 3, 4",
+    "2, 5, 4, 1, 3"
+   ],
+   "e": "Avval suv quyilib, saqlagich tekshiriladi, so'ng karbid zaryadlanadi, havo aralashgan gaz chiqarib yuboriladi va shundan keyingina gorelka yoqiladi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "\"Suv karbidga\" va \"siqib chiqarish\" prinsipidagi generatorning o'zini o'zi rostlash jarayonini to'g'ri ketma-ketlikda joylashtiring: 1) suv karbiddan siqib chiqarilib, reaksiya sekinlashadi; 2) suv karbidga tegib, asetilen ajrala boshlaydi; 3) sarf ortib, bosim pasayadi va suv yana karbidga qaytadi; 4) gaz sarfi kamayib, retortada bosim ortadi.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Gaz bosimi suv sathini boshqarib, karbid bilan suv aloqasini sarfga moslab avtomatik rostlaydi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Kalsiy karbidning ishlab chiqarilishidan generatorda ishlatilishigacha bo'lgan bosqichlarni to'g'ri ketma-ketlikda joylashtiring: 1) generatorga zaryadlash; 2) ohak va koksni elektr pechida eritish; 3) germetik barabanlarga qadoqlash; 4) qotgan karbidni maydalab, granula o'lchamlari bo'yicha saralash.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Karbid eritib olinadi, maydalanib fraksiyalarga ajratiladi, barabanlarga qadoqlanadi va ishlatish joyida generatorga solinadi."
+  },
+  {
+   "b": "Gaz alangasida ishlov berishda ishlatiladigan jihozlar. Asetilen generatorlari, konstruksiyasi, ishlash prinsipi",
+   "q": "Ish tugagach ko'chma generatorni to'xtatish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) karbid to'liq parchalanib, gaz ajralishi to'xtashini kutish; 2) generatorni suv bilan yuvib, karbid savatini tozalash; 3) gorelkani o'chirish; 4) ilni maxsus chuqurga to'kish.",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Gorelka o'chirilgach karbid parchalanishi tugashi kutiladi, so'ng il to'kilib, generator yuviladi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Suvli saqlagichning asosiy vazifasi nima?",
+   "a": [
+    "Teskari zarba alangasini va havo yoki kislorodni generator yoki gaz quvuriga o'tkazmaslik",
+    "Asetilen bosimini pasaytirib, uni ish bosimida barqaror ushlab turish",
+    "Asetilenni namlik va qo'shimchalardan quritib tozalash",
+    "Postdagi asetilen sarfini o'lchab, hisobga olish"
+   ],
+   "e": "Saqlagich gorelka bilan generator (quvur) orasidagi suv to'sig'i bo'lib, alanga va havoning orqaga o'tishiga yo'l qo'ymaydi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Suvli saqlagichdagi suv sathi qachon va qanday tekshiriladi?",
+   "a": [
+    "Har kuni ish boshlashdan oldin va har bir teskari zarbadan keyin nazorat jo'mragi orqali",
+    "Oyiga bir marta saqlagichni qismlarga ajratib",
+    "Faqat teskari zarbadan keyin, saqlagich qopqog'ini ochib, suv sathini ko'z bilan chamalab",
+    "Yiliga bir marta rejali texnik ko'rikda"
+   ],
+   "e": "Teskari zarbada suvning bir qismi chiqib ketadi, shuning uchun sath doimiy nazorat qilinadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Suvli saqlagichda suv sathi nazorat sathidan past bo'lsa, qanday xavf yuzaga keladi?",
+   "a": [
+    "Teskari zarbada alanga suv to'sig'idan o'tib, generator yoki quvurga yetib borishi mumkin",
+    "Asetilen bosimi keskin oshib, saqlagich yorilib ketadi",
+    "Gaz saqlagichdan umuman o'tmay, gorelka o'chib qoladi",
+    "Saqlagichdagi suv gaz oqimi bilan shlang orqali gorelkaga o'tib, alangani tez-tez o'chirib qo'yadi"
+   ],
+   "e": "Yetarli suv qatlami bo'lmasa, gaz kirish naychasi ishonchli berkitilmaydi va alanga orqaga o'tadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Suvli saqlagichda suv sathi haddan tashqari yuqori bo'lsa, nima kuzatiladi?",
+   "a": [
+    "Gaz bilan birga suv tomchilari shlang va gorelkaga o'tib, alanga beqarorlashadi",
+    "Teskari zarbada alanga suvdan o'tib generatorga yetadi",
+    "Asetilen suvda to'liq erib, gorelkaga yetib bormaydi",
+    "Saqlagich membranasi yorilib, gaz atmosferaga chiqadi"
+   ],
+   "e": "Ortiqcha suv gaz oqimi bilan olib ketiladi va gorelka ishini buzadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Quruq saqlagichdagi g'ovak element alangani qanday to'xtatadi?",
+   "a": [
+    "Alanga mayda kanallardan o'tishda issiqligini devorlarga berib soviydi va so'nadi",
+    "G'ovak element alanga ta'sirida erib, gaz yo'lini to'liq berkitadi",
+    "G'ovak element alangani suv bug'i bilan so'ndiradi",
+    "G'ovak element gazni kimyoviy bog'lab, yonuvchanligini yo'qotadi"
+   ],
+   "e": "Tor kanallarda issiqlik yo'qotilishi katta bo'lgani uchun alanga tarqalishi davom eta olmaydi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Markazlashgan asetilen quvur tarmog'ida saqlagichlar qayerda o'rnatiladi?",
+   "a": [
+    "Stansiya (generator) chiqishida markaziy saqlagich va har bir postda post saqlagichi",
+    "Faqat stansiya chiqishida bitta umumiy saqlagich",
+    "Faqat sexga kirish joyida, chunki postlar orasidagi quvurlarda teskari zarba tarqalmaydi",
+    "Har bir gorelka dastasining ichida"
+   ],
+   "e": "Ikki pog'onali himoya teskari zarbaning postdan tarmoqqa va tarmoqdan stansiyaga o'tishiga yo'l qo'ymaydi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Kislorod shlangi nima uchun yonuvchi gaz shlangiga nisbatan yuqoriroq ish bosimiga mo'ljallanadi?",
+   "a": [
+    "Kislorod reduktordan ancha yuqori ish bosimida, ayniqsa kesishda, beriladi",
+    "Kislorod rezinani eritadi, shuning uchun devor qalin qilinadi",
+    "Kislorod havodan og'ir bo'lgani uchun shlangda to'planib qoladi",
+    "Kislorod shlangida gaz suyuq holatga o'tib oqadi"
+   ],
+   "e": "Kesuvchi kislorod bosimi bir necha atmosferaga yetadi, yonuvchi gaz esa past bosimda beriladi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ish bosimi 15 MPa bo'lgan kislorod ballonining gidravlik sinov bosimi qancha?",
+   "a": [
+    "22,5 MPa",
+    "15 MPa",
+    "30 MPa",
+    "16,5 MPa"
+   ],
+   "e": "Ballonlar ish bosimidan 1,5 marta yuqori bosimda sinaladi: 15·1,5 = 22,5 MPa."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Kislorod ballonlari qanday davriylikda guvohlantirishdan (ko'rik va gidravlik sinovdan) o'tkaziladi?",
+   "a": [
+    "Har 5 yilda",
+    "Har yili",
+    "Har 10 yilda",
+    "Faqat ishlab chiqarilganda bir marta"
+   ],
+   "e": "Ballon bo'g'zida navbatdagi guvohlantirish sanasi ko'rsatiladi, muddati o'tgan ballonni to'ldirish va ishlatish taqiqlanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ballondagi gazni oxirigacha ishlatib, qoldiq bosimsiz qoldirish nima uchun taqiqlanadi?",
+   "a": [
+    "Qoldiq bosim ballonga havo va namlik kirishining oldini oladi va to'ldirishda gaz turini tekshirish imkonini beradi",
+    "Qoldiq bosimsiz ballon devori tashqi atmosfera bosimi ta'sirida ezilib, ballon guvohlantirishdan o'ta olmay qoladi",
+    "Qoldiq bosim ballonning keyingi to'ldirilishini tezlashtiradi",
+    "Qoldiq gaz ballon ichidagi bo'yoqni korroziyadan saqlaydi"
+   ],
+   "e": "Kislorod ballonida kamida ~0,05 MPa qoldiq bosim qoldiriladi, aks holda ballonga boshqa gazlar va namlik kirishi mumkin."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Gaz ballonlarini ish joyiga tashishda qaysi talab to'g'ri?",
+   "a": [
+    "Himoya qalpog'i o'rnatilgan holda, maxsus aravacha yoki zarbadan himoyalovchi halqali taglikda tashiladi",
+    "Yaqin masofada ballon polda yumalatib olib boriladi",
+    "Kislorod va asetilen ballonlari qalpoqsiz holda bir-biriga bog'lanib, ikki kishi tomonidan yelkada ko'tarib tashiladi",
+    "Ballon ventili ochiq holda, bosimni nazorat qilib tashiladi"
+   ],
+   "e": "Zarba va qulashdan ventil sinishi ballonning reaktiv harakati yoki portlashiga olib keladi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Yozda ballonlarni quyosh nuri ostida uzoq qoldirishning xavfi nimada?",
+   "a": [
+    "Gaz qizib, bosim ortadi va ballon yorilishi mumkin",
+    "Gaz sovib, bosim keskin pasayadi",
+    "Ballon bo'yog'i o'chib, gaz turini aniqlab bo'lmaydi",
+    "Ballondagi gaz suyuq holatdan qattiq holatga o'tadi"
+   ],
+   "e": "Yopiq hajmda gaz harorati ortsa, bosim ham ortadi, ayniqsa suyultirilgan gaz ballonlarida bu juda xavfli."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Asetilen ballonidan gaz olishda ballon qanday holatda bo'lishi kerak?",
+   "a": [
+    "Tik (vertikal) holatda, ventili yuqoriga qaratilgan",
+    "Gorizontal yotqizilgan holatda",
+    "Ventili pastga qaratilgan holatda",
+    "15° qiya qilib, devorga suyab qo'yilgan holatda"
+   ],
+   "e": "Yotqizilgan ballondan gaz olinsa, gaz bilan birga aseton ham chiqib ketadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Kislorod ballonlari qanday materialdan va qanday usulda tayyorlanadi?",
+   "a": [
+    "Uglerodli yoki legirlangan po'latdan, choksiz quvur zagotovkalaridan",
+    "Alyuminiy listlardan payvandlab",
+    "Kulrang cho'yandan quyib",
+    "Ichki tomoni misga qoplangan po'lat listlardan bukib, bo'ylama chok bilan payvandlab"
+   ],
+   "e": "Yuqori bosimga chidash uchun kislorod ballonlari choksiz po'lat ballon sifatida tayyorlanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Propan-butan ballonlari konstruksiyasining kislorod ballonlaridan asosiy farqi nimada?",
+   "a": [
+    "Ular payvand chokli bo'lib, ancha past ish bosimiga (taxminan 1,6 MPa) mo'ljallangan",
+    "Ular choksiz quvurdan tayyorlanib, kislorod ballonlariga nisbatan yuqoriroq, 20 MPa gacha bosimga mo'ljallangan",
+    "Ular ichida g'ovak massa va aseton bo'ladi",
+    "Ular alyuminiydan quyiladi va bosimsiz ishlaydi"
+   ],
+   "e": "Suyultirilgan propanning bug' bosimi past, shuning uchun ballonlar listdan payvandlab tayyorlanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Kislorod ballonining bosimi 15 MPa dan 5 MPa gacha tushdi (sig'imi 40 l). Normal sharoitda qancha kislorod sarflandi?",
+   "a": [
+    "≈ 4 m³",
+    "≈ 2 m³",
+    "≈ 6 m³",
+    "≈ 0,4 m³"
+   ],
+   "e": "Sarf ≈ 40·(150 − 50) = 4000 l = 4 m³; 2 m³ ballonda qolgan kislorod miqdori."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ballon ventili ochilganda gaz chiqmayapti. Qanday harakat to'g'ri?",
+   "a": [
+    "Ballon \"nosoz\" deb belgilanib, to'ldirish stansiyasiga qaytariladi; uni ish joyida ta'mirlash taqiqlanadi",
+    "Ventil bolg'a bilan urib ochiladi",
+    "Ventil gorelka alangasi bilan ehtiyotkorlik bilan qizdirilib, ichidagi muzlagan yoki qotgan tiqilma eritiladi",
+    "Ventil yechib olinib, gaz to'g'ridan-to'g'ri bo'g'izdan olinadi"
+   ],
+   "e": "Bosim ostidagi ballon armaturasini ish joyida ta'mirlash xavfli, buni faqat maxsus stansiya bajaradi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ko'rikda ballon korpusida chuqur ezilish va kuchli zanglash aniqlandi. Qanday qaror to'g'ri?",
+   "a": [
+    "Ballon foydalanishdan chiqariladi va guvohlantirishga yuboriladi",
+    "Ezilgan joy bo'yab qo'yilib, ishlatish davom ettiriladi",
+    "Ballon faqat past bosimgacha to'ldirilib ishlatiladi",
+    "Ezilgan joy payvandlab tekislanadi va ballon to'ldiriladi"
+   ],
+   "e": "Korpus nuqsonlari ballon mustahkamligini pasaytiradi, bunday ballonni ishlatish va o'zboshimchalik bilan ta'mirlash taqiqlanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ish joyida ballonlar qanday o'rnatiladi?",
+   "a": [
+    "Tik holatda xomut yoki zanjir bilan devor yoki stoykaga mahkamlanib, yiqilishdan saqlanadi",
+    "Yerga yotqizilib, ventili ish joyiga qaratiladi va dumalab ketmasligi uchun g'ildirak bilan tiralib qo'yiladi",
+    "Bir-biriga suyab, mahkamlamasdan qo'yiladi",
+    "Payvandlash stoliga elektr kabel bilan bog'lanadi"
+   ],
+   "e": "Yiqilgan ballonning ventili sinishi mumkin, shuning uchun ballon har doim mahkamlanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ballon ventili bo'g'izga nima uchun konussimon rezba bilan o'rnatiladi?",
+   "a": [
+    "Yuqori bosimda zich va mustahkam ulanishni ta'minlash uchun",
+    "Ventilni qo'l bilan tez almashtirish uchun",
+    "Gaz oqimini burab, tezligini kamaytirish uchun",
+    "Ballonni turli gazlar uchun universal qilish uchun"
+   ],
+   "e": "Konussimon rezba burab kiritilganda tobora zichlashadi va yuqori bosimda ham gaz o'tkazmaydi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Kislorod ballonining konstruktiv elementlarini tanlang: 1) choksiz po'lat korpus; 2) bo'g'iz va unga o'rnatilgan ventil; 3) himoya qalpog'i; 4) tayanch bashmak; 5) injektor; 6) membranali reduksiyalovchi klapan.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Injektor gorelkaning, reduksiyalovchi klapan esa reduktorning qismi hisoblanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ballon bo'g'zidagi tamg'ada ko'rsatiladigan ma'lumotlarni tanlang: 1) ishlab chiqaruvchi belgisi va ballon raqami; 2) bo'sh ballon massasi va sig'imi; 3) ish va sinov bosimi; 4) ishlab chiqarilgan va navbatdagi guvohlantirish sanasi; 5) ballonni to'ldirgan smena raqami; 6) ballondagi gazning tozalik navi.",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 6",
+    "1, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Tamg'ada ballonning pasport ma'lumotlari va sinov muddati ko'rsatiladi; gaz navi esa to'ldirish hujjatlarida beriladi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Gaz ballonlarini saqlash va ishlatishdagi to'g'ri talablarni tanlang: 1) ballonlarni isitish asboblari va ochiq olovdan himoyalash; 2) kislorod va yonuvchi gaz ballonlarini bitta xonada aralash saqlash; 3) muzlagan ventilni issiq suv bilan isitish; 4) ballonni payvandlash zanjiriga teskari o'tkazgich sifatida ulash; 5) bo'sh va to'la ballonlarni alohida saqlash; 6) ventillarga moyli qo'lqop bilan tegish.",
+   "a": [
+    "1, 3, 5",
+    "1, 2, 3",
+    "3, 4, 5",
+    "1, 5, 6"
+   ],
+   "e": "Kislorod va yonuvchi gaz ballonlari alohida saqlanadi, ballonlar elektr zanjirga ulanmaydi, kislorod armaturasiga moy tegishi esa portlash xavfini tug'diradi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Saqlagich turini uning tavsifiga moslashtiring: 1) ochiq tipdagi suvli saqlagich; 2) yopiq tipdagi suvli saqlagich; 3) quruq saqlagich; 4) teskari klapan va a) yonish mahsulotlari yoriladigan membrana yoki klapan orqali chiqariladi; b) gazning faqat bir yo'nalishda o'tishiga imkon beradi, lekin alangani o'zi to'xtatmaydi; c) suvsiz ishlaydi, g'ovak alanga to'xtatuvchi element va kesib qo'yuvchi klapanga ega, qishda muzlamaydi; d) teskari zarbada gaz kirish naychasi suv bilan berkitilib, yonish mahsulotlari saqlovchi naycha orqali atmosferaga chiqadi.",
+   "a": [
+    "1-d, 2-a, 3-c, 4-b",
+    "1-a, 2-d, 3-c, 4-b",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "Saqlagichlar alangani so'ndirish va yonish mahsulotlarini chiqarish usuli bilan farqlanadi; teskari klapan faqat gaz oqimi yo'nalishini nazorat qiladi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Shlang sinfini uning qo'llanilishi va rangiga moslashtiring: 1) I sinf; 2) II sinf; 3) III sinf va a) suyuq yoqilg'i (benzin, kerosin) uchun, 0,63 MPa gacha, sariq rangli; b) kislorod uchun, 2,0 MPa gacha, ko'k rangli; c) asetilen va boshqa yonuvchi gazlar uchun, 0,63 MPa gacha, qizil rangli.",
+   "a": [
+    "1-c, 2-a, 3-b",
+    "1-a, 2-c, 3-b",
+    "1-c, 2-b, 3-a",
+    "1-b, 2-a, 3-c"
+   ],
+   "e": "Shlanglar gaz turi va ish bosimiga ko'ra sinflanadi va tashqi qatlam rangi bilan farqlanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Gaz ballonini uning rangi va yozuviga moslashtiring: 1) kislorod; 2) asetilen; 3) propan-butan; 4) karbonat angidrid va a) oq rangli, qizil yozuvli; b) qora rangli, sariq yozuvli; c) havorang, qora yozuvli; d) qizil rangli, oq yozuvli.",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Ballon rangi va yozuvi gaz turini uzoqdan aniqlash va adashtirishning oldini olish uchun standart bo'yicha belgilangan."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ochiq tipdagi suvli saqlagichda teskari zarba paytida kechadigan jarayonlarni to'g'ri ketma-ketlikda joylashtiring: 1) yonish mahsulotlari saqlovchi naycha orqali atmosferaga chiqadi; 2) payvandchi suv sathini tiklab, saqlagichni qayta ishga tayyorlaydi; 3) teskari zarba alangasi shlang orqali saqlagichga yetib keladi; 4) portlash to'lqini suvni siqib, gaz kirish naychasini berkitadi.",
+   "a": [
+    "3, 4, 1, 2",
+    "3, 1, 4, 2",
+    "4, 3, 1, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Alanga saqlagichga yetgach, suv gaz yo'lini berkitadi, yonish mahsulotlari chiqarib yuboriladi va keyin suv sathi tiklanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Ballonni guvohlantirish amallarini to'g'ri ketma-ketlikda joylashtiring: 1) bo'g'izga navbatdagi sinov sanasini tamg'alash; 2) ballonni gazdan bo'shatib, ventilni yechish; 3) gidravlik sinov bosimida sinash; 4) ichki va tashqi ko'rikdan o'tkazish.",
+   "a": [
+    "2, 4, 3, 1",
+    "2, 3, 4, 1",
+    "4, 2, 3, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Bo'shatilgan ballon avval ko'rikdan, so'ng gidravlik sinovdan o'tkaziladi va yaroqli deb topilsa, yangi sana tamg'alanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Shikastlangan shlangni ta'mirlash amallarini to'g'ri ketma-ketlikda joylashtiring: 1) ulanishlarni xomutlar bilan mahkamlash; 2) shikastlangan qismni kesib tashlash; 3) germetiklikni ish bosimida tekshirish; 4) bo'laklarni ikki tomonlama nippel bilan ulash.",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Shikastlangan joy izolyatsion lenta bilan o'ralmaydi, balki kesib olinib, bo'laklar nippel va xomutlar bilan ulanadi."
+  },
+  {
+   "b": "Suvli va quruq saqlagichlar, shlanglar. Gazlar uchun ballonlar, tuzilishi, asosiy elementlari",
+   "q": "Gaz payvandlash shlangi devori qatlamlarini ichkaridan tashqariga qarab to'g'ri ketma-ketlikda joylashtiring: 1) tashqi rezina qatlam; 2) ichki rezina qatlam; 3) to'qimali (ipli) karkas.",
+   "a": [
+    "2, 3, 1",
+    "3, 2, 1",
+    "2, 1, 3",
+    "1, 3, 2"
+   ],
+   "e": "Ichki rezina qatlam germetiklikni, karkas mustahkamlikni, tashqi qatlam esa mexanik himoya va rang belgisini ta'minlaydi."
+  }
+ ]
+}

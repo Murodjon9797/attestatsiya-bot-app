@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Tikuv buyumlarini loyihalash",
+ "turi": "maxsus",
+ "manba": "Tikuv buyumlarini loyihalash fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: 12 ta mazmun sohasi (kiyim assortimenti va gavda - 12,5%; ayollar yengil kiyimlari - 10%; andoza joylash, modellashtirish - 5%; bolalar kiyimi konstruksiyasi va kompozitsiyasi - 15%; o'lchov olish va qizlar ko'ylagi - 10%; maktab yoshidagi bolalar kiyimi - 2,5%; CAD/CAM (SAPR) va trikotaj - 5%; bolalar kiyimini modellashtirish va andozalar - 12,5%; kiyim tasnifi va qo'shimchalar - 7,5%; ayollar ko'ylak asosi va bel kiyimlari - 12,5%; bolalar gavdasi - 2,5%; qizlar paltosi va ikki chokli yeng - 5%), kognitiv daraja: bilish 20%, qo'llash 60%, mulohaza 20%; test turlari: Y1 (yagona javob), Y2 (bir nechta to'g'ri javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: Abdullayeva Q. Bolalar kiyimini loyihalash (2018); Sodiqova Z. Ayollar kiyimlarini loyihalash (2017); Abdullayeva Q.M., Gaipova N.S., Gafurova M.A. Tikuv buyumlarini loyihalash, modellash va badiiy bezash (2014); Majidova Sh.G. va boshq. Bolalar kiyimini konstruksiyalash va modellashtirish (2021); Tashpulatov S.Sh., Rasulova M.K. Ayollar kiyimini konstruksiyalash va modellashtirish (2022)",
+ "kalit": "tikuv kiyim loyihalash konstruksiya andoza modellashtirish chizma o'lchov yubka ko'ylak bolalar kiyimi SAPR",
+ "savollar": [
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ko'krak aylanasi III o'lchovi qanday olinadi?",
+   "a": [
+    "Lenta gavda atrofida gorizontal holda ko'krak bezlarining eng bo'rtib chiqqan nuqtalari orqali o'tkaziladi",
+    "Lenta orqada kuraklarning eng chiqqan nuqtalari ustidan, oldda esa ko'krak bezlarining yuqori asosi bo'ylab o'tkaziladi",
+    "Lenta qo'ltiq osti chuqurchalari orqali, oldda ko'krak bezlaridan yuqoriroqda o'tkaziladi",
+    "Lenta ko'krak bezlari ostidagi burma chizig'i bo'ylab, orqa tomonda esa bel chizig'iga parallel tortiladi"
+   ],
+   "e": "Ko'krak aylanasi III ko'krak bezlarining eng chiqqan nuqtalari sathida gorizontal o'lchanadi va kiyim razmerini belgilaydi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ayolning ko'krak aylanasi III 96 sm ga teng. Unga mos kiyim razmeri qaysi?",
+   "a": [
+    "48",
+    "96",
+    "50",
+    "46"
+   ],
+   "e": "Ayollar kiyimi razmeri ko'krak aylanasi III ning yarmiga teng: 96 : 2 = 48."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ko'krak aylanasi III 92 sm dan 100 sm gacha bo'lgan ayollar guruhi (chegaralar ham kiradi) nechta standart razmerni qamrab oladi?",
+   "a": [
+    "3 ta",
+    "2 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "e": "Razmerlar oralig'i ko'krak aylanasi bo'yicha 4 sm bo'lgani uchun 92, 96 va 100 sm, ya'ni 46, 48, 50-razmerlar qamraladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ayollar uchun standart bo'y guruhlari (146, 152, 158, 164, 170 sm) orasidagi interval qancha?",
+   "a": [
+    "6 sm",
+    "4 sm",
+    "5 sm",
+    "8 sm"
+   ],
+   "e": "Ayollar kiyimi bo'y guruhlari 6 sm interval bilan joylashtirilgan."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Chizma qurishda ko'krak, bel va bo'ksa aylanalari nima sababdan yarim qiymatida ishlatiladi?",
+   "a": [
+    "Buyum o'ng va chap yarmi bo'yicha simmetrik bo'lgani uchun chizma faqat bir yarmi uchun quriladi",
+    "Gavdaning old va orqa qismlari aylanasi har doim bir-biriga teng bo'lgani uchun yarmi yetarli bo'ladi",
+    "O'lchov lentasining aniqligi yarim qiymatda yuqori bo'lgani uchun xatolik kamayadi",
+    "Gazlama eni buyum eniga yetmagani uchun chizma ikki bo'lakka bo'linib quriladi"
+   ],
+   "e": "Simmetrik kiyimda o'ng va chap tomon bir xil bo'lgani uchun chizma buyumning yarmiga quriladi va yarim aylana o'lchovlari ishlatiladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Quyidagilardan qaysilari kiyimga qo'yiladigan gigiyenik talablarga kiradi? 1) havo o'tkazuvchanlik; 2) gigroskopiklik; 3) moda yo'nalishiga moslik; 4) issiqlikni saqlash xususiyati; 5) bichish va tikishning texnologikligi; 6) material sarfining kamligi",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 5",
+    "2, 3, 4",
+    "1, 4, 6"
+   ],
+   "e": "Havo o'tkazuvchanlik, namni shimish va issiqlikni saqlash kiyimning gigiyenik xossalari bo'lib, moda estetik, texnologiklik va sarf esa sanoat talablariga kiradi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Bir mavsumiy kolleksiyadagi beshta modelda bir xil yeng va yoqa andozalaridan foydalanish kiyimga qo'yiladigan qaysi talabni ta'minlashga xizmat qiladi?",
+   "a": [
+    "Detallarni unifikatsiyalash orqali sanoat (texnologik-iqtisodiy) talabini",
+    "Kiyimning mavsumga mosligi orqali gigiyenik talabini",
+    "Kolleksiyaning kompozitsion yaxlitligini ta'minlash orqali estetik talabini",
+    "Harakatda qulaylik orqali ergonomik talabini"
+   ],
+   "e": "Bir xil detallardan bir nechta modelda foydalanish (unifikatsiya) ishlab chiqarishni soddalashtiradi va xarajatni kamaytiradi, bu sanoat talabidir."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Kiyimning estetik talablariga javob berishi asosan nima bilan belgilanadi?",
+   "a": [
+    "Kompozitsion yaxlitlik, moda va uslubga moslik, iste'molchi qiyofasiga uyg'unlik bilan",
+    "Gazlamaning havo o'tkazuvchanligi va namni shimish darajasi bilan",
+    "Detallar sonining kamligi, tikish operatsiyalarining soddaligi va mehnat sarfining kamligi bilan",
+    "Kiyimning yuvish va dazmollashga chidamliligi bilan"
+   ],
+   "e": "Estetik talab kiyim tashqi ko'rinishining go'zalligi, kompozitsiyasi va zamonaviyligi bilan bog'liq."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Qaddi-qomati bukchaygan (orqasi qavariq, ko'kragi yassi) mijoz uchun asos chizmaga odatda qanday tuzatish kiritiladi?",
+   "a": [
+    "Orqa bo'lak beligacha uzunligi oshiriladi, old bo'lak uzunligi esa kamaytiriladi",
+    "Old bo'lak beligacha uzunligi oshiriladi, orqa bo'lak uzunligi esa kamaytiriladi",
+    "Orqa va old bo'laklarning beligacha uzunligi bir xil miqdorda oshiriladi",
+    "Yelka qiyaligi kamaytirilib, ko'krak vitachkasi chuqurlashtiriladi"
+   ],
+   "e": "Bukchaygan qomatda orqa qavariq bo'lib, orqa uzunligi katta, old uzunligi esa nisbatan kichik bo'ladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Qomat tiplarini ularning belgilariga moslashtiring: 1) me'yoriy (normal); 2) bukchaygan; 3) tik (orqaga egilgan); 4) qorni chiqqan va a) orqa qavariq, ko'krak yassi, yelkalar oldinga surilgan; b) ko'krak oldinga bo'rtgan, orqa tekis, kuraklar kam chiqqan; c) umurtqa egriliklari o'rtacha, old va orqa mutanosib; d) bel chizig'i sohasida old tomonda bo'rtiq kuzatiladi",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Bukchaygan qomatda orqa qavariq, tik qomatda ko'krak bo'rtgan, qorni chiqqan qomatda qorin sohasi oldinga chiqadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Orqa uzunligi beligacha o'lchovi qayerdan qayergacha olinadi?",
+   "a": [
+    "7-bo'yin umurtqasi nuqtasidan umurtqa pog'onasi bo'ylab bel chizig'igacha",
+    "7-bo'yin umurtqasi nuqtasidan kuraklar sathidagi gorizontal chiziqqacha, umurtqa bo'ylab",
+    "Yelka nuqtasidan orqa bo'ylab vertikal holda bel chizig'igacha",
+    "7-bo'yin umurtqasi nuqtasidan qo'ltiq osti chizig'i sathigacha"
+   ],
+   "e": "Orqa uzunligi beligacha 7-bo'yin umurtqasidan boshlab umurtqa bo'ylab bel chizig'igacha o'lchanadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Old uzunligi beligacha o'lchovi olinayotganda lenta qaysi nuqtalar orqali o'tkaziladi?",
+   "a": [
+    "Bo'yin asosi nuqtasidan ko'krak markazi orqali bel chizig'igacha",
+    "Bo'yin o'yig'i nuqtasidan to'g'ri vertikal bo'ylab bel chizig'igacha",
+    "Yelka nuqtasidan ko'krak markazi orqali bel chizig'igacha",
+    "Bo'yin asosi nuqtasidan qo'ltiq osti orqali bel chizig'igacha"
+   ],
+   "e": "Old uzunligi beligacha bo'yin asosi nuqtasidan ko'krak bezining eng chiqqan nuqtasi orqali bel chizig'igacha o'lchanadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Yelka kengligi o'lchovi gavdaning qaysi ikki antropometrik nuqtasi orasida olinadi?",
+   "a": [
+    "Bo'yin asosi nuqtasi bilan yelka nuqtasi orasida",
+    "7-bo'yin umurtqasi nuqtasi bilan yelka nuqtasi orasida",
+    "Ikkala yelka nuqtasi orasida orqa tomondan",
+    "Bo'yin asosi nuqtasi bilan qo'ltiq osti nuqtasi orasida"
+   ],
+   "e": "Yelka kengligi bo'yin asosi nuqtasidan yelka (akromial) nuqtasigacha bo'lgan masofadir."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Mijozdan o'lchov olishda quyidagilardan qaysilari to'g'ri qoida hisoblanadi? 1) o'lchov yengil ichki kiyim ustidan olinadi; 2) bel chizig'i oldindan tasma bilan belgilanadi; 3) lenta tortib ham, bo'shatib ham yuborilmaydi; 4) mijoz biroz egilib, bo'shashgan holda turadi; 5) o'lchovlar gavdaning o'ng tomonidan olinadi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "O'lchov mijoz odatdagi tik holatda turganda, yupqa kiyim ustidan, lentani tortmasdan va o'ng tomondan olinadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Mijoz qalin jun sviter ustidan o'lchov olishni so'radi. Bunday o'lchov bo'yicha qurilgan yengil ko'ylakda qanday kamchilik yuzaga keladi?",
+   "a": [
+    "Aylana va kenglik o'lchovlari ortib ketgani uchun ko'ylak gavdaga keng va shaklsiz bo'lib qoladi",
+    "Uzunlik o'lchovlari kamayib ketgani uchun ko'ylak barcha qismlarida ham kalta va tor bo'lib qoladi",
+    "Faqat yeng uzunligi o'zgarib, qolgan qismlar gavdaga aniq mos tushadi",
+    "Qo'shimchalar avtomatik kamaygani uchun ko'ylak gavdani qattiq siqadi"
+   ],
+   "e": "Qalin kiyim ustidan olingan aylana va kenglik o'lchovlari haqiqiydan katta chiqadi va bunga yana qo'shimcha berilib, buyum keng bo'ladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Kiyimni loyihalash usullarini ularning mohiyatiga moslashtiring: 1) hisoblash-grafik usul; 2) mulyaj (maketlash) usuli; 3) andoza-asosdan nusxa ko'chirish usuli; 4) avtomatlashtirilgan usul va a) gazlama yoki maketni manekenga mahkamlab, shaklni bevosita gavdada hosil qilish; b) o'lchov va qo'shimchalar asosida formulalar yordamida chizma qurish; c) kompyuterda dasturiy ta'minot yordamida chizma qurish va o'zgartirish; d) tayyor tipovoy asosni olib, unga model chiziqlarini kiritish",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Hisoblash-grafik usulda formulalar, mulyajda maneken, nusxa usulida tayyor asos, avtomatlashtirilganda kompyuter ishlatiladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Asimmetrik drapirovkali, murakkab hajmli kechki ko'ylak loyihalanmoqda. Shaklni eng aniq topish uchun qaysi usul maqsadga muvofiq?",
+   "a": [
+    "Gazlamani manekenga joylab shakllantiradigan mulyaj usuli",
+    "Tipovoy asosdan nusxa ko'chirib, unga model chiziqlarini kiritish usuli",
+    "Faqat formulalarga tayanadigan hisoblash-grafik usul",
+    "Oldingi mavsum andozalarini o'lchamini kattalashtirish usuli"
+   ],
+   "e": "Drapirovkadagi erkin burma va hajmlarni formulada ifodalash qiyin, shuning uchun ular manekenda mulyaj usulida topiladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ko'krak kengligi va orqa kengligi o'lchovlari o'lchov turlarining qaysi guruhiga kiradi?",
+   "a": [
+    "Gavda yuzasi bo'ylab olinadigan gorizontal yoysimon (dugasimon) o'lchovlar",
+    "Gavdaning butun aylanasi bo'yicha gorizontal olinadigan perimetr (aylana) o'lchovlar",
+    "Poldan nuqtagacha olinadigan vertikal balandlik o'lchovlari",
+    "Nuqtadan nuqtagacha olinadigan qiya proyeksion o'lchovlar"
+   ],
+   "e": "Ko'krak va orqa kengligi aylananing bir qismi bo'lib, gavda yuzasi bo'ylab gorizontal yoy shaklida o'lchanadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Qishki palto uchun ko'krak chizig'i bo'yicha bemalol kiyilish qo'shimchasi ko'ylaknikiga qaraganda ancha katta olinishining asosiy sababi nima?",
+   "a": [
+    "Palto ostidagi kiyim qatlamlari va paltoning o'z qatlamlari qalinligi hisobga olinishi",
+    "Palto gazlamasining namlik-issiqlik ishlovida kirishishi ko'ylak gazlamasinikidan ancha ko'p bo'lishi",
+    "Paltoda vitachkalar bo'lmagani uchun hajm faqat qo'shimchadan olinishi",
+    "Palto doimo trapetsiya siluetida tikilishi talab qilinishi"
+   ],
+   "e": "Ust kiyim boshqa kiyimlar ustidan kiyiladi va o'zi ham ko'p qatlamli bo'ladi, shuning uchun qo'shimcha kattalashtiriladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Konstruktiv qo'shimchalar turlarini ularning vazifasiga moslashtiring: 1) bemalol kiyilish qo'shimchasi; 2) dekorativ-konstruktiv qo'shimcha; 3) texnologik qo'shimcha; 4) paket qalinligi uchun qo'shimcha va a) model siluetini va moda talabini ifodalash uchun beriladi; b) nafas olish va harakat erkinligini ta'minlaydi; c) astar, qistirma va isitgich qatlamlar qalinligini qoplaydi; d) chok va bukishlarga ishlov berishda yo'qotiladigan o'lchamni qoplaydi",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Har bir qo'shimcha turi o'z vazifasiga ega: erkinlik, model shakli, ishlov yo'qotishlari va qatlamlar qalinligi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Quyidagilardan qaysilari yelka kiyimlari guruhiga kiradi? 1) ko'ylak; 2) yubka; 3) palto; 4) shim; 5) bluzka; 6) jaket",
+   "a": [
+    "1, 3, 5, 6",
+    "1, 3, 4, 6",
+    "1, 2, 5, 6",
+    "3, 5, 6"
+   ],
+   "e": "Yelka kiyimlari yelkaga tayanadi (ko'ylak, palto, bluzka, jaket), yubka va shim esa belga tayanadigan bel kiyimlaridir."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "\"Oversayz\" (oversize) uslubidagi zamonaviy kurtka konstruksiyasi uchun qaysi belgi eng xarakterli?",
+   "a": [
+    "Bemalol kiyilish qo'shimchalari katta, yelka chizig'i gavdaning yelka nuqtasidan pastga tushirilgan",
+    "Bel qismi chuqur vitachkalar bilan qisilgan, yelka chizig'i esa gavda yelka nuqtasiga aniq mos keladi",
+    "Etak qismi kengayib, yuqori qismi gavdaga zich yopishgan trapetsiya shakli",
+    "Old va orqa bo'laklar relyef choklar bilan gavda shaklini to'liq takrorlaydi"
+   ],
+   "e": "Oversayz kiyimlar o'z razmeridan sezilarli keng bo'lib, tushirilgan yelka chizig'i va katta qo'shimchalar bilan ajralib turadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Yeng o'mizi (proyma) chuqurligi haddan tashqari kichik qilib loyihalangan ko'ylakda qanday nuqson kuzatiladi va u qaysi talab buzilganini ko'rsatadi?",
+   "a": [
+    "Qo'l ko'tarilganda o'miz qo'ltiqni siqib, butun buyum yuqoriga tortiladi; ergonomik talab buzilgan",
+    "Yeng o'mizidan pastda ortiqcha gazlama burmalari hosil bo'ladi; estetik talab buzilgan",
+    "Ko'ylak orqa qismi bo'ylab qiya burmalar hosil bo'ladi; gigiyenik talab buzilgan",
+    "Yelka chokida ortiqcha bo'shliq paydo bo'ladi; texnologik talab buzilgan"
+   ],
+   "e": "Kichik proyma qo'l harakatini cheklaydi va buyumni tortadi, bu kiyimning harakat qulayligi (ergonomik) talabiga zid."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Bo'ksa aylanasi o'lchovi qanday olinadi?",
+   "a": [
+    "Dumbaning eng chiqqan nuqtalari orqali gorizontal holda, qorin bo'rtig'ini hisobga olib",
+    "Bel chizig'idan 10 sm pastda, dumba holatidan qat'i nazar gorizontal",
+    "Son yuqori qismining eng yo'g'on joyi orqali gorizontal holda, qorin bo'rtig'ini hisobga olmay",
+    "Qorin eng chiqqan nuqtasi orqali, orqada bel chizig'i sathida"
+   ],
+   "e": "Bo'ksa aylanasi dumbaning eng chiqqan nuqtalari sathida olinadi, qorin bo'rtig'i esa lentaga plastinka qo'yib hisobga olinadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ommaviy ishlab chiqarishda kiyim konstruksiyalari alohida mijoz uchun emas, balki tipik (tipovoy) figuralar uchun ishlab chiqiladi. Buning asosi nima?",
+   "a": [
+    "Aholining antropometrik tadqiqoti natijasida aniqlangan razmer-bo'y-to'lalik guruhlari",
+    "Har bir korxonaning o'zida qabul qilingan ichki o'lchov jadvallari",
+    "Eng ko'p sotilgan modellarning oldingi yillarda tasdiqlangan va sinovdan o'tgan andozalari",
+    "Faqat ko'krak aylanasiga qarab tuzilgan yagona razmer qatori"
+   ],
+   "e": "Tipik figuralar keng ko'lamli antropometrik tadqiqotlar asosida razmer, bo'y va to'lalik guruhlari bo'yicha belgilanadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Kiyimni sanoatda loyihalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) texnik loyiha; 2) texnik topshiriq; 3) ishchi hujjatlar (ishchi loyiha); 4) texnik taklif va eskiz loyiha",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Loyihalash texnik topshiriqdan boshlanib, texnik taklif va eskiz, texnik loyiha va ishchi hujjatlar bilan yakunlanadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Yakka buyurtma bo'yicha ko'ylak tayyorlashda loyihalash ishlarini ketma-ketlikda joylashtiring: 1) qo'shimchalarni tanlash; 2) model eskizini tanlash va tahlil qilish; 3) asos chizmasini hisoblash va qurish; 4) mijozdan o'lchov olish; 5) asosga model chiziqlarini kiritish",
+   "a": [
+    "2, 4, 1, 3, 5",
+    "4, 2, 3, 1, 5",
+    "2, 1, 4, 3, 5",
+    "2, 4, 3, 5, 1"
+   ],
+   "e": "Avval model aniqlanadi, so'ng o'lchov olinib, modelga mos qo'shimchalar tanlanadi, asos quriladi va modellashtiriladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Gavdaning old tomonidagi antropometrik nuqta va chiziqlarni yuqoridan pastga tartibda joylashtiring: 1) ko'krak markazi nuqtasi; 2) bo'yin o'yig'i (old bo'yin) nuqtasi; 3) bo'ksa chizig'i; 4) bel chizig'i",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Gavda old tomonida yuqoridan pastga bo'yin o'yig'i, ko'krak markazi, bel va bo'ksa chiziqlari joylashgan."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Kattalar ayol gavdasining me'yoriy proporsiyasida gavda bo'yi taxminan nechta bosh balandligiga teng deb qabul qilinadi?",
+   "a": [
+    "7,5–8",
+    "5–5,5",
+    "6–6,5",
+    "9–9,5"
+   ],
+   "e": "Kattalar gavdasining kanonik proporsiyasida bo'y taxminan 7,5–8 bosh balandligiga teng."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Keng ko'krak qafasli, kalta bo'yinli, yelkalari keng va gorizontal joylashgan gavda tuzilishi qaysi tipga xos?",
+   "a": [
+    "Giperstenik (keng-kalta) tip",
+    "Astenik (ingichka-uzun) tip",
+    "Normostenik (mutanosib) tip",
+    "Bukchaygan qomat tipi"
+   ],
+   "e": "Giperstenik tipda gavda keng va to'lishgan, bo'yin kalta, ko'krak qafasi keng bo'ladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Gavda turi va qomatiga ko'ra mijozga kiyim tanlashda qaysi tavsiya to'g'ri asoslangan?",
+   "a": [
+    "Past bo'yli, to'la gavdaga vertikal chiziqlar ustun bo'lgan, yaxlit rangli modellar tavsiya etiladi",
+    "Past bo'yli, to'la gavdaga keng gorizontal yo'llar va katta bezaklar tavsiya etiladi",
+    "Uzun bo'yli, ingichka gavdaga faqat vertikal ingichka yo'lli, tor va uzun modellar tavsiya etiladi",
+    "Keng yelkali gavdaga yelka qismida hajmli burma va paxtali yelkalar tavsiya etiladi"
+   ],
+   "e": "Vertikal chiziqlar va bir xil rang gavdani ko'rinishda uzaytiradi va ingichkalashtiradi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ust kiyimlar guruhiga kiradigan buyumlar qatorini toping.",
+   "a": [
+    "Palto, plash, kurtka, kalta palto",
+    "Ko'ylak, bluzka, sarafan, yubka",
+    "Pijama, xalat, ichki ko'ylak, mayka",
+    "Kostyum, jaket, nimcha, shim"
+   ],
+   "e": "Palto, plash, kurtka kabi buyumlar boshqa kiyimlar ustidan kiyiladigan ust kiyimlardir."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Ayollar ko'ylagi loyihalashda ko'krak balandligi o'lchovi nima uchun zarur?",
+   "a": [
+    "Ko'krak markazi nuqtasining chizmadagi balandlik holatini va vitachka uchini aniqlash uchun",
+    "Yeng o'mizining chuqurligini va yeng o'kati balandligini to'g'ridan-to'g'ri hisoblab aniqlash uchun",
+    "Bo'yin o'yig'ining kengligi va chuqurligini hisoblash uchun",
+    "Yelka chizig'ining qiyalik burchagini belgilash uchun"
+   ],
+   "e": "Ko'krak balandligi bo'yin asosi nuqtasidan ko'krak markazigacha bo'lib, chizmada ko'krak markazi va vitachka uchini joylashtiradi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Antropometrik nuqtalar va ularning gavdadagi joylashuvini moslashtiring: 1) yelka nuqtasi; 2) bo'yin asosi nuqtasi; 3) 7-bo'yin umurtqasi nuqtasi; 4) ko'krak nuqtasi va a) bo'yin orqasidagi eng bo'rtib chiqqan umurtqa uchi; b) yelka chizig'i bilan bo'yin tutashgan joy; c) ko'krak bezining eng chiqqan nuqtasi; d) kurak suyagi yelka o'sig'ining tashqi uchi",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Yelka nuqtasi akromial o'siqda, bo'yin asosi nuqtasi bo'yin va yelka tutashgan joyda, 7-umurtqa bo'yin orqasida, ko'krak nuqtasi ko'krak bezida joylashgan."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Kiyim uchun bo'y o'lchovi qanday holatda olinadi?",
+   "a": [
+    "Mijoz poyabzalsiz tik turganda, poldan boshning eng yuqori nuqtasigacha vertikal",
+    "Mijoz poyabzalda turganda, poldan 7-bo'yin umurtqasigacha vertikal",
+    "Mijoz o'tirgan holatda, o'rindiqdan boshning eng yuqori nuqtasigacha",
+    "Mijoz poyabzalsiz turganda, poldan bo'yin asosi nuqtasigacha"
+   ],
+   "e": "Bo'y poyabzalsiz, tik holatda poldan bosh tepasigacha o'lchanadi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Quyidagi gazlama xossalaridan qaysilari bolalar yozgi kiyimi uchun ayniqsa muhim hisoblanadi? 1) yuqori gigroskopiklik; 2) havo o'tkazuvchanlik; 3) suv o'tkazmaslik; 4) teriga yoqimli, allergiya chaqirmaslik; 5) yuqori issiqlik saqlash; 6) yuvishga chidamlilik",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 3, 6",
+    "2, 4, 5, 6",
+    "1, 3, 4, 5"
+   ],
+   "e": "Yozgi bolalar kiyimida ter shimish, havo o'tkazish, teriga zararsizlik va tez-tez yuvishga chidamlilik muhim."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Tikuvchi bitta mijoz uchun bel o'lchovi 70 sm, bo'ksa o'lchovi 102 sm ekanini aniqladi. Bu ma'lumotdan konstruksiya uchun qanday xulosa chiqariladi?",
+   "a": [
+    "Bel va bo'ksa farqi katta bo'lgani uchun bel vitachkalari umumiy qiymati ham katta bo'ladi",
+    "Bel va bo'ksa farqi kichik bo'lgani uchun bel vitachkalari umuman kerak bo'lmaydi va siluet to'g'ri bo'ladi",
+    "Farq faqat yon chok orqali olinadi, old va orqa vitachkalar o'zgartirilmaydi",
+    "Bunday farqda bo'ksa qo'shimchasi nolga teng qilib olinishi shart"
+   ],
+   "e": "Bel va bo'ksa aylanalari farqi qancha katta bo'lsa, belda qisqartiriladigan umumiy qiymat (vitachkalar va yon chok bo'yicha) shuncha katta bo'ladi."
+  },
+  {
+   "b": "Kiyimlar assortimenti, kiyimga qo'yiladigan talablar, kiyimni loyihalash asoslari, odam gavdasi haqida ma'lumot",
+   "q": "Zamonaviy kiyim assortimentida \"kapsula garderob\" tushunchasi nimani bildiradi?",
+   "a": [
+    "Bir-biri bilan rang va uslubda moslashib, ko'p kombinatsiya hosil qiladigan cheklangan buyumlar to'plami",
+    "Bitta mavsum uchun mo'ljallangan, boshqa kiyimlar bilan uyg'unlashmaydigan, mustaqil kiyiladigan buyumlar to'plami",
+    "Faqat bir xil rangdagi, bir xil fasondagi buyumlardan iborat ish kiyimi to'plami",
+    "Har bir buyumi alohida tadbir uchun tikilgan, takroran kiyilmaydigan kiyimlar majmui"
+   ],
+   "e": "Kapsula garderob — o'zaro uyg'un, almashinib kiyiladigan kam sonli bazaviy buyumlar to'plami."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "To'g'ri bichimli yubka asos chizmasida to'rning kengligi qanday aniqlanadi? Yarim bo'ksa aylanasi 52 sm, bo'ksa bo'yicha qo'shimcha 1 sm.",
+   "a": [
+    "53 sm",
+    "52 sm",
+    "54 sm",
+    "106 sm"
+   ],
+   "e": "Yubka to'rining kengligi yarim bo'ksa aylanasi va qo'shimcha yig'indisiga teng: 52 + 1 = 53 sm."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "To'g'ri yubka chizmasi uchun yarim bo'ksa aylanasi 52 sm, bo'ksa qo'shimchasi 2 sm, yarim bel aylanasi 37 sm, bel qo'shimchasi 1 sm. Belda qisqartiriladigan umumiy qiymat (vitachkalar va yon chok bo'yicha) qancha?",
+   "a": [
+    "16 sm",
+    "14 sm",
+    "17 sm",
+    "15 sm"
+   ],
+   "e": "Umumiy qiymat (52 + 2) − (37 + 1) = 54 − 38 = 16 sm ga teng."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "To'g'ri yubka chizmasida yarim bo'ksa aylanasi 50 sm, qo'shimcha 1 sm. Yon chok orqa tomonga 1 sm surilgan bo'lsa, orqa polotnishche kengligi qancha bo'ladi?",
+   "a": [
+    "24,5 sm",
+    "25,5 sm",
+    "26,5 sm",
+    "23,5 sm"
+   ],
+   "e": "To'r kengligi 51 sm, uning yarmi 25,5 sm; yon chok orqaga 1 sm surilgani uchun orqa qism 24,5 sm bo'ladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "To'g'ri yubkada orqa bel vitachkalari odatda old vitachkalardan uzunroq qilinadi. Buning sababi nimada?",
+   "a": [
+    "Dumbaning eng bo'rtgan sohasi beldan ancha pastda, qorin bo'rtig'i esa belga yaqinroq joylashgan",
+    "Orqa polotnishche old polotnishchedan kengroq bo'lgani uchun vitachka ham shunga mos ravishda uzun bo'lishi kerak",
+    "Orqa vitachkalar qiymati doimo old vitachkalardan ikki baravar kichik olinadi",
+    "Orqa bo'lakda yon chok bo'lmagani uchun barcha qisqarish vitachkaga o'tkaziladi"
+   ],
+   "e": "Vitachka uchi gavdaning eng bo'rtgan sohasigacha yetishi kerak; dumba qorinnikidan pastroqda bo'lgani uchun orqa vitachka uzunroq."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Olti bo'lakli (klinli) yubka chizmasi uchun yarim bel aylanasi 35 sm, bel qo'shimchasi 1 sm. Har bir klinning bel chizig'idagi kengligi qancha bo'ladi?",
+   "a": [
+    "12 sm",
+    "6 sm",
+    "11,7 sm",
+    "14,4 sm"
+   ],
+   "e": "To'liq bel kengligi (35 + 1) × 2 = 72 sm bo'lib, 6 ga bo'linganda har bir klin 12 sm chiqadi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "To'liq klyosh (doira, 360°) yubka uchun bel aylanasi 66 sm. Bel chizig'i yoyining radiusi taxminan qancha bo'ladi?",
+   "a": [
+    "10,5 sm",
+    "21,0 sm",
+    "5,3 sm",
+    "33,0 sm"
+   ],
+   "e": "To'liq doirada bel uzunligi 2πR ga teng, demak R = 66 : (2 × 3,14) ≈ 10,5 sm."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Yubka etagida har birining chuqurligi 3 sm bo'lgan 12 ta bir tomonlama burma (skladka) mo'ljallangan. Burmalar uchun qo'shimcha qancha gazlama kengligi talab qilinadi?",
+   "a": [
+    "72 sm",
+    "36 sm",
+    "144 sm",
+    "48 sm"
+   ],
+   "e": "Har bir bir tomonlama burma uning chuqurligining ikki baravariga teng gazlama oladi: 12 × 2 × 3 = 72 sm."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Yubka turlarini ularning konstruktiv belgisiga moslashtiring: 1) to'g'ri bichimli yubka; 2) konussimon (klyosh) yubka; 3) bo'lakli (klinli) yubka; 4) burmali (skladkali) yubka va a) bel yoyi va etak yoyi aylana radiuslari bo'yicha quriladi; b) bel bilan bo'ksa farqi vitachkalar orqali olinadi, etak bo'ksa kengligiga yaqin; c) bo'ylama choklar bilan bir nechta bir xil yoki turli bo'laklarga ajratilgan; d) etakdagi kenglik gazlamani taxlab hosil qilingan qatlamlar hisobiga olinadi",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir yubka turi shakl hosil qilish usuli bilan farqlanadi: vitachka, aylana radiusi, bo'ylama choklar yoki burmalar."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ko'krak vitachkasini yelka chokidan yon chokka aylantirish usulida ko'chirishda burish markazi sifatida qaysi nuqta olinadi?",
+   "a": [
+    "Ko'krak markazi nuqtasi (vitachka uchi)",
+    "Bo'yin asosi nuqtasi",
+    "Yeng o'mizining eng pastki nuqtasi",
+    "Bel chizig'ining yon nuqtasi"
+   ],
+   "e": "Vitachka qiymati ko'krak markazi atrofida burish orqali yangi joyga o'tkaziladi, chunki shakl aynan shu nuqtada hosil bo'ladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ko'krak vitachkasini ko'chirish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) eski vitachkani yopish; 2) yangi vitachka joyini chizmada belgilash; 3) yangi vitachka tomonlarini tekislash va uchini ko'krak markazidan biroz qisqartirish; 4) belgilangan chiziq bo'yicha ko'krak markazigacha kesish",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval yangi joy belgilanadi va kesiladi, so'ng eski vitachka yopilib yangisi ochiladi va oxirida uning tomonlari rasmiylashtiriladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ko'ylakda etakni kengaytirib, bel chizig'idagi o'lchamni o'zgartirmaslik talab etiladi. Andozaga qaysi modellash usuli qo'llaniladi?",
+   "a": [
+    "Etak tomonda ochilib, bel tomonda tutash qoladigan konussimon kengaytirish",
+    "Andoza bo'laklarini butun uzunligi bo'yicha bir xil masofaga suradigan parallel kengaytirish",
+    "Bel vitachkalarini yopib, ularni yelka chokiga ko'chirish",
+    "Yon chok bo'yicha bel va etakda teng qo'shimcha berish"
+   ],
+   "e": "Konussimon kengaytirishda kesilgan bo'laklar faqat bir tomonda ochiladi, shuning uchun bel o'lchami saqlanib, etak kengayadi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Koketka ostidan bir tekis burmalar (sborka) bilan tushadigan, etak qismida ham xuddi shunday hajm saqlanadigan bluzka old bo'lagi modellashtirilmoqda. Qaysi usul mos?",
+   "a": [
+    "Andozani bo'ylama kesib, bo'laklarni bir xil masofaga suradigan parallel kengaytirish",
+    "Andozani faqat etak tomonda ochib, yuqorida tutash qoldiradigan konussimon kengaytirish",
+    "Ko'krak vitachkasini bel vitachkasi bilan birlashtirib, relyef chok hosil qilish",
+    "Yelka chokini oldinga surib, koketka chizig'ini pasaytirish"
+   ],
+   "e": "Yuqorida ham, pastda ham bir xil qo'shimcha hajm kerak bo'lsa, bo'laklar parallel suriladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Yengil ayollar ko'ylagida ko'krak vitachkasining shakl beruvchi vazifasini quyidagilardan qaysilari bilan almashtirish mumkin? 1) ko'krak markazi orqali o'tuvchi relyef chok; 2) koketka ostidagi burmalar (sborka); 3) yelka chokidagi mayda taxlamalar; 4) yeng uzunligini oshirish; 5) etak kengligini oshirish",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 5",
+    "2, 3, 4",
+    "1, 3, 5"
+   ],
+   "e": "Relyef chok, burma va taxlamalar ko'krak sohasida hajm hosil qiladi, yeng uzunligi va etak kengligi esa bu vazifani bajarmaydi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Modellashtirish usullarini mohiyatiga moslashtiring: 1) vitachkani aylantirish; 2) parallel kengaytirish; 3) konussimon kengaytirish; 4) relyef hosil qilish va a) kesilgan bo'laklarni bir tomonda ko'proq, ikkinchisida kam yoki umuman ochmaslik; b) kesilgan bo'laklarni butun uzunlik bo'yicha bir xil masofaga surish; c) vitachkani yopib, uning qiymatini boshqa kesimga o'tkazish; d) vitachkalarni birlashtirib, bo'lakni bo'ylama shakl beruvchi chok bilan ajratish",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Har bir usul vitachka qiymatini yoki qo'shimcha hajmni andozaga turlicha kiritadi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "To'g'ri yubka asos chizmasini qurish ketma-ketligini belgilang: 1) bo'ksa chizig'ini o'tkazish; 2) bo'ksa kengligi va yubka uzunligi bo'yicha to'r qurish; 3) bel chizig'ida vitachkalar va yon chok qiymatini taqsimlash; 4) yon chiziqni (yon chokni) belgilash",
+   "a": [
+    "2, 1, 4, 3",
+    "2, 4, 1, 3",
+    "1, 2, 4, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval to'r quriladi, so'ng bo'ksa chizig'i va yon chiziq belgilanadi, oxirida bel qisqarishi vitachkalarga taqsimlanadi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "To'g'ri bichimli yubka chizmasi uchun quyidagi o'lchovlardan qaysilari zarur? 1) yarim bel aylanasi; 2) yarim bo'ksa aylanasi; 3) yubka uzunligi; 4) ko'krak balandligi; 5) yelka kengligi; 6) beldan bo'ksa chizig'igacha masofa",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 3, 4",
+    "1, 2, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "Yubka belga tayanadigan kiyim bo'lib, uning chizmasi bel, bo'ksa, uzunlik va bo'ksa chizig'i holatiga asoslanadi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Qorni oldinga chiqqan ayol uchun to'g'ri yubka chizmasiga qanday tuzatish kiritish to'g'ri bo'ladi?",
+   "a": [
+    "Old polotnishche bel chizig'ining o'rta qismi ko'tarilib, old vitachkalar qiymati kamaytiriladi",
+    "Old polotnishche bel chizig'ining o'rta qismi pasaytirilib, old vitachkalar qiymati oshiriladi",
+    "Orqa polotnishche bel chizig'i ko'tarilib, orqa vitachkalar uzaytiriladi",
+    "Old va orqa polotnishchelar teng kengaytirilib, vitachkalar olib tashlanadi"
+   ],
+   "e": "Qorin bo'rtig'i old tomonda uzunlikni oshiradi va bel bilan bo'ksa farqini kamaytiradi, shuning uchun old bel ko'tarilib, vitachka kichraytiriladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Klyosh yubkani tikishdan oldin bir kecha osib qo'yish tavsiya etiladi. Buning sababi nimada?",
+   "a": [
+    "Qiya ip yo'nalishidagi qismlar o'z og'irligidan cho'zilib, etak notekis bo'lishini oldindan aniqlab tekislash uchun",
+    "Gazlamadagi buklanish va dazmollash izlari o'z-o'zidan yo'qolib, etakning butun aylanasi bo'ylab rang tusi bir xil bo'lishi uchun",
+    "Burmalarning chuqurligi bir xil bo'lib, tikish oson bo'lishi uchun",
+    "Bel chizig'idagi vitachkalar o'rni aniq ko'rinishi uchun"
+   ],
+   "e": "Doira bo'ylab bichilgan klyoshda qiya ipli qismlar ko'proq cho'ziladi, osib qo'yilgach etak qayta tekislanadi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Yubka belbog'ining (poyas) bichim uzunligi qanday aniqlanadi?",
+   "a": [
+    "Bel aylanasi, bel qo'shimchasi va mahkamlagich qadamasi uchun qo'shimcha yig'indisi",
+    "Bo'ksa aylanasi va bo'ksa bo'yicha qo'shimchaning yig'indisi, mahkamlagichsiz",
+    "Yarim bel aylanasining ikki baravari, bel bo'yicha qo'shimcha va vitachkalar umumiy qiymatining yig'indisi",
+    "Bel aylanasidan vitachkalar umumiy qiymati ayirilgan qiymat"
+   ],
+   "e": "Belbog' belga mos tushishi uchun bel aylanasi va qo'shimchaga mahkamlagich qadamasi qo'shiladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Reglan yengning konstruktiv xususiyati qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Yeng old va orqa bo'lakning yelka qismi bilan birga bichilib, chok bo'yin o'yig'idan qo'ltiq tomon qiya o'tadi",
+    "Yeng old va orqa bo'lak bilan yaxlit bichilib, yelka bo'ylab ham, yeng o'mizi bo'ylab ham alohida choklar umuman bo'lmaydi",
+    "Yeng gavda yelka nuqtasi sathida yeng o'miziga tikiladi va yelka choki saqlanadi",
+    "Yeng faqat orqa bo'lak bilan birga bichilib, old tomonda yeng o'miziga tikiladi"
+   ],
+   "e": "Reglanda yeng yelka qismini o'z ichiga oladi va bo'yin o'yig'idan qo'ltiqqa tushuvchi qiya chok bilan biriktiriladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ko'ylak bel chizig'i bo'yicha qirqimli (lif va yubka qismiga ajralgan) qilib loyihalanishi konstruksiyaga qanday imkoniyat beradi?",
+   "a": [
+    "Lif va yubka qismlarini vitachka, burma yoki taxlamalar bilan alohida shakllantirish",
+    "Bel va bo'ksa farqini faqat yon choklar orqali olib, vitachkalardan butunlay voz kechish imkoniyatini",
+    "Ko'krak bo'yicha qo'shimchani kamaytirib, gazlama sarfini ikki baravar qisqartirish",
+    "Yeng o'mizi chuqurligini oshirmasdan, yeng kengligini ko'paytirish"
+   ],
+   "e": "Bel chizig'idagi qirqim yuqori va pastki qismlarni turli usulda shakllantirishga imkon beradi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Yubka-shim (kyulot) konstruksiyasi oddiy yubkadan nimasi bilan farq qiladi?",
+   "a": [
+    "Ko'rinishi yubkaga o'xshasa-da, o'tirish chizig'i va qadam choki bilan har bir oyoqqa bo'linadi",
+    "Bel vitachkalari o'rniga faqat rezina tasma ishlatilib, yon choklar butunlay olib tashlanadi",
+    "Old va orqa polotnishchelar bir xil kenglikda bo'lib, etak chizig'i esa doira yoyi bo'ylab quriladi",
+    "Yubka ustidan alohida kiyiladigan qisqa shimdan iborat ikki qavatli buyum hisoblanadi"
+   ],
+   "e": "Yubka-shim yubka kabi ko'rinadi, ammo shim kabi qadam choki va o'tirish chizig'iga ega."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Sarafan qaysi turdagi kiyimga kiradi va u qanday kiyiladi?",
+   "a": [
+    "Yelkali yengil kiyim; odatda yengsiz bo'lib, bluzka yoki futbolka ustidan kiyiladi",
+    "Belli yengil kiyim; yubka ustidan kiyiladigan uzun nimcha shaklida bo'ladi",
+    "Ust kiyim; issiqlikni saqlovchi qistirma bilan palto ustidan kiyiladi",
+    "Yelkali yengil kiyim; doimo uzun yengli va yoqali bo'lib, mustaqil kiyiladi"
+   ],
+   "e": "Sarafan yelkaga tayanadigan, ko'pincha yengsiz ayollar kiyimi bo'lib, boshqa kiyim ustidan kiyiladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Yarim klyosh (180°) yubka andozasini qurish ketma-ketligini belgilang: 1) radius bo'yicha bel yoyini chizish; 2) orqa o'rtada bel chizig'ini biroz pasaytirib, chiziqlarni tekislash; 3) bel aylanasi asosida yoy radiusini hisoblash; 4) bel yoyidan yubka uzunligini qo'yib, etak yoyini chizish",
+   "a": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "3, 1, 2, 4"
+   ],
+   "e": "Avval radius hisoblanadi, so'ng bel va etak yoylari chizilib, oxirida chiziqlar aniqlashtiriladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Yubka chizmasidagi chiziqlarni ularning tavsifiga moslashtiring: 1) bel chizig'i; 2) bo'ksa chizig'i; 3) etak chizig'i; 4) yon chiziq va a) yubka kengligi bo'ksa o'lchovi bilan belgilanadigan gorizontal; b) old va orqa polotnishchelarni ajratuvchi vertikal; c) vitachkalar joylashadigan yuqori chegara; d) yubka uzunligi bilan aniqlanadigan pastki chegara",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Belda vitachkalar, bo'ksada asosiy kenglik, etakda uzunlik belgilanadi, yon chiziq esa polotnishchelarni ajratadi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ko'krak vitachkasi relyef chokka o'tkazilgan ko'ylakda relyef chizig'i qaysi sohadan o'tishi shart?",
+   "a": [
+    "Ko'krak markazi nuqtasidan yoki unga juda yaqin masofadan",
+    "Yon chok bilan old o'rta chiziqning aynan o'rtasidagi vertikaldan",
+    "Yeng o'mizining eng pastki nuqtasidan",
+    "Bo'yin o'yig'ining o'rta nuqtasidan"
+   ],
+   "e": "Relyef ko'krak shaklini berishi uchun vitachka uchi joylashgan ko'krak markazi sohasidan o'tishi kerak."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ikki qavatli ayollar bluzkasi uchun yupqa shifon tanlandi, model esa erkin siluetli. Konstruksiyadagi qaysi qaror bu gazlama xossasiga eng mos keladi?",
+   "a": [
+    "Vitachkalar o'rniga mayda burma va taxlamalardan foydalanish, chok va bukishlarni ingichka qilish",
+    "Ko'krak va bel vitachkalarini chuqurlashtirib, relyef choklar sonini va qistirmali detallarni oshirish",
+    "Qalin qistirma bilan yoqa va bortlarni mustahkamlab, chok haqlarini kengaytirish",
+    "Bemalol kiyilish qo'shimchalarini nolga yaqinlashtirib, siluetni yopishgan qilish"
+   ],
+   "e": "Shifon to'kiluvchan va yupqa bo'lgani uchun unga yumshoq burmalar va ingichka ishlov mos keladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ayollar bluzkasining old bo'lagida bel vitachkasi bilan ko'krak vitachkasini birlashtirib bitta vertikal chokka aylantirish qanday natija beradi?",
+   "a": [
+    "Ko'krak va belni bitta chok bilan shakllantiruvchi relyef hosil bo'lib, siluet gavdaga yaqinlashadi",
+    "Bo'lak kengligi bel sohasida oshib, siluet erkin va trapetsiyasimon bo'lib qoladi, bel belgilanmaydi",
+    "Yon chok olib tashlanib, old va orqa bo'lak yaxlit bichiladi",
+    "Yeng o'mizi chuqurlashib, yengni o'tqazish qiyinlashadi"
+   ],
+   "e": "Ko'krak va bel vitachkalarining birlashishi relyef chokni hosil qilib, yopishgan siluet beradi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Ayollar yengil kiyimiga texnik modellash jarayonida quyidagi amallarni ketma-ketlikda joylashtiring: 1) model eskizini tahlil qilish; 2) mos asos chizmasini tanlash; 3) asosga model chiziqlarini ko'chirish; 4) andozalarni chok haqlari bilan rasmiylashtirish; 5) konstruktiv o'zgartirishlarni (kengaytirish, vitachka ko'chirish) bajarish",
+   "a": [
+    "1, 2, 3, 5, 4",
+    "2, 1, 3, 5, 4",
+    "1, 2, 5, 3, 4",
+    "1, 3, 2, 5, 4"
+   ],
+   "e": "Eskiz tahlilidan so'ng asos tanlanadi, model chiziqlari ko'chiriladi, konstruktiv o'zgarishlar kiritilib, andozalar rasmiylashtiriladi."
+  },
+  {
+   "b": "Ayollar belli, yelkali yengil kiyimlarini loyihalash va texnik modellash",
+   "q": "Konstruksiyasi yopishgan siluetli ko'ylakni trapetsiya siluetiga o'zgartirish uchun qaysi yechim to'g'ri?",
+   "a": [
+    "Bel vitachkalarini yopib, ko'krak vitachkasi qiymatining bir qismini etak tomon ochib kengaytirish",
+    "Bel vitachkalarini chuqurlashtirib, yon choklarni bo'ksa va etak sohasida qo'shimcha toraytirish",
+    "Ko'krak bo'yicha qo'shimchani kamaytirib, etak chizig'ini qisqartirish",
+    "Yelka chokini uzaytirib, bel chizig'i bo'yicha qirqim kiritish"
+   ],
+   "e": "Trapetsiya siluetida bel qisilmaydi va etak kengayadi, buning uchun bel vitachkalari bekor qilinadi va etak konussimon kengaytiriladi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Andozalarni gazlamaga joylashda ularning tanda ipi yo'nalishi chizig'i qanday joylashtiriladi?",
+   "a": [
+    "Gazlama milkiga parallel holda",
+    "Gazlama milkiga 45° burchak ostida",
+    "Arqoq ipiga parallel holda",
+    "Joylash zichligiga qarab ixtiyoriy"
+   ],
+   "e": "Andozadagi ip yo'nalishi chizig'i tanda ipiga, ya'ni gazlama milkiga parallel qo'yiladi, aks holda buyum qiyshayadi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Barxat (tukli) gazlamadan ko'ylak bichishda andozalarni joylashning asosiy sharti nima?",
+   "a": [
+    "Barcha detallar tuk yo'nalishi bo'yicha bir tomonga qaratib joylanadi",
+    "Detallar tejash maqsadida navbatma-navbat qarama-qarshi yo'nalishda joylanadi",
+    "Mayda detallar qiya ip bo'yicha, yiriklari esa tanda bo'yicha istalgan tomonga joylanadi",
+    "Detallar arqoq ipi yo'nalishida joylanib, tuk yo'nalishi hisobga olinmaydi"
+   ],
+   "e": "Tukli gazlamada tuk yo'nalishi har xil bo'lsa, detallar yorug'likda turli tusda ko'rinadi, shuning uchun bir yo'nalishda joylanadi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Eni 1,5 m bo'lgan gazlamada joylash uzunligi 1,4 m chiqdi, andozalarning umumiy maydoni 1,8 m². Joylashdagi chiqindi (andozalar orasidagi bo'shliq) foizi taxminan qancha?",
+   "a": [
+    "14,3%",
+    "85,7%",
+    "16,7%",
+    "22,2%"
+   ],
+   "e": "Joylash maydoni 1,5 × 1,4 = 2,1 m², foydalanish 1,8 : 2,1 ≈ 85,7%, demak chiqindi ≈ 14,3%."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Andozalarni joylash va bichish jarayonini ketma-ketlikda joylashtiring: 1) andozalarni ip yo'nalishiga rioya qilib joylash; 2) gazlamani tekshirib, nuqsonlarini belgilash va tekislash; 3) andozalar konturini va chok haqlarini bo'r bilan chizish; 4) detallarni chizilgan chiziq bo'yicha qirqish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Gazlama avval tayyorlanadi, so'ng andozalar joylanadi, kontur chizilib, keyin bichiladi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Katakli gazlamadan ko'ylak bichishda qaysi talabga rioya qilinadi?",
+   "a": [
+    "Old va orqa o'rta chiziqlari hamda tutashadigan choklarda kataklar mos tushishi kerak",
+    "Kataklar faqat old bo'lakda moslanib, orqa va yenglar istalgancha joylanadi",
+    "Barcha detallar qiya ip bo'yicha joylanib, kataklar buyumda romb shaklida ko'rinishi shart",
+    "Kataklarning mos tushishi faqat yeng va yoqada talab qilinadi, bo'laklarda emas"
+   ],
+   "e": "Katakli gazlamada yaxlit ko'rinish uchun chok bo'yicha tutashgan detallarda kataklar mos kelishi kerak."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Andozalarni joylashda gazlamani tejashga yordam beradigan usullarni toping: 1) avval yirik, so'ngra mayda detallarni joylash; 2) detallarning qiya kesimlarini bir-biriga to'qnashtirib joylash; 3) bir tomonlama tuk yo'nalishiga e'tibor bermaslik; 4) bir nechta razmerni birgalikda joylash; 5) ip yo'nalishidan ruxsat etilgan chetlanishni oshirib yuborish",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 5",
+    "2, 3, 4",
+    "1, 3, 4"
+   ],
+   "e": "Yirikdan maydaga joylash, qiyaliklarni to'qnashtirish va razmerlarni birga joylash sifatni buzmasdan tejash imkonini beradi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Kiyimni modellashtirishning maqsadi qaysi javobda to'liq ifodalangan?",
+   "a": [
+    "Asos konstruksiyadan moda va iste'molchi talabiga javob beradigan yangi model yaratish",
+    "Mavjud model andozalarini boshqa razmer va bo'ylarga ko'paytirish, ya'ni gradatsiyalash",
+    "Gazlamani tejash uchun andozalarni zich joylash sxemasini tuzish",
+    "Gavdadan olingan o'lchovlarni tipik figura o'lchovlariga moslashtirish"
+   ],
+   "e": "Modellashtirish asos konstruksiyani o'zgartirib, yangi model shaklini olishga qaratilgan."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Kiyim kompozitsiyasi vositalarini ularning tavsifiga moslashtiring: 1) proporsiya; 2) ritm; 3) kontrast; 4) simmetriya va a) elementlarning o'qqa nisbatan bir xil joylashuvi; b) qismlar o'lchamlarining o'zaro va butunga nisbati; c) elementlarning muayyan tartibda takrorlanishi; d) shakl, rang yoki fakturaning keskin qarama-qarshiligi",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Proporsiya nisbatni, ritm takrorni, kontrast qarama-qarshilikni, simmetriya o'qqa nisbatan tenglikni ifodalaydi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Ko'ylakda bel chizig'ini \"oltin kesim\" nisbatida joylashtirmoqchi bo'lgan dizayner umumiy uzunlik 100 sm bo'lganda, yuqori qismga taxminan qancha uzunlik ajratadi?",
+   "a": [
+    "Taxminan 38 sm",
+    "Taxminan 50 sm",
+    "Taxminan 33 sm",
+    "Taxminan 45 sm"
+   ],
+   "e": "Oltin kesimda kichik qism umumiy uzunlikning ≈0,382 qismiga teng: 100 × 0,382 ≈ 38 sm."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Kiyim uslublarini ularning belgisiga moslashtiring: 1) klassik; 2) sport; 3) romantik; 4) etnik (folklor) va a) xalq liboslaridan olingan bichim va bezak elementlari; b) qat'iy chiziqlar, vazmin ranglar, uzoq vaqt modadan chiqmaydigan shakllar; c) qulay bichim, funksional detallar (rezina, molniya, kapyushon); d) nozik gazlamalar, burma, volan, to'r kabi bezaklar",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Har bir uslub o'ziga xos shakl, gazlama va bezak elementlari bilan ajralib turadi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Kiyimdagi kompozitsion markaz nima va u qanday hosil qilinadi?",
+   "a": [
+    "Ko'zni birinchi navbatda jalb qiluvchi qism; rang, bezak yoki shakl urg'usi bilan ajratiladi",
+    "Buyumning geometrik o'rtasi; u har doim bel chizig'ida joylashadi",
+    "Buyumning eng katta detali; u doimo orqa bo'lakda joylashib, yoqa va yeng bilan uyg'unlashadi",
+    "Old o'rta chiziq; u mahkamlagichlar qatori bilan belgilanadi"
+   ],
+   "e": "Kompozitsion markaz modelning asosiy urg'usi bo'lib, kontrast rang, bezak yoki shakl orqali yaratiladi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Moda va uslub tushunchalarining farqi qaysi javobda to'g'ri ko'rsatilgan?",
+   "a": [
+    "Moda qisqa muddatli did o'zgarishi, uslub esa uzoq saqlanadigan barqaror badiiy belgilar majmui",
+    "Moda faqat ranglarga, uslub esa faqat bichim va konstruksiyaga taalluqli tushunchadir",
+    "Moda faqat alohida shaxsning didini, uslub esa butun jamiyat didini ifodalaydi va hech qachon o'zgarmaydi",
+    "Moda va uslub sinonim tushunchalar bo'lib, faqat qo'llanish sohasi bilan farqlanadi"
+   ],
+   "e": "Moda tez almashinadigan ommaviy did, uslub esa uzoq davom etadigan obrazli-badiiy yaxlitlikdir."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Kiyimni badiiy bezash maqsadida quyidagilardan qaysilari dekorativ bezak sifatida ishlatiladi? 1) kashta; 2) aplikatsiya; 3) jiyak (kant); 4) vitachka; 5) volan; 6) yon chok",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Kashta, aplikatsiya, jiyak va volan bezak vazifasini bajaradi, vitachka va yon chok esa konstruktiv elementlardir."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Qiya ip yo'nalishida (45°) bichilgan bezak jiyagi (beyka) qaysi xususiyati uchun yoqa va o'yiqlarga ishlov berishda qulay?",
+   "a": [
+    "Cho'ziluvchanligi yuqori bo'lib, egri kesimlar bo'yicha burmasiz yotadi",
+    "Tanda bo'yicha bichilgani uchun umuman cho'zilmaydi va shaklini saqlaydi",
+    "Milkka parallel bichilgani uchun to'kilmaydi va chok haqi kerak bo'lmaydi",
+    "Qalinligi asosiy gazlamadan ortiq bo'lib, qistirmani almashtiradi"
+   ],
+   "e": "Qiya ipli tasma oson cho'ziladi va bukiladi, shuning uchun bo'yin va yeng o'mizi kabi egri chiziqlarga tekis yotadi."
+  },
+  {
+   "b": "Andozalarni gazlama ustiga qo'yish va bichish, kiyimlarni modellashtirish va badiiy bezash asoslari",
+   "q": "Zamonaviy \"trench\" (trenchkot) turidagi plashga xos belgi qaysi?",
+   "a": [
+    "Ikki qatorli mahkamlagich, yelka pogonlari, orqa koketka va belbog'",
+    "Kapyushon, rezinali bel va old tomonda yashirin molniya",
+    "Bichiq yeng, qisqa uzunlik va keng trikotaj manjetlar",
+    "Tik yoqa, kalta uzunlik va qiya ip bo'yicha bichilgan etak"
+   ],
+   "e": "Trenchkot klassik ikki qatorli plash bo'lib, pogon, koketka va belbog' unga xos elementlardir."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Maktabgacha yoshdagi (3–7 yosh) qiz bolalar ko'ylagi uchun ko'pincha trapetsiya silueti va koketka ostidan burmalar tanlanadi. Buning gavda tuzilishiga oid asosiy sababi nima?",
+   "a": [
+    "Bu yoshda bel chizig'i deyarli ifodalanmagan, qorin esa oldinga bo'rtib turadi",
+    "Bu yoshda ko'krak qafasi keskin bo'rtib, bel juda ingichka bo'ladi",
+    "Bu yoshda yelkalar keng va gorizontal bo'lib, bo'ksa esa yelkaga nisbatan ancha tor bo'ladi",
+    "Bu yoshda gavda kattalar proporsiyasiga to'liq yaqinlashgan bo'ladi"
+   ],
+   "e": "Maktabgacha yoshdagi bolada bel ajralib turmaydi va qorin bo'rtgan, shuning uchun beldan qisilmagan, yuqoridan kengayuvchi shakl qulay."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Yangi tug'ilgan chaqaloq gavdasida bosh balandligi bo'yning taxminan qancha qismini tashkil etadi?",
+   "a": [
+    "1/4 qismini",
+    "1/6 qismini",
+    "1/8 qismini",
+    "1/2 qismini"
+   ],
+   "e": "Chaqaloqda bosh nisbatan katta bo'lib, bo'yning taxminan to'rtdan birini tashkil qiladi, kattalarda esa ≈1/8."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Yangi tug'ilgan chaqaloqlar uchun ichki kiyimlarda (raspashonka va h.k.) choklar ko'pincha tashqi tomonga qaratib tikiladi. Bu qaysi talabga javob beradi?",
+   "a": [
+    "Chaqaloqning nozik terisini chok qalinligi ishqalashining oldini olish",
+    "Choklarni dazmollash va tikish operatsiyalari sonini kamaytirib, ishni tezlashtirish",
+    "Kiyimni teskari tomoni bilan ham kiyish imkonini berish",
+    "Gazlama sarfini kamaytirib, buyum tannarxini pasaytirish"
+   ],
+   "e": "Ichki tomondagi qalin choklar chaqaloq terisini ishqalaydi, shuning uchun gigiyena maqsadida ular tashqariga chiqariladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi yosh guruhlarini yoshi kichikdan kattaga qarab tartiblang: 1) maktabgacha yoshdagilar; 2) o'smirlar; 3) yasli yoshidagilar; 4) chaqaloqlar; 5) kichik maktab yoshidagilar",
+   "a": [
+    "4, 3, 1, 5, 2",
+    "3, 4, 1, 5, 2",
+    "4, 3, 5, 1, 2",
+    "4, 1, 3, 5, 2"
+   ],
+   "e": "Bolalar kiyimi chaqaloqlar, yasli, maktabgacha, kichik maktab va o'smirlar guruhlari bo'yicha loyihalanadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi xavfsizligi nuqtai nazaridan quyidagilardan qaysilari to'g'ri yechim hisoblanadi? 1) kichik yoshdagilar kiyimida kapyushon va bo'yinga bog'ich (shnur) qo'ymaslik; 2) mayda tugmalarni mustahkam biriktirish yoki knopkalar bilan almashtirish; 3) ust kiyimga yorug'lik qaytaruvchi elementlar qo'yish; 4) chaqaloq kiyimiga mayda munchoq bilan bezak berish; 5) teriga tegadigan tomonda qattiq, dag'al jiyaklar ishlatish",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "2, 3, 5",
+    "1, 3, 4"
+   ],
+   "e": "Bo'yindagi shnur, osongina uziladigan mayda bezak va dag'al jiyaklar bola uchun xavfli, qolganlari xavfsizlikni oshiradi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "O'sish zaxirasini ta'minlash uchun qaysi konstruktiv yechimlar qo'llaniladi? 1) chuqur qaytarma etak va yeng uchi; 2) sozlanadigan lyamka va tugmalar; 3) belga rezina tasma o'tkazish; 4) yopishgan siluet va chuqur vitachkalar; 5) yeng o'mizini minimal chuqurlikda qurish",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 4",
+    "1, 3, 5",
+    "2, 3, 4"
+   ],
+   "e": "Qaytarma, sozlanadigan lyamka va rezina buyumni bola o'sgani sari moslashtirish imkonini beradi, yopishgan siluet va tor o'miz esa aksincha."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Maktabgacha yoshdagi bola mustaqil kiyinishni o'rganishi uchun ko'ylak yoki kurtkada mahkamlagich qayerda joylashtirilishi maqsadga muvofiq?",
+   "a": [
+    "Old tomonda, yirik va qulay tugma yoki molniya bilan",
+    "Orqa tomonda, mayda tugmalar qatori bilan",
+    "Yelka chokida, ikki tomonlama yashirin knopkalar bilan",
+    "Yon chokda, yashirin molniya bilan"
+   ],
+   "e": "Old tomondagi yirik mahkamlagichni bola o'zi ko'rib, qo'li bilan oson boshqaradi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar yosh guruhlarini ularga xos kiyim belgilari bilan moslashtiring: 1) chaqaloqlar; 2) yasli yoshidagilar; 3) maktabgacha yoshdagilar; 4) o'smirlar va a) kattalar kiyimiga yaqin, modaga mos, gavda proporsiyasi shakllanayotgan davr kiyimlari; b) keng yoqa o'yig'i, yelka yoki old tomonda ochiladigan, choklari tashqariga chiqarilgan buyumlar; c) mustaqil kiyinishga moslashtirilgan, yorqin bezakli, trapetsiya siluetli buyumlar; d) o'rmalash va ilk qadamlarga mos, tizzasi mustahkamlangan, taglik o'rni ochiladigan buyumlar",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Har bir yosh guruhi kiyimi bolaning harakat faolligi va gavda tuzilishiga mos ravishda loyihalanadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi konstruksiyasida kattalar kiyimidan farqli ravishda bemalol kiyilish qo'shimchalari nisbatan kattaroq olinadi. Buning asosiy sababi nima?",
+   "a": [
+    "Bolaning harakat faolligi yuqori va u tez o'sadi",
+    "Bolalar kiyimi gazlamalari ko'p kirishadi va hamisha qalin bo'ladi",
+    "Bolalar gavdasining o'lchovlarini aniq olib bo'lmaydi",
+    "Bolalar kiyimida vitachkalar umuman ishlatilmaydi"
+   ],
+   "e": "Faol harakat va o'sish zaxirasi bolalar kiyimida kengroq qo'shimchalarni talab qiladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi eskizini chizishda figura proporsiyasi qanday aniqlanadi?",
+   "a": [
+    "Bola yoshiga mos bosh balandligi birligida, kattalarnikidan kamroq \"bosh\" bilan",
+    "Kattalar figurasi kanoni asosida sakkiz bosh balandligida, faqat kichraytirilgan holda",
+    "Yoshdan qat'i nazar olti bosh balandligida yagona andaza bo'yicha",
+    "Figura chizilmasdan, faqat kiyimning tekis texnik rasmi orqali"
+   ],
+   "e": "Bolada bosh nisbatan katta, shuning uchun eskizda figura yoshga mos ravishda kamroq bosh birligida quriladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi eskizini tayyorlash bosqichlarini tartiblang: 1) kiyim siluetini va asosiy bo'linish chiziqlarini chizish; 2) bosh birligida figura proporsiyasini belgilash; 3) rang va fakturani berish; 4) figura konturini yengil chiziqlarda chizish; 5) detallar va bezaklarni aniqlashtirish",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 4, 5, 1, 3",
+    "2, 1, 4, 5, 3"
+   ],
+   "e": "Eskiz proporsiyadan boshlanib, figura, siluet, detallar va oxirida rang bilan yakunlanadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Kichik yoshdagi bolalar kiyimida mayda naqshli gazlamalar va mayda bezak detallari afzal ko'riladi. Bunda kompozitsiyaning qaysi qonuniyati hisobga olinadi?",
+   "a": [
+    "Masshtablilik — elementlar o'lchami figura o'lchamiga mutanosib bo'lishi",
+    "Simmetriya — elementlarning markaziy o'qqa nisbatan bir xil, teng oraliqda joylashuvi",
+    "Kontrast — rang va shaklning keskin qarama-qarshiligi",
+    "Dinamika — kompozitsiyada harakat illyuziyasi"
+   ],
+   "e": "Kichik figuraga yirik naqsh og'ir tushadi, shuning uchun element masshtabi bola o'lchamiga moslanadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi kompozitsiyasini tuzish bosqichlarini tartiblang: 1) eng muvaffaqiyatli variantni tanlash; 2) ijodiy manba (tabiat, ertak, xalq liboslari) va g'oyani aniqlash; 3) texnik rasm va tavsif tayyorlash; 4) bir nechta izlanish eskizlarini bajarish; 5) rang va gazlama yechimini aniqlash",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Kompozitsiya g'oyadan boshlanib, izlanish eskizlari, tanlash, rang-material yechimi va texnik rasm bilan tugaydi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Chaqaloq kiyimi uchun eng mos gazlama qaysi?",
+   "a": [
+    "Yumshoq, gigroskopik paxta trikotaji yoki flanel",
+    "Sintetik tolali zich atlas",
+    "Apretlangan qattiq paxta-poliefir aralashmasi",
+    "Suv o'tkazmaydigan qoplamali neylon"
+   ],
+   "e": "Chaqaloq terisi nozik va ko'p terlaydi, shuning uchun yumshoq, namni yaxshi shimadigan paxta gazlamalari tanlanadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi turlarini ularning tavsifiga moslashtiring: 1) raspashonka; 2) kombinezon; 3) yarim kombinezon; 4) sarafan va a) ko'krak qismi va lyamkali shim; b) yengsiz, bluzka ustidan kiyiladigan yelkali buyum; c) old yoki orqa tomoni to'liq ochiladigan, chaqaloq uchun ko'ylakcha; d) yelka qismi va shim yaxlit tikilgan buyum",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Raspashonka chaqaloq ko'ylakchasi, kombinezon yaxlit, yarim kombinezon lyamkali, sarafan yengsiz yelkali buyumdir."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Yasli yoshidagi bola uchun yarim kombinezon loyihalanmoqda. Qaysi konstruktiv yechim eng maqsadga muvofiq?",
+   "a": [
+    "Qadam choki bo'ylab ochiladigan knopkalar va uzunligi sozlanadigan lyamkalar",
+    "Orqa o'rtada yashirin molniya va qat'iy uzunlikdagi tikib qo'yilgan lyamkalar",
+    "Belga tikilgan tor manjet va oyoq uchida qattiq rezina",
+    "Yon choklarda mahkamlagich, qadam choki esa yaxlit tikilgan holda"
+   ],
+   "e": "Qadam chokidagi knopkalar taglikni almashtirishni, sozlanadigan lyamkalar esa o'sishga moslashni osonlashtiradi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi konstruksiyasi kattalarnikidan qaysi xususiyati bilan farq qiladi?",
+   "a": [
+    "Ko'krak vitachkalari deyarli ishlatilmaydi, shakl koketka va burmalar bilan beriladi",
+    "Ko'krak va bel vitachkalari chuqurroq bo'lib, siluet asosan yopishgan bo'ladi",
+    "Yeng o'mizi kattalarnikidan torroq va balandroq qurilib, qo'l harakati cheklanadi",
+    "Bo'yin o'yig'i kichik qilinib, mahkamlagich faqat orqa tomonda joylashtiriladi"
+   ],
+   "e": "Bolalarda ko'krak bo'rtig'i yo'q, shuning uchun ko'krak vitachkasi kerak bo'lmaydi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimida yorqin, quvnoq ranglar va kontrast kombinatsiyalar ko'p ishlatiladi. Bu qanday asoslanadi?",
+   "a": [
+    "Bola psixologiyasiga mos kelib, ko'tarinki kayfiyat beradi va bolani uzoqdan ko'rinadigan qiladi",
+    "Yorqin bo'yoqlar gazlamaning pishiqligini oshirib, yuvish va ishqalanishga chidamliligini ta'minlaydi",
+    "Bunday ranglar gazlama tannarxini pasaytirib, sarfni kamaytiradi",
+    "Yorqin ranglar issiqlikni yaxshi saqlab, bolani sovuqdan himoya qiladi"
+   ],
+   "e": "Yorqin ranglar bolaning yosh xususiyatiga mos va uning xavfsizligiga (ko'rinuvchanlik) ham xizmat qiladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Maktabgacha yoshdagi o'g'il bola uchun yozgi kostyum eskizi tayyorlanmoqda. Qaysi kompozitsion yechim yosh xususiyatlariga eng mos keladi?",
+   "a": [
+    "Qisqa shortik va erkin ko'ylak, cho'ntakda kichik aplikatsiya",
+    "Uzun tor shim, qattiq yoqali ko'ylak va galstuk",
+    "Yopishgan siluetli jaket va tor klassik shim",
+    "Uzun kardigan, qalin sharf va keng plash"
+   ],
+   "e": "Yozgi bolalar kostyumi harakatga qulay, erkin va bola qiziqishiga mos sodda bezakka ega bo'lishi kerak."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimining texnik rasmi (texnik eskizi) badiiy eskizdan nimasi bilan farq qiladi?",
+   "a": [
+    "Kiyim old va orqa ko'rinishda, figurasiz, barcha chok va detallar aniq chiziladi",
+    "Kiyim figura ustida, harakatda va soya-yorug'lik bilan tasvirlanadi",
+    "Faqat rang yechimi ko'rsatiladi, choklar va detallar tasvirlanmaydi",
+    "Kiyim faqat yon tomondan ko'rinishda, mubolag'ali proporsiyada va soyalar bilan chiziladi"
+   ],
+   "e": "Texnik rasm konstruksiyani tushuntirish uchun xizmat qiladi va barcha konstruktiv elementlarni aniq ko'rsatadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar ust kiyimi eskizini tahlil qilish natijasida quyidagi talablar qo'yildi. Qaysilari kichik maktab yoshidagi bola kurtkasi uchun to'g'ri? 1) yorug'lik qaytaruvchi tasma; 2) yechib olinadigan, tugmali kapyushon; 3) uzun bog'ichli bo'yin tasmasi; 4) yeng uchida ichki shamol to'sar manjet; 5) yopishgan siluet va tor yeng o'mizi",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Yorug'lik qaytargich, yechiladigan kapyushon va shamol to'sar manjet xavfsiz va qulay, uzun bog'ich va tor o'miz esa noqulay va xavfli."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimini loyihalashda qo'llaniladigan asosiy gavda o'lchamlari (razmer belgilovchi) qaysilar?",
+   "a": [
+    "Bo'y va ko'krak aylanasi",
+    "Bosh aylanasi va oyoq uzunligi",
+    "Yelka kengligi va bel aylanasi",
+    "Bo'yin aylanasi va yeng uzunligi"
+   ],
+   "e": "Bolalar kiyimi razmeri asosan bo'y va ko'krak aylanasi bo'yicha belgilanadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi kompozitsiyasida qaysi elementni kompozitsion markaz qilib belgilash maqsadga muvofiq emas?",
+   "a": [
+    "Bolaning harakatini cheklaydigan, qattiq va hajmli yelka bezagini",
+    "Ko'krak cho'ntagidagi kichik aplikatsiyani",
+    "Rangli kontrast koketkani",
+    "Yoqa chetidagi kashta naqshini"
+   ],
+   "e": "Kompozitsion markaz bolaga noqulaylik tug'dirmasligi kerak; qattiq hajmli bezak harakatni cheklaydi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi tasnifini moslashtiring: 1) maishiy kiyim; 2) sport kiyimi; 3) maktab formasi; 4) bayram (tantanali) kiyimi va a) qat'iy tasdiqlangan rang va bichimga ega, kundalik o'qishga mo'ljallangan; b) kundalik uy va sayr uchun mo'ljallangan qulay kiyim; c) nafis gazlama, to'r va volan bilan bezatilgan, ma'lum tadbirga mo'ljallangan; d) harakatga erkin, cho'ziluvchan va namni chiqaruvchi materialdan tayyorlangan",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Kiyim vazifasiga ko'ra maishiy, sport, forma va bayram kiyimlariga bo'linadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Chaqaloq kiyimlari uchun quyidagi konstruktiv yechimlardan qaysilari to'g'ri? 1) keng bo'yin o'yig'i yoki yelkada knopka; 2) kiyimni old tomondan to'liq ochish imkoni; 3) tor manjetli uzun yeng; 4) yumshoq, yassi choklar; 5) belda qattiq tasma",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 3"
+   ],
+   "e": "Chaqaloq kiyimi oson kiydirilishi va teriga bosim o'tkazmasligi kerak; tor manjet va qattiq tasma qon aylanishiga xalal beradi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Kichik maktab yoshidagi qiz bola gavdasi maktabgacha yoshdagi qizlarnikidan qaysi jihati bilan farqlanadi va bu konstruksiyada qanday aks etadi?",
+   "a": [
+    "Bel chizig'i belgilana boshlaydi, shuning uchun ko'ylakda bel qismini biroz qisish mumkin",
+    "Ko'krak bo'rtig'i keskin paydo bo'ladi, shuning uchun barcha modellarda chuqur ko'krak vitachkasi shart",
+    "Qorin bo'rtig'i ortadi, shuning uchun faqat trapetsiya silueti qo'llanadi",
+    "Yelkalar torayadi, shuning uchun yeng o'mizi kichraytiriladi"
+   ],
+   "e": "Bolaning o'sishi bilan proporsiyalar o'zgarib, bel ajrala boshlaydi va bu siluetda hisobga olinadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimida kompozitsion ritm hosil qilishning to'g'ri misoli qaysi?",
+   "a": [
+    "Etak bo'ylab bir xil oraliqda takrorlanuvchi uch qator volan",
+    "Ko'krakning bir tomonida joylashgan yagona yirik aplikatsiya",
+    "Old bo'lakda rangi qarama-qarshi bo'lgan ikki bo'lak",
+    "Simmetrik joylashgan ikki yon cho'ntak"
+   ],
+   "e": "Ritm elementlarning muayyan tartibda takrorlanishi bilan hosil bo'ladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi konstruksiyasini qurishda tayanch ma'lumotlar tanlash ketma-ketligini belgilang: 1) bazis to'rni qurish; 2) yosh guruhi va tipik figura o'lchovlarini aniqlash; 3) model va siluetga mos qo'shimchalarni tanlash; 4) detallarni chizish va konstruktiv chiziqlarni rasmiylashtirish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval o'lchovlar, keyin qo'shimchalar aniqlanib, ular asosida to'r va detallar quriladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi gigiyenik talablariga mos kelmaydigan holat qaysi?",
+   "a": [
+    "Yozgi ko'ylakni havo o'tkazmaydigan zich sintetik gazlamadan tikish",
+    "Ichki kiyim uchun paxta trikotajidan foydalanish",
+    "Qishki kombinezonda issiqlikni saqlovchi yengil isitgich qo'llash",
+    "Bel qismiga keng va yumshoq rezina qo'yish"
+   ],
+   "e": "Havo o'tkazmaydigan sintetika yozda terlashni oshiradi va gigiyenik talabga zid."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Kiyimga oid tushunchalarni moslashtiring: 1) siluet; 2) bichim; 3) konstruksiya; 4) fason va a) kiyimning detallarga bo'linish usuli va detallar shakli; b) kiyimning tashqi ko'rinish xususiyatlari, detallari va bezaklari; c) kiyimning tekislikdagi umumiy tashqi konturi; d) kiyim detallarining shakli, o'lchamlari va o'zaro bog'lanish tizimi",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Siluet kontur, bichim bo'linish usuli, konstruksiya detallar tizimi, fason esa tashqi ko'rinish xususiyatlaridir."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar sport kiyimi kompozitsiyasida qaysi yechim harakat dinamikasini yaxshiroq ifodalaydi?",
+   "a": [
+    "Qiya yo'nalgan kontrast qo'yilmalar va diagonal chiziqlar",
+    "Gorizontal joylashgan teng kenglikdagi yo'llar",
+    "Markazga qo'yilgan simmetrik yirik naqsh",
+    "Bir rangli, bo'linishlarsiz yaxlit sirt"
+   ],
+   "e": "Diagonal chiziqlar kompozitsiyaga harakat va dinamika hissini beradi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi kompozitsiyasida qaysi holat nomutanosiblikka (proporsiya buzilishiga) olib keladi?",
+   "a": [
+    "Kichik yoshdagi bola ko'ylagiga juda katta yoqa va yirik cho'ntaklar qo'yilishi",
+    "Qisqa ko'ylakda kichik yoqa va o'rtacha cho'ntak qo'llanishi",
+    "Koketka balandligining bola ko'krak sathiga mos olinishi",
+    "Bezak elementlarining buyum hajmiga mos tanlanishi"
+   ],
+   "e": "Detallar masshtabi bola gavdasiga mos bo'lmasa, kompozitsiya og'ir va nomutanosib ko'rinadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Yasli yoshidagi bola shimi orqa bo'lagida o'tirish chizig'i (o'rta chok) balandroq va kengroq loyihalanadi. Buning sababi nima?",
+   "a": [
+    "Taglik (podguznik) hajmi va bolaning ko'p o'tirib, emaklab harakat qilishi hisobga olinadi",
+    "Bolaning dumbasi kattalarnikidan nisbatan bo'rtiq bo'lib, bel esa juda ingichka bo'lgani uchun",
+    "Orqa bo'lakka bezak va cho'ntaklar ko'proq joylashtirilishi uchun",
+    "Gazlamani tejash maqsadida old bo'lak torroq olinishi uchun"
+   ],
+   "e": "Taglik va o'tirish harakatlari orqa qismda qo'shimcha hajmni talab qiladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Maktabgacha yoshdagi bolalar ko'ylagida koketka qo'llanilishining konstruktiv afzalligi qaysi?",
+   "a": [
+    "Yelka qismida buyum gavdaga tayanib, koketkadan pastda burmalar orqali erkin hajm hosil bo'ladi",
+    "Koketka bel vitachkalarini chuqurlashtirib, ko'ylakni bel va bo'ksa bo'yicha gavdaga qisib turadi",
+    "Koketka yeng o'mizini toraytirib, qo'l harakatini barqarorlashtiradi",
+    "Koketka faqat bezak vazifasini bajarib, konstruksiyaga ta'sir qilmaydi"
+   ],
+   "e": "Koketka yelkaga tayanch bo'lib, undan pastdagi qism burma bilan erkin tushadi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimini loyihalashda hisobga olinadigan qaysi omil qolganlariga nisbatan bolalar kiyimiga xos hisoblanadi?",
+   "a": [
+    "Bolaning tez o'sishi va o'sish zaxirasining zarurligi",
+    "Mavsum va iqlim sharoiti",
+    "Moda yo'nalishi va rang tendensiyasi",
+    "Gazlama narxi va ishlab chiqarish tannarxi"
+   ],
+   "e": "Mavsum, moda va narx barcha kiyimlarga taalluqli, o'sish zaxirasi esa aynan bolalar kiyimiga xosdir."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Qishki bolalar kombinezoni uchun quyidagilardan qaysilari zarur konstruktiv elementlar hisoblanadi? 1) yeng va pochalar uchida ichki manjetlar; 2) bo'yin qismida shamol to'suvchi klapan; 3) old tomondan oyoqqacha tushadigan molniya; 4) isitgich qatlam qalinligi uchun qo'shimcha; 5) yopishgan siluet uchun chuqur bel vitachkalari",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "e": "Qishki kombinezon issiqni saqlashi va oson kiyilishi kerak; yopishgan siluet va chuqur vitachkalar bunga mos emas."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bola eskizi chizilayotganda kiyim uzunligi va detallar holatini to'g'ri ko'rsatish uchun nimaga tayaniladi?",
+   "a": [
+    "Figuraning asosiy sathlari: yelka, ko'krak, bel, tizza chiziqlariga",
+    "Faqat kiyimning o'z uzunligi raqamiga, figura chiziqlarisiz",
+    "Kattalar figurasidagi sathlarning kichraytirilgan qiymatlariga",
+    "Gazlama eni va naqsh rapportining o'lchamiga"
+   ],
+   "e": "Eskizda kiyim elementlari figuraning anatomik sathlariga nisbatan joylashtiriladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi tarkibiga qaysi talab kiritilmaydi?",
+   "a": [
+    "Gavda shaklini qat'iy korrektsiyalovchi zich qistirmalar bilan ta'minlash",
+    "Bolaning yoshiga va faolligiga mos qulaylik",
+    "Ishlatishda chidamlilik va oson yuvilishi",
+    "Estetik jozibadorlik va moda yo'nalishiga moslik"
+   ],
+   "e": "Bolalar kiyimi gavdani siqmasligi kerak, korrektsiyalovchi qattiq qistirmalar o'sayotgan organizmga zararlidir."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimidagi rang uyg'unligi turlarini misollarga moslashtiring: 1) monoxrom; 2) kontrast; 3) nyuans (yaqin ranglar); 4) axromatik va a) qizil va yashil; b) to'q ko'k va moviy; c) oq, kulrang va qora; d) bir rangning turli to'yinganlikdagi tuslari",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "Monoxrom bir rang tuslari, kontrast qarama-qarshi ranglar, nyuans yaqin ranglar, axromatik esa rangsiz tuslardir."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi konstruksiyasi va gavda tuzilishi bo'yicha qaysi xulosa to'g'ri?",
+   "a": [
+    "Kichik bolada yelkalar tor va qiya, shuning uchun yelka chizig'i qisqa, o'miz qulay chuqurlikda quriladi",
+    "Yoshi kichik bolada yelkalar keng va gorizontal, shuning uchun yelkalar paxta bilan kengaytiriladi",
+    "Yoshi kichik bolada bel juda ingichka, shuning uchun chuqur bel vitachkalari majburiy",
+    "Yoshi kichik bolada ko'krak bo'rtib turadi, shuning uchun ko'krak vitachkasi kattalarnikidan chuqur bo'ladi"
+   ],
+   "e": "Kichik bolalarning yelkasi tor va nisbatan qiya, buni konstruksiyada qisqa yelka chizig'i bilan hisobga olish lozim."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi uchun qaysi yeng turi ko'proq qo'llaniladi va nima sababdan?",
+   "a": [
+    "Reglan va bichiq yeng, chunki harakat erkinligini oshiradi va tikish oson",
+    "Ikki chokli yeng, chunki tirsak qismida aniq shakl beradi",
+    "Tor o'tqazma yeng, chunki gavdaga zich yopishib turadi",
+    "Paxtali o'tqazma yeng, chunki yelkani kengroq ko'rsatadi"
+   ],
+   "e": "Reglan va bichiq yenglar qo'l harakatini cheklamaydi va bolalar kiyimida qulay."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimini loyihalashda antropometrik ma'lumotlar qayerdan olinadi?",
+   "a": [
+    "Bolalar gavdasining tipik figuralari o'lchov jadvallaridan",
+    "Kattalar o'lchov jadvallarini yosh koeffitsientiga ko'paytirib",
+    "Har bir bolaning faqat bo'y o'lchovidan formula yordamida",
+    "Oldingi model andozalarini o'lchab chiqish orqali"
+   ],
+   "e": "Bolalar uchun alohida antropometrik tadqiqotlar asosida tipik figuralar o'lchov jadvallari tuzilgan."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi konstruksiyasida yelka kengligi va bo'yin o'yig'i kattalar kiyimiga nisbatan qanday xususiyatga ega?",
+   "a": [
+    "Bo'yin o'yig'i nisbatan kengroq qilinadi, chunki bola boshi nisbatan katta va kiyim boshdan kiyiladi",
+    "Bo'yin o'yig'i nisbatan torroq qilinadi, chunki bola bo'yni kattalarnikidan ancha ingichka va kalta bo'ladi",
+    "Yelka chizig'i uzaytirilib, bo'yin o'yig'i kattalar andozasidan aynan nusxa ko'chiriladi",
+    "Bo'yin o'yig'i kengligi faqat yoqa turiga bog'liq bo'lib, bosh o'lchami hisobga olinmaydi"
+   ],
+   "e": "Bolaning boshi nisbatan katta bo'lgani uchun boshdan kiyiladigan buyumlarda bo'yin o'yig'i yoki mahkamlagich yetarli kenglikda bo'lishi kerak."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "Bolalar kiyimi kompozitsiyasida \"kompozitsion yaxlitlik\" qanday ta'minlanadi?",
+   "a": [
+    "Barcha detallar, ranglar va bezaklar yagona g'oyaga bo'ysundirilib, o'zaro uyg'unlashtirilganda",
+    "Har bir detal alohida yorqin rangda bo'lib, bir-biridan keskin farq qilganda",
+    "Bezaklar soni iloji boricha ko'p bo'lib, ular buyumning barcha qismlarida bir xil takrorlanganda",
+    "Faqat bitta rang ishlatilib, bezak va detallardan butunlay voz kechilganda"
+   ],
+   "e": "Yaxlitlik kiyimning barcha elementlari bir g'oyaga bo'ysunib, uyg'un tizim hosil qilganda yuzaga keladi."
+  },
+  {
+   "b": "Bolalar kiyimini konstruktsiyalash va kompozitsiya tuzish",
+   "q": "1–3 yoshli bolalar shimi yoki kombinezoni tizza sohasida ko'pincha qo'shimcha qavat (nakladka) bilan mustahkamlanadi. Bu qaysi omilni hisobga oladi?",
+   "a": [
+    "Bolaning emaklash va tez-tez yiqilishi natijasida tizza sohasining tez yeyilishini",
+    "Bolaning tizzasi kattalarnikiga qaraganda bo'rtib chiqqanligini",
+    "Shim uzunligini o'sishga moslab, keyinchalik qisqartirish imkoniyatini",
+    "Shim pochasini toraytirib, oyoqqa zich yopishtirish zaruratini"
+   ],
+   "e": "Bu yoshdagi bola ko'p emaklaydi va yiqiladi, shuning uchun tizza sohasi mustahkamlanadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi asos chizmasi uchun yarim ko'krak aylanasi 28 sm, ko'krak bo'yicha bemalol kiyilish qo'shimchasi 6 sm. Bazis to'rning kengligi qancha bo'ladi?",
+   "a": [
+    "34 sm",
+    "28 sm",
+    "40 sm",
+    "62 sm"
+   ],
+   "e": "To'r kengligi yarim ko'krak aylanasi bilan qo'shimcha yig'indisiga teng: 28 + 6 = 34 sm."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi chizmasida to'r kengligi 34 sm, orqa kengligi (o'lchov va qo'shimcha bilan) 13,8 sm, ko'krak kengligi (o'lchov va qo'shimcha bilan) 14,6 sm. Yeng o'mizining kengligi qancha?",
+   "a": [
+    "5,6 sm",
+    "6,4 sm",
+    "20,2 sm",
+    "19,4 sm"
+   ],
+   "e": "Yeng o'mizi kengligi = 34 − (13,8 + 14,6) = 5,6 sm."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qiz bolaning yarim bo'yin aylanasi 12 sm. Orqa bo'yin o'yig'i kengligi \"yarim bo'yin aylanasi : 3 + 0,5\" formulasi, balandligi esa \"kenglik : 3\" formulasi bilan topiladi. O'yiq kengligi va balandligi qancha?",
+   "a": [
+    "4,5 sm va 1,5 sm",
+    "4,0 sm va 1,3 sm",
+    "4,5 sm va 1,3 sm",
+    "4,5 sm va 2,0 sm"
+   ],
+   "e": "Kenglik 12 : 3 + 0,5 = 4,5 sm, balandlik 4,5 : 3 = 1,5 sm."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Ko'krak aylanasi 64 sm bo'lgan qiz bola uchun kiyim razmeri qaysi?",
+   "a": [
+    "32",
+    "64",
+    "30",
+    "34"
+   ],
+   "e": "Bolalar kiyimida ham razmer ko'krak aylanasining yarmi bilan belgilanadi: 64 : 2 = 32."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Yasli yoshigacha bo'lgan (1 yoshgacha) bolaning bo'yi qanday o'lchanadi?",
+   "a": [
+    "Bola yotgan holatda, tovondan bosh tepasigacha",
+    "Bola tik turganda, devorga suyanib poldan bosh tepasigacha",
+    "Bola o'tirgan holatda, o'rindiqdan bosh tepasigacha",
+    "Ota-onasi qo'lida turganda, yelkadan tovongacha"
+   ],
+   "e": "Hali mustaqil tura olmaydigan chaqaloqning bo'yi yotgan holatda o'lchanadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Bolalardan o'lchov olishda bel chizig'i qanday aniqlanadi?",
+   "a": [
+    "Gavdaning eng ingichka sathi bo'ylab tasma bog'lab, belgilab olinadi",
+    "Kindik sathidan 5 sm yuqoridan avtomatik ravishda olinadi",
+    "Bo'ksa chizig'idan 20 sm yuqorida deb qabul qilinadi",
+    "Qo'ltiq chizig'idan 10 sm pastda deb qabul qilinadi"
+   ],
+   "e": "Bolalarda bel aniq ko'rinmagani uchun eng ingichka sathga tasma bog'lab belgilanadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Bir xil bo'y va ko'krak aylanasiga ega bo'lgan ikki qizning bel va bo'ksa aylanalari turlicha. Bu farq qaysi ko'rsatkich bilan hisobga olinadi?",
+   "a": [
+    "To'lalik guruhi",
+    "Bo'y guruhi",
+    "Qomat tipi",
+    "Yosh guruhi"
+   ],
+   "e": "To'lalik guruhi bir xil razmer va bo'yda bel va bo'ksa o'lchamlaridagi farqni ifodalaydi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Gavda o'lchovlarini ularning tavsifiga moslashtiring: 1) orqa uzunligi beligacha; 2) ko'krak kengligi; 3) orqa kengligi; 4) yelka kengligi va a) qo'ltiq chuqurchalari orasidagi gorizontal masofa, oldda; b) 7-bo'yin umurtqasidan bel chizig'igacha masofa; c) kuraklar sathida qo'ltiq chuqurchalari orasidagi masofa; d) bo'yin asosi nuqtasidan yelka nuqtasigacha masofa",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Har bir o'lchov ma'lum antropometrik nuqtalar orasida olinadi va chizmada mos chiziq uzunligini belgilaydi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi asos chizmasini qurish ketma-ketligini belgilang: 1) orqa bo'lak bo'yin o'yig'i, yelka va o'miz chiziqlarini qurish; 2) bazis to'rni qurish; 3) yon chiziqlar va etak chizig'ini rasmiylashtirish; 4) old bo'lak bo'yin o'yig'i, yelka va o'miz chiziqlarini qurish",
+   "a": [
+    "2, 1, 4, 3",
+    "2, 4, 1, 3",
+    "1, 2, 4, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval to'r quriladi, so'ng orqa, keyin old bo'lak chiziqlari va oxirida yon va etak chiziqlari rasmiylashtiriladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Maktabgacha yoshdagi qiz bola ko'ylagi chizmasi uchun quyidagi o'lchovlardan qaysilari zarur? 1) yarim ko'krak aylanasi; 2) orqa uzunligi beligacha; 3) yarim bo'yin aylanasi; 4) bo'ksa balandligi tizzagacha; 5) yelka kengligi; 6) oyoq kafti uzunligi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 6",
+    "1, 3, 5, 6",
+    "2, 3, 4, 5"
+   ],
+   "e": "Yelkali buyum asosi uchun ko'krak, orqa uzunligi, bo'yin va yelka o'lchovlari kerak bo'ladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi chizmasida bel chizig'i holati \"orqa uzunligi beligacha + qo'shimcha\" bilan aniqlanadi. O'lchov 24 sm, qo'shimcha 0,5 sm bo'lsa, to'rning yuqori chizig'idan bel chizig'igacha masofa qancha?",
+   "a": [
+    "24,5 sm",
+    "24,0 sm",
+    "25,0 sm",
+    "23,5 sm"
+   ],
+   "e": "Bel chizig'i holati 24 + 0,5 = 24,5 sm ga teng."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi chizmasida orqa kengligi o'lchovi 13 sm, unga qo'shimcha 0,8 sm. Chizmadagi orqa kengligi qancha?",
+   "a": [
+    "13,8 sm",
+    "13,0 sm",
+    "14,6 sm",
+    "12,2 sm"
+   ],
+   "e": "Chizmadagi orqa kengligi o'lchov va qo'shimcha yig'indisi: 13 + 0,8 = 13,8 sm."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Maktabgacha yoshdagi qizlar ko'ylagi uchun qo'shimchalarni tanlashda nima hisobga olinadi?",
+   "a": [
+    "Model silueti, gazlama xossasi va bolaning harakat faolligi",
+    "Faqat bolaning bo'yi, gazlama va siluetdan qat'i nazar",
+    "Faqat ko'krak aylanasi, uning qanchalik katta bo'lishiga qarab",
+    "Faqat mavsum, model va gazlama hisobga olinmasdan"
+   ],
+   "e": "Qo'shimcha kattaligi siluet, material va foydalanish sharoitiga bog'liq."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi asos chizmasida old bo'yin o'yig'i orqa bo'yin o'yig'iga nisbatan qanday quriladi?",
+   "a": [
+    "Kengligi deyarli teng, chuqurligi esa ancha katta qilib",
+    "Kengligi ikki baravar katta, chuqurligi esa teng qilib",
+    "Kengligi va chuqurligi orqa o'yiq bilan aynan teng qilib",
+    "Kengligi kichik, chuqurligi esa orqanikidan kichik qilib"
+   ],
+   "e": "Bo'yin old tomonda pastroq tushgani uchun old o'yiq chuqurroq, kengligi esa orqanikiga yaqin bo'ladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Bolalar gavdasining qomat tiplarini belgilari bilan moslashtiring: 1) me'yoriy; 2) bukchaygan; 3) tik (qorni chiqqan); 4) yassi orqali va a) umurtqa egriliklari kam, orqa tekis, kuraklar kam bo'rtgan; b) bel egriligi kuchli, qorin oldinga chiqqan, ko'krak bo'rtgan; c) yelkalar oldinga surilgan, orqa qavariq, ko'krak botiq; d) umurtqa egriliklari o'rtacha, gavda mutanosib",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-d, 2-c, 3-a, 4-b"
+   ],
+   "e": "Qomat tipi umurtqa egriliklari, ko'krak va qorin holati bilan belgilanadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qiz bolada qorin oldinga bo'rtib chiqqan (tik qomat). Asos chizmaga qanday tuzatish kiritiladi?",
+   "a": [
+    "Old bo'lak uzunligi oshiriladi, yon chiziq bo'yicha etak qismi kengaytiriladi",
+    "Orqa bo'lak uzunligi oshiriladi, old bo'lak bel qismida toraytiriladi",
+    "Yelka chizig'i ko'tarilib, yeng o'mizi chuqurligi kamaytiriladi",
+    "Orqa bo'yin o'yig'i chuqurlashtirilib, old bo'yin o'yig'i ko'tariladi"
+   ],
+   "e": "Bo'rtgan qorin old tomonda uzunlik va kenglik talab qiladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Bolalardan o'lchov olishda qaysi qoidaga rioya qilinmasa, o'lchovlar noto'g'ri chiqadi?",
+   "a": [
+    "Bola tabiiy, tik holatda turishi va lenta tortilmasligi",
+    "O'lchov kunduzi va yaxshi yoritilgan xonada olinishi",
+    "O'lchovlar o'lchov kartasiga ketma-ket yozilishi",
+    "O'lchash uchun yangi, yumshoq lenta ishlatilishi"
+   ],
+   "e": "Bolaning gavda holati o'zgarsa yoki lenta tortilsa, o'lchov qiymatlari buziladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi chizmasida yeng o'mizi chuqurligi juda katta qilib qurilsa, qaysi nuqson yuzaga keladi?",
+   "a": [
+    "Qo'l ko'tarilganda ko'ylak butunlay yuqoriga ko'tarilib, qo'ltiq ostida ortiqcha gazlama yig'iladi",
+    "Ko'ylak orqa qismida bo'yin o'yig'i ochilib, yoqa orqaga tortiladi",
+    "Ko'ylak etagi old tomonda ko'tarilib, orqada osilib qoladi",
+    "Yelka choki oldinga surilib, yelka va bo'yin qismida qiya burmalar paydo bo'lib, yoqa ko'tariladi"
+   ],
+   "e": "Chuqur o'miz bilan yeng past biriktiriladi va qo'l ko'tarilganda butun buyum ko'tariladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi uchun bo'yin o'yig'i va yelka chiziqlarini qurish bosqichlarini tartiblang: 1) orqa bo'lak yelka chizig'ini yelka kengligi bo'yicha o'tkazish; 2) orqa bo'yin o'yig'i kengligi va balandligini qo'yish; 3) old bo'lak bo'yin o'yig'ini qurish; 4) old bo'lak yelka chizig'ini orqa yelka uzunligiga moslab o'tkazish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "Yelka chizig'i bo'yin o'yig'i nuqtasidan boshlanadi, shuning uchun avval o'yiq quriladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi chizmasida etak chizig'i holati qanday aniqlanadi?",
+   "a": [
+    "Model bo'yicha tanlangan buyum uzunligi orqa bo'lak bo'yin nuqtasidan qo'yiladi",
+    "Bo'y o'lchovining yarmi bel chizig'idan pastga qo'yiladi",
+    "Ko'krak chizig'idan ko'krak aylanasining yarmiga teng masofa pastga qo'yiladi",
+    "Bo'ksa aylanasining yarmi bo'yin nuqtasidan qo'yiladi"
+   ],
+   "e": "Buyum uzunligi model talabiga qarab tanlanib, 7-bo'yin umurtqasi sathidan o'lchanadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi chizmasida qo'shimchalarni moslashtiring: 1) ko'krak bo'yicha qo'shimcha; 2) orqa kengligi bo'yicha qo'shimcha; 3) o'miz chuqurligi bo'yicha qo'shimcha; 4) orqa uzunligi bo'yicha qo'shimcha va a) to'r kengligini belgilab, buyumning umumiy kengligiga ta'sir qiladi; b) qo'ltiq sohasida qo'l harakatini erkin qiladi; c) kuraklar sohasida qo'llarni oldinga harakatlantirishni ta'minlaydi; d) bel chizig'ining holatini biroz pasaytiradi",
+   "a": [
+    "1-a, 2-c, 3-b, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-a, 2-c, 3-d, 4-b"
+   ],
+   "e": "Har bir qo'shimcha chizmaning ma'lum qismini kattalashtirib, tegishli harakat erkinligini ta'minlaydi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Bolalar gavda o'lchovlari jadvalidan qaysi ma'lumot olinmaydi?",
+   "a": [
+    "Bolaning qomat tipi",
+    "Bo'y bo'yicha guruh",
+    "Ko'krak aylanasi",
+    "Bel aylanasi"
+   ],
+   "e": "O'lchov jadvalida tipik figura o'lchamlari beriladi, qomat tipi esa individual kuzatuv orqali aniqlanadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi chizmasida yon chiziq qayerdan o'tkaziladi?",
+   "a": [
+    "Yeng o'mizi kengligini taxminan teng ikkiga bo'luvchi nuqtadan vertikal pastga",
+    "Orqa bo'lak o'rta chizig'idan to'r kengligining choragi masofasida",
+    "Old bo'lak o'rta chizig'idan ko'krak kengligiga teng masofada",
+    "Orqa kengligi chizig'idan bevosita vertikal pastga"
+   ],
+   "e": "Yon chiziq odatda yeng o'mizi kengligining o'rtasi orqali o'tkaziladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qizlar ko'ylagi asosiga qaysi bosqichda modellashtirish (koketka, burma, cho'ntak) kiritiladi?",
+   "a": [
+    "Asos chizma to'liq qurilib, tekshirilgandan so'ng",
+    "Bazis to'r qurilishidan oldin, o'lchov olish jarayonida",
+    "Faqat bo'yin o'yig'i qurilgach, o'miz qurilishidan oldin",
+    "Andozalar bichilib, tikish boshlanganidan so'ng"
+   ],
+   "e": "Model elementlari tayyor va tekshirilgan asos chizmaga kiritiladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qiz bolaning o'lchov kartasida ko'krak aylanasi 60 sm, bo'yi 116 sm. Kiyim belgisida bu qanday yoziladi?",
+   "a": [
+    "116-60",
+    "60-116",
+    "116-30",
+    "58-120"
+   ],
+   "e": "Bolalar kiyimi belgisida odatda avval bo'y, so'ng ko'krak aylanasi ko'rsatiladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Ko'krak bo'yicha qo'shimcha qiz bola ko'ylagi chizmasida qanday taqsimlanadi?",
+   "a": [
+    "Orqa kengligi, yeng o'mizi kengligi va ko'krak kengligi bo'yicha bo'lib beriladi",
+    "To'liq faqat yeng o'mizi kengligiga qo'shiladi",
+    "To'liq faqat old bo'lak ko'krak kengligiga qo'shilib, orqa kengligi va o'miz o'zgarmaydi",
+    "Faqat yon chok bo'yicha teng ikkiga bo'linadi"
+   ],
+   "e": "Qo'shimcha to'rning barcha uchastkalariga taqsimlanib, buyumning muvozanatini saqlaydi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "O'lchov olishda gavdaning qaysi qismida xatoga yo'l qo'yilsa, ko'ylakda yelka qismida qiya burmalar paydo bo'ladi?",
+   "a": [
+    "Yelka qiyaligi balandligi noto'g'ri o'lchanganda",
+    "Bo'ksa aylanasi noto'g'ri o'lchanganda",
+    "Bilak aylanasi xato yozib olinganda",
+    "Yeng uzunligi noto'g'ri o'lchanganda"
+   ],
+   "e": "Yelka qiyaligi noto'g'ri olinsa, yelka chizig'i gavdaga mos kelmay, qiya burmalar hosil bo'ladi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Bolalar kiyimi uchun o'lchov olish tartibini belgilang: 1) bel chizig'ini tasma bilan belgilash; 2) aylana o'lchovlarini olish; 3) bolani tabiiy holatda turg'izish; 4) uzunlik o'lchovlarini olish",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Avval bola to'g'ri turg'iziladi, bel belgilanadi, so'ng aylana va uzunlik o'lchovlari olinadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Qiz bolalar ko'ylagi asosida orqa bo'lakda yelka vitachkasi o'rniga ko'pincha nima qilinadi?",
+   "a": [
+    "Yelka chokiga yengil burishtirish (posadka) qilinadi",
+    "Bo'yin o'yig'i chuqurlashtiriladi",
+    "Yon chok kengaytiriladi",
+    "Etak qisqartiriladi"
+   ],
+   "e": "Bolalarda kurak kam bo'rtgan, shuning uchun kichik hajm yelka chokidagi posadka bilan olinadi."
+  },
+  {
+   "b": "Gavdadan o'lchov olish, qizlar ko'ylagi asosi konstruktsiyasini hisoblash va qurish",
+   "q": "Maktabgacha yoshdagi qizlar uchun qaysi qo'shimchalar jadvali to'g'ri tuzilgan?",
+   "a": [
+    "Ko'ylakda qo'shimchalar paltonikidan kichik, bluzkada esa ko'ylaknikiga yaqin",
+    "Ko'ylakda qo'shimchalar paltonikidan katta, bluzkada esa ko'ylaknikidan katta",
+    "Barcha buyumlarda qo'shimcha bir xil, faqat uzunlik farqlanadi",
+    "Paltoda qo'shimchalar nolga teng, ko'ylakda esa eng katta"
+   ],
+   "e": "Ust kiyim boshqa kiyim ustidan kiyilgani uchun qo'shimchalari kattaroq olinadi."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "O'g'il bola shimi chizmasi uchun \"o'tirish balandligi\" o'lchovi qanday olinadi?",
+   "a": [
+    "Bola qattiq stulda o'tirganda, yon tomondan bel chizig'idan stul yuzasigacha",
+    "Bola tik turganda, bel chizig'idan qadam sohasigacha oyoq ichki tomoni bo'ylab",
+    "Bola tik turganda, bel chizig'idan tizza chizig'igacha yon tomondan",
+    "Bola o'tirganda, tizzadan poldagi oyoq kaftigacha vertikal bo'ylab"
+   ],
+   "e": "O'tirish balandligi bola o'tirgan holatda yon tomondan bel chizig'idan o'rindiqqacha o'lchanadi."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "O'g'il bolalar shimi chizmasida orqa bo'lakning qadam choki tomon kengayishi old bo'lakdagidan kattaroq olinadi. Buning sababi nimada?",
+   "a": [
+    "Dumba hajmi va o'tirish-engashish paytida orqa qismda yuzaga keladigan cho'zilish hisobga olinadi",
+    "Orqa bo'lakka yamoq cho'ntaklar joylashtirilishi sababli qadam sohasida qo'shimcha kenglik zarur bo'ladi",
+    "Old bo'lakda mahkamlagich bo'lgani uchun uning kengligi kamaytirilishi shart",
+    "Gazlamani tejash maqsadida old bo'lak torroq, orqa bo'lak kengroq bichiladi"
+   ],
+   "e": "O'tirganda orqa qism cho'ziladi va dumba hajmi bor, shuning uchun orqa bo'lak qadam kengayishi katta bo'ladi."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "O'g'il bolalar sorochkasida orqa koketkaning konstruktiv vazifasi qaysi?",
+   "a": [
+    "Kurak sohasida shakl berib, yelka chokini old tomonga surish imkonini beradi",
+    "Orqa bo'lakning etak qismini toraytirib, bel bo'yicha qisib turadi",
+    "Yeng o'mizi chuqurligini kamaytirib, yengni balandroq o'tqazishga yordam beradi",
+    "Yoqa oyoqchasining uzunligini qisqartirib, bo'yin o'yig'ini toraytiradi"
+   ],
+   "e": "Koketka kurak bo'rtig'iga shakl beradi va yelka chokini oldinga o'tkazib, uni ko'zga kam tashlantiradi."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "Maktab o'quvchisi sorochkasi manjeti uchun bilak aylanasi 15 sm, erkinlik qo'shimchasi 3 sm, tugma qadamasi uchun 2 sm. Manjetning tayyor uzunligi qancha bo'ladi?",
+   "a": [
+    "20 sm",
+    "18 sm",
+    "17 sm",
+    "22 sm"
+   ],
+   "e": "Manjet uzunligi bilak aylanasi, qo'shimcha va qadama yig'indisi: 15 + 3 + 2 = 20 sm."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "Maktabgacha yoshdagi o'g'il bola shortigi uchun bel qismida rezina qo'llanilishi konstruktiv jihatdan nimaga imkon beradi?",
+   "a": [
+    "Bel vitachkalari va mahkamlagichsiz bichim bilan bola mustaqil kiyinishi va o'sishga moslashuv",
+    "Shortikning bo'ksa kengligini kamaytirib, gavdaga zich yopishishini",
+    "Orqa o'rta chokni olib tashlab, old va orqa bo'lakni bitta detal sifatida yaxlit bichish imkonini",
+    "Shortik uzunligini kamaytirib, gazlama sarfini ikki baravar qisqartirishni"
+   ],
+   "e": "Rezinali bel mahkamlagich va vitachkasiz qulay kiyiladigan, o'lchamga moslashuvchan konstruksiya beradi."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "Maktab yoshidagi o'g'il bola sorochkasiga xos konstruktiv elementlarni toping: 1) oyoqchali qaytarma yoqa; 2) orqa koketka; 3) yeng kesigi (shlitsa) va manjet; 4) ko'krak vitachkasi; 5) old planka; 6) bel bo'yicha qirqim va burma",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Sorochka erkin siluetli bo'lib, oyoqchali yoqa, koketka, manjet va planka unga xos, ko'krak vitachkasi va bel qirqimi esa xos emas."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "Shim chizmasidagi gorizontal chiziqlarni ular aniqlanadigan o'lchovlarga moslashtiring: 1) bel chizig'i; 2) o'tirish (qadam) chizig'i; 3) tizza chizig'i; 4) pastki chiziq va a) shim uzunligi; b) to'rning yuqori chegarasi, boshlang'ich chiziq; c) o'tirish balandligi; d) o'tirish chizig'i bilan pastki chiziq oralig'i o'rtasidan biroz yuqoridagi sath",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Shim chizmasida bel boshlang'ich chiziq, o'tirish chizig'i o'tirish balandligi, pastki chiziq uzunlik bilan aniqlanadi."
+  },
+  {
+   "b": "Maktab yoshidagi o'g'il va qiz bolalar kiyimi konstruktsiyasini hisoblash va qurish",
+   "q": "O'g'il bola shimining old bo'lagi chizmasini qurish ketma-ketligini belgilang: 1) bo'ksa kengligi va qadam kengayishini qo'yib, old o'rta chokni chizish; 2) bel, o'tirish, tizza va pastki gorizontallarni o'tkazish; 3) tizza va pastki chiziqda pocha kengligini taqsimlash; 4) bel chizig'ida bel kengligini va vitachka (burma) qiymatini aniqlash",
+   "a": [
+    "2, 1, 4, 3",
+    "1, 2, 4, 3",
+    "2, 4, 1, 3",
+    "2, 1, 3, 4"
+   ],
+   "e": "Avval gorizontal chiziqlar o'tkaziladi, so'ng bo'ksa va qadam qismi, bel va oxirida pocha kengligi quriladi."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "Yengi old va orqa bo'lak bilan yaxlit bichilgan bog'cha yoshidagi qizlar ko'ylagida qo'ltiq ostiga ko'pincha lastovka (klin) qo'yiladi. Uning vazifasi nima?",
+   "a": [
+    "Qo'lni ko'tarishda buyumning yuqoriga tortilishini kamaytirib, harakat erkinligini oshirish",
+    "Ko'ylakni bel bo'yicha qisib, siluetni yopishgan qilish va qo'ltiq sohasini sezilarli toraytirish",
+    "Yelka chizig'ini ko'tarib, bo'yin o'yig'ini toraytirish",
+    "Gazlama sarfini kamaytirib, yeng uzunligini qisqartirish"
+   ],
+   "e": "Yaxlit yengda qo'ltiq sohasi tor bo'ladi, lastovka bu sohaga qo'shimcha uzunlik berib harakatni yengillashtiradi."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "Yaxlit bichilgan yengli ko'ylak chizmasida yeng qiyaligi gorizontalga yaqin qilib olinsa, qanday natija bo'ladi?",
+   "a": [
+    "Qo'l ko'tarish erkinlashadi, ammo qo'l pastda turganda qo'ltiq ostida ko'p burma hosil bo'ladi",
+    "Qo'l pastda turganda qo'ltiq ostidagi burmalar yo'qoladi, ammo qo'lni yuqoriga ko'tarish ancha qiyinlashadi",
+    "Yelka chizig'i tik bo'lib, yeng o'mizi choki zarur bo'lib qoladi",
+    "Buyum gavdaga yopishib, yon choklar oldinga suriladi"
+   ],
+   "e": "Gorizontal yeng qo'l ko'tarilgan holatga mos, shuning uchun pastki holatda ortiqcha gazlama burmaga yig'iladi."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "Bog'cha yoshidagi qizlar ko'ylagi uchun yaxlit bichilgan yengli konstruksiyaning qaysi jihatlari afzallik hisoblanadi? 1) yeng o'mizi choki yo'qligi sababli tikish soddalashadi; 2) erkin siluet bolaning harakatiga mos; 3) har qanday gazlamada gazlama sarfi albatta kamayadi; 4) yelka sohasida yumshoq, silliq shakl hosil bo'ladi; 5) yelka chizig'i gavda yelkasiga aniq mos tushadi",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Yaxlit yeng tikishni osonlashtiradi va yumshoq erkin shakl beradi, ammo sarfni doim kamaytirmaydi va aniq yelka chizig'i bermaydi."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "Bog'cha yoshidagi qizlar ko'ylagi bazis to'rining gorizontal chiziqlarini ular aniqlanadigan kattaliklar bilan moslashtiring: 1) yuqori boshlang'ich chiziq; 2) yeng o'mizi chuqurligi chizig'i; 3) bel chizig'i; 4) etak chizig'i va a) buyum uzunligi; b) 7-bo'yin umurtqasi sathi; c) o'miz chuqurligi formulasi bo'yicha hisob; d) orqa uzunligi beligacha va qo'shimcha",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "To'rning har bir gorizontali tegishli o'lchov yoki hisob orqali joylashtiriladi."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "Yengi yaxlit bichilgan ko'ylak chizmasini qurish ketma-ketligini belgilang: 1) yeng uzunligi va yeng uchi kengligini qo'yish; 2) asos chizmadagi yelka chizig'ini davom ettirib, yeng qiyaligini belgilash; 3) asos chizmani qurish; 4) yengning pastki chizig'ini yon chiziq bilan silliq tutashtirish",
+   "a": [
+    "3, 2, 1, 4",
+    "2, 3, 1, 4",
+    "3, 1, 2, 4",
+    "3, 2, 4, 1"
+   ],
+   "e": "Yaxlit yeng asos chizmadagi yelka chizig'ining davomi sifatida qurilib, oxirida yon chiziq bilan tutashtiriladi."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "3–7 yoshli bolalar gavdasining qaysi xususiyati ularni o'lchashda qo'shimcha e'tibor talab qiladi?",
+   "a": [
+    "Bel chizig'i aniq ifodalanmagan va qorin bo'rtib turadi",
+    "Ko'krak qafasi keng, bel juda ingichka bo'ladi",
+    "Yelkalar keng va gorizontal, bo'yin uzun bo'ladi",
+    "Gavda proporsiyasi kattalarniki bilan bir xil bo'ladi"
+   ],
+   "e": "Bel aniq bo'lmagani sababli uni tasma bilan belgilash va qorin bo'rtig'ini hisobga olish zarur."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "Bola o'sgani sari gavda proporsiyalari qanday o'zgaradi?",
+   "a": [
+    "Bosh nisbiy kattaligi kamayib, oyoqlar nisbiy uzunligi ortadi",
+    "Bosh nisbiy kattaligi ortib, oyoqlar nisbiy uzunligi kamayadi",
+    "Bosh va oyoqlar nisbati o'zgarmay, faqat tana kengayadi",
+    "Tana uzunligi oyoqlarga nisbatan tezroq ortib boradi"
+   ],
+   "e": "O'sish davomida oyoqlar tezroq uzayadi, boshning bo'yga nisbati esa kamayadi."
+  },
+  {
+   "b": "Bolalar gavda tuzilishi va gavdadan o'lchov olish",
+   "q": "Bog'cha yoshidagi qiz bola ko'ylagi uchun yaxlit bichilgan yengli konstruksiyada yelka chizig'ining davomini qurishda qaysi o'lchov asos bo'ladi?",
+   "a": [
+    "Yelka nuqtasidan qo'l bilakkacha o'lchangan yeng uzunligi",
+    "Bo'yin asosidan bel chizig'igacha bo'lgan masofa",
+    "Ko'krak aylanasining choragi",
+    "Orqa kengligiga teng masofa"
+   ],
+   "e": "Yaxlit yeng uzunligi yelka nuqtasidan yelka chizig'i davomida yeng uzunligi o'lchovi bilan qo'yiladi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Bolalar trikotaj buyumi andozasini trikotaj polotnoga joylashda halqa ustunchalari yo'nalishi buyumning qaysi yo'nalishiga mos qo'yiladi?",
+   "a": [
+    "Buyumning bo'ylama (uzunlik) yo'nalishiga",
+    "Buyumning ko'ndalang (kenglik) yo'nalishiga",
+    "Buyumga nisbatan 45° qiya yo'nalishga",
+    "Polotno eniga qarab ixtiyoriy yo'nalishga"
+   ],
+   "e": "Halqa ustunchalari gazlamadagi tanda ipiga o'xshab buyum uzunligi bo'yicha joylashtiriladi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Cho'ziluvchan trikotaj polotnodan bolalar futbolkasi konstruksiyasini qurishda ko'krak bo'yicha qo'shimcha qanday tanlanadi?",
+   "a": [
+    "Gazlamali buyumga nisbatan kichik, cho'ziluvchanlik yuqori bo'lsa nolga yaqin yoki manfiy olinadi",
+    "Gazlamali buyumga nisbatan ikki baravar katta olinadi, chunki trikotaj yuvilganda kuchli kirishadi",
+    "Polotno xossasidan qat'i nazar, gazlamali buyum bilan aynan bir xil olinadi",
+    "Faqat yeng o'mizi bo'yicha beriladi, ko'krak chizig'ida esa olinmaydi"
+   ],
+   "e": "Trikotajning cho'ziluvchanligi harakat erkinligini ta'minlaydi, shuning uchun qo'shimchalar kamaytiriladi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Trikotaj bolalar kiyimi andozalarida chok haqlari gazlamali buyumlarga nisbatan qanday olinadi va nima uchun?",
+   "a": [
+    "Kichikroq, chunki choklar ko'pincha overlok yoki yassi chok mashinasida bir vaqtda tikilib yo'rmalanadi",
+    "Kattaroq, chunki trikotaj kesimlari kuchli so'kilib ketadi va ularni keng bukib, ikki qator tikish kerak",
+    "Gazlamali buyum bilan bir xil, chunki chok turi chok haqiga ta'sir qilmaydi",
+    "Chok haqi umuman berilmaydi, chunki trikotaj detallar bir-biriga yelimlanadi"
+   ],
+   "e": "Overlok va yassi choklar kesimni bir vaqtda biriktirib yo'rmalaydi, shuning uchun kichik chok haqi yetarli."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Silliq (glad) trikotaj polotnodan bichilgan detallar chetlarining o'ralib qolishi konstruksiyalash va bichishda qanday hisobga olinadi?",
+   "a": [
+    "Kesimlarga tezda ishlov beriladi yoki ular ribana, jiyak bilan mahkamlanadi",
+    "Chetlar o'ralishi uchun chok haqi ikki baravar oshirilib, ishlov berilmaydi",
+    "Detallar qiya yo'nalishda bichilib, o'ralish butunlay yo'qotiladi",
+    "Bu xususiyat faqat gazlamalarga xos bo'lib, trikotajda hisobga olinmaydi"
+   ],
+   "e": "Silliq trikotaj chetlari o'ralishga moyil, shuning uchun kesimlarga tez ishlov berish yoki ularni jiyaklash kerak."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Bolalar trikotaj kiyimida manjet, bo'yin jiyagi va etak uchun ko'pincha ribana (lastik) to'qimasi ishlatiladi. Bunda ribana bo'lagining uzunligi biriktiriladigan kesimga nisbatan qanday olinadi?",
+   "a": [
+    "Qisqaroq, chunki ribana cho'zilib kesimga tortib biriktiriladi va zich yopishib turadi",
+    "Uzunroq, chunki ribana burmalab biriktiriladi va asosan bezak vazifasini bajarib turadi",
+    "Teng, chunki ribana cho'zilmaydi va kesim uzunligini aynan takrorlaydi",
+    "Ikki baravar uzun, chunki ribana ikki qavat buklab biriktiriladi"
+   ],
+   "e": "Ribana elastik bo'lgani uchun kesimdan qisqa olinib, cho'zib biriktiriladi va buyum chetini gavdaga zich tutadi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Bolalar trikotaj buyumlari assortimentiga kiradigan buyumlarni toping: 1) futbolka; 2) jemper; 3) ribanali shapka; 4) jun gazlamali klassik palto; 5) sport kostyumi; 6) paxta gazlamali sorochka",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Futbolka, jemper, shapka va sport kostyumi trikotajdan tayyorlanadi, palto va sorochka esa gazlamali buyumlardir."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Trikotajdan bolalar kiyimi tayyorlashda yuvishdan keyin buyum uzunasiga qisqarishi kuzatildi. Konstruksiyada buni oldini olish uchun nima qilinadi?",
+   "a": [
+    "Polotnoning kirishishi oldindan aniqlanib, andoza uzunligiga mos qo'shimcha beriladi",
+    "Andoza kengligi kirishish foiziga teng kamaytirilib, uzunlik esa o'zgartirilmasdan qoldiriladi",
+    "Buyum faqat ko'ndalang yo'nalishda bichilib, uzunlik qo'shimchasi berilmaydi",
+    "Andozalarga chok haqi berilmay, buyum kesim bilan tikiladi"
+   ],
+   "e": "Trikotajning kirishish foizi oldindan sinovda aniqlanib, andozalarga tegishli qo'shimcha kiritiladi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Kiyimni avtomatlashtirilgan loyihalash tizimlari (SAPR) bilan ishlash ketma-ketligini belgilang: 1) andozalarni razmer va bo'ylar bo'yicha gradatsiyalash; 2) asos chizmani qurish va modellashtirish; 3) andozalarni gazlamaga joylash (raskladka); 4) raskladkani plotterda chiqarish yoki avtomatik bichish qurilmasiga uzatish",
+   "a": [
+    "2, 1, 3, 4",
+    "1, 2, 3, 4",
+    "2, 3, 1, 4",
+    "2, 1, 4, 3"
+   ],
+   "e": "SAPRda avval konstruksiya va model tuziladi, so'ng gradatsiya, joylash va ishlab chiqarishga uzatish bajariladi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "SAPR texnik vositalarini ularning vazifasiga moslashtiring: 1) digitayzer; 2) plotter; 3) avtomatik bichish qurilmasi (katter); 4) skaner va a) tayyor raskladka yoki andozani qog'ozga katta formatda chizib chiqaradi; b) qog'oz andozaning kontur nuqtalarini koordinata sifatida kompyuterga kiritadi; c) gazlama qatlamlarini dastur bo'yicha avtomatik qirqadi; d) andoza yoki chizmani tasvir sifatida kompyuterga oladi",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-a, 2-b, 3-c, 4-d"
+   ],
+   "e": "Digitayzer va skaner ma'lumot kiritadi, plotter chiqaradi, katter esa bichishni avtomatlashtiradi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Lectra kompaniyasining SAPR dasturlari orasida qaysi biri andozalarni gazlamaga joylash (raskladka) uchun mo'ljallangan?",
+   "a": [
+    "Diamino",
+    "Modaris",
+    "Kaledo",
+    "AccuMark"
+   ],
+   "e": "Lectra tizimida Modaris andoza konstruksiyasi, Diamino esa raskladka uchun ishlatiladi; AccuMark Gerber tizimiga tegishli."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "CLO 3D yoki Browzwear kabi dasturlarning kiyim loyihalashdagi asosiy imkoniyati nima?",
+   "a": [
+    "Andozalarni virtual avatarda tikib, buyumning o'tirishini 3D ko'rinishda baholash",
+    "Gazlamani avtomatik ravishda qatlamlab, pichoq bilan bichish",
+    "Qog'ozdagi andozalarni koordinatalar bo'yicha kompyuterga kiritish",
+    "Gazlamalar omborini va xomashyo hisobini yuritish"
+   ],
+   "e": "3D dasturlar virtual primerka orqali namuna tikmasdan buyum o'tirishini tekshirish imkonini beradi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "SAPRdan foydalanishning an'anaviy qo'lda loyihalashga nisbatan afzalliklarini toping: 1) gradatsiya va raskladka vaqtini keskin qisqartirish; 2) raskladka samaradorligini hisoblab, gazlamani tejash; 3) konstruktor bilimiga ehtiyojni butunlay yo'qotish; 4) andozalar arxivini raqamli saqlash va tez o'zgartirish; 5) har qanday gazlamada nuqsonsiz bichishni kafolatlash",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "SAPR ishni tezlashtiradi va tejaydi, ammo malakali konstruktor bilimini almashtirmaydi va gazlama nuqsonlarini bartaraf etmaydi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "SAPR tizimida gradatsiya qanday amalga oshiriladi?",
+   "a": [
+    "Andozaning nazorat nuqtalariga razmerlararo siljish qiymatlari berilib, boshqa razmerlar avtomatik quriladi",
+    "Har bir razmer va bo'y uchun asos chizma alohida qo'lda qayta qurilib, digitayzer orqali kompyuterga kiritiladi",
+    "Andoza butunlay bir xil foizga proporsional kattalashtirilib yoki kichraytiriladi",
+    "Faqat buyum uzunligi o'zgartirilib, kenglik o'lchamlari saqlab qolinadi"
+   ],
+   "e": "Gradatsiyada har bir nazorat nuqtasi uchun razmer va bo'y bo'yicha siljish qiymatlari kiritiladi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Trikotaj bolalar futbolkasi konstruksiyasini ishlab chiqish ketma-ketligini belgilang: 1) bo'yin va yeng uchlari uchun ribana uzunligini hisoblash; 2) polotnoning cho'ziluvchanligi va kirishishini aniqlash; 3) asos chizmani qurish; 4) polotno xossasiga mos qo'shimchalarni tanlash",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Avval polotno xossasi aniqlanadi, unga qarab qo'shimchalar tanlanib asos quriladi, oxirida ribana detallari hisoblanadi."
+  },
+  {
+   "b": "Loyihalashning zamonaviy CAD/CAM (SAPR) tizimlari",
+   "q": "Raskladka samaradorligi 82% bo'lgan qo'lda joylashni SAPRda 86% gacha oshirish nimani anglatadi?",
+   "a": [
+    "Andozalar orasidagi chiqindi 18% dan 14% gacha kamaydi",
+    "Gazlama sarfi 86% ga kamayib, deyarli chiqindisiz bo'ldi",
+    "Andozalar maydoni 4% ga kattalashib, buyum kengaydi",
+    "Bichish tezligi 4 baravar oshib, sifat o'zgarmadi"
+   ],
+   "e": "Samaradorlik foydalanilgan maydon ulushi bo'lib, uning oshishi chiqindining 18% dan 14% gacha kamayishini bildiradi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Andoza turlarini ularning vazifasiga moslashtiring: 1) asosiy (etalon) andoza; 2) ishchi andoza; 3) hosila andoza; 4) yordamchi andoza va a) asosiy andozadan olinadigan astar, qistirma va podborta andozalari; b) bichishda gazlamaga chizish uchun chok haqlari bilan tayyorlangan andoza; c) cho'ntak, ilgak joylarini belgilash va tekshirish uchun shablonlar; d) model konstruksiyasining aniq nusxasi bo'lib, boshqa andozalar undan olinadi",
+   "a": [
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-d, 2-a, 3-b, 4-c"
+   ],
+   "e": "Etalon andozadan ishchi, hosila va yordamchi andozalar tayyorlanadi, har biri o'z vazifasiga ega."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Andozadagi kertiklar (nazorat belgilari) qanday vazifani bajaradi?",
+   "a": [
+    "Detallarni tikishda tutashtiriladigan nuqtalarni ko'rsatadi",
+    "Detalning razmeri va bo'yi haqidagi ma'lumotni ifodalaydi",
+    "Gazlamada tanda ipi yo'nalishini belgilab beradi",
+    "Chok haqining kengligini o'lchab beradi"
+   ],
+   "e": "Kertiklar yig'ish paytida detallarni to'g'ri moslash uchun nazorat nuqtalarini belgilaydi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagi andozasida qaysi ma'lumot yozilishi shart emas?",
+   "a": [
+    "Buyumning sotuv narxi",
+    "Detal nomi va bichiladigan detallar soni",
+    "Model raqami va razmer-bo'yi",
+    "Tanda ipi yo'nalishi"
+   ],
+   "e": "Andozada detal nomi, soni, model, razmer va ip yo'nalishi ko'rsatiladi; narx esa texnik ma'lumot emas."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagi uchun yassi yotuvchi yumaloq yoqa (Piter Pen yoqa) andozasini qurishda old va orqa bo'lak andozalari qanday joylashtiriladi?",
+   "a": [
+    "Yelka chiziqlari bo'yin o'yig'i nuqtasida tutashtirilib, yelka uchlarida biroz ustma-ust qo'yiladi",
+    "Yelka chiziqlari orasida 3–4 sm bo'shliq qoldirilib, bo'yin o'yig'i bo'ylab joylanadi",
+    "Old va orqa bo'lak yon choklari bo'yicha tutashtirilib, bel chizig'i bo'yicha joylanadi",
+    "Old bo'lak orqa bo'lakning ustiga to'liq qo'yilib, bo'yin o'yiqlari moslanadi"
+   ],
+   "e": "Yelka uchlarini ozgina ustma-ust qo'yish yoqaning tashqi chetini qisqartirib, uni bo'yinga yaxshi yotqizadi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Yoqa andozasini qurish uchun orqa bo'yin o'yig'i uzunligi 6,5 sm, old bo'yin o'yig'i uzunligi 9,0 sm. Yoqaning yarmi uchun bo'yin o'yig'iga biriktiriladigan chiziq uzunligi qancha bo'ladi?",
+   "a": [
+    "15,5 sm",
+    "31,0 sm",
+    "9,0 sm",
+    "2,5 sm"
+   ],
+   "e": "Yarim yoqa uzunligi old va orqa o'yiqlar uzunliklari yig'indisiga teng: 6,5 + 9,0 = 15,5 sm."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Volan va oborka (ryusha) farqini to'g'ri ko'rsatgan javobni toping.",
+   "a": [
+    "Volan doira bo'yicha bichilib, burmasiz to'lqin beradi; oborka to'g'ri bo'lakdan burmalab olinadi",
+    "Volan to'g'ri bo'lakdan burmalab olinadi; oborka esa doira bo'yicha bichilib, burmasiz to'lqin beradi",
+    "Volan faqat qiya ipda bichilgan tasma; oborka esa tanda bo'yicha bichilgan ikki qavatli jiyak",
+    "Volan va oborka bir xil bichiladi, faqat volan kengroq, oborka esa torroq bo'ladi"
+   ],
+   "e": "Volanning to'lqini doira bo'yicha bichimdan, oborkaning hajmi esa burmalashdan hosil bo'ladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Qiz bola ko'ylagi etagiga oborka biriktiriladi. Etak kengligi 120 sm, burmalash koeffitsienti 1,5. Oborka uchun bo'lak uzunligi qancha bo'lishi kerak?",
+   "a": [
+    "180 sm",
+    "240 sm",
+    "80 sm",
+    "121,5 sm"
+   ],
+   "e": "Oborka uzunligi biriktiriladigan chok uzunligining koeffitsientga ko'paytmasi: 120 × 1,5 = 180 sm."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Yeng uchiga to'liq doira shaklidagi volan biriktiriladi, yeng uchi uzunligi 50 sm. Volan ichki doirasining radiusi taxminan qancha bo'ladi?",
+   "a": [
+    "8,0 sm",
+    "15,9 sm",
+    "25,0 sm",
+    "4,0 sm"
+   ],
+   "e": "Ichki doira uzunligi biriktirish uzunligiga teng: r = 50 : (2 × 3,14) ≈ 8,0 sm."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Volan andozasini qurish ketma-ketligini belgilang: 1) volan eni bo'yicha tashqi doirani chizish; 2) biriktiriladigan kesim uzunligini o'lchash; 3) ichki doirani chizish; 4) ichki doira radiusini hisoblash; 5) doirada biriktirish uchun kesim chizig'ini belgilash",
+   "a": [
+    "2, 4, 3, 1, 5",
+    "4, 2, 3, 1, 5",
+    "2, 3, 4, 1, 5",
+    "2, 4, 1, 3, 5"
+   ],
+   "e": "Avval biriktirish uzunligi o'lchanib, radius topiladi, ichki va tashqi doiralar chizilib, kesim belgilanadi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar kiyimida qo'llaniladigan dekorativ bezaklarni ularning tavsifiga moslashtiring: 1) aplikatsiya; 2) kant (jiyak); 3) smok (rezinali burma); 4) kashta va a) chok yoki chetga qo'yiladigan ingichka bukilgan tasma; b) gazlama ustiga boshqa material bo'laklarini tikib hosil qilingan naqsh; c) ip bilan qo'lda yoki mashinada naqsh tikish; d) rezina ip bilan bir necha qator tikib hosil qilingan cho'ziluvchan burmalar",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Har bir bezak turi alohida texnika va material bilan bajariladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Hosila andozalar qatoriga kiradiganlarni toping: 1) astar andozalari; 2) qistirma andozalari; 3) podborta andozasi; 4) cho'ntak joyini belgilash shabloni; 5) asosiy old bo'lak andozasi; 6) ilgak joylarini belgilash shabloni",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 5",
+    "2, 3, 4",
+    "3, 4, 6"
+   ],
+   "e": "Astar, qistirma va podborta asosiy andozadan olinadi, shablonlar esa yordamchi andozalardir."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Podborta andozasini qurishda qaysi qoida to'g'ri?",
+   "a": [
+    "Old bo'lak andozasidan bort chizig'i bo'ylab ko'chiriladi, kengligi yelkada va pastda model bo'yicha belgilanadi",
+    "Orqa bo'lak andozasidan o'rta chiziq bo'ylab ko'chiriladi va yon chokkacha bir xil kenglikda davom ettirilib, astarga tutashtiriladi",
+    "Yoqa andozasidan ko'chirilib, bort chizig'iga parallel ravishda uzaytiriladi",
+    "Astar andozasidan to'liq ko'chirilib, faqat chok haqlari kamaytiriladi"
+   ],
+   "e": "Podborta old bo'lak bortining ichki qavati bo'lib, u old bo'lak andozasidan bort bo'ylab olinadi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Astar andozasi asosiy andozadan olinganda orqa o'rtada ko'pincha qo'shimcha burma (taxlama) beriladi. Buning sababi nima?",
+   "a": [
+    "Harakat paytida astar asosiy gazlamani tortib qolmasligi uchun kenglik zaxirasi hosil qilish",
+    "Astarni asosiy gazlamaga yelimlash uchun qo'shimcha maydon hosil qilish",
+    "Astar gazlamasi kirishmasligi sababli uni kengroq bichib, keyin kesib tashlash",
+    "Orqa bo'lakka bezak sifatida ko'rinib turadigan burma hosil qilish"
+   ],
+   "e": "Astar cho'ziluvchanligi kam bo'lgani uchun unga harakat zaxirasi beriladi, aks holda buyum tortiladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Ishchi andozalarni tayyorlash ketma-ketligini belgilang: 1) andozalarga yozuvlar, ip yo'nalishi va kertiklarni qo'yish; 2) detallarni asos chizmadan ko'chirib olish; 3) tutashadigan kesimlar uzunligi va shaklini tekshirish; 4) chok haqlarini qo'shish",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Ko'chirilgan detallar avval tekshiriladi, so'ng chok haqlari qo'shilib, oxirida belgilar qo'yiladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagida bir qatorli mahkamlagich uchun tugmalar markazi qayerda joylashtiriladi?",
+   "a": [
+    "Old o'rta chizig'ida",
+    "Bort chetidan 0,5 sm ichkarida",
+    "Old o'rta chizig'idan bort kengligi masofasida ichkarida",
+    "Podborta ichki chetida"
+   ],
+   "e": "Bir qatorli mahkamlagichda tugma markazlari old o'rta chizig'ida joylashib, bort o'rtadan tashqariga qo'shiladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Diametri 1,5 sm va qalinligi 0,3 sm bo'lgan tugma uchun ilgak (petlya) uzunligi qancha bo'ladi?",
+   "a": [
+    "1,8 sm",
+    "1,5 sm",
+    "1,2 sm",
+    "3,0 sm"
+   ],
+   "e": "Ilgak uzunligi tugma diametri va qalinligi yig'indisiga teng: 1,5 + 0,3 = 1,8 sm."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Model eskiziga ko'ra koketka chizig'ini asos chizmaga ko'chirishda uning holati qanday aniqlanadi?",
+   "a": [
+    "Eskizdagi chiziqning figura sathlariga (yelka, ko'krak) nisbatan proporsional holati bo'yicha",
+    "Eskizdagi chiziq uzunligini millimetrda o'lchab, aynan shu qiymatni chizmaga santimetrda qo'yish bilan",
+    "Barcha modellarda koketka ko'krak chizig'ida bo'lishi qoidasiga asosan",
+    "Gazlama enining yarmiga teng masofada yelka chizig'idan pastga qo'yib"
+   ],
+   "e": "Eskiz masshtabsiz bo'ladi, shuning uchun chiziqlar holati figura sathlariga nisbatan proporsiya orqali topiladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Model eskizi bo'yicha bolalar kiyimi konstruksiyasiga o'zgartirish kiritish bosqichlarini tartiblang: 1) eskizdan model chiziqlari holatini proporsiya bo'yicha aniqlash; 2) asos chizmaga chiziqlarni ko'chirib, konstruktiv o'zgarishlarni bajarish; 3) eskizni tahlil qilib, siluet va bichimni aniqlash; 4) mos asos chizmani tanlash",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Avval eskiz tahlil qilinib asos tanlanadi, so'ng chiziqlar holati aniqlanib, konstruksiyaga ko'chiriladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Qiz bola ko'ylagi eskizida koketkadan pastda zich burmalar tasvirlangan. Pastki qism andozasini modellashtirishda nima qilinadi?",
+   "a": [
+    "Pastki qism bo'laklarga kesilib, burma koeffitsientiga mos ravishda parallel suriladi",
+    "Pastki qism toraytirilib, koketka chizig'iga vitachkalar qo'shiladi",
+    "Koketka kengaytirilib, pastki qismning kengligi o'zgartirilmaydi",
+    "Pastki qism uzunligi kamaytirilib, etak chizig'i ko'tariladi"
+   ],
+   "e": "Koketka ostidagi burmalar uchun pastki qism parallel kengaytiriladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Yassi yotuvchi yoqani tayyorlash ketma-ketligini belgilang: 1) yoqaning tashqi chetini model shakliga ko'ra chizish; 2) old va orqa bo'laklarni yelka chizig'i bo'yicha tutashtirib joylash; 3) bo'yin o'yig'ini qog'ozga ko'chirish; 4) yoqaning old uchini model bo'yicha shakllantirish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Yassi yoqa bo'laklar tutashtirilgach, bo'yin o'yig'i asosida chiziladi va uchlari model bo'yicha shakllanadi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar kiyimida mayda detallarga quyidagilardan qaysilari kiradi? 1) yoqa; 2) cho'ntak va klapan; 3) manjet; 4) old bo'lak; 5) belbog'; 6) orqa bo'lak",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4, 6"
+   ],
+   "e": "Old va orqa bo'lak asosiy detallar, yoqa, cho'ntak, manjet va belbog' esa mayda detallardir."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Etak uchun chok haqi boshqa biriktiruvchi choklarga nisbatan kattaroq olinishi bolalar kiyimida yana qanday maqsadga xizmat qiladi?",
+   "a": [
+    "O'sish zaxirasi sifatida keyinchalik buyumni uzaytirish imkonini beradi",
+    "Etakni og'irroq va qattiq qilib, buyumning shaklini doim bir xil saqlab turadi",
+    "Gazlama sarfini kamaytirib, buyum tannarxini pasaytiradi",
+    "Etakka bezak tikishni taqiqlab, ishlovni soddalashtiradi"
+   ],
+   "e": "Keng qaytarma etak bola o'sganda buyumni uzaytirishga imkon beradi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagini aplikatsiya bilan modellashtirishda qaysi talab muhim?",
+   "a": [
+    "Aplikatsiya materiali asosiy gazlama bilan bir xil parvarish sharoitiga chidamli bo'lishi",
+    "Aplikatsiya materiali asosiy gazlamadan albatta qalinroq va qattiqroq bo'lishi",
+    "Aplikatsiya faqat orqa bo'lakda, bola ko'rmaydigan joyda joylashishi",
+    "Aplikatsiya qirralariga ishlov berilmay, erkin qoldirilishi"
+   ],
+   "e": "Aplikatsiya yuvish va dazmollashda asosiy gazlama bilan bir xil saqlanishi kerak, aks holda buyum buziladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar kiyimida cho'ntak turlarini tavsifi bilan moslashtiring: 1) ustki cho'ntak; 2) qirqma cho'ntak; 3) yon chokdagi cho'ntak; 4) klapanli cho'ntak va a) cho'ntak og'zi chok ichida joylashib, tashqaridan deyarli ko'rinmaydi; b) cho'ntak og'zi qopqoq bilan yopilgan; c) alohida bichilgan detal buyum ustiga tikiladi; d) cho'ntak og'zi buyum detalida kesib ochiladi va ichkariga xalta tikiladi",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Cho'ntak turlari og'zining joylashuvi va biriktirilish usuli bilan farqlanadi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Ustki cho'ntak andozasini tayyorlashda quyidagi qoidalardan qaysilari to'g'ri? 1) cho'ntak o'lchami bola qo'li kaftiga mos olinadi; 2) cho'ntak og'ziga bukma uchun qo'shimcha beriladi; 3) ip yo'nalishi asosiy detal ip yo'nalishiga mos olinadi; 4) cho'ntak har doim qiya ipda bichiladi; 5) cho'ntak joyi yordamchi andoza bilan belgilanadi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Cho'ntak qo'lga mos, og'zi bukmali, ip yo'nalishi asosiy detalga mos bo'ladi; qiya ip faqat model talab qilsagina ishlatiladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Matroska (dengizchi) yoqali bolalar bluzkasini modellashtirishda yoqaning old qismi qanday shaklga ega bo'ladi?",
+   "a": [
+    "V shaklidagi chuqur bo'yin o'yig'i bo'ylab torayib boradi",
+    "Tik turuvchi oyoqcha bilan bo'yinni yopib turadi",
+    "Bo'yin bo'ylab yumaloq va yassi yotadi",
+    "Bortga tutashib, shal shaklida bitta detal bo'lib bichiladi"
+   ],
+   "e": "Matroska yoqasi orqada keng to'rtburchak, oldda esa V shakldagi chuqur o'yiq bo'ylab torayadi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagini modellashtirishda yeng uchiga burma (sborka) va manjet qo'shish uchun yeng andozasi qanday o'zgartiriladi?",
+   "a": [
+    "Yeng pastki qismi konussimon kengaytirilib, manjet yeng uchidan qisqa qilib alohida quriladi",
+    "Yeng to'liq toraytirilib, manjet yeng uchidan uzunroq qilib quriladi",
+    "Yeng o'kati balandligi oshirilib, yeng uchi o'zgarishsiz qoldiriladi",
+    "Yeng uzunligi qisqartirilib, barcha burma yeng o'mizi choki bo'yicha o'kat qismida olinadi"
+   ],
+   "e": "Burma uchun yeng uchi kengaytiriladi va burmalanib, bilakka mos qisqaroq manjetga biriktiriladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagidagi relyefli bo'laklar andozasini tayyorlashda tutashuvchi kesimlarni tekshirish nima uchun zarur?",
+   "a": [
+    "Tikishda bo'laklar uzunliklari mos kelib, burma va qiyshayishlar hosil bo'lmasligi uchun",
+    "Bo'laklarning ip yo'nalishini bir-biriga qarama-qarshi qo'yish uchun",
+    "Chok haqlarini butunlay olib tashlab, gazlamani tejash uchun",
+    "Relyef chizig'ini bo'yin o'yig'iga ko'chirish uchun"
+   ],
+   "e": "Tutashadigan kesimlar uzunligi va egriligi mos kelmasa, tikishda nuqsonlar paydo bo'ladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar kiyimini bezak elementlari bilan modellashtirishning qaysi misoli konstruktiv o'zgarishni talab qiladi?",
+   "a": [
+    "Ko'ylak etagiga ikki qavatli volan qo'shish uchun etak uzunligini qisqartirib, volan detallarini qurish",
+    "Ko'krak qismiga tayyor aplikatsiya tikish",
+    "Yoqa chetiga kashta naqshi tushirish",
+    "Cho'ntak ustiga dekorativ tugma qadash"
+   ],
+   "e": "Volan qo'shilganda buyumning umumiy uzunligi saqlanishi uchun etak qismi qayta quriladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Yordamchi andozalarga qaysi misol to'g'ri keladi?",
+   "a": [
+    "Bolalar ko'ylagi bortidagi ilgak joylarini belgilash uchun teshikli shablon",
+    "Ko'ylak old bo'lagining chok haqlari bilan bichish andozasi",
+    "Paltoning astar andozasi",
+    "Yoqaning qistirma andozasi"
+   ],
+   "e": "Yordamchi andozalar detallarni belgilash va tekshirishga xizmat qiladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagi modelida \"bant\" bezakli belbog' ko'zda tutilgan. Belbog' detalining andozasi uchun qaysi o'lchov asos bo'ladi?",
+   "a": [
+    "Buyumning bel chizig'i uzunligi va bant uchun qo'shimcha uzunlik",
+    "Ko'krak aylanasi va yoqa kengligi",
+    "Yeng uzunligi va manjet kengligi",
+    "Etak kengligi va oborka koeffitsienti"
+   ],
+   "e": "Belbog' uzunligi bel chizig'i uzunligi va bog'lash uchun qo'shimchadan iborat bo'ladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagi asosiy detallari andozasini tayyorlashda qaysi xato ko'proq uchraydi va nima oqibatga olib keladi?",
+   "a": [
+    "Yelka chizig'i va bo'yin o'yig'ining tutashuvi tekshirilmasa, yoqa biriktirishda o'yiq egri chiqadi",
+    "Andozaga model raqami va razmeri yozilmasa, tikilgan buyum gavdaga mos kelmaydi va qayta bichiladi",
+    "Kertiklar ko'p qo'yilsa, gazlama sarfi keskin oshadi",
+    "Ip yo'nalishi chizig'i uzun chizilsa, buyum qisqa chiqadi"
+   ],
+   "e": "Tutashuvchi chiziqlar tekshirilmasa, yig'ilgan o'yiq va kesimlar silliq chiqmaydi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar kiyimida ishlatiladigan dekorativ bezak turlarini toping: 1) ryusha; 2) aplikatsiya; 3) qistirma; 4) kashta; 5) to'r (kruzheva); 6) astar",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4",
+    "2, 4, 5, 6",
+    "1, 3, 5, 6"
+   ],
+   "e": "Ryusha, aplikatsiya, kashta va to'r bezak vazifasini bajaradi, qistirma va astar esa ichki konstruktiv qatlamlardir."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagi ko'kragiga tikiladigan aplikatsiyani joylashtirishda qaysi bosqichlar ketma-ketligi to'g'ri? 1) aplikatsiya qirralariga zich zigzag chok bilan ishlov berish; 2) aplikatsiya detallarini bichish; 3) eskiz bo'yicha aplikatsiya shablonini tayyorlash; 4) aplikatsiyani buyumga joylab, vaqtincha mahkamlash",
+   "a": [
+    "3, 2, 4, 1",
+    "2, 3, 4, 1",
+    "3, 2, 1, 4",
+    "3, 4, 2, 1"
+   ],
+   "e": "Shablon bo'yicha bichilgan aplikatsiya joyiga mahkamlanib, so'ng qirralari tikib chiqiladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar bluzkasida old o'rtada bort kengligi qanday aniqlanadi?",
+   "a": [
+    "Tugma diametriga bog'liq ravishda old o'rta chiziqdan tashqariga qo'shiladi",
+    "Old o'rta chiziqdan ichkariga qo'yilib, tugmalar bort chetida qadaladi",
+    "Yoqa kengligiga teng qilib, model turidan qat'i nazar olinadi",
+    "Ko'krak kengligining yarmiga teng qilib qo'shiladi"
+   ],
+   "e": "Bort kengligi tugma o'lchamiga qarab old o'rta chiziqdan tashqariga beriladi."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagida old bo'lak o'rtasiga yashirin mahkamlagich (planka ostida) qilishga qaror qilindi. Andozada qanday o'zgartirish kerak?",
+   "a": [
+    "Bort qismiga planka kengligi va uning ichki qatlami uchun qo'shimcha kenglik beriladi",
+    "Old bo'lak o'rta chizig'i kesib tashlanib, tugmalar yon chokka ko'chiriladi",
+    "Orqa bo'lak andozasi kengaytirilib, old bo'lak o'zgartirilmaydi",
+    "Yoqa andozasi uzaytirilib, bortga birlashtiriladi"
+   ],
+   "e": "Yashirin mahkamlagich uchun bortda planka va uning qatlamlari uchun qo'shimcha kenglik kerak."
+  },
+  {
+   "b": "Bolalar kiyimini modellashtirish, detallari andozasini tayyorlash",
+   "q": "Bolalar ko'ylagida tik yoqa (stoyka) andozasini qurishda uning pastki chizig'i uzunligi nimaga teng bo'lishi kerak?",
+   "a": [
+    "Old va orqa bo'yin o'yiqlari uzunliklari yig'indisiga",
+    "Yarim bo'yin aylanasi o'lchoviga, o'yiq uzunligidan qat'i nazar",
+    "Yelka chizig'i va orqa bo'yin o'yig'i uzunliklari yig'indisiga",
+    "Faqat old bo'yin o'yig'i uzunligining ikki baravariga"
+   ],
+   "e": "Yoqa bo'yin o'yig'iga biriktirilgani uchun uning pastki chizig'i o'yiq uzunligiga mos bo'lishi kerak."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "\"Kostyum\" tushunchasi kiyimdan nimasi bilan farq qiladi?",
+   "a": [
+    "Kiyim, poyabzal, bosh kiyim, aksessuar, soch turmagi va pardozni o'z ichiga olgan yaxlit qiyofa",
+    "Bir xil gazlamadan tikilgan va doimo birga kiyiladigan ikki yoki uch buyumdan iborat tayyor to'plam",
+    "Faqat rasmiy tadbirlar uchun mo'ljallangan, erkaklar va ayollar uchun tikiladigan buyum",
+    "Bir shaxsga tegishli, turli mavsumlarda kiyiladigan barcha kiyimlar majmui"
+   ],
+   "e": "Kostyum keng ma'noda inson tashqi qiyofasini yaratuvchi barcha elementlarning kompozitsion yaxlitligidir."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "\"Garderob\" tushunchasini to'g'ri ifodalagan javobni toping.",
+   "a": [
+    "Muayyan shaxs yoki oilaga tegishli, turli maqsad va mavsumlarga mo'ljallangan kiyimlar majmui",
+    "Bir modelning turli razmer va bo'ylarda ishlab chiqarilgan buyumlari seriyasi",
+    "Kiyimni tashqi qiyofaga moslovchi poyabzal, bosh kiyim va aksessuarlar to'plami",
+    "Moda uyining bir mavsumda taqdim etgan kolleksiyasi"
+   ],
+   "e": "Garderob — shaxsning turli vaziyat va mavsumlarga mo'ljallangan kiyimlari yig'indisi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Komplekt va ansambl tushunchalarining farqi qaysi javobda to'g'ri?",
+   "a": [
+    "Komplekt — bir materialdan birga kiyishga mo'ljallangan buyumlar, ansambl — turli buyumlarning kompozitsion uyg'unligi",
+    "Komplekt faqat bolalar va o'smirlar kiyimiga, ansambl esa faqat kattalar kiyimiga taalluqli bo'lgan alohida tushunchalardir",
+    "Komplekt kamida beshta buyumdan, ansambl esa ikki buyumdan tashkil topadi",
+    "Komplekt va ansambl sinonim bo'lib, faqat mavsumga qarab farqlanadi"
+   ],
+   "e": "Komplekt yagona materialdan tuzilgan to'plam, ansambl esa turli buyumlarning badiiy uyg'unligidir."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Kiyimni foydalanish sharoitiga ko'ra tasniflang: 1) maishiy kiyim; 2) ishlab chiqarish (maxsus) kiyimi; 3) sport kiyimi; 4) idoraviy kiyim (forma) va a) bir idora xodimlarini ajratib turuvchi, belgilangan namunadagi kiyim; b) zararli ishlab chiqarish omillaridan himoya qiluvchi kiyim; c) kundalik turmushda kiyiladigan kiyim; d) mashg'ulot va musobaqalarga mo'ljallangan kiyim",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Kiyim foydalanish sharoitiga ko'ra maishiy, maxsus, sport va idoraviy turlarga bo'linadi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Bahor va kuz mavsumlarida kiyiladigan ust kiyim tasnifda qanday ataladi?",
+   "a": [
+    "Demisezon kiyim",
+    "Yozgi kiyim",
+    "Qishki kiyim",
+    "Universal kiyim"
+   ],
+   "e": "Bahor-kuz oraliq mavsumlariga mo'ljallangan kiyim demisezon kiyim deyiladi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Kiyimga qo'yiladigan talablarni ularga mos misollar bilan moslashtiring: 1) gigiyenik; 2) ergonomik; 3) estetik; 4) iqtisodiy va a) gazlama sarfini kamaytiruvchi zich raskladka; b) havo o'tkazuvchi gazlama tanlash; c) qo'l ko'tarishda yeng o'mizi siqmasligi; d) rang va shaklning zamonaviy uyg'unligi",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Har bir talab kiyim sifatining alohida jihatini — sog'liq, qulaylik, go'zallik yoki tejamkorlikni ifodalaydi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Ishlab chiqarish (maxsus) kiyimiga qo'yiladigan asosiy talablarni toping: 1) zararli omillardan himoya qilish; 2) ish harakatlarini cheklamaslik; 3) mavsumiy moda tendensiyalariga to'liq mos kelish; 4) signal ranglari va yorug'lik qaytaruvchi elementlar; 5) yuqori mustahkamlik va chidamlilik",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Maxsus kiyimning asosiy vazifasi himoya, qulaylik, ko'rinuvchanlik va chidamlilikdir, moda esa ikkinchi darajali."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "7-bo'yin umurtqasi nuqtasini gavdada aniqlashning amaliy usuli qaysi?",
+   "a": [
+    "Mijoz boshini oldinga egganda bo'yin orqasida eng bo'rtib chiqadigan umurtqa topiladi",
+    "Mijoz qo'llarini yuqoriga ko'targanda kuraklar orasidagi eng chuqur nuqta paypaslab topiladi",
+    "Mijoz yelkalarini orqaga tortganda bo'yinning eng ingichka joyi topiladi",
+    "Mijoz boshini orqaga tashlaganda bo'yin orqasidagi burma chizig'i topiladi"
+   ],
+   "e": "Bosh oldinga egilganda 7-bo'yin umurtqasining o'siq'i aniq bo'rtib chiqadi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Yelka nuqtasini aniqlashda qaysi usul to'g'ri?",
+   "a": [
+    "Kurak suyagining yelka o'sig'i (akromion) tashqi chekkasini paypaslab topish",
+    "Qo'lni yon tomonga ko'targanda hosil bo'lgan chuqurchaning eng pastki nuqtasini olish",
+    "Bo'yin asosidan 12 sm masofani yelka bo'ylab o'lchab qo'yish",
+    "Qo'ltiq chuqurchasidan vertikal yuqoriga yelka chizig'igacha chiziq o'tkazish"
+   ],
+   "e": "Yelka nuqtasi akromial o'siqning tashqi chetida joylashgan bo'lib, paypaslash orqali aniqlanadi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Ayollar tipik figuralarini belgilashda yetakchi (asosiy) o'lchamlar sifatida qaysilar qabul qilingan?",
+   "a": [
+    "Bo'y, ko'krak aylanasi III va bo'ksa aylanasi",
+    "Bo'y, bel aylanasi va yelka kengligi",
+    "Ko'krak kengligi, orqa kengligi va bo'yin aylanasi",
+    "Bo'y, yeng uzunligi va bel aylanasi"
+   ],
+   "e": "Ayollar tipik figuralari bo'y, ko'krak aylanasi III va bo'ksa aylanasi bo'yicha belgilanadi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Kiyim siluetlarini ularga mos geometrik shakl bilan moslashtiring: 1) to'g'ri siluet; 2) trapetsiyasimon siluet; 3) yopishgan siluet; 4) ovalsimon (kokon) siluet va a) yuqoridan pastga kengayuvchi \"A\" shakli; b) o'rtasi qisilgan \"X\" (qum soati) shakli; c) to'g'ri to'rtburchak; d) o'rtasi kengaygan, yelka va etakda torayuvchi \"O\" shakli",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-a, 2-c, 3-b, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Har bir siluet o'ziga xos geometrik shakl bilan ifodalanadi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Yarim yopishgan siluetli ko'ylakning gavdaga yopishib turish darajasi qanday tavsiflanadi?",
+   "a": [
+    "Bel qisman belgilangan, buyum ko'krak va bo'ksaga nisbatan belda biroz qisilgan",
+    "Bel aniq qisilib, buyum ko'krak, bel va bo'ksani to'liq takrorlaydi",
+    "Bel umuman belgilanmagan, buyum yelkadan pastga to'g'ri tushadi",
+    "Buyum yelkadan etakka qarab keskin kengayadi, bel belgilanmaydi"
+   ],
+   "e": "Yarim yopishgan siluetda bel yengil ifodalanadi, gavda shakli to'liq takrorlanmaydi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Ko'krak aylanasi 92 sm, chizmada yarim ko'krak bo'yicha qo'shimcha 5 sm olindi. Tayyor buyumning ko'krak chizig'i bo'yicha to'liq aylanasi qancha bo'ladi?",
+   "a": [
+    "102 sm",
+    "97 sm",
+    "51 sm",
+    "112 sm"
+   ],
+   "e": "Yarim qiymat 46 + 5 = 51 sm, to'liq buyum aylanasi 51 × 2 = 102 sm."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "To'g'ri siluetli va yopishgan siluetli ko'ylaklarda bel bo'yicha qo'shimchalar qanday farqlanadi?",
+   "a": [
+    "To'g'ri siluetda bel qo'shimchasi ancha katta, yopishgan siluetda esa minimal bo'ladi",
+    "To'g'ri siluetda bel qo'shimchasi minimal, yopishgan siluetda esa eng katta qilib olinadi",
+    "Ikkala siluetda bel qo'shimchasi bir xil, faqat ko'krak qo'shimchasi farqlanadi",
+    "Yopishgan siluetda bel qo'shimchasi umuman berilmaydi va manfiy olinadi"
+   ],
+   "e": "To'g'ri siluetda bel qisilmaydi, shuning uchun bel bo'ylab katta erkinlik qoladi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Siluetlarni bemalol kiyilish qo'shimchasi ortib borish tartibida joylashtiring: 1) to'g'ri siluet; 2) yopishgan siluet; 3) erkin (oversayz) siluet; 4) yarim yopishgan siluet",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Yopishgan siluetda qo'shimcha eng kichik, oversayzda esa eng katta bo'ladi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Gavdaning orqa tomonidagi nuqtalar va sathlarni yuqoridan pastga tartiblang: 1) bel chizig'i; 2) kuraklarning eng chiqqan nuqtalari sathi; 3) dumbaning eng chiqqan nuqtalari sathi; 4) 7-bo'yin umurtqasi nuqtasi",
+   "a": [
+    "4, 2, 1, 3",
+    "4, 1, 2, 3",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1"
+   ],
+   "e": "Orqa tomonda yuqoridan 7-bo'yin umurtqasi, kuraklar, bel va dumba sathlari joylashgan."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Bemalol kiyilish qo'shimchasi kattaligiga ta'sir qiluvchi omillarni toping: 1) model silueti; 2) material qalinligi va cho'ziluvchanligi; 3) buyum turi (yengil yoki ust kiyim); 4) andoza qog'ozining qalinligi; 5) moda yo'nalishi; 6) bichish stolining o'lchami",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 5, 6",
+    "1, 3, 4"
+   ],
+   "e": "Qo'shimcha siluet, material, buyum turi va moda bilan belgilanadi; qog'oz va stol o'lchami ta'sir qilmaydi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Ko'ylak kiyib ko'rilganda yon choklar oldinga og'ib, old etak ko'tarilib qolgani aniqlandi. Bu nuqsonning sababi nima?",
+   "a": [
+    "Old bo'lakning beligacha uzunligi gavdaga nisbatan yetarli emas (balans buzilgan)",
+    "Orqa bo'lakning beligacha uzunligi gavdaga nisbatan yetarli emas",
+    "Bo'ksa bo'yicha qo'shimcha haddan tashqari katta olingan",
+    "Yeng o'mizi chuqurligi haddan tashqari kichik olingan"
+   ],
+   "e": "Old bo'lak qisqa bo'lsa, u yuqoriga tortilib, yon choklar oldinga og'adi va old etak ko'tariladi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Yelka kiyimining gavdaga tayanch sirti qaysi sohalardan iborat?",
+   "a": [
+    "Yelka qismlari, bo'yin asosi, kuraklar va ko'krakning yuqori qismi",
+    "Bel chizig'i, bo'ksa va dumbaning yuqori qismi",
+    "Faqat yelka nuqtalari va qo'ltiq osti sohasi",
+    "Ko'krak markazi, bel va qorin sohasi"
+   ],
+   "e": "Yelka kiyimi yelka kamari sohasiga tayanadi va shu qismda gavdaga aniq mos kelishi kerak."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Kiyim osti mikroiqlimi tushunchasi kiyimga qo'yiladigan qaysi talab bilan bevosita bog'liq?",
+   "a": [
+    "Gigiyenik talab",
+    "Estetik talab",
+    "Texnologik talab",
+    "Iqtisodiy talab"
+   ],
+   "e": "Kiyim ostidagi havo qatlamining harorati va namligi gigiyenik talablar bilan baholanadi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Kiyim konstruksiyasi texnik jihatdan qanday hujjatlar orqali ifodalanadi?",
+   "a": [
+    "Detallar chizmasi, andozalar va texnik tavsif orqali",
+    "Faqat badiiy eskiz va rang namunasi orqali",
+    "Faqat narx-navo hisob-kitobi va reklama orqali",
+    "Gazlama sertifikati va sifat pasporti orqali"
+   ],
+   "e": "Konstruksiya chizmalar, andozalar va texnik tavsifda aniq ifodalanadi."
+  },
+  {
+   "b": "Kiyim tasnifi, ular oldiga qo'yiladigan talablar, gavda tuzilishi, gavda bemalol turishi",
+   "q": "Gavda tuzilishining qaysi xususiyati kiyimdagi orqa yelka vitachkasi qiymatini oshirishni talab qiladi?",
+   "a": [
+    "Kuraklarning kuchli bo'rtib chiqqanligi",
+    "Ko'krakning kam bo'rtganligi",
+    "Bel chizig'ining past joylashuvi",
+    "Bo'ksa aylanasining kichikligi"
+   ],
+   "e": "Kuraklar bo'rtgan bo'lsa, orqa qismda ko'proq hajm kerak bo'ladi va yelka vitachkasi kattalashadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi asos chizmasida ko'krak kengligi \"Shg + (SgII − SgI) + qo'shimcha\" formulasi bilan topiladi. Shg = 17 sm, SgII − SgI = 2 sm, qo'shimcha 0,5 sm bo'lsa, chizmadagi ko'krak kengligi qancha?",
+   "a": [
+    "19,5 sm",
+    "17,5 sm",
+    "19,0 sm",
+    "15,5 sm"
+   ],
+   "e": "Ko'krak kengligi 17 + 2 + 0,5 = 19,5 sm; ko'krak bo'rtig'i farqi (SgII − SgI) qo'shilmasa xato chiqadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi chizmasida to'r kengligi 53 sm, orqa kengligi 18,8 sm, ko'krak kengligi 19,5 sm. Yeng o'mizi kengligi qancha bo'ladi?",
+   "a": [
+    "14,7 sm",
+    "15,3 sm",
+    "34,2 sm",
+    "33,5 sm"
+   ],
+   "e": "Yeng o'mizi kengligi = 53 − (18,8 + 19,5) = 14,7 sm."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi asos chizmasida to'r kengligi 53 sm, yarim bel aylanasi 38 sm, bel qo'shimchasi 1,5 sm. Bel chizig'ida vitachkalar va yon chok bo'yicha qisqartiriladigan umumiy qiymat qancha?",
+   "a": [
+    "13,5 sm",
+    "15,0 sm",
+    "12,0 sm",
+    "14,5 sm"
+   ],
+   "e": "Umumiy qiymat 53 − (38 + 1,5) = 13,5 sm."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'tqazma yeng chizmasida yeng kengligi \"yelka aylanasi + qo'shimcha\" bilan aniqlanadi. Yelka aylanasi 28 sm, qo'shimcha 6 sm. Yeng kengligi qancha?",
+   "a": [
+    "34 sm",
+    "28 sm",
+    "31 sm",
+    "40 sm"
+   ],
+   "e": "Yeng kengligi 28 + 6 = 34 sm ga teng."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Yeng o'mizi uzunligi 44 sm, yeng o'katiga beriladigan posadka (burishtirish) 2,5 sm. Yeng o'kati chizig'ining uzunligi qancha bo'lishi kerak?",
+   "a": [
+    "46,5 sm",
+    "41,5 sm",
+    "44,0 sm",
+    "49,0 sm"
+   ],
+   "e": "Yeng o'kati o'miz uzunligidan posadka qiymatiga uzun bo'ladi: 44 + 2,5 = 46,5 sm."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'tqazma yengda o'kat balandligi kamaytirilsa (yeng o'kati past qilinsa), qanday natija bo'ladi?",
+   "a": [
+    "Yeng kengroq bo'lib, qo'l ko'tarish erkinlashadi, ammo qo'l pastda turganda qo'ltiq ostida burmalar ko'payadi",
+    "Yeng torroq bo'lib, qo'l ko'tarish qiyinlashadi, ammo qo'l pastda turganda yeng gavda bo'ylab burmasiz, silliq yotadi",
+    "Yeng uzunligi oshib, yeng uchi kaftni yopib qoladi",
+    "Yeng o'kati uzunligi o'miz uzunligidan ancha qisqarib, posadka yo'qoladi"
+   ],
+   "e": "Past o'kat yengni kengaytirib harakat erkinligini oshiradi, lekin statik holatda burmalar hosil qiladi; shuning uchun sport kiyimlarida qo'llanadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Klassik nafis ko'ylakda yeng o'kati balandroq qurilishining sababi nima?",
+   "a": [
+    "Qo'l pastda turganda yeng silliq va burmasiz yotishi, buyum ko'rinishining nafisligi uchun",
+    "Qo'l harakatini maksimal erkin qilish va faol sport mashg'ulotlariga to'liq moslashtirish uchun",
+    "Yeng kengligini oshirib, gazlama sarfini kamaytirish uchun",
+    "Posadkani butunlay yo'qotib, yengni o'tqazishni osonlashtirish uchun"
+   ],
+   "e": "Baland o'kat qo'l pastdagi holatga mos tushib, yengga toza shakl beradi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi asos chizmasini qurish ketma-ketligini belgilang: 1) bel vitachkalarini joylashtirish; 2) bazis to'rni qurish va vertikal-gorizontal chiziqlarni o'tkazish; 3) orqa va old bo'lak bo'yin o'yig'i, yelka va o'miz chiziqlarini qurish; 4) ko'krak vitachkasini qurish; 5) yon chiziqlar va etak chizig'ini rasmiylashtirish",
+   "a": [
+    "2, 3, 4, 5, 1",
+    "3, 2, 4, 5, 1",
+    "2, 4, 3, 5, 1",
+    "2, 3, 5, 4, 1"
+   ],
+   "e": "Chizma to'rdan boshlanib, yuqori qism chiziqlari, ko'krak vitachkasi, yon va etak chiziqlari, so'ng bel vitachkalari quriladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ko'ylak asosidagi vitachkalarni ularning shakl beruvchi vazifasi bilan moslashtiring: 1) ko'krak vitachkasi; 2) orqa yelka vitachkasi; 3) old bel vitachkasi; 4) orqa bel vitachkasi va a) kuraklar bo'rtig'iga shakl beradi; b) ko'krak bezlari bo'rtig'iga hajm beradi; c) ko'krak ostidan belgacha bo'lgan qismni qisadi; d) kuraklar ostidan belgacha va dumba sohasiga shakl beradi",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Har bir vitachka gavdaning muayyan bo'rtiq sohasiga shakl beradi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'zbek ayollari milliy kiyimlarini ularning tavsifiga moslashtiring: 1) lozim; 2) mursak; 3) kamzul; 4) nimcha va a) beli qisilgan, etagi kengaygan kalta yoki o'rta uzunlikdagi ust kiyim; b) ko'ylak ostidan kiyiladigan, pochasi bezatilgan shim; c) yengsiz, ko'ylak ustidan kiyiladigan kalta kiyim; d) uzun, yengli, to'n kabi ust kiyim",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Lozim — shim, mursak — uzun ust kiyim, kamzul — belli ust kiyim, nimcha — yengsiz kiyim."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "An'anaviy o'zbek milliy ko'ylagi va choponining bichimi qanday tavsiflanadi?",
+   "a": [
+    "Tunikasimon: yeng asosiy bo'lak bilan yaxlit yoki to'g'ri burchakda tikiladi, yelka choki bo'lmaydi",
+    "Yopishgan bichim: chuqur ko'krak va bel vitachkalari, o'tqazma yeng bilan",
+    "Reglan bichim: yeng bo'yin o'yig'idan qo'ltiqqa tushuvchi qiya chok bilan old va orqa bo'lakka biriktiriladi",
+    "Bo'lakli bichim: relyef choklar bilan gavda shaklini takrorlaydi"
+   ],
+   "e": "An'anaviy o'zbek kiyimlari to'g'ri chiziqli tunikasimon bichimga ega."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "An'anaviy o'zbek kiyimlarida qo'ltiq ostiga qo'yiladigan to'rtburchak yoki uchburchak qo'yilma qanday ataladi va uning vazifasi nima?",
+   "a": [
+    "Xishtak; qo'l harakati erkinligini ta'minlaydi va qo'ltiq ostidagi tortilishni kamaytiradi",
+    "Jiyak; kiyim chetlarini mustahkamlab, bezak beradi",
+    "Koketka; yelka qismida shakl berib, burmalarni ushlab turadi",
+    "Peshana; old bo'lakni bezab, ko'krak qismini qattiqlashtiradi"
+   ],
+   "e": "Xishtak tunikasimon bichimda qo'ltiq sohasiga qo'shimcha hajm beruvchi qo'yilmadir."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'zbek milliy gazlamalarini ularning tavsifiga moslashtiring: 1) xon atlas; 2) adras; 3) bekasam; 4) alacha va a) shoyi va paxta iplaridan to'qilgan, abrli naqshli yarim shoyi gazlama; b) paxta ipidan to'qilgan, yo'l-yo'l, ko'pincha erkaklar choponi uchun gazlama; c) yaltiroq, abrli naqshli tabiiy shoyi gazlama; d) yo'l-yo'l naqshli, zich yarim shoyi gazlama",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Atlas — shoyi, adras — yarim shoyi abrli, bekasam — yo'l-yo'l yarim shoyi, alacha — paxta yo'l-yo'l gazlama."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'tqazma yengli asos andozadan milliy koketkali ko'ylakni modellashtirish bosqichlarini tartiblang: 1) pastki qismni burmalar uchun kengaytirish; 2) asosda koketka chizig'ini belgilash; 3) ko'krak vitachkasini koketka chizig'iga ko'chirish; 4) koketka va pastki qismni alohida detallarga ajratish",
+   "a": [
+    "2, 3, 4, 1",
+    "3, 2, 4, 1",
+    "2, 4, 3, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Koketka chizig'i belgilanib, vitachka unga o'tkaziladi, detallar ajratiladi va pastki qism burma uchun kengaytiriladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Milliy koketkali ko'ylakda ko'krak vitachkasi qiymati koketka chizig'iga ko'chirilib, burmalarga aylantiriladi. Bunda koketka chizig'i qayerdan o'tishi maqsadga muvofiq?",
+   "a": [
+    "Ko'krak markazidan yuqorida, vitachka qiymatini qabul qila oladigan sathda",
+    "Bel chizig'ida, ko'krak markazidan ancha pastda",
+    "Bo'ksa chizig'ida, etakka yaqin sathda",
+    "Yeng o'mizidan pastda, yon chok bo'ylab"
+   ],
+   "e": "Koketka ko'krak markazidan yuqorida bo'lsa, vitachka qiymati uning chizig'iga ochilib, burmaga aylanadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Milliy uslubdagi zamonaviy ko'ylakni bezashda quyidagilardan qaysilari o'zbek xalq amaliy san'atiga xos bezaklar hisoblanadi? 1) zardo'zi (zarbof kashta); 2) iroqi kashta; 3) jiyak; 4) smok (rezinali burma); 5) yo'rma kashta",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Zardo'zi, iroqi, yo'rma kashta va jiyak an'anaviy o'zbek bezaklari, smok esa Yevropa texnikasidir."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "\"Bel kiyimlari\" deganda qanday kiyimlar tushuniladi?",
+   "a": [
+    "Gavdaning bel sohasiga tayanadigan yubka, shim, shortik kabi kiyimlar",
+    "Bel chizig'i bo'yicha qirqimli bo'lgan barcha yelkali kiyimlar",
+    "Belga belbog' bilan bog'lanadigan ust kiyimlar",
+    "Faqat beldan yuqori qismni yopuvchi kalta kiyimlar"
+   ],
+   "e": "Bel kiyimlari tayanch sirti bel va bo'ksa sohasi bo'lgan kiyimlardir."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar shimi chizmasi uchun quyidagi o'lchovlardan qaysilari zarur? 1) yarim bel aylanasi; 2) yarim bo'ksa aylanasi; 3) shim uzunligi (yon tomondan); 4) o'tirish balandligi; 5) ko'krak kengligi; 6) yelka kengligi",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 6",
+    "1, 2, 4, 5"
+   ],
+   "e": "Shim belga tayanadigan kiyim bo'lib, uning chizmasi bel, bo'ksa, uzunlik va o'tirish balandligiga asoslanadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar shimi orqa bo'lagida o'rta chok bel chizig'i sathida qiya qilib ko'tariladi. Bu nimaga xizmat qiladi?",
+   "a": [
+    "Dumba bo'rtig'i va o'tirishda orqa qismning cho'zilishini hisobga olib, uzunlik zaxirasini berish",
+    "Bel chizig'ini old tomonga nisbatan pasaytirib, belbog'ni toraytirish va bel vitachkalarini yo'qotish",
+    "Orqa bo'lakni toraytirib, gazlama sarfini kamaytirish",
+    "Yon chokni oldinga surib, cho'ntak joyini kengaytirish"
+   ],
+   "e": "Orqa o'rta chokning qiyaligi dumba sohasida qo'shimcha uzunlik va hajm beradi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar shimi chizmasini qurish ketma-ketligini belgilang: 1) old bo'lakni qurish; 2) old bo'lak asosida orqa bo'lakni qurish; 3) bel, bo'ksa, o'tirish, tizza va pastki gorizontallarni o'tkazish; 4) bel vitachkalari va burmalarni rasmiylashtirish",
+   "a": [
+    "3, 1, 2, 4",
+    "1, 3, 2, 4",
+    "3, 2, 1, 4",
+    "3, 1, 4, 2"
+   ],
+   "e": "Gorizontal chiziqlar o'tkazilgach old bo'lak, so'ng uning asosida orqa bo'lak quriladi va oxirida vitachkalar rasmiylashtiriladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Shim kiyib ko'rilganda old qadam sohasida qiya burmalar paydo bo'lib, shim old tomonda tortib turgani aniqlandi. Eng ehtimolli sabab nima?",
+   "a": [
+    "O'tirish chizig'i (qadam chuqurligi) haddan tashqari baland olingan",
+    "Pocha kengligi haddan tashqari katta olingan",
+    "Tizza chizig'i haddan tashqari past qo'yilgan",
+    "Bel bo'yicha qo'shimcha keragidan ortiq berilgan"
+   ],
+   "e": "O'tirish chuqurligi yetarli bo'lmasa, qadam sohasi gavdaga taqalib, burmalar va tortilish hosil bo'ladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi asos chizmasida ko'krak vitachkasining uchi qayerga joylashtiriladi?",
+   "a": [
+    "Ko'krak markazi nuqtasidan biroz uzoqroqqa, bevosita markazga yetkazmasdan",
+    "Aynan ko'krak markazi nuqtasiga, undan o'tkazib",
+    "Yeng o'mizi chuqurligi chizig'iga",
+    "Bel chizig'ining o'rtasiga"
+   ],
+   "e": "Vitachka uchi ko'krak markaziga yetkazilmaydi, aks holda bo'rtiqda o'tkir uch ko'rinadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ko'ylak asos chizmasida orqa bo'lak bo'yin o'yig'i kengligi va balandligi qanday nisbatda bo'ladi?",
+   "a": [
+    "Balandligi kengligining taxminan uchdan biriga teng",
+    "Balandligi kengligiga teng",
+    "Balandligi kengligidan ikki baravar katta",
+    "Kengligi balandligining uchdan biriga teng"
+   ],
+   "e": "Orqa bo'yin o'yig'i sayoz bo'lib, uning balandligi kenglikning taxminan uchdan bir qismini tashkil qiladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'tqazma yeng o'katidagi posadka (burishtirish) miqdoriga eng ko'p ta'sir qiladigan omil qaysi?",
+   "a": [
+    "Gazlamaning qalinligi va burishtiriluvchanlik xossasi",
+    "Mijozning bo'yi va yoshi",
+    "Yeng uchining kengligi",
+    "Buyum etagining uzunligi"
+   ],
+   "e": "Zich va qalin jun gazlamalar ko'proq, yupqa sintetik gazlamalar esa kam posadkani qabul qiladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ko'ylak asosidagi ko'krak vitachkasini yelka chizig'idan bel chizig'iga ko'chirishda qanday natija olinadi?",
+   "a": [
+    "Bel vitachkasi bilan birlashib, ko'krak va belni shakllantiruvchi yirik vertikal vitachka hosil bo'ladi",
+    "Yelka chizig'i uzayib, yeng o'mizi chuqurligi kamayadi",
+    "Ko'krak bo'rtig'i hajmi yo'qolib, ko'ylak tekis ko'rinadi",
+    "Orqa bo'lakda yangi vitachka paydo bo'lib, yelka choki qisqaradi va yeng o'mizi kengayib, chuqurlashadi"
+   ],
+   "e": "Ko'chirilgan qiymat bel vitachkasi bilan birlashib, umumiy shakl beruvchi vertikal vitachka hosil qiladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'tqazma yeng chizmasini qurish ketma-ketligini belgilang: 1) yeng o'kati chizig'ini nazorat nuqtalari orqali chizish; 2) yeng o'kati balandligi va yeng kengligini aniqlash; 3) yeng uzunligi va tirsak chizig'ini belgilash; 4) yeng chok chiziqlari va yeng uchini rasmiylashtirish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval yeng to'ri (o'kat balandligi, kenglik, uzunlik) quriladi, so'ng o'kat va chok chiziqlari chiziladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi kiyib ko'rilganda ko'krak ustida gorizontal burmalar paydo bo'lib, ko'ylak ko'krak qismida tortib turgani aniqlandi. To'g'ri tuzatish qaysi?",
+   "a": [
+    "Ko'krak vitachkasi qiymatini oshirib, old bo'lak uzunligini ko'krak sohasida ko'paytirish",
+    "Ko'krak vitachkasini butunlay olib tashlab, yon chokni toraytirish",
+    "Orqa yelka vitachkasini oshirib, orqa bo'lakni uzaytirish",
+    "Yeng o'mizini chuqurlashtirib, yeng kengligini kamaytirish"
+   ],
+   "e": "Ko'krak bo'rtig'iga hajm yetmasa, old bo'lakda gazlama tortiladi va vitachka qiymatini oshirish kerak bo'ladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'zbek ayollar milliy kiyimini zamonaviy modellashtirishda qaysi yondashuv to'g'ri?",
+   "a": [
+    "Milliy bichim, gazlama va bezak elementlarini zamonaviy siluet va konstruksiya bilan uyg'unlashtirish",
+    "Milliy kiyimni an'anaviy holda o'zgarishsiz takrorlash, zamonaviy konstruktiv elementlardan butunlay voz kechish",
+    "Faqat zamonaviy Yevropa bichimini olib, milliy elementlarni rang orqali ifodalash",
+    "Milliy gazlamalardan voz kechib, faqat milliy nomlarni saqlab qolish"
+   ],
+   "e": "Zamonaviy milliy kiyim an'anaviy elementlarni bugungi talablarga mos konstruksiyada ifodalaydi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi asosiy chizmasi va bel kiyimlari chizmasi uchun umumiy bo'lgan o'lchovlarni toping: 1) yarim bel aylanasi; 2) yarim bo'ksa aylanasi; 3) yarim bo'yin aylanasi; 4) beldan bo'ksa chizig'igacha masofa; 5) o'tirish balandligi",
+   "a": [
+    "1, 2, 4",
+    "1, 2, 3",
+    "2, 4, 5",
+    "1, 3, 5"
+   ],
+   "e": "Ko'ylak va yubka/shim chizmalarida bel, bo'ksa va bo'ksa chizig'i holati umumiy hisoblanadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar shimi pocha kengligini taqsimlashda orqa bo'lak old bo'lakka nisbatan qanday olinadi?",
+   "a": [
+    "Biroz kengroq olinadi, bu shimning oyoqda muvozanatli joylashishini ta'minlaydi",
+    "Biroz torroq olinadi, chunki orqa bo'lakda burma bo'lmaydi",
+    "Har doim aynan teng olinadi, aks holda choklar siljiydi",
+    "Ikki baravar keng olinadi, chunki dumba hajmi pocha kengligiga ham o'tadi"
+   ],
+   "e": "Orqa pocha odatda old pochadan biroz keng olinib, chok chiziqlari oyoqda to'g'ri joylashadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar klassik shimida old bo'lakdagi dazmol chizig'i (strelka) qanday joylashtiriladi?",
+   "a": [
+    "Pochaning o'rtasidan, tanda ipi yo'nalishiga parallel chiziq bo'yicha",
+    "Old bo'lakning yon chokiga parallel, undan 3 sm ichkarida",
+    "Qadam chokiga parallel, undan 5 sm uzoqlikda",
+    "Ip yo'nalishiga 45° burchak ostida, bel vitachkasi uchidan boshlab pocha chetigacha"
+   ],
+   "e": "Dazmol chizig'i pochaning o'rta chizig'i bo'lib, tanda ipi yo'nalishiga mos keladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Bel vitachkalarining yubka chizmasida joylashishi va ularning soni nimaga bog'liq?",
+   "a": [
+    "Bel va bo'ksa aylanalari farqiga hamda gavdaning qorin va dumba bo'rtiqligiga",
+    "Faqat yubka uzunligiga va etak kengligiga",
+    "Faqat gazlama eni va rangiga",
+    "Yubka belbog'ining kengligiga va mahkamlagich turiga"
+   ],
+   "e": "Farq katta bo'lsa, vitachkalar soni va chuqurligi ortadi; gavda bo'rtiqligi ularning joyini belgilaydi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ayollar ko'ylagi asosida orqa yelka vitachkasi o'rniga yelka chokiga posadka berilishi qaysi holatda maqsadga muvofiq?",
+   "a": [
+    "Kuraklar kam bo'rtgan va vitachka qiymati kichik bo'lganda, burishtiriluvchan gazlamada",
+    "Kuraklar kuchli bo'rtgan va vitachka qiymati katta bo'lganda, qattiq va zich gazlamada",
+    "Bukchaygan qomatda, vitachka qiymati ikki baravar oshganda",
+    "Har qanday holatda, gazlama turidan qat'i nazar"
+   ],
+   "e": "Kichik qiymatni posadka bilan yashirish mumkin, katta qiymat esa vitachka talab qiladi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "O'zbek milliy kiyimlari va zamonaviy belli kiyimlar to'g'risidagi fikrlardan qaysilari to'g'ri? 1) lozim bel kiyimlariga kiradi; 2) mursak yelka kiyimiga kiradi; 3) chopon belli kiyim hisoblanadi; 4) yubka-shim bel kiyimiga kiradi; 5) kamzul bel kiyimiga kiradi",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Lozim va yubka-shim belga, mursak, chopon va kamzul esa yelkaga tayanadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Ko'ylak asos chizmasida ko'krak markazi nuqtasi qaysi o'lchovlar bo'yicha joylashtiriladi?",
+   "a": [
+    "Ko'krak balandligi va ko'krak markazlari orasidagi masofa (ko'krak markazi) bo'yicha",
+    "Orqa kengligi va yelka kengligi bo'yicha",
+    "Yarim bo'ksa aylanasi va orqa uzunligi bo'yicha",
+    "Yeng uzunligi va bo'yin aylanasi bo'yicha"
+   ],
+   "e": "Ko'krak markazi vertikal bo'yicha ko'krak balandligi, gorizontal bo'yicha esa ko'krak markazi o'lchovi bilan aniqlanadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Yeng o'mizi chuqurligi bilan o'tqazma yeng o'kati balandligi o'rtasida qanday bog'liqlik bor?",
+   "a": [
+    "O'miz chuqurligi oshsa, unga mos ravishda yeng o'kati balandligi ham o'zgartiriladi",
+    "O'miz chuqurligi yeng o'kati balandligiga ta'sir ko'rsatmaydi, ular bir-biridan mustaqil quriladi",
+    "O'miz chuqurligi oshsa, yeng uzunligi albatta qisqartiriladi",
+    "O'miz chuqurligi oshsa, yeng kengligi albatta kamaytiriladi"
+   ],
+   "e": "Yeng va o'miz bir-biriga mos bo'lishi kerak, shuning uchun o'kat balandligi o'miz o'lchamlari asosida hisoblanadi."
+  },
+  {
+   "b": "Ayollar ko'ylak asosi chizmasi, bel kiyimlarini konstruktsiyalash",
+   "q": "Yubka va shim bilan bir qatorda zamonaviy ayollar bel kiyimlari assortimentiga quyidagilardan qaysi biri kiradi?",
+   "a": [
+    "Kyulot (yubka-shim)",
+    "Sarafan",
+    "Kamzul",
+    "Jilet"
+   ],
+   "e": "Kyulot belga tayanadigan kiyim, sarafan, kamzul va jilet esa yelkaga tayanadi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Qiz bola paltosi asos chizmasi uchun yarim ko'krak aylanasi 32 sm, ko'krak bo'yicha qo'shimcha 9 sm. Bazis to'rning kengligi qancha bo'ladi?",
+   "a": [
+    "41 sm",
+    "32 sm",
+    "50 sm",
+    "73 sm"
+   ],
+   "e": "To'r kengligi 32 + 9 = 41 sm; palto uchun qo'shimcha ko'ylaknikidan sezilarli katta olinadi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Qiz bola paltosi asos chizmasida ko'ylak asosiga nisbatan qaysi o'zgarishlar kuzatiladi? 1) ko'krak bo'yicha qo'shimcha kattaroq; 2) yeng o'mizi chuqurroq; 3) yelka chizig'i yostiqcha qalinligiga ko'tariladi; 4) bel bo'yicha qo'shimcha nolga teng olinadi; 5) bo'yin o'yig'i biroz kengaytiriladi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 4, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4"
+   ],
+   "e": "Palto boshqa kiyimlar ustidan kiyiladi, shuning uchun kenglik, o'miz va bo'yin o'yig'i kattalashtiriladi, yelka yostiqcha uchun ko'tariladi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Ikki chokli yeng qaysi detallardan tashkil topadi?",
+   "a": [
+    "Ustki yeng va ostki yeng",
+    "Yeng va manjet",
+    "Yeng o'kati va yeng uchi",
+    "Old yeng va lastovka"
+   ],
+   "e": "Ikki chokli yeng old va tirsak choklari bilan biriktiriladigan ustki va ostki bo'laklardan iborat."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Ikki chokli yengda old chok ustki yengdan ostki yeng tomonga surilib (perekat) quriladi. Buning maqsadi nima?",
+   "a": [
+    "Old chok qo'lning ichki tomoniga o'tib, tashqaridan ko'rinmasligi va yeng silliq ko'rinishi",
+    "Ostki yengni ustki yengdan kengroq qilib, tirsak sohasida qo'l harakatiga erkinlik berish",
+    "Yeng o'kati balandligini oshirib, yeng o'mizini chuqurlashtirish",
+    "Yeng uzunligini qisqartirib, gazlama sarfini kamaytirish"
+   ],
+   "e": "Perekat tufayli old chok qo'l ichki tomoniga yashirinib, ustki yeng toza ko'rinadi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Ikki chokli yengda ustki yengning tirsak kesimi bo'yicha tirsak sohasida posadka (yoki ostki yengda kichik vitachka) beriladi. Bu nimaga xizmat qiladi?",
+   "a": [
+    "Tirsak bo'rtig'iga hajm berib, qo'l bukilganda yeng tortilmasligiga",
+    "Yeng uchini toraytirib, manjetsiz biriktirishga",
+    "Yeng o'katidagi posadkani kamaytirib, o'tqazishni osonlashtirishga",
+    "Yeng kengligini butun uzunlik bo'yicha bir xil qilishga"
+   ],
+   "e": "Tirsak sohasidagi posadka yengga qo'lning egilgan shakliga mos hajm beradi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Ikki chokli yengda yeng uchi chizig'i old tomonga og'dirib quriladi. Buning sababi nima?",
+   "a": [
+    "Qo'l tabiiy holatda tirsakdan biroz oldinga egilgan bo'ladi",
+    "Yeng uchiga manjet qo'yish uchun joy ajratiladi",
+    "Old chok tirsak chokidan doimo uzun bo'lishi shart",
+    "Yeng ostki bo'lagi ustki bo'lakdan kengroq bo'ladi"
+   ],
+   "e": "Yeng qo'lning oldinga egilgan holatini takrorlashi uchun pastki qismi oldinga og'diriladi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Ikki chokli yeng chizmasini qurish ketma-ketligini belgilang: 1) ustki va ostki yeng konturlarini perekat bilan qurish; 2) yeng to'rini (o'kat balandligi, kenglik, uzunlik) qurish; 3) o'kat chizig'ini nazorat nuqtalari orqali chizish; 4) tirsak chizig'ini belgilab, yeng egilishini aniqlash",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Avval to'r, so'ng tirsak chizig'i va egilish, keyin o'kat chizig'i va oxirida bo'laklar konturi quriladi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Ikki chokli yeng chizmasidagi chiziqlarni ularning tavsifi bilan moslashtiring: 1) o'kat chizig'i; 2) tirsak chizig'i; 3) old chok chizig'i; 4) yeng uchi chizig'i va a) qo'lning bukilish sathini ko'rsatuvchi gorizontal; b) yeng o'miziga biriktiriladigan egri chiziq; c) ustki va ostki yengni qo'l ichki tomonida biriktiruvchi chiziq; d) yengning pastki chegarasi, oldinga qiya",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Yeng chizmasida har bir chiziq yeng shakli va biriktirilish joyini belgilaydi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Qiz bola paltosi uchun ikki qatorli mahkamlagich tanlandi. Bir qatorli mahkamlagichga nisbatan old bo'lak andozasida qanday o'zgarish bo'ladi?",
+   "a": [
+    "Bort kengligi sezilarli oshib, tugmalar old o'rta chiziqqa nisbatan ikki qator simmetrik joylashadi",
+    "Bort kengligi kamayib, tugmalar old o'rta chiziqdan ichkarida, bort chetiga yaqin bir qatorda joylashadi",
+    "Old o'rta chizig'i yon chokka ko'chirilib, tugmalar yon tomonda joylashadi",
+    "Bort kengligi o'zgarmay, faqat ilgaklar soni ikki baravar oshadi"
+   ],
+   "e": "Ikki qatorli mahkamlagichda bort keng bo'ladi va tugmalar ikki qatorda o'rta chiziqqa nisbatan simmetrik qadaladi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Palto astarining uzunligi asosiy buyumga nisbatan qanday olinadi va nima uchun?",
+   "a": [
+    "Biroz qisqaroq, astar etagi tayyor buyum etagidan ko'rinib qolmasligi uchun",
+    "Biroz uzunroq, astar etagi bezak sifatida pastdan biroz ko'rinib turishi uchun",
+    "Aynan teng, astar va asosiy gazlama etagi birga bukilib tikilishi uchun",
+    "Ikki baravar uzun, astar ikki qavat bukilib, issiqni saqlashi uchun"
+   ],
+   "e": "Astar asosiy buyum etagidan biroz qisqa bo'ladi, aks holda u pastdan chiqib turadi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Qiz bola paltosi uchun kapyushon loyihalashda qaysi o'lchovlar asos bo'ladi?",
+   "a": [
+    "Bosh aylanasi va bo'yin asosi orqali boshning vertikal yoyi (bosh balandligi)",
+    "Yelka kengligi va orqa uzunligi beligacha",
+    "Ko'krak aylanasi va yeng uzunligi",
+    "Bo'yin aylanasi va bel aylanasi"
+   ],
+   "e": "Kapyushon boshni yopishi uchun bosh aylanasi va bosh balandligi asosida quriladi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Palto bortiga, yoqasiga va cho'ntak og'zilariga qistirma (prokladka) qo'yilishining asosiy maqsadi nima?",
+   "a": [
+    "Detallarga shakl barqarorligini berib, cho'zilish va deformatsiyani oldini olish",
+    "Buyumning issiqlikni saqlash xususiyatini asosiy darajada oshirish va shamol o'tkazmaslik",
+    "Detallarni bezash va old tomondan ko'rinadigan naqsh hosil qilish",
+    "Gazlama sarfini kamaytirib, chok haqlarini qisqartirish"
+   ],
+   "e": "Qistirma detallarni mustahkamlaydi va ularning shaklini saqlaydi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Qiz bola paltosini konstruktiv modellashtirishda quyidagilardan qaysilari asos chizmaga o'zgartirish kiritishni talab qiladi? 1) qaytarma yoqa va latskan qo'shish; 2) etakni konussimon kengaytirish; 3) tayyor dekorativ tugma qadash; 4) relyef choklar kiritish; 5) cho'ntak klapaniga kashta tushirish",
+   "a": [
+    "1, 2, 4",
+    "1, 3, 4",
+    "2, 4, 5",
+    "1, 2, 5"
+   ],
+   "e": "Yoqa-latskan, etak kengaytirish va relyef konstruksiyani o'zgartiradi, tugma va kashta esa faqat bezakdir."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Palto konstruktiv qo'shimchalarini ularning hisobga olinish sababiga moslashtiring: 1) ko'krak bo'yicha qo'shimcha; 2) yeng o'mizi chuqurligi bo'yicha qo'shimcha; 3) yelka chizig'ini ko'tarish; 4) bo'yin o'yig'ini kengaytirish va a) yelka yostiqchasi qalinligi; b) ostki kiyimlar yoqasi va bo'yin sohasidagi qatlamlar; c) ostki kiyimlar qalinligi va umumiy hajm; d) qo'ltiq sohasidagi ostki kiyim yenglari va harakat erkinligi",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Palto qo'shimchalari ostki kiyimlar va qatlamlarni sig'dirish hamda yostiqcha uchun beriladi."
+  },
+  {
+   "b": "Qiz bolalar paltosi asos chizmasi va hisoblash formulasi, ikki chokli yeng chizmasini qurish hisobi, kiyimni konstruktiv modellash",
+   "q": "Qiz bola paltosi asos chizmasida o'tqazma yeng uchun yeng kengligi ko'ylak yengiga nisbatan qanday olinadi?",
+   "a": [
+    "Kattaroq, chunki palto yengi ostidan ko'ylak yoki jemper yengi o'tadi",
+    "Kichikroq, chunki palto yengi gavdaga zich yopishishi kerak",
+    "Aynan teng, chunki yelka aylanasi o'lchovi o'zgarmaydi",
+    "Kattaroq, chunki palto yengi har doim burmalanib manjetga biriktiriladi"
+   ],
+   "e": "Palto yengi ostki kiyim yengini sig'dirishi uchun yelka aylanasiga katta qo'shimcha beriladi."
+  }
+ ]
+}

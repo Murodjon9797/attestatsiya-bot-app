@@ -1,0 +1,3309 @@
+{
+ "kod": "",
+ "nomi": "Tokarlik va frezalash dastgohlarida metallarga ishlov berish texnologiyasi",
+ "turi": "maxsus",
+ "manba": "Tokarlik va frezalash dastgohlarida metallarga ishlov berish texnologiyasi fanidan malaka test sinovi spetsifikatsiyasi (2026) asosida: mashinalar ishlab chiqarish xususiyatlari va tokar ish joyini tashkil etish 20%, mashinasozlik ishlab chiqarishining texnologik jihozlari 20%, detallar sirtlarini hosil qilish 10%, stanoklarning namunaviy detallari va mexanizmlari 10%, tokarlik va frezalash stanoklari 20%, tokarlik avtomat va yarimavtomatlari 20%; test turlari: Y1 (yagona javob), Y2 (bir nechta to'g'ri javob), Y3 (moslashtirish), Y4 (ketma-ketlik). Adabiyotlar: Gafurov B.X., Jo'rayev M.A., Mamadjanov A.M. Avtomatlashtirilgan ishlab chiqarishning texnologik jihozlari (2022); Hidoyatov A.V. Mashinasozlik texnologiyasi asoslari (2020); Holiqberdiyev T.U. Mashinasozlik texnologiyasi asoslari (2012); Bushuyev V.V. (tahr.) Metallorejushchiye stanki, 2 jildlik (2012); Yefremov V.D. va boshq. Metallorejushchiye stanki (2007)",
+ "kalit": "tokarlik frezalash stanok dastgoh keskich freza rezba konus RDB avtomat yarimavtomat kinematika texnologik jarayon",
+ "savollar": [
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Amallar (operatsiyalar) bog'lanish koeffitsiyenti qanday aniqlanadi?",
+   "a": [
+    "Bir oyda bajariladigan turli texnologik operatsiyalar sonining ish o'rinlari soniga nisbati",
+    "Yillik ishlab chiqarish dasturining yillik haqiqiy ish vaqti fondiga nisbati",
+    "Operatsiyaning asosiy (mashina) vaqtining dona vaqtiga nisbati",
+    "Partiyadagi detallar sonining ishga tushirish davriyligiga nisbati"
+   ],
+   "e": "Amallar bog'lanish koeffitsiyenti K = O/R bo'lib, bir ish o'rniga o'rtacha nechta turli operatsiya biriktirilganini ko'rsatadi va ishlab chiqarish turini belgilaydi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Mexanik ishlov berish uchastkasida 15 ta ish o'rni bor va ularda bir oy davomida 240 xil operatsiya bajariladi. Uchastkadagi ishlab chiqarish turi qaysi?",
+   "a": [
+    "O'rta seriyali",
+    "Kichik seriyali",
+    "Yirik seriyali",
+    "Yakka tartibdagi"
+   ],
+   "e": "K = 240/15 = 16 bo'lib, 10 < K ≤ 20 oralig'i o'rta seriyali ishlab chiqarishga mos keladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Har bir ish o'rniga uzoq vaqt davomida faqat bitta operatsiya doimiy biriktirilgan bo'lsa, amallar bog'lanish koeffitsiyenti va ishlab chiqarish turi qanday bo'ladi?",
+   "a": [
+    "K = 1, ommaviy",
+    "K = 1, yirik seriyali",
+    "K = 10, o'rta seriyali",
+    "K = 0, to'liq avtomatlashtirilgan"
+   ],
+   "e": "Har bir ish o'rnida faqat bitta operatsiya takrorlanadigan holat (K = 1) ommaviy ishlab chiqarishga xosdir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Detalning yillik dasturi 60 000 dona, oqim liniyasining yillik haqiqiy ish vaqti fondi 4 000 soat. Chiqarish takti necha minutga teng?",
+   "a": [
+    "4,0 min",
+    "15,0 min",
+    "0,25 min",
+    "6,7 min"
+   ],
+   "e": "Takt τ = F·60/N = 4000·60/60000 = 4 min; 15 min esa nisbat teskari olinganda chiqadigan xato natija."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Ishlab chiqarish jarayonining mehnat predmeti shakli, o'lchamlari, xossalari yoki holatini bevosita o'zgartirishga qaratilgan qismi qanday ataladi?",
+   "a": [
+    "Texnologik jarayon",
+    "Texnologik operatsiya",
+    "Ishlab chiqarish sikli",
+    "Texnologik o'tish"
+   ],
+   "e": "Texnologik jarayon ishlab chiqarish jarayonining mehnat predmeti holatini bevosita o'zgartiruvchi qismidir, operatsiya va o'tish esa uning tarkibiy elementlari."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokar 16K20 stanogida valning bir uchini yo'ndi, so'ng valni patrondan chiqarib, ag'darib qayta mahkamladi va ikkinchi uchini yo'ndi, keyin navbatdagi zagotovkaga o'tdi. Bu ish texnologik jarayon elementlari bilan qanday tavsiflanadi?",
+   "a": [
+    "Bitta operatsiya, ikkita o'rnatish",
+    "Ikkita operatsiya, ikkita o'tish",
+    "Bitta o'rnatish, ikkita pozitsiya",
+    "Ikkita mustaqil texnologik jarayon"
+   ],
+   "e": "Ish bitta ish o'rnida bir detal ustida uzluksiz bajarilgani uchun bitta operatsiya, zagotovka qayta mahkamlangani uchun esa ikkita o'rnatish hisoblanadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Valning bitta silindrik sirtidan qo'yim bitta keskich bilan o'zgarmas kesish rejimida uch marta ketma-ket kesib olindi. Bu ish qanday tavsiflanadi?",
+   "a": [
+    "Bitta o'tish, uchta yurish",
+    "Uchta o'tish, bitta yurish",
+    "Uchta o'rnatish, uchta o'tish",
+    "Bitta operatsiya, uchta pozitsiya"
+   ],
+   "e": "Sirt, asbob va rejim o'zgarmagani uchun bu bitta o'tish, qo'yimning har bir qatlamini kesib olish esa alohida yurish hisoblanadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Bir marta mahkamlangan zagotovka burish moslamasi yordamida asbobga nisbatan ketma-ket egallaydigan har bir qayd etilgan holati nima deyiladi?",
+   "a": [
+    "Pozitsiya",
+    "O'rnatish",
+    "O'tish",
+    "Bazalash"
+   ],
+   "e": "Pozitsiya — zagotovka qayta mahkamlanmasdan, moslama yoki stol burilishi bilan egallaydigan qayd etilgan holatdir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Yakka tartibdagi ishlab chiqarish uchun qaysi tavsif xos?",
+   "a": [
+    "Universal stanok va moslamalar, yuqori malakali ishchilar, soddalashtirilgan marshrut texnologiyasi",
+    "Maxsus stanoklar, takt bo'yicha oqimli ishlash, har bir operatsiya uchun batafsil hujjatlar",
+    "Ixtisoslashtirilgan stanoklar, partiyalab ishga tushirish, o'rtacha malakali sozlovchilar",
+    "Avtomatik liniyalar, maxsus moslamalar, sozlovchi va operatorlarning aniq taqsimoti"
+   ],
+   "e": "Yakka ishlab chiqarishda nomenklatura keng va takrorlanish yo'q, shuning uchun universal jihozlar va yuqori malakali ishchilar ishlatiladi, hujjatlar esa soddalashtiriladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Ommaviy ishlab chiqarishda stanoklar sexda qanday joylashtiriladi?",
+   "a": [
+    "Texnologik jarayon operatsiyalari ketma-ketligi bo'yicha oqim liniyasi tarzida",
+    "Bir xil turdagi stanoklar guruhlari bo'yicha alohida bo'limlarda",
+    "Stanoklarning massasi va gabarit o'lchamlari bo'yicha qatorlarda",
+    "Ta'mirlash va xizmat ko'rsatish qulayligi bo'yicha sex chekkalarida"
+   ],
+   "e": "Ommaviy ishlab chiqarishda jihozlar operatsiyalar ketma-ketligida joylashtirilib, detallar ish o'rinlari bo'ylab takt bilan oqim tarzida harakatlanadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Mashinasozlik zavodining quyidagi sexlaridan qaysi biri yordamchi sexlar guruhiga kiradi?",
+   "a": [
+    "Asbobsozlik sexi",
+    "Mexanik ishlov berish sexi",
+    "Quyish sexi",
+    "Mexanik yig'ish sexi"
+   ],
+   "e": "Asbobsozlik sexi asosiy sexlarni kesuvchi asbob va moslamalar bilan ta'minlaydi, shuning uchun yordamchi sex hisoblanadi; qolganlari asosiy sexlardir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Zavod bo'linmalarini ularning guruhi bilan moslashtiring: 1) quyish sexi; 2) ta'mirlash-mexanika sexi; 3) mexanik yig'ish sexi; 4) markaziy material ombori va a) yordamchi sex; b) xizmat ko'rsatuvchi xo'jalik; c) zagotovka tayyorlovchi asosiy sex; d) yakunlovchi asosiy sex",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Quyish sexi zagotovka beruvchi asosiy sex, ta'mirlash-mexanika sexi yordamchi, yig'ish sexi yakunlovchi asosiy sex, ombor esa xizmat ko'rsatuvchi xo'jalikdir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Metall kesuvchi stanok mashinalarning qaysi sinfiga kiradi?",
+   "a": [
+    "Ishchi (texnologik) mashinalar",
+    "Energetik mashinalar",
+    "Transport mashinalari",
+    "Axborot mashinalari"
+   ],
+   "e": "Stanok ishlov berilayotgan materialning shakli va o'lchamlarini o'zgartiradi, shuning uchun ishchi texnologik mashinalar sinfiga kiradi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Mashinalarni ularning sinfi bilan moslashtiring: 1) asinxron elektr dvigatel; 2) frezalash stanogi; 3) lentali konveyer; 4) stanokning RDB qurilmasi va a) transport mashinasi; b) axborot mashinasi; c) energetik mashina; d) texnologik mashina",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Dvigatel energiyani o'zgartiradi, stanok materialga ishlov beradi, konveyer yuk ko'chiradi, RDB qurilmasi esa axborotni qayta ishlaydi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokar ish joyida asbob va moslamalarni joylashtirishning asosiy qoidasi qaysi?",
+   "a": [
+    "Ko'p ishlatiladigani yaqinroqda, o'ng qo'l bilan olinadigani o'ngda, chap qo'l bilan olinadigani chapda",
+    "Barcha asbob va moslamalar bitta tokchada o'lchami kattalashib borishi tartibida",
+    "Kesuvchi va o'lchov asboblari stanok staninasi yo'naltiruvchilari ustida birga",
+    "Asboblar ishlatilish tartibidan qat'i nazar ombor ro'yxatidagi raqamlar tartibida"
+   ],
+   "e": "Ish joyini tashkil etishda ortiqcha harakat va burilishlarni kamaytirish uchun asboblar ishlatilish chastotasi va qaysi qo'l bilan olinishiga qarab joylashtiriladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokarlik stanogida po'latga ishlov berishda uzun spiral qirindi hosil bo'lib, detalga o'ralib qoldi. Tokar qanday harakat qilishi kerak?",
+   "a": [
+    "Stanokni to'xtatib, qirindini maxsus ilgak bilan olib tashlashi",
+    "Qo'lqop kiyib, aylanib turgan detaldan qirindini tortib olishi",
+    "Shpindelni eng kichik aylanish chastotasiga o'tkazib, qirindini qo'l bilan olishi",
+    "Siqilgan havo oqimi bilan qirindini detaldan puflab tozalashi"
+   ],
+   "e": "Qirindi faqat stanok to'xtatilgan holda ilgak yoki cho'tka bilan olinadi, qo'l bilan, qo'lqopda yoki siqilgan havo bilan tozalash jarohatga olib keladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokarlik stanogida ishlashda quyidagi harakatlardan qaysilari xavfsizlik qoidalarining buzilishi hisoblanadi? 1) detalni shpindel to'liq to'xtagandan so'ng o'lchash; 2) patron kalitini patronda qoldirish; 3) himoya ko'zoynagidan foydalanish; 4) qo'lqopda aylanib turgan detalni jilvir qog'oz bilan tozalash; 5) keskichni stanok to'xtatilgan holda almashtirish; 6) ishlab turgan stanokni qarovsiz qoldirib ketish",
+   "a": [
+    "2, 4, 6",
+    "2, 4, 5",
+    "1, 2, 6",
+    "2, 6"
+   ],
+   "e": "Patronda qolgan kalit otilib ketishi, qo'lqop aylanuvchi detalga ilinishi va qarovsiz stanok baxtsiz hodisaga sabab bo'ladi, qolgan harakatlar esa to'g'ri bajarilgan."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokar ish joyida stanok oldiga yog'och panjarali taglik qo'yilishining asosiy maqsadi nima?",
+   "a": [
+    "Ishchining oyog'ini sovuq poldan, sirpanishdan va qirindilardan himoyalash",
+    "Stanok tebranishini so'ndirish va poydevorni zarbdan himoyalash",
+    "Sovutuvchi suyuqlikni yig'ib, qayta foydalanishga yo'naltirish",
+    "Stanok korpusini yerga ulash zanjirining bir qismi bo'lib xizmat qilish"
+   ],
+   "e": "Panjarali taglik moy va qirindidan sirpanishni kamaytiradi, oyoqni sovuq va o'tkir qirindilardan himoyalab, xavfsiz turishni ta'minlaydi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Stanokning mahalliy yoritish chirog'i uchun ruxsat etiladigan kuchlanish qanday bo'lishi kerak?",
+   "a": [
+    "36 V dan oshmasligi kerak",
+    "127 V dan oshmasligi kerak",
+    "220 V tarmoq kuchlanishiga teng bo'lishi kerak",
+    "380 V ga teng uch fazali kuchlanish"
+   ],
+   "e": "Mahalliy yoritgichlar ishchi qo'li bilan tez-tez tegadigan joyda bo'lgani uchun xavfsiz past kuchlanish (36 V va undan past) bilan ta'minlanadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Mashinasozlik korxonalari stanoklar parkida tokarlik guruhi stanoklari ulushining eng katta bo'lishining asosiy sababi nima?",
+   "a": [
+    "Mashina detallarining katta qismi val, vtulka, disk kabi aylanish jismlaridan iborat",
+    "Tokarlik stanoklari boshqa stanoklarga nisbatan eng aniq ishlov berishni ta'minlaydi",
+    "Tokarlik stanoklarida faqat yakka ishlab chiqarish detallariga ishlov beriladi",
+    "Tokarlik stanoklarida qirindi hosil bo'lmasdan ishlov berish mumkin"
+   ],
+   "e": "Detallarning ko'pchiligi tashqi va ichki aylanish sirtlariga ega bo'lgani uchun ularga ishlov berishda tokarlik stanoklari eng ko'p qo'llaniladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Ishlov berish markazini oddiy RDB stanogidan ajratib turuvchi asosiy belgi qaysi?",
+   "a": [
+    "Asbob magazini va asbobni avtomatik almashtirish orqali bir o'rnatishda ko'p operatsiyali ishlov berish",
+    "Raqamli indikatsiya qurilmasi yordamida o'lchamlarni ko'rib turgan holda qo'lda boshqarish",
+    "Faqat bitta turdagi sirtga ishlov berish uchun mo'ljallangan qat'iy sozlangan maxsus konstruksiya",
+    "Ishchi organlarning harakatlarini kulachokli taqsimlovchi val yordamida boshqarish"
+   ],
+   "e": "Ishlov berish markazi asbob magazini va avtomatik almashtirish qurilmasi bilan jihozlangani uchun bir o'rnatishda frezalash, parmalash, rezba kesish kabi ko'p o'tishlarni bajaradi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Mashina detalini tayyorlashning ishlab chiqarish jarayoni bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) termik ishlov berish (toblash); 2) zagotovka olish (shtampovkalash); 3) pardozlovchi jilvirlash; 4) xomaki va yarim toza tokarlik ishlovi; 5) uzelga yig'ish",
+   "a": [
+    "2, 4, 1, 3, 5",
+    "2, 1, 4, 3, 5",
+    "2, 4, 3, 1, 5",
+    "4, 2, 1, 3, 5"
+   ],
+   "e": "Zagotovkaga avval kesib ishlov beriladi, toblashdan keyin qattiq sirt jilvirlanadi va tayyor detal yig'ishga uzatiladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Ixtiyoriy olingan detallarni hech qanday tanlash, moslash yoki rostlashsiz yig'ish va ta'mirda almashtirish imkonini beruvchi xususiyat qanday ataladi?",
+   "a": [
+    "To'liq o'zaro almashinuvchanlik",
+    "To'liqsiz o'zaro almashinuvchanlik",
+    "Guruhli (selektiv) almashinuvchanlik",
+    "Kompensator bilan rostlanuvchanlik"
+   ],
+   "e": "To'liq o'zaro almashinuvchanlikda detallar chizmadagi dopusklarda tayyorlangani uchun qo'shimcha tanlash va moslashsiz yig'iladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Detalning yillik dasturi 24 000 dona, yillik ish kunlari 240 kun, detallar zaxirasi 5 kunga mo'ljallangan. Bir vaqtda ishga tushiriladigan partiya hajmi qancha bo'ladi?",
+   "a": [
+    "500 dona",
+    "100 dona",
+    "1 200 dona",
+    "4 800 dona"
+   ],
+   "e": "Partiya hajmi n = N·a/F = 24000·5/240 = 500 dona; 100 dona bir kunlik ehtiyoj, 4800 esa N/a dan chiqadigan xato natija."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Yiliga 2 000 ta mashina chiqariladi, har bir mashinada ushbu detaldan 3 tadan bor, ehtiyot qismlar uchun qo'shimcha 10% rejalashtirilgan. Detalning yillik ishlab chiqarish dasturi qancha?",
+   "a": [
+    "6 600 dona",
+    "6 000 dona",
+    "6 200 dona",
+    "2 200 dona"
+   ],
+   "e": "N = 2000·3·(1 + 10/100) = 6600 dona; 6000 ehtiyot qism hisobga olinmaganda, 2200 esa detallar soni hisobga olinmaganda chiqadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokar-vint qirquvchi stanoklar asosan qaysi ishlab chiqarish turlarida qo'llaniladi?",
+   "a": [
+    "Yakka va kichik seriyali ishlab chiqarishda",
+    "Ommaviy ishlab chiqarishning oqim liniyalarida",
+    "Yirik seriyali ishlab chiqarishning avtomatik liniyalarida",
+    "Faqat ta'mirlash sexlarida bir xil detallarni tayyorlashda"
+   ],
+   "e": "Tokar-vint qirquvchi stanok universal bo'lib, qayta sozlash oson, shu sababli nomenklatura keng bo'lgan yakka va kichik seriyali ishlab chiqarishda samarali."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Quyidagi belgilardan qaysilari ommaviy ishlab chiqarishga xos? 1) amallar bog'lanish koeffitsiyenti 1 ga teng; 2) maxsus stanoklar va avtomatik liniyalar qo'llaniladi; 3) asosan yuqori malakali universal ishchilar band; 4) har bir operatsiya uchun batafsil texnologik hujjatlar ishlab chiqiladi; 5) universal moslamalar ustunlik qiladi; 6) ishlab chiqarish takt bo'yicha oqimli tashkil etiladi",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 6",
+    "2, 3, 4, 6",
+    "1, 4, 5, 6"
+   ],
+   "e": "Ommaviy ishlab chiqarish K = 1, maxsus jihozlar, batafsil operatsion hujjatlar va takt bo'yicha oqimli ishlash bilan tavsiflanadi; universal ishchi va moslamalar yakka ishlab chiqarishga xos."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Bir xil detal chiqarish hajmi (seriyaliligi) ortgan sari uning tannarxi kamayishining asosiy sababi nima?",
+   "a": [
+    "Doimiy xarajatlar (sozlash vaqti, maxsus jihozlash) ko'proq detallar soniga taqsimlanadi",
+    "Har bir detalga sarflanadigan material miqdori seriya ortishi bilan kamayib boradi",
+    "Seriya ortganda ishchilarning ish haqi stavkalari qonuniy ravishda pasaytiriladi",
+    "Seriya ortganda detalning aniqlik talablari avtomatik ravishda yumshatiladi"
+   ],
+   "e": "Tayyorlov-yakunlovchi vaqt va maxsus jihozlash xarajatlari partiya bo'yicha taqsimlangani uchun detallar soni ortganda har biriga to'g'ri keladigan ulush kamayadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokar ish joyi jihozlarini ularning vazifasi bilan moslashtiring: 1) asbob tumbochkasi; 2) stellaj; 3) planshet (chizma ushlagich); 4) panjarali taglik va a) chizma va texnologik kartani ko'z oldida tutish; b) kesuvchi va o'lchov asboblari, moslamalarni saqlash; c) ishchini sirpanish va qirindidan himoyalash; d) zagotovka va tayyor detallarni joylashtirish",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Tumbochka asboblar uchun, stellaj zagotovka va detallar uchun, planshet hujjatlar uchun, panjarali taglik esa xavfsiz turish uchun mo'ljallangan."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Oqim liniyasidagi ish o'rinlari sonini aniqlash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) har bir operatsiya uchun stanoklar hisobiy sonini C = T_dona/τ formulasi bo'yicha topish; 2) yillik dastur va jihozning haqiqiy ish vaqti fondini aniqlash; 3) chiqarish taktini hisoblash; 4) hisobiy sonni butun songa yaxlitlab, yuklanish koeffitsiyentini topish",
+   "a": [
+    "2, 3, 1, 4",
+    "3, 2, 1, 4",
+    "2, 1, 3, 4",
+    "2, 3, 4, 1"
+   ],
+   "e": "Avval dastur va vaqt fondi aniqlanadi, ulardan takt hisoblanadi, so'ng dona vaqtni taktga bo'lib stanoklar soni topiladi va yaxlitlanib yuklanish baholanadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Konstruktorlik hujjatlari standartlariga ko'ra bir nomdagi va markadagi materialdan yig'ish operatsiyalarisiz tayyorlangan buyum qanday ataladi?",
+   "a": [
+    "Detal",
+    "Yig'ma birlik",
+    "Komplekt",
+    "Kompleks"
+   ],
+   "e": "Detal — bir jinsli materialdan yig'ish operatsiyalarini qo'llamasdan tayyorlangan buyum (masalan, val, vint, vtulka)."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Buyum turlarini misollar bilan moslashtiring: 1) detal; 2) yig'ma birlik; 3) kompleks; 4) komplekt va a) stanokning tishli reduktori; b) avtomatik liniyani tashkil etuvchi o'zaro bog'langan stanoklar; c) ehtiyot qismlar va asboblar to'plami; d) pog'onali val",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b"
+   ],
+   "e": "Val yig'ishsiz tayyorlangan detal, reduktor yig'ma birlik, avtomatik liniya kompleks, ehtiyot qismlar to'plami esa komplektdir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Ishlab chiqarish tuzilmasi bo'g'inlarini eng yirigidan eng kichigiga qarab ketma-ketlikda joylashtiring: 1) ish o'rni; 2) sex; 3) korxona (zavod); 4) ishlab chiqarish uchastkasi",
+   "a": [
+    "3, 2, 4, 1",
+    "3, 4, 2, 1",
+    "2, 3, 4, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Korxona sexlardan, sex uchastka va liniyalardan, uchastka esa ish o'rinlaridan tashkil topadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Quyidagilardan qaysilari texnologik osnastka (texnologik jihozlash vositalari) tarkibiga kiradi? 1) moslamalar; 2) kesuvchi asboblar; 3) metall kesish stanoklari; 4) o'lchov asboblari; 5) yordamchi asboblar (opravkalar, o'tish vtulkalari); 6) ko'prikli kran",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 3, 4, 5",
+    "1, 2, 4",
+    "2, 3, 4, 5"
+   ],
+   "e": "Osnastka texnologik jihozga qo'shimcha qilinadigan asbob, moslama va o'lchov vositalaridan iborat; stanok texnologik jihoz, kran esa ko'tarish-transport vositasidir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Stanok, press, termik pech kabi vositalar texnologik jarayonni ta'minlash vositalarining qaysi guruhiga kiradi?",
+   "a": [
+    "Texnologik jihozlar (uskunalar)",
+    "Texnologik osnastka",
+    "Yordamchi asboblar",
+    "Ko'tarish-transport jihozlari"
+   ],
+   "e": "Texnologik jihoz — jarayonning muayyan qismini bajarish uchun zagotovka, ta'sir vositalari va osnastka joylashtiriladigan vosita (stanok, press, pech)."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Avtomatlashtirish darajasi bo'yicha stanok va tizimlarni ularning tavsifi bilan moslashtiring: 1) yarimavtomat; 2) avtomat; 3) RDB stanogi; 4) avtomatik liniya va a) ish siklini, zagotovkani yuklashni ham qo'shib, ishchisiz takrorlaydi; b) sikl avtomatik bajariladi, zagotovkani o'rnatish-yechish va siklni qayta ishga tushirishni ishchi bajaradi; c) harakatlar ketma-ketligi va o'lchamlar raqamli dastur bilan beriladi; d) transport vositalari bilan bog'langan, operatsiyalarni ketma-ket avtomatik bajaradigan stanoklar tizimi",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Yarimavtomatda yuklash-tushirishni ishchi bajaradi, avtomatda butun sikl takrorlanadi, RDB stanogi dastur bilan boshqariladi, avtomatik liniya esa stanoklar tizimidir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokarlik stanoklari turlarini ularning qo'llanish sohasi bilan moslashtiring: 1) karusel-tokarlik; 2) lobovoy-tokarlik; 3) revolver-tokarlik; 4) tokar-vint qirquvchi va a) seriyali ishlab chiqarishda prutok yoki dona zagotovkaga ko'p asbobli ketma-ket ishlov berish; b) katta diametrli, kalta og'ir detallarga vertikal o'qli aylanuvchi stolda ishlov berish; c) universal ishlar, shu jumladan turli rezbalarni keskich bilan kesish; d) katta diametrli kalta detallarga gorizontal o'qli planshaybada orqa babkasiz ishlov berish",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Karusel stanogida stol vertikal o'q atrofida, lobovoy stanokda planshayba gorizontal o'q atrofida aylanadi, revolver stanok seriyali ishga, tokar-vint qirquvchi esa universal ishlarga mo'ljallangan."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "RDB stanoklarining universal qo'l boshqaruvli stanoklarga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Dasturni almashtirish orqali tez qayta sozlanib, detallar partiyasida o'lchamlarning barqaror takrorlanishini ta'minlashi",
+    "Kesish rejimlari va asbob trayektoriyasini har bir detal uchun ishchi tomonidan qayta tanlanishini talab qilishi",
+    "Faqat ommaviy ishlab chiqarishda bitta detalga ishlov berish uchun maxsus loyihalanishi",
+    "Stanok narxi va unga xizmat ko'rsatuvchi xodim malakasiga talablarning pastligi"
+   ],
+   "e": "RDB stanogida harakatlar dastur bilan boshqarilgani uchun qayta sozlash tez bajariladi va partiyadagi detallar bir xil aniqlikda ishlanadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Moslashuvchan ishlab chiqarish tizimini alohida ishlayotgan RDB stanoklari guruhidan ajratib turuvchi asosiy tarkibiy qism qaysi?",
+   "a": [
+    "Yagona EHM tizimidan boshqariladigan avtomatlashtirilgan transport-ombor tizimi",
+    "Har bir stanokda raqamli indikatsiyali qo'l boshqaruv pultining mavjudligi",
+    "Barcha stanoklarning bir xil model va bir xil quvvatda bo'lishi",
+    "Stanoklarning operatsiyalar ketma-ketligida qat'iy bikr bog'lanishi"
+   ],
+   "e": "Moslashuvchan tizimda RDB stanoklari avtomatlashtirilgan transport-ombor tizimi va umumiy EHM boshqaruvi orqali yagona majmuaga birlashtiriladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Zavod buyurtma asosida yiliga 5 dona noyob gidroturbina valini tayyorlaydi, ularni takroran ishlab chiqarish rejalashtirilmagan. Bu ishlab chiqarishning qaysi turi?",
+   "a": [
+    "Yakka tartibdagi",
+    "Kichik seriyali",
+    "O'rta seriyali",
+    "Ommaviy-oqimli"
+   ],
+   "e": "Mahsulot juda kam sonda va takrorlanmasdan tayyorlangani uchun bu yakka tartibdagi ishlab chiqarishdir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Buyumlar takrorlanuvchi partiyalar bilan davriy ravishda ishga tushiriladigan ishlab chiqarish turi qanday ataladi?",
+   "a": [
+    "Seriyali ishlab chiqarish",
+    "Yakka tartibdagi ishlab chiqarish",
+    "Ommaviy ishlab chiqarish",
+    "Tajriba ishlab chiqarishi"
+   ],
+   "e": "Seriyali ishlab chiqarishda buyumlar partiyalarga bo'linib, ma'lum davriylikda qayta-qayta ishga tushiriladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Stanok korpusini himoya yerga ulash (zazemleniye) dan asosiy maqsad nima?",
+   "a": [
+    "Izolyatsiya buzilganda korpusda paydo bo'ladigan xavfli kuchlanishdan ishchini himoyalash",
+    "Elektr dvigatelning quvvat sarfini kamaytirish va kuchlanishni barqarorlashtirish",
+    "Stanokda statik zaryadlar hisobiga qirindining yopishib qolishini kuchaytirish",
+    "Shpindel podshipniklarini elektr eroziyasidan himoyalab, xizmat muddatini oshirish"
+   ],
+   "e": "Yerga ulash izolyatsiya teshilganda korpusdagi kuchlanishni xavfsiz qiymatgacha tushirib, elektr toki urishining oldini oladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Cho'yan va bronzaga katta tezlikda ishlov berishda qanday shaxsiy himoya vositasi albatta qo'llaniladi?",
+   "a": [
+    "Himoya ko'zoynagi yoki shaffof himoya ekrani",
+    "Dielektrik qo'lqop va dielektrik gilamcha",
+    "Shovqindan himoyalovchi quloqchinlar",
+    "Kislotaga chidamli rezina fartuk"
+   ],
+   "e": "Mo'rt materiallarni kesishda mayda sinik qirindi katta tezlikda uchib, ko'zni jarohatlashi mumkin, shu sababli ko'zoynak yoki ekran majburiy."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Smena oxirida tokar bajaradigan ishlarni to'g'ri ketma-ketlikda joylashtiring: 1) yo'naltiruvchi sirtlarga moy surtish; 2) ish joyi va stanok holatini ustaga topshirish; 3) stanokni to'xtatib, elektr tarmog'idan uzish; 4) stanokni qirindi va ifloslikdan tozalash",
+   "a": [
+    "3, 4, 1, 2",
+    "4, 3, 1, 2",
+    "3, 1, 4, 2",
+    "3, 4, 2, 1"
+   ],
+   "e": "Avval stanok to'xtatilib tokdan uziladi, so'ng tozalanadi, tozalangan sirtlar moylanadi va oxirida ish joyi topshiriladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Yangi detallar partiyasini ishga tushirishda tokarning ish tartibini to'g'ri ketma-ketlikda joylashtiring: 1) birinchi (sinov) detalni texnik nazoratga taqdim etish; 2) chizma va texnologik kartani o'rganish; 3) partiyaning qolgan detallariga ishlov berish; 4) stanokni sozlab, birinchi detalga ishlov berish; 5) zagotovka, asbob va moslamalarni olish",
+   "a": [
+    "2, 5, 4, 1, 3",
+    "5, 2, 4, 1, 3",
+    "2, 5, 4, 3, 1",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Hujjat o'rganilgach kerakli vositalar olinadi, stanok sozlanib birinchi detal ishlanadi, u nazoratdan o'tgandan keyingina partiya ishlanadi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Zamonaviy metall kesuvchi stanoklar rivojlanishining asosiy yo'nalishlarini aniqlang: 1) raqamli dasturli va adaptiv boshqaruvni qo'llash; 2) asbobni avtomatik almashtirish; 3) qo'l boshqaruvi ulushini oshirish; 4) kesish tezligi va yuritma quvvatini oshirish; 5) bir stanokda ko'p operatsiyali ishlov berish; 6) aniqlik sinfini pasaytirish hisobiga arzonlashtirish",
+   "a": [
+    "1, 2, 4, 5",
+    "1, 2, 5",
+    "1, 2, 3, 4, 5",
+    "2, 4, 5, 6"
+   ],
+   "e": "Zamonaviy stanoklar avtomatlashtirish, asbobni avtomatik almashtirish, yuqori tezlik va quvvat hamda operatsiyalarni bir stanokda jamlash yo'lida rivojlanmoqda."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Ish boshlashdan oldin tokar quyidagilardan qaysilarini tekshirishi shart? 1) to'siq va himoya ekranlarining joyidaligi; 2) yerga ulash simining butunligi; 3) boshqaruv dastaklari va tormozning salt yurishdagi ishlashi; 4) detallar partiyasining rejaviy tannarxi; 5) moylash tizimidagi moy sathi; 6) sexning oylik reja bajarilishi",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 3, 5",
+    "1, 2, 3, 4, 5",
+    "2, 3, 5, 6"
+   ],
+   "e": "Ishdan oldin himoya qurilmalari, yerga ulash, boshqaruv organlari va moylash tekshiriladi; iqtisodiy ko'rsatkichlar tokarning ish joyi tekshiruviga kirmaydi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Amallar bog'lanish koeffitsiyentining quyidagi qiymatlaridan qaysilari seriyali (kichik, o'rta yoki yirik seriyali) ishlab chiqarishga to'g'ri keladi? 1) K = 1; 2) K = 6; 3) K = 15; 4) K = 32; 5) K = 55; 6) K = 18",
+   "a": [
+    "2, 3, 4, 6",
+    "2, 3, 6",
+    "1, 2, 3, 6",
+    "2, 3, 4, 5, 6"
+   ],
+   "e": "Seriyali ishlab chiqarishga 1 < K ≤ 40 oralig'i mos keladi; K = 1 ommaviy, K = 55 esa yakka ishlab chiqarishni bildiradi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Quyidagilardan qaysilari energetik mashinalarga kiradi? 1) ichki yonuv dvigateli; 2) elektr generatori; 3) gidravlik turbina; 4) tokarlik avtomati; 5) ko'prikli kran; 6) elektr dvigatel",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 3, 6",
+    "1, 2, 3, 5, 6",
+    "1, 2, 4, 6"
+   ],
+   "e": "Energetik mashinalar energiyaning bir turini boshqasiga aylantiradi; avtomat texnologik, kran esa transport mashinasidir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Tokarning ish kiyimi va tashqi ko'rinishiga qo'yiladigan talablarni aniqlang: 1) yenglar bilakda tugmalangan yoki rezinkali; 2) uzun sochlar bosh kiyim ostiga yig'ilgan; 3) bo'yinbog' (galstuk) taqilgan; 4) kiyimda osilib turuvchi uchlar yo'q; 5) ochiq poyabzalda ishlash; 6) himoya ko'zoynagidan foydalanish",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 4",
+    "1, 2, 3, 4, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Aylanuvchi qismlarga ilinadigan erkin yeng, soch, bo'yinbog' va osilgan uchlar bo'lmasligi, ko'z esa himoyalanishi kerak."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Ishlab chiqarish turlarini amallar bog'lanish koeffitsiyenti oralig'i bilan moslashtiring: 1) ommaviy; 2) yirik seriyali; 3) o'rta seriyali; 4) kichik seriyali va a) 20 < K ≤ 40; b) K = 1; c) 10 < K ≤ 20; d) 1 < K ≤ 10",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "Standart bo'yicha ommaviyda K = 1, yirik seriyalida 1–10, o'rta seriyalida 10–20, kichik seriyalida 20–40 bo'ladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Mashinaning harakatni uzatish yoki o'zgartirish uchun xizmat qiladigan, bir-biriga nisbatan aniq harakatlanuvchi bo'g'inlar tizimi qanday ataladi?",
+   "a": [
+    "Mexanizm",
+    "Yig'ma birlik",
+    "Agregat",
+    "Detal"
+   ],
+   "e": "Mexanizm — bir bo'g'inning harakatini boshqa bo'g'inlarning aniq belgilangan harakatiga aylantiruvchi bo'g'inlar tizimidir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Nima uchun ommaviy ishlab chiqarishda texnologik jarayon har bir operatsiya bo'yicha batafsil, yakka ishlab chiqarishda esa asosan marshrut darajasida ishlab chiqiladi?",
+   "a": [
+    "Ommaviyda bir operatsiya ko'p marta takrorlangani uchun uni batafsil optimallashtirish xarajati katta dasturda o'zini oqlaydi",
+    "Yakka ishlab chiqarishda detallarning aniqlik talablari doimo past bo'lgani uchun rejimlarni belgilashga ehtiyoj bo'lmaydi",
+    "Ommaviy ishlab chiqarishda ishchilar malakasi yuqori bo'lib, ular faqat batafsil hujjat bilan ishlay oladi",
+    "Yakka ishlab chiqarishda faqat RDB stanoklari ishlatilib, barcha ma'lumot boshqaruv dasturida saqlanadi"
+   ],
+   "e": "Batafsil loyihalash qimmat bo'lgani uchun u faqat katta takrorlanuvchanlikda iqtisodiy samara beradi, yakka ishlab chiqarishda esa malakali ishchining tajribasiga tayaniladi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Oqim liniyasida operatsiyaning dona vaqti 7,2 min, chiqarish takti 3 min. Operatsiya uchun qabul qilinadigan stanoklar soni va ularning yuklanish koeffitsiyenti qanday?",
+   "a": [
+    "3 ta, 0,80",
+    "2 ta, 1,20",
+    "3 ta, 0,42",
+    "2 ta, 0,83"
+   ],
+   "e": "Hisobiy son C = 7,2/3 = 2,4 bo'lib, 3 ta stanok qabul qilinadi, yuklanish koeffitsiyenti 2,4/3 = 0,80 ga teng."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Zagotovka ishga tushirilgan paytdan tayyor detal chiqqungacha o'tgan kalendar vaqt qanday ataladi?",
+   "a": [
+    "Ishlab chiqarish sikli davomiyligi",
+    "Chiqarish takti",
+    "Chiqarish ritmi",
+    "Dona-kalkulyatsiya vaqti"
+   ],
+   "e": "Ishlab chiqarish sikli zagotovkani ishga tushirishdan tayyor mahsulotni olishgacha bo'lgan kalendar davrni ifodalaydi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Oqim liniyasining chiqarish takti 2 min ga teng. Liniyaning chiqarish ritmi qancha?",
+   "a": [
+    "30 dona/soat",
+    "120 dona/soat",
+    "0,5 dona/min",
+    "2 dona/min"
+   ],
+   "e": "Ritm vaqt birligida chiqariladigan detallar soni bo'lib, 60/2 = 30 dona/soatga teng; 0,5 dona/min bilan aralashtirish tipik xatodir."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Smena davomida stanokda g'ayrioddiy shovqin va kuchli titrash paydo bo'ldi. Tokarning to'g'ri harakati qaysi?",
+   "a": [
+    "Stanokni darhol to'xtatib, ustaga yoki sozlovchiga xabar berish",
+    "Boshlangan detalni oxirigacha ishlab, smena oxirida xabar berish",
+    "Stanok qopqoqlarini o'zi ochib, nosozlikni joyida bartaraf etish",
+    "Aylanish chastotasini oshirib, titrash so'nishini kutish"
+   ],
+   "e": "Nosozlik belgisi paydo bo'lganda stanok darhol to'xtatiladi va ta'mirni faqat vakolatli xodim bajaradi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Mexanik ishlov berish sexidagi ko'prikli kran va rolganglar jihozlarning qaysi guruhiga kiradi?",
+   "a": [
+    "Ko'tarish-transport jihozlari",
+    "Texnologik osnastka",
+    "Asosiy texnologik jihozlar",
+    "Energetik jihozlar"
+   ],
+   "e": "Kran va rolganglar zagotovka va detallarni ko'chirish uchun xizmat qiladi, shuning uchun ko'tarish-transport jihozlariga kiradi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Konstruktiv-texnologik jihatdan o'xshash detallar guruhiga umumiy sozlash va umumiy moslamalar bilan ishlov berishga asoslangan yondashuv qanday ataladi?",
+   "a": [
+    "Guruhli texnologiya",
+    "Tipaviy texnologiya",
+    "Yakka texnologiya",
+    "Marshrut texnologiyasi"
+   ],
+   "e": "Guruhli texnologiyada o'xshash detallar guruhlanib, bir xil jihoz va sozlashda ishlov beriladi, bu kichik seriyalarda ham unumdorlikni oshiradi."
+  },
+  {
+   "b": "Mashinalarni ishlab chiqarishning xususiyatlari. Tokar ish joyini tashkil etish",
+   "q": "Guruhli ishlov berishda stanokni va asboblarni sozlash qanday asosda bajariladi?",
+   "a": [
+    "Guruhdagi barcha detallarning sirtlarini o'zida jamlagan kompleks (shartli) detal asosida",
+    "Guruhdagi eng sodda detalning chizmasi asosida, qolganlari qo'lda tuzatiladi",
+    "Har bir detal uchun alohida, guruhdagi tartib raqami bo'yicha qayta sozlab",
+    "Guruhdagi eng og'ir detalning massasi va gabarit o'lchamlari asosida"
+   ],
+   "e": "Kompleks detal guruhning barcha sirtlarini o'z ichiga olgani uchun bir sozlashda guruhning har qaysi detaliga ishlov berish imkonini beradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Metall kesish stanoklarining ENIMS tizimi bo'yicha markalanishida birinchi raqam nimani bildiradi?",
+   "a": [
+    "Stanok guruhini",
+    "Stanokning guruh ichidagi turini",
+    "Stanokning aniqlik sinfini",
+    "Stanokning asosiy o'lchamini"
+   ],
+   "e": "Markadagi birinchi raqam stanok guruhini (masalan, 1 — tokarlik, 6 — frezalash), ikkinchisi esa guruh ichidagi turini bildiradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanoklar guruhi raqamini guruh nomi bilan moslashtiring: 1) 1-guruh; 2) 2-guruh; 3) 3-guruh; 4) 6-guruh va a) frezalash stanoklari; b) jilvirlash va pardozlash stanoklari; c) tokarlik stanoklari; d) parmalash va yo'nish (rastochka) stanoklari",
+   "a": [
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "ENIMS tasnifida 1 — tokarlik, 2 — parmalash va yo'nish, 3 — jilvirlash va pardozlash, 6 — frezalash guruhlaridir."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "16K20 markali stanokdagi ikkinchi raqam 6 nimani bildiradi?",
+   "a": [
+    "Tokarlik guruhidagi tur — tokar-vint qirquvchi stanok",
+    "Stanokning oltinchi modernizatsiya avlodi",
+    "Shpindel aylanish chastotalari pog'onalari soni",
+    "Stanok staninasining uzunlik bo'yicha o'lcham raqami"
+   ],
+   "e": "Markadagi ikkinchi raqam guruh ichidagi turni bildiradi; tokarlik guruhida 6 — tokar-vint qirquvchi va tokarlik stanoklari turidir."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanok markasida birinchi va ikkinchi raqamlar orasida turgan harf (masalan, 16K20 dagi K) nimani bildiradi?",
+   "a": [
+    "Asosiy modelning takomillashtirilgan (modernizatsiyalangan) varianti ekanini",
+    "Stanokning aniqlik sinfini",
+    "Raqamli dasturli boshqaruv turi mavjudligini",
+    "Stanokni ishlab chiqargan zavod shahrini"
+   ],
+   "e": "Raqamlar orasidagi harf bazaviy modelning modernizatsiyalanganini, markaning oxiridagi harflar esa aniqlik sinfi yoki modifikatsiyani bildiradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "RDB stanoklari markasidagi indekslarni boshqaruv tizimi turi bilan moslashtiring: 1) F1; 2) F2; 3) F3; 4) F4 va a) konturli raqamli dasturli boshqaruv; b) raqamli indikatsiya va koordinatalarni oldindan terish; c) pozitsion-konturli kombinatsiyalangan boshqaruv; d) pozitsion raqamli dasturli boshqaruv",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "F1 — raqamli indikatsiya, F2 — pozitsion, F3 — konturli, F4 — kombinatsiyalangan boshqaruv tizimini bildiradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanoklarning aniqlik sinflarini aniqlik ortib borish tartibida ketma-ketlikda joylashtiring: 1) A — alohida yuqori aniqlik; 2) N — normal aniqlik; 3) S — o'ta yuqori aniqlik (master-stanoklar); 4) V — yuqori aniqlik; 5) P — oshirilgan aniqlik",
+   "a": [
+    "2, 5, 4, 1, 3",
+    "2, 4, 5, 1, 3",
+    "2, 5, 1, 4, 3",
+    "5, 2, 4, 1, 3"
+   ],
+   "e": "Aniqlik sinflari N, P, V, A, S tartibida ortib boradi; S sinfi boshqa stanoklarning aniqlik detallarini tayyorlovchi master-stanoklar uchun belgilangan."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Universallik darajasi bo'yicha stanok turlarini tavsifi bilan moslashtiring: 1) universal; 2) ixtisoslashtirilgan; 3) maxsus; 4) agregat va a) normallashtirilgan unifikatsiyalangan uzellardan yig'iladigan, ko'pincha ko'p shpindelli stanok; b) turli detallarda xilma-xil operatsiyalarni bajaradigan stanok; c) shakli o'xshash, o'lchamlari turlicha detallar guruhi uchun mo'ljallangan stanok; d) bitta aniq detalning muayyan operatsiyasi uchun loyihalangan stanok",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Universal stanok keng ishlarni, ixtisoslashtirilgan stanok o'xshash detallar guruhini, maxsus stanok bitta detalni bajaradi, agregat stanok esa normal uzellardan yig'iladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Avtomobil zavodida yiliga 200 ming dona bir xil silindrlar bloki korpusining bir necha tomonidagi ko'plab teshiklarni bir vaqtda parmalash talab etiladi. Qaysi jihoz eng maqbul?",
+   "a": [
+    "Ko'p shpindelli kallaklari bo'lgan agregat stanok",
+    "Universal radial-parmalash stanogi",
+    "RDB koordinata-yo'nish stanogi",
+    "Bir shpindelli vertikal-parmalash stanoklari guruhi"
+   ],
+   "e": "Ommaviy ishlab chiqarishda bir necha kuch kallagi bilan ko'p teshiklarni bir vaqtda ishlaydigan agregat stanok eng yuqori unumdorlikni beradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Massasi 6 t bo'lgan metall kesish stanogi massasi bo'yicha qaysi toifaga kiradi?",
+   "a": [
+    "O'rta stanoklar",
+    "Yengil stanoklar",
+    "Og'ir stanoklar",
+    "Noyob (unikal) stanoklar"
+   ],
+   "e": "Massasi 1 t gacha bo'lgan stanoklar yengil, 1–10 t o'rta, 10 t dan ortig'i og'ir stanoklar hisoblanadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Metall kesish stanogining ishlash prinsipi nimaga asoslangan?",
+   "a": [
+    "Zagotovka va asbobga nisbiy harakatlar berib, qo'yim qatlamini qirindi ko'rinishida kesib olishga",
+    "Zagotovkani plastik deformatsiyalab, metallni qirindisiz qayta taqsimlashga",
+    "Suyuq metallni qolipga quyib, kerakli shakldagi zagotovkani olishga",
+    "Kukunsimon materialni presslab, so'ngra yuqori haroratda pishirishga"
+   ],
+   "e": "Stanok kesuvchi asbob va zagotovkaning shakl hosil qiluvchi nisbiy harakatlari orqali ortiqcha metallni qirindi tarzida ajratadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Tokarlik stanogida diametri 50 mm bo'lgan zagotovka 800 min⁻¹ chastota bilan aylanmoqda. Kesish tezligi qancha?",
+   "a": [
+    "125,7 m/min",
+    "62,8 m/min",
+    "40,0 m/min",
+    "1257 m/min"
+   ],
+   "e": "v = πDn/1000 = 3,14·50·800/1000 ≈ 125,7 m/min; 62,8 radius olinganda, 40 esa π hisobga olinmaganda chiqadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Diametri 80 mm bo'lgan zagotovkaga 120 m/min tezlik bilan ishlov berish uchun shpindelning hisobiy aylanish chastotasi qancha bo'lishi kerak?",
+   "a": [
+    "≈ 477 min⁻¹",
+    "1500 min⁻¹",
+    "≈ 239 min⁻¹",
+    "≈ 30 min⁻¹"
+   ],
+   "e": "n = 1000v/(πD) = 1000·120/(3,14·80) ≈ 477 min⁻¹; 1500 π hisobga olinmaganda, 239 esa diametr o'rniga ikki karra diametr olinganda chiqadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Diametri 60 mm bo'lgan zagotovka bir yurishda 54 mm gacha yo'nildi. Kesish chuqurligi qancha?",
+   "a": [
+    "3 mm",
+    "6 mm",
+    "1,5 mm",
+    "27 mm"
+   ],
+   "e": "Tashqi yo'nishda t = (D − d)/2 = (60 − 54)/2 = 3 mm; 6 mm diametrlar farqining o'zi bo'lib, tipik xatodir."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Quyidagi jihozlardan qaysilari metall kesish stanoklari jumlasiga kiradi? 1) tishli g'ildiraklarni frezalash stanogi; 2) krivoshipli press; 3) protyajka stanogi; 4) elektroeroziya stanogi; 5) pnevmatik bolg'a; 6) induksion toblash qurilmasi",
+   "a": [
+    "1, 3, 4",
+    "1, 3",
+    "1, 2, 3, 4",
+    "1, 3, 4, 6"
+   ],
+   "e": "Tish frezalash, protyajka va elektroeroziya stanoklari materialni olib tashlash yo'li bilan ishlov beradi; press va bolg'a bosim bilan ishlov berish, toblash esa termik ishlov jihozidir."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Elektroeroziya va ultratovushli ishlov berish stanoklari ENIMS tasnifida qaysi guruhga kiradi?",
+   "a": [
+    "4-guruh — elektrofizik va elektrokimyoviy stanoklar",
+    "9-guruh — turli (har xil) stanoklar",
+    "3-guruh — jilvirlash va pardozlash stanoklari",
+    "7-guruh — randalash, o'yish va protyajka stanoklari"
+   ],
+   "e": "Materialga elektr, ultratovush va kimyoviy ta'sir bilan ishlov beruvchi stanoklar 4-guruhga ajratilgan."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "2N135 markali vertikal-parmalash stanogidagi 35 soni nimani bildiradi?",
+   "a": [
+    "Po'latda parmalanadigan teshikning eng katta shartli diametri 35 mm ekanini",
+    "Shpindelning eng katta yurish uzunligi 35 mm ekanini",
+    "Stanok stolining eni 350 mm ekanini",
+    "Shpindel aylanish chastotasi pog'onalari 35 ta ekanini"
+   ],
+   "e": "Parmalash stanoklarida markadagi oxirgi raqamlar po'latda parmalanadigan eng katta shartli diametrni ko'rsatadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "6R82 markali stanok qanday stanok?",
+   "a": [
+    "Gorizontal-frezalash konsolli stanogi, stol o'lcham raqami 2",
+    "Vertikal-frezalash konsolli stanogi, stol o'lcham raqami 2",
+    "Bo'ylama-frezalash stanogi, shpindellar soni 2 ta",
+    "Gorizontal-frezalash stanogi, 82-modernizatsiya avlodi"
+   ],
+   "e": "6 — frezalash guruhi, R — modernizatsiya, 8 — gorizontal konsolli tur, 2 — stol o'lchamining raqami."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Nima uchun metall kesish stanoklari mashinasozlik ishlab chiqarishining asosiy texnologik jihozi hisoblanadi?",
+   "a": [
+    "Detallarning aniq o'lchamli va sifatli tutashuv sirtlari asosan kesib ishlov berish orqali olinadi",
+    "Kesib ishlov berish qirindisiz bo'lgani uchun materialni eng tejamkor usuldir",
+    "Stanoklar zavoddagi boshqa jihozlarga qaraganda eng arzon va kam energiya sarflaydi",
+    "Quyma va shtampovka zagotovkalar stanoklarsiz ham chizmadagi aniqlikka ega bo'ladi"
+   ],
+   "e": "Quyish va bosim bilan olingan zagotovkalar aniqligi yetarli emas, talab etilgan aniqlik va g'adir-budurlik asosan kesib ishlov berish bilan ta'minlanadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanok markasidan qanday ma'lumotlarni aniqlash mumkin? 1) stanok guruhi; 2) guruh ichidagi turi; 3) asosiy o'lchami (masalan, ishlov beriladigan eng katta diametr bilan bog'liq parametr); 4) yuritma dvigatelining zavod raqami; 5) aniqlik sinfi; 6) dasturli boshqaruv turi",
+   "a": [
+    "1, 2, 3, 5, 6",
+    "1, 2, 3, 6",
+    "1, 2, 3, 4, 5",
+    "1, 2, 5, 6"
+   ],
+   "e": "Markada guruh, tur, asosiy o'lcham, modernizatsiya harfi, aniqlik sinfi va RDB indeksi aks etadi, dvigatelning zavod raqami esa pasportda ko'rsatiladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanokni yangi joyga o'rnatish va ishga tushirish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) salt yurishda sinash; 2) poydevorni tayyorlash; 3) anker boltlarni qotirish; 4) stanokni poydevorga qo'yib, sath (uroven) bo'yicha rostlash; 5) detalga ishlov berib, aniqlikka sinash; 6) elektr tarmog'iga va yerga ulash",
+   "a": [
+    "2, 4, 3, 6, 1, 5",
+    "2, 3, 4, 6, 1, 5",
+    "2, 4, 3, 1, 6, 5",
+    "4, 2, 3, 6, 1, 5"
+   ],
+   "e": "Avval poydevor tayyorlanadi, stanok o'rnatilib sath bo'yicha rostlanadi va qotiriladi, tokka ulangach salt yurishda, so'ngra ish rejimida aniqlikka sinaladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Metall kesish jihozlarining tarixiy rivojlanish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) RDB stanoklari; 2) qo'l boshqaruvli universal stanoklar; 3) moslashuvchan ishlab chiqarish tizimlari; 4) kulachokli boshqaruvli avtomat va yarimavtomatlar; 5) asbob magazinli ishlov berish markazlari",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "2, 4, 5, 1, 3",
+    "4, 2, 1, 5, 3"
+   ],
+   "e": "Qo'l boshqaruvli stanoklardan kulachokli avtomatlarga, so'ng RDB stanoklariga, ishlov berish markazlariga va ularni birlashtiruvchi moslashuvchan tizimlarga o'tilgan."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Tokarlik ishlovi uchun kesish rejimini tayinlash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) kesish tezligini hisoblash; 2) kesish chuqurligini belgilash; 3) surishni tanlash; 4) shpindel aylanish chastotasini hisoblab, stanok pasporti bo'yicha to'g'rilash; 5) kesish quvvatini stanok yuritmasi quvvati bilan tekshirish",
+   "a": [
+    "2, 3, 1, 4, 5",
+    "3, 2, 1, 4, 5",
+    "2, 1, 3, 4, 5",
+    "2, 3, 4, 1, 5"
+   ],
+   "e": "Asbob turg'unligiga eng kam ta'sir qiluvchi kesish chuqurligi birinchi, so'ng surish, keyin tezlik tanlanadi, chastota pasportga moslanib, quvvat tekshiriladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Kesish rejimi elementlarini ularning o'lchov birligi bilan moslashtiring: 1) kesish tezligi; 2) tokarlikdagi surish; 3) frezalashdagi minutlik surish; 4) shpindelning aylanish chastotasi va a) mm/ayl; b) m/min; c) min⁻¹; d) mm/min",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Kesish tezligi m/min, tokarlik surishi mm/ayl, minutlik surish mm/min, aylanish chastotasi esa min⁻¹ da o'lchanadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanokka xizmat ko'rsatuvchi sanoat robotining asosiy vazifasi nima?",
+   "a": [
+    "Zagotovkani o'rnatish, tayyor detalni olish kabi yordamchi harakatlarni avtomatlashtirish",
+    "Kesish jarayonida qirindi ajratuvchi asosiy kesuvchi asbob vazifasini bajarish",
+    "Stanok yuritmasiga energiya uzatuvchi qo'shimcha dvigatel vazifasini bajarish",
+    "Detal chizmasidan boshqaruv dasturini mustaqil tuzib, stanokka yuklash"
+   ],
+   "e": "Sanoat roboti stanok bilan birgalikda robot-texnologik kompleksni tashkil etib, yuklash-tushirish va transport amallarini bajaradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Sanoat roboti xizmat ko'rsatadigan tokarlik moduli ish siklining bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) stanok ishlov berish siklini bajaradi; 2) robot zagotovkani to'plagichdan oladi; 3) robot tayyor detalni olib, tarnovga qo'yadi; 4) robot zagotovkani patronga o'rnatadi va patron qisiladi; 5) robot qo'li ish zonasidan chiqadi",
+   "a": [
+    "2, 4, 5, 1, 3",
+    "2, 5, 4, 1, 3",
+    "4, 2, 5, 1, 3",
+    "2, 4, 1, 5, 3"
+   ],
+   "e": "Robot zagotovkani olib patronga o'rnatadi, xavfsizlik uchun ish zonasidan chiqadi, stanok ishlov beradi, keyin robot tayyor detalni chiqaradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Bikr (qattiq) bog'langan avtomatik liniyaning asosiy kamchiligi nimada?",
+   "a": [
+    "Bitta stanok to'xtasa, butun liniya ishdan to'xtaydi",
+    "Unda faqat yakka detallarga ishlov berish mumkin",
+    "Detallarni ko'chirish faqat qo'lda bajariladi",
+    "Takt vaqti har bir stanokda turlicha bo'ladi"
+   ],
+   "e": "Bikr bog'langan liniyada stanoklar orasida zaxira to'plagichlar bo'lmagani uchun bitta jihoz nosozligi butun liniyani to'xtatadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanokning ishonchliligi deganda nima tushuniladi?",
+   "a": [
+    "Belgilangan vazifani ekspluatatsiya ko'rsatkichlarini saqlagan holda talab etilgan vaqt davomida bajarish xossasi",
+    "Stanokning vaqt birligida tayyorlaydigan detallar soni bilan ifodalanadigan xossasi",
+    "Stanokning yangi turdagi detalga ishlov berishga tez qayta sozlanish xossasi",
+    "Stanokning tashqi kuch ta'sirida elastik deformatsiyalanishga qarshilik ko'rsatish xossasi"
+   ],
+   "e": "Ishonchlilik — stanokning parametrlarini belgilangan chegaralarda saqlagan holda ishlash qobiliyati; qolgan variantlar unumdorlik, moslashuvchanlik va bikrlikka tegishli."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Uzoq ishlagan tokarlik stanogida smena boshidagi va tushdan keyingi detallarning diametrlari sozlash o'zgartirilmasa ham farq qilmoqda. Buning eng ehtimolli sababi nima?",
+   "a": [
+    "Shpindel babkasi va boshqa uzellarning qizishi natijasidagi issiqlik deformatsiyalari",
+    "Zagotovka materialining kimyoviy tarkibi smena davomida o'zgarib borishi",
+    "Stanok elektr tarmog'idagi kuchlanishning kunduzi ortib ketishi",
+    "Ishchining kun davomida limbni boshqacha burchakka burishi"
+   ],
+   "e": "Stanok qizishi bilan shpindel o'qi va support holati siljiydi, bu esa o'lcham sozlashini o'zgartirib, detallar diametrida farq hosil qiladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Tokarlik stanogining supportiga radial yo'nalishda 2000 N kuch qo'yilganda u 0,05 mm ga siljidi. Ushbu yo'nalishdagi bikrlik qancha?",
+   "a": [
+    "40 N/mkm",
+    "400 N/mkm",
+    "4 N/mkm",
+    "100 N/mkm"
+   ],
+   "e": "Bikrlik j = P/y = 2000 N / 50 mkm = 40 N/mkm; o'lchov birliklarini mm va mkm o'rtasida noto'g'ri o'tkazish 4 yoki 400 qiymatlariga olib keladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Operatsiyaning dona vaqti 1,5 min bo'lsa, stanokning soatlik dona unumdorligi qancha?",
+   "a": [
+    "40 dona/soat",
+    "90 dona/soat",
+    "1,5 dona/min",
+    "25 dona/smena"
+   ],
+   "e": "Unumdorlik Q = 60/T_dona = 60/1,5 = 40 dona/soat; 90 dona/soat 60 ni 1,5 ga ko'paytirish xatosidan chiqadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanok ko'rsatkichlarini ularning ta'rifi bilan moslashtiring: 1) unumdorlik; 2) aniqlik; 3) bikrlik; 4) moslashuvchanlik va a) yangi detalga tez va kam xarajat bilan qayta sozlanish qobiliyati; b) vaqt birligida tayyorlanadigan detallar soni; c) ishlov berilgan detal o'lcham va shakl xatolarining kichikligi; d) kuchning shu kuch yo'nalishidagi siljishga nisbati",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Unumdorlik detallar soni, aniqlik xatolar kichikligi, bikrlik kuch/siljish nisbati, moslashuvchanlik esa qayta sozlanish qobiliyati bilan baholanadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Kesish rejimini tayinlashda stanok pasportidan qanday asosiy ma'lumotlar olinadi?",
+   "a": [
+    "Shpindelning amaldagi aylanish chastotalari va surishlar qatori, bosh yuritma quvvati",
+    "Zagotovka materialining qattiqligi va kesuvchi asbobning turg'unlik davri",
+    "Detal chizmasidagi o'lcham dopusklari va sirt g'adir-budurligi talablari",
+    "Ishchining razryadi va operatsiya uchun belgilangan dona vaqti me'yori"
+   ],
+   "e": "Stanok pasportida uning kinematik va quvvat imkoniyatlari — chastota va surish qatorlari hamda yuritma quvvati keltiriladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Diametri 85 mm bo'lgan valni yo'nish uchun hisobiy aylanish chastotasi 450 min⁻¹ chiqdi, stanok pasportida esa 315, 400, 500, 630 min⁻¹ qiymatlari bor. Qabul qilinadigan chastota va haqiqiy kesish tezligi qanday?",
+   "a": [
+    "400 min⁻¹; 106,8 m/min",
+    "500 min⁻¹; 133,5 m/min",
+    "450 min⁻¹; 120,2 m/min",
+    "315 min⁻¹; 84,1 m/min"
+   ],
+   "e": "Asbob turg'unligini kamaytirmaslik uchun pasportdagi eng yaqin kichik qiymat 400 min⁻¹ olinadi, haqiqiy tezlik v = 3,14·85·400/1000 ≈ 106,8 m/min."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Kesish kuchi P_z = 3000 N, kesish tezligi 120 m/min, stanok yuritmasining FIK 0,75 ga teng. Kesishga sarflanadigan quvvat va dvigatelning talab etiladigan quvvati qancha?",
+   "a": [
+    "6,0 kW va 8,0 kW",
+    "6,0 kW va 4,5 kW",
+    "360 kW va 480 kW",
+    "3,6 kW va 4,8 kW"
+   ],
+   "e": "N_kes = P_z·v/(60·1000) = 3000·120/60000 = 6 kW, dvigatel quvvati esa N_kes/η = 6/0,75 = 8 kW bo'ladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Kichik seriyali ishlab chiqarishda nomenklaturasi tez-tez almashadigan murakkab detallarga ishlov berish uchun qaysi jihoz eng maqbul?",
+   "a": [
+    "RDB stanoklari va ishlov berish markazlari",
+    "Ko'p shpindelli agregat stanoklar",
+    "Bikr bog'langan avtomatik liniyalar",
+    "Kulachokli ko'p shpindelli avtomatlar"
+   ],
+   "e": "RDB stanoklari dasturni almashtirish bilan tez qayta sozlanadi, shuning uchun tez-tez almashadigan nomenklaturada samarali."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Avtomatik liniyalarda yo'ldosh-moslama (sputnik) qanday maqsadda qo'llaniladi?",
+   "a": [
+    "Murakkab shaklli zagotovkani o'rnatib, uni pozitsiyadan pozitsiyaga ko'chirish va har birida bir xil bazalash uchun",
+    "Asbob yeyilganda uni stanok to'xtatilmasdan avtomatik ravishda almashtirish uchun",
+    "Qirindini ish zonasidan chiqarib, liniya bo'ylab umumiy konveyerga uzatish uchun",
+    "Liniyadagi stanoklarning takt vaqtini bir-biriga moslashtirib boshqarish uchun"
+   ],
+   "e": "Yo'ldosh-moslama zagotovka bilan birga liniya bo'ylab harakatlanib, uni har bir stanokda bir xil bazalar bo'yicha aniq o'rnatilishini ta'minlaydi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Jihozlarni rejali-ogohlantiruvchi ta'mirlash tizimining mohiyati nimada?",
+   "a": [
+    "Jihozni belgilangan ish soatlari o'tgach, buzilishini kutmasdan reja asosida ko'rik va ta'mirdan o'tkazish",
+    "Jihozni faqat to'liq ishdan chiqqandan keyin, ta'mir xarajatini kamaytirish uchun tiklash",
+    "Har bir smenada stanokni to'liq qismlarga ajratib, barcha detallarini almashtirish",
+    "Ta'mirni faqat yangi stanok xarid qilish imkoni bo'lmaganda o'tkazish"
+   ],
+   "e": "Rejali-ogohlantiruvchi ta'mirlash jihoz ishlagan vaqtga qarab oldindan rejalashtirilib, kutilmagan buzilishlar va to'xtab qolishlarning oldini oladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanok ta'mirlash turlarini ish hajmi ortib borish tartibida ketma-ketlikda joylashtiring: 1) kapital ta'mir; 2) texnik ko'rik; 3) o'rta ta'mir; 4) joriy (kichik) ta'mir",
+   "a": [
+    "2, 4, 3, 1",
+    "4, 2, 3, 1",
+    "2, 3, 4, 1",
+    "2, 4, 1, 3"
+   ],
+   "e": "Texnik ko'rik eng kichik, so'ng joriy va o'rta ta'mir, eng katta hajm esa stanokni to'liq qismlarga ajratadigan kapital ta'mirda bo'ladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "ENIMS tasnifida 0 raqami bilan belgilangan guruh qanday?",
+   "a": [
+    "Zaxira guruh, unga stanoklar kiritilmagan",
+    "Raqamli dasturli boshqariladigan barcha stanoklar guruhi",
+    "Elektrofizik va elektrokimyoviy stanoklar guruhi",
+    "Kombinatsiyalangan ko'p operatsiyali stanoklar guruhi"
+   ],
+   "e": "ENIMS tasnifida 1–9 guruhlar stanok turlariga ajratilgan, 0-guruh esa zaxira sifatida qoldirilgan."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Ichki shlitsali teshikni ommaviy ishlab chiqarishda bitta ishchi yurishda yuqori aniqlik va unumdorlik bilan olish uchun qaysi stanok qo'llaniladi?",
+   "a": [
+    "Gorizontal-protyajka stanogi",
+    "O'yish (dolbejniy) stanogi",
+    "Ko'ndalang-randalash stanogi",
+    "Gorizontal-frezalash stanogi"
+   ],
+   "e": "Protyajkaning har bir tishi oldingisidan biroz baland bo'lgani uchun shlitsli profil bir yurishda tayyor holga keltiriladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Konduktor plitasidagi teshiklarning o'zaro joylashuvini mikrometr darajasidagi aniqlikda ta'minlash uchun qaysi stanok qo'llaniladi?",
+   "a": [
+    "Koordinata-yo'nish stanogi",
+    "Radial-parmalash stanogi",
+    "Gorizontal-yo'nish stanogi",
+    "Vertikal-frezalash stanogi"
+   ],
+   "e": "Koordinata-yo'nish stanoklari aniq o'lchov tizimlari bilan jihozlangan bo'lib, teshiklar orasidagi masofani juda yuqori aniqlikda ta'minlaydi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Og'ir katta korpusning turli joylarida joylashgan teshiklarni zagotovkani siljitmasdan parmalash uchun qaysi stanok eng qulay?",
+   "a": [
+    "Radial-parmalash stanogi",
+    "Stol ustiga qo'yiladigan vertikal-parmalash stanogi",
+    "Ko'p shpindelli agregat stanok",
+    "Koordinata-yo'nish stanogi"
+   ],
+   "e": "Radial-parmalash stanogida shpindel kallagi traversa bo'ylab siljib, traversa ustun atrofida buriladi, shuning uchun og'ir detal qo'zg'atilmaydi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Ommaviy ishlab chiqarishda kalta silindrik barmoqlarning tashqi sirtini markazlarsiz, yuqori unumdorlik bilan jilvirlash uchun qaysi stanok qo'llaniladi?",
+   "a": [
+    "Markazsiz-jilvirlash stanogi",
+    "Doiraviy-jilvirlash stanogi",
+    "Ichki-jilvirlash stanogi",
+    "Yassi-jilvirlash stanogi"
+   ],
+   "e": "Markazsiz-jilvirlashda detal yetaklovchi doira va tayanch pichoq orasida erkin aylanib, uzluksiz oqimda tez jilvirlanadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Quyidagi choralardan qaysi biri asosiy (mashina) vaqtni o'zgartirmagan holda operatsiya unumdorligini oshiradi?",
+   "a": [
+    "Qo'l vintli qisish moslamasini tez ishlovchi pnevmatik moslamaga almashtirish",
+    "Kesish tezligini qattiq qotishmali asbob qo'llash hisobiga oshirish",
+    "Surishni ruxsat etilgan eng katta qiymatgacha oshirish",
+    "Kesish chuqurligini oshirib, yurishlar sonini kamaytirish"
+   ],
+   "e": "Pnevmatik qisish faqat yordamchi vaqtni qisqartiradi, qolgan choralar esa kesish rejimini o'zgartirib, asosiy vaqtni kamaytiradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Agregat stanoklar qurishning asosiy afzalligi nimada?",
+   "a": [
+    "Normal unifikatsiyalangan uzellardan foydalanilgani uchun yaratish muddati va narxi qisqaradi, qayta komponovka mumkin",
+    "Ular yakka ishlab chiqarishda har qanday detalga qayta sozlashsiz ishlov bera oladi",
+    "Ular faqat bitta shpindelga ega bo'lgani uchun boshqarish sxemasi eng sodda bo'ladi",
+    "Ularda kesish rejimini ishchi har bir detal uchun alohida tanlash imkoniyati bor"
+   ],
+   "e": "Agregat stanoklar kuch kallaklari, stollar, staninalar kabi normallashgan uzellardan yig'iladi, bu loyihalash va tayyorlashni tezlashtiradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Robot-texnologik kompleks qanday tarkibiy qismlardan iborat?",
+   "a": [
+    "Texnologik jihoz, unga xizmat qiluvchi sanoat roboti va yordamchi jihozlardan",
+    "Faqat bir nechta sanoat robotlari va ularni boshqaruvchi EHM dan",
+    "Qo'l boshqaruvli stanok va uning yonidagi asbob tumbochkasidan",
+    "Avtomatik liniya va uning oxiridagi tayyor mahsulot omboridan"
+   ],
+   "e": "Robot-texnologik kompleks texnologik jihoz, sanoat roboti va yordamchi qurilmalardan tashkil topib, avtonom ishlay oladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Qo'l boshqaruvli stanokka o'rnatilgan raqamli indikatsiya qurilmasi qanday afzallik beradi?",
+   "a": [
+    "Ishchi organlar holatini raqamda ko'rsatib, limb bo'yicha hisoblash va o'lchashga ketadigan vaqt va xatolarni kamaytiradi",
+    "Stanokni dastur asosida avtomatik boshqarib, ishchining ishtirokini butunlay yo'qotadi",
+    "Shpindel aylanish chastotasini kesish kuchiga qarab o'zi avtomatik o'zgartiradi",
+    "Asbobni magazindan avtomatik tanlab, shpindelga o'rnatadi"
+   ],
+   "e": "Raqamli indikatsiya faqat ko'rsatish vazifasini bajaradi, boshqarish esa qo'lda qoladi, ammo o'lchash vaqti va xatolar kamayadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Ishlov berish aniqligiga ta'sir etuvchi elastik texnologik tizim qanday elementlardan tarkib topgan?",
+   "a": [
+    "Stanok, moslama, asbob va detal",
+    "Stanok, dvigatel, transformator va tarmoq",
+    "Ishchi, usta, texnolog va nazoratchi",
+    "Zagotovka, qirindi, sovutuvchi suyuqlik va moy"
+   ],
+   "e": "Stanok–moslama–asbob–detal tizimi kesish kuchlari ta'sirida elastik deformatsiyalanadi va bu ishlov berish xatoligini hosil qiladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Bosh harakati asbobning to'g'ri chiziqli ilgarilama-qaytma harakatidan iborat bo'lgan stanok qaysi?",
+   "a": [
+    "Ko'ndalang-randalash stanogi",
+    "Gorizontal-frezalash stanogi",
+    "Vertikal-parmalash stanogi",
+    "Doiraviy-jilvirlash stanogi"
+   ],
+   "e": "Ko'ndalang-randalash stanogida keskichli polzun ilgarilama-qaytma harakat qiladi, qolgan stanoklarda esa bosh harakat aylanma."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Toblangan (58–62 HRC) valning podshipnik bo'yinlariga 6-kvalitet aniqligida yakuniy ishlov berish uchun qaysi stanok qo'llaniladi?",
+   "a": [
+    "Doiraviy-jilvirlash stanogi",
+    "Tokar-vint qirquvchi stanok",
+    "Gorizontal-frezalash stanogi",
+    "Revolver-tokarlik stanogi"
+   ],
+   "e": "Yuqori qattiqlikdagi toblangan sirtlarga yuqori aniqlikdagi yakuniy ishlov jilvirlash bilan beriladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Zagotovka aylanayotganda kesish tezligi qaysi nuqtada eng katta bo'ladi?",
+   "a": [
+    "Ishlov berilayotgan sirtning eng katta diametriga to'g'ri keladigan nuqtada",
+    "Zagotovkaning aylanish o'qiga eng yaqin nuqtada",
+    "Zagotovka kesimining og'irlik markazida",
+    "Diametrdan qat'i nazar barcha nuqtalarda bir xil"
+   ],
+   "e": "Kesish tezligi v = πDn/1000 diametrga to'g'ri proporsional bo'lgani uchun eng katta diametrda eng katta bo'ladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Tokarlik stanogining texnik tavsifidagi asosiy o'lchamlari qaysilar?",
+   "a": [
+    "Stanina ustida ishlov beriladigan eng katta diametr va markazlar orasidagi eng katta masofa",
+    "Elektr dvigatel quvvati va stanok staninasining bo'yalgan rangi",
+    "Shpindel podshipniklari soni va tishli g'ildiraklar moduli",
+    "Stanok massasi va sex polidan shpindel o'qigacha bo'lgan balandlik"
+   ],
+   "e": "Tokarlik stanogining imkoniyatini zagotovkaning eng katta diametri va markazlar orasidagi masofa belgilaydi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Yo'nish uzunligi (kirish va chiqish bilan) 150 mm, aylanish chastotasi 400 min⁻¹, surish 0,25 mm/ayl, yurishlar soni 1 ga teng. Asosiy (mashina) vaqt qancha?",
+   "a": [
+    "1,5 min",
+    "0,67 min",
+    "15 min",
+    "3,75 min"
+   ],
+   "e": "T_a = L·i/(n·s) = 150·1/(400·0,25) = 1,5 min; 0,67 min nisbatni teskari olishdan chiqadi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Quyidagilardan qaysilari stanokning ishlov berish aniqligiga bevosita ta'sir qiluvchi omillar? 1) stanok bo'yog'ining rangi; 2) yo'naltiruvchilarning geometrik aniqligi; 3) texnologik tizim bikrligi; 4) sexdagi ish smenalari soni; 5) issiqlik deformatsiyalari; 6) shpindel podshipniklaridagi tirqishlar",
+   "a": [
+    "2, 3, 5, 6",
+    "2, 3, 6",
+    "1, 2, 3, 5, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Geometrik aniqlik, bikrlik, issiqlik deformatsiyasi va podshipnik tirqishlari detal o'lchami va shakliga bevosita ta'sir qiladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Moslashuvchan ishlab chiqarish moduli tarkibiga odatda quyidagilardan qaysilari kiradi? 1) RDB stanogi; 2) zagotovkalarni avtomatik almashtirish qurilmasi (robot yoki palleta almashtirgich); 3) asbob magazini va avtomatik almashtirgich; 4) qo'lda boshqariladigan universal bo'luvchi kallak; 5) nazorat-o'lchov datchiklari; 6) kulachokli taqsimlovchi val",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 3, 5",
+    "1, 2, 3, 4, 5",
+    "1, 2, 5, 6"
+   ],
+   "e": "Modul RDB stanogi, zagotovka va asbobni avtomatik almashtirish hamda nazorat qurilmalari bilan uzoq vaqt odamsiz ishlay oladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Quyidagi stanoklardan qaysilari ENIMS tasnifida tokarlik (1-) guruhiga kiradi? 1) karusel-tokarlik; 2) koordinata-yo'nish; 3) revolver-tokarlik; 4) bir shpindelli prutokli avtomat; 5) ko'ndalang-randalash; 6) lobovoy-tokarlik",
+   "a": [
+    "1, 3, 4, 6",
+    "1, 3, 6",
+    "1, 2, 3, 4, 6",
+    "3, 4, 5, 6"
+   ],
+   "e": "Karusel, revolver, lobovoy stanoklar va tokarlik avtomatlari 1-guruhga, koordinata-yo'nish 2-guruhga, randalash esa 7-guruhga kiradi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Quyidagilardan qaysilari kesish rejimining elementlari hisoblanadi? 1) kesish tezligi; 2) surish; 3) kesish chuqurligi; 4) asbob materiali markasi; 5) zagotovka massasi; 6) sovutuvchi suyuqlik turi",
+   "a": [
+    "1, 2, 3",
+    "1, 2, 3, 4",
+    "1, 2",
+    "1, 3, 6"
+   ],
+   "e": "Kesish rejimi kesish tezligi, surish va kesish chuqurligidan iborat; asbob materiali va sovutish esa kesish sharoitlariga taalluqli."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Frezalash-parmalash-yo'nish turidagi ishlov berish markazida bir o'rnatishda bajarilishi mumkin bo'lgan ishlarni aniqlang: 1) tekisliklarni torets freza bilan frezalash; 2) teshiklarni parmalash va razvertkalash; 3) ichki rezbalarni metchik bilan kesish; 4) teshiklarni yo'nish; 5) toblangan teshiklarni xoninglash; 6) tishli g'ildirakni obkat usulida jilvirlash",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Ishlov berish markazi aylanuvchi asboblar bilan frezalash, parmalash, razvertkalash, rezba kesish va yo'nishni bajaradi; xoninglash va tish jilvirlash maxsus stanoklarda bajariladi."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanok ishonchliligining tarkibiy xossalarini aniqlang: 1) shpindelning eng katta aylanish chastotasi; 2) buzilmay ishlash; 3) uzoq muddatlilik; 4) stanok massasi; 5) ta'mirbopligi; 6) saqlanuvchanlik",
+   "a": [
+    "2, 3, 5, 6",
+    "2, 3, 5",
+    "1, 2, 3, 5, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Ishonchlilik buzilmay ishlash, uzoq muddatlilik, ta'mirboplik va saqlanuvchanlik xossalarining majmuidir."
+  },
+  {
+   "b": "Mashinasozlik ishlab chiqarishining texnologik jihozlari",
+   "q": "Stanoklar guruhini unga kiruvchi stanok misoli bilan moslashtiring: 1) 5-guruh; 2) 7-guruh; 3) 8-guruh; 4) 9-guruh va a) ichki protyajka stanogi; b) balanslash va asboblarni sinash stanoklari; c) tishli g'ildiraklarni frezalash stanogi; d) diskli arra bilan kesib tashlash stanogi",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "5-guruh tish va rezbaga ishlov berish, 7-guruh randalash, o'yish va protyajka, 8-guruh kesib tashlash, 9-guruh esa turli stanoklardir."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Geometrik nuqtai nazardan detalning har qanday sirti qanday hosil bo'ladi deb qaraladi?",
+   "a": [
+    "Yasovchi chiziqning yo'naltiruvchi chiziq bo'ylab harakati natijasida",
+    "Yo'naltiruvchi chiziqning o'z o'qi atrofida aylanishi natijasida",
+    "Kesuvchi asbob old sirtining zagotovkaga bosilishi natijasida",
+    "Ikki yasovchi chiziqning bir nuqtada kesishishi natijasida"
+   ],
+   "e": "Sirt yasovchi chiziqning yo'naltiruvchi chiziq bo'ylab ketma-ket holatlari majmui sifatida hosil bo'ladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Nusxa ko'chirish usulida yasovchi chiziq qanday hosil bo'ladi?",
+   "a": [
+    "Qirra shakli chiziq shaklini bevosita takrorlaydi",
+    "Kesuvchi qirradagi nuqta harakatlanib, uning trayektoriyasi chiziqni hosil qiladi",
+    "Aylanuvchi asbob qirralari trayektoriyalariga urinma chiziq hosil bo'ladi",
+    "Asbob va zagotovkaning kelishilgan dumalash harakatida qirra holatlariga urinma hosil bo'ladi"
+   ],
+   "e": "Nusxa ko'chirish usulida chiziq kesuvchi qirra shakli bilan bir xil bo'ladi, shuning uchun uni hosil qilish uchun shakl yasovchi harakat kerak emas."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Iz usulida yasovchi chiziq qanday hosil bo'ladi?",
+   "a": [
+    "Kesuvchi qirra nuqtasining harakat trayektoriyasi sifatida",
+    "Kesuvchi qirra shaklining zagotovkada bevosita aks etishi sifatida",
+    "Aylanuvchi asbob qirralari trayektoriyalarining urinmasi sifatida",
+    "Dumalash harakatidagi qirra holatlarining o'ramasi sifatida"
+   ],
+   "e": "Iz usulida asbob qirrasining nuqtasi (masalan, keskich uchi) harakatlanib, chiziqni o'z trayektoriyasi bilan chizadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Urinma (tegib o'tish) usulida chiziq qanday hosil bo'ladi?",
+   "a": [
+    "Aylanuvchi asbob o'qi siljiganda kesuvchi nuqtalar trayektoriyalariga urinma (o'rama) chiziq sifatida",
+    "Keskich uchining zagotovka o'qiga parallel to'g'ri chiziqli harakati izi sifatida",
+    "Asbobning fasonli kesuvchi qirrasi shaklining zagotovkada aks etishi sifatida",
+    "Asbob va zagotovkaning o'zaro kinematik bog'langan dumalashi natijasida"
+   ],
+   "e": "Urinma usulida aylanuvchi asbobning (frezaning) kesuvchi nuqtalari hosil qiladigan ko'plab yoylarga urinma chiziq izlanayotgan chiziqni beradi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Obkat usulida chiziq qanday hosil bo'ladi?",
+   "a": [
+    "Kelishilgan dumalash harakatida qirra holatlarining o'ramasi sifatida",
+    "Kesuvchi qirradagi bitta nuqtaning oddiy to'g'ri chiziqli harakati izi sifatida",
+    "Kesuvchi qirra shaklining zagotovkaga bir marta botib kirishi natijasida",
+    "Aylanuvchi asbob o'qining kontur bo'ylab erkin siljishi natijasida"
+   ],
+   "e": "Obkatda asbob va zagotovka tishli juft kabi kelishilgan harakat qiladi va chiziq qirraning ketma-ket holatlari o'ramasi sifatida shakllanadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Chiziqlarni hosil qilish usullarini talab etiladigan shakl hosil qiluvchi harakatlar bilan moslashtiring: 1) nusxa ko'chirish; 2) iz; 3) urinma; 4) obkat va a) ikki elementar harakatdan iborat bitta murakkab (kinematik bog'langan) harakat; b) shakl hosil qiluvchi harakat talab etilmaydi; c) kesuvchi nuqtaning bitta oddiy harakati; d) aylanuvchi asbob o'qining siljishidan iborat bitta harakat",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Nusxa ko'chirishda harakat kerak emas, izda nuqtaning bitta harakati, urinmada asbob o'qining siljishi, obkatda esa bitta murakkab harakat kerak."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Ishlov berish misollarini chiziq hosil qilish usuli bilan moslashtiring: 1) fasonli keskich bilan radial surishda profilni yo'nish; 2) chervyakli freza bilan tish evolventasini hosil qilish; 3) o'tuvchi keskich bilan bo'ylama surishda silindr yasovchisini olish; 4) barmoqsimon freza yon sirti bilan egri kontur bo'ylab frezalash va a) iz; b) urinma; c) obkat; d) nusxa ko'chirish",
+   "a": [
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-d, 2-c, 3-b, 4-a"
+   ],
+   "e": "Fasonli keskich profilni nusxalaydi, chervyakli freza obkat bilan ishlaydi, keskich uchi iz qoldiradi, barmoqsimon freza esa konturni urinma usulida hosil qiladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Gorizontal-frezalash stanogida silindrik freza bilan tekislik frezalanmoqda. Tekislikning yasovchisi va yo'naltiruvchisi qaysi usullar bilan hosil bo'ladi?",
+   "a": [
+    "Nusxa ko'chirish (yasovchi) va urinma (yo'naltiruvchi)",
+    "Iz (yasovchi) va obkat (yo'naltiruvchi)",
+    "Urinma (yasovchi) va nusxa ko'chirish (yo'naltiruvchi)",
+    "Ikkala chiziq ham iz usulida"
+   ],
+   "e": "Frezaning to'g'ri chiziqli qirralari freza o'qi bo'ylab yasovchini nusxalaydi, surish yo'nalishidagi yo'naltiruvchi esa frezaning aylanma trayektoriyalariga urinma sifatida olinadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Tishli g'ildirak dolbyak (tish o'yuvchi asbob) bilan o'yilmoqda. Tish profili (evolventa) va to'g'ri tish chizig'i mos ravishda qaysi usullar bilan hosil bo'ladi?",
+   "a": [
+    "Obkat va iz",
+    "Nusxa ko'chirish va urinma",
+    "Urinma va obkat",
+    "Iz va urinma"
+   ],
+   "e": "Dolbyak va zagotovka tishli juft kabi dumalab evolventani obkat bilan hosil qiladi, dolbyakning ilgarilama-qaytma harakati esa tish chizig'ini iz sifatida beradi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Tokarlik stanogida keskich bilan rezba kesishda vint yo'naltiruvchi chizig'i qanday harakat bilan hosil bo'ladi?",
+   "a": [
+    "Zagotovka aylanishi va keskichning bo'ylama siljishidan iborat, o'zaro qat'iy kinematik bog'langan murakkab harakat bilan",
+    "Zagotovka aylanishi va keskich siljishidan iborat, bir-biridan mustaqil rostlanadigan ikki oddiy harakat bilan",
+    "Faqat zagotovka aylanishi bilan, chunki rezba qadamini keskich profili ta'minlaydi",
+    "Keskichning ko'ndalang kirib borishi bilan, profil esa nusxa ko'chirish bilan hosil bo'ladi"
+   ],
+   "e": "Bir aylanishda keskich aynan bir qadamga siljishi shart, shuning uchun vint chizig'i ichki kinematik bog'lanishli murakkab harakat bilan hosil qilinadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "O'tuvchi keskich bilan silindrik sirtni bo'ylama yo'nishda qanday shakl hosil qiluvchi harakatlar qatnashadi?",
+   "a": [
+    "Ikkita oddiy harakat: zagotovkaning aylanishi va keskichning bo'ylama siljishi",
+    "Bitta murakkab harakat: zagotovka aylanishi bilan kinematik bog'langan bo'ylama siljish",
+    "Bitta oddiy harakat: faqat zagotovkaning aylanishi",
+    "Uchta oddiy harakat: aylanish, bo'ylama va ko'ndalang siljishlar"
+   ],
+   "e": "Silindrning aylana yo'naltiruvchisi zagotovka aylanishi izi, to'g'ri yasovchisi esa keskich uchining bo'ylama siljishi izi sifatida mustaqil hosil bo'ladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Fasonli keskich bilan ko'ndalang (radial) surish orqali fasonli sirt yo'nilmoqda. Bunda radial surish qanday harakat hisoblanadi?",
+   "a": [
+    "Shakl hosil qilmaydigan kirib borish harakati, profil esa keskich qirrasidan nusxalanadi",
+    "Yasovchini iz usulida hosil qiluvchi asosiy shakl yasovchi harakat",
+    "Zagotovka aylanishi bilan birga obkat hosil qiluvchi murakkab harakatning qismi",
+    "Yo'naltiruvchi aylanani urinma usulida hosil qiluvchi harakat"
+   ],
+   "e": "Profil keskich shaklidan nusxa ko'chiriladi, radial surish esa asbobni kerakli chuqurlikka kiritish (bo'lish) uchun xizmat qiladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Bosh (asosiy) kesish harakatining belgisi qaysi?",
+   "a": [
+    "U eng katta tezlikka ega bo'lib, zagotovkadan qirindi ajralishini bevosita ta'minlaydi",
+    "U asbobni yangi qatlamga uzluksiz yoki davriy olib kelib, kesishni davom ettiradi",
+    "U asbobni ish zonasiga tez yaqinlashtirib, so'ng boshlang'ich holatga qaytaradi",
+    "U zagotovkani moslamada bazalab, kesish kuchlariga qarshi mahkamlaydi"
+   ],
+   "e": "Bosh harakat eng tez harakat bo'lib, qirindi hosil bo'lishini ta'minlaydi; surish esa kesishni yangi qatlamlarga tarqatadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Stanoklarni ulardagi surish harakatining ko'rinishi bilan moslashtiring: 1) tokarlik stanogida bo'ylama yo'nish; 2) vertikal-parmalash stanogi; 3) ko'ndalang-randalash stanogi; 4) gorizontal-frezalash stanogi va a) asbobning o'z o'qi bo'ylab siljishi; b) stolning har bir qo'sh yurish oralig'idagi davriy ko'ndalang siljishi; c) supportdagi keskichning zagotovka o'qiga parallel uzluksiz siljishi; d) zagotovka o'rnatilgan stolning aylanuvchi asbobga nisbatan uzluksiz siljishi",
+   "a": [
+    "1-c, 2-a, 3-b, 4-d",
+    "1-d, 2-a, 3-b, 4-c",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Tokarlikda keskich, parmalashda parma o'q bo'ylab, randalashda stol davriy, frezalashda esa stol uzluksiz surish harakatini bajaradi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Quyidagi harakatlardan qaysi biri shakl hosil qilmaydigan yordamchi harakat hisoblanadi?",
+   "a": [
+    "Asbobni ish zonasiga tez yaqinlashtirish",
+    "Keskichning bo'ylama surishi",
+    "Frezaning aylanma harakati",
+    "Chervyakli frezaning obkat harakati"
+   ],
+   "e": "Tez yaqinlashtirish kesish va sirt hosil qilishda qatnashmaydi, u faqat yordamchi vaqtni qisqartirish uchun xizmat qiladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Silindrik sirtning yasovchi va yo'naltiruvchi chiziqlari haqida qaysi fikr to'g'ri?",
+   "a": [
+    "Yasovchi va yo'naltiruvchi o'rnini almashtirib ham bir xil sirt olish mumkin",
+    "Silindrning yasovchisi faqat aylana, yo'naltiruvchisi esa faqat o'qqa parallel to'g'ri chiziq bo'lishi mumkin",
+    "Silindrik sirtni hosil qilish uchun yasovchi va yo'naltiruvchi bir xil turdagi chiziq bo'lishi shart",
+    "Silindrik sirt yasovchisiz, faqat yo'naltiruvchi chiziqning aylanishi bilan hosil bo'ladi"
+   ],
+   "e": "Ko'p sirtlarda yasovchi va yo'naltiruvchi chiziqlar o'zaro almashinuvchan bo'lib, bu turli ishlov berish sxemalarini tanlash imkonini beradi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Konus sirtni o'tuvchi keskich bilan yo'nishda konus yasovchisi qanday hosil bo'ladi?",
+   "a": [
+    "Keskich uchining zagotovka o'qiga burchak ostidagi siljishi izi sifatida",
+    "Keskich qirrasining konus burchagidagi shakli nusxalanishi sifatida",
+    "Zagotovka aylanish chastotasining uzluksiz o'zgarishi natijasida",
+    "Keskichning faqat ko'ndalang yo'nalishdagi siljishi izi sifatida"
+   ],
+   "e": "Uzun konusda yasovchi keskich uchining o'qqa nisbatan qiya trayektoriyasi bo'ylab iz usulida hosil qilinadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Sferik (shar) sirtni keskich bilan yo'nishda keskich uchi qanday trayektoriya bo'ylab harakatlanishi kerak?",
+   "a": [
+    "Zagotovka o'qi orqali o'tuvchi tekislikda, markazi o'qda yotgan aylana yoyi bo'ylab",
+    "Zagotovka o'qiga parallel to'g'ri chiziq bo'ylab, zagotovka aylanishini o'zgartirib",
+    "Zagotovka o'qiga perpendikulyar to'g'ri chiziq bo'ylab o'zgarmas tezlikda",
+    "Zagotovka o'qi atrofida o'ralgan vint chizig'i bo'ylab"
+   ],
+   "e": "Aylana yoyi zagotovka o'qi atrofida aylanganda shar sirtini beradi, shuning uchun keskich uchi yoy bo'ylab harakatlanishi kerak."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Turbina kuragi kabi murakkab fazoviy sirtlarni zamonaviy ishlab chiqarishda hosil qilishning asosiy usuli qaysi?",
+   "a": [
+    "Ko'p koordinatali RDB stanogida sharsimon uchli freza bilan qatorma-qator frezalash",
+    "Fasonli keskich bilan tokarlik stanogida bitta radial yurishda yo'nish",
+    "Modulli disk freza bilan bo'luvchi kallak yordamida frezalash",
+    "Tashqi protyajka bilan bitta ishchi yurishda protyajkalash"
+   ],
+   "e": "Murakkab fazoviy sirt kichik qadamli trayektoriyalar bo'ylab sharsimon freza bilan ko'p koordinatali harakatda shakllantiriladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Tokarlik stanogida kopir (nusxa ko'chirish qurilmasi) bo'yicha fasonli sirt yo'nilganda yasovchi chiziq sirt hosil qilish nazariyasiga ko'ra qaysi usul bilan olinadi?",
+   "a": [
+    "Iz usulida, chunki chiziq kopir shaklini takrorlovchi keskich uchi trayektoriyasidir",
+    "Nusxa ko'chirish usulida, chunki keskich qirrasi kopir shaklida tayyorlanadi",
+    "Obkat usulida, chunki keskich kopir bo'ylab dumalab harakatlanadi",
+    "Urinma usulida, chunki kopir aylanuvchi asbob vazifasini bajaradi"
+   ],
+   "e": "Kopir faqat keskich uchining trayektoriyasini boshqaradi, chiziq esa shu nuqtaning izi sifatida hosil bo'ladi, shuning uchun bu iz usulidir."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Tish kesishda obkat usulining modulli disk freza bilan nusxa ko'chirish usuliga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Bitta asbob bilan berilgan moduldagi istalgan tishlar sonli g'ildirakni aniq profilda kesish mumkin",
+    "Obkat usulida bo'luvchi kallak yordamida har bir tish navbatma-navbat alohida burib kesiladi va aniqlik oshadi",
+    "Obkat usuli faqat universal frezalash stanogida bajarilgani uchun maxsus jihoz kerak bo'lmaydi",
+    "Obkat usulida tish profili asbob qirrasidan bevosita nusxalanadi"
+   ],
+   "e": "Obkatda evolventa kelishilgan harakat bilan hosil bo'lgani uchun profil tishlar soniga bog'liq ravishda avtomatik to'g'ri chiqadi, disk freza esa faqat ma'lum tishlar soni diapazoniga mo'ljallanadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Ko'ndalang surish bilan torets yo'nilganda qanday sirt hosil bo'ladi va bunda nechta oddiy shakl hosil qiluvchi harakat qatnashadi?",
+   "a": [
+    "Aylanish o'qiga perpendikulyar tekislik; ikkita harakat — zagotovka aylanishi va keskichning ko'ndalang siljishi",
+    "Aylanish o'qiga perpendikulyar tekislik; bitta harakat — faqat keskichning ko'ndalang siljishi",
+    "Kichik burchakli konus sirti; ikkita harakat — zagotovka aylanishi va bo'ylama siljish",
+    "Silindrik sirt; bitta murakkab harakat — aylanish bilan bog'langan ko'ndalang siljish"
+   ],
+   "e": "Torets tekisligida radial to'g'ri chiziq keskich izi, aylana esa zagotovka aylanishi izi bo'lib, ular ikki mustaqil oddiy harakat bilan hosil bo'ladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Quyidagi asboblardan qaysilari tish profilini obkat usulida hosil qiladi? 1) chervyakli freza; 2) dolbyak (tish o'yuvchi asbob); 3) modulli disk freza; 4) shever; 5) fasonli keskich; 6) modulli barmoqsimon freza",
+   "a": [
+    "1, 2, 4",
+    "1, 2",
+    "1, 2, 3, 4",
+    "1, 2, 4, 6"
+   ],
+   "e": "Chervyakli freza, dolbyak va shever zagotovka bilan kelishilgan dumalash harakatida ishlaydi; modulli frezalar va fasonli keskich esa profilni nusxalaydi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Tokarlik stanogida keskich bilan rezba kesishda quyidagilardan qaysilari shakl hosil qiluvchi harakatlar hisoblanadi? 1) shpindelning aylanishi; 2) supportning bo'ylama siljishi; 3) har bir yurish oldidan keskichni ko'ndalang kirgizish; 4) supportni boshlang'ich holatga tez qaytarish; 5) zagotovkani patronda qisish; 6) sovutuvchi suyuqlik berish",
+   "a": [
+    "1, 2",
+    "1, 2, 3",
+    "1, 2, 3, 4",
+    "2, 3"
+   ],
+   "e": "Vint sirtini faqat shpindel aylanishi va support bo'ylama siljishining kelishilgan harakati hosil qiladi, qolganlari kirib borish va yordamchi harakatlardir."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Yasovchi chiziq nusxa ko'chirish usulida hosil qilinadigan ishlarni aniqlang: 1) fasonli keskich bilan radial surishda yo'nish; 2) o'tuvchi keskich bilan bo'ylama yo'nish; 3) modulli disk freza bilan tish frezalash; 4) keng qirrali keskich bilan kalta faskani yo'nish; 5) chervyakli freza bilan tish frezalash; 6) kopir bo'yicha fasonli yo'nish",
+   "a": [
+    "1, 3, 4",
+    "1, 3",
+    "1, 3, 4, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Fasonli keskich, modulli disk freza va keng keskich profilni qirra shaklidan nusxalaydi; kopir bo'yicha yo'nish esa iz usuliga kiradi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Quyidagi sirtlardan qaysilari aylanish sirtlari hisoblanadi? 1) silindr; 2) konus; 3) sfera; 4) tekislik; 5) tor; 6) shponka pazining yon yog'i",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3",
+    "1, 2, 3, 4, 5",
+    "2, 3, 5, 6"
+   ],
+   "e": "Silindr, konus, sfera va tor biror chiziqning o'q atrofida aylanishidan hosil bo'ladi, tekislik va paz yog'i esa chiziqli sirtlardir."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Sirtlarni ularning yasovchi va yo'naltiruvchi chiziqlari bilan moslashtiring: 1) silindr; 2) konus; 3) tekislik; 4) rezbaning vint sirti va a) o'qqa burchak ostidagi to'g'ri chiziq aylana bo'ylab; b) rezba profili vint chizig'i bo'ylab; c) o'qqa parallel to'g'ri chiziq aylana bo'ylab; d) to'g'ri chiziq boshqa to'g'ri chiziq bo'ylab",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-d, 3-a, 4-b"
+   ],
+   "e": "Silindr va konus to'g'ri chiziqning aylana bo'ylab harakatidan, tekislik ikki to'g'ri chiziqdan, vint sirti esa profilning vint chizig'i bo'ylab harakatidan hosil bo'ladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Tokarlik stanogida keskich bilan rezba kesishdagi bitta yurish siklini to'g'ri ketma-ketlikda joylashtiring: 1) keskichni ko'ndalang yo'nalishda zagotovkadan chiqarish; 2) keskichni navbatdagi kesish chuqurligiga kirgizish; 3) supportni boshlang'ich holatga qaytarish; 4) shpindel va yurgizish vinti bog'langan holda ishchi yurish",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 4, 3, 1",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3"
+   ],
+   "e": "Keskich chuqurlikka kiritiladi, ishchi yurish bajariladi, so'ng rezbaga zarar yetkazmaslik uchun avval keskich chiqariladi va keyin support qaytariladi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Sirtni hosil qilishning kinematik tahlili bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) shakl hosil qiluvchi harakatlar soni va turini aniqlash; 2) sirtning yasovchi va yo'naltiruvchi chiziqlarini aniqlash; 3) harakatlarni ta'minlovchi kinematik guruh va zanjirlarni belgilash; 4) har bir chiziqni hosil qilish usulini tanlash",
+   "a": [
+    "2, 4, 1, 3",
+    "2, 1, 4, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Avval sirt chiziqlari aniqlanadi, ular uchun hosil qilish usuli tanlanadi, so'ng zarur harakatlar va ularni ta'minlovchi kinematik tuzilma belgilanadi."
+  },
+  {
+   "b": "Metall kesish stanoklarida detallar sirtlarini hosil qilish",
+   "q": "Vertikal-frezalash stanogida barmoqsimon freza bilan yopiq kontur bo'ylab cho'ntak (chuqurcha) frezalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) frezani kontur bo'ylab surish; 2) frezani zagotovka ustidagi boshlang'ich nuqtaga keltirish; 3) frezani yuqoriga chiqarib olish; 4) frezani kerakli chuqurlikka vertikal kirgizish",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Freza boshlang'ich nuqtaga keltiriladi, chuqurlikka kiritiladi, kontur bo'ylab yuradi va oxirida ish zonasidan chiqariladi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Metall kesish stanogida staninaning asosiy vazifasi nima?",
+   "a": [
+    "Uzellarni o'zaro aniq joylashuvda tutib turuvchi asos bo'lish",
+    "Elektr dvigateldan shpindelga aylanma harakatni bevosita uzatuvchi mexanizm bo'lish",
+    "Surish kattaligini pog'onali o'zgartirib, yurgizish valiga uzatuvchi quti bo'lish",
+    "Zagotovkani mahkamlab, unga aylanma bosh harakat beruvchi organ bo'lish"
+   ],
+   "e": "Stanina barcha uzellar o'rnatiladigan asos bo'lib, ularning to'g'ri o'zaro joylashuvi va harakatlanuvchi qismlarning yo'nalishini ta'minlaydi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Stanoklar staninasi ko'pincha kulrang cho'yandan quyilishining asosiy sababi nima?",
+   "a": [
+    "Yaxshi quyiluvchanligi va tebranishlarni yaxshi so'ndirish qobiliyati",
+    "Cho'zilishga mustahkamligi po'latnikidan bir necha barobar yuqoriligi",
+    "Payvandlab yig'ishga eng qulay va plastik material ekanligi",
+    "Zichligi alyuminiynikidan kichik bo'lib, stanokni yengillashtirishi"
+   ],
+   "e": "Kulrang cho'yan murakkab shaklli staninalarni quyish imkonini beradi va grafit qo'shimchalari hisobiga tebranishlarni yaxshi so'ndiradi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokarlik stanogida shpindel qanday vazifani bajaradi?",
+   "a": [
+    "Zagotovka yoki moslamani mahkamlab, unga aylanma bosh harakatni uzatadi",
+    "Supportni stanina bo'ylab bo'ylama yo'nalishda siljitadi",
+    "Surishlar qutisidan fartukka aylanma harakat uzatadi",
+    "Uzun zagotovkaning erkin uchini markaz bilan tirab turadi"
+   ],
+   "e": "Shpindel patron yoki boshqa moslama orqali zagotovkani aylantiradi va uning aylanish aniqligi detal aniqligini bevosita belgilaydi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokarlik stanogi shpindeli nima uchun o'qi bo'ylab teshikli (kovak) qilib bajariladi?",
+   "a": [
+    "Prutok zagotovkalarni o'tkazish hamda old konusiga markaz yoki asbob o'rnatish uchun",
+    "Shpindel massasini kamaytirib, uni yuqori tezlikda aylanishga moslash uchun",
+    "Moylash suyuqligini podshipniklarga markazdan qochma kuch bilan yetkazish uchun",
+    "Kesish zonasidan qirindini shpindel ichi orqali chiqarib yuborish uchun"
+   ],
+   "e": "Shpindel teshigi orqali uzun prutoklar uzatiladi, oldingi konusli qismiga esa markaz, opravka va boshqa asboblar o'rnatiladi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokar-vint qirquvchi stanok uzellarini vazifasi bilan moslashtiring: 1) oldingi (shpindel) babka; 2) orqa babka; 3) fartuk; 4) surishlar qutisi va a) yurgizish vali yoki vintining aylanishini supportning ilgarilama harakatiga aylantiradi; b) shpindel va tezliklar qutisi mexanizmlarini joylashtiradi; c) surish kattaligini o'zgartirib, yurgizish vali yoki vintiga uzatadi; d) uzun zagotovkani markaz bilan tiraydi, parma va razvertka o'rnatishga xizmat qiladi",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "Oldingi babkada shpindel, orqa babkada markaz va pinol, fartukda support harakatini hosil qiluvchi mexanizmlar, surishlar qutisida esa surish o'zgartirgichlari joylashgan."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokar-vint qirquvchi stanokda yurgizish vinti qachon ishlatiladi va nima uchun?",
+   "a": [
+    "Faqat keskich bilan rezba kesishda, vintning aniqligini uzoq saqlash maqsadida",
+    "Barcha bo'ylama surishlarda, chunki yurgizish vali faqat ko'ndalang surish uchun",
+    "Faqat ko'ndalang surishda, chunki u ko'ndalang salazkaga bevosita ulangan",
+    "Faqat orqa babkani stanina bo'ylab siljitishda, uni tez ko'chirish uchun"
+   ],
+   "e": "Rezba qadamining aniqligi yurgizish vinti aniqligiga bog'liq bo'lgani uchun u faqat rezba kesishda ishlatiladi, oddiy surishlar esa yurgizish vali orqali beriladi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokar-vint qirquvchi stanok supporti qismlarini staninadan yuqoriga qarab joylashish ketma-ketligida joylashtiring: 1) to'rt pozitsiyali keskich ushlagich; 2) ko'ndalang salazka; 3) karetka (bo'ylama salazka); 4) yuqori (burilma) salazka",
+   "a": [
+    "3, 2, 4, 1",
+    "3, 4, 2, 1",
+    "2, 3, 4, 1",
+    "3, 2, 1, 4"
+   ],
+   "e": "Karetka stanina yo'naltiruvchilarida harakatlanadi, uning ustida ko'ndalang salazka, undan yuqorida burilma salazka va eng yuqorida keskich ushlagich joylashadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Dumalash yo'naltiruvchilarining sirpanish yo'naltiruvchilariga nisbatan asosiy afzalligi nimada?",
+   "a": [
+    "Ishqalanish kichik, sekin siljishlarda sakrashsiz aniq pozitsiyalash",
+    "Tebranishlarni so'ndirish qobiliyati yuqori va zarbli yuklamalarga ko'proq chidamli bo'ladi",
+    "Tayyorlash texnologiyasi sodda bo'lib, ifloslik va qirindiga himoya talab etmaydi",
+    "Ishlash davomida moylashni umuman talab qilmaydi va narxi eng past bo'ladi"
+   ],
+   "e": "Dumalash ishqalanishi kichik va tezlikka deyarli bog'liq emas, shuning uchun sekin siljishlarda sakrash (skachok) yuz bermaydi, bu RDB stanoklari uchun muhim."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "RDB stanoklarining surish yuritmalarida oddiy sirpanuvchi vint-gayka o'rniga sharikli vint-gayka juftligi qo'llanilishining asosiy sababi nima?",
+   "a": [
+    "Ishqalanish kam va tirqish tortish bilan yo'qotilib, aniqlik va tezkorlik ortadi",
+    "Sharikli juftlik o'z-o'zini tormozlaydi, shuning uchun alohida tormoz qurilmasi o'rnatilmaydi",
+    "Sharikli juftlikda uzatish nisbati katta bo'lib, kichik qadamli rezbani kesish osonlashadi",
+    "Sharikli juftlik moylashni talab etmagani uchun sovutuvchi suyuqlik ta'siriga chidamli bo'ladi"
+   ],
+   "e": "Sharikli vint-gaykada sirpanish ishqalanishi dumalash bilan almashtirilib, tirqishsiz ishlash va yuqori FIK ta'minlanadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Bo'luvchi kallakda shpindelni sekin va aniq burish uchun bir pog'onada katta uzatish nisbatini (1:40) beradigan qaysi uzatma qo'llaniladi?",
+   "a": [
+    "Chervyakli uzatma",
+    "Tasmali uzatma",
+    "Zanjirli uzatma",
+    "Konusli tishli uzatma"
+   ],
+   "e": "Chervyakli uzatma bir pog'onada katta uzatish nisbatini va ravon, aniq burilishni ta'minlaydi, shuning uchun bo'luvchi kallaklarda ishlatiladi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokarlik stanogi fartukida yurgizish valining aylanishi supportning bo'ylama siljishiga qaysi mexanizm orqali aylantiriladi?",
+   "a": [
+    "Stanina reykasi bo'ylab dumalaydigan tishli g'ildirak (reyka-tishli g'ildirak juftligi)",
+    "Fartukdagi ajraluvchi gayka va yurgizish vinti juftligi",
+    "Kulachokli taqsimlovchi val va turtkich juftligi",
+    "Krivoship-shatun mexanizmi"
+   ],
+   "e": "Oddiy bo'ylama surishda fartukdagi tishli g'ildirak staninaga mahkamlangan reyka bo'ylab dumalab, supportni siljitadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Trenzel mexanizmining stanokdagi vazifasi nima?",
+   "a": [
+    "Yetaklanuvchi val aylanish yo'nalishini o'zgartirish (reverslash)",
+    "Uzatish nisbatini konusli g'ildiraklar to'plami bilan pog'onali o'zgartirish",
+    "Aylanish chastotasini pog'onasiz ravon rostlash",
+    "Yetaklanuvchi zvenoni teng burchaklarga davriy burish"
+   ],
+   "e": "Trenzel oraliq g'ildiraklar yordamida yetaklanuvchi val aylanish yo'nalishini o'zgartiradi, masalan, o'ng va chap rezba kesish uchun."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Stanok mexanizmlarini ularning vazifasi bilan moslashtiring: 1) Norton mexanizmi; 2) Maltiy xochi; 3) xrapovik mexanizm; 4) quvib o'tuvchi mufta va a) yetaklanuvchi zvenoni teng burchaklarga davriy burish; b) surishlar qutisida konusli g'ildiraklar to'plami bilan ko'p uzatish nisbatlarini olish; c) valni ikki zanjirdan, birini o'chirmasdan, tezroq zanjir bo'yicha aylantirish; d) uzlukli (davriy) surish berish",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Norton mexanizmi surishlar qutisida, Maltiy xochi revolver kallakni burishda, xrapovik davriy surishda, quvib o'tuvchi mufta esa ishchi va tez harakatlarni birlashtirishda ishlatiladi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "16K20 stanogining shpindel babkasidagi ko'p diskli friksion mufta qanday vazifani bajaradi?",
+   "a": [
+    "Dvigatelni to'xtatmasdan shpindelni ravon yoqish, to'xtatish va aylanish yo'nalishini o'zgartirish",
+    "Surishlar qutisida surish kattaligini pog'onasiz o'zgartirish",
+    "Yurgizish vinti va yurgizish valini bir vaqtda yoqilishdan bloklash",
+    "Shpindelni bo'luvchi kallak kabi teng burchaklarga burish"
+   ],
+   "e": "Friksion mufta disklarning ishqalanishi hisobiga harakatni ravon ulaydi va ikki tomonlama bajarilgani uchun shpindelni reverslash imkonini beradi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Nima uchun kulachokli (jag'li) muftani tez aylanayotgan valga ulash taqiqlanadi?",
+   "a": [
+    "Kulachoklar zarb bilan to'qnashib sinadi, chunki ulanishda sirpanish imkoniyati yo'q",
+    "Kulachokli mufta faqat chap tomonga aylanishda ishlay oladi",
+    "Bunday mufta tez aylanishda magnit maydon ta'sirida qiziydi",
+    "Kulachokli mufta moylash suyuqligini sachratib yuboradi"
+   ],
+   "e": "Kulachokli mufta bikr ulanish beradi, sirpanuvchi elementi yo'q, shuning uchun u faqat to'xtagan yoki juda sekin aylanayotgan holatda ulanadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Kinematik zanjir deganda nima tushuniladi?",
+   "a": [
+    "Harakat manbaidan ijrochi organga yoki ijrochi organlar orasida harakatni uzatuvchi uzatmalar tizimi",
+    "Stanok staninasiga o'rnatilgan barcha yo'naltiruvchi sirtlar majmui",
+    "Stanokning elektr dvigatellarini tarmoqqa ulovchi elektr zanjiri",
+    "Detalni tayyorlash operatsiyalarining texnologik ketma-ketligi"
+   ],
+   "e": "Kinematik zanjir harakatni manbadan (dvigateldan) yoki bir ijrochi organdan boshqasiga uzatuvchi zvenolar ketma-ketligidir."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Stanoklarda ichki kinematik aloqa deganda nima tushuniladi?",
+   "a": [
+    "Murakkab harakatni hosil qilish uchun ikki ijrochi organ harakatlarini o'zaro qat'iy bog'lovchi zanjir",
+    "Elektr dvigatelni bosh harakat ijrochi organi bilan bog'lovchi zanjir",
+    "Stanok korpusi ichida joylashgan barcha tishli uzatmalar majmui",
+    "Ijrochi organni tez siljitish uchun alohida dvigateldan yuritiladigan zanjir"
+   ],
+   "e": "Ichki aloqa (masalan, rezba kesishda shpindel–support) ijrochi organlar harakatlari orasidagi aniq nisbatni ta'minlaydi, tashqi aloqa esa harakat manbaini ijrochi organ bilan bog'laydi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Elektr dvigatel 1440 min⁻¹ chastota bilan aylanadi. Undan harakat tasmali uzatma (shkivlar diametri 140 va 280 mm) va tishli juftlik (z1 = 30, z2 = 60) orqali shpindelga uzatiladi. Sirpanishni hisobga olmaganda shpindel chastotasi qancha?",
+   "a": [
+    "360 min⁻¹",
+    "720 min⁻¹",
+    "5760 min⁻¹",
+    "180 min⁻¹"
+   ],
+   "e": "n = 1440·(140/280)·(30/60) = 1440·0,5·0,5 = 360 min⁻¹; 5760 uzatish nisbatlari teskari olinganda chiqadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Shpindel chastotalari geometrik qator bo'yicha tuzilgan: pog'onalar soni 12, qator maxraji φ = 1,26, eng kichik chastota 50 min⁻¹. Eng katta chastota taxminan qancha?",
+   "a": [
+    "≈ 635 min⁻¹",
+    "≈ 800 min⁻¹",
+    "≈ 504 min⁻¹",
+    "≈ 693 min⁻¹"
+   ],
+   "e": "n_max = n_min·φ^(z−1) = 50·1,26^11 ≈ 635 min⁻¹ (standart qatorda 630); daraja z deb olinsa 800, arifmetik qator deb hisoblansa 693 chiqadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Nima uchun stanoklarda shpindel chastotalari qatori geometrik progressiya bo'yicha tuziladi?",
+   "a": [
+    "Eng katta nisbiy tezlik yo'qotishi butun diapazonda bir xil bo'ladi",
+    "Geometrik qatorda chastotalar orasidagi ayirma o'zgarmas bo'lib, sozlash eng sodda bo'ladi",
+    "Geometrik qatorda pog'onalar soni arifmetik qatordagiga qaraganda doimo ko'p bo'ladi",
+    "Geometrik qator faqat eng katta chastotalar oralig'ini zichlashtirish imkonini beradi"
+   ],
+   "e": "Qo'shni chastotalar nisbati o'zgarmas (φ) bo'lgani uchun eng katta nisbiy yo'qotish (1 − 1/φ) barcha diapazonda bir xil qoladi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokar-vint qirquvchi stanokda yurgizish vintining qadami 6 mm, doimiy uzatmalar va surishlar qutisining uzatish nisbati 1 ga teng. 1,5 mm qadamli rezba kesish uchun almashinuvchi g'ildiraklar gitarasining uzatish nisbati qancha bo'lishi kerak?",
+   "a": [
+    "0,25",
+    "4,0",
+    "0,5",
+    "1,5"
+   ],
+   "e": "Shpindelning bir aylanishida support rezba qadamiga siljishi kerak: i_gitara = P_rezba/P_vint = 1,5/6 = 0,25; 4 nisbat teskari olinganda chiqadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Shpindel podshipniklarida oldindan tortish (natyag) qo'llashdan maqsad nima?",
+   "a": [
+    "Tirqishlarni yo'qotib, shpindel bikrligi va aylanish aniqligini oshirish",
+    "Podshipniklardagi ishqalanish va qizishni butunlay yo'qotish",
+    "Shpindelni yuqori chastotalarda ham moylashsiz ishlatish",
+    "Shpindelni o'q bo'ylab erkin siljiydigan qilish"
+   ],
+   "e": "Oldindan tortish dumalash jismlari va halqalar orasidagi tirqishni yo'qotib, shpindelning yuklama ostidagi siljishini kamaytiradi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Aylanma harakatni ilgarilama harakatga aylantiruvchi mexanizmlarni aniqlang: 1) vint-gayka; 2) reyka-tishli g'ildirak; 3) tasmali uzatma; 4) krivoship-kulisa mexanizmi; 5) silindrik tishli juftlik; 6) kulachok-turtkich mexanizmi",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 6",
+    "1, 2, 3, 4, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Vint-gayka, reyka, kulisa va kulachok mexanizmlari aylanmani ilgarilama harakatga aylantiradi, tasmali va tishli juftliklar esa aylanmani aylanmaga uzatadi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "16K20 tokar-vint qirquvchi stanogining oldingi (shpindel) babkasida quyidagilardan qaysilari joylashgan? 1) shpindel; 2) tezliklar qutisi mexanizmlari; 3) pinol; 4) ko'p diskli friksion mufta; 5) yurgizish vinti; 6) shpindel podshipniklari",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 6",
+    "1, 2, 3, 4, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Shpindel babkasida shpindel tayanchlari bilan, tezliklar qutisi va friksion mufta joylashgan; pinol orqa babkada, yurgizish vinti esa stanina bo'ylab o'rnatilgan."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Quyidagi kinematik zanjirlardan qaysilari ichki aloqa hisoblanadi? 1) tokarlik stanogining dvigateldan shpindelgacha bosh harakat zanjiri; 2) rezba kesish zanjiri (shpindel — support); 3) tish frezalash stanogining obkat (bo'lish) zanjiri; 4) supportni tez siljitish zanjiri; 5) qiya tishli g'ildirak kesishdagi differensial zanjir; 6) parmalash stanogining bosh harakat zanjiri",
+   "a": [
+    "2, 3, 5",
+    "2, 3",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5"
+   ],
+   "e": "Ichki aloqa ijrochi organlar harakatlarini o'zaro bog'laydi: rezba, obkat va differensial zanjirlar shunday; bosh harakat va tez siljish zanjirlari esa tashqi aloqadir."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Bosh harakat yuritmasida shpindel aylanish chastotasini o'zgartirish vositalarini aniqlang: 1) tezliklar qutisidagi ko'chma tishli bloklar; 2) almashinuvchi tishli g'ildiraklar; 3) pog'onali shkivlar; 4) chastota o'zgartirgichli rostlanuvchi elektr yuritma; 5) Maltiy xochi; 6) xrapovik mexanizm",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Ko'chma bloklar, almashinuvchi g'ildiraklar, pog'onali shkivlar va chastotasi rostlanadigan yuritma chastotani o'zgartiradi; Maltiy xochi va xrapovik esa davriy harakat mexanizmlaridir."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Uzatma turlarini ularning asosiy xususiyati bilan moslashtiring: 1) tasmali uzatma; 2) chervyakli uzatma; 3) vint-gayka uzatmasi; 4) silindrik tishli uzatma va a) aylanmani ilgarilama harakatga aylantirib, aniq kichik siljishlarni beradi; b) bir pog'onada katta uzatish nisbati beradi va o'z-o'zini tormozlashi mumkin; c) zarb va tebranishlarni yumshatadi, lekin sirpanish tufayli uzatish nisbati aniq emas; d) o'zgarmas aniq uzatish nisbati va yuqori FIK ga ega",
+   "a": [
+    "1-c, 2-b, 3-a, 4-d",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-c, 2-a, 3-b, 4-d",
+    "1-c, 2-b, 3-d, 4-a"
+   ],
+   "e": "Tasmali uzatma zarbni yumshatadi, chervyakli uzatma katta nisbat beradi, vint-gayka ilgarilama harakat, tishli uzatma esa aniq nisbat va yuqori FIK ta'minlaydi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Stanokdagi harakat turlarini misollar bilan moslashtiring: 1) bosh harakat; 2) surish harakati; 3) yordamchi harakat; 4) bo'lish (indeksatsiya) harakati va a) revolver kallakni navbatdagi pozitsiyaga burish; b) tokarlik stanogida shpindelning aylanishi; c) supportning ishchi bo'ylama siljishi; d) supportni boshlang'ich holatga tez qaytarish",
+   "a": [
+    "1-b, 2-c, 3-d, 4-a",
+    "1-c, 2-b, 3-d, 4-a",
+    "1-b, 2-c, 3-a, 4-d",
+    "1-b, 2-d, 3-c, 4-a"
+   ],
+   "e": "Shpindel aylanishi bosh harakat, support ishchi siljishi surish, tez qaytish yordamchi, revolver kallakni burish esa bo'lish harakatidir."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokar-vint qirquvchi stanokda rezba kesish zanjiri bo'ylab harakat uzatilish ketma-ketligini joylashtiring: 1) almashinuvchi g'ildiraklar gitarasi; 2) shpindel; 3) surishlar qutisi; 4) yurgizish vinti; 5) fartukdagi ajraluvchi gayka va support",
+   "a": [
+    "2, 1, 3, 4, 5",
+    "2, 3, 1, 4, 5",
+    "1, 2, 3, 4, 5",
+    "2, 1, 4, 3, 5"
+   ],
+   "e": "Harakat shpindeldan gitara orqali surishlar qutisiga, undan yurgizish vintiga va ajraluvchi gayka orqali supportga uzatiladi."
+  },
+  {
+   "b": "Metall kesish stanoklarning namunaviy detallari va mexanizmlari",
+   "q": "Tokarlik stanogining bosh harakat zanjiri bo'ylab harakat uzatilish ketma-ketligini joylashtiring: 1) shpindel; 2) elektr dvigatel; 3) tasmali uzatma; 4) friksion mufta va tezliklar qutisi",
+   "a": [
+    "2, 3, 4, 1",
+    "2, 4, 3, 1",
+    "3, 2, 4, 1",
+    "2, 3, 1, 4"
+   ],
+   "e": "Dvigateldan harakat tasmali uzatma orqali tezliklar qutisining kirish valiga, friksion mufta va tishli bloklar orqali shpindelga uzatiladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Markazlar orasidagi zagotovka uzunligi 400 mm, uning 200 mm uzunlikdagi qismida katta diametri 50 mm, kichik diametri 40 mm bo'lgan konus yo'nilishi kerak. Orqa babka korpusini qancha ko'ndalang siljitish kerak?",
+   "a": [
+    "10 mm",
+    "5 mm",
+    "20 mm",
+    "2,5 mm"
+   ],
+   "e": "H = L(D − d)/(2l) = 400·10/(2·200) = 10 mm; zagotovka va konus uzunliklari nisbati hisobga olinmasa 5 mm chiqadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Katta diametri 60 mm, kichik diametri 40 mm, uzunligi 50 mm bo'lgan kalta konus yuqori salazkani burish usulida yo'nilmoqda. Salazkani qanday burchakka burish kerak?",
+   "a": [
+    "≈ 11°19'",
+    "≈ 21°48'",
+    "≈ 5°43'",
+    "≈ 22°37'"
+   ],
+   "e": "tg α = (D − d)/(2l) = 20/100 = 0,2, bundan α ≈ 11°19'; 22°37' konusning to'liq burchagi bo'lib, salazka uning yarmiga buriladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Katta diametri 30 mm, kichik diametri 26 mm, uzunligi 80 mm bo'lgan konusning konusligi qancha?",
+   "a": [
+    "1:20",
+    "1:40",
+    "1:10",
+    "1:26"
+   ],
+   "e": "Konuslik K = (D − d)/l = 4/80 = 1:20; 1:40 esa nishablik (yarim konuslik) bo'lib, uni konuslik bilan adashtirish tipik xatodir."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Konus sirtlarni yo'nish holatlarini eng maqbul usul bilan moslashtiring: 1) uzunligi 3 mm, 45° li faska; 2) uzunligi 40 mm, nishab burchagi 15° bo'lgan kalta konus; 3) uzunligi 600 mm valdagi 1:50 konuslik; 4) seriyadagi uzunligi 250 mm, kichik burchakli aniq konuslar va a) orqa babkani ko'ndalang siljitish; b) konus (kopir) lineykasi; c) keng qirrali keskich; d) yuqori salazkani burish",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-c, 2-a, 3-d, 4-b"
+   ],
+   "e": "Juda kalta faska keng keskich bilan, kalta katta burchakli konus salazkani burib, uzun kichik konus orqa babkani siljitib, seriyadagi aniq konuslar esa konus lineykasi bilan yo'niladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Parma va markazlarning dumlari nima uchun Morze konusi bilan bajariladi?",
+   "a": [
+    "Kichik konuslik tufayli ishqalanish hisobiga o'z-o'zini tutib qoladi va asbobni aniq markazlaydi",
+    "Katta konus burchagi tufayli asbobni tez va kuch sarflamasdan chiqarib olish imkonini beradi",
+    "Konusli dum asbobni shpindel teshigida erkin aylanishga moslashtirib, sinishdan saqlaydi",
+    "Morze konusi faqat dyuymli rezbali asboblar bilan moslik uchun saqlab qolingan"
+   ],
+   "e": "Morze konusining burchagi kichik bo'lgani uchun dum teshikda ishqalanish bilan mahkam tutiladi va o'qdoshlikni ta'minlaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Uzun valning uchidagi torets sirtini yo'nish va unda markaz teshigini ochish kerak, valni markaz bilan tirab bo'lmaydi. Valning erkin uchini qanday tayanch bilan ushlab turish kerak?",
+   "a": [
+    "Staninaga mahkamlanadigan qo'zg'almas lunet bilan",
+    "Karetkaga mahkamlanadigan qo'zg'aluvchan lunet bilan",
+    "Orqa babkadagi aylanuvchi markaz bilan",
+    "Povodkovy patron va homutik bilan"
+   ],
+   "e": "Qo'zg'almas lunet valning uchini stanina ustida qo'zg'almas tutib, torets yo'nish va markazlash imkonini beradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Diametri 20 mm, uzunligi 500 mm bo'lgan valni butun uzunligi bo'ylab bir o'tishda yo'nishda egilishning oldini olish uchun qaysi moslama qo'llaniladi?",
+   "a": [
+    "Karetkaga mahkamlanib, keskich bilan birga harakatlanuvchi lunet",
+    "Staninaga mahkamlanib, zagotovka o'rtasida turuvchi lunet",
+    "To'rt kulachokli mustaqil patron",
+    "Burchaklikli planshayba"
+   ],
+   "e": "Qo'zg'aluvchan lunet keskich yonida zagotovkani tirab, kesish kuchidan egilishni butun uzunlik bo'ylab kamaytiradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Zagotovkalarni mahkamlash usullarini qo'llanish holati bilan moslashtiring: 1) uch kulachokli o'z-o'zini markazlovchi patron; 2) to'rt kulachokli patron; 3) markazlar orasida, povodkovy patron va homutik bilan; 4) planshayba va a) nosimmetrik murakkab shaklli yirik zagotovkani burchaklik orqali mahkamlash; b) bir necha o'rnatishda sirtlar o'qdoshligi saqlanishi kerak bo'lgan pog'onali val; c) to'g'ri to'rtburchak kesimli zagotovkani markazdan siljitib o'rnatish; d) dumaloq va olti qirrali prutoklar",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Uch kulachokli patron dumaloq va olti qirrali zagotovkalarni, to'rt kulachokli nosimmetriklarni, markazlar o'qdosh vallarni, planshayba esa murakkab yirik detallarni mahkamlaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Markazlarda katta aylanish chastotasida ishlov berishda orqa babkaga nima uchun aylanuvchi markaz o'rnatiladi?",
+   "a": [
+    "Qo'zg'almas markazning zagotovka bilan ishqalanib qizishi va tez yeyilishining oldini olish uchun",
+    "Zagotovkaga orqa babka tomonidan qo'shimcha aylanma harakat berish uchun",
+    "Zagotovkani markazlar orasida o'q bo'ylab erkin siljiydigan qilish uchun",
+    "Konus yo'nishda orqa babkani siljitish zaruratini yo'qotish uchun"
+   ],
+   "e": "Aylanuvchi markaz podshipniklarda zagotovka bilan birga aylanadi, shuning uchun markaz teshigida ishqalanish va qizish deyarli bo'lmaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Rezba turlarini profil burchagi va qo'llanishi bilan moslashtiring: 1) metrik; 2) trapetsiyasimon; 3) tirak (upor) rezba; 4) quvur dyuymli rezba va a) 55°, quvurlarning zich birikmalari; b) 30°, ikki tomonlama yuk uzatuvchi harakat vintlari; c) 60°, mahkamlash birikmalari; d) 3° va 30° li yon tomonlar, bir tomonlama katta o'q kuchi (press, domkrat)",
+   "a": [
+    "1-c, 2-b, 3-d, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-c, 2-b, 3-a, 4-d"
+   ],
+   "e": "Metrik rezba 60°, trapetsiyasimon 30°, tirak rezba nosimmetrik 3°/30°, quvur dyuymli rezba 55° profil burchagiga ega."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Qadami 2 mm bo'lgan uch kirimli rezba kesilmoqda. Stanokning surishlar qutisi (gitara) qaysi qiymatga sozlanishi kerak?",
+   "a": [
+    "Rezba yo'li — 6 mm ga",
+    "Rezba qadami — 2 mm ga",
+    "Qadamning kirimlar soniga nisbati — 0,67 mm ga",
+    "Qadam va kirimlar yig'indisi — 5 mm ga"
+   ],
+   "e": "Ko'p kirimli rezbada shpindelning bir aylanishida keskich rezba yo'li P_h = n·P = 3·2 = 6 mm ga siljishi kerak."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Qadami 1,5 mm bo'lgan to'rt kirimli rezbaning birinchi kirimi kesilgandan so'ng, ikkinchi kirimga o'tish uchun keskichni yuqori salazka bilan bo'ylama qancha siljitish kerak?",
+   "a": [
+    "1,5 mm",
+    "6,0 mm",
+    "0,375 mm",
+    "3,0 mm"
+   ],
+   "e": "Qo'shni kirimlar orasidagi masofa rezba qadamiga teng, shuning uchun keskich bir qadamga — 1,5 mm ga siljitiladi; 6 mm esa rezba yo'lidir."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Tashqi metrik rezba keskichini o'rnatishda qanday talablarga rioya qilinadi?",
+   "a": [
+    "Keskich uchi markaz balandligida, profil simmetriya o'qi esa shablon bo'yicha zagotovka o'qiga perpendikulyar o'rnatiladi",
+    "Keskich uchi markazdan 0,5 mm yuqorida, keskich esa zagotovka o'qiga 30° burchak ostida o'rnatiladi",
+    "Keskich ushlagichdan iloji boricha ko'proq chiqarilib, profil o'qi rezba qadami burchagida qiyalatiladi",
+    "Keskich markaz balandligidan pastda o'rnatilib, uning profil burchagi 55° ga keltiriladi"
+   ],
+   "e": "Keskich markaz balandligida va shablon bo'yicha to'g'ri o'rnatilmasa, rezba profili qiyshayadi va profil burchagi buziladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Tokarlik ishlovidagi nuqsonlarni ularning ehtimolli sababi bilan moslashtiring: 1) valning bochkasimon shakli; 2) markazlarda yo'nilgan valning konusligi; 3) torets markazida qolgan bo'rtiq; 4) sirtdagi titrash izlari va a) keskichning ushlagichdan ortiqcha chiqib turishi; b) ingichka zagotovkaning o'rtasida kesish kuchidan egilishi; c) keskich uchining markaz balandligiga to'g'ri o'rnatilmagani; d) orqa babka markazining shpindel o'qidan ko'ndalang siljiganligi",
+   "a": [
+    "1-b, 2-d, 3-c, 4-a",
+    "1-d, 2-b, 3-c, 4-a",
+    "1-b, 2-d, 3-a, 4-c",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Ingichka val o'rtada egilib bochkasimon chiqadi, siljigan orqa markaz konuslik beradi, noto'g'ri balandlik markazda bo'rtiq qoldiradi, uzun chiqarilgan keskich esa titraydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Kulrang cho'yanga tokarlik ishlovi odatda qanday sharoitda bajariladi va nima uchun?",
+   "a": [
+    "Quruq holda, chunki mayda sinik qirindi suyuqlik bilan aralashib, yo'naltiruvchilarni ifloslantiradi va yemiradi",
+    "Ko'p miqdorda emulsiya bilan, chunki cho'yanni kesishda eng ko'p issiqlik ajraladi",
+    "Faqat moy bilan, chunki cho'yan qirindisi uzun spiral shaklida o'ralib qoladi",
+    "Kerosin purkab, chunki cho'yan sirti suyuqliksiz zanglab qoladi"
+   ],
+   "e": "Cho'yanni kesishda sochiluvchan qirindi hosil bo'ladi va u odatda quruq holda ishlanadi, bu stanok va sex tozaligini saqlashga yordam beradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "45 markali po'latdan tayyorlangan valga qattiq qotishmali keskich bilan toza yo'nish uchun qaysi qotishma markasi to'g'ri tanlangan?",
+   "a": [
+    "T15K6",
+    "VK8",
+    "R6M5",
+    "U10A"
+   ],
+   "e": "Titan-volfram-kobaltli T15K6 qotishmasi po'latlarga toza ishlov berish uchun mo'ljallangan; VK8 cho'yanga, R6M5 tezkesar po'lat, U10A esa uglerodli asbob po'lati."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Keskichning oldingi burchagi γ kattalashtirilsa, kesish jarayonida qanday o'zgarish yuz beradi?",
+   "a": [
+    "Kesish kuchi kamayadi, lekin kesuvchi qirraning mustahkamligi pasayadi",
+    "Kesish kuchi ortadi va kesuvchi qirra mustahkamligi ham ortadi",
+    "Kesish kuchi o'zgarmaydi, faqat qirindi rangi o'zgaradi",
+    "Kesuvchi qirra mustahkamligi ortadi, sirt g'adir-budurligi esa keskin yomonlashadi"
+   ],
+   "e": "Oldingi burchak ortganda qirindi osonroq ajraladi va kuch kamayadi, ammo qirra o'tkirlashib, ponasi yupqalashgani uchun uning mustahkamligi pasayadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Rezbaning o'rtacha diametrini sex sharoitida eng aniq o'lchash usuli qaysi?",
+   "a": [
+    "Uch sim (simcha) usuli bilan mikrometr yordamida",
+    "Shtangensirkulning tashqi o'lchov jag'lari bilan",
+    "Rezba shabloni (rezbomer) bilan yorug'likka solishtirib",
+    "O'tadigan rezba halqa kalibri bilan"
+   ],
+   "e": "Uch sim usulida simlar profil botiqlariga qo'yilib, o'lchangan qiymatdan o'rtacha diametr hisoblanadi; rezbomer faqat qadamni, kalibr esa yaroqlilikni tekshiradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Tokar-vint qirquvchi stanokda markaziy teshik parmalashda parma qayerga o'rnatiladi va surish qanday beriladi?",
+   "a": [
+    "Orqa babka pinoliga; surish pinolni maxovik bilan siljitib beriladi",
+    "Keskich ushlagichga; surish karetkaning bo'ylama siljishi bilan beriladi",
+    "Shpindel teshigiga; surish zagotovkani orqa babka bilan bosib beriladi",
+    "Ko'ndalang salazkaga; surish ko'ndalang yurgizish vinti bilan beriladi"
+   ],
+   "e": "Tokarlik stanogida zagotovka aylanadi, parma esa orqa babka pinolida qo'zg'almas turib, pinol bilan o'q bo'ylab suriladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Patronga mahkamlangan zagotovkadan tayyor detalni qirqib tushirishda (otrezkada) qaysi sxema to'g'ri?",
+   "a": [
+    "Qirqish joyi patron jag'lariga iloji boricha yaqin, keskich markaz balandligida va o'qqa perpendikulyar",
+    "Qirqish joyi patrondan iloji boricha uzoqda, keskich markazdan biroz yuqorida",
+    "Zagotovkaning erkin uchi orqa markaz bilan tiralgan holda oxirigacha qirqiladi",
+    "Keskich qiya o'rnatilib, qirqish bo'ylama surish bilan bajariladi"
+   ],
+   "e": "Qirqish joyi patronga yaqin bo'lsa bikrlik yuqori bo'ladi, keskich markazda va perpendikulyar bo'lsa, u tiqilib sinmaydi; orqa markaz bilan qirqish asbobni qisib qo'yadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Universal tokarlik stanogida seriyali ishlab chiqarishda kalta fasonli sirtni (masalan, dastaning bo'ynini) yo'nishning eng unumdor usuli qaysi?",
+   "a": [
+    "Fasonli keskich bilan ko'ndalang surishda",
+    "O'tuvchi keskich bilan bo'ylama va ko'ndalang qo'l surishlarini birlashtirib",
+    "Kesib tushiruvchi keskich bilan bir necha pog'onada",
+    "Yo'nuvchi keskich bilan ichki tomondan"
+   ],
+   "e": "Fasonli keskich profilni bir kirishda nusxalaydi, shuning uchun kalta fasonli sirtlar seriyali ishlab chiqarishda tez va bir xil ishlanadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "M10 (qadami 1,5 mm) ichki rezbani metchik bilan kesish uchun po'lat detalda taxminan qanday diametrli teshik parmalanadi?",
+   "a": [
+    "8,5 mm",
+    "10 mm",
+    "7,0 mm",
+    "9,5 mm"
+   ],
+   "e": "Metchik ostidagi teshik diametri taxminan d − P = 10 − 1,5 = 8,5 mm; 10 mm teshikda rezba profili deyarli hosil bo'lmaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Stanok va asbob dastalari sirtida rifl (nakatka) qanday hosil qilinadi?",
+   "a": [
+    "Nakatka roliklarini aylanayotgan sirtga bosib, metallni plastik deformatsiyalash orqali",
+    "Fasonli keskich bilan qirindi ajratib, bir yurishda kesish orqali",
+    "Jilvir doirasi bilan sirtga qiya chiziqlar tushirish orqali",
+    "Ingichka disk freza bilan bo'luvchi kallakda ariqchalar frezalash orqali"
+   ],
+   "e": "Nakatka qirindisiz ishlov bo'lib, qattiq roliklar sirtni siqib, unda to'g'ri yoki to'r shaklidagi rifl hosil qiladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "To'rt kulachokli patronning uch kulachokli o'z-o'zini markazlovchi patronga nisbatan xususiyatlarini aniqlang: 1) kulachoklar bir-biridan mustaqil siljiydi; 2) zagotovkani har gal tekshirib, markazlab o'rnatish talab etiladi; 3) zagotovkani avtomatik ravishda o'z-o'zidan markazlaydi; 4) nosimmetrik va to'rtburchak zagotovkalarni mahkamlash mumkin; 5) mahkamlash vaqti qisqaroq bo'ladi; 6) eksentrik o'rnatish imkonini beradi",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 4",
+    "1, 3, 4, 6",
+    "1, 2, 4, 5, 6"
+   ],
+   "e": "To'rt kulachokli patronning kulachoklari alohida siljigani uchun u nosimmetrik va eksentrik o'rnatishga mos, ammo har gal markazlash vaqt talab qiladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Ingichka uzun valni yo'nishda uning egilishini kamaytiruvchi choralarni aniqlang: 1) kesish chuqurligini oshirish; 2) lunetdan foydalanish; 3) bosh plandagi burchagi φ = 90° bo'lgan keskich qo'llash; 4) surishni eng katta qiymatgacha oshirish; 5) erkin uchini aylanuvchi orqa markaz bilan tirash; 6) qo'yimni bir necha kichik chuqurlikdagi yurishlarda olish",
+   "a": [
+    "2, 3, 5, 6",
+    "2, 3, 5",
+    "1, 2, 3, 5, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Lunet va orqa markaz qo'shimcha tayanch beradi, φ = 90° keskich radial kuchni kamaytiradi, kichik chuqurliklar esa kesish kuchini pasaytiradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Tokarlik stanogida rezba hosil qilishda qo'llaniladigan asboblarni aniqlang: 1) rezba keskichi; 2) plashka; 3) metchik; 4) rezba taroq (grebenka); 5) chervyakli freza; 6) shever",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3",
+    "1, 2, 3, 4, 5",
+    "1, 3, 4, 6"
+   ],
+   "e": "Tokarlik stanogida rezba keskich, taroq, plashka va metchik bilan olinadi; chervyakli freza va shever tishli g'ildiraklarga ishlov berish asboblaridir."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Quyidagilardan qaysilari rezbaning geometrik parametrlari hisoblanadi? 1) kesish tezligi; 2) qadam; 3) profil burchagi; 4) o'rtacha diametr; 5) tashqi (nominal) diametr; 6) shpindel aylanish chastotasi",
+   "a": [
+    "2, 3, 4, 5",
+    "2, 3, 5",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Rezbaning geometrik parametrlari qadam, profil burchagi, tashqi, o'rtacha va ichki diametrlardir; tezlik va chastota esa ishlov berish rejimiga tegishli."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Orqa babkani siljitish usulida konus yo'nish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) sinov yurishidan keyin konuslikni kalibr bilan tekshirish; 2) siljish kattaligi H ni hisoblash; 3) qo'yimni yakuniy o'lchamgacha yo'nish; 4) orqa babka korpusini ko'ndalang vint bilan H ga siljitib, siljishni tekshirish",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 4, 3, 1",
+    "2, 1, 4, 3"
+   ],
+   "e": "Avval siljish hisoblanadi va babka siljitiladi, so'ng sinov yurishida konuslik tekshirilib, kerak bo'lsa to'g'rilangach, o'lchamga yo'niladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Pog'onali valning bir uchiga patronda ishlov berish o'tishlarini to'g'ri ketma-ketlikda joylashtiring: 1) pog'onalarni toza yo'nish; 2) torets yo'nish; 3) pog'onalarni xomaki yo'nish; 4) markaz teshigini ochish; 5) faskalarni yo'nish",
+   "a": [
+    "2, 4, 3, 1, 5",
+    "4, 2, 3, 1, 5",
+    "2, 3, 4, 1, 5",
+    "2, 4, 1, 3, 5"
+   ],
+   "e": "Torets tekislanib markaz teshigi ochiladi, so'ng xomaki va toza yo'nish bajariladi, faskalar esa oxirida olinadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Tashqi rezbani keskich bilan kesishga tayyorlash va bajarish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) rezba keskichini shablon bo'yicha o'rnatish; 2) rezba ostidagi diametrni yo'nish; 3) rezbani bir necha yurishda to'liq profilgacha kesish; 4) rezba boshlanishida faska ochish; 5) sinov izi bo'yicha qadamni rezbomer bilan tekshirish",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Avval rezba ostiga diametr va faska yo'niladi, so'ng rezba keskichi o'rnatiladi, sinov izi bilan qadam tekshirilib, rezba to'liq kesiladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Silindrik freza bilan qarshi frezalashda har bir tish kesayotgan qirindining qalinligi qanday o'zgaradi?",
+   "a": [
+    "Noldan eng katta qiymatgacha ortib boradi",
+    "Eng katta qiymatdan nolgacha kamayib boradi",
+    "Tishning butun kesish yoyi bo'ylab o'zgarmas qoladi",
+    "Kesish yoyining o'rtasida eng katta bo'lib, ikki chetida nolga teng"
+   ],
+   "e": "Qarshi frezalashda tish kesishni nol qalinlikdan boshlaydi, avval sirpanib, so'ng qirindi qalinligi chiqishda eng katta bo'ladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Qarshi frezalashda zagotovkani moslamada ayniqsa ishonchli qisish talab etilishining sababi nima?",
+   "a": [
+    "Kesish kuchining vertikal tashkil etuvchisi zagotovkani stoldan ko'tarishga intiladi",
+    "Kesish kuchining vertikal tashkil etuvchisi zagotovkani stolga juda qattiq bosadi",
+    "Qarshi frezalashda freza aylanish chastotasi doimo ikki baravar katta bo'ladi",
+    "Qarshi frezalashda sovutuvchi suyuqlik berish taqiqlangan bo'ladi"
+   ],
+   "e": "Qarshi frezalashda tish zagotovkani pastdan yuqoriga qarab kesadi va kesish kuchi uni moslamadan ko'tarib, yulib olishga intiladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Frezalar turlarini ularning asosiy qo'llanishi bilan moslashtiring: 1) silindrik freza; 2) torets freza; 3) ikki tishli shponka frezasi; 4) uch tomonlama disk freza va a) yopiq shponka pazlarini zagotovkaga o'q bo'ylab botib kirib frezalash; b) gorizontal-frezalash stanogida tekisliklarni frezalash; c) vertikal-frezalash stanogida keng tekisliklarni yuqori unumdorlik bilan frezalash; d) ariqchalar va pog'onalarni frezalash",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Silindrik freza gorizontal stanokda tekislik, torets freza keng tekislik, shponka frezasi yopiq paz, disk freza esa ariq va pog'onalarni frezalaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Tekisliklarni frezalashda torets frezaning silindrik frezaga nisbatan yuqori unumdorligining asosiy sababi nima?",
+   "a": [
+    "Ko'p tishlar bir vaqtda kesadi va freza shpindelga bikr o'rnatiladi",
+    "Torets freza faqat yo'lakay frezalashda ishlatilgani uchun kesish kuchi nolga yaqin bo'ladi",
+    "Torets frezaning diametri kichik bo'lgani uchun aylanish chastotasini cheksiz oshirish mumkin",
+    "Torets frezada tishlar soni kam bo'lgani uchun qirindi hosil bo'lmaydi va issiqlik ajralmaydi"
+   ],
+   "e": "Torets freza ko'p tishli bo'lib, ravon kesadi, bevosita shpindel uchiga bikr mahkamlanadi va katta kesish rejimlarida ishlay oladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Frezada tishlar soni 10 ta, tishga surish 0,08 mm/tish, aylanish chastotasi 250 min⁻¹. Minutlik surish qancha?",
+   "a": [
+    "200 mm/min",
+    "20 mm/min",
+    "2000 mm/min",
+    "0,8 mm/min"
+   ],
+   "e": "s_m = s_z·z·n = 0,08·10·250 = 200 mm/min; 0,8 mm esa bir aylanishdagi surish bo'lib, uni minutlik surish bilan adashtirish xato."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Diametri 80 mm bo'lgan tezkesar freza bilan 31,4 m/min kesish tezligida ishlash kerak. Shpindelning hisobiy aylanish chastotasi qancha?",
+   "a": [
+    "≈ 125 min⁻¹",
+    "≈ 393 min⁻¹",
+    "≈ 250 min⁻¹",
+    "≈ 63 min⁻¹"
+   ],
+   "e": "n = 1000v/(πD) = 1000·31,4/(3,14·80) ≈ 125 min⁻¹; 393 π hisobga olinmaganda, 250 radius olinganda chiqadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Xarakteristikasi N = 40 bo'lgan universal bo'luvchi kallakda z = 17 tishli g'ildirakni oddiy bo'lish usulida frezalash uchun dastani har bir bo'lishda qancha burish kerak?",
+   "a": [
+    "2 6/17 aylanish",
+    "17/40 aylanish",
+    "2 6/40 aylanish",
+    "2,35 aylanish (2 aylanish va 35 teshik)"
+   ],
+   "e": "n = N/z = 40/17 = 2 6/17, ya'ni dasta 2 to'liq va 17 teshikli doirada 6 oraliqqa buriladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Universal bo'luvchi kallakda differensial bo'lish usuli qaysi holatda qo'llaniladi?",
+   "a": [
+    "Oddiy bo'lish uchun mos teshikli doira bo'lmagan tishlar sonida (masalan, z = 61)",
+    "Tishlar soni 40 ga qoldiqsiz bo'linadigan barcha hollarda",
+    "Faqat to'g'ri tishli silindrik g'ildiraklarni modulli freza bilan kesishda",
+    "Bo'luvchi kallak shpindelini teng 90° ga burish kerak bo'lganda"
+   ],
+   "e": "Differensial bo'lishda kallak shpindeli almashinuvchi g'ildiraklar orqali bo'luvchi disk bilan bog'lanib, oddiy usulda olib bo'lmaydigan bo'lishlar bajariladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "8 talik modulli disk frezalar to'plamidan z = 30 tishli g'ildirakni kesish uchun qaysi raqamli freza tanlanadi?",
+   "a": [
+    "№ 5 (26–34 tish)",
+    "№ 4 (21–25 tish)",
+    "№ 6 (35–54 tish)",
+    "№ 3 (17–20 tish)"
+   ],
+   "e": "To'plamdagi har bir freza ma'lum tishlar soni diapazoniga mo'ljallangan va z = 30 uchun 26–34 tishlarga mo'ljallangan № 5 freza olinadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Fasonli (orqa sirti zatilovka qilingan) frezalar qaysi sirti bo'yicha charxlanadi va nima uchun?",
+   "a": [
+    "Oldingi sirti bo'yicha, chunki shunda tish profili saqlanadi",
+    "Orqa sirti bo'yicha, chunki bunda freza diametri o'zgarmay qoladi",
+    "Torets sirti bo'yicha, chunki bunda tishlar soni ortadi",
+    "Barcha sirtlari bo'yicha navbat bilan, chunki profil har gal yangidan hosil qilinadi"
+   ],
+   "e": "Zatilovka qilingan tishning orqa sirti profilni saqlaydigan egri chiziq bo'yicha bajarilgan, shuning uchun faqat oldingi sirt charxlanadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Silindrik frezalar nima uchun vint chizig'i bo'ylab joylashgan tishlar bilan tayyorlanadi?",
+   "a": [
+    "Tishlar kesishga navbatma-navbat ravon kirib, zarb va titrash kamayadi",
+    "Vint tishlar qirindini zagotovkaga bosib, sirtni silliqlaydi",
+    "Vint tishli frezani charxlash to'g'ri tishli frezaga qaraganda doimo osonroq",
+    "Vint tishlar frezaning aylanish yo'nalishini avtomatik o'zgartiradi"
+   ],
+   "e": "Vint tishlarda bir vaqtda kesayotgan tishlar soni deyarli o'zgarmaydi, shuning uchun kesish kuchi tekis bo'lib, freza ravon ishlaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Silindrik freza bilan tekislik frezalashda kesish chuqurligi t qanday o'lchanadi?",
+   "a": [
+    "Freza o'qiga perpendikulyar yo'nalishda bir yurishda olinadigan qatlam qalinligi sifatida",
+    "Freza o'qiga parallel yo'nalishdagi ishlov berilayotgan sirt eni sifatida",
+    "Stolning bir minutda bosib o'tadigan yo'li sifatida",
+    "Freza diametrining tishlar soniga nisbati sifatida"
+   ],
+   "e": "Silindrik frezalashda t freza o'qiga perpendikulyar olinadigan qatlam qalinligi, freza o'qi bo'ylab o'lchanadigan o'lcham esa frezalash eni B hisoblanadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Vertikal-frezalash stanogida shpindel babkasini burish imkoniyati qanday ishni bajarishga imkon beradi?",
+   "a": [
+    "Zagotovkani qayta o'rnatmasdan qiya tekisliklarni torets yoki barmoqsimon freza bilan frezalash",
+    "Freza aylanish yo'nalishini o'zgartirmasdan qarshi frezalashdan yo'lakay frezalashga o'tish",
+    "Stolni vertikal o'q atrofida burib, vint ariqchalarini frezalash",
+    "Shpindelni gorizontal holatga keltirib, uni opravka va serga bilan ishlatish"
+   ],
+   "e": "Shpindel babkasi burilganda freza o'qi zagotovka sirtiga nisbatan qiyalanadi va qiya tekislik bir o'rnatishda olinadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Torets freza bilan tekislik frezalashda frezaning diametri D va frezalash eni B orasida qanday nisbat tavsiya etiladi?",
+   "a": [
+    "D ≈ (1,25…1,5)·B",
+    "D ≈ (0,5…0,8)·B",
+    "D = B",
+    "D ≈ (3…4)·B"
+   ],
+   "e": "Freza diametri frezalash enidan biroz katta olinsa, tishlarning kirish-chiqish sharoiti yaxshilanadi va freza samarali ishlaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Yirik tishli frezalarning xomaki frezalashda afzalligi nimada?",
+   "a": [
+    "Tishlar orasidagi katta bo'shliq qirindini sig'diradi va katta qo'yimni olish imkonini beradi",
+    "Yirik tishlar sirtning eng past g'adir-budurligini ta'minlaydi",
+    "Yirik tishli frezalarda kesish tezligini nolga yaqin qilib ishlash mumkin",
+    "Yirik tishli frezalar zagotovkani qizdirmasdan toblab qo'yadi"
+   ],
+   "e": "Xomaki ishda qirindi hajmi katta bo'lgani uchun tish oralig'i keng bo'lishi kerak, toza ishda esa mayda tishli frezalar yaxshi sirt beradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Stanok yo'naltiruvchilaridagi \"qaldirg'och dumi\" profilini frezalash uchun qaysi frezadan foydalaniladi?",
+   "a": [
+    "Dumli bir burchakli (konussimon) freza",
+    "Uch tomonlama disk freza",
+    "Silindrik freza",
+    "Modulli disk freza"
+   ],
+   "e": "Qaldirg'och dumi profilining qiya yon tomonlari burchakli freza bilan, avval olingan to'g'ri burchakli paz asosida frezalanadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Gorizontal-frezalash stanogida uzun opravkaga o'rnatilgan disk freza kuchli titramoqda. Buning eng ehtimolli sababi nima?",
+   "a": [
+    "Opravka uchi serga podshipnigiga tayanmagan yoki freza tayanchdan uzoq",
+    "Freza tishlari soni juda ko'p bo'lib, ularning hammasi bir vaqtda kesishda qatnashadi",
+    "Freza qarshi frezalash sxemasida ishlamoqda",
+    "Sovutuvchi suyuqlik ortiqcha berilmoqda"
+   ],
+   "e": "Tayanchsiz uzun opravka kesish kuchidan egilib, freza titraydi; serga va frezani shpindelga yaqin o'rnatish bikrlikni oshiradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Frezalash uchun yo'l uzunligi (kirish va chiqish bilan) 200 mm, minutlik surish 250 mm/min. Bitta yurishdagi asosiy vaqt qancha?",
+   "a": [
+    "0,8 min",
+    "1,25 min",
+    "8,0 min",
+    "0,08 min"
+   ],
+   "e": "T_a = L/s_m = 200/250 = 0,8 min; 1,25 min nisbat teskari olinganda chiqadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Vertikal-frezalash stanogida torets freza bilan frezalangan tekislik biroz botiq chiqdi va unda kesishgan izlar ko'rinmoqda. Buning ehtimolli sababi nima?",
+   "a": [
+    "Shpindel o'qi stol tekisligiga perpendikulyar emas — freza orqa tishlari ham sirtni kesmoqda",
+    "Freza tishlari soni xomaki frezalash uchun yetarli emas",
+    "Minutlik surish tishga surishdan kichik qilib belgilangan",
+    "Freza qattiq qotishma o'rniga tezkesar po'latdan tayyorlangan"
+   ],
+   "e": "Shpindel o'qi stolga perpendikulyar bo'lmasa, freza orqa tomoni bilan ham kesib, tekislikni botiq qiladi va kesishgan izlar qoldiradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Oddiy barmoqsimon freza bilan yopiq cho'ntak frezalashdan oldin nima uchun dastlabki teshik parmalanadi?",
+   "a": [
+    "Torets tishlari markazgacha yetmagani uchun u o'q bo'ylab botib kesa olmaydi",
+    "Teshik sovutuvchi suyuqlikni cho'ntak tubidagi kesish zonasiga to'g'ridan-to'g'ri yetkazish uchun xizmat qiladi",
+    "Parmalangan teshik frezaning aylanish chastotasini kamaytirishga imkon beradi",
+    "Teshik orqali zagotovka stolga bolt bilan mahkamlanadi"
+   ],
+   "e": "Oddiy barmoqsimon frezada torets tishlari markazgacha yetmaydi, shuning uchun u o'q bo'ylab botira olmaydi; shponka frezasi esa bunga moslashgan."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Universal bo'luvchi kallak yordamida bajariladigan ishlarni aniqlang: 1) olti qirrali kallakni frezalash; 2) modulli disk freza bilan tish kesish; 3) universal-frezalash stanogida parmaning vint ariqchasini frezalash; 4) shlitsli valni frezalash; 5) keng tekislikni torets freza bilan frezalash; 6) yopiq shponka pazini frezalash",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Bo'luvchi kallak zagotovkani teng qismlarga burish va vint harakati uchun aylantirishda ishlatiladi; tekislik va bitta paz uchun bo'lish talab etilmaydi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Yo'lakay frezalashning qarshi frezalashga nisbatan afzalliklarini aniqlang: 1) kesish kuchi zagotovkani stolga bosadi; 2) sirt g'adir-budurligi odatda kamroq bo'ladi; 3) qattiq quyma qobiqli zagotovkalarga ayniqsa mos keladi; 4) tish sirpanmasdan kirgani uchun asbob kamroq yeyiladi; 5) stol surish vintidagi tirqish ahamiyatsiz bo'ladi; 6) tishning zagotovkaga kirishida zarb bo'lmaydi",
+   "a": [
+    "1, 2, 4",
+    "1, 2",
+    "1, 2, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "e": "Yo'lakay frezalashda tish qalin qirindidan boshlab kesadi, zagotovkani stolga bosadi va sirt sifati yaxshi bo'ladi, lekin qobiqli zagotovka va tirqishli stol vinti uchun mos emas."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Frezalashdagi surishlar orasidagi to'g'ri bog'lanishlarni aniqlang (s_z — tishga, s_o — aylanishga, s_m — minutlik surish, z — tishlar soni, n — aylanish chastotasi): 1) s_o = s_z·z; 2) s_m = s_o·n; 3) s_m = s_z·z·n; 4) s_z = s_m·z·n; 5) s_o = s_m·n; 6) s_z = s_o/z",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 3",
+    "1, 3, 4, 6",
+    "2, 3, 5, 6"
+   ],
+   "e": "Aylanishga surish tishga surishning tishlar soniga ko'paytmasi, minutlik surish esa aylanishga surishning chastotaga ko'paytmasidir."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Quyidagi frezalardan qaysilari dumli (xvostovikli) frezalar hisoblanadi? 1) barmoqsimon freza; 2) silindrik freza; 3) shponka frezasi; 4) T-simon pazlar uchun freza; 5) uch tomonlama disk freza; 6) modulli disk freza",
+   "a": [
+    "1, 3, 4",
+    "1, 3",
+    "1, 3, 4, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Barmoqsimon, shponka va T-simon pazlar frezalari dum bilan shpindelga o'rnatiladi; silindrik va disk frezalar esa teshikli bo'lib, opravkaga kiydiriladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Frezalash stanoklari turlarini ularning tavsifi bilan moslashtiring: 1) gorizontal-frezalash konsolli; 2) vertikal-frezalash konsolli; 3) universal-frezalash; 4) bo'ylama-frezalash va a) shpindeli vertikal, stoli konsol bo'ylab vertikal siljiydi; b) stoli vertikal o'q atrofida burila oladi, vint ariqchalarini frezalash mumkin; c) og'ir yirik zagotovkalar uchun konsolsiz, bir necha shpindel kallakli; d) shpindeli gorizontal, opravkaning erkin uchi sergaga tayanadi",
+   "a": [
+    "1-d, 2-a, 3-b, 4-c",
+    "1-a, 2-d, 3-b, 4-c",
+    "1-d, 2-a, 3-c, 4-b",
+    "1-d, 2-b, 3-a, 4-c"
+   ],
+   "e": "Gorizontal stanok opravka va serga bilan, vertikal stanok vertikal shpindel bilan, universal stanok buriladigan stol bilan, bo'ylama stanok esa og'ir detallar uchun konsolsiz bajariladi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Frezalashdagi nuqsonlarni ularning ehtimolli sababi bilan moslashtiring: 1) frezalangan tekislik bazaga parallel emas; 2) sirtda titrash izlari; 3) disk freza bilan olingan paz eni o'lchamdan katta; 4) yo'lakay frezalashda stol oldinga tortilib ketishi va a) disk frezaning yon tomonga tepishi; b) zagotovka tagiga qirindi tushib, noto'g'ri bazalangan; c) opravka sergasiz yoki yetarlicha bikr emas; d) stol vinti va gaykasi orasidagi tirqish bartaraf etilmagan",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-c, 3-d, 4-a",
+    "1-b, 2-a, 3-c, 4-d"
+   ],
+   "e": "Noto'g'ri bazalash parallellikni, bikrlik yetishmasligi titrashni, frezaning tepishi pazni kengaytirishni, vintdagi tirqish esa yo'lakay frezalashda stolning tortilishini keltirib chiqaradi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "T-simon pazni frezalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) T-simon freza bilan pazning pastki kengaygan qismini frezalash; 2) barmoqsimon yoki disk freza bilan to'g'ri burchakli markaziy ariqni frezalash; 3) burchakli freza bilan paz qirralarida faskalar olish; 4) zagotovkani stolga o'rnatib, to'g'rilab mahkamlash",
+   "a": [
+    "4, 2, 1, 3",
+    "4, 1, 2, 3",
+    "2, 4, 1, 3",
+    "4, 2, 3, 1"
+   ],
+   "e": "T-simon freza bo'yni o'tishi uchun avval to'g'ri burchakli ariq ochiladi, so'ng pastki kengaygan qism frezalanadi va oxirida faskalar olinadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Vertikal-frezalash stanogida tiskiga mahkamlangan zagotovkaning ustki tekisligini frezalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) frezani zagotovka sirtiga tekkizib, vertikal surish limbini nolga keltirish; 2) tiskini stolga o'rnatib, indikator bilan to'g'rilash; 3) ishchi surishni yoqib frezalash; 4) zagotovkani tiskiga mahkamlash; 5) stolni kesish chuqurligiga ko'tarish",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 4, 5, 1, 3",
+    "2, 1, 4, 5, 3"
+   ],
+   "e": "Tiski to'g'rilangach zagotovka mahkamlanadi, freza sirtga tekkizilib limb nolga qo'yiladi, so'ng chuqurlik o'rnatilib frezalanadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Modulli disk freza bilan tishli g'ildirakni frezalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) birinchi tish botig'ini frezalash; 2) zagotovkani opravkada bo'luvchi kallak markazlariga o'rnatish; 3) bo'luvchi kallak dastasini hisoblangan teshiklar soniga burish; 4) frezani zagotovka o'qiga nisbatan markazlash; 5) keyingi botiqni frezalab, bo'lishni takrorlash",
+   "a": [
+    "2, 4, 1, 3, 5",
+    "4, 2, 1, 3, 5",
+    "2, 4, 3, 5, 1",
+    "2, 1, 4, 3, 5"
+   ],
+   "e": "Zagotovka o'rnatilib freza uning o'qiga markazlanadi, birinchi botiq frezalanadi, so'ng har bir bo'lishdan keyin keyingi botiq ishlanadi."
+  },
+  {
+   "b": "Tokarlik va frezalash stanoklari",
+   "q": "Shponka frezasi bilan yopiq shponka pazini mayatnik usulida frezalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) chuqurlik yetguncha botirish va bo'ylama yurishni navbatma-navbat takrorlash; 2) frezani pazning bir uchiga, val o'qiga nisbatan markazlab keltirish; 3) frezani chiqarib, pazni kalibr bilan tekshirish; 4) frezani kichik chuqurlikka botirish va paz uzunligi bo'ylab bo'ylama surish",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Freza markazlangach, kichik botirish va bo'ylama yurish ketma-ket takrorlanib paz chuqurligi olinadi, so'ng paz kalibr bilan tekshiriladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "An'anaviy bir shpindelli prutokli tokarlik avtomatida ish sikli qanday boshqariladi?",
+   "a": [
+    "Kulachokli taqsimlovchi val yordamida",
+    "Raqamli dastur bilan, har bir detal uchun dastur qayta yuklanadi",
+    "Operator boshqaruv dastaklari bilan, sikl qo'lda takrorlanadi",
+    "Kopir lineykasi bilan, sikl kopir uzunligiga teng bo'ladi"
+   ],
+   "e": "Kulachokli avtomatlarda barcha ishchi va yordamchi harakatlar taqsimlovchi valdagi kulachoklar bilan boshqariladi va valning bir aylanishi bir siklga teng."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Tokarlik avtomati turlarini ularda ishlanadigan detallar bilan moslashtiring: 1) fasonli-qirquvchi avtomat; 2) bo'ylama-tokarlik avtomati; 3) tokar-revolver avtomati; 4) ko'p shpindelli prutokli avtomat va a) yirik seriyali va ommaviy ishlab chiqarishdagi o'rta murakkab detallar, bir vaqtda bir necha pozitsiyada; b) teshik, rezba va pog'onalarga ega murakkab detallar, revolver kallakdagi ko'p asbob bilan; c) diametri kichik, uzun ingichka aniq detallar, yo'naltiruvchi vtulka yaqinida; d) kalta oddiy fasonli detallar, ko'ndalang supportlardagi keskichlar bilan",
+   "a": [
+    "1-d, 2-c, 3-b, 4-a",
+    "1-c, 2-d, 3-b, 4-a",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-d, 2-b, 3-c, 4-a"
+   ],
+   "e": "Fasonli-qirquvchi avtomat oddiy kalta detallarga, bo'ylama-tokarlik avtomati ingichka uzun detallarga, revolver avtomati murakkab detallarga, ko'p shpindelli avtomat esa katta dasturga mo'ljallangan."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Olti shpindelli ketma-ket ta'sirli prutokli avtomatda shpindel bloki har burilganda nechta tayyor detal chiqadi?",
+   "a": [
+    "Bitta",
+    "Oltita",
+    "Uchta",
+    "Ikkita"
+   ],
+   "e": "Ketma-ket ta'sirli avtomatda zagotovka barcha pozitsiyalardan navbat bilan o'tadi va har burilishda faqat oxirgi pozitsiyadan bitta tayyor detal chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Ketma-ket ta'sirli ko'p shpindelli avtomatda sikl vaqti nima bilan belgilanadi?",
+   "a": [
+    "Eng uzoq davom etadigan (limitlovchi) pozitsiyadagi o'tish vaqti va blokni burish vaqti bilan",
+    "Barcha pozitsiyalardagi o'tishlar vaqtlarining yig'indisi bilan",
+    "Eng qisqa o'tish vaqtining shpindellar soniga ko'paytmasi bilan",
+    "Faqat shpindel blokini burish va qayd etish vaqti bilan"
+   ],
+   "e": "Barcha pozitsiyalarda ishlov bir vaqtda bajariladi, shuning uchun sikl eng uzun o'tish bilan cheklanadi va o'tishlarni pozitsiyalar bo'yicha teng taqsimlash muhim."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Yirik seriyali ishlab chiqarishda shtampovkalangan dona zagotovkalardan tishli g'ildirak xomakilariga ishlov berish uchun qaysi jihoz eng maqbul?",
+   "a": [
+    "Ko'p keskichli patronli tokarlik yarimavtomati",
+    "Bir shpindelli prutokli fasonli-qirquvchi avtomat",
+    "Bo'ylama-tokarlik prutokli avtomati",
+    "Universal tokar-vint qirquvchi stanok"
+   ],
+   "e": "Dona zagotovkalar prutokli avtomatlarda ishlanmaydi, ko'p keskichli patronli yarimavtomat esa bir necha sirtga bir vaqtda ishlov berib, yuqori unumdorlik beradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Gidrokopir tokarlik yarimavtomatida keskich trayektoriyasi qanday beriladi?",
+   "a": [
+    "Kopir yoki etalon detal shaklini kuzatuvchi gidravlik tizim orqali",
+    "Taqsimlovchi valdagi kulachoklar profili orqali",
+    "Raqamli dastur va servoyuritmalar orqali",
+    "Operatorning qo'l surishlari orqali"
+   ],
+   "e": "Gidrokopir supportida shchup kopir shaklini kuzatadi va gidravlik kuchaytirgich keskichni shu shakl bo'yicha siljitadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Prutokli tokarlik avtomatida prutok shpindelda qanday mahkamlanadi?",
+   "a": [
+    "Siqish tsangasi bilan",
+    "Uch kulachokli patron bilan",
+    "Markazlar orasida homutik bilan",
+    "Planshayba va burchaklik bilan"
+   ],
+   "e": "Prutokli avtomatlarda prutok shpindel ichidagi tsanga bilan tez qisiladi va bo'shatiladi, bu prutokni avtomatik uzatishga imkon beradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Oldingi detal qirqib tushirilgandan so'ng prutokli avtomat siklining bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) prutokni tsangada qisish; 2) tsangani bo'shatish; 3) yo'nish, parmalash va rezba o'tishlarini bajarish; 4) prutokni tirgakkacha uzatish; 5) tayyor detalni qirqib tushirish",
+   "a": [
+    "2, 4, 1, 3, 5",
+    "4, 2, 1, 3, 5",
+    "2, 1, 4, 3, 5",
+    "2, 4, 3, 1, 5"
+   ],
+   "e": "Tsanga bo'shatilib prutok tirgakkacha uzatiladi, so'ng qisiladi, ishlov beriladi va tayyor detal qirqib tushiriladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Nima uchun kulachokli tokarlik avtomatlari asosan yirik seriyali va ommaviy ishlab chiqarishda qo'llaniladi?",
+   "a": [
+    "Qayta sozlashga yangi kulachoklar tayyorlash kerak, bu xarajat faqat katta dasturda qoplanadi",
+    "Kulachokli avtomatlar faqat qattiq qotishmali asboblar bilan ishlaydi, ular esa kichik seriyalarda ishlatilmaydi",
+    "Kulachokli avtomatlarning aniqligi universal stanoklarnikidan doimo past bo'lgani uchun ular faqat xomaki ishlarga qo'llaniladi",
+    "Kulachokli avtomatlarda faqat bitta o'lchamdagi detal ishlanadi va ularni qayta sozlab bo'lmaydi"
+   ],
+   "e": "Qayta sozlash uzoq va qimmat bo'lgani uchun avtomatlarning yuqori unumdorligi katta va barqaror dasturdagina iqtisodiy samara beradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Kulachokli avtomatni yangi detalga sozlash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) kulachoklar va asboblarni avtomatga o'rnatish; 2) sozlash kartasi va siklogrammani ishlab chiqish; 3) partiyaga ishlov berish; 4) kulachoklarni loyihalash va tayyorlash; 5) sinov detalini ishlab, o'lchamlarni rostlash",
+   "a": [
+    "2, 4, 1, 5, 3",
+    "4, 2, 1, 5, 3",
+    "2, 1, 4, 5, 3",
+    "2, 4, 5, 1, 3"
+   ],
+   "e": "Avval sozlash kartasi va siklogramma tuziladi, ular asosida kulachoklar tayyorlanib o'rnatiladi, sinov detali bilan rostlangach partiya ishlanadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Ko'p shpindelli tokarlik avtomatlarining bir shpindelli avtomatlarga nisbatan xususiyatlarini aniqlang: 1) unumdorligi ancha yuqori; 2) sozlash murakkab va uzoq davom etadi; 3) yakka ishlab chiqarishda tejamli; 4) bir vaqtda bir necha zagotovkaga ishlov beriladi; 5) faqat qo'l boshqaruvida ishlaydi; 6) aniqligi bir shpindelli avtomatnikidan doimo yuqori",
+   "a": [
+    "1, 2, 4",
+    "1, 4",
+    "1, 2, 4, 6",
+    "1, 2, 3, 4"
+   ],
+   "e": "Ko'p shpindelli avtomat bir necha zagotovkaga bir vaqtda ishlov berib yuqori unumdorlik beradi, ammo sozlash murakkab bo'lgani uchun katta dasturda qo'llaniladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Mexanik ishlov berish texnologik jarayoniga qo'yiladigan asosiy talablarni aniqlang: 1) chizmadagi aniqlik va sirt sifati talablarini to'liq ta'minlash; 2) berilgan dasturni belgilangan muddatda bajarish; 3) eng kam tannarxga erishish; 4) operatsiyalar sonini iloji boricha ko'paytirish; 5) xavfsiz mehnat sharoitini ta'minlash; 6) eng qimmat jihozlardan foydalanish",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 3",
+    "1, 2, 3, 4, 5",
+    "2, 3, 5, 6"
+   ],
+   "e": "Texnologik jarayon sifat, unumdorlik, tejamkorlik va xavfsizlik talablarini birgalikda qanoatlantirishi kerak."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Texnologik jarayonni loyihalashda hal qilinadigan asosiy masalalarni aniqlang: 1) kesish rejimlari va vaqt me'yorlarini aniqlash; 2) zagotovka turini tanlash; 3) stanok staninasining rangini tanlash; 4) texnologik bazalarni tanlash; 5) operatsiyalar ketma-ketligini (marshrutni) belgilash; 6) korxonaning tashkiliy tuzilmasini tasdiqlash",
+   "a": [
+    "1, 2, 4, 5",
+    "2, 4, 5",
+    "1, 2, 3, 4, 5",
+    "1, 4, 5, 6"
+   ],
+   "e": "Loyihalashda zagotovka, bazalar, marshrut, jihoz, rejim va vaqt me'yorlari aniqlanadi; korxona tuzilmasi va jihoz rangi texnologik masala emas."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Avtomat va yarimavtomatlarni qo'llashni iqtisodiy jihatdan oqlaydigan omillarni aniqlang: 1) katta ishlab chiqarish dasturi; 2) detallar nomenklaturasining barqarorligi; 3) tez-tez o'zgaruvchan bir martalik buyurtmalar; 4) qayta sozlashlarning kamligi; 5) faqat yakka buyurtmalar bo'yicha ishlash; 6) qo'l mehnatini kamaytirish zarurati",
+   "a": [
+    "1, 2, 4, 6",
+    "1, 2, 4",
+    "1, 2, 3, 4, 6",
+    "2, 4, 5, 6"
+   ],
+   "e": "Avtomatlashtirish xarajatlari katta va barqaror dasturda, kam qayta sozlashda qoplanadi va qo'l mehnatini qisqartiradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "To'liq bazalashda bazalarni ular tortib oladigan erkinlik darajalari (tayanch nuqtalari) soni bilan moslashtiring: 1) o'rnatuvchi baza; 2) yo'naltiruvchi baza; 3) tayanch baza; 4) qo'sh yo'naltiruvchi baza (uzun silindrik sirt) va a) 1 ta; b) 4 ta; c) 3 ta; d) 2 ta",
+   "a": [
+    "1-c, 2-d, 3-a, 4-b",
+    "1-d, 2-c, 3-a, 4-b",
+    "1-c, 2-a, 3-d, 4-b",
+    "1-c, 2-d, 3-b, 4-a"
+   ],
+   "e": "Olti nuqta qoidasiga ko'ra o'rnatuvchi baza 3, yo'naltiruvchi 2, tayanch 1, qo'sh yo'naltiruvchi baza esa 4 erkinlik darajasini tortib oladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Texnologik hujjatlarni ularning mazmuni bilan moslashtiring: 1) marshrut karta; 2) operatsion karta; 3) eskizlar kartasi; 4) RDB uchun boshqaruv dasturi va a) operatsiyada ishlov beriladigan sirtlar, bazalar va o'lchamlarning grafik tasviri; b) barcha operatsiyalar ketma-ketligining jihoz va vaqt ko'rsatilgan qisqa bayoni; c) bitta operatsiyaning o'tishlar, rejimlar va asboblar bilan batafsil bayoni; d) asbob trayektoriyasi va texnologik buyruqlarning kodlangan yozuvi",
+   "a": [
+    "1-b, 2-c, 3-a, 4-d",
+    "1-c, 2-b, 3-a, 4-d",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-c, 3-d, 4-a"
+   ],
+   "e": "Marshrut karta butun jarayonni qisqa, operatsion karta bitta operatsiyani batafsil, eskiz grafik tarzda, boshqaruv dasturi esa kodlangan shaklda ifodalaydi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Bazalar turlarini ularning ta'rifi bilan moslashtiring: 1) konstruktorlik baza; 2) texnologik baza; 3) o'lchov bazasi; 4) xomaki (qora) baza va a) ishlov berishda zagotovka holatini aniqlash uchun foydalaniladigan sirt; b) ishlov berilmagan sirt bo'lib, faqat birinchi operatsiyada bir marta ishlatiladi; c) detalning buyum tarkibidagi holatini aniqlovchi sirt; d) o'lchamlarni o'lchash boshlanadigan sirt",
+   "a": [
+    "1-c, 2-a, 3-d, 4-b",
+    "1-a, 2-c, 3-d, 4-b",
+    "1-c, 2-d, 3-a, 4-b",
+    "1-c, 2-a, 3-b, 4-d"
+   ],
+   "e": "Konstruktorlik baza detalning buyumdagi, texnologik baza ishlov berishdagi holatini belgilaydi, o'lchov bazasidan o'lchamlar o'lchanadi, xomaki baza esa bir marta ishlatiladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Toblanadigan pog'onali valga ishlov berishda bazalarni tayyorlash va ishlatish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) markazlarda xomaki va toza yo'nish; 2) xomaki tashqi sirt bo'yicha o'rnatib, toretslarni yo'nish va markaz teshiklarini ochish; 3) termik ishlov berish (toblash); 4) markazlarda jilvirlash; 5) markaz teshiklarini tuzatish (to'g'rilash)",
+   "a": [
+    "2, 1, 3, 5, 4",
+    "2, 1, 5, 3, 4",
+    "1, 2, 3, 5, 4",
+    "2, 3, 1, 5, 4"
+   ],
+   "e": "Markaz teshiklari xomaki baza bo'yicha ochilib, yo'nishda baza bo'ladi; toblashdan keyin ular deformatsiyalangani uchun tuzatilib, so'ng jilvirlash bajariladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Texnologik jarayonni loyihalash uchun asosiy boshlang'ich ma'lumotlarni qaysi javob to'g'ri ifodalaydi?",
+   "a": [
+    "Detalning ishchi chizmasi, texnik talablar va yillik ishlab chiqarish dasturi",
+    "Tayyor operatsion kartalar, operatsion eskizlar va sozlash kartalari",
+    "Hisoblangan kesish rejimlari, asosiy vaqt va dona vaqti me'yorlari",
+    "Detal tannarxi kalkulyatsiyasi va texnik-iqtisodiy samaradorlik ko'rsatkichlari"
+   ],
+   "e": "Chizma, texnik talablar va dastur loyihalashning kirish ma'lumotlari bo'lib, kartalar, rejimlar, vaqt me'yorlari va tannarx esa loyihalash natijalaridir."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Detal konstruksiyasining texnologikligi deganda nima tushuniladi?",
+   "a": [
+    "Tayyorlash va ta'mirlashda eng kam mehnat va material sarfini ta'minlovchi xossalar",
+    "Detalning ishlatish jarayonida yuklamalarga bardosh berish va uzoq xizmat qilish xossalari",
+    "Detal chizmasining standart talablariga muvofiq to'g'ri rasmiylashtirilganlik darajasi",
+    "Detalni tayyorlashda faqat RDB stanoklaridan foydalanish imkoniyati"
+   ],
+   "e": "Texnologik konstruksiya ma'lum ishlab chiqarish sharoitida eng kam xarajat bilan tayyorlanadi va ta'mirlanadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Detalni o'lchov bazasidan berilgan o'lchamga ishlashda texnologik bazani o'lchov bazasi bilan mos tushirishga harakat qilinadi. Buning asosiy sababi nima?",
+   "a": [
+    "Bazalar mos tushganda bazalash xatoligi nolga teng bo'lib, o'lcham aniqligi oshadi",
+    "Bazalar mos tushganda kesish kuchi kamayib, asbob kamroq yeyiladi",
+    "Bazalar mos tushganda kesish rejimlarini hisoblash zarurati qolmaydi",
+    "Bazalar mos tushganda zagotovkani qisish moslamasi talab etilmaydi"
+   ],
+   "e": "Bazalar mosligi prinsipiga rioya qilinsa, o'lcham zanjiridagi bazalash xatoligi yo'qoladi va dopusk to'liq ishlov berish xatolariga qoladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Pog'onali valning ko'p operatsiyalarida markaz teshiklaridan baza sifatida foydalanish qaysi prinsipga mos keladi va qanday natija beradi?",
+   "a": [
+    "Bazalar doimiyligi (birligi) prinsipiga; sirtlarning o'zaro o'qdoshligi yuqori bo'ladi",
+    "Bazalar mosligi prinsipiga; konstruktorlik va o'lchov bazalari farqi ortadi",
+    "Operatsiyalar differensiatsiyasi prinsipiga; o'rnatishlar soni ko'payadi",
+    "Xomaki baza prinsipiga; ishlov berilmagan sirt doimiy baza bo'ladi"
+   ],
+   "e": "Barcha operatsiyalarda bitta baza ishlatilsa, qayta bazalash xatolari bo'lmaydi va sirtlarning o'zaro joylashuv aniqligi saqlanadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Operatsiyalarni konsentratsiyalashning (bir o'rnatishda ko'p o'tish bajarishning) asosiy texnologik afzalligi nimada?",
+   "a": [
+    "O'rnatishlar kamayib, sirtlarning o'zaro joylashuv aniqligi ortadi",
+    "Har bir stanokda faqat bitta oddiy o'tish bajarilgani uchun past malakali ishchi yetarli bo'ladi",
+    "Jihozlar soni ko'payib, har biri oddiy va arzon maxsus stanok bo'ladi",
+    "Texnologik jarayonni qayta sozlash zarurati butunlay yo'qoladi"
+   ],
+   "e": "Konsentratsiyada ko'p sirt bir o'rnatishda ishlangani uchun qayta bazalash xatolari bo'lmaydi; bu RDB stanoklari va ishlov berish markazlariga xos."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Nima uchun texnologik jarayonda xomaki va toza ishlov berish bosqichlari ajratiladi?",
+   "a": [
+    "Xomaki ishdagi katta kuchlar, qizish va ichki kuchlanishlar qayta taqsimlanishi tufayli deformatsiyalar toza o'lchamlarni buzmasligi uchun",
+    "Toza ishlov faqat boshqa sexda bajarilishi standart bilan qat'iy belgilangani uchun",
+    "Xomaki ishda sovutuvchi suyuqlik ishlatilmagani uchun detal tozalanishi kerakligi sababli",
+    "Xomaki va toza ishni bitta stanokda bajarish texnik jihatdan imkonsiz bo'lgani uchun"
+   ],
+   "e": "Katta qo'yimni olishda paydo bo'ladigan deformatsiyalar xomaki bosqichda yuz berib bo'lgach, toza ishlov aniq o'lchamlarni barqaror ta'minlaydi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Bir ishchining bir necha yarimavtomatga xizmat ko'rsatishi (ko'p stanokli xizmat) qanday sharoitda mumkin?",
+   "a": [
+    "Yarimavtomatning avtomatik ishlash (mashina) vaqti ishchining bir stanokdagi qo'l bandligi vaqtidan ancha katta bo'lganda",
+    "Barcha yarimavtomatlar bitta smenada turli detallarga qayta sozlanib turganda",
+    "Ishchining qo'l bandligi vaqti mashina vaqtidan katta bo'lganda",
+    "Yarimavtomatlar sexning turli qavatlarida joylashganda"
+   ],
+   "e": "Bir stanok avtomatik ishlayotganda ishchi boshqalariga zagotovka o'rnatib ulguradi, buning uchun mashina vaqti qo'l vaqtidan katta bo'lishi kerak."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Yarimavtomatda mashina (avtomatik ishlash) vaqti 8 min, ishchining bir stanokdagi qo'l bandligi va keyingi stanokka o'tish vaqti 2 min. Bir ishchi xizmat ko'rsatishi mumkin bo'lgan yarimavtomatlar soni nechta?",
+   "a": [
+    "5 ta",
+    "4 ta",
+    "10 ta",
+    "6 ta"
+   ],
+   "e": "n = t_m/t_b + 1 = 8/2 + 1 = 5; 4 ta esa ishchi band bo'lgan birinchi stanokni hisobga olmaslik xatosidan chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Tokarlik avtomatida partiyani ishlash davomida detallar tashqi diametri asta-sekin kattalashib bormoqda. Buning ehtimolli sababi va chorasi qaysi?",
+   "a": [
+    "Keskich yeyilmoqda; vaqti-vaqti bilan keskich holatini rostlash (podnaladka) yoki uni almashtirish kerak",
+    "Prutok materiali yumshab bormoqda; kesish tezligini oshirish kerak",
+    "Taqsimlovchi val tezlashib bormoqda; kulachoklarni almashtirish kerak",
+    "Tsanga zagotovkani ortiqcha siqmoqda; tsangani yog'lash kerak"
+   ],
+   "e": "Keskich yeyilganda uning uchi zagotovka o'qidan uzoqlashadi va diametr ortadi, shuning uchun o'lchamni saqlash uchun asbob rostlanadi yoki almashtiriladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Avtomat ish siklida ishchi yurishlar 24 s, salt (yordamchi) yurishlar 6 s davom etadi. Avtomatning sikl bo'yicha soatlik unumdorligi qancha?",
+   "a": [
+    "120 dona/soat",
+    "150 dona/soat",
+    "0,5 dona/min",
+    "1440 dona/smena"
+   ],
+   "e": "Sikl vaqti 24 + 6 = 30 s, unumdorlik 3600/30 = 120 dona/soat; 150 salt yurishlar hisobga olinmaganda chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Tipaviy (namunaviy) texnologik jarayon deganda nima tushuniladi?",
+   "a": [
+    "Umumiy konstruktiv-texnologik belgilarga ega detallar sinfi uchun ishlab chiqilgan yagona jarayon",
+    "Faqat bitta aniq detal uchun ishlab chiqilgan va boshqa detallarga qo'llanmaydigan jarayon",
+    "Guruhdagi detallar umumiy sozlashda bitta kompleks detal bo'yicha ishlanadigan jarayon",
+    "Ishchi tajribasiga tayanib, hujjatsiz bajariladigan jarayon"
+   ],
+   "e": "Tipaviy jarayon o'xshash detallar sinfi uchun yagona marshrut va operatsiyalarni belgilaydi, guruhli jarayon esa umumiy sozlash va jihozga asoslanadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Operatsiyaning dona vaqti 6 min, partiyaga tayyorlov-yakunlovchi vaqt 30 min, partiyada 50 ta detal. Dona-kalkulyatsiya vaqti qancha?",
+   "a": [
+    "6,6 min",
+    "36 min",
+    "6,0 min",
+    "0,72 min"
+   ],
+   "e": "T_dk = T_dona + T_tya/n = 6 + 30/50 = 6,6 min; 36 min tayyorlov vaqti partiyaga taqsimlanmaganda chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Asosiy vaqt 4 min, yordamchi vaqt 1,5 min, ish joyiga xizmat ko'rsatish va dam olish vaqti birgalikda operativ vaqtning 8% ini tashkil etadi. Dona vaqti qancha?",
+   "a": [
+    "5,94 min",
+    "5,50 min",
+    "5,82 min",
+    "4,32 min"
+   ],
+   "e": "Operativ vaqt 4 + 1,5 = 5,5 min, dona vaqti 5,5·1,08 = 5,94 min; 5,82 foiz faqat asosiy vaqtga qo'shilganda chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Texnologik jarayon variantlarini iqtisodiy taqqoslashda texnologik tannarx qanday aniqlanadi?",
+   "a": [
+    "Faqat taqqoslanayotgan variantlarda farq qiladigan xarajatlar yig'indisi sifatida",
+    "Korxonaning barcha xarajatlari, shu jumladan umumzavod xarajatlari yig'indisi sifatida",
+    "Faqat sarflanadigan asosiy material qiymati sifatida",
+    "Detalning bozordagi sotuv narxidan foyda chegirilgan qiymat sifatida"
+   ],
+   "e": "Variantlarni taqqoslashda ikkala variantda bir xil bo'lgan xarajatlar natijaga ta'sir qilmaydi, shuning uchun faqat o'zgaruvchan qismlar hisobga olinadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "A variantda (universal stanoklar) yillik doimiy xarajatlar 2 000 000 so'm, bir detalga o'zgaruvchan xarajat 5 000 so'm; B variantda (RDB stanogi) mos ravishda 8 000 000 so'm va 2 000 so'm. Yillik dastur 3 000 dona bo'lsa, qaysi variant tejamli va kritik dastur qancha (tejamli variant; kritik dastur)?",
+   "a": [
+    "B; 2 000 dona",
+    "A; 2 000 dona",
+    "B; 1 200 dona",
+    "A; 3 000 dona"
+   ],
+   "e": "Kritik dastur N_kr = (8 000 000 − 2 000 000)/(5 000 − 2 000) = 2 000 dona; dastur undan katta bo'lgani uchun o'zgaruvchan xarajati kichik B variant tejamli."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Detal massasi 3,2 kg, zagotovka massasi 4,0 kg. Materialdan foydalanish koeffitsiyenti qancha?",
+   "a": [
+    "0,80",
+    "1,25",
+    "0,20",
+    "0,25"
+   ],
+   "e": "KIM = m_detal/m_zagotovka = 3,2/4,0 = 0,80; 1,25 nisbat teskari olinganda, 0,20 esa chiqindi ulushi sifatida chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Yirik seriyali ishlab chiqarishda pog'onali val uchun prokat o'rniga shtampovka zagotovka tanlanishining asosiy sababi nima?",
+   "a": [
+    "Qo'yim va mexanik ishlov hajmi kamayib, material tejaladi, shtamp xarajati esa katta dasturda qoplanadi",
+    "Shtampovka zagotovkaning aniqligi shunchalik yuqoriki, mexanik ishlov umuman bajarilmaydi",
+    "Shtampovkalangan zagotovka narxi dasturdan qat'i nazar har doim prokatdan arzon bo'ladi",
+    "Prokatdan pog'onali valni tayyorlash texnik jihatdan mumkin bo'lmaydi"
+   ],
+   "e": "Shtampovka shakli detalga yaqin bo'lgani uchun qirindi va ishlov vaqti kamayadi, lekin shtampni tayyorlash xarajati faqat katta dasturda o'zini oqlaydi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB stanoklari uchun texnologik jarayonni loyihalashning universal stanoklar uchun loyihalashdan asosiy farqi nimada?",
+   "a": [
+    "Asbob trayektoriyasi va barcha texnologik buyruqlar oldindan batafsil ishlab chiqilib, boshqaruv dasturiga kodlanadi",
+    "Kesish rejimlari va asboblarni ishchi bevosita stanokda o'z tajribasiga ko'ra tanlaydi",
+    "Operatsiyalar iloji boricha ko'p sonli oddiy o'tishlarga bo'linib, turli stanoklarga taqsimlanadi",
+    "Texnologik bazalarni tanlash zarurati yo'qolib, zagotovka ixtiyoriy holatda o'rnatiladi"
+   ],
+   "e": "RDB stanogida ishchining aralashuvi kam bo'lgani uchun asbob harakati, rejimlar va yordamchi buyruqlar texnolog-dasturchi tomonidan oldindan to'liq belgilanadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB tokarlik stanogida Z koordinata o'qi qanday yo'nalgan?",
+   "a": [
+    "Shpindel o'qi bo'ylab; musbat yo'nalishi asbobning zagotovkadan uzoqlashishi tomon",
+    "Shpindel o'qi bo'ylab; musbat yo'nalishi asbobning shpindelga yaqinlashishi tomon",
+    "Shpindel o'qiga perpendikulyar; musbat yo'nalishi asbobning zagotovka markaziga yaqinlashishi tomon",
+    "Stanina tekisligiga vertikal; musbat yo'nalishi pastga"
+   ],
+   "e": "Standartga ko'ra Z o'qi shpindel o'qiga parallel bo'lib, uning musbat yo'nalishi asbob zagotovkadan uzoqlashadigan tomonga olinadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB tokarlik stanogida torets yo'nishda doimiy kesish tezligi rejimi (G96) nima beradi va qanday ehtiyot chorasi ko'riladi?",
+   "a": [
+    "Diametr kamaygan sari chastota ortib, tezlik o'zgarmas saqlanadi; shuning uchun shpindelning eng katta chastotasi cheklanadi",
+    "Chastota o'zgarmas saqlanib, tezlik markazga tomon kamayadi; shuning uchun surish oshiriladi",
+    "Surish avtomatik ravishda diametrga proporsional kamayadi; shuning uchun asbob almashtiriladi",
+    "Kesish chuqurligi avtomatik ravishda o'zgarmas saqlanadi; shuning uchun sikl takrorlanadi"
+   ],
+   "e": "G96 rejimida kesish tezligi o'zgarmas bo'lishi uchun markazga yaqinlashganda chastota keskin ortadi, xavfsizlik uchun uning yuqori chegarasi beriladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Frezalash dasturini detal konturi bo'yicha yozib, freza radiusini korreksiya orqali hisobga olishning asosiy afzalligi nimada?",
+   "a": [
+    "Qayta charxlangan yoki boshqa diametrli freza bilan dasturni o'zgartirmasdan ishlash mumkin",
+    "Korreksiya frezaning aylanish chastotasini avtomatik ravishda tanlab beradi",
+    "Korreksiya qo'llanilganda freza hech qachon yeyilmaydi",
+    "Korreksiya faqat dastur matnini qisqartirish uchun xizmat qiladi"
+   ],
+   "e": "Radius korreksiyasida tizim ekvidistantani o'zi hisoblaydi, shuning uchun freza diametri o'zgarganda faqat korreksiya qiymati almashtiriladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB tokarlik stanogida keskich uchi radiusi korreksiyasi kiritilmasa, qaysi sirtlarda kontur xatosi paydo bo'ladi?",
+   "a": [
+    "Konus va yoy (radiusli) sirtlarda; silindr va toretslarda bu xato sezilmaydi",
+    "Faqat silindrik sirtlarda; konus va yoylarda xato bo'lmaydi",
+    "Faqat torets sirtlarida; boshqa sirtlarda xato bo'lmaydi",
+    "Barcha sirtlarda bir xil kattalikda diametr xatosi paydo bo'ladi"
+   ],
+   "e": "Dastur keskichning shartli uchi bo'yicha yozilgani uchun yumaloq uch o'qlarga parallel sirtlarda to'g'ri, qiya va egri sirtlarda esa xato bilan kesadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB tizimlarida standart sikllardan (ko'p yurishli xomaki yo'nish, rezba kesish sikllari) foydalanishning asosiy afzalligi nimada?",
+   "a": [
+    "Dastur hajmi kamayadi, uni tuzish va tekshirish soddalashadi",
+    "Sikllar qo'llanilganda asosiy vaqt nolga yaqinlashadi",
+    "Sikllar faqat qo'l boshqaruvli stanoklarda ishlaydi",
+    "Sikllar asbob korreksiyasini kiritish zaruratini yo'qotadi"
+   ],
+   "e": "Bitta sikl kadri ko'p yurishli ishlov berishni tizimning o'zi hisoblashiga imkon beradi, bu dasturni qisqartiradi va xatolarni kamaytiradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Diametr bo'yicha qo'yimlar: xomaki yo'nishga 4,0 mm, yarim toza yo'nishga 1,5 mm, toza yo'nishga 0,5 mm. Tayyor detal diametri 50 mm bo'lsa, zagotovka diametri qancha?",
+   "a": [
+    "56 mm",
+    "53 mm",
+    "62 mm",
+    "54 mm"
+   ],
+   "e": "Diametr bo'yicha qo'yimlar yig'indisi 4 + 1,5 + 0,5 = 6 mm, zagotovka diametri 50 + 6 = 56 mm; 53 mm qo'yimlarni tomonga deb ikkiga bo'lishdan chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Operatsiyalararo qo'yim haddan tashqari katta yoki kichik belgilanishi qanday oqibatlarga olib keladi?",
+   "a": [
+    "Katta qo'yimda material va vaqt isrof bo'ladi, kichik qo'yimda esa oldingi ishlovning nuqsonli qatlami to'liq olinmaydi",
+    "Katta qo'yimda sirt sifati albatta yaxshilanadi, kichik qo'yimda esa asbob tez sinadi",
+    "Qo'yim kattaligi faqat asosiy vaqtga ta'sir qiladi, detal sifatiga ta'sir qilmaydi",
+    "Kichik qo'yimda material ko'proq sarflanadi, katta qo'yimda esa unumdorlik ortadi"
+   ],
+   "e": "Optimal qo'yim oldingi o'tishdagi nuqson va xatolarni olib tashlashga yetarli, ammo ortiqcha material va ishlov vaqtini talab qilmaydigan bo'lishi kerak."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Detalni tayyorlashning barcha operatsiyalari bo'yicha dona-kalkulyatsiya vaqtlari yig'indisi 18 min. Detalning mehnat sig'imi necha normo-soatga teng?",
+   "a": [
+    "0,3",
+    "3,0",
+    "0,18",
+    "1,8"
+   ],
+   "e": "Mehnat sig'imi 18/60 = 0,3 normo-soat; 0,18 minutlarni soatga noto'g'ri o'tkazishdan chiqadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Ishlov berish usulining iqtisodiy aniqligi deganda nima tushuniladi?",
+   "a": [
+    "Normal ish sharoitida shu usul bilan eng kam xarajatda erishiladigan aniqlik",
+    "Shu usul bilan eng malakali ishchi erishishi mumkin bo'lgan eng yuqori aniqlik",
+    "Detal chizmasida konstruktor belgilagan eng qat'iy dopusk",
+    "Stanok pasportida ko'rsatilgan geometrik aniqlik normasi"
+   ],
+   "e": "Iqtisodiy aniqlik usulni tanlashda asos bo'lib, undan yuqori aniqlikka erishish xarajatlarni keskin oshiradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB stanoklarida asboblarni stanokdan tashqarida maxsus asbobda oldindan sozlash (chiqishini o'lchash) qanday afzallik beradi?",
+   "a": [
+    "Asbob almashtirishda stanokning to'xtab turish vaqti qisqaradi",
+    "Asbobning turg'unlik davri ikki baravar ortadi",
+    "Kesish rejimlarini hisoblash talab etilmaydi",
+    "Detal nol nuqtasini bog'lash ortiqcha bo'ladi"
+   ],
+   "e": "Asbob o'lchamlari oldindan o'lchanib korreksiya jadvaliga kiritilsa, stanokda sinov yurishlari va o'lchashga vaqt sarflanmaydi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Boshqaruv dasturini stanokka yuborishdan oldin grafik simulyatsiyada tekshirishdan asosiy maqsad nima?",
+   "a": [
+    "Asbob, moslama va zagotovka to'qnashuvlarini hamda trayektoriya xatolarini stanok va detal shikastlanmasdan aniqlash",
+    "Stanokning yuritma quvvati va shpindel podshipniklari holatini tashxislash",
+    "Detal materialining qattiqligini aniqlab, asbob markasini avtomatik tanlash",
+    "Sexdagi barcha stanoklarning yuklanish koeffitsiyentini hisoblash"
+   ],
+   "e": "Simulyatsiya dasturdagi geometrik va mantiqiy xatolarni oldindan ko'rsatib, avariya va brakning oldini oladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Fanuc tipidagi tokarlik RDB tizimlarida T0303 buyrug'i nimani bildiradi?",
+   "a": [
+    "3-pozitsiyadagi asbobni 3-korreksiya qiymatlari bilan chaqirish",
+    "3 minut davomida asbobni ishlatib, so'ng almashtirish",
+    "Asbobni 0,303 mm ga korreksiyalash",
+    "Revolver kallakni 303° ga burish"
+   ],
+   "e": "T so'zidagi birinchi ikki raqam asbob raqamini, keyingi ikkitasi esa korreksiya (ofset) raqamini bildiradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Texnologik jarayonlarni avtomatlashtirilgan loyihalash tizimlaridan foydalanishning asosiy afzalligi nimada?",
+   "a": [
+    "Loyihalash muddati qisqarib, tipaviy yechimlar bazasi asosida xatolar kamayadi",
+    "Texnolog ishtirokisiz detal chizmasini ham avtomatik yaratib beradi",
+    "Stanoklarni ta'mirlash zaruratini butunlay yo'qotadi",
+    "Ishlab chiqarish dasturidan qat'i nazar yagona jarayon ishlab chiqadi"
+   ],
+   "e": "Avtomatlashtirilgan tizimlar hisob-kitob va hujjat rasmiylashtirishni tezlashtiradi, normativ va tipaviy yechimlar bazasidan foydalanib xatolarni kamaytiradi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Operatsiyaning dona vaqti tarkibiga kiruvchi vaqtlarni aniqlang: 1) asosiy (texnologik) vaqt; 2) yordamchi vaqt; 3) ish joyiga xizmat ko'rsatish vaqti; 4) partiyaga tayyorlov-yakunlovchi vaqt; 5) dam olish va tabiiy ehtiyojlar uchun tanaffus vaqti; 6) ishchining smenaga kechikib kelgan vaqti",
+   "a": [
+    "1, 2, 3, 5",
+    "1, 2, 5",
+    "1, 2, 3, 4, 5",
+    "1, 2, 3, 5, 6"
+   ],
+   "e": "Dona vaqti asosiy, yordamchi, xizmat ko'rsatish va dam olish vaqtlaridan iborat; tayyorlov-yakunlovchi vaqt partiyaga taalluqli, kechikish esa me'yorlanmaydi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Texnologik jarayonning texnik-iqtisodiy samaradorligini baholash ko'rsatkichlarini aniqlang: 1) detal tannarxi; 2) mehnat sig'imi (dona vaqti); 3) materialdan foydalanish koeffitsiyenti; 4) jihozlarning yuklanish koeffitsiyenti; 5) detalning chizmadagi nominal o'lchamlari; 6) stanok markasidagi guruh raqami",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 3",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Samaradorlik tannarx, mehnat sig'imi, material va jihozlardan foydalanish darajasi bilan baholanadi; nominal o'lcham va stanok guruhi ko'rsatkich emas."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB stanoklari uchun texnologik jarayonni loyihalashga xos ishlarni aniqlang: 1) operatsiyalarni bir o'rnatishda konsentratsiyalash; 2) asbob trayektoriyasini loyihalash; 3) kontur tayanch nuqtalari koordinatalarini hisoblash; 4) ishchiga limb bo'linmalari jadvalini berish; 5) taqsimlovchi val kulachoklari profilini loyihalash; 6) asbob va detal nol nuqtalarini belgilash",
+   "a": [
+    "1, 2, 3, 6",
+    "1, 2, 6",
+    "1, 2, 3, 5, 6",
+    "2, 3, 4, 6"
+   ],
+   "e": "RDB uchun loyihalashda operatsiyalar jamlanadi, trayektoriya va tayanch nuqtalar hisoblanadi, nol nuqtalar belgilanadi; limb jadvali va kulachoklar boshqa stanok turlariga xos."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Operatsiyaning texnologik tannarxiga kiritiladigan xarajatlarni aniqlang: 1) asosiy material qiymati; 2) ishchining ish haqi; 3) jihozning amortizatsiyasi va ekspluatatsiyasi; 4) kesuvchi asbob xarajatlari; 5) zavod boshqaruv apparati xarajatlari; 6) sex binosini isitish xarajatlari",
+   "a": [
+    "1, 2, 3, 4",
+    "1, 2, 4",
+    "1, 2, 3, 4, 5",
+    "2, 3, 4, 6"
+   ],
+   "e": "Texnologik tannarx jarayon variantiga bevosita bog'liq material, ish haqi, jihoz va asbob xarajatlaridan iborat; umumzavod va umumsex xarajatlari unga kirmaydi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Frezalash RDB tizimlarida (ISO 6983) buyruqlarni ularning vazifasi bilan moslashtiring: 1) G00; 2) G01; 3) G02; 4) M03 va a) soat strelkasi bo'yicha aylana interpolyatsiya; b) tez (salt) siljish; c) shpindelni soat strelkasi bo'yicha aylantirish; d) ishchi surishdagi chiziqli interpolyatsiya",
+   "a": [
+    "1-b, 2-d, 3-a, 4-c",
+    "1-d, 2-b, 3-a, 4-c",
+    "1-b, 2-d, 3-c, 4-a",
+    "1-b, 2-a, 3-d, 4-c"
+   ],
+   "e": "G00 tez siljish, G01 chiziqli ishchi harakat, G02 soat strelkasi bo'yicha yoy, M03 esa shpindelni soat strelkasi bo'yicha yoqish buyrug'idir."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Frezalash RDB tizimlarida (ISO 6983) buyruqlarni ularning vazifasi bilan moslashtiring: 1) G90; 2) G91; 3) M30; 4) M08 va a) inkremental (nisbiy) koordinatalar rejimi; b) absolyut koordinatalar rejimi; c) sovutuvchi suyuqlikni yoqish; d) dastur oxiri va uning boshiga qaytish",
+   "a": [
+    "1-b, 2-a, 3-d, 4-c",
+    "1-a, 2-b, 3-d, 4-c",
+    "1-b, 2-a, 3-c, 4-d",
+    "1-b, 2-d, 3-a, 4-c"
+   ],
+   "e": "G90 absolyut, G91 nisbiy koordinatalar rejimi, M30 dastur oxiri, M08 esa sovutuvchi suyuqlikni yoqish buyrug'idir."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB stanogining nol va tayanch nuqtalarini ularning ta'rifi bilan moslashtiring: 1) stanok noli (M); 2) detal noli (W); 3) asbob ushlagich tayanch nuqtasi; 4) qayd (referent) nuqtasi (R) va a) dastur koordinatalari hisoblanadigan, texnolog tanlaydigan nuqta; b) stanok konstruksiyasi bilan belgilangan koordinatalar boshi; c) asbob o'lchamlari (chiqishi) o'lchanadigan nuqta; d) stanok yoqilganda o'lchov tizimini sinxronlash uchun chiqiladigan nuqta",
+   "a": [
+    "1-b, 2-a, 3-c, 4-d",
+    "1-a, 2-b, 3-c, 4-d",
+    "1-b, 2-a, 3-d, 4-c",
+    "1-b, 2-c, 3-a, 4-d"
+   ],
+   "e": "Stanok noli konstruksiya bilan, detal noli texnolog tomonidan belgilanadi, asbob o'lchamlari ushlagich tayanch nuqtasidan o'lchanadi, referent nuqta esa o'lchov tizimini sinxronlaydi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB stanogida yangi detalni ishlab chiqarishga joriy etish bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) asbob va detal nol nuqtasi korreksiyalarini o'lchab kiritish; 2) birinchi detalni kadrma-kadr rejimida ishlash; 3) birinchi detalni o'lchab, korreksiyalarni aniqlashtirish; 4) avtomatik rejimda partiyani ishlash; 5) boshqaruv dasturini ishlab chiqish",
+   "a": [
+    "5, 1, 2, 3, 4",
+    "1, 5, 2, 3, 4",
+    "5, 1, 3, 2, 4",
+    "5, 2, 1, 3, 4"
+   ],
+   "e": "Avval dastur tuziladi, stanokda korreksiyalar kiritiladi, birinchi detal ehtiyotkorlik bilan kadrma-kadr ishlanib o'lchanadi va shundan keyingina partiya avtomatik ishlanadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Ishlab chiqarish turi aniqlangandan keyin texnologik jarayonni loyihalash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) texnologik bazalarni tanlash; 2) zagotovka turi va olish usulini tanlash; 3) operatsiyalarni loyihalash (jihoz, asbob, rejim); 4) vaqtni me'yorlash va iqtisodiy baholash; 5) ishlov berish marshrutini tuzish",
+   "a": [
+    "2, 1, 5, 3, 4",
+    "1, 2, 5, 3, 4",
+    "2, 5, 1, 3, 4",
+    "2, 1, 3, 5, 4"
+   ],
+   "e": "Zagotovka tanlangach, bazalar belgilanadi, ular asosida marshrut tuziladi, so'ng operatsiyalar loyihalanib, vaqt me'yorlari va iqtisodiy samaradorlik aniqlanadi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "Operatsiya uchun vaqt me'yorini hisoblash bosqichlarini to'g'ri ketma-ketlikda joylashtiring: 1) xizmat ko'rsatish va dam olish vaqtlarini qo'shib, dona vaqtini topish; 2) kesish rejimlari bo'yicha asosiy vaqtni hisoblash; 3) tayyorlov-yakunlovchi vaqtni partiyaga taqsimlab, dona-kalkulyatsiya vaqtini topish; 4) normativlardan yordamchi vaqtni aniqlab, operativ vaqtni topish",
+   "a": [
+    "2, 4, 1, 3",
+    "4, 2, 1, 3",
+    "2, 1, 4, 3",
+    "2, 4, 3, 1"
+   ],
+   "e": "Asosiy vaqtga yordamchi vaqt qo'shilib operativ vaqt, unga xizmat va dam olish vaqtlari qo'shilib dona vaqti, so'ng tayyorlov vaqti hisobga olinib dona-kalkulyatsiya vaqti topiladi."
+  },
+  {
+   "b": "Tokarlik avtomat va yarimavtomatlar",
+   "q": "RDB tokarlik stanogida rezbali valga ishlov berish o'tishlarini to'g'ri ketma-ketlikda joylashtiring: 1) rezba kesish sikli; 2) torets yo'nish; 3) toza kontur yo'nish; 4) rezba chiqishi uchun ariqcha ochish; 5) ko'p yurishli xomaki yo'nish sikli",
+   "a": [
+    "2, 5, 3, 4, 1",
+    "5, 2, 3, 4, 1",
+    "2, 5, 4, 3, 1",
+    "2, 3, 5, 4, 1"
+   ],
+   "e": "Avval torets tekislanadi, xomaki va toza kontur yo'niladi, rezba chiqishi uchun ariqcha ochilib, oxirida rezba kesiladi."
+  }
+ ]
+}
